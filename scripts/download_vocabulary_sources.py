@@ -1,5 +1,6 @@
 """Download the upstream vocabulary snapshots to the ignored workspace."""
 
+import argparse
 from pathlib import Path
 from subprocess import run
 
@@ -33,8 +34,13 @@ SOURCES = {
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--open-only", action="store_true", help="download only the four approved CC BY-SA word lists")
+    args = parser.parse_args()
     RAW.mkdir(parents=True, exist_ok=True)
     for name, url in SOURCES.items():
+        if args.open_only and name not in {"NGSL.txt", "TSL.txt", "NAWL.txt", "octanove.csv"}:
+            continue
         temp = RAW / f"{name}.tmp"
         run(["curl", "--fail", "--silent", "--show-error", "--location", "--max-time", "60",
              "--output", str(temp), url], check=True)
