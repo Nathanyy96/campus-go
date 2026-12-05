@@ -16,7 +16,7 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===165&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===(i<3?25:i===3?10:16))&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===195&&groups.size===165&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===(i<3?25:i===3?10:22))&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 390 questions render and grade both incorrect and correct selections',()=>{
+test('all 510 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -117,7 +117,7 @@ test('all 390 questions render and grade both incorrect and correct selections',
     }
     return count;
   `);
-  assert.equal(n,390);
+  assert.equal(n,510);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -153,4 +153,24 @@ test('same-spelling senses are meaningful distractors, never duplicate cloze ans
   assert.ok(choicesFor(penalty,'meaning').some(o=>o[1]===permit.zh&&o[0]!==penalty.word));
   assert.equal(choicesFor(penalty,'cloze').filter(o=>o[0]==='sanction').length,1);
   for(const w of words)assert.equal(new Set(choicesFor(w,'meaning').map(o=>o[1])).size,4);
+});
+
+test('same-headword drill alternates senses without including skipped senses or unrelated words',()=>{
+  assert.equal(run(`
+    const click=(dataset)=>handlers.click({target:{closest:()=>({dataset})}});
+    go('vocab');query='commission';render();
+    if((app.innerHTML.match(/data-practice-word="commission"/g)||[]).length!==1)throw Error('missing or repeated group control');
+    click({practiceWord:'commission'});
+    if(!app.innerHTML.includes('混練 commission')||q?.w.word!=='commission')throw Error('no group drill');
+    const first=senseKey(q.w);
+    newQuestion();
+    const second=senseKey(q.w);
+    if(first===second||q.w.word!=='commission')throw Error('did not alternate');
+    click({known:first});
+    for(let i=0;i<4;i++){newQuestion();if(senseKey(q?.w)!==second)throw Error('included skipped sense');}
+    click({known:second});
+    if(q!==null||!app.innerHTML.includes('目前沒有符合範圍'))throw Error('leaked outside word');
+    click({page:'practice'});
+    return q!==null&&q.w.word!=='commission';
+  `),true);
 });
