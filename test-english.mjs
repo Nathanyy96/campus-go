@@ -1,4 +1,4 @@
-import {words} from './word-bank.js';
+import {words, senseKey, contexts, questionCount, choicesFor} from './word-bank.js';
 import './word-bank-check.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -13,10 +13,10 @@ function run(extra, prior=null){
   const doc={querySelector:s=>nodes[s.slice(1)],addEventListener:(k,v)=>handlers[k]=v};
   let saved=prior;
   const storage={getItem:()=>saved,setItem:(_k,v)=>{saved=v;}};
-  return new Function('words','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
-    (words,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
+  return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
+    (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===135&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===(i<3?25:10))&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===165&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===(i<3?25:i===3?10:16))&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,23 +98,59 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 270 questions render and grade both incorrect and correct selections',()=>{
+test('all 390 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
-    for(const w of words)for(const mode of ['meaning','cloze']){
+    for(const w of words)for(const mode of ['meaning','cloze'])for(let e=0;e<contexts(w).length;e++){
       state=initial();state.startLevel=w.level;
-      state.known=words.filter(other=>other!==w).map(other=>other.word);
+      state.known=words.filter(other=>other!==w).map(senseKey);
       type=mode;
       go('practice');
+      q.e=e;render();
       if(q?.w!==w||q.t!==mode||(app.innerHTML.match(/data-answer=/g)||[]).length!==4)throw Error(w.word+' '+mode);
       click(q.opts.findIndex(o=>o[0]!==w.word));
-      if(state.correct!==0||state.attempts!==1||!state.wrong.includes(w.word)||!app.innerHTML.includes('解題線索'))throw Error('wrong '+w.word);
-      newQuestion();click(q.opts.findIndex(o=>o[0]===w.word));
-      if(state.correct!==1||state.attempts!==2||state.wrong.includes(w.word)||!app.innerHTML.includes(w.reason))throw Error('correct '+w.word);
+      if(state.correct!==0||state.attempts!==1||!state.wrong.includes(senseKey(w))||!app.innerHTML.includes('解題線索'))throw Error('wrong '+w.word);
+      newQuestion();q.e=e;click(q.opts.findIndex(o=>o[0]===w.word));
+      if(state.correct!==1||state.attempts!==2||state.wrong.includes(senseKey(w))||!app.innerHTML.includes(esc(contexts(w)[e].reason)))throw Error('correct '+w.word);
       count++;
     }
     return count;
   `);
-  assert.equal(n,270);
+  assert.equal(n,390);
+});
+test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
+  const result=run(`
+    const click=(dataset)=>handlers.click({target:{closest:()=>({dataset})}});
+    const a=entries.get('charge:bill'), b=entries.get('charge:control');
+    click({book:'charge:bill'});
+    click({sense:'charge:bill'});
+    const first=q.e;
+    type='meaning';newQuestion();q.e=first;
+    click({answer:String(q.opts.findIndex(o=>o[0]===a.word))});
+    if(mastered(a)||state.progress['charge:control'])throw Error('too early or crossed sense');
+    type='cloze';newQuestion();
+    if(first===q.e)throw Error('second context should be used');
+    click({answer:String(q.opts.findIndex(o=>o[0]===a.word))});
+    if(!mastered(a)||mastered(b)||total()!==0)throw Error('senses incorrectly counted');
+    click({known:'charge:bill'});
+    if(!isKnown(a)||isKnown(b))throw Error('skip crossed sense');
+    click({sense:'charge:control'});
+    if(q?.w!==b)throw Error('lost second sense');
+    click({answer:String(q.opts.findIndex(o=>o[0]!==b.word))});
+    return validate(JSON.parse(saved()));
+  `);
+  assert.ok(result.progress['charge:bill'].review);
+  assert.deepEqual(result.progress['charge:bill'].examples.slice().sort(),[0,1]);
+  assert.ok(result.progress['charge:control'].review);
+  assert.deepEqual(result.wrong,['charge:control']);
+  assert.deepEqual(result.bookmarks,['charge:bill']);
+  assert.deepEqual(result.known,['charge:bill']);
+});
+test('same-spelling senses are meaningful distractors, never duplicate cloze answers',()=>{
+  const penalty=words.find(w=>w.id==='sanction:penalty');
+  const permit=words.find(w=>w.id==='sanction:approval');
+  assert.ok(choicesFor(penalty,'meaning').some(o=>o[1]===permit.zh&&o[0]!==penalty.word));
+  assert.equal(choicesFor(penalty,'cloze').filter(o=>o[0]==='sanction').length,1);
+  for(const w of words)assert.equal(new Set(choicesFor(w,'meaning').map(o=>o[1])).size,4);
 });

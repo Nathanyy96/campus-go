@@ -1,3 +1,4 @@
+import {senseKey} from './word-bank.js';
 // 第一次答對排一天後；到期答對才延長間隔，避免同一天重複刷題跳級。
 const day = 86_400_000;
 const days = [1, 3, 7, 14, 30];
@@ -20,6 +21,6 @@ export function recordReview(previous, correct, now = Date.now()) {
 }
 
 export function dueWords(words, progress, now = Date.now()) {
-  return words.filter(({word}) => progress[word]?.review?.dueAt <= now)
-    .sort((a,b) => progress[a.word].review.dueAt - progress[b.word].review.dueAt);
+  return words.filter(w => progress[senseKey(w)]?.review?.dueAt <= now)
+    .sort((a,b) => progress[senseKey(a)].review.dueAt - progress[senseKey(b)].review.dueAt);
 }
