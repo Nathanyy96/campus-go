@@ -1,3 +1,5 @@
+import {words} from './word-bank.js';
+import './word-bank-check.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -11,10 +13,10 @@ function run(extra, prior=null){
   const doc={querySelector:s=>nodes[s.slice(1)],addEventListener:(k,v)=>handlers[k]=v};
   let saved=prior;
   const storage={getItem:()=>saved,setItem:(_k,v)=>{saved=v;}};
-  return new Function('collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
-    (collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
+  return new Function('words','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
+    (words,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===27&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===3)&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===90&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===10)&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -53,10 +55,66 @@ test('public server serves learning modules but not legacy images, source lists 
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   t.after(()=>new Promise(resolve=>server.close(resolve)));
   const base='http://127.0.0.1:'+server.address().port;
-  for(const p of ['/','/study-schedule.js','/collection-catalog.js']) assert.equal((await fetch(base+p)).status,200,p);
+  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js']) assert.equal((await fetch(base+p)).status,200,p);
   for(const p of ['/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) assert.equal((await fetch(base+p)).status,404,p);
 });
-test('all original sample sentences have Traditional Chinese translations',()=>{
-  assert.equal(run('return words.every(w=>/[^\x00-\x7F]/.test(w.translation));'),true);
+test('all original question-bank sentences have Traditional Chinese translations and hints',()=>{
+  assert.equal(run('return words.every(w=>/[^\x00-\x7F]/.test(w.translation)&&w.reason.length>5);'),true);
   assert.match(run("go('vocab');return app.innerHTML;"),/她吃了一顆蘋果/);
+});
+test('choose an advanced starting level without unlocking or completing lower levels',()=>{
+  const state=run(`
+    handlers.change({target:{id:'startLevel',value:'8'}});
+    go('practice');
+    if(q?.w.level!==8)throw Error('not at chosen level');
+    go('vocab');
+    if(level!==0||!app.innerHTML.includes('apple'))throw Error('word library should retain all levels');
+    go('practice');
+    if(q?.w.level!==8)throw Error('starting level should persist across pages');
+    return validate(JSON.parse(saved()));
+  `);
+  assert.equal(state.startLevel,8);
+  assert.deepEqual(state.unlocked,[]);
+  assert.equal(state.attempts,0);
+});
+test('known words leave all practice queues without counting as correct and can be restored',()=>{
+  const raw=JSON.stringify({version:1,progress:{apple:{types:['meaning'],review:{stage:1,dueAt:0}}},bookmarks:['apple'],wrong:['apple'],attempts:1,correct:0,unlocked:[],known:[],startLevel:1});
+  const ok=run(`
+    const mark=id=>handlers.click({target:{closest:()=>({dataset:{known:id}})}});
+    go('vocab');
+    mark('apple');
+    if(state.attempts!==1||state.correct||state.unlocked.length||total())throw Error('skip gave mastery');
+    if(activeDue().length||activeWrong().length)throw Error('skip still queued');
+    go('practice');for(let i=0;i<10;i++){newQuestion();if(q.w.word==='apple')throw Error('skip still practiced');}
+    state=validate(JSON.parse(saved()));
+    go('review');mark('apple');
+    return activeDue()[0].word==='apple'&&activeWrong()[0]==='apple'&&state.bookmarks.includes('apple');
+  `,raw);
+  assert.equal(ok,true);
+});
+test('all skipped at a selected level produces a safe empty state',()=>{
+  assert.equal(run(`
+    state.startLevel=1;state.known=words.filter(w=>w.level===1).map(w=>w.word);go('practice');
+    return q===null&&app.innerHTML.includes('可以換一級');
+  `),true);
+});
+test('all 180 questions render and grade both incorrect and correct selections',()=>{
+  const n=run(`
+    let count=0;
+    const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
+    for(const w of words)for(const mode of ['meaning','cloze']){
+      state=initial();state.startLevel=w.level;
+      state.known=words.filter(other=>other!==w).map(other=>other.word);
+      type=mode;
+      go('practice');
+      if(q?.w!==w||q.t!==mode||(app.innerHTML.match(/data-answer=/g)||[]).length!==4)throw Error(w.word+' '+mode);
+      click(q.opts.findIndex(o=>o[0]!==w.word));
+      if(state.correct!==0||state.attempts!==1||!state.wrong.includes(w.word)||!app.innerHTML.includes('解題線索'))throw Error('wrong '+w.word);
+      newQuestion();click(q.opts.findIndex(o=>o[0]===w.word));
+      if(state.correct!==1||state.attempts!==2||state.wrong.includes(w.word)||!app.innerHTML.includes(w.reason))throw Error('correct '+w.word);
+      count++;
+    }
+    return count;
+  `);
+  assert.equal(n,180);
 });

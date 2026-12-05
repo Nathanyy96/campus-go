@@ -1,3 +1,4 @@
+import './word-bank-check.mjs';
 import {mkdir,copyFile,rm,access} from 'node:fs/promises';
 import path from 'node:path';
 import {publicEnglishFiles as files} from './public-english.mjs';
