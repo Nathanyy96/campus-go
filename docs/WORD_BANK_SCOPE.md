@@ -4,14 +4,14 @@
 
 | 開放詞表 | 課程用途 | 來源詞頭 | 有可練詞頭 | 尚未完全同拼字對應 |
 | --- | --- | ---: | ---: | ---: |
-| [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) | 第 1–5 級一般詞彙，第 5 級優先補進階語境 | 2,809 | 109 | 2,700 |
-| [TSL 1.2](https://www.newgeneralservicelist.com/toeic-service-list) | 第 6 級／多益用語 | 1,250 | 28 | 1,222 |
-| [NAWL 1.2](https://www.newgeneralservicelist.com/new-academic-word-list) | 第 7 區段學術英文，供托福／雅思閱讀練習 | 957 | 21 | 936 |
-| [Octanove 1.0 C1](https://github.com/openlanguageprofiles/olp-en-cefrj/tree/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f) | 進階閱讀用詞，依題型挑選 SAT 練習 | 1,026 | 13 | 1,013 |
-| Octanove 1.0 C2 | 進階區段 | 999 | 12 | 987 |
-| 合併去重 | 不重複計入多個清單的同一字 | **6,532** | **163** | **6,369** |
+| [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) | 第 1–5 級一般詞彙，第 5 級優先補進階語境 | 2,809 | 112 | 2,697 |
+| [TSL 1.2](https://www.newgeneralservicelist.com/toeic-service-list) | 第 6 級／多益用語 | 1,250 | 30 | 1,220 |
+| [NAWL 1.2](https://www.newgeneralservicelist.com/new-academic-word-list) | 第 7 區段學術英文，供托福／雅思閱讀練習 | 957 | 24 | 933 |
+| [Octanove 1.0 C1](https://github.com/openlanguageprofiles/olp-en-cefrj/tree/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f) | 進階閱讀用詞，依題型挑選 SAT 練習 | 1,026 | 16 | 1,010 |
+| Octanove 1.0 C2 | 進階區段 | 999 | 15 | 984 |
+| 合併去重 | 不重複計入多個清單的同一字 | **6,532** | **173** | **6,359** |
 
-v0.8 的精確拼字快照。上游斜線分隔的拼字先分別索引，變體須編輯確認，不必為英美拼寫重寫一整套題。163 表示至少同拼字有一個可練義項，不表示所有常用義已完整。全站 190 詞頭還包含 27 個自編補充詞，不能拿 190 除以上游範圍當覆蓋率。
+v0.9 的精確拼字快照。上游斜線分隔的拼字先分別索引，變體須編輯確認，不必為英美拼寫重寫一整套題。173 表示至少同拼字有一個可練義項，不表示所有常用義已完整。全站 200 詞頭還包含 27 個自編補充詞，不能拿 200 除以上游範圍當覆蓋率。
 
 ## 完工條件
 
