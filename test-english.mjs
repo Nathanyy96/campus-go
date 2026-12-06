@@ -174,3 +174,31 @@ test('same-headword drill alternates senses without including skipped senses or 
     return q!==null&&q.w.word!=='commission';
   `),true);
 });
+
+test('homepage path cards start and remember the selected advanced group',()=>{
+  const result=run(`
+    if(!app.innerHTML.includes('從你會的地方開始')||!app.innerHTML.includes('data-start-path="9"'))throw Error('missing home group choices');
+    const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
+    click({startPath:'9'});
+    if(page!=='practice'||level!==9||q?.w.level!==9||state.startLevel!==9)throw Error('wrong group');
+    if(state.attempts!==0)throw Error('starting a lesson must not count as an answer');
+    click({page:'home'});
+    if(!app.innerHTML.includes('data-start-path="9" aria-current="true"'))throw Error('choice lost');
+    click({startPath:'999'});
+    if(page!=='home'||state.startLevel!==9)throw Error('invalid path applied');
+    return JSON.parse(saved()).startLevel;
+  `);
+  assert.equal(result,9);
+});
+test('homepage prioritizes due review without polluting or restricting the saved starting level',()=>{
+  const result=run(`
+    state.startLevel=9;
+    const w=words.find(w=>w.level===1);
+    state.progress[senseKey(w)]={types:['meaning'],examples:[0],review:{stage:1,dueAt:Date.now()-1000}};
+    render();
+    if(!app.innerHTML.includes('id="dueStart"'))throw Error('missing review entry');
+    handlers.click({target:{closest:()=>({id:'dueStart',dataset:{}})}});
+    return [page,reviewMode,q?.w.level,state.startLevel];
+  `);
+  assert.deepEqual(result,['practice','due',1,9]);
+});
