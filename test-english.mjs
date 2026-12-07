@@ -16,7 +16,7 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===2904&&groups.size===2835&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===[25,25,25,10,565,563,564,565,562][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===2979&&groups.size===2910&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===[25,25,25,10,580,578,579,580,577][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 6096 questions render and grade both incorrect and correct selections',()=>{
+test('all 6246 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -117,7 +117,7 @@ test('all 6096 questions render and grade both incorrect and correct selections'
     }
     return count;
   `);
-  assert.equal(n,6096);
+  assert.equal(n,6246);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
