@@ -174,3 +174,48 @@ test('same-headword drill alternates senses without including skipped senses or 
     return q!==null&&q.w.word!=='commission';
   `),true);
 });
+
+test('homepage path cards start and remember the selected advanced group',()=>{
+  const result=run(`
+    if(!app.innerHTML.includes('從你會的地方開始')||!app.innerHTML.includes('data-start-path="9"'))throw Error('missing home group choices');
+    const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
+    click({startPath:'9'});
+    if(page!=='practice'||level!==9||q?.w.level!==9||state.startLevel!==9)throw Error('wrong group');
+    if(state.attempts!==0)throw Error('starting a lesson must not count as an answer');
+    click({page:'home'});
+    if(!app.innerHTML.includes('data-start-path="9" aria-current="true"'))throw Error('choice lost');
+    click({startPath:'999'});
+    if(page!=='home'||state.startLevel!==9)throw Error('invalid path applied');
+    return JSON.parse(saved()).startLevel;
+  `);
+  assert.equal(result,9);
+});
+test('homepage prioritizes due review without polluting or restricting the saved starting level',()=>{
+  const result=run(`
+    state.startLevel=9;
+    const w=words.find(w=>w.level===1);
+    state.progress[senseKey(w)]={types:['meaning'],examples:[0],review:{stage:1,dueAt:Date.now()-1000}};
+    render();
+    if(!app.innerHTML.includes('id="dueStart"'))throw Error('missing review entry');
+    handlers.click({target:{closest:()=>({id:'dueStart',dataset:{}})}});
+    return [page,reviewMode,q?.w.level,state.startLevel];
+  `);
+  assert.deepEqual(result,['practice','due',1,9]);
+});
+test('vocabulary renders at most forty senses and searches the full bank after paging',()=>{
+  const result=run(`
+    const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
+    const count=()=>app.innerHTML.split('class="word"').length-1;
+    go('vocab');
+    const first=count();
+    click({vocabPage:'1'});
+    if(vocabPage!==1||!app.innerHTML.includes('第 41–80 個義項'))throw Error('page did not advance');
+    const word=words.at(-1);
+    handlers.input({target:{id:'search',value:word.word}});
+    if(vocabPage!==0||!app.innerHTML.includes('data-sense="'+senseKey(word)+'"'))throw Error('full search did not reset');
+    handlers.change({target:{id:'level',value:'1'}});
+    if(vocabPage!==0||!app.innerHTML.includes('沒有符合的義項'))throw Error('level filter failed');
+    return first;
+  `);
+  assert.equal(result,40);
+});
