@@ -1,0 +1,487 @@
+{
+  "snapshot": "2026-12-08T15:00:00Z",
+  "base": "51c897c3c0a6e90b093d53b2a010f8846607b13c",
+  "sourceCommits": {
+    "entries0244": "804378f131011c31399018c4d8704da6ca53dc61",
+    "questions0315": "87f988885b3fe159f0ef375208f3d8ac8f8259a2"
+  },
+  "candidateRefs": {
+    "campus-english-audit-20261208-0300": "51c897c3c0a6e90b093d53b2a010f8846607b13c",
+    "campus-english-entries-20261208-0144": "e5992980bb3941b483d4c7df6ecc5e2bee03b766",
+    "campus-english-entries-20261208-0244": "804378f131011c31399018c4d8704da6ca53dc61",
+    "campus-english-entries-20261208-0344": "3563bee177cf633e7ea85ee7b6b315187db75d55",
+    "campus-english-entries-20261208-0444": "89f91fb72d43ab85ce655373ca8278337868929c",
+    "campus-english-entries-20261208-0514": "148943e7d5e9f369d28671ab3580500d1ba5b934",
+    "campus-english-entries-20261208-0544": "01cd7f84ad5637e4eec29cb8c98d9c98fd3d8aff",
+    "campus-english-entries-20261208-0614": "538a4a397b5608840d700ab6c121ef5d05e5c5cb",
+    "campus-english-entries-20261208-0644": "63f855bf0e368564634151b02bca99e2504c1ae0",
+    "campus-english-entries-20261208-0714": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+    "campus-english-entries-20261208-0744": "c124fc529965a978c385b966e2c941dd81af886f",
+    "campus-english-entries-20261208-0814": "867072af8681b1d3e41f94801d6555a5254444bc",
+    "campus-english-entries-20261208-0844": "2c2fad41d5bef4423da0732c5aeb8bb3d219d09e",
+    "campus-english-entries-20261208-0914": "8dc81503cb9249356a48102cd227d05330e63778",
+    "campus-english-entries-20261208-0944": "29f7f71c333bf6e74ec18a950db610f3cbe54bca",
+    "campus-english-entries-20261208-1014": "a590d872e03363f787fe6fa568c1c96d3c216a9f",
+    "campus-english-entries-20261208-1044": "ec6833ade92ae777c635c891793d34d9d83be554",
+    "campus-english-entries-20261208-1114": "2340c5efc8585bdc5cfdd032071987b2ce9fa51c",
+    "campus-english-entries-20261208-1144": "5303d42aab74179e7018914f6d4e9ada9d65c32a",
+    "campus-english-entries-20261208-1214": "6b89f361aecc09d5e6834a208d1a737988a68298",
+    "campus-english-entries-20261208-1244": "8529fe51f5a359b5259fe07f1b7bb9370cc54362",
+    "campus-english-entries-20261208-1314": "045248a5886db4dcd9e533e125b843ff04c9de96",
+    "campus-english-entries-20261208-1344": "ee932ace854a2e3919cc0302fb1e63ed63890060",
+    "campus-english-entries-20261208-1414": "e59c019b1a6e8459a1db42459c3e7b489b2f0ad2",
+    "campus-english-entries-20261208-1444": "1338edfaef21601c838a85b11ecf1c6c0c167c1d",
+    "campus-english-questions-20261208-0215": "6369f6cbc2e0415a67a732fb72ed742499ecea8d",
+    "campus-english-questions-20261208-0315": "87f988885b3fe159f0ef375208f3d8ac8f8259a2",
+    "campus-english-questions-20261208-0415": "1fc0c22ad4adfa1204f13e7e464fb2d2fecb1725",
+    "campus-english-questions-20261208-0500": "c0311a25c9ac87343206934bf9fb6c352dbb9695",
+    "campus-english-questions-20261208-0530": "235af2d5129e448e18655f12f13a419ced04ddee",
+    "campus-english-questions-20261208-0600": "f64c331cfb27a05f611f3768a52212b6fbba4795",
+    "campus-english-questions-20261208-0630": "d8858018c597e83f1d94fcb709351d222510995a",
+    "campus-english-questions-20261208-0700": "e9682a4acb35f2def88aec412906129598015d72",
+    "campus-english-questions-20261208-0730": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+    "campus-english-questions-20261208-0800": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+    "campus-english-questions-20261208-0830": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+    "campus-english-questions-20261208-0900": "a1bfd675522dd4e944dea757fec5114d4df69431",
+    "campus-english-questions-20261208-0930": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+    "campus-english-questions-20261208-1000": "a7e7e1c824a2182a0ea24737405ddae2cbda367a",
+    "campus-english-questions-20261208-1030": "c20f7e3bc19dc19bb1371cca2ae2c62fe2451b92",
+    "campus-english-questions-20261208-1100": "d998453d109b8e6f4ef14d00848447291e2dac23",
+    "campus-english-questions-20261208-1130": "7c6892fa254ab6c2c24d8fbb6d8e01998a6a4293",
+    "campus-english-questions-20261208-1200": "164887c3c7af1c20b6d3ac83122dc3ab66e6823e",
+    "campus-english-questions-20261208-1230": "86714094d25b9a8bcf681a671488193598f52c10",
+    "campus-english-questions-20261208-1300": "68b3d59f445c9cb5ab966e38f88c707e15b33ec1",
+    "campus-english-questions-20261208-1330": "3ccd2775531d115912632071d5a8e1659f85eb57",
+    "campus-english-questions-20261208-1400": "ef94192ae0ee52575195187726cc221e3204c006",
+    "campus-english-questions-20261208-1430": "713880a6161b6c3816b444ba0f79aa509a638ff4",
+    "campus-english-questions-20261208-1500": "aed4a110225f062cb37b3fe02dc3d0ee311a4548"
+  },
+  "status": {
+    "entries-0244": "accepted with corrections",
+    "questions-0315": "accepted with corrections",
+    "remaining": "not editorially approved; not integrated"
+  },
+  "counts": {
+    "approvedHeadwords": 75,
+    "approvedExpressions": 2,
+    "approvedSenses": 77,
+    "approvedQuestions": 154,
+    "questionsInIntegration": 8082,
+    "siteEntries": 3824,
+    "siteSenses": 3897,
+    "openExactPlayable": 3783,
+    "openExactUnmatched": 2749,
+    "candidateQuestionsAtSnapshot": 4494,
+    "newlyUnauditedAfterThisRun": 4184
+  },
+  "internalOriginality": {
+    "reviewedCompletedSentences": 308,
+    "normalizedExactDuplicates": 0,
+    "consecutiveEightWordMatches": 0,
+    "scope": "Updated tranche against itself and accessible verified candidate-site study examples and completed quiz stems, not a global search."
+  },
+  "rows": [
+    {
+      "senseId": "design:plan",
+      "pairId": "design-plan-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "designer:profession",
+      "pairId": "designer-profession-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "desire:wish",
+      "pairId": "desire-wish-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "desk:furniture",
+      "pairId": "desk-furniture-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "修正書桌與鍵盤的中文修飾關係。 刪除生硬的 using the lamp 並保留書寫桌面的線索。"
+    },
+    {
+      "senseId": "destroy:ruin",
+      "pairId": "destroy-ruin-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "改善「地面高度」的生硬翻譯。"
+    },
+    {
+      "senseId": "destruction:damage",
+      "pairId": "destruction-damage-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "detail:item",
+      "pairId": "detail-item-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "排除摘要也可能在收據上成立的選項。"
+    },
+    {
+      "senseId": "determine:decide-facts",
+      "pairId": "determine-decide-facts-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "develop:create",
+      "pairId": "develop-create-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "短例句對齊「開發／研發」，不用可能看成單純擬定的清單。"
+    },
+    {
+      "senseId": "development:growth",
+      "pairId": "development-growth-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "改寫句子，讓技巧發展與練習方式清楚。"
+    },
+    {
+      "senseId": "dialog:conversation",
+      "pairId": "dialog-conversation-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "die:lose-life",
+      "pairId": "die-lose-life-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "diet:usual-food",
+      "pairId": "diet-usual-food-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "避免把魚和根莖類一律判作主食。"
+    },
+    {
+      "senseId": "differ:not-same",
+      "pairId": "differ-not-same-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "difference:contrast",
+      "pairId": "difference-contrast-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "polish:shine",
+      "pairId": "polish-shine-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "去除動作重複並強化擦亮的正向線索。"
+    },
+    {
+      "senseId": "pollute:contaminate",
+      "pairId": "pollute-contaminate-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "原文只有未經處理廢棄物，未指定來自工廠。"
+    },
+    {
+      "senseId": "poorly:badly",
+      "pairId": "poorly-badly-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "popcorn:snack",
+      "pairId": "popcorn-snack-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "popularity:approval",
+      "pairId": "popularity-approval-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "把題幹改成與短例句不同的構句。"
+    },
+    {
+      "senseId": "postcard:mail",
+      "pairId": "postcard-mail-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "poster:display",
+      "pairId": "poster-display-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pottery:ceramics",
+      "pairId": "pottery-ceramics-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "prescription:medical-order",
+      "pairId": "prescription-medical-order-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "presenter:host",
+      "pairId": "presenter-host-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "probable:likely",
+      "pairId": "probable-likely-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "professionally:occupation",
+      "pairId": "professionally-occupation-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "programmer:occupation",
+      "pairId": "programmer-occupation-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "protective:safety",
+      "pairId": "protective-safety-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "purse:bag",
+      "pairId": "purse-bag-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scripture:sacred-writing",
+      "pairId": "scripture-sacred-writing-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "secrete:release",
+      "pairId": "secrete-release-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "separately:apart",
+      "pairId": "separately-apart-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "separation:division",
+      "pairId": "separation-division-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sexuality:identity",
+      "pairId": "sexuality-identity-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "擴清釋義，不把人類的性限縮為性傾向或等同於性別。"
+    },
+    {
+      "senseId": "shallow:not-deep",
+      "pairId": "shallow-not-deep-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "shortly:soon",
+      "pairId": "shortly-soon-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "刪除原文沒有基準的「比預期晚」。"
+    },
+    {
+      "senseId": "similarity:likeness",
+      "pairId": "similarity-likeness-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sin:religious-wrong",
+      "pairId": "sin-religious-wrong-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "slash:mark",
+      "pairId": "slash-mark-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "slavery:enslavement",
+      "pairId": "slavery-enslavement-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "snake:animal",
+      "pairId": "snake-animal-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sophisticate:person",
+      "pairId": "sophisticate-person-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sperm:cell",
+      "pairId": "sperm-cell-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "改成自然且同構的細胞名稱選項，保留一般生物詞義。 去掉填入其他選項可能重複 cell 的結構。 改為自然生物學敘述，不重複「兩細胞相遇」。 三個選項均可接冠詞 a。"
+    },
+    {
+      "senseId": "sword:object",
+      "pairId": "sword-object-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sacrifice:give-up",
+      "pairId": "sacrifice-give-up-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "排除 prioritize accuracy for speed 等曖昧讀法。"
+    },
+    {
+      "senseId": "salivate:produce-saliva",
+      "pairId": "salivate-produce-saliva-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "saloon:bar",
+      "pairId": "saloon-bar-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "salvation:rescue",
+      "pairId": "salvation-rescue-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "salve:ointment",
+      "pairId": "salve-ointment-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sanctity:sacredness",
+      "pairId": "sanctity-sacredness-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sap:fluid",
+      "pairId": "sap-fluid-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "改寫與克漏字接近的採集和煮糖漿長例句。"
+    },
+    {
+      "senseId": "sarcasm:mockery",
+      "pairId": "sarcasm-mockery-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sarcastic:mocking",
+      "pairId": "sarcastic-mocking-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sarcastically:mockingly",
+      "pairId": "sarcastically-mockingly-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sauna:hot-room",
+      "pairId": "sauna-hot-room-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scorn:contempt",
+      "pairId": "scorn-contempt-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scornful:contemptuous",
+      "pairId": "scornful-contemptuous-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scornfully:contemptuously",
+      "pairId": "scornfully-contemptuously-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scramble:clamber",
+      "pairId": "scramble-clamber-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "remonstrate:object",
+      "pairId": "remonstrate-object-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "remorseful:sorry",
+      "pairId": "remorseful-sorry-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "調整「駕駛為離開現場的事聽來」語序。"
+    },
+    {
+      "senseId": "repose:rest",
+      "pairId": "repose-rest-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reptilian:reptile-like",
+      "pairId": "reptilian-reptile-like-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "requisition:official-request",
+      "pairId": "requisition-official-request-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resound:echo",
+      "pairId": "resound-echo-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resounding:decisive",
+      "pairId": "resounding-decisive-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resoundingly:decisively",
+      "pairId": "resoundingly-decisively-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resuscitate:revive",
+      "pairId": "resuscitate-revive-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resuscitation:revival",
+      "pairId": "resuscitation-revival-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "retrospection:looking-back",
+      "pairId": "retrospection-looking-back-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "改寫成比較自然的正式用法。"
+    },
+    {
+      "senseId": "revelatory:revealing",
+      "pairId": "revelatory-revealing-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reverb:echo-effect",
+      "pairId": "reverb-echo-effect-20261208-0315-01",
+      "decision": "accepted_with_edit",
+      "review": "清楚翻譯乾聲和殘響的聲學效果。"
+    },
+    {
+      "senseId": "reverberation:continuing-echo",
+      "pairId": "reverberation-continuing-echo-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "revile:abuse-verbally",
+      "pairId": "revile-abuse-verbally-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "out of stock:unavailable",
+      "pairId": "out-of-stock-unavailable-20261208-0315-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "under the weather:unwell",
+      "pairId": "under-the-weather-unwell-20261208-0315-01",
+      "decision": "accepted"
+    }
+  ]
+}
