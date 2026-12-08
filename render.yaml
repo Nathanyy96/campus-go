@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: campus-go-preview
-    runtime: static
-    buildCommand: node build-english.mjs
-    staticPublishPath: dist
