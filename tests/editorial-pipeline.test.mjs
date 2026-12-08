@@ -1,0 +1,110 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir,mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {compileEditorial,runEditorialCompiler} from '../scripts/compile-editorial.mjs';
+
+const original='Campus English 原創';
+const entry=(word='take place',slug='happen')=>({
+  id:word+':'+slug,word,pos:'固定動詞片語',zh:'發生；舉行',level:5,kind:'固定片語',register:'中性',
+  pattern:'活動 + take place',provenance:original,
+  studyExamples:[['The concert will take place on Friday.','音樂會週五舉行。'],
+    ['Because the main hall is being renovated, the ceremony will take place in the courtyard instead.','因為大禮堂正在整修，典禮改在中庭舉行。']]
+});
+const pair=(id='take-place-01',senseId='take place:happen')=>({
+  id,senseId,provenance:{origin:original},
+  meaning:{sentence:'When will the awards ceremony ___?',translation:'頒獎典禮何時舉行？',reason:'問的是活動舉行的時間。'},
+  cloze:{sentence:'The event will ___ outdoors if the weather permits.',translation:'如果天氣許可，活動會在戶外舉行。',reason:'空格表示這場活動將在戶外舉行。'},
+  other:[['look up','查詢'],['break down','壞掉'],['hand out','發放']]
+});
+
+test('independent packs join by sense without fabricating unfinished questions',()=>{
+  const complete=entry();
+  const pending=entry('look forward to','anticipate');
+  pending.studyExamples=[['I look forward to it.','我很期待。'],
+    ['Our volunteers look forward to meeting new neighbors at the park on Saturday.','志工們期待週六在公園裡認識新鄰居。']];
+  const input=pair();
+  const out=compileEditorial({entries:[complete,pending],questions:[input]});
+  assert.deepEqual(out.pending,[pending.id]);
+  assert.equal(out.rows.length,1);
+  const [row]=out.rows;
+  assert.equal(row.id,complete.id);
+  assert.deepEqual(row.studyExamples,complete.studyExamples);
+  assert.deepEqual(row.quiz,{meaning:input.meaning,cloze:input.cloze});
+  assert.equal(row.sentence,input.cloze.sentence);
+  assert.equal(row.pairId,input.id);
+  assert.deepEqual(row.other,input.other);
+  assert.equal('provenance' in row,false);
+  assert.deepEqual(out.duplicates,[]);
+});
+
+test('additional pairs attach as question contexts',()=>{
+  const p=pair('take-place-02');
+  p.meaning.sentence='The exhibition will ___ next month.';
+  p.cloze.sentence='Do you know where the conference will ___?';
+  const {rows:[row]}=compileEditorial({entries:[entry()],questions:[pair(),p]});
+  assert.equal(row.examples[0].pairId,p.id);
+  assert.deepEqual(row.examples[0].quiz,pickQuestions(p));
+});
+
+function pickQuestions({meaning,cloze}){return {meaning,cloze};}
+
+test('legacy overlays preserve IDs and use append-only question contexts',()=>{
+  const old={word:'take place',zh:'發生；舉行',id:'take place',examples:[{sentence:'An older sentence ___ here.'}]};
+  const meta={...entry(),id:old.id};
+  const {rows,metadata}=compileEditorial({entries:[meta],questions:[pair('legacy-new-pair',old.id)],legacySenses:new Map([[old.id,old]])});
+  assert.deepEqual(rows,[]);
+  assert.deepEqual(old.examples,[{sentence:'An older sentence ___ here.'}]);
+  assert.deepEqual(Object.keys(metadata[old.id]).sort(),['extraExamples','kind','pattern','register','studyExamples']);
+  assert.equal(metadata[old.id].extraExamples[0].pairId,'legacy-new-pair');
+  assert.throws(()=>compileEditorial({entries:[meta]}),/invalid sense ID/);
+});
+
+test('reject duplicate IDs, unknown targets, malformed forms and normalized option duplicates',()=>{
+  const e=entry(), p=pair();
+  const run=(entryRows,questionRows)=>compileEditorial({entries:entryRows,questions:questionRows});
+  assert.throws(()=>run([e,e],[p]),/duplicate sense ID/);
+  assert.throws(()=>run([e],[p,p]),/duplicate ID/);
+  assert.throws(()=>run([e],[{...p,senseId:'unknown:sense'}]),/unknown sense/);
+  assert.throws(()=>run([e],[{...p,other:[...p.other.slice(0,2),['LOOK UP','不同意思']]}]),/duplicate option/);
+  assert.throws(()=>run([e],[{...p,other:[...p.other.slice(0,2),['move on','發生；舉行']]}]),/duplicate option/);
+  assert.throws(()=>run([e],[{...p,extra:'oops'}]),/unexpected extra/);
+  assert.throws(()=>run([e],[{...p,meaning:{...p.meaning,sentence:'Two ___ different ___ blanks.'}}]),/one exact ___ blank/);
+  assert.throws(()=>run([e],[{...p,meaning:{...p.meaning,sentence:'An oversized ____ blank.'}}]),/one exact ___ blank/);
+  assert.throws(()=>run([e],[{...p,meaning:{...p.meaning,sentence:p.cloze.sentence.toUpperCase()}}]),/stems must differ/);
+  assert.throws(()=>run([{...e,studyExamples:[...e.studyExamples].reverse()}],[p]),/second study example must be longer/);
+});
+
+test('normalized completed-sentence duplicates are reported across distinct pairs',()=>{
+  const p=pair(), next=pair('take-place-02');
+  next.meaning.sentence=p.meaning.sentence.toUpperCase();
+  next.cloze.sentence='Do you know where the conference will ___?';
+  const {duplicates}=compileEditorial({entries:[entry()],questions:[p,next]});
+  assert.deepEqual(duplicates,[{first:p.id+'/meaning',second:next.id+'/meaning'}]);
+});
+
+test('CLI roundtrip generates a deterministic module and rejects stale data',async t=>{
+  const root=await mkdtemp(join(tmpdir(),'campus-editorial-'));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  for(const kind of ['entries','questions']) await mkdir(join(root,'editorial',kind),{recursive:true});
+  await writeFile(join(root,'word-bank.js'),"import './editorial-runtime.js';\nconst legacyWords = [\n{word:'old',zh:'舊的'}\n];\n");
+  await writeFile(join(root,'editorial','entries','seed.json'),JSON.stringify([entry()]));
+  await writeFile(join(root,'editorial','questions','seed.json'),JSON.stringify([pair()]));
+  const out=await runEditorialCompiler(root);
+  assert.equal(out.rows.length,1);
+  const dest=join(root,'editorial-runtime.js');
+  const originalText=await readFile(dest,'utf8');
+  assert.match(originalText,/export const editorialRows/);
+  assert.match(originalText,/take place:happen/);
+  await runEditorialCompiler(root,{check:true});
+  await writeFile(dest,'// stale');
+  await assert.rejects(runEditorialCompiler(root,{check:true}),/out of date/);
+  await runEditorialCompiler(root);
+  assert.equal(await readFile(dest,'utf8'),originalText);
+  await writeFile(join(root,'editorial','questions','seed.json'),JSON.stringify([pair(),{
+    ...pair('duplicate-02'),cloze:{...pair().cloze,sentence:'Do you know where the conference will ___?'}
+  }]));
+  await assert.rejects(runEditorialCompiler(root),/duplicate editorial sentences/);
+  assert.equal(await readFile(dest,'utf8'),originalText);
+});

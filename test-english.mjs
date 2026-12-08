@@ -16,7 +16,7 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===3204&&groups.size===3135&&levels.every((l,i)=>words.filter(w=>w.level===i+1).length===[25,25,25,10,625,623,624,625,622][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===3742&&groups.size===3670&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -55,7 +55,7 @@ test('public server serves learning modules but not legacy images, source lists 
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   t.after(()=>new Promise(resolve=>server.close(resolve)));
   const base='http://127.0.0.1:'+server.address().port;
-  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js']) assert.equal((await fetch(base+p)).status,200,p);
+  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js','/editorial-runtime.js']) assert.equal((await fetch(base+p)).status,200,p);
   for(const p of ['/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) assert.equal((await fetch(base+p)).status,404,p);
 });
 test('all original question-bank sentences have Traditional Chinese translations and hints',()=>{
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 6696 questions render and grade both incorrect and correct selections',()=>{
+test('all 7772 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -107,17 +107,17 @@ test('all 6696 questions render and grade both incorrect and correct selections'
       state.known=words.filter(other=>other!==w).map(senseKey);
       type=mode;
       go('practice');
-      q.e=e;render();
+      q.e=e;q.opts=choicesFor(w,mode,contexts(w)[e]);render();
       if(q?.w!==w||q.t!==mode||(app.innerHTML.match(/data-answer=/g)||[]).length!==4)throw Error(w.word+' '+mode);
       click(q.opts.findIndex(o=>o[0]!==w.word));
       if(state.correct!==0||state.attempts!==1||!state.wrong.includes(senseKey(w))||!app.innerHTML.includes('解題線索'))throw Error('wrong '+w.word);
-      newQuestion();q.e=e;click(q.opts.findIndex(o=>o[0]===w.word));
-      if(state.correct!==1||state.attempts!==2||state.wrong.includes(senseKey(w))||!app.innerHTML.includes(esc(contexts(w)[e].reason)))throw Error('correct '+w.word);
+      newQuestion();q.e=e;q.opts=choicesFor(w,mode,contexts(w)[e]);click(q.opts.findIndex(o=>o[0]===w.word));
+      if(state.correct!==1||state.attempts!==2||state.wrong.includes(senseKey(w))||!app.innerHTML.includes(esc((contexts(w)[e].quiz?.[mode]??contexts(w)[e]).reason)))throw Error('correct '+w.word);
       count++;
     }
     return count;
   `);
-  assert.equal(n,6696);
+  assert.equal(n,7772);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -218,4 +218,26 @@ test('vocabulary renders at most forty senses and searches the full bank after p
     return first;
   `);
   assert.equal(result,40);
+});
+
+test('phrases stay after words in the same vocabulary and use the same search',()=>{
+  assert.equal(run(`
+    go('vocab');const origin=page;
+    handlers.click({target:{closest:()=>({id:'jumpExpressions',dataset:{}})}});
+    if(page!==origin||!app.innerHTML.includes('片語與慣用語')||!app.innerHTML.includes('for instance'))throw Error('jump');
+    query='as long as';vocabPage=0;render();
+    return firstExpression>0&&words.slice(firstExpression).every(isExpression)&&
+      (app.innerHTML.match(/data-sense="as long as:/g)||[]).length===3&&app.innerHTML.includes('短例句')&&app.innerHTML.includes('長例句');
+  `),true);
+});
+test('collocations are searchable and different question types have distinct stems',()=>{
+  assert.equal(run(`
+    go('vocab');query='interested in';render();
+    const w=entries.get('interested:curious');
+    const search=app.innerHTML.includes('interested:curious')&&app.innerHTML.includes('名詞或動名詞');
+    focusSense=w.id;page='practice';type='meaning';q=null;newQuestion();render();
+    const a=app.innerHTML.includes('learning ceramics');
+    type='cloze';q=null;newQuestion();render();
+    return search&&a&&app.innerHTML.includes('local history');
+  `),true);
 });
