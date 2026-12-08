@@ -1,0 +1,741 @@
+{
+  "snapshot": "2026-12-08T03:00:00Z",
+  "base": "383b7f06010ed2a23f455817d404b648eef334c5",
+  "sourceCommits": {
+    "entries0144": "e5992980bb3941b483d4c7df6ecc5e2bee03b766",
+    "entries0244": "804378f131011c31399018c4d8704da6ca53dc61",
+    "questions0215": "6369f6cbc2e0415a67a732fb72ed742499ecea8d"
+  },
+  "status": {
+    "entries0144": "accepted",
+    "entries0244": "awaiting questions; not in integration",
+    "questions0215": "accepted with editorial corrections applied only in QA projection"
+  },
+  "counts": {
+    "approvedHeadwords": 75,
+    "approvedExpressions": 2,
+    "approvedSenses": 78,
+    "approvedQuestions": 156,
+    "waitingSenses": 77,
+    "questionsInIntegration": 7928,
+    "siteEntries": 3747,
+    "siteSenses": 3820,
+    "openExactPlayable": 3708,
+    "openExactUnmatched": 2824
+  },
+  "internalOriginality": {
+    "reviewedCompletedSentences": 466,
+    "normalizedExactDuplicates": 0,
+    "consecutiveEightWordMatches": 0,
+    "scope": "both submitted entry packs and the submitted question pack, compared internally and against the preview question contexts. No claim of global similarity clearance."
+  },
+  "rows": [
+    {
+      "senseId": "degree:qualification",
+      "pairId": "degree-qualification-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "delight:joy",
+      "pairId": "delight-joy-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "deliver:transport",
+      "pairId": "deliver-transport-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "delivery:transport",
+      "pairId": "delivery-transport-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "潤飾配送改期的繁中譯文。"
+    },
+    {
+      "senseId": "democracy:government",
+      "pairId": "democracy-government-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "democratic:government",
+      "pairId": "democratic-government-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "demonstration:show",
+      "pairId": "demonstration-show-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "deny:dispute",
+      "pairId": "deny-dispute-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "重寫否認在場的證詞，補上可排除 admit 與 confirm 的語意線索。"
+    },
+    {
+      "senseId": "department:division",
+      "pairId": "department-division-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "depend:rely",
+      "pairId": "depend-rely-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "depress:press",
+      "pairId": "depress-press-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "把正式操作語域改成具體搭配，克漏字加入直向按壓動作。"
+    },
+    {
+      "senseId": "depression:indentation",
+      "pairId": "depression-indentation-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "description:account",
+      "pairId": "description-account-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "desert:arid",
+      "pairId": "desert-arid-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "加入岩石地貌語境，避免讀者誤以為沙漠都由沙丘構成。"
+    },
+    {
+      "senseId": "deserve:merit",
+      "pairId": "deserve-merit-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "photocopier:machine",
+      "pairId": "photocopier-machine-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "photocopy:reproduce",
+      "pairId": "photocopy-reproduce-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "photographer:job",
+      "pairId": "photographer-job-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "photography:craft",
+      "pairId": "photography-craft-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "picnic:outdoor-meal",
+      "pairId": "picnic-outdoor-meal-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pie:dish",
+      "pairId": "pie-dish-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pill:tablet",
+      "pairId": "pill-tablet-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pillow:cushion",
+      "pairId": "pillow-cushion-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "字義題加上枕套的線索。"
+    },
+    {
+      "senseId": "pizza:dish",
+      "pairId": "pizza-dish-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "placement:position",
+      "pairId": "placement-position-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "明確加入移動方向，排除光線亮度也是解答的歧義。"
+    },
+    {
+      "senseId": "planner:notebook",
+      "pairId": "planner-notebook-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "plow:clear-snow",
+      "pairId": "plow-clear-snow-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "將中文義收窄到本題的鏟雪義，標示英美拼寫。"
+    },
+    {
+      "senseId": "plug:stopper",
+      "pairId": "plug-stopper-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "plumber:job",
+      "pairId": "plumber-job-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pole:rod",
+      "pairId": "pole-rod-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "vague:unclear",
+      "pairId": "vague-unclear-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "urine:fluid",
+      "pairId": "urine-fluid-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "字義題增加樣本如何收集的情境。"
+    },
+    {
+      "senseId": "sensible:practical",
+      "pairId": "sensible-practical-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "pronounce:sound",
+      "pairId": "pronounce-sound-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scenario:possibility",
+      "pairId": "scenario-possibility-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "powder:particles",
+      "pairId": "powder-particles-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "punch:strike",
+      "pairId": "punch-strike-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "punish:penalize",
+      "pairId": "punish-penalize-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "radar:technology",
+      "pairId": "radar-technology-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "ray:light",
+      "pairId": "ray-light-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reactive:responsive",
+      "pairId": "reactive-responsive-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reactor:vessel",
+      "pairId": "reactor-vessel-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "regime:administration",
+      "pairId": "regime-administration-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rope:cord",
+      "pairId": "rope-cord-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rub:friction",
+      "pairId": "rub-friction-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resent:indignant",
+      "pairId": "resent-indignant-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resilience:recovery",
+      "pairId": "resilience-recovery-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resin:material",
+      "pairId": "resin-material-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "resort:turn-to",
+      "pairId": "resort-turn-to-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "restoration:repair",
+      "pairId": "restoration-repair-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "restorative:renewing",
+      "pairId": "restorative-renewing-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "retrace:follow-back",
+      "pairId": "retrace-follow-back-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "revealing:informative",
+      "pairId": "revealing-informative-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "robustly:strongly",
+      "pairId": "robustly-strongly-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "roundup:summary",
+      "pairId": "roundup-summary-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rudiments:basics",
+      "pairId": "rudiments-basics-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rumble:sound",
+      "pairId": "rumble-sound-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rustle:sound",
+      "pairId": "rustle-sound-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "ruthless:merciless",
+      "pairId": "ruthless-merciless-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "ruthlessness:mercilessness",
+      "pairId": "ruthlessness-mercilessness-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rapture:delight",
+      "pairId": "rapture-delight-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rapturous:enthusiastic",
+      "pairId": "rapturous-enthusiastic-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rapturously:enthusiastically",
+      "pairId": "rapturously-enthusiastically-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rebound:recover",
+      "pairId": "rebound-recover-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "recitation:performance",
+      "pairId": "recitation-performance-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reclusive:withdrawn",
+      "pairId": "reclusive-withdrawn-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "recumbent:lying",
+      "pairId": "recumbent-lying-20261208-0215-01",
+      "decision": "accepted_with_edit",
+      "review": "短例句把 figure 改成 statue，避免歧義。"
+    },
+    {
+      "senseId": "recuperation:recovery",
+      "pairId": "recuperation-recovery-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "recuperative:restoring",
+      "pairId": "recuperative-restoring-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "redundancy:needless-repeat",
+      "pairId": "redundancy-needless-repeat-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "redundant:superfluous",
+      "pairId": "redundant-superfluous-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "redundantly:repetitively",
+      "pairId": "redundantly-repetitively-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "regulatory:rules",
+      "pairId": "regulatory-rules-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reissue:publish-again",
+      "pairId": "reissue-publish-again-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "remonstrance:protest",
+      "pairId": "remonstrance-protest-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "desert:abandon",
+      "pairId": "desert-abandon-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "by accident:unintentional",
+      "pairId": "by-accident-unintentional-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "keep an eye on:watch",
+      "pairId": "keep-an-eye-on-watch-20261208-0215-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "design:plan",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "designer:profession",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "desire:wish",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "desk:furniture",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "destroy:ruin",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "destruction:damage",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "detail:item",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "determine:decide-facts",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "develop:create",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "development:growth",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "dialog:conversation",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "die:lose-life",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "diet:usual-food",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "differ:not-same",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "difference:contrast",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "polish:shine",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "pollute:contaminate",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "poorly:badly",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "popcorn:snack",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "popularity:approval",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "postcard:mail",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "poster:display",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "pottery:ceramics",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "prescription:medical-order",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "presenter:host",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "probable:likely",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "professionally:occupation",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "programmer:occupation",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "protective:safety",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "purse:bag",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "scripture:sacred-writing",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "secrete:release",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "separately:apart",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "separation:division",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sexuality:identity",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "shallow:not-deep",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "shortly:soon",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "similarity:likeness",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sin:religious-wrong",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "slash:mark",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "slavery:enslavement",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "snake:animal",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sophisticate:person",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sperm:cell",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sword:object",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sacrifice:give-up",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "salivate:produce-saliva",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "saloon:bar",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "salvation:rescue",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "salve:ointment",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sanctity:sacredness",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sap:fluid",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sarcasm:mockery",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sarcastic:mocking",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sarcastically:mockingly",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "sauna:hot-room",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "scorn:contempt",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "scornful:contemptuous",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "scornfully:contemptuously",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "scramble:clamber",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "remonstrate:object",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "remorseful:sorry",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "repose:rest",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "reptilian:reptile-like",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "requisition:official-request",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "resound:echo",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "resounding:decisive",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "resoundingly:decisively",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "resuscitate:revive",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "resuscitation:revival",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "retrospection:looking-back",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "revelatory:revealing",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "reverb:echo-effect",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "reverberation:continuing-echo",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "revile:abuse-verbally",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "out of stock:unavailable",
+      "decision": "waiting_for_questions"
+    },
+    {
+      "senseId": "under the weather:unwell",
+      "decision": "waiting_for_questions"
+    }
+  ]
+}
