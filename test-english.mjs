@@ -3,7 +3,6 @@ import './word-bank-check.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {collectionCatalog} from './collection-catalog.js';
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {server} from './server.mjs';
 const html=await readFile(new URL('./index.html',import.meta.url),'utf8');
@@ -13,13 +12,25 @@ function run(extra, prior=null){
   const doc={querySelector:s=>nodes[s.slice(1)],addEventListener:(k,v)=>handlers[k]=v};
   let saved=prior;
   const storage={getItem:()=>saved,setItem:(_k,v)=>{saved=v;}};
-  return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
-    (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
+  return new Function('words','senseKey','contexts','questionCount','choicesFor','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
+    (words,senseKey,contexts,questionCount,choicesFor,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
 test('nine levels and four distinct options',()=>assert.equal(run('return words.length===3897&&groups.size===3824&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
-test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
-test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
-test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
+test('all five public pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
+test('correct answers persist and do not unlock hidden collectibles',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.length===0&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
+test('lobby exposes real study counts and excludes public collection routes',()=>{
+ const a=run(`const homeMarkup=app.innerHTML; go('collection'); return [homeMarkup, app.innerHTML===homeMarkup,tabs.length];`);
+ assert.match(a[0],/8,082/);assert.match(a[0],/3,824/);assert.match(a[0],/3,897/);assert.match(a[0],/開始練習/);
+ assert.doesNotMatch(a[0],/收藏|圖鑑|連續學習|今日學習目標/);
+ assert.deepEqual(a.slice(1),[true,5]);
+ assert.equal(run(`return (app.innerHTML.match(/data-start-path=/g)||[]).length;`),9);
+});
+test('saving and re-exporting legacy progress preserves hidden collectible IDs',()=>{
+ const prior={version:1,progress:{apple:{types:['cloze']}},bookmarks:['apple'],wrong:[],attempts:1,correct:1,unlocked:['S001-base','arbitrary-old-look'],startLevel:1};
+ const result=run(`state.attempts++;save();return JSON.parse(saved());`,JSON.stringify(prior));
+ assert.deepEqual(result.unlocked,prior.unlocked);
+ assert.deepEqual(result.bookmarks,prior.bookmarks);
+});
 const day=86_400_000;
 test('review advances only when due; wrong answer resets interval',()=>{
   const now=1_790_000_000_000;
@@ -55,8 +66,8 @@ test('public server serves learning modules but not legacy images, source lists 
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   t.after(()=>new Promise(resolve=>server.close(resolve)));
   const base='http://127.0.0.1:'+server.address().port;
-  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js','/editorial-runtime.js']) assert.equal((await fetch(base+p)).status,200,p);
-  for(const p of ['/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) assert.equal((await fetch(base+p)).status,404,p);
+  for(const p of ['/','/study-schedule.js','/word-bank.js','/editorial-runtime.js']) assert.equal((await fetch(base+p)).status,200,p);
+  for(const p of ['/collection-catalog.js','/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) assert.equal((await fetch(base+p)).status,404,p);
 });
 test('all original question-bank sentences have Traditional Chinese translations and hints',()=>{
   assert.equal(run('return words.every(w=>/[^\x00-\x7F]/.test(w.translation)&&w.reason.length>5);'),true);
@@ -104,9 +115,9 @@ test('all 8082 questions render and grade both incorrect and correct selections'
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
     for(const w of words)for(const mode of ['meaning','cloze'])for(let e=0;e<contexts(w).length;e++){
       state=initial();state.startLevel=w.level;
-      state.known=words.filter(other=>other!==w).map(senseKey);
-      type=mode;
-      go('practice');
+      // 使用真實的單義練習範圍，而不是為每題把其餘詞庫全數標為略過。
+      type=mode;page='practice';level=w.level;focusSense=senseKey(w);q=null;
+      newQuestion();
       q.e=e;q.opts=choicesFor(w,mode,contexts(w)[e]);render();
       if(q?.w!==w||q.t!==mode||(app.innerHTML.match(/data-answer=/g)||[]).length!==4)throw Error(w.word+' '+mode);
       click(q.opts.findIndex(o=>o[0]!==w.word));
@@ -177,7 +188,7 @@ test('same-headword drill alternates senses without including skipped senses or 
 
 test('homepage path cards start and remember the selected advanced group',()=>{
   const result=run(`
-    if(!app.innerHTML.includes('從你會的地方開始')||!app.innerHTML.includes('data-start-path="9"'))throw Error('missing home group choices');
+    if(!app.innerHTML.includes('今天，讀懂')||!app.innerHTML.includes('data-start-path="9"'))throw Error('missing home group choices');
     const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
     click({startPath:'9'});
     if(page!=='practice'||level!==9||q?.w.level!==9||state.startLevel!==9)throw Error('wrong group');

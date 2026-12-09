@@ -3,7 +3,7 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 const inline=(s)=>s.replace(/^import .*;\r?\n/gm,'').replace(/^export (const|function) /gm,'$1 ').replace(/<\/script(?=[\t\n\f\r />])/gi,'<\\/script');
 const dir=resolve('dist');
-const files=['editorial-runtime.js','word-bank.js','study-schedule.js','collection-catalog.js'];
+const files=['editorial-runtime.js','word-bank.js','study-schedule.js'];
 const sources=await Promise.all(files.map(f=>readFile(resolve(dir,f),'utf8')));
 const index=await readFile(resolve(dir,'index.html'),'utf8');
 const slot=/<script type="module">([\s\S]*?)<\/script>/;

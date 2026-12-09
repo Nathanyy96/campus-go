@@ -20,12 +20,102 @@ header small{color:#506557;font-size:.83rem}nav button{color:var(--ink);border-c
 @media(max-width:350px){.path-grid{grid-template-columns:minmax(0,1fr)}.hero select{width:100%}}
 .vocab-pager{margin:16px 0 0;justify-content:center}.vocab-pager button:disabled{opacity:.55;cursor:default}#vocabTitle:focus{outline:none}
 #speechStatus:empty{margin:0}.usage{margin-top:.5rem}.usage p{margin:0 0 .35rem}.usage details{margin-top:.4rem}.expression-heading{margin:1.3rem 0 .4rem;padding-top:1rem;border-top:2px solid #dce9e2}.word>div:first-child{min-width:0;overflow-wrap:anywhere}
-</style></head><body><a class="skip-main" href="#app">跳至主要內容</a><header><strong>Campus English</strong><small>選級、練習、按時複習 ｜ 詞彙與片語預覽</small><nav id="nav" aria-label="主要導航"></nav></header><main id="app" tabindex="-1"></main><script type="module">
-import {collectionCatalog} from './collection-catalog.js';
+/* Lobby: editorial field notes, authored CSS only. */
+:root{--lobby-paper:#f8f4e9;--lobby-ink:#1b342c;--lobby-green:#1f5142;--lobby-coral:#9a3b2c;--lobby-line:#ddd7c5;--lobby-gold:#f2d589}
+body{background:var(--lobby-paper);color:var(--lobby-ink)}
+header{max-width:none;background:#fffdf6;border-bottom:1px solid var(--lobby-line);padding:15px max(20px,calc((100vw - 1100px)/2))}
+header .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.015em}
+header .brand-mark{display:grid;place-items:center;width:33px;height:33px;border-radius:9px;background:#eec777;color:#1b342c;font:900 19px/1 Georgia,serif}
+header small{margin-left:44px;color:#4b6156}
+nav{margin-top:12px}
+nav button{min-height:40px;border-radius:8px}
+#app:has(.lobby-hero){max-width:1140px;margin:0 auto;padding:28px 20px 0}
+.lobby-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.97fr);min-height:408px;background:#fffdf6;border:1px solid var(--lobby-line);border-radius:26px;overflow:hidden}
+.lobby-intro{padding:38px clamp(25px,4vw,64px) 35px}
+.lobby-kicker,.lobby-index{font-size:.78rem;font-weight:800;letter-spacing:.115em;color:var(--lobby-coral)}
+.lobby-kicker{display:flex;align-items:center;gap:9px}
+.lobby-kicker span{display:inline-block;width:19px;height:3px;background:#aa4534;border-radius:10px}
+.lobby-hero h1{font-size:clamp(39px,6vw,71px);font-weight:880;line-height:1.1;letter-spacing:-.063em;margin:14px 0;color:var(--lobby-ink)}
+.lobby-hero h1 em{font-style:normal;color:var(--lobby-green)}
+.lobby-intro>p{max-width:27em;color:#44594e;font-size:1rem;margin:0 0 22px}
+.lobby-actions{display:flex;flex-wrap:wrap;gap:9px}
+.lobby-primary,.lobby-secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:9px 15px;border:1px solid var(--lobby-green);border-radius:9px;font-weight:760;white-space:nowrap}
+.lobby-primary{background:var(--lobby-green);color:#fff}
+.lobby-primary:hover{background:#153e33;color:#fff}
+.lobby-secondary{background:#fffdf6;color:#214638}
+.lobby-secondary:hover{background:#eaf0e6}
+.lobby-scope{display:flex;align-items:center;gap:10px;margin-top:15px;color:#44594e;font-size:.85rem}
+.lobby-scope select{min-height:40px;max-width:65%;border-radius:8px;background:#fff;color:var(--lobby-ink)}
+.lobby-board{position:relative;isolation:isolate;display:grid;place-items:center;min-height:295px;min-width:0;padding:30px 30px 46px;background-color:#285546;background-image:radial-gradient(#7a9b815e 1px,transparent 1px);background-size:15px 15px}
+.lobby-board:before,.lobby-board:after{content:"";position:absolute;z-index:-1;border:1px solid #9ebf9c77;border-radius:50%;pointer-events:none}
+.lobby-board:before{width:184px;height:184px;right:-16px;top:-35px}
+.lobby-board:after{width:78px;height:78px;left:22px;bottom:21px}
+.note-paper{position:relative;width:min(100%,355px);padding:26px 25px 22px;border:1px solid #f1dfac;border-radius:6px;background:#fff4d2 repeating-linear-gradient(transparent 0 24px,#c8a86423 24px 25px);box-shadow:8px 10px 0 #17352b,0 14px 25px #112b23a0;transform:rotate(-3deg)}
+.note-paper:after{content:"";position:absolute;top:-13px;left:38%;width:94px;height:22px;transform:rotate(7deg);background:#f0c878cf;pointer-events:none}
+.note-eyebrow{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#773c27;font-size:.71rem;font-weight:800;letter-spacing:.1em}
+.note-sentence{font:700 clamp(27px,3.6vw,46px)/1.12 Georgia,'Times New Roman',serif;margin:20px 0 9px;letter-spacing:-.05em}
+.note-sentence mark{white-space:nowrap;background:linear-gradient(transparent 49%,#efcf70 49% 89%,transparent 89%);color:inherit;padding:0 3px}
+.note-gloss{margin:0 0 12px;color:#524735;font-size:.92rem}
+.note-link{border:0;border-radius:5px;padding:4px 0;background:transparent;color:#1e4b3d;text-decoration:underline;text-underline-offset:4px;font-weight:800;min-height:36px}
+.note-link:disabled{opacity:.55}
+.lobby-rings{display:flex;gap:7px;position:absolute;top:20px;right:21px}
+.lobby-rings i{width:6px;height:6px;border-radius:50%;background:#f6dfaa}
+.board-index{position:absolute;bottom:12px;right:25px;display:flex;align-items:center;gap:8px;color:#f7e4b3;font:800 10px/1.4 system-ui;letter-spacing:.13em}
+.board-index i{display:block;width:22px;border-top:1px solid #f7e4b3}
+.lobby-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 43px;border:1px solid var(--lobby-line);border-radius:14px;background:#fffdf6}
+.lobby-stats>div{padding:15px 22px;min-width:0;display:flex;flex-direction:column;gap:1px}
+.lobby-stats>div+div{border-left:1px solid var(--lobby-line)}
+.lobby-stats span{font-size:.78rem;font-weight:800;color:#524a39}
+.lobby-stats strong{font:700 clamp(24px,4vw,38px)/1.13 Georgia,serif;letter-spacing:-.04em}
+.lobby-stats small{font-size:.74rem;color:#4e6559}
+.lobby-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:15px}
+.lobby-section-head h2,.lobby-review h2{margin:2px 0 0;font-size:clamp(23px,4vw,36px);line-height:1.28;letter-spacing:-.04em}
+.lobby-section-head p,.lobby-review p{margin:0;font-size:.85rem;color:#4b6256}
+.lobby-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lobby-level{min-height:98px;text-align:left;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:11px;border:1px solid var(--lobby-line);border-radius:12px;padding:10px 13px;background:#fffdf6;color:var(--lobby-ink)}
+.lobby-level:hover{background:#f2ebd7}
+.lobby-level[aria-current="true"]{border:2px solid #2b6a53;padding:9px 12px}
+.level-index{padding:5px 6px;min-width:33px;text-align:center;border-radius:6px;background:#dce8dd;color:#284d38;font:700 15px Georgia,serif}
+.tier-2 .level-index{background:#f8e3a8;color:#624920}
+.tier-3 .level-index{background:#ecd7c5;color:#783c2d}
+.level-details{min-width:0;display:flex;flex-direction:column;line-height:1.35;gap:2px}
+.level-details strong{font-size:.96rem;overflow-wrap:anywhere}
+.level-details small{font-size:.72rem;color:#4b6156}
+.level-arrow{font-weight:800;color:#47705b}
+.lobby-review{margin:30px 0 0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:21px 24px;border:1px solid #b7ccb7;border-radius:15px;background:#e8efe3}
+.lobby-review p{margin-top:4px}
+.lobby-footer{font-size:.78rem;margin:18px 0 23px;color:#4b6156}
+:where(.lobby-hero,.lobby-paths,.lobby-review) :is(button,select):focus-visible{outline:3px solid #9a3b2c;outline-offset:3px}
+.note-link:focus-visible{outline-color:#1f5142}
+@media(max-width:750px){
+ #app:has(.lobby-hero){padding:17px 13px 0}
+ header{padding:12px 14px}
+ .lobby-hero{grid-template-columns:1fr;border-radius:18px}
+ .lobby-intro{padding:26px 23px 23px}
+ .lobby-hero h1{font-size:clamp(36px,10vw,54px)}
+ .lobby-intro>p{margin-bottom:16px}
+ .lobby-board{min-height:253px;padding:22px 29px 36px}
+ .note-paper{padding:20px 20px 14px;max-width:305px}
+ .note-sentence{margin-top:12px}
+ .lobby-stats{margin-bottom:28px}
+ .lobby-stats>div{padding:10px 8px}
+ .lobby-stats small{font-size:.66rem;line-height:1.35}
+ .lobby-section-head{display:block}
+ .lobby-section-head p{margin-top:4px}
+ .lobby-levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lobby-level{padding:8px 7px;gap:6px;min-height:84px}
+ .lobby-level[aria-current="true"]{padding:7px 6px}
+ .level-index{min-width:24px;padding:4px;font-size:12px}
+ .level-details strong{font-size:.84rem}
+ .level-arrow{font-size:.75rem}
+ .lobby-review{align-items:flex-start;flex-direction:column;padding:18px}
+}
+@media(max-width:350px){.lobby-levels{grid-template-columns:1fr}.lobby-scope select{max-width:60%}}
+</style></head><body><a class="skip-main" href="#app">跳至主要內容</a><header><div class="brand"><span class="brand-mark" aria-hidden="true">C</span><strong>Campus English</strong></div><small>英文單字與片語練習</small><nav id="nav" aria-label="主要導航"></nav></header><main id="app" tabindex="-1"></main><script type="module">
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {words, senseKey, contexts, questionCount, choicesFor} from './word-bank.js';
 const levels=['Level 1','Level 2','Level 3','Level 4','Level 5','Level 6 + TOEIC','TOEFL + IELTS','SAT','Advanced'];
-const tabs=[['home','首頁'],['vocab','單字庫'],['practice','題庫'],['review','複習'],['collection','收藏'],['profile','個人']];
+const tabs=[['home','首頁'],['vocab','單字庫'],['practice','題庫'],['review','複習'],['profile','個人']];
 const entries=new Map(words.map(w=>[senseKey(w),w]));
 const groups=new Map();
 for(const w of words){if(!groups.has(w.word))groups.set(w.word,[]);groups.get(w.word).push(w);}
@@ -43,15 +133,7 @@ const isKnown=w=>state.known.includes(senseKey(w));
 const labelFor=id=>{const w=entries.get(id);return w?.id?w.word+'（'+w.zh+'）':w?.word??id;};
 const activeDue=()=>dueWords(words,state.progress).filter(w=>!isKnown(w));
 const activeWrong=()=>state.wrong.filter(id=>!state.known.includes(id));
-const roster=collectionCatalog.map(([id,hasOutfits],i)=>{
-  const threshold=i===0?1:i*5;
-  return {id,name:'角色 '+String(i+1).padStart(2,'0'),threshold,looks:[
-    {id:id+'-base',name:'初始裝扮',threshold},
-    ...(hasOutfits?[{id:id+'-date',name:'外出穿搭',threshold:threshold+2},{id:id+'-home',name:'居家裝扮',threshold:threshold+4}]:[]),
-  ]};
-});
-function unlock(){const m=total();const ids=new Set(state.unlocked);for(const c of roster)for(const o of c.looks)if(m>=o.threshold)ids.add(o.id);state.unlocked=[...ids];}
-function save(){unlock();try{localStorage.setItem(key,JSON.stringify(state));storageOk=true;}catch{storageOk=false;}}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));storageOk=true;}catch{storageOk=false;}}
 const VOCAB_PAGE_SIZE=40;
 let vocabPage=0;
 const vocabKey='campus-english-vocab-preferences-v1';
@@ -63,7 +145,7 @@ try {
 function saveVocabPrefs(){
   try{localStorage.setItem(vocabKey,JSON.stringify({level:vocabLevel,query,hide}));}catch{/* 偏好保留在本次瀏覽。 */}
 }
-let page='home',level=0,type='mixed',hint=false,reviewMode=false,q=null,answered=false,selectedCharacter=null,focusSense=null,focusWord=null;
+let page='home',level=0,type='mixed',hint=false,reviewMode=false,q=null,answered=false,focusSense=null,focusWord=null;
 const app=document.querySelector('#app'),nav=document.querySelector('#nav');
 const optionsLevels=(selection=level)=>['全部級別',...levels].map((l,i)=>'<option value="'+i+'" '+(selection===i?'selected':'')+'>'+l+'</option>').join('');
 const isExpression=w=>!!w.kind&&w.kind!=='word';
@@ -104,19 +186,23 @@ function speak(word){
   }catch{finish(failed);}
 }
 const studyNotes=w=>w.studyExamples?'<div class="usage">'+(hide?'':'<p><strong>常用搭配／用法：</strong>'+esc(w.pattern)+'</p><small class="muted">語域：'+esc(w.register)+'</small>')+'<details><summary>例句（短句＋長句）</summary>'+w.studyExamples.map(([en,zh],i)=>'<p><strong>'+(i===0?'短例句':'長例句')+'</strong><br>'+esc(en)+(hide?'':'<br><span class="translation">'+esc(zh)+'</span>')+'</p>').join('')+'</details></div>':'<details><summary>例句</summary>'+contexts(w).map(x=>'<p>'+esc(x.sentence.replace('___',w.word))+(hide?'':'<br><span class="translation">'+esc(x.translation)+'</span>')+'</p>').join('')+'</details>';
-function bar(n,d){return '<div class="bar"><div class="fill" style="width:'+(d?Math.min(100,n/d*100):0)+'%"></div></div>'}
-function go(p){focusSense=null;focusWord=null;if(p==='practice')level=state.startLevel;else if(p==='vocab')level=vocabLevel;else if(p!==page)level=0;if(p==='vocab'&&p!==page)vocabPage=0;page=p;reviewMode=false;q=null;answered=false;render();}
+function go(p){if(!tabs.some(([route])=>route===p))return;focusSense=null;focusWord=null;if(p==='practice')level=state.startLevel;else if(p==='vocab')level=vocabLevel;else if(p!==page)level=0;if(p==='vocab'&&p!==page)vocabPage=0;page=p;reviewMode=false;q=null;answered=false;render();}
 function render(){nav.innerHTML=tabs.map(([p,n])=>'<button data-page="'+p+'" class="'+(page===p?'active':'')+'"'+(page===p?' aria-current="page"':'')+'>'+n+'</button>').join('');let out='';if(!storageOk)out+='<p class="alert">瀏覽器儲存不可用，請使用個人頁匯出備份。</p>';if(page==='home'){
-  const due=activeDue().length;
+  const due=activeDue().length, masteredCount=total();
   const active=state.startLevel?levels[state.startLevel-1]:'全部級別';
-  out+='<section class="hero"><div><span class="eyebrow">CAMPUS ENGLISH</span><h1>從你會的地方開始。</h1><p>讀一句、想一想，練習單字和片語在句中的意思。可以直接選級，也能略過已會的義項。</p><div class="start-control"><label for="startLevel">練習範圍</label><select id="startLevel">'+optionsLevels(state.startLevel)+'</select><button class="primary" data-page="practice">'+(state.attempts?'繼續練習':'開始練習')+'</button></div></div><aside class="study-note"><span class="eyebrow">'+(due?'今日複習':'你的學習進度')+'</span><h2><span class="number">'+(due||questionCount)+'</span> '+(due?'個到期義項':'道可練題')+'</h2><p class="tiny">'+(due?'先練到期義項，答對後再延長複習間隔。':groups.size+' 個詞頭、'+words.length+' 個義項。現在的練習範圍：'+active+'。')+'</p>'+(due?'<button id="dueStart" class="ghost">開始到期複習</button>':'<button data-page="vocab" class="ghost">查看單字庫</button>')+'</aside></section>';
-  out+='<section class="panel paths-panel" aria-labelledby="paths-title"><h2 id="paths-title">選一個級別直接練</h2><p class="muted">不用解鎖前一級。這是本站的練習分組，不是考試官方分級。</p><div class="path-grid">'+levels.map((l,i)=>{
+  const recentAccuracy=state.attempts?Math.round(100*state.correct/state.attempts)+'%':'尚未答題';
+  const format=n=>n.toLocaleString('en-US');
+  const note=entries.get('interested:curious');
+  const sectionNames=['入門','入門','基礎','基礎','核心','多益延伸','托福與雅思','SAT 進階','高階應用'];
+  out+='<section class="lobby-hero" aria-labelledby="lobby-title"><div class="lobby-intro"><div class="lobby-kicker"><span aria-hidden="true"></span> 校園英文研習室</div><h1 id="lobby-title">今天，讀懂<br><em>一句英文。</em></h1><p>在句子裡學單字，也把片語用起來。選一個適合你的級別，從一題開始。</p><div class="lobby-actions"><button class="lobby-primary" data-page="practice">'+(state.attempts?'繼續練習':'開始練習')+' <span aria-hidden="true">→</span></button><button class="lobby-secondary" data-page="vocab">逛單字庫 <span aria-hidden="true">↗</span></button></div><div class="lobby-scope"><label for="startLevel">練習範圍</label><select id="startLevel">'+optionsLevels(state.startLevel)+'</select></div></div><div class="lobby-board"><div class="lobby-rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="note-paper"><div class="note-eyebrow"><span>從例句開始</span><span lang="en">FIELD NOTES</span></div>'+(note?'<p lang="en" class="note-sentence">I’m <mark>interested in</mark><br> photography.</p><p class="note-gloss">我對攝影有興趣。</p><button data-sense="'+esc(senseKey(note))+'" class="note-link" '+(isKnown(note)?'disabled':'')+'>練習這個用法 <span aria-hidden="true">↗</span></button>':'<p class="note-sentence">在語境中學會使用。</p>')+'</div><div class="board-index" aria-hidden="true">VOCABULARY <i></i> 01</div></div></section>';
+  out+='<section class="lobby-stats" aria-label="內容與學習進度"><div><span>收錄詞頭</span><strong>'+format(groups.size)+'</strong><small>'+format(words.length)+' 個義項</small></div><div><span>可練題目</span><strong>'+format(questionCount)+'</strong><small>語境字義＋單字克漏字</small></div><div><span>已掌握詞頭</span><strong>'+format(masteredCount)+'</strong><small>累計答題 '+format(state.attempts)+' · '+recentAccuracy+'</small></div></section>';
+  out+='<section class="lobby-paths" aria-labelledby="paths-title"><div class="lobby-section-head"><div><span class="lobby-index">01 / 選級練習</span><h2 id="paths-title">找到你的起點</h2></div><p>不用解鎖前一級。級別為本站分組，並非考試官方分級。</p></div><div class="lobby-levels">'+levels.map((l,i)=>{
     const a=words.filter(w=>w.level===i+1);
     const count=new Set(a.map(w=>w.word)).size;
     const questionTotal=a.reduce((n,w)=>n+2*contexts(w).length,0);
-    return '<button class="path-card" data-start-path="'+(i+1)+'"'+(state.startLevel===i+1?' aria-current="true"':'')+'><strong>'+l+'</strong><small>'+count+' 詞 · '+questionTotal+' 題</small></button>';
+    return '<button class="lobby-level tier-'+(Math.floor(i/3)+1)+'" data-start-path="'+(i+1)+'"'+(state.startLevel===i+1?' aria-current="true"':'')+'><span class="level-index" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span><span class="level-details"><small>'+sectionNames[i]+'</small><strong>'+l+'</strong><small>'+format(count)+' 詞 · '+format(questionTotal)+' 題</small></span><span class="level-arrow" aria-hidden="true">↗</span></button>';
   }).join('')+'</div></section>';
-  out+='<section aria-label="個人學習概況" class="grid home-metrics"><div class="panel">掌握單字<div class="metric">'+total()+' / '+groups.size+'</div>'+bar(total(),groups.size)+'</div><div class="panel">答題正確率<div class="metric">'+(state.attempts?Math.round(100*state.correct/state.attempts)+'%':'尚未答題')+'</div></div><div class="panel">角色收藏<div class="metric">'+roster.filter(c=>state.unlocked.includes(c.id+'-base')).length+' / '+roster.length+'</div></div></section><p class="home-footer">不用登入。學習紀錄保存在目前瀏覽器，可在個人頁匯出備份。</p>';
+  out+='<section class="lobby-review" aria-labelledby="review-title"><div><span class="lobby-index">02 / 複習筆記</span><h2 id="review-title">'+(due?'有 '+format(due)+' 個義項到期':'把學過的記牢')+'</h2><p>'+(due?'到期答對後，會延長下次複習間隔。':'答對後會排入複習；也能回錯題本練不熟的內容。')+'</p></div>'+(due?'<button id="dueStart" class="lobby-primary">開始到期複習 <span aria-hidden="true">→</span></button>':'<button data-page="review" class="lobby-secondary">前往複習中心 <span aria-hidden="true">↗</span></button>')+'</section><p class="lobby-footer">目前範圍：'+active+'。不用登入；進度存於此瀏覽器，可從個人頁匯出備份。</p>';
 }
 if(page==='vocab'){const term=query.trim().toLowerCase();
 const matches=words.filter(w=>(!level||w.level===level)&&(w.word.toLowerCase().includes(term)||w.zh.includes(term)||w.pattern?.toLowerCase().includes(term)||w.pos.includes(term)||displayPos(w).includes(term)));
@@ -125,11 +211,9 @@ const offset=vocabPage*VOCAB_PAGE_SIZE,a=matches.slice(offset,offset+VOCAB_PAGE_
 const pager=pageCount>1?'<div class="toolbar vocab-pager" role="group" aria-label="單字庫分頁"><button data-vocab-page="-1" '+(vocabPage===0?'disabled':'')+'>上一頁</button><span>第 '+(vocabPage+1)+' / '+pageCount+' 頁</span><button data-vocab-page="1" '+(vocabPage+1===pageCount?'disabled':'')+'>下一頁</button></div>':'';
 out+='<section class="panel"><h1 id="vocabTitle" tabindex="-1">單字庫</h1><div class="toolbar"><select id="level" aria-label="詞彙級別">'+optionsLevels()+'</select><input id="search" type="search" aria-label="搜尋單字、片語與搭配" placeholder="搜尋單字、片語與搭配" maxlength="160" value="'+esc(query)+'"><button id="hide">'+(hide?'顯示中文':'隱藏中文')+'</button>'+(firstExpression<0?'':'<button id="jumpExpressions">跳至片語與慣用語</button>')+'</div><p class="muted" id="speechStatus" role="status">'+esc(speechStatus)+'</p><p class="muted" id="vocabCount">'+(matches.length?'第 '+(offset+1)+'–'+(offset+a.length)+' 個義項，共 '+matches.length+' 個':'沒有符合的義項，試試別的單字或級別。')+'</p>'+a.map(w=>{const first=!seen.has(w.word);seen.add(w.word);const section=isExpression(w)&&!expressionHeading?'<h2 id="expressionHeading" class="expression-heading" tabindex="-1">片語與慣用語</h2>':'';if(section)expressionHeading=true;return section+'<div class="word"><div><strong>'+esc(w.word)+'</strong> <span class="muted">'+esc(displayPos(w))+'</span><div>'+(hide?'••••••':esc(w.zh))+'</div><small class="muted">'+levels[w.level-1]+' · '+(isKnown(w)?'已會 · 略過練習':mastered(w)?'已掌握':'學習中')+'</small>'+studyNotes(w)+'</div><div><button data-speak="'+esc(w.word)+'">發音</button> <button data-book="'+esc(senseKey(w))+'">'+(state.bookmarks.includes(senseKey(w))?'★ 已收藏':'☆ 收藏')+'</button> <button data-known="'+esc(senseKey(w))+'">'+(isKnown(w)?'加回練習':'已會，略過')+'</button> <button data-sense="'+esc(senseKey(w))+'" '+(isKnown(w)?'disabled':'')+'>練習此義</button>'+((groups.get(w.word).length>1&&first)?' <button data-practice-word="'+esc(w.word)+'" '+(groups.get(w.word).every(isKnown)?'disabled':'')+'>混練各義</button>':'')+'</div></div>';}).join('')+pager+'</section>';}
 if(page==='practice'){out+='<section class="panel"><h1>'+(reviewMode==='due'?'到期複習':reviewMode==='wrong'?'錯題練習':'題庫練習')+'</h1><div class="toolbar"><select id="level" aria-label="詞彙級別">'+optionsLevels()+'</select><select id="type" aria-label="題型"><option value="mixed">混合題型</option><option value="meaning" '+(type==='meaning'?'selected':'')+'>語境字義</option><option value="cloze" '+(type==='cloze'?'selected':'')+'>單字克漏字</option></select><label><input id="hint" type="checkbox" '+(hint?'checked':'')+'> 中文提示</label></div>';if(focusWord||focusSense)out+='<p class="muted">'+(focusWord?'混練 '+esc(focusWord)+' 的各個未略過義項':'只練此義項')+'  <button id="backToBank">返回題庫</button></p>';if(!q)newQuestion();if(!q)out+='<p>'+(reviewMode==='due'?'這個範圍的到期複習已完成。':reviewMode==='wrong'?(activeWrong().length?'這個級別沒有待練錯題，可以換一個級別。':'錯題已練完，錯題本目前沒有待練項目。'):'目前沒有符合範圍的題目。可以換一級，或到複習中心加回已略過的字。')+'</p>';else{const w=q.w,c=contexts(w)[q.e??0]??w,x=c.quiz?.[q.t]??c;out+='<p class="muted">'+levels[w.level-1]+' · '+(q.t==='meaning'?'請選擇畫底線單字的意思':'請選出最適合填入空格的單字')+'</p><div class="sentence">'+esc(x.sentence.split('___')[0])+(q.t==='meaning'?'<u>'+esc(w.word)+'</u>':'________')+esc(x.sentence.split('___')[1])+'</div><div class="options">'+q.opts.map((o,i)=>'<button data-answer="'+i+'" '+(answered?'disabled':'')+' class="'+(answered?(o[0]===w.word?'correct':i===q.chosen?'wrong':''):'')+'">'+String.fromCharCode(65+i)+'. '+esc(q.t==='meaning'?o[1]:o[0]+(hint?'（'+o[1]+'）':''))+'</button>').join('')+'</div>'+'<p><button data-known="'+esc(senseKey(w))+'">'+(w.id?'此義已會，略過':'這個字已會，略過')+'</button></p>';if(answered)out+='<p aria-live="polite"><strong>'+(q.opts[q.chosen][0]===w.word?'回答正確！':'答錯了，繼續加油。')+'</strong> '+esc(w.word)+'：'+esc(w.zh)+'</p><p>'+esc(x.sentence.replace('___',w.word))+'<br>'+esc(x.translation)+'</p><p><strong>解題線索：</strong>'+esc(x.reason)+'</p>'+(groups.get(w.word).length>1?'<p class="muted">同詞另一義：'+esc(groups.get(w.word).filter(a=>a!==w).map(a=>a.zh).join('、'))+'</p>':'')+'<button class="primary" id="next">下一題</button>';}out+='</section>';}
-if(page==='review'){const due=activeDue().length,wrong=activeWrong();out+='<section class="panel"><h1>複習中心</h1><h2>到期複習 · '+due+' '+(activeDue().some(w=>w.id)?'義項':'字')+'</h2><p>答對後排入複習；到期答對會逐步拉長間隔。答錯可立即從錯題本練習。</p><button class="primary" id="dueStart" '+(!due?'disabled':'')+'>開始到期複習</button></section><section class="panel"><h2>錯題本 · '+wrong.length+'</h2><p>'+wrong.map(id=>esc(labelFor(id))).join('、')+'</p><button id="reviewStart" '+(!wrong.length?'disabled':'')+'>練習錯題</button></section><section class="panel"><h2>生字本 · '+state.bookmarks.length+'</h2>'+words.filter(w=>state.bookmarks.includes(senseKey(w))).map(w=>'<div class="word"><strong>'+esc(w.word)+'</strong>'+esc(w.zh)+'<button data-book="'+esc(senseKey(w))+'">移除</button></div>').join('')+'</section><section class="panel"><h2>已會略過 · '+state.known.length+' '+(state.known.some(id=>entries.get(id)?.id)?'義項':'字')+'</h2><p>不會出現在練習或複習，不計答題和收藏里程碑。</p>'+words.filter(isKnown).map(w=>'<div class="word"><strong>'+esc(w.word)+'</strong><span>'+esc(w.zh)+'</span><button data-known="'+esc(senseKey(w))+'" aria-label="加回練習：'+esc(labelFor(senseKey(w)))+'">加回練習</button></div>').join('')+'</section>';}
-if(page==='collection'){const cs=roster.filter(c=>state.unlocked.includes(c.id+'-base')).length,looks=roster.flatMap(c=>c.looks),unlocked=looks.filter(o=>state.unlocked.includes(o.id)).length;out+='<section class="panel"><h1>角色與裝扮圖鑑</h1><div class="grid"><div>角色 '+cs+' / '+roster.length+bar(cs,roster.length)+'</div><div>裝扮 '+unlocked+' / '+looks.length+bar(unlocked,looks.length)+'</div></div><p class="muted">原型門檻：首位角色掌握 1 字，其後每 5 字。原有角色與裝扮保留收藏進度；圖片授權確認前以文字卡片呈現。</p></section>';const c=roster.find(c=>c.id===selectedCharacter);if(c){out+='<section class="panel"><button id="backCollection">返回全部角色</button><h2>'+esc(c.name)+'</h2><div class="cards">'+c.looks.map(o=>'<div class="card">'+art(o,state.unlocked.includes(o.id))+'<strong>'+esc(o.name)+'</strong><p class="muted">'+(state.unlocked.includes(o.id)?'已收藏':'掌握 '+o.threshold+' 字解鎖')+'</p></div>').join('')+'</div></section>';}else{out+='<section class="panel"><div class="cards">'+roster.map(c=>{let u=state.unlocked.includes(c.id+'-base');return '<div class="card">'+art(c.looks[0],u)+'<strong>'+esc(c.name)+'</strong><div class="muted">'+(u?'裝扮 '+c.looks.filter(o=>state.unlocked.includes(o.id)).length+'/'+c.looks.length:'掌握 '+c.threshold+' 字')+'</div><button data-character="'+c.id+'">查看圖鑑</button></div>'}).join('')+'</div></section>';}}
+if(page==='review'){const due=activeDue().length,wrong=activeWrong();out+='<section class="panel"><h1>複習中心</h1><h2>到期複習 · '+due+' '+(activeDue().some(w=>w.id)?'義項':'字')+'</h2><p>答對後排入複習；到期答對會逐步拉長間隔。答錯可立即從錯題本練習。</p><button class="primary" id="dueStart" '+(!due?'disabled':'')+'>開始到期複習</button></section><section class="panel"><h2>錯題本 · '+wrong.length+'</h2><p>'+wrong.map(id=>esc(labelFor(id))).join('、')+'</p><button id="reviewStart" '+(!wrong.length?'disabled':'')+'>練習錯題</button></section><section class="panel"><h2>生字本 · '+state.bookmarks.length+'</h2>'+words.filter(w=>state.bookmarks.includes(senseKey(w))).map(w=>'<div class="word"><strong>'+esc(w.word)+'</strong>'+esc(w.zh)+'<button data-book="'+esc(senseKey(w))+'">移除</button></div>').join('')+'</section><section class="panel"><h2>已會略過 · '+state.known.length+' '+(state.known.some(id=>entries.get(id)?.id)?'義項':'字')+'</h2><p>不會出現在練習或複習，也不計入答題統計。</p>'+words.filter(isKnown).map(w=>'<div class="word"><strong>'+esc(w.word)+'</strong><span>'+esc(w.zh)+'</span><button data-known="'+esc(senseKey(w))+'" aria-label="加回練習：'+esc(labelFor(senseKey(w)))+'">加回練習</button></div>').join('')+'</section>';}
 if(page==='profile'){out+='<section class="panel"><h1>個人學習紀錄</h1><p>累計答題 '+state.attempts+' · 答對 '+state.correct+' · 掌握 '+total()+' 字</p><p>本版只儲存在目前瀏覽器，無帳號及跨裝置同步。清除瀏覽器資料前請匯出備份。</p><details><summary>詞彙來源與授權</summary><p>備考範圍參考 <a href="https://www.newgeneralservicelist.com/word-lists" target="_blank" rel="noopener">NGSL、TSL、NAWL</a> 與 <a href="https://github.com/openlanguageprofiles/olp-en-cefrj" target="_blank" rel="noopener">Octanove C1/C2</a>。只採本站編選的字頭，自行分級及編寫題目，不是任何考試官方詞表。上游詞表與本站選編、重新分組的詞頭清單依 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> 提供。</p><p>NGSL 1.2 與 NAWL 1.2：Charles Browne、Brent Culligan、Joseph Phillips；TSL 1.2：Charles Browne、Brent Culligan；Octanove C1/C2 1.0：Octanove Labs。</p></details><button id="export">匯出備份</button><label> 匯入備份 <input id="import" type="file" accept=".json,application/json"></label><p id="importStatus" aria-live="polite"></p></section>';}
 app.innerHTML=out;}
-function art(o,yes){return '<div class="art">'+(yes?'已收藏 · 圖片暫不展示':'未解鎖')+'</div>';}
 function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;}
 function newQuestion(){
   answered=false;
@@ -160,7 +244,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 }if(d.known&&entries.has(d.known)){
   state.known=state.known.includes(d.known)?state.known.filter(id=>id!==d.known):[...state.known,d.known];
   save();if(page==='practice'){if(focusSense===d.known)focusSense=null;newQuestion();}render();return;
-}if(d.book){state.bookmarks=state.bookmarks.includes(d.book)?state.bookmarks.filter(w=>w!==d.book):[...state.bookmarks,d.book];save();render();}if(d.speak){speak(d.speak);return;}if(d.character){selectedCharacter=d.character;render();}if(b.id==='backCollection'){selectedCharacter=null;render();}if(b.id==='hide'){hide=!hide;saveVocabPrefs();render();document.querySelector('#hide')?.focus();}if(b.id==='reviewStart'||b.id==='dueStart'){page='practice';focusSense=null;focusWord=null;reviewMode=b.id==='dueStart'?'due':'wrong';level=0;type='mixed';q=null;answered=false;render();}if(d.answer!==undefined&&q&&!answered){const choice=Number(d.answer);if(!Number.isInteger(choice)||!q.opts[choice])return;answered=true;q.chosen=choice;const w=q.w;const correct=q.opts[choice][0]===w.word;const id=senseKey(w);const p=state.progress[id]??={types:[],examples:[]};p.review=recordReview(p.review,correct);state.attempts++;if(correct){state.correct++;if(!p.types.includes(q.t))p.types.push(q.t);p.examples??=[];if(!p.examples.includes(q.e??0))p.examples.push(q.e??0);state.wrong=state.wrong.filter(x=>x!==id);}else{state.wrong=[...new Set([...state.wrong,id])];}save();render();}if(b.id==='next'){newQuestion();render();}if(b.id==='export'){const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='campus-english-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}});
+}if(d.book){state.bookmarks=state.bookmarks.includes(d.book)?state.bookmarks.filter(w=>w!==d.book):[...state.bookmarks,d.book];save();render();}if(d.speak){speak(d.speak);return;}if(b.id==='hide'){hide=!hide;saveVocabPrefs();render();document.querySelector('#hide')?.focus();}if(b.id==='reviewStart'||b.id==='dueStart'){page='practice';focusSense=null;focusWord=null;reviewMode=b.id==='dueStart'?'due':'wrong';level=0;type='mixed';q=null;answered=false;render();}if(d.answer!==undefined&&q&&!answered){const choice=Number(d.answer);if(!Number.isInteger(choice)||!q.opts[choice])return;answered=true;q.chosen=choice;const w=q.w;const correct=q.opts[choice][0]===w.word;const id=senseKey(w);const p=state.progress[id]??={types:[],examples:[]};p.review=recordReview(p.review,correct);state.attempts++;if(correct){state.correct++;if(!p.types.includes(q.t))p.types.push(q.t);p.examples??=[];if(!p.examples.includes(q.e??0))p.examples.push(q.e??0);state.wrong=state.wrong.filter(x=>x!==id);}else{state.wrong=[...new Set([...state.wrong,id])];}save();render();}if(b.id==='next'){newQuestion();render();}if(b.id==='export'){const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='campus-english-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}});
 function searchVocabulary(el){
   if(el.id!=='search'||query===el.value)return;
   const start=el.selectionStart,end=el.selectionEnd;query=el.value.slice(0,160);vocabPage=0;saveVocabPrefs();render();
@@ -170,5 +254,5 @@ function searchVocabulary(el){
 document.addEventListener('input',e=>{if(!e.isComposing)searchVocabulary(e.target);});
 document.addEventListener('compositionend',e=>searchVocabulary(e.target));
 document.addEventListener('change',async e=>{const el=e.target;if(el.id==='startLevel'){const n=Number(el.value);if(isLevel(n)){state.startLevel=n;save();render();}return;}if(el.id==='level'){const n=Number(el.value);if(!isLevel(n))return;level=n;if(page==='vocab'){vocabLevel=n;saveVocabPrefs();}vocabPage=0;focusSense=null;focusWord=null;q=null;answered=false;render();document.querySelector('#level')?.focus({preventScroll:true});}if(el.id==='type'){type=el.value;q=null;answered=false;render();}if(el.id==='hint'){hint=el.checked;render();}if(el.id==='import'&&el.files[0]){try{if(el.files[0].size>2000000)throw Error('備份檔過大');const next=validate(JSON.parse(await el.files[0].text()));if(confirm('以此備份取代目前學習紀錄？')){state=next;save();render();document.querySelector('#importStatus').textContent='已匯入。';}}catch(e){document.querySelector('#importStatus').textContent='無法匯入：'+e.message;}}});
-unlock();render();
+render();
 </script></body></html>
