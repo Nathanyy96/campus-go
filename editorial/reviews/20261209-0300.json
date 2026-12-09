@@ -1,0 +1,630 @@
+{
+  "snapshot": "2026-12-09T03:00:00Z",
+  "base": "35a870b11007825fafe190b33c04615aaf3d8798",
+  "sourceCommits": {
+    "entries0344": "3563bee177cf633e7ea85ee7b6b315187db75d55",
+    "questions0415": "1fc0c22ad4adfa1204f13e7e464fb2d2fecb1725"
+  },
+  "status": {
+    "entries-0344": "accepted with corrections",
+    "questions-0415": "accepted with corrections",
+    "remaining": "not reviewed or integrated in this review"
+  },
+  "counts": {
+    "approvedHeadwords": 75,
+    "approvedExpressions": 2,
+    "approvedSenses": 77,
+    "approvedQuestions": 154,
+    "heldSenses": 0,
+    "heldQuestions": 0,
+    "questionsInIntegration": 8236,
+    "siteEntries": 3901,
+    "siteSenses": 3974,
+    "openExactPlayable": 3858,
+    "openExactUnmatched": 2674
+  },
+  "rows": [
+    {
+      "senseId": "different:unlike",
+      "pairId": "different-unlike-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。",
+        "修正克漏字情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "differently:different-way",
+      "pairId": "differently-different-way-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "difficult:hard",
+      "pairId": "difficult-hard-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "difficulty:trouble",
+      "pairId": "difficulty-trouble-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。",
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "dig:make-hole",
+      "pairId": "dig-make-hole-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "digital:electronic",
+      "pairId": "digital-electronic-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "dinner:evening-meal",
+      "pairId": "dinner-evening-meal-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "direct:guide",
+      "pairId": "direct-guide-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "direction:orientation",
+      "pairId": "direction-orientation-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "directly:without-stop",
+      "pairId": "directly-without-stop-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。",
+        "修正中譯用字。"
+      ]
+    },
+    {
+      "senseId": "director:person-in-charge",
+      "pairId": "director-person-in-charge-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "dirty:unclean",
+      "pairId": "dirty-unclean-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "disagree:different-opinion",
+      "pairId": "disagree-different-opinion-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "disappear:stop-being-visible",
+      "pairId": "disappear-stop-being-visible-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "disappoint:let-down",
+      "pairId": "disappoint-let-down-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "purser:ship-officer",
+      "pairId": "purser-ship-officer-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "mix-up 未指明誰訂錯，修正中譯。"
+      ]
+    },
+    {
+      "senseId": "raincoat:outerwear",
+      "pairId": "raincoat-outerwear-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "rainy:frequent-rain",
+      "pairId": "rainy-frequent-rain-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "repairperson:occupation",
+      "pairId": "repairperson-occupation-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "recreation:leisure",
+      "pairId": "recreation-leisure-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "recreational:for-leisure",
+      "pairId": "recreational-for-leisure-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "redecorate:change-decor",
+      "pairId": "redecorate-change-decor-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "referee:sports-official",
+      "pairId": "referee-sports-official-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reflexive:grammar",
+      "pairId": "reflexive-grammar-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "縮小反身用法說明，避免理解成所有反身代名詞只會指回主詞。",
+        "修正克漏字情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "refrigerator:cold-storage",
+      "pairId": "refrigerator-cold-storage-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "rehearse:practice-performance",
+      "pairId": "rehearse-practice-performance-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "relaxation:rest",
+      "pairId": "relaxation-rest-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "relieve:ease",
+      "pairId": "relieve-ease-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "removal:taking-away",
+      "pairId": "removal-taking-away-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "reopen:open-again",
+      "pairId": "reopen-open-again-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "airplane:aircraft",
+      "pairId": "airplane-aircraft-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正克漏字情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "bang:loud-sound",
+      "pairId": "bang-loud-sound-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "bat:animal",
+      "pairId": "bat-animal-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正克漏字情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "bucket:container",
+      "pairId": "bucket-container-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "cattle:livestock",
+      "pairId": "cattle-livestock-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "cheat:dishonest",
+      "pairId": "cheat-dishonest-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "cheer:shout-support",
+      "pairId": "cheer-shout-support-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。",
+        "修正繁中詞形。"
+      ]
+    },
+    {
+      "senseId": "classroom:room",
+      "pairId": "classroom-room-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "clever:smart",
+      "pairId": "clever-smart-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "clone:copy-biologically",
+      "pairId": "clone-copy-biologically-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "調整扦插繁殖中譯，使「幼株和原株」的比較對象明確。"
+      ]
+    },
+    {
+      "senseId": "clue:hint",
+      "pairId": "clue-hint-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "comma:punctuation",
+      "pairId": "comma-punctuation-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "composer:music-writer",
+      "pairId": "composer-music-writer-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "contrary:opposite",
+      "pairId": "contrary-opposite-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "cord:cable",
+      "pairId": "cord-cable-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正克漏字情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "screenplay:script",
+      "pairId": "screenplay-script-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "screenwriter:profession",
+      "pairId": "screenwriter-profession-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sedate:calm",
+      "pairId": "sedate-calm-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "seedling:young-plant",
+      "pairId": "seedling-young-plant-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "self-conscious:embarrassed",
+      "pairId": "self-conscious-embarrassed-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "self-worth:self-value",
+      "pairId": "self-worth-self-value-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "中譯維持同一義項用語。"
+      ]
+    },
+    {
+      "senseId": "sentient:capable-of-feeling",
+      "pairId": "sentient-capable-of-feeling-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "sentimental:emotionally-attached",
+      "pairId": "sentimental-emotionally-attached-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sentimentally:with-sentiment",
+      "pairId": "sentimentally-with-sentiment-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。",
+        "分開標明兩種動詞各自搭配的介系詞。"
+      ]
+    },
+    {
+      "senseId": "settee:small-sofa",
+      "pairId": "settee-small-sofa-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "shed:outbuilding",
+      "pairId": "shed-outbuilding-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "showy:ostentatious",
+      "pairId": "showy-ostentatious-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "signal:sign",
+      "pairId": "signal-sign-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "統一繁中用字「訊號」。"
+      ]
+    },
+    {
+      "senseId": "simplicity:easy-uncomplicated",
+      "pairId": "simplicity-easy-uncomplicated-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sketchbook:drawing-pad",
+      "pairId": "sketchbook-drawing-pad-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "revulsion:disgust",
+      "pairId": "revulsion-disgust-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "rhetorical:not-seeking-answer",
+      "pairId": "rhetorical-not-seeking-answer-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "更新語義，避免把 rhetorical question 一概等同狹義反詰。"
+      ]
+    },
+    {
+      "senseId": "rhetorically:rhetorical-purpose",
+      "pairId": "rhetorically-rhetorical-purpose-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "romp:play-lively",
+      "pairId": "romp-play-lively-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。"
+      ]
+    },
+    {
+      "senseId": "romper:garment",
+      "pairId": "romper-garment-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "避免誤解為只是一條短褲。"
+      ]
+    },
+    {
+      "senseId": "ruminant:animal",
+      "pairId": "ruminant-animal-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "rumination:reflection",
+      "pairId": "rumination-reflection-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正中譯語序。"
+      ]
+    },
+    {
+      "senseId": "ruminative:thoughtful",
+      "pairId": "ruminative-thoughtful-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "salivary:relating-to-saliva",
+      "pairId": "salivary-relating-to-saliva-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "sandwiched:between",
+      "pairId": "sandwiched-between-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "scavenger:feed-on-remains",
+      "pairId": "scavenger-feed-on-remains-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "修正字義情境及中譯，使線索明確。",
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "scholarly:academic",
+      "pairId": "scholarly-academic-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "secularly:nonreligious-manner",
+      "pairId": "secularly-nonreligious-manner-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "secure:fasten",
+      "pairId": "secure-fasten-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "soliloquize:speak-thoughts",
+      "pairId": "soliloquize-speak-thoughts-20261208-0415-01",
+      "decision": "accepted"
+    },
+    {
+      "senseId": "on behalf of:representing",
+      "pairId": "on-behalf-of-representing-20261208-0415-01",
+      "decision": "accepted with corrections",
+      "notes": [
+        "替換歧義或不自然的干擾選項。"
+      ]
+    },
+    {
+      "senseId": "by all means:permission",
+      "pairId": "by-all-means-permission-20261208-0415-01",
+      "decision": "accepted"
+    }
+  ],
+  "internalOriginality": {
+    "reviewedCompletedSentences": 308,
+    "normalizedExactDuplicates": 0,
+    "consecutiveEightWordMatches": 0,
+    "scope": "New review examples and filled question stems against each other and the prior integrated candidate; no global plagiarism clearance."
+  },
+  "verification": {
+    "spellingAndDeclaredHeadwordFamilyExactVerified": 75,
+    "originalExpressionsVerified": 2,
+    "fourDistinctEnglishOrTraditionalChineseChoicesExactlyOneKey": 154,
+    "editorialPipelineTests": "6/6",
+    "deterministicCompile": true
+  },
+  "observedProducerRefs": {
+    "campus-english-entries-20261208-0144": "e5992980bb3941b483d4c7df6ecc5e2bee03b766",
+    "campus-english-entries-20261208-0244": "804378f131011c31399018c4d8704da6ca53dc61",
+    "campus-english-entries-20261208-0344": "3563bee177cf633e7ea85ee7b6b315187db75d55",
+    "campus-english-entries-20261208-0444": "89f91fb72d43ab85ce655373ca8278337868929c",
+    "campus-english-entries-20261208-0514": "148943e7d5e9f369d28671ab3580500d1ba5b934",
+    "campus-english-entries-20261208-0544": "01cd7f84ad5637e4eec29cb8c98d9c98fd3d8aff",
+    "campus-english-entries-20261208-0614": "538a4a397b5608840d700ab6c121ef5d05e5c5cb",
+    "campus-english-entries-20261208-0644": "63f855bf0e368564634151b02bca99e2504c1ae0",
+    "campus-english-entries-20261208-0714": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+    "campus-english-entries-20261208-0744": "c124fc529965a978c385b966e2c941dd81af886f",
+    "campus-english-entries-20261208-0814": "867072af8681b1d3e41f94801d6555a5254444bc",
+    "campus-english-entries-20261208-0844": "2c2fad41d5bef4423da0732c5aeb8bb3d219d09e",
+    "campus-english-entries-20261208-0914": "8dc81503cb9249356a48102cd227d05330e63778",
+    "campus-english-entries-20261208-0944": "29f7f71c333bf6e74ec18a950db610f3cbe54bca",
+    "campus-english-entries-20261208-1014": "a590d872e03363f787fe6fa568c1c96d3c216a9f",
+    "campus-english-entries-20261208-1044": "ec6833ade92ae777c635c891793d34d9d83be554",
+    "campus-english-entries-20261208-1114": "2340c5efc8585bdc5cfdd032071987b2ce9fa51c",
+    "campus-english-entries-20261208-1144": "5303d42aab74179e7018914f6d4e9ada9d65c32a",
+    "campus-english-entries-20261208-1214": "6b89f361aecc09d5e6834a208d1a737988a68298",
+    "campus-english-entries-20261208-1244": "8529fe51f5a359b5259fe07f1b7bb9370cc54362",
+    "campus-english-entries-20261208-1314": "045248a5886db4dcd9e533e125b843ff04c9de96",
+    "campus-english-entries-20261208-1344": "ee932ace854a2e3919cc0302fb1e63ed63890060",
+    "campus-english-entries-20261208-1414": "e59c019b1a6e8459a1db42459c3e7b489b2f0ad2",
+    "campus-english-entries-20261208-1444": "1338edfaef21601c838a85b11ecf1c6c0c167c1d",
+    "campus-english-entries-20261208-1514": "44c91f4ee62f88e78e9b9c4364d1d9e168442b5b",
+    "campus-english-entries-20261208-1544": "04e5670c01593a0794b39a4d5ec4adebcd4d456f",
+    "campus-english-entries-20261208-1614": "e86e8e904dc3d267e3cdcd5be8d51caf5792fbe1",
+    "campus-english-entries-20261208-1644": "04c9876bf7f6f8052645b24ead03298bc9244a59",
+    "campus-english-entries-20261208-1714": "8cfa7e51c5d24b7ec5fa6bde92171af81f1bded7",
+    "campus-english-entries-20261208-1744": "666355dbdd5ed27fdb958192426f39457fd196aa",
+    "campus-english-entries-20261208-1814": "0ee8a9df9e5b420581e75701bb1123eeb9aae9ae",
+    "campus-english-entries-20261208-1844": "2b9598c52d839662e5120dbdebad5a50c9b648fc",
+    "campus-english-entries-20261208-1914": "9c2bdb21f743524206ed3342cf4a056c2af76c58",
+    "campus-english-entries-20261208-1944": "284ead1e5a1e67beb9d9c2187c3ce09f6454c85a",
+    "campus-english-entries-20261208-2014": "7af5785692855114586ee37b0ae39060301cd14c",
+    "campus-english-entries-20261208-2044": "f874e03933e20e933c210071669bc2f973b878ba",
+    "campus-english-entries-20261208-2114": "d3fcb64112fa5bc12612e999d3f7d16309bd9ba3",
+    "campus-english-entries-20261208-2144": "56c9cd501b1b81715d2723074ec7c143ab99546c",
+    "campus-english-entries-20261208-2214": "4b73a3c210494db6ff9af5997b26b2ba58961d22",
+    "campus-english-entries-20261208-2244": "229aafcf3ddb146cd87c5fda977a54d01fbbc5d8",
+    "campus-english-entries-20261208-2314": "28664c4095b64eb080011c68dec53284b63b5a42",
+    "campus-english-entries-20261208-2344": "efaa5228ea3789ae40a21b809f76efd76924ede5",
+    "campus-english-entries-20261209-0014": "37d803d7a9b0b8f95112336fcbf27b0094c7c3b2",
+    "campus-english-entries-20261209-0044": "57db84620eed22e60b84cd567b57f76d2819a5a3",
+    "campus-english-entries-20261209-0114": "82e9f77581edd567ba58ad9a2482846e9fe678f8",
+    "campus-english-entries-20261209-0144": "3c3eb61dfac2580d0774de9449726f6d41b92eef",
+    "campus-english-entries-20261209-0214": "44dd0ba78210c66e8d358a5155fad02fbc96c7e8",
+    "campus-english-entries-20261209-0244": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+    "campus-english-questions-20261208-0215": "6369f6cbc2e0415a67a732fb72ed742499ecea8d",
+    "campus-english-questions-20261208-0315": "87f988885b3fe159f0ef375208f3d8ac8f8259a2",
+    "campus-english-questions-20261208-0415": "1fc0c22ad4adfa1204f13e7e464fb2d2fecb1725",
+    "campus-english-questions-20261208-0500": "c0311a25c9ac87343206934bf9fb6c352dbb9695",
+    "campus-english-questions-20261208-0530": "235af2d5129e448e18655f12f13a419ced04ddee",
+    "campus-english-questions-20261208-0600": "f64c331cfb27a05f611f3768a52212b6fbba4795",
+    "campus-english-questions-20261208-0630": "d8858018c597e83f1d94fcb709351d222510995a",
+    "campus-english-questions-20261208-0700": "e9682a4acb35f2def88aec412906129598015d72",
+    "campus-english-questions-20261208-0730": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+    "campus-english-questions-20261208-0800": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+    "campus-english-questions-20261208-0830": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+    "campus-english-questions-20261208-0900": "a1bfd675522dd4e944dea757fec5114d4df69431",
+    "campus-english-questions-20261208-0930": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+    "campus-english-questions-20261208-1000": "a7e7e1c824a2182a0ea24737405ddae2cbda367a",
+    "campus-english-questions-20261208-1030": "c20f7e3bc19dc19bb1371cca2ae2c62fe2451b92",
+    "campus-english-questions-20261208-1100": "d998453d109b8e6f4ef14d00848447291e2dac23",
+    "campus-english-questions-20261208-1130": "7c6892fa254ab6c2c24d8fbb6d8e01998a6a4293",
+    "campus-english-questions-20261208-1200": "164887c3c7af1c20b6d3ac83122dc3ab66e6823e",
+    "campus-english-questions-20261208-1230": "86714094d25b9a8bcf681a671488193598f52c10",
+    "campus-english-questions-20261208-1300": "68b3d59f445c9cb5ab966e38f88c707e15b33ec1",
+    "campus-english-questions-20261208-1330": "3ccd2775531d115912632071d5a8e1659f85eb57",
+    "campus-english-questions-20261208-1400": "ef94192ae0ee52575195187726cc221e3204c006",
+    "campus-english-questions-20261208-1430": "713880a6161b6c3816b444ba0f79aa509a638ff4",
+    "campus-english-questions-20261208-1500": "aed4a110225f062cb37b3fe02dc3d0ee311a4548",
+    "campus-english-questions-20261208-1530": "6249de0d0ce2a1ce8118977c2b82fe068265000e",
+    "campus-english-questions-20261208-1600": "105844a28183079e60dd02bc3a8e01ed742e68d4",
+    "campus-english-questions-20261208-1630": "6ec21bdf4098ea8c261884a9dc32ccd5c20840ff",
+    "campus-english-questions-20261208-1700": "f9bbec426b25432362856578087286618677dc77",
+    "campus-english-questions-20261208-1730": "6e9481cde1b8fa881f228c4536e5a2922149ddb8",
+    "campus-english-questions-20261208-1800": "16f8e3c894a52e01fdcca471b40a95e220e4d0a7",
+    "campus-english-questions-20261208-1830": "c0244493ac529a83d835c2e14e758ee376e14e23",
+    "campus-english-questions-20261208-1900": "a5a6d3d1f52fea9f62f2cb64d3099dc3b0987a23",
+    "campus-english-questions-20261208-1930": "d7e8ccd67dda3a5f141fdb257bcc4034820e78ec",
+    "campus-english-questions-20261208-2000": "499e43a8d75fe709d13eac795e38ddf10cd8a34b",
+    "campus-english-questions-20261208-2030": "ce1a8759bed080d8c7310f42a871d9d8252f26cf",
+    "campus-english-questions-20261208-2100": "8edc09ba6467b5772516a0f80208f1a738ab903b",
+    "campus-english-questions-20261208-2130": "59f9daee516e127ba0d156e0f2bea12774ca18ea",
+    "campus-english-questions-20261208-2200": "d8f98e89ae10ef465a4e3331e79f4f2a3bfe6eef",
+    "campus-english-questions-20261208-2230": "a1a98a1491df18e5bf2463372578e269cb08ee66",
+    "campus-english-questions-20261208-2300": "2634227070012851ed1315662ddcaa3c549569bd",
+    "campus-english-questions-20261208-2330": "9196afd5394bd943955154a191ce90c980eacb83",
+    "campus-english-questions-20261209-0000": "394d802509eff3a0166b3049fb77fca7f65e2f81",
+    "campus-english-questions-20261209-0030": "29a698fc6ecaa326e8bdc675b58aaaa9e8b2962f",
+    "campus-english-questions-20261209-0100": "c80254c5a143388482eff190d66fce7b9a3e5b57",
+    "campus-english-questions-20261209-0130": "f0a904f27ad19e28cc14e53097cad375628b8f4b",
+    "campus-english-questions-20261209-0200": "7e169b18522ed22aa37bfbb1ad268904ec950ecc",
+    "campus-english-questions-20261209-0230": "b416d8daf7619c0b3dd896a44cebdeb23f9123b7",
+    "campus-english-questions-20261209-0300": "5f2aabe9e6398a1fb27420af32f04c5f0924c1db"
+  },
+  "integration": {
+    "headwords": 3901,
+    "senses": 3974,
+    "playableQuestions": 8236,
+    "exactOpenCoverageInApprovedCandidate": 3858,
+    "approvedOpenUnion": 6532,
+    "unreviewedProducerRefsAreNotAccepted": true,
+    "sourceComparisonLimit": "核對本專案已可取得的資料；未對全網做原創性保證。"
+  },
+  "productQA": {
+    "separateFromEditorial": "每日目標與連續天數未包含於兩個精確版本，不算既有功能回歸；正式站未改。其他已重現項另記產品 QA。"
+  }
+}

@@ -1,0 +1,1991 @@
+{
+  "snapshot": "2026-12-09T09:00:00Z",
+  "base": "ecd6df9f897d2e75b353342059a3c408228a844f",
+  "sourceCommits": {
+    "entries-20261208-0744": "c124fc529965a978c385b966e2c941dd81af886f",
+    "entries-20261208-2244": "229aafcf3ddb146cd87c5fda977a54d01fbbc5d8",
+    "entries-20261208-2314": "28664c4095b64eb080011c68dec53284b63b5a42",
+    "entries-20261209-0544": "b09f3b8643d9c66b17a15905b3ff2319024dab43",
+    "entries-20261209-0614": "91319a11a087961ddfa55afe9966b75700de818c",
+    "entries-20261209-0644": "0bed789e57ef35defb07432e125e6f412ef6fc3b",
+    "entries-20261209-0714": "ef306c21c7152f1822741c1a94c6ddd3b6b3c1f4",
+    "entries-20261209-0744": "3cdd6dcf0fe25cff726052f8ee95a548800258ad",
+    "entries-20261209-0814": "a86ec0d5e3a7825609693184a45dc6471cf6ef0f",
+    "questions-20261208-0830": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+    "questions-20261209-0600": "bac5d0da25e989860fc3d2bbdff4283053448cc4",
+    "questions-20261209-0630": "6e1ce5d0e0cc28a140d3a1f3112a8a0e126d3ecd",
+    "questions-20261209-0700": "297c6b23f073cd12185886494fda6ab877647f81",
+    "questions-20261209-0730": "5a694b3663f58c8636940729dd59c44a579b7ff2",
+    "questions-20261209-0800": "4e967ae28157ce25cde443f8df0c7fc7ba2b57ff",
+    "questions-20261209-0830": "82018eb60ee62370e100ec87a09d8751a90fb92b"
+  },
+  "stats": {
+    "decisions": {
+      "corrected": 217,
+      "approved": 76,
+      "held": 30
+    },
+    "levels": {
+      "1": 12,
+      "2": 28,
+      "3": 39,
+      "4": 37,
+      "5": 52,
+      "6": 26,
+      "7": 43,
+      "8": 46,
+      "9": 10
+    },
+    "approvedNewSingleWords": 41,
+    "acceptedDistinctWords": 116,
+    "acceptedDistinctExpressions": 125,
+    "addedSenses": 293,
+    "addedQuestions": 586,
+    "heldSenses": 30,
+    "siteHeads": 4394,
+    "siteSenses": 4663,
+    "siteQuestions": 9614,
+    "openExactPlayable": 4209,
+    "openApprovedUnion": 6532
+  },
+  "rows": [
+    {
+      "senseId": "point of view:main",
+      "status": "corrected",
+      "reason": "克漏字題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "throw in the towel:main",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "let alone:main",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "play by ear:perform-without-sheet-music",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "hold water:main",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "split hairs:main",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "shoe:fit-horseshoes-onto-an-animal",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。；字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "middle:the-middle-of-a-period",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。；字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "cheap:shoddy-low-quality",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "hand:round-of-cards",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。；調整干擾選項以排除歧義。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "dismiss:end-legal-case",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。；調整干擾選項以排除歧義。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "clutch:mechanism-joining-engine-and-transmission",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "clutch:group-of-eggs",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。；克漏字題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "discharge:liquid-or-material-released",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "discharge:release-from-hospital-noun",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "temper:degree-of-hardness-in-material",
+      "status": "corrected",
+      "reason": "temper 不單指硬度數值，修正技術定義。；補充加工狀態與材料特性。；例句譯文統一專業用語。；字義題修正語境、中譯及提示。；克漏字題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "flag:lose-momentum-or-energy",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。；字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "angle:seek-indirectly",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "stock:ancestry-or-lineage",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "stock:supporting-main-stem-plant",
+      "status": "approved",
+      "reason": "逐項核對釋義、搭配、雙語及兩道題，通過。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "capital:wealth-not-financial",
+      "status": "corrected",
+      "reason": "使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "capital:punishable-by-death",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "tender:small-boat-serving-larger-one",
+      "status": "approved",
+      "reason": "逐項核對釋義、搭配、雙語及兩道題，通過。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "lean:incline-toward-preference",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "against all odds:main",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "the last straw:main",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "get away with:avoid-punishment",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。；使提示對應實際題幹。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "bring to light:main",
+      "status": "corrected",
+      "reason": "克漏字題修正語境、中譯及提示。；字義題修正語境、中譯及提示。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "suspend:hold-in-liquid-without-dissolving",
+      "status": "approved",
+      "reason": "逐項核對釋義、搭配、雙語及兩道題，通過。",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "one day:sometime-in-future",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "one day:unspecified-day-in-past",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "last night:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；重寫不自然的 all through the hours we slept 並保留前晚的時間線。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "this morning:main",
+      "status": "corrected",
+      "reason": "原譯「上課前十分鐘」可能指開課前，改為課堂最初十分鐘。；將 earlier today 真正寫入題幹；提示不再引用另一題。；讓克漏字題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "so far:up-to-now",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "no longer:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "a little bit:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；替換成能表程度或數量的選項，不再用完整一杯等量詞；中文版對比幅度。；用 spoonful 表量，且與替換的選項保持語法並行。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "in person:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；讓克漏字題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "in a hurry:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "by bus:main",
+      "status": "corrected",
+      "reason": "排除步行等其他合理交通方式；改正 got...rather than drive 的平行結構。；自然使用 on route 搭配，新增站牌線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pick up:collect-person-or-object",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pick up:lift-from-a-surface",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pick up:learn-informally",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pick up:improve-or-increase",
+      "status": "corrected",
+      "reason": "原句沒有上升或下滑方向，補明增加後才能單選。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "put on:dress-oneself-in",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "put on:stage-or-present-an-event",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "put on:gain-body-weight",
+      "status": "corrected",
+      "reason": "把非自然直譯改作恢復原本減輕的體重。；讓字義題解說對應本題的具體線索。；寫出終點體重，確定康復期間是增重；原句雖傾向推斷，仍未明示。；移除 lose / drop / shed 三個近乎同義的選項。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "take off:remove-clothing",
+      "status": "corrected",
+      "reason": "加上泥濘，使 meaning 和 cloze 均各自明確。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "take off:aircraft-leave-ground",
+      "status": "corrected",
+      "reason": "原句跑道淨空後可以起飛或降落；明示已在跑道且等待出發。；移除不自然的 its runway；爬升線索排除降落、停下等選項。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "take off:become-successful-quickly",
+      "status": "corrected",
+      "reason": "補足成功線索，避免只從簽約時間推測結果。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "stay up:remain-awake",
+      "status": "corrected",
+      "reason": "讓 meaning 有獨立的晚於就寢時間線索。；修整「直到午夜以後朋友打電話來」的語序。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "cost an arm and a leg:main",
+      "status": "corrected",
+      "reason": "原先預設節慶機票必然貴，改為本句可驗證的顯著代價。；替換過度相近的極低價選項，避免同構干擾。；使重選項中的折扣和給定情況對照。；以符合語法的不同表達取代彼此近義的原選項；避免折扣可與高價併存。；改用自然的冒號說明高價。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "get cold feet:main",
+      "status": "corrected",
+      "reason": "補足原意願和臨場反轉。；stick to his decision 的所有格不適用複數參賽者。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "go out on a limb:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "land on your feet:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "in a manner of speaking:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；改用不同生活情境，排除例句與考題過度相似。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "all things considered:main",
+      "status": "corrected",
+      "reason": "明示不只一項權衡。；「不考慮費用」也可能支持較快的維修，移除可成立選項。；明說維修更貴，使 on price alone 無法支持結論。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "as a matter of fact:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；英文 my brother 沒有交代年長或年幼；不直接譯為弟弟。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "be in two minds:main",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "chicken:living-farm-bird",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；改為自然描述並以雞冠加強線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "dance:set-of-steps-or-occasion",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pepper:sweet-or-hot-vegetable",
+      "status": "corrected",
+      "reason": "「把椒切」改為臺灣常見詞，加強椒類線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "milk:draw-milk-from-animal",
+      "status": "corrected",
+      "reason": "補足有液體流入桶裡的線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "bottle:container-full",
+      "status": "held",
+      "reason": "bottle 的容器容量例句已有內容衝突，此批沒有快照完全匹配的有效新題組，不整合。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "roof:upper-inside-surface",
+      "status": "approved",
+      "reason": "兩例句、雙題、選項和中譯與義項一致，無確定的語義或文法問題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "clock:notice-or-recognize",
+      "status": "approved",
+      "reason": "兩例句、雙題、選項和中譯與義項一致，無確定的語義或文法問題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "card:playing-card",
+      "status": "approved",
+      "reason": "兩例句、雙題、選項和中譯與義項一致，無確定的語義或文法問題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "quarter:fifteen-minute-time-interval",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。；a half hour to eight 不如 half an hour to eight 自然；用冠詞相容的完整短語。；調整中文自然語序。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "fall:falling-incident",
+      "status": "corrected",
+      "reason": "讓字義題解說對應本題的具體線索。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "bottom:seat-of-body",
+      "status": "corrected",
+      "reason": "修正「重重一屁股摔下去」語序。；原句也可能跌到背部、手肘；明示坐下且腳向前。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "tea:evening-meal",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "dance:social-event-with-dancing",
+      "status": "held",
+      "reason": "此快照未配題；若日後出題，和同批舞蹈義分開，只保留有清楚定義的社交舞會義。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "can:preserve-food-in-can",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "camp:overacted-or-exaggerated-style",
+      "status": "approved",
+      "reason": "兩例句、雙題、選項和中譯與義項一致，無確定的語義或文法問題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "blue:pornographic-or-obscene",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pot:collective-prize-money",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "press:printed-book-publisher",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "rent:tear-in-fabric",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "rock:stagger-or-shock",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "rope:draw-someone-into-an-activity",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "sock:hit-forcefully",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "sport:wear-or-display-proudly",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "stone:remove-fruit-pit",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "wind:follow-a-curving-route",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "winter:spend-winter-in-a-place",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "yellow:become-yellow-with-age",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "piece:written-or-musical-work",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "toll:ring-a-bell-slowly",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "hold:detain-or-delay-travel",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "pitch:dark-sticky-tarry-substance",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "concrete:make-surface-from-concrete",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "labor:work-hard-at-a-task",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "circulate:move-through-a-system",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "circulate:move-among-people-socially",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "polish:refine-a-work-or-skill",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "polish:substance-used-for-shining",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "polish:quality-of-refined-finish",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "draw:finish-with-equal-score",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "hold:rule-in-a-court",
+      "status": "held",
+      "reason": "此快照沒有相符的字義與克漏字題組；不替出題線造新題。",
+      "reviewSlice": "b"
+    },
+    {
+      "senseId": "go back:return-to-a-place",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "go back:date-from-earlier-time",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "go out:leave-home-for-an-activity",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "go out:light-stop-burning-or-shining",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；換用自然、符合兩題的熄滅情境。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "come in:enter-a-place",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；補出邀請進門的線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "come in:be-available-in-form",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；避免 shrink to three sizes 可作工業製程解讀。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "come back:return-to-the-speaker-or-place",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；用自然片語取代 head away / keep going away。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "come back:return-as-memory",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "turn on:start-a-device-or-supply",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "turn off:stop-a-device-or-supply",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；明示停止加熱，排除更換或打開。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "look for:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；補找不到的條件。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "look after:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；英文補照料活動，排除不理會。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "as soon as possible:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "once again:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；修正不自然干擾項，明確排除第一次與最後一次。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "out of town:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；明寫外地而非僅缺席。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "work out:exercise",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；避免 lift weights and work out 重複，補足運動線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "work out:solve-through-thinking",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "work out:turn-out-successfully",
+      "status": "corrected",
+      "reason": "克漏字解析改用自身線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "in the short term:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；以幾天為限排除其他時間選項。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "set in stone:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；改掉 not unconfirmed 雙重否定所致歧義。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "beat around the bush:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；不把慣用語限縮為「不敢」。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "by word of mouth:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；修正「沒打印刷廣告」措辭。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "save face:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；英文 pointed out 與譯文一致。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "the elephant in the room:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "draw the line:set-a-limit",
+      "status": "corrected",
+      "reason": "中文譯得自然並換掉不當搭配。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "at a loss:not-knowing-what-to-do",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；各選項皆可承接分號，保留語意判斷。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "at a loss:with-financial-loss",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；補虧損線索及用語。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "tip of the iceberg:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "two sides of the same coin:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；改掉乾淨公車與空氣僅因果、不直接呈現一體兩面的情境。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "sweep it under the rug:main",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "sign up:register-to-participate",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "box:pack-in-a-box",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；補紙箱及搬家前的動作線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "sand:rub-with-abrasive",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；排除上漆前清洗、上油等可能解。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "drive:private-road-to-building",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；修正英美語域標註與補語。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "bag:pack-in-a-bag",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索；明示裝袋而非秤量。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "bowl:amount-held-in-bowl",
+      "status": "corrected",
+      "reason": "統一專名譯法並用 bowl 與容量相符。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "pick:stringed-instrument-plectrum",
+      "status": "corrected",
+      "reason": "字義題解析改用該題線索。",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "eat out:dine-away-from-home",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "eat up:finish-all-the-food",
+      "status": "corrected",
+      "reason": "固體食物吃光較能呈現 eat up；同步改正解釋與題幹線索。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "eat up:consume-resources",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "eat in:eat-at-home-instead",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "come along:join-trip-or-activity",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "come along:make-progress",
+      "status": "corrected",
+      "reason": "牆頂易解作屋頂，修為可安全到達的上半部。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "drop by:visit-briefly",
+      "status": "corrected",
+      "reason": "drop by 可不接地點，不宜用「不接受詞」解釋。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "fall for:begin-to-love-someone",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "fall for:be-deceived-by",
+      "status": "corrected",
+      "reason": "原題 I did not look into / warn others about 等亦可能成立；改為信以為真的明確事證。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "go after:try-to-get",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "go after:pursue-person-or-animal",
+      "status": "corrected",
+      "reason": "go after 是追趕，不一定已追上；說明與爭取義區隔。； go after 追趕義對比的是爭取事物，不必引入替別人爭取。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "hang around:linger-with-no-particular-purpose",
+      "status": "corrected",
+      "reason": "避免以「不做正事」作帶評價的定義，改為中性的沒有特定目的。；更中性的語義與自然譯文。；解釋不應暗示逗留不正當。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "live on:subsist-on",
+      "status": "corrected",
+      "reason": "用「預算」表達 budget，不把它誤譯為收取的伙食費。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "live on:continue-to-exist",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "pass out:lose-consciousness",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "pass out:distribute-to-each-person",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "run into:meet-unexpectedly",
+      "status": "corrected",
+      "reason": "每次都遇見會使偶遇語感變弱，改用一次非預期事件。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "run into:encounter-difficulty",
+      "status": "corrected",
+      "reason": "條件句原可讓 rule out 等因上下文而讀成預防建議；補足明確的電力不足而發生困難。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "run into:collide-with",
+      "status": "corrected",
+      "reason": "題幹沒有凹痕，撞到也不必然造成凹痕。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "send back:return-to-sender-or-place",
+      "status": "corrected",
+      "reason": "不引用只在另一題出現的退貨標籤。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "try on:put-on-to-check-fit",
+      "status": "corrected",
+      "reason": "不引用另一題才有的試衣間。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "speak up:talk-louder",
+      "status": "corrected",
+      "reason": "不引用另一題才有的遠處聽眾。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "speak up:voice-concerns-openly",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "give away:give-without-payment",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "give away:reveal-unintentionally",
+      "status": "corrected",
+      "reason": "解釋此義包括無意間的洩漏，與「贈送」義區分。；更直接呈現不小心說漏。；「把驚喜洩漏」不自然，改為可從表情猜出。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "for now:temporarily-until-later",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "in a minute:very-soon",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "walk out:leave-in-protest",
+      "status": "corrected",
+      "reason": "junior staff 譯為資歷較淺的員工。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "come apart:separate-into-pieces",
+      "status": "corrected",
+      "reason": "Without the missing screws 語意重複，改為螺絲仍然缺少。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "talk back:answer-rudely",
+      "status": "corrected",
+      "reason": "替換可以合理配合 in a mocking voice 的 apologize，確保唯一。；以可辨識搭配且語意與頂嘴不同的片語，避開「嘲諷地道歉」也能成立。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "under wraps:secret-until-announced",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "have a say:participate-in-decision",
+      "status": "corrected",
+      "reason": "用訂表過程中的發言權對應 have a say in how，比 in the shift schedule 更自然。；使反義選項語法能融入 in 的框架，避免用不完整的 it in。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "come to light:become-known",
+      "status": "corrected",
+      "reason": "改成經查證才明朗的肯定句，排除 go unnoticed 與 stay hidden。；用發現哪些款項未存入帳戶的線索與自然譯文。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "stand in for:substitute-for-person",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "make a case for:argue-in-support-of",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "on the record:attributable-public-statement",
+      "status": "corrected",
+      "reason": "將「同意公開具名引用地」改作能用的新聞採訪義。；自然呈現記者可具名引用。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "at the helm:in-leadership-control",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "a foregone conclusion:outcome-certain-beforehand",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "a double-edged sword:something-with-benefit-and-risk",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "in the teeth of:despite-strong-opposition",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "at a premium:available-at-higher-cost",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "at a premium:in-short-supply",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "in all but name:in-reality-not-in-title",
+      "status": "corrected",
+      "reason": "in all but name 比像社區中心更強；homework clubs 是課後作業小組。；depot 含義未指定是車庫，可改為較清楚的 bus depot。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "by extension:inferred-by-applying-same-principle",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "on the face of it:judging-from-first-impression",
+      "status": "corrected",
+      "reason": "hidden steps 指一開始看不出來的程序，中文不宜硬譯。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "at the margin:in-small-incremental-decisions",
+      "status": "corrected",
+      "reason": "明確說額外一班車收入能否抵銷新增成本。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "with a view to:with-intention-of",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "at length:in-considerable-detail",
+      "status": "corrected",
+      "reason": "discusses at length why 的詞序有標記性，改為在 reports describes 後的自然位置。；避免把 at length 誤讀為修飾 failed。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "in perpetuity:without-time-limit",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "put paid to:end-hope-or-plan",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "the thin end of the wedge:minor-start-leading-to-worse",
+      "status": "corrected",
+      "reason": "a ten-minute shift 不自然，改成原班末尾加出的十分鐘無薪工作。；把搭配 the thin end of the wedge for 改為獨立表語加後續動詞，清楚呈現可能的後果。；改用不同生活情境，排除例句與考題過度相似。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "in the aggregate:looked-at-as-total",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "out of step with:not-aligned-with",
+      "status": "corrected",
+      "reason": "原題未提供任何可辨認衝突的資訊，反義選項同樣合理；加入具體分歧。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "within reason:within-sensible-limits",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "on the mend:recovering-from-illness",
+      "status": "corrected",
+      "reason": "around the block 表示繞鄰近街廓一圈。；eat full meals 指能吃足量餐點，並非一定恢復三餐。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "a bone of contention:subject-of-persistent-dispute",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "be right back:return-very-soon",
+      "status": "approved",
+      "reason": "逐項核對同義範圍、搭配、雙語例句、字義及克漏字；未見需改正之處。",
+      "reviewSlice": "d"
+    },
+    {
+      "senseId": "one at a time:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；原長例與克漏字都用窄橋逐一過橋，改用不同場景",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "on foot:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "in the middle of:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "at the end of:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；兩題情境或搭配需分清，避免題例近重或第二解；去除不自然的名詞替代；干擾項對照 film 時段",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "a pair of:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "out of order:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "get used to:main",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "keep an open mind:main",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "against the grain:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "rest:support-on-a-surface",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解；改用繪畫框支持例，避免整組只示範擱畫筆",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wait:period-of-waiting",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "answer:reply-or-solution",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "bed:garden-plot",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tap:gentle-knock",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "visit:view-a-website",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "head:vegetable-unit",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "back:move-vehicle-in-reverse",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "top:shirt-or-upper-garment",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "side:accompanying-dish",
+      "status": "corrected",
+      "reason": "補語域並移除中文配菜已限一般菜色的矛盾；字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "clear:cloudless-weather",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "catch:become-trapped",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "win:earn-approval",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解；原 rather than lose 有得到或失去兩個過程；改用明確獲得支持場景",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "reserve:protected-habitat",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "cross:breed-varieties-together",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "strike:baseball-count",
+      "status": "corrected",
+      "reason": "好球也包含揮棒落空，並不限於投手把球投入好球帶；字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "express:explicit-permission",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "grant:formal-giving-of-authority",
+      "status": "corrected",
+      "reason": "原題考動詞，與名詞詞性不符且重複既有 grant:allow；以名詞 a grant of authority 考正式授權，不重複動詞義；將錯配的動詞干擾項改成名詞，且明確無法授予所需權限",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "shelter:shield-from-effects",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "credit:believe-a-report",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；此信任某陳述義偏正式，避免與功勞、借貸等常見義混淆",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "dispute:contest-an-assertion",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "commission:formal-appointment",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "critique:evaluate-critically",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "differ:disagree-with-opinion",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "dissolve:disband-an-organization",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "qualify:give-required-credentials",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；本義只教及物用法，不重複既有不及物「符合資格」義",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "subscribe:assent-to-a-view",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "obscure:difficult-to-understand",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "parallel:follow-a-similar-pattern",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "terminal:electrical-contact",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "prospective:future-estimate",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "explicit:graphically-frank",
+      "status": "corrected",
+      "reason": "補足不加遮掩而非單指可見的圖片，繁中明確標露骨",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "on the way:main",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解；舊有時間片語不能與 to 連接；使用可表行程時機的短語",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "just in case:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "from now on:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "for a while:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；原 at once 可說立即去晾；改用與午餐前短暫等候對照的干擾項",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "at once:immediately",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "at once:simultaneously",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "make room for:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "hang on:wait-briefly",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "hang on:hold-firmly",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "back to square one:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "miss the boat:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "spill the beans:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；移去 keep it quiet about them 的搭配衝突和無指涉性別",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "out of hand:uncontrolled",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "out of hand:without-consideration",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "a case in point:main",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "bright:strong-in-color",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "cream:thick-product-for-skin",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "cream:pale-yellowish-white",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "dark:deep-in-color",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "dark:absence-of-light",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "cup:unit-of-volume",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；克漏字題解析補足判斷線索",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "burn:cook-too-much",
+      "status": "corrected",
+      "reason": "釐清燒焦的是鍋底的醬汁，不是鍋子；字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "smoke:preserve-or-flavor-with-smoke",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "salt:add-salt-to",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "brush:clean-with-bristles",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "pocket:put-in-pocket",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；句子改更自然的 put in pocket 場景，不把 jeans 當唯一線索",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "closet:conceal-personal-identity-or-habit",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "commission:bring-equipment-into-operation",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "sanction:give-official-permission",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "sanction:impose-a-penalty",
+      "status": "corrected",
+      "reason": "sanction with a formal penalty 不自然且同義冗餘，改為 sanction for misconduct；字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "temper:heat-treat-metal",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "blank:uncomprehending-expression",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "blank:place-to-fill-in",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "flourish:decorative-or-showy-gesture",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "churn:lose-and-replace-customers",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "churn:make-butter-by-agitation",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "buffer:soften-an-impact",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "buffer:temporarily-store-stream-data",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "hedge:avoid-committing-to-statement",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "yield:investment-return",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "stem:stop-or-slow-a-flow",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wrangle:obtain-through-persuasion",
+      "status": "corrected",
+      "reason": "既說服又希望再說服的時序不自然，改為透過交涉先嘗試取得；字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "sound:measure-water-depth",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "table:submit-for-discussion",
+      "status": "corrected",
+      "reason": "兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "square:multiply-by-itself",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；原句把答案放在式子中且譯成說明句，改自然計算指示",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "swing:influence-an-outcome",
+      "status": "approved",
+      "reason": "原來源拼字與詞性核對；現行已審資料無同義重覆；雙語短長例及兩題審讀通過",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "clean:without-illegal-substances",
+      "status": "corrected",
+      "reason": "陰性表示樣本沒驗出藥物，不能證明從未使用",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "a level playing field:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；兩題情境或搭配需分清，避免題例近重或第二解",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "on balance:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境；句中插入評語後加逗號，避免停頓不清",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "in the pipeline:main",
+      "status": "corrected",
+      "reason": "字義題解析對應本題情境",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "coast:move-without-power",
+      "status": "corrected",
+      "reason": "改正 under its own momentum 搭配。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "coat:cover-with-a-layer",
+      "status": "corrected",
+      "reason": "改寫與短例句高度相似的烤盤上油題。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "coat:outer-garment",
+      "status": "corrected",
+      "reason": "更換與長例句重複的門邊掛外套情境。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "code:set-of-rules-or-standards",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "code:write-computer-instructions",
+      "status": "corrected",
+      "reason": "增加寫程式語境並避免可解作下載計時器的干擾。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "column:regular-article-series",
+      "status": "corrected",
+      "reason": "改寫與園藝長例句過度相像的題幹。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "column:upright-structural-pillar",
+      "status": "corrected",
+      "reason": "以自然名詞替換平放的梁。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "command:strong-control-or-mastery",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "commission:official-board-or-investigation-body",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "commit:do-a-wrongful-act",
+      "status": "corrected",
+      "reason": "明確描述犯案者行為，排除只是通報或調查的解讀。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "company:commercial-business",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "conduct:lead-a-musical-group",
+      "status": "corrected",
+      "reason": "補足指揮訊號，排除可解作加入或採訪。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "conduct:transmit-heat-or-electricity",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "confidence:trust-in-someone-or-something",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "contest:organized-competition",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "control:check-or-reference-in-an-experiment",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "counter:work-surface-or-service-desk",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "court:marked-area-for-a-sport",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "current:flow-of-electric-charge",
+      "status": "corrected",
+      "reason": "使用電學常見詞「導線」，補充封閉電路線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "current:flow-of-water-or-air",
+      "status": "corrected",
+      "reason": "修正譯文漏掉 our。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "cycle:ride-a-bicycle",
+      "status": "corrected",
+      "reason": "後接折疊車及煞車線索，排除走路等合語法選項。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "deck:complete-pack-of-cards",
+      "status": "corrected",
+      "reason": "以可實際操作的抽紅心換掉抽隨機號碼的不明確玩法。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "degree:unit-of-temperature-or-angle",
+      "status": "corrected",
+      "reason": "明確標出攝氏溫度，排除其他量。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "deliver:give-a-speech-or-message",
+      "status": "corrected",
+      "reason": "加上走到麥克風前，排除取消演說。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "demand:consumer-need-for-a-product",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "direct:manage-a-film-or-performance",
+      "status": "corrected",
+      "reason": "排除看、評論或發行短片也合理的原句。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "direct:without-intermediary-or-stop",
+      "status": "corrected",
+      "reason": "用可實際訂位的客運，避免不自然的 booked a route。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "discipline:correct-behavior-through-penalties",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "discipline:self-control-or-orderly-behavior",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "distance:separate-oneself-from-something",
+      "status": "corrected",
+      "reason": "替換 identify oneself from 會衍生辨別語義的選項。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "dock:bring-a-boat-to-a-pier",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "dock:deduct-money-from-pay",
+      "status": "corrected",
+      "reason": "以 dock pay by ten dollars 取代不自然的 dock salary by taking out。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "edge:move-in-small-steps",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "exercise:training-task-or-drill",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "extension:added-part-of-a-building",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "extension:internal-phone-number",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "faculty:mental-or-physical-ability",
+      "status": "approved",
+      "reason": "已核對來源、同詞條義項差異、雙語例句、兩題選項及答案線索。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "faculty:university-division",
+      "status": "corrected",
+      "reason": "調整專有名稱中的大寫位置，讓原字形可直接填入。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "fancy:creative-imagination-or-whim",
+      "status": "corrected",
+      "reason": "例句和釋義對齊短暫的興致，不混入想像力。",
+      "reviewSlice": "owner"
+    },
+    {
+      "senseId": "fast:abstain-from-food",
+      "status": "held",
+      "reason": "與已核准的 fast:go-without-food 均為動詞「禁食」，不另立義項，不變更已使用的 ID。",
+      "reviewSlice": "duplicate"
+    }
+  ]
+}

@@ -1,0 +1,4763 @@
+{
+  "snapshot": "2026-12-09T11:00:00Z",
+  "base": "6bc03a27e086b0fbeaddbe1a3a8f93e14ad4738e",
+  "sourceCommits": {
+    "entries-20261208-0644": "63f855bf0e368564634151b02bca99e2504c1ae0",
+    "entries-20261208-0714": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+    "entries-20261208-0744": "c124fc529965a978c385b966e2c941dd81af886f",
+    "entries-20261209-0844": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+    "entries-20261209-0914": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+    "entries-20261209-1014": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+    "questions-20261208-0700": "e9682a4acb35f2def88aec412906129598015d72",
+    "questions-20261208-0730": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+    "questions-20261208-0800": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+    "questions-20261208-0830": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+    "questions-20261208-0900": "a1bfd675522dd4e944dea757fec5114d4df69431",
+    "questions-20261208-0930": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+    "questions-20261209-0900": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+    "questions-20261209-0930": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+    "questions-20261209-1000": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+    "questions-20261209-1030": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c"
+  },
+  "stats": {
+    "decisions": {
+      "approved": 180,
+      "corrected": 262,
+      "held": 37
+    },
+    "levels": {
+      "1": 5,
+      "2": 17,
+      "3": 24,
+      "4": 25,
+      "5": 122,
+      "6": 89,
+      "7": 55,
+      "8": 58,
+      "9": 47
+    },
+    "approvedNewSingleWords": 246,
+    "acceptedDistinctWords": 260,
+    "acceptedDistinctExpressions": 90,
+    "addedSenses": 442,
+    "addedQuestions": 884,
+    "heldSenses": 37,
+    "siteHeads": 4730,
+    "siteSenses": 5105,
+    "siteQuestions": 10498,
+    "openExactPlayable": 4455,
+    "openApprovedUnion": 6532,
+    "byEntry": {
+      "entries-20261208-0644": 94,
+      "entries-20261208-0714": 97,
+      "entries-20261208-0744": 106,
+      "entries-20261209-0844": 58,
+      "entries-20261209-0914": 46,
+      "entries-20261209-1014": 41
+    }
+  },
+  "rows": [
+    {
+      "senseId": "editor:content-reviewer",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "editor-content-reviewer-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "educate:teach",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "educate-teach-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "education:learning-or-instruction",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "education-learning-or-instruction-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "educational:for-learning",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "educational-for-learning-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "effect:result",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "effect-result-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "effect:bring-about",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "effect-bring-about-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "effective:working-well",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "effective-working-well-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "effective:in-force",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "effective-in-force-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "effectively:successfully",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "effectively-successfully-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "effectively:in-effect",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "effectively-in-effect-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "efficient:using-little-waste",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "efficient-using-little-waste-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "effort:work-or-attempt",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "effort-work-or-attempt-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "egg:animal-egg",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "egg-animal-egg-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "either:one-of-two",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。；字義題修正語境、中譯及提示。",
+      "pairId": "either-one-of-two-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "either:negative-addition",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。",
+      "pairId": "either-negative-addition-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "elderly:older",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "elderly-older-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "elect:choose-by-voting",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "elect-choose-by-voting-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "elect:decide-formally",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "elect-decide-formally-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "election:vote-process",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "election-vote-process-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "electric:powered-by-electricity",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "electric-powered-by-electricity-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "electricity:electric-power",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "electricity-electric-power-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "electronic:using-electronic-devices",
+      "status": "corrected",
+      "reason": "修正繁中例句翻譯。",
+      "pairId": "electronic-using-electronic-devices-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "else:other-or-additional",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "else-other-or-additional-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "email:electronic-message",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "email-electronic-message-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "email:send-electronically",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "email-send-electronically-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "end:last-part",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "end-last-part-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "end:finish",
+      "status": "corrected",
+      "reason": "克漏字題修正語境、中譯及提示。",
+      "pairId": "end-finish-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "sunscreen:sun-protection-product",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "sunscreen-sun-protection-product-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "sunshine:light-from-the-sun",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "sunshine-light-from-the-sun-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "superb:excellent",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "superb-excellent-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "supermarket:large-grocery-store",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "supermarket-large-grocery-store-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "surf:ride-waves",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "surf-ride-waves-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "surf:browse-online",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "surf-browse-online-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "suspicious:distrustful",
+      "status": "corrected",
+      "reason": "使用較明確的「對……起疑」搭配，避免與「看起來可疑」混淆。",
+      "pairId": "suspicious-distrustful-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "suspicious:arousing-suspicion",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "suspicious-arousing-suspicion-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "sweater:knitted-garment",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "sweater-knitted-garment-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tablecloth:table-cover",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "tablecloth-table-cover-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tablet:solid-medicine-dose",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "tablet-solid-medicine-dose-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tablet:touchscreen-computer",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "tablet-touchscreen-computer-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "tag:label",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "tag-label-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tag:label-or-mention",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "tag-label-or-mention-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "tasty:pleasant-to-eat",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "tasty-pleasant-to-eat-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tech:technology",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "tech-technology-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "teen:teenager",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "teen-teenager-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "teller:bank-counter-clerk",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "teller-bank-counter-clerk-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "terrific:excellent",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "terrific-excellent-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "thrill:feeling-of-excitement",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。；調整干擾選項以排除歧義。",
+      "pairId": "thrill-feeling-of-excitement-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "thrill:excite-strongly",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "thrill-excite-strongly-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "thunderstorm:storm-with-thunder",
+      "status": "corrected",
+      "reason": "修正繁中例句翻譯。",
+      "pairId": "thunderstorm-storm-with-thunder-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "tile:flat-covering-piece",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "tile-flat-covering-piece-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "nest:animal-home",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "nest-animal-home-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "nest:fit-inside-each-other",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "nest-fit-inside-each-other-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "nicely:pleasantly-or-well",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "nicely-pleasantly-or-well-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "noble:morally-admirable",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "noble-morally-admirable-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "noble:aristocratic",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "noble-aristocratic-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "noisy:making-a-lot-of-noise",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "noisy-making-a-lot-of-noise-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "onwards:starting-from-a-point",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "onwards-starting-from-a-point-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "painful:causing-hurt",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "painful-causing-hurt-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "pardon:forgive",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "pardon-forgive-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "pardon:request-repetition",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "pardon-request-repetition-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "parenthesis:round-bracket-or-insertion",
+      "status": "corrected",
+      "reason": "修正繁中例句翻譯。；修正括號用語，成對使用時以 in parentheses 表達。",
+      "pairId": "parenthesis-round-bracket-or-insertion-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "pathway:route-to-something",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "pathway-route-to-something-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "physically:relating-to-the-body",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "physically-relating-to-the-body-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "politically:relating-to-politics",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "politically-relating-to-politics-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "positively:favourably",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "positively-favourably-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "positively:used-for-emphasis",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "positively-used-for-emphasis-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "wry:dryly-humorous",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "wry-dryly-humorous-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "wryly:with-ironic-humour",
+      "status": "corrected",
+      "reason": "修正搭配中的斜線順序，副詞搭配清楚。",
+      "pairId": "wryly-with-ironic-humour-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "appal:horrify",
+      "status": "held",
+      "reason": "與基準的 appall 為同義的英式拼法，避免重複計數。",
+      "pairId": "appal-horrify-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "bald:without-hair",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "bald-without-hair-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "baldly:bluntly",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "baldly-bluntly-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "bubbly:lively-and-cheerful",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "bubbly-lively-and-cheerful-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "bubbly:containing-bubbles",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "bubbly-containing-bubbles-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "calorie:energy-unit",
+      "status": "corrected",
+      "reason": "修正繁中例句翻譯。",
+      "pairId": "calorie-energy-unit-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "characterisation:portrayal-of-character",
+      "status": "held",
+      "reason": "與基準的 characterization 同為刻畫主義，英式拼法另列為可補充別名。",
+      "pairId": "characterisation-portrayal-of-character-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "chiselled:sharply-defined",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "chiselled-sharply-defined-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "compliantly:in-an-obedient-way",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "compliantly-in-an-obedient-way-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "demo:demonstration",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "demo-demonstration-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "ecstatically:with-overwhelming-joy",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "ecstatically-with-overwhelming-joy-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "exuberance:lively-enthusiasm",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "exuberance-lively-enthusiasm-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "euphoric:intensely-happy",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "euphoric-intensely-happy-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "euphorically:with-intense-joy",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "euphorically-with-intense-joy-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "fabrication:false-story",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "fabrication-false-story-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "fabrication:manufacture",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "fabrication-manufacture-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "familiarise:make-familiar",
+      "status": "held",
+      "reason": "與基準的 familiarize 為同義的英式拼法。",
+      "pairId": "familiarise-make-familiar-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a"
+    },
+    {
+      "senseId": "figuratively:non-literally",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "figuratively-non-literally-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "formidably:in-an-intimidating-way",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "formidably-in-an-intimidating-way-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "headmistress:woman-school-head",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "headmistress-woman-school-head-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "homestead:farm-home-and-land",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "homestead-farm-home-and-land-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "hysterical:emotionally-out-of-control",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "hysterical-emotionally-out-of-control-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "hysterical:extremely-funny",
+      "status": "corrected",
+      "reason": "字義題修正語境、中譯及提示。",
+      "pairId": "hysterical-extremely-funny-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "idle:not-in-use",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。",
+      "pairId": "idle-not-in-use-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "idle:run-without-moving",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "idle-run-without-moving-20261208-0730",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+    },
+    {
+      "senseId": "imperceptibly:too-slightly-to-notice",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "imperceptibly-too-slightly-to-notice-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "indignant:angry-at-unfairness",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "indignant-angry-at-unfairness-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "at least:not-less-than",
+      "status": "corrected",
+      "reason": "調整干擾選項以排除歧義。；字義題修正語境、中譯及提示。",
+      "pairId": "at-least-not-less-than-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "out of the blue:unexpectedly",
+      "status": "approved",
+      "reason": "已核對釋義、搭配、雙語例句及兩題。",
+      "pairId": "out-of-the-blue-unexpectedly-20261208-0700",
+      "entrySnapshot": "63f855bf0e368564634151b02bca99e2504c1ae0",
+      "reviewSlice": "a",
+      "questionSnapshot": "e9682a4acb35f2def88aec412906129598015d72"
+    },
+    {
+      "senseId": "enemy:opponent",
+      "status": "corrected",
+      "reason": "原 cloze 的 an 讓只有開頭元音的 enemy 可選；改同一冠詞相容的干擾詞",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "enemy-opponent-20261208-0730"
+    },
+    {
+      "senseId": "enough:sufficient",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "enough-sufficient-20261208-0730"
+    },
+    {
+      "senseId": "establishment:founding",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "establishment-founding-20261208-0730"
+    },
+    {
+      "senseId": "establishment:business-or-institution",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "establishment-business-or-institution-20261208-0800"
+    },
+    {
+      "senseId": "even:surprising-emphasis",
+      "status": "corrected",
+      "reason": "補足與本題直接相關的辨識線索",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "even-surprising-emphasis-20261208-0730"
+    },
+    {
+      "senseId": "even:level-or-uniform",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "even-level-or-uniform-20261208-0800"
+    },
+    {
+      "senseId": "even:divisible-by-two",
+      "status": "corrected",
+      "reason": "原 negative 與 even 同屬可重疊的數值分類，限定答題範圍為正數；改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "even-divisible-by-two-20261208-0800"
+    },
+    {
+      "senseId": "evening:late-part-of-day",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "evening-late-part-of-day-20261208-0730"
+    },
+    {
+      "senseId": "event:occasion",
+      "status": "corrected",
+      "reason": "活動義與普通「發生的事件」未用同樣語境；聚焦活動與特定場合",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "event-occasion-20261208-0730"
+    },
+    {
+      "senseId": "ever:at-any-time",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "ever-at-any-time-20261208-0730"
+    },
+    {
+      "senseId": "every:all-individuals",
+      "status": "corrected",
+      "reason": "讓選項和各題的單數名詞搭配；保留總攝全部而不漏的唯一判斷；補足與本題直接相關的辨識線索",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "every-all-individuals-20261208-0730"
+    },
+    {
+      "senseId": "everybody:all-people",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "everybody-all-people-20261208-0730"
+    },
+    {
+      "senseId": "everyone:all-people",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "everyone-all-people-20261208-0730"
+    },
+    {
+      "senseId": "everything:all-things",
+      "status": "corrected",
+      "reason": "anything 可指櫃中任何項目，改成收納完整清單並換不涵蓋全部的選項；清除 anything 造成的兩個自然讀法",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "everything-all-things-20261208-0730"
+    },
+    {
+      "senseId": "everywhere:in-all-places",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "everywhere-in-all-places-20261208-0730"
+    },
+    {
+      "senseId": "evil:morally-wicked",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "evil-morally-wicked-20261208-0730"
+    },
+    {
+      "senseId": "evil:moral-wrong",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "evil-moral-wrong-20261208-0800"
+    },
+    {
+      "senseId": "exactly:precisely",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "exactly-precisely-20261208-0730"
+    },
+    {
+      "senseId": "exam:test",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "exam-test-20261208-0730"
+    },
+    {
+      "senseId": "examination:test",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "examination-test-20261208-0730"
+    },
+    {
+      "senseId": "examination:careful-inspection",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "examination-careful-inspection-20261208-0800"
+    },
+    {
+      "senseId": "example:illustration",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "example-illustration-20261208-0730"
+    },
+    {
+      "senseId": "excellent:very-good",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "excellent-very-good-20261208-0730"
+    },
+    {
+      "senseId": "except:excluding",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "except-excluding-20261208-0730"
+    },
+    {
+      "senseId": "extra:additional",
+      "status": "corrected",
+      "reason": "例句主要為形容詞，兩盒題是名詞省略；搭配標明另可作副詞",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "extra-additional-20261208-0730"
+    },
+    {
+      "senseId": "eye:organ-of-sight",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "eye-organ-of-sight-20261208-0730"
+    },
+    {
+      "senseId": "eye:watch-attentively",
+      "status": "corrected",
+      "reason": "原整晚觀看畫作情境不自然，改用欲取／審視對象的 eye 用法",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "eye-watch-attentively-20261208-0800"
+    },
+    {
+      "senseId": "face:front-of-head",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "face-front-of-head-20261208-0730"
+    },
+    {
+      "senseId": "face:deal-with",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "face-deal-with-20261208-0800"
+    },
+    {
+      "senseId": "face:be-directed-towards",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "face-be-directed-towards-20261208-0800"
+    },
+    {
+      "senseId": "fact:true-piece-of-information",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fact-true-piece-of-information-20261208-0730"
+    },
+    {
+      "senseId": "fail:not-succeed",
+      "status": "corrected",
+      "reason": "remember to reach the passing score 可作不恰當策略解讀；換成相反、形式相容的選項",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fail-not-succeed-20261208-0730"
+    },
+    {
+      "senseId": "fail:stop-working",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fail-stop-working-20261208-0800"
+    },
+    {
+      "senseId": "fair:just",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fair-just-20261208-0730"
+    },
+    {
+      "senseId": "fair:exhibition",
+      "status": "corrected",
+      "reason": "原 careers fair 用英式複數，補語域；改用常見 job fair 重點是有多家公司攤位",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fair-exhibition-20261208-0800"
+    },
+    {
+      "senseId": "faithfully:loyally-or-accurately",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重；兼顧忠誠和準確兩種語境，移除只適用於一種的鬆散原文選項",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "faithfully-loyally-or-accurately-20261208-0730"
+    },
+    {
+      "senseId": "timer:time-counting-device",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "timer-time-counting-device-20261208-0730"
+    },
+    {
+      "senseId": "toiletry:personal-care-item",
+      "status": "corrected",
+      "reason": "補明確盥洗物品，排除洗手臺旁也可能有紀念品的理解",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "toiletry-personal-care-item-20261208-0730"
+    },
+    {
+      "senseId": "tomato:edible-fruit",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "tomato-edible-fruit-20261208-0730"
+    },
+    {
+      "senseId": "towel:absorbent-cloth",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "towel-absorbent-cloth-20261208-0730"
+    },
+    {
+      "senseId": "trainer:person-who-trains",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "trainer-person-who-trains-20261208-0730"
+    },
+    {
+      "senseId": "trainer:sports-shoe",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "trainer-sports-shoe-20261208-0800"
+    },
+    {
+      "senseId": "translator:person-who-translates",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "translator-person-who-translates-20261208-0730"
+    },
+    {
+      "senseId": "trash:rubbish",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "trash-rubbish-20261208-0730"
+    },
+    {
+      "senseId": "tray:flat-carrier",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "tray-flat-carrier-20261208-0730"
+    },
+    {
+      "senseId": "tuition:school-fees",
+      "status": "corrected",
+      "reason": "學費義 tuition 單獨使用尤北美，英式仍常用 tuition fees",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "tuition-school-fees-20261208-0730"
+    },
+    {
+      "senseId": "tuition:instruction",
+      "status": "corrected",
+      "reason": "tuition fee 單數裸名詞不適合句法，改以可接受但不符當面教學的字詞對照",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "tuition-instruction-20261208-0800"
+    },
+    {
+      "senseId": "tuna:fish-or-food",
+      "status": "corrected",
+      "reason": "可用 cooked tofu/chicken 等詞與 lemon 搭配，補鮪魚辨識線索",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "tuna-fish-or-food-20261208-0730"
+    },
+    {
+      "senseId": "tunnel:underground-passage",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "tunnel-underground-passage-20261208-0730"
+    },
+    {
+      "senseId": "turnover:staff-change",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "turnover-staff-change-20261208-0730"
+    },
+    {
+      "senseId": "turnover:total-sales",
+      "status": "corrected",
+      "reason": "依原繁中補明營業額是英式常見語域",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "turnover-total-sales-20261208-0800"
+    },
+    {
+      "senseId": "unattended:without-supervision",
+      "status": "corrected",
+      "reason": "locked 或 labelled 與有無照看可並存，改用直接對照有人照看的選項",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "unattended-without-supervision-20261208-0730"
+    },
+    {
+      "senseId": "unavailable:not-obtainable",
+      "status": "corrected",
+      "reason": "僅說房間在下午時，unused 或 available 都可能，補被佔用線索",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "unavailable-not-obtainable-20261208-0730"
+    },
+    {
+      "senseId": "uncomfortable:not-comfortable",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "uncomfortable-not-comfortable-20261208-0730"
+    },
+    {
+      "senseId": "execute:carry-out",
+      "status": "corrected",
+      "reason": "musicians sequence 用法過泛，改用可見的 plan-to-action 語境",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "execute-carry-out-20261208-0730"
+    },
+    {
+      "senseId": "execution:carrying-out",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "execution-carrying-out-20261208-0730"
+    },
+    {
+      "senseId": "exploit:take-unfair-advantage",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "exploit-take-unfair-advantage-20261208-0730"
+    },
+    {
+      "senseId": "exploit:make-use-of",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "exploit-make-use-of-20261208-0800"
+    },
+    {
+      "senseId": "exploit:notable-achievement",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "exploit-notable-achievement-20261208-0800"
+    },
+    {
+      "senseId": "genetically:in-terms-of-genes",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "genetically-in-terms-of-genes-20261208-0730"
+    },
+    {
+      "senseId": "goat:animal",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "goat-animal-20261208-0730"
+    },
+    {
+      "senseId": "goodness:kindness-or-good-quality",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "goodness-kindness-or-good-quality-20261208-0730"
+    },
+    {
+      "senseId": "par:expected-standard",
+      "status": "corrected",
+      "reason": "標準水準與高爾夫義不同，本項不混入未練習的高爾夫用法；補足與本題直接相關的辨識線索",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "par-expected-standard-20261208-0730"
+    },
+    {
+      "senseId": "progressive:gradual",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "progressive-gradual-20261208-0730"
+    },
+    {
+      "senseId": "progressive:supports-reform",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "progressive-supports-reform-20261208-0800"
+    },
+    {
+      "senseId": "exuberantly:with-enthusiasm",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "exuberantly-with-enthusiasm-20261208-0730"
+    },
+    {
+      "senseId": "fabulously:extremely-well",
+      "status": "corrected",
+      "reason": "成功程度用招生和銷售目標雙超標線索，避免只比主辦人原先低期待更好",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fabulously-extremely-well-20261208-0730"
+    },
+    {
+      "senseId": "facial:relating-to-the-face",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重 整合複核補上與題幹相符的解題線索。",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "facial-relating-to-the-face-20261208-0730"
+    },
+    {
+      "senseId": "facial:skin-care-treatment",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "facial-skin-care-treatment-20261208-0800"
+    },
+    {
+      "senseId": "fanatic:extreme-enthusiast",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fanatic-extreme-enthusiast-20261208-0730"
+    },
+    {
+      "senseId": "fanatically:with-extreme-zeal",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fanatically-with-extreme-zeal-20261208-0730"
+    },
+    {
+      "senseId": "farce:comic-play",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "farce-comic-play-20261208-0730"
+    },
+    {
+      "senseId": "farce:ridiculous-situation",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "farce-ridiculous-situation-20261208-0800"
+    },
+    {
+      "senseId": "favourably:with-approval",
+      "status": "corrected",
+      "reason": "中文好評地不自然；保留兩種常見搭配及英美拼字標記；critically 可以表示深入評析且仍是肯定，改用必然不相稱的選項",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "favourably-with-approval-20261208-0730"
+    },
+    {
+      "senseId": "ferocious:fierce-or-intense",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "ferocious-fierce-or-intense-20261208-0730"
+    },
+    {
+      "senseId": "ferociously:fiercely",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "ferociously-fiercely-20261208-0730"
+    },
+    {
+      "senseId": "fiddle:violin",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fiddle-violin-20261208-0730"
+    },
+    {
+      "senseId": "fiddle:handle-idly-or-adjust",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fiddle-handle-idly-or-adjust-20261208-0800"
+    },
+    {
+      "senseId": "fiddler:violin-player",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fiddler-violin-player-20261208-0730"
+    },
+    {
+      "senseId": "fiddly:awkward-and-delicate",
+      "status": "corrected",
+      "reason": "調整繁中語意使之對應原句",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fiddly-awkward-and-delicate-20261208-0730"
+    },
+    {
+      "senseId": "fiercely:intensely",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "fiercely-intensely-20261208-0730"
+    },
+    {
+      "senseId": "indignantly:with-righteous-anger",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indignantly-with-righteous-anger-20261208-0730"
+    },
+    {
+      "senseId": "individualism:emphasis-on-independence",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "individualism-emphasis-on-independence-20261208-0730"
+    },
+    {
+      "senseId": "indolence:habitual-laziness",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indolence-habitual-laziness-20261208-0730"
+    },
+    {
+      "senseId": "indolent:habitually-lazy",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indolent-habitually-lazy-20261208-0730"
+    },
+    {
+      "senseId": "inducement:incentive",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "inducement-incentive-20261208-0730"
+    },
+    {
+      "senseId": "indulge:allow-oneself-a-pleasure",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indulge-allow-oneself-a-pleasure-20261208-0730"
+    },
+    {
+      "senseId": "indulge:give-in-to-wishes",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "indulge-give-in-to-wishes-20261208-0800"
+    },
+    {
+      "senseId": "indulgence:pleasure-or-permission",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indulgence-pleasure-or-permission-20261208-0730"
+    },
+    {
+      "senseId": "indulgently:leniently",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "indulgently-leniently-20261208-0730"
+    },
+    {
+      "senseId": "inert:inactive-or-unreactive",
+      "status": "corrected",
+      "reason": "volatile 物質可不易反應且揮發性高；改成直接對立而非可並存的特性",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "inert-inactive-or-unreactive-20261208-0730"
+    },
+    {
+      "senseId": "inexorably:unstoppably",
+      "status": "corrected",
+      "reason": "原時鐘比喻 drift behind 不自然，補長期趨勢和無法阻止的對照",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "inexorably-unstoppably-20261208-0730"
+    },
+    {
+      "senseId": "infallible:incapable-of-error",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "infallible-incapable-of-error-20261208-0730"
+    },
+    {
+      "senseId": "infernal:extremely-annoying",
+      "status": "corrected",
+      "reason": "改用有區別的語境，避免長例、字義或克漏字近重",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "infernal-extremely-annoying-20261208-0730"
+    },
+    {
+      "senseId": "ingenuously:openly-and-innocently",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "ingenuously-openly-and-innocently-20261208-0730"
+    },
+    {
+      "senseId": "as a rule:usually",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "as-a-rule-usually-20261208-0730"
+    },
+    {
+      "senseId": "take into account:consider-as-factor",
+      "status": "approved",
+      "reason": "核對指定來源拼字、常用詞性及地區用法；逐讀雙語短長例、兩題與解析，無須修改",
+      "provenance": {
+        "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+        "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19"
+      },
+      "reviewSlice": "b",
+      "entrySnapshot": "fe66900199546ccddfbfb30da506fdaeacc8ebde",
+      "questionSnapshot": "dd8e642bf702bf8bf49160a6f7f71124e0f8ff19",
+      "pairId": "take-into-account-consider-as-factor-20261208-0730"
+    },
+    {
+      "senseId": "fall:drop-down",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；校正干擾項是同類詞且不形成第二解。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fall-drop-down-20261208-0800"
+    },
+    {
+      "senseId": "fall:decrease",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fall-decrease-20261208-0830"
+    },
+    {
+      "senseId": "fall:autumn",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fall-autumn-20261208-0830"
+    },
+    {
+      "senseId": "false:untrue",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "false-untrue-20261208-0800"
+    },
+    {
+      "senseId": "family:relatives",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "family-relatives-20261208-0800"
+    },
+    {
+      "senseId": "family:related-group",
+      "status": "corrected",
+      "reason": "修正克漏字歧義或英文句型；校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "family-related-group-20261208-0830"
+    },
+    {
+      "senseId": "famous:well-known",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；校正干擾項是同類詞且不形成第二解；補該題解析。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "famous-well-known-20261208-0800"
+    },
+    {
+      "senseId": "fan:enthusiast",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fan-enthusiast-20261208-0800"
+    },
+    {
+      "senseId": "fan:air-moving-device",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fan-air-moving-device-20261208-0830"
+    },
+    {
+      "senseId": "fancy:elaborate",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fancy-elaborate-20261208-0800"
+    },
+    {
+      "senseId": "fancy:feel-like",
+      "status": "corrected",
+      "reason": "修正克漏字歧義或英文句型。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fancy-feel-like-20261208-0830"
+    },
+    {
+      "senseId": "fantastic:excellent",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fantastic-excellent-20261208-0800"
+    },
+    {
+      "senseId": "far:distant",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "far-distant-20261208-0800"
+    },
+    {
+      "senseId": "far:much",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "far-much-20261208-0830"
+    },
+    {
+      "senseId": "farm:agricultural-property",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "farm-agricultural-property-20261208-0800"
+    },
+    {
+      "senseId": "farm:grow-or-raise",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "farm-grow-or-raise-20261208-0830"
+    },
+    {
+      "senseId": "farmer:agricultural-worker",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "farmer-agricultural-worker-20261208-0800"
+    },
+    {
+      "senseId": "fast:quick-adjective",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fast-quick-adjective-20261208-0800"
+    },
+    {
+      "senseId": "fast:quickly",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fast-quickly-20261208-0830"
+    },
+    {
+      "senseId": "fast:abstain-from-food",
+      "status": "held",
+      "reason": "舊核准版 fast:go-without-food 已教相同動詞禁食義，保留已上線的較早級別與穩定 ID。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c"
+    },
+    {
+      "senseId": "fat:lipid-in-food-or-body",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fat-lipid-in-food-or-body-20261208-0800"
+    },
+    {
+      "senseId": "fat:having-much-body-fat",
+      "status": "corrected",
+      "reason": "校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fat-having-much-body-fat-20261208-0830"
+    },
+    {
+      "senseId": "father:male-parent",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；修正克漏字歧義或英文句型。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "father-male-parent-20261208-0800"
+    },
+    {
+      "senseId": "feel:experience-a-feeling",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "feel-experience-a-feeling-20261208-0800"
+    },
+    {
+      "senseId": "feel:touch-to-check",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "feel-touch-to-check-20261208-0830"
+    },
+    {
+      "senseId": "female:of-the-female-sex",
+      "status": "corrected",
+      "reason": "校正干擾項是同類詞且不形成第二解；補雄雌對照。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "female-of-the-female-sex-20261208-0800"
+    },
+    {
+      "senseId": "few:not-many",
+      "status": "corrected",
+      "reason": "校正干擾項是同類詞且不形成第二解；區分 few 與 a few。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "few-not-many-20261208-0800"
+    },
+    {
+      "senseId": "fight:struggle-against-or-for",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fight-struggle-against-or-for-20261208-0800"
+    },
+    {
+      "senseId": "fight:conflict",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fight-conflict-20261208-0830"
+    },
+    {
+      "senseId": "fill:main",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fill-main-20261208-0800"
+    },
+    {
+      "senseId": "film:motion-picture",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "film-motion-picture-20261208-0800"
+    },
+    {
+      "senseId": "film:thin-layer",
+      "status": "corrected",
+      "reason": "校正干擾項是同類詞且不形成第二解；自然譯出表面鹽層。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "film-thin-layer-20261208-0830"
+    },
+    {
+      "senseId": "film:photographic-material",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "film-photographic-material-20261208-0830"
+    },
+    {
+      "senseId": "film:record-video",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "film-record-video-20261208-0830"
+    },
+    {
+      "senseId": "final:last",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "final-last-20261208-0800"
+    },
+    {
+      "senseId": "final:championship-round",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "final-championship-round-20261208-0830"
+    },
+    {
+      "senseId": "final:end-of-term-exam",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "final-end-of-term-exam-20261208-0830"
+    },
+    {
+      "senseId": "finally:main",
+      "status": "corrected",
+      "reason": "修正克漏字歧義或英文句型；校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "finally-main-20261208-0800"
+    },
+    {
+      "senseId": "find:discover",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "find-discover-20261208-0800"
+    },
+    {
+      "senseId": "find:judge-as",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "find-judge-as-20261208-0830"
+    },
+    {
+      "senseId": "fine:acceptable-or-well",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "fine-acceptable-or-well-20261208-0800"
+    },
+    {
+      "senseId": "fine:small-or-delicate",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fine-small-or-delicate-20261208-0830"
+    },
+    {
+      "senseId": "fine:monetary-penalty",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fine-monetary-penalty-20261208-0830"
+    },
+    {
+      "senseId": "fine:impose-penalty",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0830",
+      "reviewSlice": "c",
+      "questionSnapshot": "9c17e93bbde7fd1d82eda831049901a5cb918157",
+      "pairId": "fine-impose-penalty-20261208-0830"
+    },
+    {
+      "senseId": "finger:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "finger-main-20261208-0800"
+    },
+    {
+      "senseId": "underground:below-ground",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "underground-below-ground-20261208-0800"
+    },
+    {
+      "senseId": "underground:below-ground-or-secret",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0900",
+      "reviewSlice": "c",
+      "questionSnapshot": "a1bfd675522dd4e944dea757fec5114d4df69431",
+      "pairId": "underground-below-ground-or-secret-20261208-0900"
+    },
+    {
+      "senseId": "underline:main",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "underline-main-20261208-0800"
+    },
+    {
+      "senseId": "underway:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "underway-main-20261208-0800"
+    },
+    {
+      "senseId": "unexpected:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unexpected-main-20261208-0800"
+    },
+    {
+      "senseId": "unfamiliar:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unfamiliar-main-20261208-0800"
+    },
+    {
+      "senseId": "unhappy:main",
+      "status": "corrected",
+      "reason": "統一不滿義的自然譯法。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unhappy-main-20261208-0800"
+    },
+    {
+      "senseId": "unlimited:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unlimited-main-20261208-0800"
+    },
+    {
+      "senseId": "unload:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unload-main-20261208-0800"
+    },
+    {
+      "senseId": "unnecessary:main",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unnecessary-main-20261208-0800"
+    },
+    {
+      "senseId": "unpaid:main",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unpaid-main-20261208-0800"
+    },
+    {
+      "senseId": "unpleasant:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unpleasant-main-20261208-0800"
+    },
+    {
+      "senseId": "unreliable:main",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unreliable-main-20261208-0800"
+    },
+    {
+      "senseId": "unspecified:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unspecified-main-20261208-0800"
+    },
+    {
+      "senseId": "unsure:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unsure-main-20261208-0800"
+    },
+    {
+      "senseId": "unused:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "unused-main-20261208-0800"
+    },
+    {
+      "senseId": "upcoming:main",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "upcoming-main-20261208-0800"
+    },
+    {
+      "senseId": "upgrade:improve-to-a-higher-standard",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "upgrade-improve-to-a-higher-standard-20261208-0800"
+    },
+    {
+      "senseId": "upgrade:improvement-or-higher-class",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0900",
+      "reviewSlice": "c",
+      "questionSnapshot": "a1bfd675522dd4e944dea757fec5114d4df69431",
+      "pairId": "upgrade-improvement-or-higher-class-20261208-0900"
+    },
+    {
+      "senseId": "upstairs:on-an-upper-floor",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "upstairs-on-an-upper-floor-20261208-0800"
+    },
+    {
+      "senseId": "urgent:main",
+      "status": "corrected",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。 整合複核補上與題幹相符的解題線索。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "urgent-main-20261208-0800"
+    },
+    {
+      "senseId": "urgently:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "urgently-main-20261208-0800"
+    },
+    {
+      "senseId": "vacancy:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "vacancy-main-20261208-0800"
+    },
+    {
+      "senseId": "vacant:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "vacant-main-20261208-0800"
+    },
+    {
+      "senseId": "vacate:main",
+      "status": "corrected",
+      "reason": "中文補出租約及房客語境。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "vacate-main-20261208-0800"
+    },
+    {
+      "senseId": "vacation:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "vacation-main-20261208-0800"
+    },
+    {
+      "senseId": "vacuum:space-without-matter",
+      "status": "corrected",
+      "reason": "長例句與聲音克漏字分開。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "vacuum-space-without-matter-20261208-0800"
+    },
+    {
+      "senseId": "vacuum:cleaning-appliance",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0900",
+      "reviewSlice": "c",
+      "questionSnapshot": "a1bfd675522dd4e944dea757fec5114d4df69431",
+      "pairId": "vacuum-cleaning-appliance-20261208-0900"
+    },
+    {
+      "senseId": "vacuum:clean-with-suction",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0930",
+      "reviewSlice": "c",
+      "questionSnapshot": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+      "pairId": "vacuum-clean-with-suction-20261208-0930"
+    },
+    {
+      "senseId": "validate:main",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "validate-main-20261208-0800"
+    },
+    {
+      "senseId": "firewall:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "firewall-main-20261208-0800"
+    },
+    {
+      "senseId": "harass:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "harass-main-20261208-0800"
+    },
+    {
+      "senseId": "harassment:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "harassment-main-20261208-0800"
+    },
+    {
+      "senseId": "hedgehog:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hedgehog-main-20261208-0800"
+    },
+    {
+      "senseId": "heifer:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "heifer-main-20261208-0800"
+    },
+    {
+      "senseId": "hence:therefore",
+      "status": "corrected",
+      "reason": "修正克漏字歧義或英文句型；校正干擾項是同類詞且不形成第二解。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hence-therefore-20261208-0800"
+    },
+    {
+      "senseId": "hence:from-now",
+      "status": "corrected",
+      "reason": "修正生硬譯文並標正式用法。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0930",
+      "reviewSlice": "c",
+      "questionSnapshot": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+      "pairId": "hence-from-now-20261208-0930"
+    },
+    {
+      "senseId": "heroine:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "heroine-main-20261208-0800"
+    },
+    {
+      "senseId": "hibernation:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hibernation-main-20261208-0800"
+    },
+    {
+      "senseId": "honk:main",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "honk-main-20261208-0800"
+    },
+    {
+      "senseId": "hostess:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hostess-main-20261208-0800"
+    },
+    {
+      "senseId": "hostile:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hostile-main-20261208-0800"
+    },
+    {
+      "senseId": "hostility:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hostility-main-20261208-0800"
+    },
+    {
+      "senseId": "humble:main",
+      "status": "corrected",
+      "reason": "使兩道練習與詞條範圍一致，必要時替換未受覆蓋的長例句。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "humble-main-20261208-0800"
+    },
+    {
+      "senseId": "hypocrite:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hypocrite-main-20261208-0800"
+    },
+    {
+      "senseId": "hypocritical:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "hypocritical-main-20261208-0800"
+    },
+    {
+      "senseId": "immense:main",
+      "status": "corrected",
+      "reason": "補足字義題線索及對應譯文；選項可同時修飾壓力與空間規模。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "immense-main-20261208-0800"
+    },
+    {
+      "senseId": "ingratiate:main",
+      "status": "corrected",
+      "reason": "排除不可用的 occupy 反身搭配，語境以討好和疏遠相對。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "ingratiate-main-20261208-0800"
+    },
+    {
+      "senseId": "ingratiating:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "ingratiating-main-20261208-0800"
+    },
+    {
+      "senseId": "interrogate:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "interrogate-main-20261208-0800"
+    },
+    {
+      "senseId": "interrogation:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "interrogation-main-20261208-0800"
+    },
+    {
+      "senseId": "kinetically:main",
+      "status": "corrected",
+      "reason": "避免 kinetically slow 當教學主要搭配。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "kinetically-main-20261208-0800"
+    },
+    {
+      "senseId": "lamentation:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "lamentation-main-20261208-0800"
+    },
+    {
+      "senseId": "legion:large-body",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "legion-large-body-20261208-0800"
+    },
+    {
+      "senseId": "legion:very-numerous",
+      "status": "corrected",
+      "reason": "補慣用位置和語域。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0930",
+      "reviewSlice": "c",
+      "questionSnapshot": "508731b5a227ee524648a5d2e6a361c997e06ee0",
+      "pairId": "legion-very-numerous-20261208-0930"
+    },
+    {
+      "senseId": "luridly:main",
+      "status": "corrected",
+      "reason": "只保留雙題有考到的聳動描述義。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "luridly-main-20261208-0800"
+    },
+    {
+      "senseId": "magnanimously:main",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "magnanimously-main-20261208-0800"
+    },
+    {
+      "senseId": "materialisation:main",
+      "status": "corrected",
+      "reason": "標註美式變體。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "materialisation-main-20261208-0800"
+    },
+    {
+      "senseId": "materialise:main",
+      "status": "corrected",
+      "reason": "範例聚焦雙題考到的實現／到位義，保留英美拼法。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "materialise-main-20261208-0800"
+    },
+    {
+      "senseId": "paralyse:main",
+      "status": "corrected",
+      "reason": "標註美式變體。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "paralyse-main-20261208-0800"
+    },
+    {
+      "senseId": "at short notice:with-little-warning",
+      "status": "corrected",
+      "reason": "移除無法實際代入的人稱占位詞。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "at-short-notice-with-little-warning-20261208-0800"
+    },
+    {
+      "senseId": "get the hang of:learn-the-trick",
+      "status": "approved",
+      "reason": "兩例句及雙題與原義一致，文法、譯文和三個干擾項通過。",
+      "entrySnapshot": "c124fc529965a978c385b966e2c941dd81af886f",
+      "questionBatch": "20261208-0800",
+      "reviewSlice": "c",
+      "questionSnapshot": "d79495ab848b34d2eeea9d9276caf7babb30ce05",
+      "pairId": "get-the-hang-of-learn-the-trick-20261208-0800"
+    },
+    {
+      "senseId": "at work:at-place-of-employment",
+      "status": "corrected",
+      "reason": "將不自然的中文「打到麵包店找」改為打電話，英文也明示。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "at-work-at-place-of-employment-20261209-0900"
+    },
+    {
+      "senseId": "at work:actively-causing-an-effect",
+      "status": "corrected",
+      "reason": "加入變色線索，排除反應暫停。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "at-work-actively-causing-an-effect-20261209-0900"
+    },
+    {
+      "senseId": "on sale:being-sold-at-a-discount",
+      "status": "corrected",
+      "reason": "用 at forty percent off 表示特價幅度。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "on-sale-being-sold-at-a-discount-20261209-0900"
+    },
+    {
+      "senseId": "on sale:available-to-buy",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。；buy a seat 改成買演唱會票，與開賣語境一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "on-sale-available-to-buy-20261209-0900"
+    },
+    {
+      "senseId": "get dressed:put-on-clothes",
+      "status": "corrected",
+      "reason": "brother 未指定排行，不譯弟弟。；與兩題穿衣目標建立對照，移除 in your clean shirt 前容易不通的選項。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "get-dressed-put-on-clothes-20261209-0900"
+    },
+    {
+      "senseId": "move in:begin-living-in-a-home",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "move-in-begin-living-in-a-home-20261209-0900"
+    },
+    {
+      "senseId": "move out:leave-a-home-for-good",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "move-out-leave-a-home-for-good-20261209-0900"
+    },
+    {
+      "senseId": "check in:register-on-arrival",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。；英語 check in 明確譯為報到，不寫成登機動作。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "check-in-register-on-arrival-20261209-0900"
+    },
+    {
+      "senseId": "check in:make-brief-contact",
+      "status": "corrected",
+      "reason": "sister 未指定排行，不譯做妹妹。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "check-in-make-brief-contact-20261209-0900"
+    },
+    {
+      "senseId": "check out:leave-after-hotel-stay",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "check-out-leave-after-hotel-stay-20261209-0900"
+    },
+    {
+      "senseId": "check out:have-a-look-at",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "check-out-have-a-look-at-20261209-0900"
+    },
+    {
+      "senseId": "check out:borrow-from-library",
+      "status": "corrected",
+      "reason": "對貸出者是「借出」，對使用者改作辦理借閱。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "check-out-borrow-from-library-20261209-0900"
+    },
+    {
+      "senseId": "tidy up:put-area-in-order",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "tidy-up-put-area-in-order-20261209-0900"
+    },
+    {
+      "senseId": "pick out:choose-from-among-options",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "pick-out-choose-from-among-options-20261209-0900"
+    },
+    {
+      "senseId": "put away:return-to-storage",
+      "status": "corrected",
+      "reason": "避免「保持空淨」這個不自然的詞。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "put-away-return-to-storage-20261209-0900"
+    },
+    {
+      "senseId": "come over:visit-persons-home",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "come-over-visit-persons-home-20261209-0900"
+    },
+    {
+      "senseId": "go away:leave-a-place",
+      "status": "corrected",
+      "reason": "go away from the door 改為自然的 go away 與另一動作並列。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "go-away-leave-a-place-20261209-0900"
+    },
+    {
+      "senseId": "go away:disappear-or-stop",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "go-away-disappear-or-stop-20261209-0900"
+    },
+    {
+      "senseId": "fall asleep:start-sleeping",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。；確實發生的過去動作用 fell asleep，符合 so tired that 的結果。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "fall-asleep-start-sleeping-20261209-0900"
+    },
+    {
+      "senseId": "lend a hand:help-with-task",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "lend-a-hand-help-with-task-20261209-0900"
+    },
+    {
+      "senseId": "pull up:vehicle-stop-at-a-place",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "pull-up-vehicle-stop-at-a-place-20261209-0900"
+    },
+    {
+      "senseId": "pull up:bring-up-information-on-screen",
+      "status": "corrected",
+      "reason": "原本 delete 和 erase 語義重複，改用不同操作。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "pull-up-bring-up-information-on-screen-20261209-0900"
+    },
+    {
+      "senseId": "let up:become-less-intense",
+      "status": "corrected",
+      "reason": "soft rustle 描述清楚自然，優於 gentle rush。；用保持強度與完全停止區別 from a roar to a soft rustle 的部分緩和。；雨仍持續，避免「完全停止」同時成立，也補明過的地方。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "let-up-become-less-intense-20261209-0900"
+    },
+    {
+      "senseId": "let up:stop-pressing-an-effort",
+      "status": "corrected",
+      "reason": "let up on late fees 搭配不自然；改成放鬆對房客的催收壓力。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "let-up-stop-pressing-an-effort-20261209-0900"
+    },
+    {
+      "senseId": "lose sight of:no-longer-see",
+      "status": "corrected",
+      "reason": "讓指示說得自然且不推斷兄弟年紀。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "lose-sight-of-no-longer-see-20261209-0900"
+    },
+    {
+      "senseId": "lose sight of:forget-what-matters",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "lose-sight-of-forget-what-matters-20261209-0900"
+    },
+    {
+      "senseId": "fend off:ward-off-attack-or-pressure",
+      "status": "corrected",
+      "reason": "原譯「擋下追問的發布日期」錯接受詞。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "fend-off-ward-off-attack-or-pressure-20261209-0900"
+    },
+    {
+      "senseId": "bear on:be-relevant-to",
+      "status": "corrected",
+      "reason": "去除不必要的重复與倒裝，保留不相關資料的語境。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "bear-on-be-relevant-to-20261209-0900"
+    },
+    {
+      "senseId": "ferret out:discover-concealed-information",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "ferret-out-discover-concealed-information-20261209-0900"
+    },
+    {
+      "senseId": "flesh out:add-detail-to-outline",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "flesh-out-add-detail-to-outline-20261209-0900"
+    },
+    {
+      "senseId": "fob off:dismiss-with-inadequate-excuse",
+      "status": "corrected",
+      "reason": "房東有能力承諾安排檢查，不能承諾天氣。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "fob-off-dismiss-with-inadequate-excuse-20261209-0900"
+    },
+    {
+      "senseId": "in arrears:late-paying-what-is-owed",
+      "status": "corrected",
+      "reason": "三個干擾項分別是提前、完成與未到期，代替同義干擾。；選項對應在三筆款項上拖欠，並保留 overdue 線索。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "in-arrears-late-paying-what-is-owed-20261209-0900"
+    },
+    {
+      "senseId": "in arrears:paid-after-period-worked",
+      "status": "corrected",
+      "reason": "原有三個干擾項同義；加入逾期、一次付清，區分付款時點。；合約不能自己付款，且明寫月後付款以區分 overdue。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "in-arrears-paid-after-period-worked-20261209-0900"
+    },
+    {
+      "senseId": "in abeyance:temporarily-suspended-or-pending",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "in-abeyance-temporarily-suspended-or-pending-20261209-0900"
+    },
+    {
+      "senseId": "at variance with:different-from-or-in-conflict-with",
+      "status": "corrected",
+      "reason": "原字義題只比較，未提供兩版不一致的證據。；移除同義選項並區分來源、相符、缺漏和矛盾。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "at-variance-with-different-from-or-in-conflict-with-20261209-0900"
+    },
+    {
+      "senseId": "at cross purposes:working-from-misunderstood-goals",
+      "status": "corrected",
+      "reason": "原本以為負責不同部分可能是有效分工；改成誤解導致重做與漏做。",
+      "reviewSlice": "d",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "e17be84076b35c6181a5ee21f9e14a89f1f1cdc4",
+      "pairId": "at-cross-purposes-working-from-misunderstood-goals-20261209-0900"
+    },
+    {
+      "senseId": "get on:board-public-transport",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。；所有干擾項可帶 bus 作受詞；避免 stand beside 或 walk past 無受詞。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-on-board-public-transport-20261209-0930"
+    },
+    {
+      "senseId": "get on:manage-or-progress",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-on-manage-or-progress-20261209-0930"
+    },
+    {
+      "senseId": "get off:leave-a-vehicle",
+      "status": "corrected",
+      "reason": "上火車應用 get on，而不是未說明的 get in。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-off-leave-a-vehicle-20261209-0930"
+    },
+    {
+      "senseId": "get off:escape-severe-penalty",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-off-escape-severe-penalty-20261209-0930"
+    },
+    {
+      "senseId": "go ahead:begin-with-permission",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "go-ahead-begin-with-permission-20261209-0930"
+    },
+    {
+      "senseId": "go ahead:proceed-as-planned",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "go-ahead-proceed-as-planned-20261209-0930"
+    },
+    {
+      "senseId": "hurry up:do-something-more-quickly",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "hurry-up-do-something-more-quickly-20261209-0930"
+    },
+    {
+      "senseId": "watch out:be-alert-to-danger",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "watch-out-be-alert-to-danger-20261209-0930"
+    },
+    {
+      "senseId": "help out:provide-practical-help",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "help-out-provide-practical-help-20261209-0930"
+    },
+    {
+      "senseId": "point out:draw-attention-to",
+      "status": "corrected",
+      "reason": "以臺灣房屋租賃情境常用的房仲取代不自然的仲介角色。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "point-out-draw-attention-to-20261209-0930"
+    },
+    {
+      "senseId": "by hand:using-hands-not-machine",
+      "status": "corrected",
+      "reason": "保留可比對的方式與地點；工廠會誤判，語境補明在家。；明示在家，可排除 in a factory。；用 at home 補足編修後選項的判斷線索。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "by-hand-using-hands-not-machine-20261209-0930"
+    },
+    {
+      "senseId": "at the same time:during-the-same-moment",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "at-the-same-time-during-the-same-moment-20261209-0930"
+    },
+    {
+      "senseId": "at the same time:introduce-contrast-or-qualification",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "at-the-same-time-introduce-contrast-or-qualification-20261209-0930"
+    },
+    {
+      "senseId": "no wonder:not-surprising-in-context",
+      "status": "corrected",
+      "reason": "原干擾項三種都表示驚訝或難解；改成猜想與巧合，對比由原因可預期。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "no-wonder-not-surprising-in-context-20261209-0930"
+    },
+    {
+      "senseId": "get lost:lose-ones-way",
+      "status": "corrected",
+      "reason": "find your way 不符合 We 主詞的代名詞一致；採不用物主代名詞的說法。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-lost-lose-ones-way-20261209-0930"
+    },
+    {
+      "senseId": "get lost:rudely-tell-someone-to-leave",
+      "status": "corrected",
+      "reason": "改為自然中譯並保留粗魯語域。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "get-lost-rudely-tell-someone-to-leave-20261209-0930"
+    },
+    {
+      "senseId": "make room:create-space-for-someone-or-something",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "make-room-create-space-for-someone-or-something-20261209-0930"
+    },
+    {
+      "senseId": "make up for:compensate-for-shortcoming",
+      "status": "corrected",
+      "reason": "以更典型的加緊進度語境展示 make up for lost time。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "make-up-for-compensate-for-shortcoming-20261209-0930"
+    },
+    {
+      "senseId": "as it stands:in-current-state",
+      "status": "corrected",
+      "reason": "以成對逗號標明插入語，避免不自然的 but as it stands the proposal。；原有重建、完工等說法不適用提案；改為可用於目前方案的時間對比。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "as-it-stands-in-current-state-20261209-0930"
+    },
+    {
+      "senseId": "off the cuff:without-preparation",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "off-the-cuff-without-preparation-20261209-0930"
+    },
+    {
+      "senseId": "without fail:with-no-exceptions",
+      "status": "corrected",
+      "reason": "by Thursday 含週四當天，補出最晚。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "without-fail-with-no-exceptions-20261209-0930"
+    },
+    {
+      "senseId": "up for grabs:available-to-compete-for-or-take",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "up-for-grabs-available-to-compete-for-or-take-20261209-0930"
+    },
+    {
+      "senseId": "make short work of:finish-very-quickly",
+      "status": "corrected",
+      "reason": "加入原定進度，讓很快完成的程度可以判定。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "make-short-work-of-finish-very-quickly-20261209-0930"
+    },
+    {
+      "senseId": "set out:start-a-journey",
+      "status": "corrected",
+      "reason": "修正中譯或解說，使其與本題語境相符。；原本 from the inn for the forest 搭配生硬。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "set-out-start-a-journey-20261209-0930"
+    },
+    {
+      "senseId": "set out:present-details-clearly-in-order",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "set-out-present-details-clearly-in-order-20261209-0930"
+    },
+    {
+      "senseId": "tip off:pass-informally-a-warning-or-lead",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "tip-off-pass-informally-a-warning-or-lead-20261209-0930"
+    },
+    {
+      "senseId": "count on:rely-on-person-or-thing",
+      "status": "corrected",
+      "reason": "brother 未指定排行，且充分表達可靠之意。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "count-on-rely-on-person-or-thing-20261209-0930"
+    },
+    {
+      "senseId": "keep up:maintain-same-pace",
+      "status": "corrected",
+      "reason": "臺灣日常說法不說「騎到最快」，改譯 as fast as I could。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "keep-up-maintain-same-pace-20261209-0930"
+    },
+    {
+      "senseId": "keep up:continue-good-effort",
+      "status": "approved",
+      "reason": "核對兩則原創例句及兩道題的語義、語法與中譯，均與義項一致。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "keep-up-continue-good-effort-20261209-0930"
+    },
+    {
+      "senseId": "chip in:contribute-money-or-effort",
+      "status": "corrected",
+      "reason": "broke 未說明摔落，改為上位表述。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "chip-in-contribute-money-or-effort-20261209-0930"
+    },
+    {
+      "senseId": "under the auspices of:with-official-organization-support",
+      "status": "corrected",
+      "reason": "flood mapping 改為臺灣自然用語。",
+      "reviewSlice": "d",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "under-the-auspices-of-with-official-organization-support-20261209-0930"
+    },
+    {
+      "senseId": "warm up:prepare-body-before-exercise",
+      "status": "corrected",
+      "reason": "加上身體準備的明確線索，解說不再引用另一題的慢跑。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "warm-up-prepare-body-before-exercise-20261209-1030"
+    },
+    {
+      "senseId": "warm up:become-more-receptive",
+      "status": "corrected",
+      "reason": "give in to 也可能解作討論後答應，替換成明確表示拒絕或持續反感者。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "warm-up-become-more-receptive-20261209-1030"
+    },
+    {
+      "senseId": "cool down:become-less-hot",
+      "status": "corrected",
+      "reason": "此題是派放架上降溫，不是摸得到鍋柄。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "cool-down-become-less-hot-20261209-1030"
+    },
+    {
+      "senseId": "cool down:become-less-angry",
+      "status": "corrected",
+      "reason": "敘述並未離開現場，補足怒氣和暫停的線索。；改成可用於兩題、主詞人稱皆正確的選項。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "cool-down-become-less-angry-20261209-1030"
+    },
+    {
+      "senseId": "sit out:choose-not-to-take-part",
+      "status": "corrected",
+      "reason": "第一題沒出現 watch from the bench，以受傷而不參賽解釋。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "sit-out-choose-not-to-take-part-20261209-1030"
+    },
+    {
+      "senseId": "sit in on:attend-as-observer",
+      "status": "corrected",
+      "reason": "第一題未用 to observe，但不投票表明僅旁聽。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "sit-in-on-attend-as-observer-20261209-1030"
+    },
+    {
+      "senseId": "sit through:remain-until-event-ends",
+      "status": "corrected",
+      "reason": "用導覽前撐完必聽說明，不引用片尾情境。；原句先宣告看到片尾再說得看完，因果倒置；改為清楚的要求與全程坐完。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "sit-through-remain-until-event-ends-20261209-1030"
+    },
+    {
+      "senseId": "sit back:relax-and-observe",
+      "status": "corrected",
+      "reason": "欣賞表演沒有教練交棒；更清楚排除介入的角色。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "sit-back-relax-and-observe-20261209-1030"
+    },
+    {
+      "senseId": "step aside:move-out-of-the-way",
+      "status": "corrected",
+      "reason": "第一題的清潔人員要通過，無門口中央。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-aside-move-out-of-the-way-20261209-1030"
+    },
+    {
+      "senseId": "step aside:give-up-a-position",
+      "status": "corrected",
+      "reason": "修正「卸下帶領職務」為自然的繁體中文。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-aside-give-up-a-position-20261209-1030"
+    },
+    {
+      "senseId": "step forward:volunteer-or-offer-help",
+      "status": "corrected",
+      "reason": "announcements 不一定是廣播，譯成公告。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-forward-volunteer-or-offer-help-20261209-1030"
+    },
+    {
+      "senseId": "step out:leave-briefly",
+      "status": "corrected",
+      "reason": "第一題的 for a moment 表示短暫，沒提到 come back。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-out-leave-briefly-20261209-1030"
+    },
+    {
+      "senseId": "step over:cross-by-raising-a-foot",
+      "status": "corrected",
+      "reason": "修正「不碰到東西地走到」的直譯。；僅有矮欄杆時，step onto 或 kick away 都是可能動作，明示要跨越且不可踩到或挪動。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-over-cross-by-raising-a-foot-20261209-1030"
+    },
+    {
+      "senseId": "step up:increase-level-or-intensity",
+      "status": "corrected",
+      "reason": "單說假期前不能決定增產或縮產，補上增加的訂單，又修正錯引每週改每天。；消除把「每週一次」當成強度的中文直譯。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-up-increase-level-or-intensity-20261209-1030"
+    },
+    {
+      "senseId": "step up:take-responsibility-when-needed",
+      "status": "corrected",
+      "reason": "第一題是接掌經理暫缺的工作，未提到報到處。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "step-up-take-responsibility-when-needed-20261209-1030"
+    },
+    {
+      "senseId": "stay on:remain-after-expected-end",
+      "status": "corrected",
+      "reason": "第一題延長至接替者受訓完畢，沒有 another month。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "stay-on-remain-after-expected-end-20261209-1030"
+    },
+    {
+      "senseId": "stay in:remain-at-home",
+      "status": "corrected",
+      "reason": "第一題直接和 go out 對照，不涉及廚房。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "stay-in-remain-at-home-20261209-1030"
+    },
+    {
+      "senseId": "stay over:sleep-at-someone-elses-home",
+      "status": "corrected",
+      "reason": "原文 offered，不能直接說已經留宿。；火車取消也可能是順道拜訪，把整夜住宿線索寫入題幹。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "stay-over-sleep-at-someone-elses-home-20261209-1030"
+    },
+    {
+      "senseId": "stay away:avoid-going-near",
+      "status": "corrected",
+      "reason": "第一題對象危牆，不宜引用另一題步道。；原三錯項後接 from 全不成句；替換兩個語法成立但無法表達保持距離的選項。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "stay-away-avoid-going-near-20261209-1030"
+    },
+    {
+      "senseId": "stay behind:remain-when-others-leave",
+      "status": "corrected",
+      "reason": "第一題只有其他人離開，沒有回家或留人幫忙的細節。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "stay-behind-remain-when-others-leave-20261209-1030"
+    },
+    {
+      "senseId": "fit in:feel-accepted-by-a-group",
+      "status": "corrected",
+      "reason": "改掉「找到融入的地方」直譯，區分健走與競技活動。；單憑擔心與同營者互動，argue/compete/clash 也可成立；補足是否被接納的線索。；by the end of the week 不等於星期六／日的「週末」。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "fit-in-feel-accepted-by-a-group-20261209-1030"
+    },
+    {
+      "senseId": "fit in:make-time-for-something",
+      "status": "corrected",
+      "reason": "第一題原本 cancel a short call before noon 也合理；補足擠出時間且今天必須談的語境。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "fit-in-make-time-for-something-20261209-1030"
+    },
+    {
+      "senseId": "fit out:supply-required-equipment",
+      "status": "approved",
+      "reason": "逐項核對搭配、兩個雙語例句、字義題和克漏字，無需修改。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "fit-out-supply-required-equipment-20261209-1030"
+    },
+    {
+      "senseId": "fit together:match-to-form-a-whole",
+      "status": "corrected",
+      "reason": "磁磚題未提接片和插槽；針對能否拼合說明。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "fit-together-match-to-form-a-whole-20261209-1030"
+    },
+    {
+      "senseId": "hear out:listen-until-finished",
+      "status": "corrected",
+      "reason": "若無支持聽完的線索，dismiss the neighbors 也可能是合理行動；加上完整發言。；標註長名詞片語可以放在 hear out 之後，但代名詞放中間。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "hear-out-listen-until-finished-20261209-1030"
+    },
+    {
+      "senseId": "hold still:keep-the-body-motionless",
+      "status": "corrected",
+      "reason": "第一題補上保持手部不動的目的，不借用照片模糊解說。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "hold-still-keep-the-body-motionless-20261209-1030"
+    },
+    {
+      "senseId": "come in handy:prove-useful-when-needed",
+      "status": "corrected",
+      "reason": "第一題為備用鉛筆，補足會用到它的情況與說明。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "come-in-handy-prove-useful-when-needed-20261209-1030"
+    },
+    {
+      "senseId": "on the spot:under-immediate-pressure",
+      "status": "approved",
+      "reason": "逐項核對搭配、兩個雙語例句、字義題和克漏字，無需修改。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "on-the-spot-under-immediate-pressure-20261209-1030"
+    },
+    {
+      "senseId": "out of step:not-aligned-with-others",
+      "status": "held",
+      "reason": "與已核准 out of step with:not-aligned-with 為同一比喻字義和固定搭配，不能重複編入。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "back and forth:move-repeatedly-in-opposite-directions",
+      "status": "corrected",
+      "reason": "without stopping 同樣可描述持續搬運，改成文中明示持續往返。；不停地不能排除（船和人可以不停往返）；換成與往返動作明確衝突的描述。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "back-and-forth-move-repeatedly-in-opposite-directions-20261209-1030"
+    },
+    {
+      "senseId": "all along:for-the-entire-period",
+      "status": "corrected",
+      "reason": "第一題是以為弄丟卡片，沒有 even before we met。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "all-along-for-the-entire-period-20261209-1030"
+    },
+    {
+      "senseId": "all the same:despite-what-was-just-said",
+      "status": "corrected",
+      "reason": "第一題是失望但仍道謝，不引用步行時間。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "all-the-same-despite-what-was-just-said-20261209-1030"
+    },
+    {
+      "senseId": "on and off:occasionally-with-interruptions",
+      "status": "corrected",
+      "reason": "收音機也可能 nonstop，補上失去訊號再恢復的線索。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "on-and-off-occasionally-with-interruptions-20261209-1030"
+    },
+    {
+      "senseId": "time and again:repeat-many-times",
+      "status": "corrected",
+      "reason": "第一題沒有不同會議語境，加上幾次換標示後都出現的結果。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "time-and-again-repeat-many-times-20261209-1030"
+    },
+    {
+      "senseId": "little by little:in-small-gradual-steps",
+      "status": "corrected",
+      "reason": "第一題本身也可能一次修完，改用逐片修補，並避免引用另一題的紙箱。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "little-by-little-in-small-gradual-steps-20261209-1030"
+    },
+    {
+      "senseId": "day in and day out:repeated-every-day",
+      "status": "corrected",
+      "reason": "題幹只有週末也有，沒有 without missing a single day。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "day-in-and-day-out-repeated-every-day-20261209-1030"
+    },
+    {
+      "senseId": "up to scratch:meet-a-required-standard",
+      "status": "corrected",
+      "reason": "解說對應服務而非扶手安全。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "up-to-scratch-meet-a-required-standard-20261209-1030"
+    },
+    {
+      "senseId": "touch and go:remain-risky-and-uncertain",
+      "status": "approved",
+      "reason": "逐項核對搭配、兩個雙語例句、字義題和克漏字，無需修改。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "touch-and-go-remain-risky-and-uncertain-20261209-1030"
+    },
+    {
+      "senseId": "in the dark:not-informed-of-something",
+      "status": "corrected",
+      "reason": "哪個選項皆可搭配 about，補足顧客沒得到原因的線索。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "in-the-dark-not-informed-of-something-20261209-1030"
+    },
+    {
+      "senseId": "in the loop:kept-informed-as-things-develop",
+      "status": "corrected",
+      "reason": "若沒有補充，要求把某人保留在不知情的狀態也可能成立。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "in-the-loop-kept-informed-as-things-develop-20261209-1030"
+    },
+    {
+      "senseId": "tap:select-for-a-special-role",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tear:rush-in-a-direction",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tear:split-in-a-material",
+      "status": "corrected",
+      "reason": "此題未縫補，解釋用雨水由破洞滲入。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "tear-split-in-a-material-20261209-1030"
+    },
+    {
+      "senseId": "tender:formal-offer-of-payment",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tie:fixture-between-teams",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tone:make-muscles-firmer",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "track:keep-in-physical-alignment",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "train:aim-a-camera-or-instrument",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "train:shape-the-growth-of-a-plant",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "travel:distance-a-part-can-move",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "treat:apply-a-process-to-material",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "tune:make-fine-adjustments-for-performance",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "twist:unexpected-change-in-a-story",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "undertake:make-a-formal-promise",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "upset:unexpected-victory-or-loss",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "vacant:showing-no-attention-or-expression",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "want:require-or-need-attention",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "ward:minor-under-legal-guardianship",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wash:thin-transparent-coat-of-color",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "watch:people-assigned-to-keep-guard",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "water:provide-drinking-water-for-animals",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "weather:change-from-exposure-to-weather",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "weigh:cause-mental-burden",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "well:emphasize-a-high-degree",
+      "status": "corrected",
+      "reason": "原題價格也能略低、剛好低於預期；加上遠低於預期的數字。",
+      "reviewSlice": "e",
+      "entrySnapshot": "1e780d0b8604cd96fc99c4d5d163d4e33a4107ee",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "well-emphasize-a-high-degree-20261209-1030"
+    },
+    {
+      "senseId": "wheel:turn-suddenly-in-place",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "whisper:very-small-amount-or-trace",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wild:extreme-uncontrolled-intensity",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wild:not-checked-by-evidence",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "will:try-to-make-happen-by-determination",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wing:improvise-without-preparation",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "wise:aware-after-discovery",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "withdraw:become-socially-distant",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "witness:attest-signature",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "work:solve-or-handle-in-a-calculated-way",
+      "status": "held",
+      "reason": "截至 10:30 UTC 尚無以本批確切詞目版本配對的兩道題。",
+      "reviewSlice": "e"
+    },
+    {
+      "senseId": "desk:staffed-service-counter",
+      "status": "corrected",
+      "reason": "修正短例句、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "desk-staffed-service-counter-20261209-0930"
+    },
+    {
+      "senseId": "door:one-house-count-in-address",
+      "status": "corrected",
+      "reason": "修正義項與搭配、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "door-one-house-count-in-address-20261209-0930"
+    },
+    {
+      "senseId": "ear:seed-bearing-head-of-cereal",
+      "status": "corrected",
+      "reason": "修正義項與搭配、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "ear-seed-bearing-head-of-cereal-20261209-1000"
+    },
+    {
+      "senseId": "eye:calm-center-of-storm",
+      "status": "corrected",
+      "reason": "修正選項、字義題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "eye-calm-center-of-storm-20261209-1000"
+    },
+    {
+      "senseId": "fan:spread-out-like-a-fan",
+      "status": "corrected",
+      "reason": "修正長例句、選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "fan-spread-out-like-a-fan-20261209-1000"
+    },
+    {
+      "senseId": "fat:large-in-size-or-sum",
+      "status": "corrected",
+      "reason": "修正義項與搭配，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "fat-large-in-size-or-sum-20261209-1000"
+    },
+    {
+      "senseId": "field:put-forward-players-or-candidates",
+      "status": "corrected",
+      "reason": "修正短例句、選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "field-put-forward-players-or-candidates-20261209-1000"
+    },
+    {
+      "senseId": "figure:appear-or-be-important-in-event",
+      "status": "corrected",
+      "reason": "修正選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "figure-appear-or-be-important-in-event-20261209-1000"
+    },
+    {
+      "senseId": "fix:dishonestly-arrange-result",
+      "status": "corrected",
+      "reason": "修正短例句、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "fix-dishonestly-arrange-result-20261209-1000"
+    },
+    {
+      "senseId": "flat:lacking-expression-or-feeling",
+      "status": "corrected",
+      "reason": "修正長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "flat-lacking-expression-or-feeling-20261209-1000"
+    },
+    {
+      "senseId": "float:offer-company-stock-to-public",
+      "status": "corrected",
+      "reason": "修正長例句、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "float-offer-company-stock-to-public-20261209-1030"
+    },
+    {
+      "senseId": "floor:surprise-or-shock-greatly",
+      "status": "corrected",
+      "reason": "修正選項、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "floor-surprise-or-shock-greatly-20261209-1030"
+    },
+    {
+      "senseId": "follow:happen-as-result-or-inference",
+      "status": "corrected",
+      "reason": "修正選項、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "follow-happen-as-result-or-inference-20261209-1030"
+    },
+    {
+      "senseId": "front:lead-a-group-publicly",
+      "status": "corrected",
+      "reason": "修正短例句、選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "front-lead-a-group-publicly-20261209-1030"
+    },
+    {
+      "senseId": "ground:crushed-into-small-particles",
+      "status": "corrected",
+      "reason": "修正克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "ground-crushed-into-small-particles-20261209-0930"
+    },
+    {
+      "senseId": "hand:clapping-for-someone",
+      "status": "corrected",
+      "reason": "修正克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "hand-clapping-for-someone-20261209-0930"
+    },
+    {
+      "senseId": "hook:take-a-fish-with-hook",
+      "status": "corrected",
+      "reason": "修正短例句、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "hook-take-a-fish-with-hook-20261209-0930"
+    },
+    {
+      "senseId": "house:audience-at-performance",
+      "status": "corrected",
+      "reason": "修正長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "house-audience-at-performance-20261209-1030"
+    },
+    {
+      "senseId": "knee:garment-part-covering-knee",
+      "status": "corrected",
+      "reason": "修正短例句、字義題、選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "knee-garment-part-covering-knee-20261209-0930"
+    },
+    {
+      "senseId": "line:line-of-reasoning-or-inquiry",
+      "status": "corrected",
+      "reason": "修正長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "line-line-of-reasoning-or-inquiry-20261209-1030"
+    },
+    {
+      "senseId": "mean:unwilling-to-spend-or-share",
+      "status": "corrected",
+      "reason": "修正長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "mean-unwilling-to-spend-or-share-20261209-1030"
+    },
+    {
+      "senseId": "mouth:form-words-without-speaking",
+      "status": "corrected",
+      "reason": "修正短例句、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "7e3e55ff1ef4f1a6c037ed12a426f491f4fea50d",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "mouth-form-words-without-speaking-20261209-1030"
+    },
+    {
+      "senseId": "line:words-spoken-by-an-actor",
+      "status": "corrected",
+      "reason": "修正義項與搭配、短例句、長例句、字義題、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "line-words-spoken-by-an-actor-20261209-0930"
+    },
+    {
+      "senseId": "lot:unit-group-offered-for-sale",
+      "status": "corrected",
+      "reason": "修正短例句、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "lot-unit-group-offered-for-sale-20261209-1030"
+    },
+    {
+      "senseId": "mark:grade-student-work",
+      "status": "corrected",
+      "reason": "修正字義題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "mark-grade-student-work-20261209-0930"
+    },
+    {
+      "senseId": "model:person-who-displays-clothing",
+      "status": "corrected",
+      "reason": "修正短例句、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "831368de1e4a857d69ea51b8b6cec2ee18f5fe0e",
+      "pairId": "model-person-who-displays-clothing-20261209-0930"
+    },
+    {
+      "senseId": "order:official-instruction-from-court",
+      "status": "approved",
+      "reason": "英中例句、詞性搭配及兩題四選一皆符合語境。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "order-official-instruction-from-court-20261209-1030"
+    },
+    {
+      "senseId": "play:operate-recorded-media",
+      "status": "corrected",
+      "reason": "修正克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "play-operate-recorded-media-20261209-1000"
+    },
+    {
+      "senseId": "plug:electrical-connector",
+      "status": "corrected",
+      "reason": "修正長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "plug-electrical-connector-20261209-1000"
+    },
+    {
+      "senseId": "pocket:take-money-keep-for-oneself",
+      "status": "corrected",
+      "reason": "修正短例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "pocket-take-money-keep-for-oneself-20261209-1030"
+    },
+    {
+      "senseId": "post:assign-someone-to-a-work-location",
+      "status": "corrected",
+      "reason": "修正選項、克漏字題，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "post-assign-someone-to-a-work-location-20261209-1030"
+    },
+    {
+      "senseId": "prime:prepare-for-use-or-response",
+      "status": "corrected",
+      "reason": "修正短例句、克漏字題、選項，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "prime-prepare-for-use-or-response-20261209-1030"
+    },
+    {
+      "senseId": "prize:value-highly",
+      "status": "approved",
+      "reason": "英中例句、詞性搭配及兩題四選一皆符合語境。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "prize-value-highly-20261209-1030"
+    },
+    {
+      "senseId": "proof:trial-copy-to-check-before-print",
+      "status": "approved",
+      "reason": "英中例句、詞性搭配及兩題四選一皆符合語境。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "5eb1159bbdce180d39f41d1b800b5b8bfb59ae5c",
+      "pairId": "proof-trial-copy-to-check-before-print-20261209-1030"
+    },
+    {
+      "senseId": "stack:arrange-in-a-pile",
+      "status": "approved",
+      "reason": "英中例句、詞性搭配及兩題四選一皆符合語境。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "stack-arrange-in-a-pile-20261209-1000"
+    },
+    {
+      "senseId": "ring:roped-off-contest-area",
+      "status": "corrected",
+      "reason": "修正字義題、長例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "ring-roped-off-contest-area-20261209-1000"
+    },
+    {
+      "senseId": "top:removable-cover-of-container",
+      "status": "corrected",
+      "reason": "修正短例句，雙語語境及正解核對。",
+      "reviewSlice": "f",
+      "entrySnapshot": "c7e43ac9154c841b03b4581fa8f8947aa7c7a621",
+      "questionSnapshot": "2e2c1117bc994ae6cdbd7b3cfb44e9066bae1037",
+      "pairId": "top-removable-cover-of-container-20261209-1000"
+    }
+  ]
+}

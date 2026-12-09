@@ -15,12 +15,12 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===3897&&groups.size===3824&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===6733&&groups.size===5784&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all five public pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and do not unlock hidden collectibles',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.length===0&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('lobby exposes real study counts and excludes public collection routes',()=>{
  const a=run(`const homeMarkup=app.innerHTML; go('collection'); return [homeMarkup, app.innerHTML===homeMarkup,tabs.length];`);
- assert.match(a[0],/8,082/);assert.match(a[0],/3,824/);assert.match(a[0],/3,897/);assert.match(a[0],/開始練習/);
+ assert.match(a[0],/13,754/);assert.match(a[0],/5,784/);assert.match(a[0],/6,733/);assert.match(a[0],/開始練習/);
  assert.doesNotMatch(a[0],/收藏|圖鑑|連續學習|今日學習目標/);
  assert.deepEqual(a.slice(1),[true,5]);
  assert.equal(run(`return (app.innerHTML.match(/data-start-path=/g)||[]).length;`),9);
@@ -105,11 +105,11 @@ test('known words leave all practice queues without counting as correct and can 
 });
 test('all skipped at a selected level produces a safe empty state',()=>{
   assert.equal(run(`
-    state.startLevel=1;state.known=words.filter(w=>w.level===1).map(w=>w.word);go('practice');
+    state.startLevel=1;state.known=words.filter(w=>w.level===1).map(senseKey);go('practice');
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 8082 questions render and grade both incorrect and correct selections',()=>{
+test('all 13754 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -128,7 +128,7 @@ test('all 8082 questions render and grade both incorrect and correct selections'
     }
     return count;
   `);
-  assert.equal(n,8082);
+  assert.equal(n,13754);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -177,7 +177,7 @@ test('same-headword drill alternates senses without including skipped senses or 
     newQuestion();
     const second=senseKey(q.w);
     if(first===second||q.w.word!=='commission')throw Error('did not alternate');
-    click({known:first});
+    for(const word of words.filter(w=>w.word==='commission'&&senseKey(w)!==second))click({known:senseKey(word)});
     for(let i=0;i<4;i++){newQuestion();if(senseKey(q?.w)!==second)throw Error('included skipped sense');}
     click({known:second});
     if(q!==null||!app.innerHTML.includes('目前沒有符合範圍'))throw Error('leaked outside word');
@@ -253,7 +253,7 @@ test('collocations are searchable and different question types have distinct ste
   `),true);
 });
 
-test('每頁以完整詞條分組，所有 3,824 個詞條與 3,897 個義項各只出現一次',()=>{
+test('每頁以完整詞條分組，所有 5,784 個詞條與 6,733 個義項各只出現一次',()=>{
  const counts=run(`
    const seenHeads=new Set(),seenSenses=new Set();
    go('vocab');
@@ -269,7 +269,7 @@ test('每頁以完整詞條分組，所有 3,824 個詞條與 3,897 個義項各
    const ids=new Set(words.map(w=>esc(senseKey(w))));
    return [seenHeads.size,seenSenses.size,[...ids].every(id=>seenSenses.has(id)),vocabGroups.filter(g=>g.senses.length>1).length];
  `);
- assert.deepEqual(counts,[3824,3897,true,72]);
+ assert.deepEqual(counts,[5784,6733,true,753]);
 });
 
 test('同一片語各義相連，只給一個標題、發音和混練；中文釋義也找得到整組',()=>{
@@ -310,7 +310,12 @@ test('舊單義收藏及進度依原 ID 保留，新練習不覆寫同詞另一�
   const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
   go('vocab');query='sanction';render();
   if(!app.innerHTML.includes('data-book="sanction:approval" aria-pressed="true"'))throw Error('bookmark changed');
-  click({practiceWord:'sanction'}); if(q?.w.id!=='sanction:approval')throw Error('known sense was included');
+  click({practiceWord:'sanction'});
+  const members=words.filter(w=>w.word==='sanction'&&!isKnown(w)).map(senseKey);
+  const seen=new Set();for(let i=0;i<members.length;i++){seen.add(senseKey(q.w));newQuestion();}
+  if(seen.size<2||[...seen].some(k=>!members.includes(k)))throw Error('mixed practice leaked or failed to alternate');
+  for(const k of members){click({sense:k});if(senseKey(q?.w)!==k)throw Error('did not open expected individual sense');}
+  click({sense:'sanction:approval'});if(q?.w.id!=='sanction:approval')throw Error('did not target own sense');
   click({answer:String(q.opts.findIndex(o=>o[0]==='sanction'))});
   return JSON.parse(saved());
  `,JSON.stringify(legacy));
