@@ -5,22 +5,44 @@
 :root{--ink:#18312a;--forest:#163d32;--lime:#d8f16e;--paper:#f5f6ed;--border:#dadecf}
 body{background:var(--paper);color:var(--ink)}header{position:static;background:#fff;color:var(--ink);border-bottom:1px solid var(--border);padding-top:12px;padding-bottom:12px}
 header small{color:#506557;font-size:.83rem}nav button{color:var(--ink);border-color:var(--border)}nav button.active{background:var(--forest);color:#fff;border-color:var(--forest)}main{max-width:1050px}
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:24px;background:var(--forest);color:#fff;border-radius:24px;padding:clamp(22px,5vw,44px);margin-bottom:20px;overflow:hidden}
-.hero h1{font-size:clamp(30px,5.5vw,51px);line-height:1.17;letter-spacing:-.035em;margin:10px 0 14px}.hero p{max-width:45ch;color:#e4eee6}
-.eyebrow{font-size:.75rem;letter-spacing:.08em;font-weight:800;color:var(--lime)}.hero .primary{background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:760}
-.hero .ghost{border-color:#a8baaf;background:transparent;color:#fff}.hero button:hover{filter:brightness(1.06)}
-.start-control{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0 0}.start-control label{font-size:.84rem}.hero select{color:var(--ink);max-width:100%}
-.study-note{min-width:0;align-self:center;background:#245343;border:1px solid #698a79;border-radius:18px;padding:21px}.study-note h2{margin:8px 0 12px;font-size:1.2rem}
-.study-note p{margin-bottom:10px;color:#e7f1e9}.study-note .number{font-size:2rem;font-weight:800;line-height:1.05;letter-spacing:-.03em}.study-note .tiny{font-size:.82rem}
-.paths-panel{background:#fff;border-color:var(--border);border-radius:20px;padding:clamp(17px,3vw,25px)}.paths-panel h2{font-size:1.38rem;margin:0 0 3px}
-.path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:13px}.path-card{min-width:0;text-align:left;min-height:75px;border-radius:12px;border-color:var(--border);background:#f6f8ed;padding:10px 12px}
-.path-card:hover{background:#ebf1da}.path-card strong,.path-card small{display:block}.path-card small{color:#53675c;font-size:.77rem}.path-card[aria-current=true]{border-color:#2a654d;background:#e2efde}
-.home-footer{font-size:.83rem;color:#53675c;text-align:center;margin:20px 0}.skip-main{position:absolute;left:-9999px;background:#fff;color:var(--ink);padding:10px;z-index:5}.skip-main:focus{left:12px;top:7px}.home-metrics .panel{margin-bottom:0}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);gap:16px}.path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:350px){.path-grid{grid-template-columns:minmax(0,1fr)}.hero select{width:100%}}
+.lobby{--line:#dbe3d6;--pine:#122f29;--leaf:#dff181;--quiet:#4b6458}
+.lobby button:focus-visible{outline-color:#629161}
+.lobby-hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,5vw,52px);align-items:center;padding:clamp(24px,5vw,52px);border-radius:26px;background:radial-gradient(ellipse at 96% 0%,#396854 0,transparent 62%),var(--pine);color:#fff}
+.lobby-hero h1{font-size:clamp(32px,5.5vw,57px);letter-spacing:-.045em;line-height:1.12;margin:0 0 14px}
+.lobby-hero p{color:#e2ede5;margin:0;max-width:36ch}
+.lobby-hero .start-control{margin-top:24px}
+.lobby-hero label{flex-basis:100%;font-weight:650}
+.lobby-hero select{color:var(--pine);max-width:100%;min-height:46px}
+.lobby-hero .primary{background:var(--leaf);border-color:var(--leaf);color:var(--pine);font-weight:750;min-height:46px}
+.lobby-focus{border:1px solid #ffffff45;background:#ffffff14;border-radius:18px;padding:22px}
+.lobby-focus h2{font-size:1rem;margin:0 0 5px;color:#eaf4ec}
+.lobby-focus strong{font-size:clamp(34px,5vw,54px);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.055em;color:var(--leaf)}
+.lobby-focus p{font-size:.9rem;margin:10px 0 15px}
+.lobby-focus button{background:transparent;border-color:#ffffff66;color:#fff;font-weight:650}
+.lobby-focus button:hover{background:#ffffff20}
+.lobby-shortcuts,.lobby-paths{margin-top:24px}
+.lobby-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin-bottom:12px}
+.lobby-heading h2,.lobby-heading p{margin:0}
+.lobby-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lobby-tile,.lobby-level{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;text-align:left;padding:15px 16px;border:1px solid var(--line);border-radius:15px;background:#fff;min-height:75px}
+.lobby-tile:hover,.lobby-level:hover,.lobby-level[aria-current=true]{background:#edf3e2;border-color:#749882}
+.lobby-tile strong,.lobby-level strong{display:block;font-size:1rem;overflow-wrap:anywhere}
+.lobby-tile small,.lobby-level small{display:block;color:var(--quiet);font-size:.8rem;margin-top:3px}
+.lobby-arrow{color:#35654f;font-size:1.15rem}
+.lobby-level:disabled{opacity:.67;cursor:default}
+.lobby-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lobby-level{background:#fafbf6}
+.lobby-progress{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;padding:18px 0;background:#e8eee2;border:1px solid var(--line);border-radius:16px}
+.lobby-progress div{min-width:0;padding:0 16px;text-align:center}
+.lobby-progress div+div{border-inline-start:1px solid #c8d6c5}
+.lobby-progress dt{color:var(--quiet);font-size:.82rem}
+.lobby-progress dd{margin:3px 0 0;font-weight:750;font-size:clamp(.9rem,2.5vw,1.35rem);overflow-wrap:anywhere}
+@media(max-width:700px){.lobby-hero{grid-template-columns:1fr;gap:22px}.lobby-focus{padding:17px}.lobby-levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.lobby-tiles{grid-template-columns:1fr;gap:8px}.lobby-tile{min-height:60px}.lobby-level{padding:11px}.lobby-level small{font-size:.75rem}.lobby-progress div{padding:0 6px}}
+.start-control{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.home-footer{font-size:.83rem;color:#53675c;text-align:center;margin:16px 0}.skip-main{position:absolute;left:-9999px;background:#fff;color:var(--ink);padding:10px;z-index:5}.skip-main:focus{left:12px;top:7px}
 .vocab-pager{margin:16px 0 0;justify-content:center}.vocab-pager button:disabled{opacity:.55;cursor:default}#vocabTitle:focus{outline:none}
 .usage{margin-top:.5rem}.usage p{margin:0 0 .35rem}.usage details{margin-top:.4rem}.expression-heading{margin:1.3rem 0 .4rem;padding-top:1rem;border-top:2px solid #dce9e2}.word>div:first-child{min-width:0;overflow-wrap:anywhere}
-</style></head><body><a class="skip-main" href="#app">跳至主要內容</a><header><strong>Campus English</strong><small>選級、練習、按時複習 ｜ 第一批公開測試</small><nav id="nav" aria-label="主要導航"></nav></header><main id="app" tabindex="-1"></main><script type="module">
+</style></head><body><a class="skip-main" href="#app">跳至主要內容</a><header><strong>Campus English</strong><small>英文單字與情境練習</small><nav id="nav" aria-label="主要導航"></nav></header><main id="app" tabindex="-1"></main><script type="module">
 import {collectionCatalog} from './collection-catalog.js';
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {words, senseKey, contexts, questionCount, choicesFor} from './word-bank.js';
@@ -62,17 +84,70 @@ const firstExpression=words.findIndex(isExpression);
 const studyNotes=w=>w.studyExamples?'<div class="usage"><p><strong>常用搭配／用法：</strong>'+esc(w.pattern)+'</p><small class="muted">語域：'+esc(w.register)+'</small><details><summary>例句（短句＋長句）</summary>'+w.studyExamples.map(([en,zh],i)=>'<p><strong>'+(i===0?'短例句':'長例句')+'</strong><br>'+esc(en)+(hide?'':'<br><span class="translation">'+esc(zh)+'</span>')+'</p>').join('')+'</details></div>':'<details><summary>例句</summary>'+contexts(w).map(x=>'<p>'+esc(x.sentence.replace('___',w.word))+(hide?'':'<br><span class="translation">'+esc(x.translation)+'</span>')+'</p>').join('')+'</details>';
 function bar(n,d){return '<div class="bar"><div class="fill" style="width:'+(d?Math.min(100,n/d*100):0)+'%"></div></div>'}
 function go(p){focusSense=null;focusWord=null;if(p==='practice')level=state.startLevel;else if(p!==page)level=0;if(p==='vocab'&&p!==page)vocabPage=0;page=p;reviewMode=false;q=null;answered=false;render();}
+const formatCount = new Intl.NumberFormat('zh-TW');
+const levelSummaries = levels.map((name, index) => {
+  const senses = words.filter(word => word.level === index + 1);
+  return {
+    name,
+    rank: index + 1,
+    headwords: new Set(senses.map(word => word.word)).size,
+    questions: senses.reduce((count, word) => count + 2 * contexts(word).length, 0),
+  };
+});
+
+function renderLobby() {
+  const due = activeDue().length;
+  const wrong = activeWrong().length;
+  const collected = roster.filter(character => state.unlocked.includes(character.id + '-base')).length;
+  const accuracy = state.attempts ? Math.round(100 * state.correct / state.attempts) + '%' : '尚未答題';
+  const shortcuts = [
+    ['vocab', '查單字', formatCount.format(groups.size) + ' 個詞頭'],
+    ['review', '複習中心', due + ' 個到期 · ' + wrong + ' 個錯題義項'],
+    ['collection', '收藏圖鑑', collected + ' / ' + roster.length + ' 位角色已解鎖'],
+  ];
+  const arrow = '<span class="lobby-arrow" aria-hidden="true">→</span>';
+
+  return `<div class="lobby">
+    <section class="lobby-hero" aria-labelledby="lobby-title">
+      <div>
+        <h1 id="lobby-title">今天想練什麼？</h1>
+        <p>從一句英文開始，練習在上下文理解單字和片語。</p>
+        <div class="start-control">
+          <label for="startLevel">練習範圍</label>
+          <select id="startLevel">${optionsLevels(state.startLevel)}</select>
+          <button class="primary" data-page="practice">${state.attempts ? '繼續練習' : '開始練習'} <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <aside class="lobby-focus" aria-label="今日複習">
+        <h2>今日複習</h2>
+        <strong>${formatCount.format(due)}</strong> 個到期義項
+        <p>${due ? '從排定的義項繼續複習。' : '今天沒有到期義項，可以先練新題。'}</p>
+        ${due ? '<button id="dueStart">開始到期複習</button>' : '<button data-page="review">查看複習紀錄</button>'}
+      </aside>
+    </section>
+    <section class="lobby-shortcuts" aria-labelledby="lobby-shortcuts">
+      <div class="lobby-heading"><h2 id="lobby-shortcuts">快速入口</h2></div>
+      <div class="lobby-tiles">${shortcuts.map(([destination, label, caption]) =>
+        `<button class="lobby-tile" data-page="${destination}"><span><strong>${label}</strong><small>${caption}</small></span>${arrow}</button>`
+      ).join('')}</div>
+    </section>
+    <section class="lobby-paths" aria-labelledby="paths-title">
+      <div class="lobby-heading"><h2 id="paths-title">依級練習</h2><p class="muted">${formatCount.format(questionCount)} 道可練題 · 本站分級</p></div>
+      <div class="lobby-levels">${levelSummaries.map(({name, rank, headwords, questions}) =>
+        `<button class="lobby-level" data-start-path="${rank}" ${questions ? '' : 'disabled'}${state.startLevel === rank ? ' aria-current="true"' : ''}><span><strong>${name}</strong><small>${questions ? formatCount.format(headwords) + ' 詞 · ' + formatCount.format(questions) + ' 題' : '題目準備中'}</small></span>${questions ? arrow : ''}</button>`
+      ).join('')}</div>
+    </section>
+    <dl class="lobby-progress" aria-label="個人學習概況">
+      <div><dt>已掌握單字</dt><dd>${formatCount.format(total())}</dd></div>
+      <div><dt>答題正確率</dt><dd>${accuracy}</dd></div>
+      <div><dt>累計答題</dt><dd>${formatCount.format(state.attempts)}</dd></div>
+    </dl>
+    <p class="home-footer">學習紀錄保存在目前瀏覽器，可在個人頁匯出備份。</p>
+  </div>`;
+}
+
 function render(){nav.innerHTML=tabs.map(([p,n])=>'<button data-page="'+p+'" class="'+(page===p?'active':'')+'"'+(page===p?' aria-current="page"':'')+'>'+n+'</button>').join('');let out='';if(!storageOk)out+='<p class="alert">瀏覽器儲存不可用，請使用個人頁匯出備份。</p>';if(page==='home'){
-  const due=activeDue().length;
-  const active=state.startLevel?levels[state.startLevel-1]:'全部級別';
-  out+='<section class="hero"><div><span class="eyebrow">CAMPUS ENGLISH</span><h1>從你會的地方開始。</h1><p>讀一句、想一想，練習單字和片語在句中的意思。可以直接選級，也能略過已會的義項。</p><div class="start-control"><label for="startLevel">練習範圍</label><select id="startLevel">'+optionsLevels(state.startLevel)+'</select><button class="primary" data-page="practice">'+(state.attempts?'繼續練習':'開始練習')+'</button></div></div><aside class="study-note"><span class="eyebrow">'+(due?'今日複習':'你的學習進度')+'</span><h2><span class="number">'+(due||questionCount)+'</span> '+(due?'個到期義項':'道可練題')+'</h2><p class="tiny">'+(due?'先練到期義項，答對後再延長複習間隔。':groups.size+' 個詞頭、'+words.length+' 個義項。現在的練習範圍：'+active+'。')+'</p>'+(due?'<button id="dueStart" class="ghost">開始到期複習</button>':'<button data-page="vocab" class="ghost">查看單字庫</button>')+'</aside></section>';
-  out+='<section class="panel paths-panel" aria-labelledby="paths-title"><h2 id="paths-title">選一個級別直接練</h2><p class="muted">不用解鎖前一級。這是本站的練習分組，不是考試官方分級。</p><div class="path-grid">'+levels.map((l,i)=>{
-    const a=words.filter(w=>w.level===i+1);
-    const count=new Set(a.map(w=>w.word)).size;
-    const questionTotal=a.reduce((n,w)=>n+2*contexts(w).length,0);
-    return '<button class="path-card" data-start-path="'+(i+1)+'"'+(state.startLevel===i+1?' aria-current="true"':'')+'><strong>'+l+'</strong><small>'+count+' 詞 · '+questionTotal+' 題</small></button>';
-  }).join('')+'</div></section>';
-  out+='<section aria-label="個人學習概況" class="grid home-metrics"><div class="panel">掌握單字<div class="metric">'+total()+' / '+groups.size+'</div>'+bar(total(),groups.size)+'</div><div class="panel">答題正確率<div class="metric">'+(state.attempts?Math.round(100*state.correct/state.attempts)+'%':'尚未答題')+'</div></div><div class="panel">角色收藏<div class="metric">'+roster.filter(c=>state.unlocked.includes(c.id+'-base')).length+' / '+roster.length+'</div></div></section><p class="home-footer">不用登入。學習紀錄保存在目前瀏覽器，可在個人頁匯出備份。</p>';
+  out+=renderLobby();
 }
 if(page==='vocab'){const term=query.trim().toLowerCase();
 const matches=words.filter(w=>(!level||w.level===level)&&(w.word.toLowerCase().includes(term)||w.zh.includes(term)||w.pattern?.toLowerCase().includes(term)||w.pos.includes(term)));
