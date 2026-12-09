@@ -56,7 +56,7 @@ test('單字庫詞性顯示繁中，也保留 n. 等 abbrev 搜尋',()=>{
   const r=site(input+`
     go('vocab');const a=app.innerHTML;
     input('search','n.');return [a,/apple/.test(app.innerHTML)];`);
-  assert.match(r[0],/apple<\/strong> <span class="muted">名詞<\/span>/);
+  assert.match(r[0],/data-headword="apple"[^]*?<h3 lang="en">apple<\/h3>[^]*?<span class="sense-pos">名詞<\/span>/);
   assert.equal(r[1],true);
 });
 test('發音有開始、播放、結束、失敗回饋',()=>{

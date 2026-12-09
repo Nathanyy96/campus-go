@@ -213,19 +213,19 @@ test('homepage prioritizes due review without polluting or restricting the saved
   `);
   assert.deepEqual(result,['practice','due',1,9]);
 });
-test('vocabulary renders at most forty senses and searches the full bank after paging',()=>{
+test('vocabulary renders at most forty complete headword groups and searches the full bank after paging',()=>{
   const result=run(`
     const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
-    const count=()=>app.innerHTML.split('class="word"').length-1;
+    const count=()=>app.innerHTML.split('class="headword-card"').length-1;
     go('vocab');
     const first=count();
     click({vocabPage:'1'});
-    if(vocabPage!==1||!app.innerHTML.includes('第 41–80 個義項'))throw Error('page did not advance');
+    if(vocabPage!==1||!app.innerHTML.includes('第 41–80 個詞條'))throw Error('page did not advance');
     const word=words.at(-1);
     handlers.input({target:{id:'search',value:word.word}});
     if(vocabPage!==0||!app.innerHTML.includes('data-sense="'+senseKey(word)+'"'))throw Error('full search did not reset');
     handlers.change({target:{id:'level',value:'1'}});
-    if(vocabPage!==0||!app.innerHTML.includes('沒有符合的義項'))throw Error('level filter failed');
+    if(vocabPage!==0||!app.innerHTML.includes('沒有符合的詞條'))throw Error('level filter failed');
     return first;
   `);
   assert.equal(result,40);
@@ -237,7 +237,7 @@ test('phrases stay after words in the same vocabulary and use the same search',(
     handlers.click({target:{closest:()=>({id:'jumpExpressions',dataset:{}})}});
     if(page!==origin||!app.innerHTML.includes('片語與慣用語')||!app.innerHTML.includes('for instance'))throw Error('jump');
     query='as long as';vocabPage=0;render();
-    return firstExpression>0&&words.slice(firstExpression).every(isExpression)&&
+    return expressionStart>0&&vocabGroups.slice(expressionStart).every(g=>g.expression)&&
       (app.innerHTML.match(/data-sense="as long as:/g)||[]).length===3&&app.innerHTML.includes('短例句')&&app.innerHTML.includes('長例句');
   `),true);
 });
@@ -251,4 +251,72 @@ test('collocations are searchable and different question types have distinct ste
     type='cloze';q=null;newQuestion();render();
     return search&&a&&app.innerHTML.includes('local history');
   `),true);
+});
+
+test('每頁以完整詞條分組，所有 3,824 個詞條與 3,897 個義項各只出現一次',()=>{
+ const counts=run(`
+   const seenHeads=new Set(),seenSenses=new Set();
+   go('vocab');
+   const n=Math.ceil(vocabGroups.length/VOCAB_PAGE_SIZE);
+   for(let i=0;i<n;i++){
+     vocabPage=i;render();
+     const heads=[...app.innerHTML.matchAll(/data-headword="([^"]+)"/g)].map(m=>m[1]);
+     const senses=[...app.innerHTML.matchAll(/data-sense-row="([^"]+)"/g)].map(m=>m[1]);
+     if(heads.length!==Math.min(40,vocabGroups.length-i*40))throw Error('page has the wrong group count');
+     for(const h of heads){if(seenHeads.has(h))throw Error('duplicate headword '+h);seenHeads.add(h);}
+     for(const s of senses){if(seenSenses.has(s))throw Error('duplicate sense '+s);seenSenses.add(s);}
+   }
+   const ids=new Set(words.map(w=>esc(senseKey(w))));
+   return [seenHeads.size,seenSenses.size,[...ids].every(id=>seenSenses.has(id)),vocabGroups.filter(g=>g.senses.length>1).length];
+ `);
+ assert.deepEqual(counts,[3824,3897,true,72]);
+});
+
+test('同一片語各義相連，只給一個標題、發音和混練；中文釋義也找得到整組',()=>{
+ const r=run(`
+   go('vocab');query='　AS   LONG AS　';render();
+   const card=app.innerHTML.match(/<article class="headword-card" data-headword="as long as">[\\s\\S]*?<\\/article>/)?.[0];
+   if(!card)throw Error('missing phrase');
+   const group=groups.get('as long as');
+   const gloss=group.at(-1).zh;
+   const found=vocabResults(group.at(-1).level,gloss).find(g=>g.key==='as long as');
+   return [card,group.length,found?.senses.length,found?.matching.has(senseKey(group.at(-1))),groupKey('ice-cream')===groupKey('ice cream')];
+ `);
+ assert.equal((r[0].match(/<h3 /g)||[]).length,1);
+ assert.equal((r[0].match(/data-speak=/g)||[]).length,1);
+ assert.equal((r[0].match(/data-practice-word=/g)||[]).length,1);
+ for(const tool of ['data-sense-row=','data-book=','data-known=','短例句','長例句'])assert.equal(r[0].split(tool).length-1,3,tool);
+ assert.deepEqual(r.slice(1),[3,3,true,false]);
+});
+
+test('跨級篩選保留全組，只標符合義；混練不遺失其他級別的未略過義',()=>{
+ const r=run(`
+  const data=d=>handlers.click({target:{closest:()=>({dataset:d})}});
+  go('vocab');query='interested';level=6;vocabLevel=6;render();
+  const g=vocabResults(6,'interested').find(g=>g.key==='interested');
+  if(!g||g.senses.length!==2||g.matching.size!==1||!app.innerHTML.includes('跨級詞條'))throw Error('cross-level rendering');
+  data({practiceWord:'interested'});const a=q.w.level;
+  newQuestion();const b=q.w.level;
+  handlers.click({target:{closest:()=>({id:'backToBank',dataset:{}})}});
+  return [a,b,level].map(Number);
+ `);
+ assert.deepEqual(r.slice(0,2).sort(),[4,6]);
+ assert.equal(r[2],6);
+});
+
+test('舊單義收藏及進度依原 ID 保留，新練習不覆寫同詞另一義',()=>{
+ const legacy={version:1,progress:{'sanction:approval':{types:['cloze'],examples:[0]}},bookmarks:['sanction:approval'],known:['sanction:penalty'],wrong:[],attempts:1,correct:1,unlocked:['S001-base']};
+ const r=run(`
+  const click=d=>handlers.click({target:{closest:()=>({dataset:d})}});
+  go('vocab');query='sanction';render();
+  if(!app.innerHTML.includes('data-book="sanction:approval" aria-pressed="true"'))throw Error('bookmark changed');
+  click({practiceWord:'sanction'}); if(q?.w.id!=='sanction:approval')throw Error('known sense was included');
+  click({answer:String(q.opts.findIndex(o=>o[0]==='sanction'))});
+  return JSON.parse(saved());
+ `,JSON.stringify(legacy));
+ assert.deepEqual(r.bookmarks,legacy.bookmarks);
+ assert.deepEqual(r.known,legacy.known);
+ assert.deepEqual(r.unlocked,legacy.unlocked);
+ assert.ok(r.progress['sanction:approval']);
+ assert.equal(r.progress['sanction:penalty'],undefined);
 });
