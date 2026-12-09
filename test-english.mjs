@@ -16,7 +16,7 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===4370&&groups.size===4228&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===4663&&groups.size===4394&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 9028 questions render and grade both incorrect and correct selections',()=>{
+test('all 9614 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -120,7 +120,7 @@ test('all 9028 questions render and grade both incorrect and correct selections'
     }
     return count;
   `);
-  assert.equal(n,9028);
+  assert.equal(n,9614);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -165,16 +165,19 @@ test('same-headword drill alternates senses without including skipped senses or 
     if((app.innerHTML.match(/data-practice-word="commission"/g)||[]).length!==1)throw Error('missing or repeated group control');
     click({practiceWord:'commission'});
     if(!app.innerHTML.includes('混練 commission')||q?.w.word!=='commission')throw Error('no group drill');
+    const ids=new Set(groups.get('commission').map(senseKey));
+    if(ids.size<3)throw Error('expected three distinct commission senses');
     const first=senseKey(q.w);
     newQuestion();
-    const second=senseKey(q.w);
-    if(first===second||q.w.word!=='commission')throw Error('did not alternate');
+    if(q?.w.word!=='commission'||senseKey(q.w)===first)throw Error('immediate repeat or unrelated headword');
     click({known:first});
-    for(let i=0;i<4;i++){newQuestion();if(senseKey(q?.w)!==second)throw Error('included skipped sense');}
-    click({known:second});
+    const allowed=new Set([...ids].filter(id=>id!==first)), remaining=new Set();
+    for(let i=0;i<allowed.size*2;i++){newQuestion();const id=senseKey(q.w);if(!allowed.has(id))throw Error('included skipped or unrelated sense');remaining.add(id);}
+    if(remaining.size!==allowed.size)throw Error('missed an eligible sense');
+    for(const id of allowed)click({known:id});
     if(q!==null||!app.innerHTML.includes('目前沒有符合範圍'))throw Error('leaked outside word');
     click({page:'practice'});
-    return q!==null&&q.w.word!=='commission';
+    return q!==null&&focusWord===null&&q.w.word!=='commission';
   `),true);
 });
 
