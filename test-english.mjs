@@ -16,7 +16,7 @@ function run(extra, prior=null){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===3974&&groups.size===3901&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===4370&&groups.size===4228&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -53,10 +53,10 @@ test('v0.1 backups keep progress and first review; due session ends after one co
 });
 test('public server serves learning modules but not legacy images, source lists or APIs',async(t)=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-  t.after(()=>new Promise(resolve=>server.close(resolve)));
+  t.after(()=>new Promise(resolve=>{server.close(resolve);server.closeAllConnections();}));
   const base='http://127.0.0.1:'+server.address().port;
-  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js','/editorial-runtime.js']) assert.equal((await fetch(base+p)).status,200,p);
-  for(const p of ['/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) assert.equal((await fetch(base+p)).status,404,p);
+  for(const p of ['/','/study-schedule.js','/collection-catalog.js','/word-bank.js','/editorial-runtime.js']) {const r=await fetch(base+p);assert.equal(r.status,200,p);await r.arrayBuffer();}
+  for(const p of ['/character-art-anime.js','/assets/characters/anime-v035/S002-W01-anime.png','/.vocabulary-work/candidates/manifest.json','/api/save']) {const r=await fetch(base+p);assert.equal(r.status,404,p);await r.arrayBuffer();}
 });
 test('all original question-bank sentences have Traditional Chinese translations and hints',()=>{
   assert.equal(run('return words.every(w=>/[^\x00-\x7F]/.test(w.translation)&&w.reason.length>5);'),true);
@@ -94,17 +94,20 @@ test('known words leave all practice queues without counting as correct and can 
 });
 test('all skipped at a selected level produces a safe empty state',()=>{
   assert.equal(run(`
-    state.startLevel=1;state.known=words.filter(w=>w.level===1).map(w=>w.word);go('practice');
+    state.startLevel=1;state.known=words.filter(w=>w.level===1).map(senseKey);go('practice');
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 8236 questions render and grade both incorrect and correct selections',()=>{
+test('all 9028 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
     for(const w of words)for(const mode of ['meaning','cloze'])for(let e=0;e<contexts(w).length;e++){
       state=initial();state.startLevel=w.level;
       state.known=words.filter(other=>other!==w).map(senseKey);
+      // Preserve the saved array and membership semantics without scanning it for every bank row.
+      const skipped=new Set(state.known);
+      Object.defineProperty(state.known,'includes',{value:id=>skipped.has(id)});
       type=mode;
       go('practice');
       q.e=e;q.opts=choicesFor(w,mode,contexts(w)[e]);render();
@@ -117,7 +120,7 @@ test('all 8236 questions render and grade both incorrect and correct selections'
     }
     return count;
   `);
-  assert.equal(n,8236);
+  assert.equal(n,9028);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`

@@ -12249,6 +12249,19806 @@ export const editorialRows = [
       }
     },
     "pairId": "by-all-means-permission-20261208-0415-01"
+  },
+  {
+    "id": "disaster:calamity",
+    "word": "disaster",
+    "pos": "名詞",
+    "zh": "災難；災害",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "natural disaster；a disaster for + 對象",
+    "studyExamples": [
+      [
+        "The flood was a disaster for farmers.",
+        "這場洪災對農民而言是一場災難。"
+      ],
+      [
+        "After the disaster cut off the only road to the valley, volunteers delivered food by boat.",
+        "災害讓通往山谷的唯一道路中斷後，志工改用船運送食物。"
+      ]
+    ],
+    "sentence": "The earthquake was the worst natural ___ in the town's recorded history.",
+    "translation": "這場地震是鎮上有紀錄以來最嚴重的自然災害。",
+    "reason": "唯一的橋梁被毀、地震造成重大損害",
+    "other": [
+      [
+        "routine",
+        "例行事項"
+      ],
+      [
+        "benefit",
+        "好處"
+      ],
+      [
+        "preview",
+        "預覽"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "For the village, losing its only bridge was a ___.",
+        "translation": "對村子來說，失去唯一的橋梁是一場災難。",
+        "reason": "唯一的橋梁被毀、地震造成重大損害"
+      },
+      "cloze": {
+        "sentence": "The earthquake was the worst natural ___ in the town's recorded history.",
+        "translation": "這場地震是鎮上有紀錄以來最嚴重的自然災害。",
+        "reason": "唯一的橋梁被毀、地震造成重大損害"
+      }
+    },
+    "pairId": "disaster-calamity-20261208-0500"
+  },
+  {
+    "id": "discount:price-reduction",
+    "word": "discount",
+    "pos": "名詞",
+    "zh": "折扣",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a discount on + 商品；at a discount",
+    "studyExamples": [
+      [
+        "Is there a discount on these lamps?",
+        "這些檯燈有打折嗎？"
+      ],
+      [
+        "The shoe shop offers a discount to customers who bring in an old pair for recycling.",
+        "這家鞋店給帶舊鞋來回收的顧客折扣。"
+      ]
+    ],
+    "sentence": "The coupon gives shoppers a ten percent ___ off the marked price.",
+    "translation": "這張優惠券可讓顧客從標價打九折。",
+    "reason": "學生證或優惠券讓價格下降",
+    "other": [
+      [
+        "deposit",
+        "押金"
+      ],
+      [
+        "refund",
+        "退款"
+      ],
+      [
+        "receipt",
+        "收據"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Mina showed her student card to receive a ___ on admission.",
+        "translation": "米娜出示學生證來取得門票折扣。",
+        "reason": "學生證或優惠券讓價格下降"
+      },
+      "cloze": {
+        "sentence": "The coupon gives shoppers a ten percent ___ off the marked price.",
+        "translation": "這張優惠券可讓顧客從標價打九折。",
+        "reason": "學生證或優惠券讓價格下降"
+      }
+    },
+    "pairId": "discount-price-reduction-20261208-0500"
+  },
+  {
+    "id": "discount:dismiss",
+    "word": "discount",
+    "pos": "動詞",
+    "zh": "不予重視；認為不太可能",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "discount the possibility that + 子句",
+    "studyExamples": [
+      [
+        "Don't discount her warning.",
+        "別忽視她的警告。"
+      ],
+      [
+        "We cannot discount the possibility that the leak started before the latest repair.",
+        "我們不能排除漏水在上次維修前就已開始的可能性。"
+      ]
+    ],
+    "sentence": "The investigators refused to ___ a second leak as impossible before they had checked every joint.",
+    "translation": "逐一檢查各處接頭前，調查人員不肯認定不可能有第二處漏水。",
+    "reason": "as impossible 說明排除一種可能。",
+    "other": [
+      [
+        "announce",
+        "宣布"
+      ],
+      [
+        "measure",
+        "測量"
+      ],
+      [
+        "publish",
+        "公布"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We should not ___ the report as unreliable just because it came from a small town.",
+        "translation": "不能只因那份報告來自小鎮，就認定報告不可靠而置之不理。",
+        "reason": "as unreliable 顯示把資訊當成不可信、不予重視。"
+      },
+      "cloze": {
+        "sentence": "The investigators refused to ___ a second leak as impossible before they had checked every joint.",
+        "translation": "逐一檢查各處接頭前，調查人員不肯認定不可能有第二處漏水。",
+        "reason": "as impossible 說明排除一種可能。"
+      }
+    },
+    "pairId": "discount-dismiss-20261208-0500"
+  },
+  {
+    "id": "discover:find",
+    "word": "discover",
+    "pos": "動詞",
+    "zh": "發現",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "discover + 事物；discover that + 子句",
+    "studyExamples": [
+      [
+        "I discovered a crack in the bowl.",
+        "我發現碗上有一道裂痕。"
+      ],
+      [
+        "When he checked the return address, he discovered that the parcel had come from his old school.",
+        "他查看寄件地址時，才發現包裹是母校寄來的。"
+      ]
+    ],
+    "sentence": "After unlocking the box, we were surprised to ___ a photograph inside.",
+    "translation": "打開盒子後，我們驚訝地發現裡面有張照片。",
+    "reason": "翻面或打開後看見原先不知道的資訊",
+    "other": [
+      [
+        "deliver",
+        "送達"
+      ],
+      [
+        "invent",
+        "發明"
+      ],
+      [
+        "hide",
+        "藏起來"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Turn over the old postcard to ___ who sent it.",
+        "translation": "把舊明信片翻過來，就能發現寄件人是誰。",
+        "reason": "翻面或打開後看見原先不知道的資訊"
+      },
+      "cloze": {
+        "sentence": "After unlocking the box, we were surprised to ___ a photograph inside.",
+        "translation": "打開盒子後，我們驚訝地發現裡面有張照片。",
+        "reason": "翻面或打開後看見原先不知道的資訊"
+      }
+    },
+    "pairId": "discover-find-20261208-0500"
+  },
+  {
+    "id": "discovery:finding",
+    "word": "discovery",
+    "pos": "名詞",
+    "zh": "發現；發現的事物",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the discovery of + 事物；make a discovery",
+    "studyExamples": [
+      [
+        "The discovery surprised the team.",
+        "這個發現讓團隊感到意外。"
+      ],
+      [
+        "The discovery of a second well explained why that field stayed green throughout the dry season.",
+        "第二口井的發現解釋了為什麼那塊田在整個旱季都保持翠綠。"
+      ]
+    ],
+    "sentence": "The astronomer's ___ of a previously unknown moon was confirmed by a second telescope.",
+    "translation": "另一座望遠鏡的觀測結果證實，那位天文學家確實發現了一顆先前未知的衛星。",
+    "reason": "找出先前不知道的東西",
+    "other": [
+      [
+        "purchase",
+        "購買"
+      ],
+      [
+        "approval",
+        "核准"
+      ],
+      [
+        "translation",
+        "翻譯"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ of an old map gave the team a new lead.",
+        "translation": "找到一張舊地圖，讓團隊有了新的線索。",
+        "reason": "找出先前不知道的東西"
+      },
+      "cloze": {
+        "sentence": "The astronomer's ___ of a previously unknown moon was confirmed by a second telescope.",
+        "translation": "另一座望遠鏡的觀測結果證實，那位天文學家確實發現了一顆先前未知的衛星。",
+        "reason": "找出先前不知道的東西"
+      }
+    },
+    "pairId": "discovery-finding-20261208-0500"
+  },
+  {
+    "id": "discuss:talk-over",
+    "word": "discuss",
+    "pos": "動詞",
+    "zh": "討論",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "discuss + 主題（不加 about）；discuss it with + 人",
+    "studyExamples": [
+      [
+        "Let's discuss our options.",
+        "我們來討論有哪些選擇吧。"
+      ],
+      [
+        "We should discuss the new pickup times with the parents before updating the school notice.",
+        "在更新校方通知以前，我們應該和家長討論新的接送時間。"
+      ]
+    ],
+    "sentence": "The group met to ___ the proposal, and each person raised a different concern.",
+    "translation": "小組開會討論提案，每個人都提出了不同的顧慮。",
+    "reason": "針對一個主題交換意見",
+    "other": [
+      [
+        "hide",
+        "隱藏"
+      ],
+      [
+        "copy",
+        "複製"
+      ],
+      [
+        "store",
+        "存放"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Could we ___ the budget before picking a venue?",
+        "translation": "選場地之前，可以先討論預算嗎？",
+        "reason": "針對一個主題交換意見"
+      },
+      "cloze": {
+        "sentence": "The group met to ___ the proposal, and each person raised a different concern.",
+        "translation": "小組開會討論提案，每個人都提出了不同的顧慮。",
+        "reason": "針對一個主題交換意見"
+      }
+    },
+    "pairId": "discuss-talk-over-20261208-0500"
+  },
+  {
+    "id": "discussion:exchange",
+    "word": "discussion",
+    "pos": "名詞",
+    "zh": "討論；商議",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a discussion about/on + 主題；have a discussion with + 人",
+    "studyExamples": [
+      [
+        "The discussion lasted an hour.",
+        "討論持續了一個小時。"
+      ],
+      [
+        "After a discussion about the budget, the club decided to hold its next event at the library.",
+        "討論預算後，社團決定下次活動在圖書館舉辦。"
+      ]
+    ],
+    "sentence": "At the end of the workshop, a ten-minute ___ allowed participants to exchange ideas about the draft.",
+    "translation": "工作坊最後有十分鐘的討論，讓參加者交換對草案的看法。",
+    "reason": "雙方或多人交換看法",
+    "other": [
+      [
+        "inspection",
+        "檢查"
+      ],
+      [
+        "delivery",
+        "配送"
+      ],
+      [
+        "measurement",
+        "測量"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ ended when both sides agreed on a date.",
+        "translation": "雙方同意日期後，討論就結束了。",
+        "reason": "雙方或多人交換看法"
+      },
+      "cloze": {
+        "sentence": "At the end of the workshop, a ten-minute ___ allowed participants to exchange ideas about the draft.",
+        "translation": "工作坊最後有十分鐘的討論，讓參加者交換對草案的看法。",
+        "reason": "雙方或多人交換看法"
+      }
+    },
+    "pairId": "discussion-exchange-20261208-0500"
+  },
+  {
+    "id": "disease:illness",
+    "word": "disease",
+    "pos": "名詞",
+    "zh": "疾病",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a disease that affects + 對象；prevent the spread of disease",
+    "studyExamples": [
+      [
+        "The disease mainly affects older trees.",
+        "這種病主要影響老樹。"
+      ],
+      [
+        "The doctor explained how the disease spreads and why sharing a water bottle poses a risk.",
+        "醫師說明這種疾病如何傳播，以及為什麼共用水壺有風險。"
+      ]
+    ],
+    "sentence": "Doctors are studying how the ___ spreads between people and why it damages the lungs.",
+    "translation": "醫師正在研究這種病如何在人與人之間傳播，以及為何會傷害肺部。",
+    "reason": "傳播並危害健康的是疾病",
+    "other": [
+      [
+        "symptom",
+        "症狀"
+      ],
+      [
+        "vitamin",
+        "維生素"
+      ],
+      [
+        "appointment",
+        "預約"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The greenhouse closed after a ___ began killing the seedlings.",
+        "translation": "幼苗開始因病死亡後，溫室就關閉了。",
+        "reason": "傳播並危害健康的是疾病"
+      },
+      "cloze": {
+        "sentence": "Doctors are studying how the ___ spreads between people and why it damages the lungs.",
+        "translation": "醫師正在研究這種病如何在人與人之間傳播，以及為何會傷害肺部。",
+        "reason": "傳播並危害健康的是疾病"
+      }
+    },
+    "pairId": "disease-illness-20261208-0500"
+  },
+  {
+    "id": "dish:food",
+    "word": "dish",
+    "pos": "名詞",
+    "zh": "一道菜；料理",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a vegetarian dish；serve a dish",
+    "studyExamples": [
+      [
+        "This dish contains ginger.",
+        "這道菜含有薑。"
+      ],
+      [
+        "The café serves a warm rice dish with roasted squash and a spoonful of garlic yogurt.",
+        "這間咖啡館供應一道熱米飯料理，配上烤南瓜和一匙蒜味優格。"
+      ]
+    ],
+    "sentence": "We ordered one main ___ per person and shared a side of roasted carrots.",
+    "translation": "我們每人點一道主菜，另外分著吃烤紅蘿蔔。",
+    "reason": "主廚推薦或可點餐的菜色",
+    "other": [
+      [
+        "tray",
+        "托盤"
+      ],
+      [
+        "bill",
+        "帳單"
+      ],
+      [
+        "menu",
+        "菜單"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The chef recommended a ___ made with pumpkin and lentils.",
+        "translation": "主廚推薦了一道以南瓜和扁豆做成的料理。",
+        "reason": "主廚推薦或可點餐的菜色"
+      },
+      "cloze": {
+        "sentence": "We ordered one main ___ per person and shared a side of roasted carrots.",
+        "translation": "我們每人點一道主菜，另外分著吃烤紅蘿蔔。",
+        "reason": "主廚推薦或可點餐的菜色"
+      }
+    },
+    "pairId": "dish-food-20261208-0500"
+  },
+  {
+    "id": "dish:container",
+    "word": "dish",
+    "pos": "名詞",
+    "zh": "盤；盛裝食物的容器",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a baking dish；in a shallow dish",
+    "studyExamples": [
+      [
+        "Put the berries in a dish.",
+        "把莓果放進盤子裡。"
+      ],
+      [
+        "Choose a shallow baking dish so the slices can lie flat instead of piling up in the middle.",
+        "選一個淺烤盤，這樣切片就能平放，不會堆在中間。"
+      ]
+    ],
+    "sentence": "Pour the mixture into a shallow ovenproof ___ before putting it in the oven.",
+    "translation": "把混合物倒入耐熱淺盤，再放進烤箱。",
+    "reason": "能盛裝東西並放進烤箱的盤子",
+    "other": [
+      [
+        "napkin",
+        "餐巾"
+      ],
+      [
+        "recipe",
+        "食譜"
+      ],
+      [
+        "mixture",
+        "混合物"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Set the keys in the small ___ by the front door.",
+        "translation": "把鑰匙放在大門旁的小碟子裡。",
+        "reason": "能盛裝東西並放進烤箱的盤子"
+      },
+      "cloze": {
+        "sentence": "Pour the mixture into a shallow ovenproof ___ before putting it in the oven.",
+        "translation": "把混合物倒入耐熱淺盤，再放進烤箱。",
+        "reason": "能盛裝東西並放進烤箱的盤子"
+      }
+    },
+    "pairId": "dish-container-20261208-0500"
+  },
+  {
+    "id": "disk:storage",
+    "word": "disk",
+    "pos": "名詞",
+    "zh": "磁碟；資料儲存裝置",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "hard disk；save files to a disk；光碟通常寫 disc，但硬碟寫 hard disk。",
+    "studyExamples": [
+      [
+        "The hard disk is almost full.",
+        "硬碟快滿了。"
+      ],
+      [
+        "Copy the raw photos to an external disk before you delete them from the laptop.",
+        "從筆電刪除原始照片之前，先把它們複製到外接硬碟。"
+      ]
+    ],
+    "sentence": "Before installing the update, check how many gigabytes of free space are left on the hard ___.",
+    "translation": "安裝更新前，請確認硬碟還剩多少 GB 的空間。",
+    "reason": "用來儲存資料、可計算剩餘容量",
+    "other": [
+      [
+        "screen",
+        "螢幕"
+      ],
+      [
+        "mouse",
+        "滑鼠"
+      ],
+      [
+        "button",
+        "按鈕"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The video editor backed up the clips on a removable ___.",
+        "translation": "影片剪輯師把片段備份在可移除的磁碟上。",
+        "reason": "用來儲存資料、可計算剩餘容量"
+      },
+      "cloze": {
+        "sentence": "Before installing the update, check how many gigabytes of free space are left on the hard ___.",
+        "translation": "安裝更新前，請確認硬碟還剩多少 GB 的空間。",
+        "reason": "用來儲存資料、可計算剩餘容量"
+      }
+    },
+    "pairId": "disk-storage-20261208-0500"
+  },
+  {
+    "id": "disorder:medical-condition",
+    "word": "disorder",
+    "pos": "名詞",
+    "zh": "失調；障礙",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a sleep disorder；a disorder that affects + 部位／功能",
+    "studyExamples": [
+      [
+        "She has a sleep disorder.",
+        "她有睡眠障礙。"
+      ],
+      [
+        "The clinic asked him to keep a sleep diary before deciding whether he had a sleep disorder.",
+        "診所在判斷他是否有睡眠障礙前，請他先記錄睡眠日誌。"
+      ]
+    ],
+    "sentence": "The patient has a sleep ___ that disrupts the normal cycle of rest and wakefulness.",
+    "translation": "這名患者有一種會打亂正常睡眠與清醒週期的睡眠障礙。",
+    "reason": "診斷出影響正常功能的症狀群",
+    "other": [
+      [
+        "schedule",
+        "時程"
+      ],
+      [
+        "instrument",
+        "儀器"
+      ],
+      [
+        "improvement",
+        "改善"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The specialist diagnosed a hearing ___ after several tests.",
+        "translation": "專科醫師在幾次檢查後診斷出聽覺障礙。",
+        "reason": "診斷出影響正常功能的症狀群"
+      },
+      "cloze": {
+        "sentence": "The patient has a sleep ___ that disrupts the normal cycle of rest and wakefulness.",
+        "translation": "這名患者有一種會打亂正常睡眠與清醒週期的睡眠障礙。",
+        "reason": "診斷出影響正常功能的症狀群"
+      }
+    },
+    "pairId": "disorder-medical-condition-20261208-0500"
+  },
+  {
+    "id": "disorder:lack-of-order",
+    "word": "disorder",
+    "pos": "名詞",
+    "zh": "混亂；無秩序",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in disorder；throw + 事物 + into disorder",
+    "studyExamples": [
+      [
+        "The drawers were in disorder.",
+        "抽屜裡亂成一團。"
+      ],
+      [
+        "A burst pipe threw the morning routine into disorder just as the first guests arrived.",
+        "第一批客人才剛到，水管就爆裂，把早上的安排全打亂了。"
+      ]
+    ],
+    "sentence": "The cancelled train threw the queue into ___ as passengers crowded round two different exits.",
+    "translation": "列車取消後，乘客擠向兩個不同出口，原本的隊伍陷入混亂。",
+    "reason": "原有次序消失、變得混亂",
+    "other": [
+      [
+        "symmetry",
+        "對稱"
+      ],
+      [
+        "storage",
+        "儲存"
+      ],
+      [
+        "agreement",
+        "共識"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The staff found the file cabinet in ___ after the move.",
+        "translation": "搬遷後，工作人員發現檔案櫃亂成一團。",
+        "reason": "原有次序消失、變得混亂"
+      },
+      "cloze": {
+        "sentence": "The cancelled train threw the queue into ___ as passengers crowded round two different exits.",
+        "translation": "列車取消後，乘客擠向兩個不同出口，原本的隊伍陷入混亂。",
+        "reason": "原有次序消失、變得混亂"
+      }
+    },
+    "pairId": "disorder-lack-of-order-20261208-0500"
+  },
+  {
+    "id": "display:show",
+    "word": "display",
+    "pos": "動詞",
+    "zh": "展示；顯示",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "display + 資訊／物件；display something on + 位置",
+    "studyExamples": [
+      [
+        "The screen displays the temperature.",
+        "螢幕顯示溫度。"
+      ],
+      [
+        "The museum will display the handwritten letters next to photographs of the people who received them.",
+        "博物館將展出手寫信，並在旁邊放上收信人的照片。"
+      ]
+    ],
+    "sentence": "Tap the clock icon to ___ the current time in Tokyo on your screen.",
+    "translation": "點時鐘圖示，就能在螢幕上顯示東京的現在時間。",
+    "reason": "把資訊呈現在看板或螢幕上",
+    "other": [
+      [
+        "erase",
+        "抹去"
+      ],
+      [
+        "guess",
+        "猜測"
+      ],
+      [
+        "conceal",
+        "遮住"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "These signs ___ live departure times.",
+        "translation": "這些看板顯示即時發車時間。",
+        "reason": "把資訊呈現在看板或螢幕上"
+      },
+      "cloze": {
+        "sentence": "Tap the clock icon to ___ the current time in Tokyo on your screen.",
+        "translation": "點時鐘圖示，就能在螢幕上顯示東京的現在時間。",
+        "reason": "把資訊呈現在看板或螢幕上"
+      }
+    },
+    "pairId": "display-show-20261208-0500"
+  },
+  {
+    "id": "display:exhibit",
+    "word": "display",
+    "pos": "名詞",
+    "zh": "展出；展示品",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a display of + 展品；on display",
+    "studyExamples": [
+      [
+        "We stopped at the window display.",
+        "我們在櫥窗展示前停下腳步。"
+      ],
+      [
+        "A display of old bus tickets occupied the smallest case, yet it drew the longest line of visitors.",
+        "老公車票的展品擺在最小的展櫃裡，卻吸引了最長的參觀隊伍。"
+      ]
+    ],
+    "sentence": "The photographs will go on public ___ in the foyer instead of staying in the archive.",
+    "translation": "照片會在大廳公開展示，不再收在檔案室裡。",
+    "reason": "將物件陳列給人觀看",
+    "other": [
+      [
+        "delivery",
+        "運送"
+      ],
+      [
+        "repair",
+        "維修"
+      ],
+      [
+        "disposal",
+        "丟棄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A museum ___ of wooden toys filled the glass cabinet and drew a long line of visitors.",
+        "translation": "博物館玻璃櫃裡陳列了一批木製玩具，吸引參觀者排起長隊。",
+        "reason": "玻璃櫃中讓遊客觀看的陳列。"
+      },
+      "cloze": {
+        "sentence": "The photographs will go on public ___ in the foyer instead of staying in the archive.",
+        "translation": "照片會在大廳公開展示，不再收在檔案室裡。",
+        "reason": "將物件陳列給人觀看"
+      }
+    },
+    "pairId": "display-exhibit-20261208-0500"
+  },
+  {
+    "id": "distance:separation",
+    "word": "distance",
+    "pos": "名詞",
+    "zh": "距離",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the distance from X to Y；within walking distance",
+    "studyExamples": [
+      [
+        "What is the distance to town?",
+        "到鎮上有多遠？"
+      ],
+      [
+        "Although the inn is within walking distance of the station, the path is steep and poorly lit.",
+        "那間旅店雖然離車站走路就能到，但路很陡，照明也不好。"
+      ]
+    ],
+    "sentence": "The surveyor measured the exact ___ from the fence to the road in metres.",
+    "translation": "測量員以公尺為單位，精確測量圍欄到道路的距離。",
+    "reason": "兩個位置之間可量出的間隔",
+    "other": [
+      [
+        "duration",
+        "時長"
+      ],
+      [
+        "weight",
+        "重量"
+      ],
+      [
+        "temperature",
+        "溫度"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ between the two stations is roughly six kilometres, so we took a bus instead of walking.",
+        "translation": "兩站之間約有六公里，因此我們搭公車而沒有走路。",
+        "reason": "公里用來量兩地間的距離。"
+      },
+      "cloze": {
+        "sentence": "The surveyor measured the exact ___ from the fence to the road in metres.",
+        "translation": "測量員以公尺為單位，精確測量圍欄到道路的距離。",
+        "reason": "兩個位置之間可量出的間隔"
+      }
+    },
+    "pairId": "distance-separation-20261208-0500"
+  },
+  {
+    "id": "distant:far-away",
+    "word": "distant",
+    "pos": "形容詞",
+    "zh": "遙遠的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a distant town；in the distant past",
+    "studyExamples": [
+      [
+        "We heard a distant bell.",
+        "我們聽見遠處傳來鐘聲。"
+      ],
+      [
+        "From the lookout, the lights of a distant village showed us where the road crossed the ridge.",
+        "從瞭望處看去，遠方村莊的燈光讓我們看出公路在哪裡越過山脊。"
+      ]
+    ],
+    "sentence": "The passengers could barely see the ___ mountains because they were over a hundred kilometres away.",
+    "translation": "山在一百多公里之外，乘客幾乎看不見那片遙遠的山脈。",
+    "reason": "一百多公里之外，表示離得很遠",
+    "other": [
+      [
+        "nearby",
+        "附近的"
+      ],
+      [
+        "portable",
+        "便攜的"
+      ],
+      [
+        "shallow",
+        "淺的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Only the faint lights of a ___ ship near the horizon were visible from the beach.",
+        "translation": "在海灘上，只能望見地平線附近遠方船隻的微弱燈光。",
+        "reason": "near the horizon 說明船距離岸邊很遠。"
+      },
+      "cloze": {
+        "sentence": "The passengers could barely see the ___ mountains because they were over a hundred kilometres away.",
+        "translation": "山在一百多公里之外，乘客幾乎看不見那片遙遠的山脈。",
+        "reason": "一百多公里之外，表示離得很遠"
+      }
+    },
+    "pairId": "distant-far-away-20261208-0500"
+  },
+  {
+    "id": "distinction:difference",
+    "word": "distinction",
+    "pos": "名詞",
+    "zh": "區別；差異",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a distinction between A and B；draw a distinction",
+    "studyExamples": [
+      [
+        "There is a distinction between the two roles.",
+        "這兩個角色有區別。"
+      ],
+      [
+        "The guide makes a clear distinction between cancelling the application and asking to change a single detail.",
+        "這份指南清楚區分撤回申請和只要求修改一項資料。"
+      ]
+    ],
+    "sentence": "The teacher made a clear ___ between a fact that can be checked and an opinion that someone holds.",
+    "translation": "老師清楚區分可以查證的事實和個人持有的觀點。",
+    "reason": "將兩個不同概念清楚分開",
+    "other": [
+      [
+        "mixture",
+        "混合物"
+      ],
+      [
+        "shortcut",
+        "捷徑"
+      ],
+      [
+        "repetition",
+        "重複"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The contract draws a ___ between renting a desk and renting an entire room.",
+        "translation": "合約區分租一張書桌和租整間房的差別。",
+        "reason": "將兩個不同概念清楚分開"
+      },
+      "cloze": {
+        "sentence": "The teacher made a clear ___ between a fact that can be checked and an opinion that someone holds.",
+        "translation": "老師清楚區分可以查證的事實和個人持有的觀點。",
+        "reason": "將兩個不同概念清楚分開"
+      }
+    },
+    "pairId": "distinction-difference-20261208-0500"
+  },
+  {
+    "id": "district:area",
+    "word": "district",
+    "pos": "名詞",
+    "zh": "地區；行政區",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a school district；in the business district",
+    "studyExamples": [
+      [
+        "The district has three public libraries.",
+        "這個行政區有三座公共圖書館。"
+      ],
+      [
+        "Several vacant shops in the old warehouse district have become small studios for local artists.",
+        "舊倉庫區有幾間閒置店面，現在已成為當地藝術家的小型工作室。"
+      ]
+    ],
+    "sentence": "The city divided its waterfront into a separate administrative ___ with its own local office.",
+    "translation": "市政府把海濱劃為獨立行政區，並設立自己的地方辦公室。",
+    "reason": "城市按管理需要劃出的地區",
+    "other": [
+      [
+        "vehicle",
+        "車輛"
+      ],
+      [
+        "fee",
+        "費用"
+      ],
+      [
+        "appointment",
+        "預約"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They moved to a different school ___ across town.",
+        "translation": "他們搬到城鎮另一端的不同學區。",
+        "reason": "城市按管理需要劃出的地區"
+      },
+      "cloze": {
+        "sentence": "The city divided its waterfront into a separate administrative ___ with its own local office.",
+        "translation": "市政府把海濱劃為獨立行政區，並設立自己的地方辦公室。",
+        "reason": "城市按管理需要劃出的地區"
+      }
+    },
+    "pairId": "district-area-20261208-0500"
+  },
+  {
+    "id": "repeatedly:many-times",
+    "word": "repeatedly",
+    "pos": "副詞",
+    "zh": "反覆地；一再地",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "repeatedly ask/warn；occur repeatedly",
+    "studyExamples": [
+      [
+        "The bell rang repeatedly.",
+        "鈴聲一再響起。"
+      ],
+      [
+        "I repeatedly checked the parcel number because the app kept opening a different delivery record.",
+        "我反覆核對包裹編號，因為應用程式一直開啟另一筆配送紀錄。"
+      ]
+    ],
+    "sentence": "The engine failed ___ throughout the week, not just on one morning.",
+    "translation": "這具引擎在一整週內一再故障，不是只有某天早上出問題。",
+    "reason": "不是一次，而是多次發生",
+    "other": [
+      [
+        "once",
+        "一次"
+      ],
+      [
+        "rarely",
+        "很少"
+      ],
+      [
+        "smoothly",
+        "順利地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The player pressed the same button ___, at least a dozen times, without getting a response.",
+        "translation": "玩家反覆按同一個按鈕，至少按了十幾次，卻沒有反應。",
+        "reason": "at least a dozen times 表示反覆發生。"
+      },
+      "cloze": {
+        "sentence": "The engine failed ___ throughout the week, not just on one morning.",
+        "translation": "這具引擎在一整週內一再故障，不是只有某天早上出問題。",
+        "reason": "不是一次，而是多次發生"
+      }
+    },
+    "pairId": "repeatedly-many-times-20261208-0500"
+  },
+  {
+    "id": "repetition:repeating",
+    "word": "repetition",
+    "pos": "名詞",
+    "zh": "重複；反覆",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "repetition of + 內容；learn through repetition",
+    "studyExamples": [
+      [
+        "Repetition helped me remember the steps.",
+        "反覆練習讓我記住步驟。"
+      ],
+      [
+        "The teacher shortened the instructions after noticing unnecessary repetition in the second and third paragraphs.",
+        "老師發現第二段和第三段有不必要的重複，就把說明縮短了。"
+      ]
+    ],
+    "sentence": "Through daily ___ of the same chord, the beginner learned to place all three fingers together.",
+    "translation": "初學者每天反覆練習同一個和弦，終於學會三根手指一起按弦。",
+    "reason": "同一內容或動作做了一遍又一遍",
+    "other": [
+      [
+        "translation",
+        "翻譯"
+      ],
+      [
+        "interruption",
+        "打斷"
+      ],
+      [
+        "measurement",
+        "測量"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Cut the second sentence: it is just a word-for-word ___ of the first.",
+        "translation": "刪掉第二句吧，它只是一字不差地重複第一句。",
+        "reason": "一字不差、再說一遍，就是重複。"
+      },
+      "cloze": {
+        "sentence": "Through daily ___ of the same chord, the beginner learned to place all three fingers together.",
+        "translation": "初學者每天反覆練習同一個和弦，終於學會三根手指一起按弦。",
+        "reason": "同一內容或動作做了一遍又一遍"
+      }
+    },
+    "pairId": "repetition-repeating-20261208-0500"
+  },
+  {
+    "id": "restatement:rephrasing",
+    "word": "restatement",
+    "pos": "名詞",
+    "zh": "重新表述；換句話說",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a restatement of + 內容",
+    "studyExamples": [
+      [
+        "This is a restatement of the rule.",
+        "這是用不同說法重述那條規則。"
+      ],
+      [
+        "Her restatement of the question helped everyone see that the buyer was asking about delivery, not price.",
+        "她換個方式重述問題後，大家才明白買家問的是配送方式，而不是價格。"
+      ]
+    ],
+    "sentence": "The last sentence is a ___ of the claim: it uses different words but adds no new evidence.",
+    "translation": "最後一句是重述主張：換了用字，但沒有增加新證據。",
+    "reason": "換一種說法表達同一內容",
+    "other": [
+      [
+        "denial",
+        "否認"
+      ],
+      [
+        "quotation",
+        "引述原話"
+      ],
+      [
+        "opposite",
+        "反面"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She offered a simpler ___ of the warning for younger visitors.",
+        "translation": "她把警告換成較簡單的說法，說給年紀較小的遊客聽。",
+        "reason": "換一種說法表達同一內容"
+      },
+      "cloze": {
+        "sentence": "The last sentence is a ___ of the claim: it uses different words but adds no new evidence.",
+        "translation": "最後一句是重述主張：換了用字，但沒有增加新證據。",
+        "reason": "換一種說法表達同一內容"
+      }
+    },
+    "pairId": "restatement-rephrasing-20261208-0500"
+  },
+  {
+    "id": "resume:restart",
+    "word": "resume",
+    "pos": "動詞",
+    "zh": "恢復；繼續",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "resume + 名詞／V-ing；resume after + 停頓",
+    "studyExamples": [
+      [
+        "The tour will resume after lunch.",
+        "導覽會在午餐後繼續。"
+      ],
+      [
+        "We can resume painting the railing once the rain stops and the metal is dry again.",
+        "等雨停、金屬再次乾燥後，我們就能繼續粉刷欄杆。"
+      ]
+    ],
+    "sentence": "Once the crossing reopened, the ferry could ___ its usual service instead of remaining at the dock.",
+    "translation": "渡口重新開放後，渡輪就能恢復正常服務，不用一直停在碼頭。",
+    "reason": "中斷後繼續原先的活動",
+    "other": [
+      [
+        "end",
+        "終止"
+      ],
+      [
+        "prevent",
+        "阻止"
+      ],
+      [
+        "skip",
+        "跳過"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We planned to ___ the meeting after the power came back.",
+        "translation": "我們打算等電力恢復後繼續開會。",
+        "reason": "中斷後繼續原先的活動"
+      },
+      "cloze": {
+        "sentence": "Once the crossing reopened, the ferry could ___ its usual service instead of remaining at the dock.",
+        "translation": "渡口重新開放後，渡輪就能恢復正常服務，不用一直停在碼頭。",
+        "reason": "中斷後繼續原先的活動"
+      }
+    },
+    "pairId": "resume-restart-20261208-0500"
+  },
+  {
+    "id": "revolutionize:transform",
+    "word": "revolutionize",
+    "pos": "動詞",
+    "zh": "徹底改變；使產生根本變革",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "revolutionize the way + 子句",
+    "studyExamples": [
+      [
+        "The tool could revolutionize recycling.",
+        "這項工具可能徹底改變回收方式。"
+      ],
+      [
+        "A cheap sensor that works underwater could revolutionize the way oyster farmers check their beds.",
+        "一種可在水下運作的平價感測器，可能徹底改變牡蠣養殖戶檢查養殖區的方式。"
+      ]
+    ],
+    "sentence": "Instead of making a minor adjustment, this invention could ___ the way villages get their drinking water.",
+    "translation": "這項發明不只是小幅調整，還可能從根本改變村莊取得飲用水的方式。",
+    "reason": "帶來根本轉變而非小修正",
+    "other": [
+      [
+        "preserve",
+        "維持原樣"
+      ],
+      [
+        "list",
+        "列出"
+      ],
+      [
+        "measure",
+        "測量"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A cheap method for repairing old batteries could ___ the industry.",
+        "translation": "一種平價的舊電池修理法可能徹底改變這個產業。",
+        "reason": "帶來根本轉變而非小修正"
+      },
+      "cloze": {
+        "sentence": "Instead of making a minor adjustment, this invention could ___ the way villages get their drinking water.",
+        "translation": "這項發明不只是小幅調整，還可能從根本改變村莊取得飲用水的方式。",
+        "reason": "帶來根本轉變而非小修正"
+      }
+    },
+    "pairId": "revolutionize-transform-20261208-0500"
+  },
+  {
+    "id": "rider:person-riding",
+    "word": "rider",
+    "pos": "名詞",
+    "zh": "騎乘者；搭乘者",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a bike rider；bus riders",
+    "studyExamples": [
+      [
+        "The rider checked her helmet.",
+        "那名騎士檢查了自己的安全帽。"
+      ],
+      [
+        "Bus riders in the outer suburbs asked for one more evening departure to get home after their shifts.",
+        "外圍郊區的公車乘客希望晚間再加開一班，好讓他們下班後能搭車回家。"
+      ]
+    ],
+    "sentence": "The cycling club gives every new ___ a helmet before anyone gets on a bike.",
+    "translation": "自行車社在大家騎車前，先發給每名新車手一頂安全帽。",
+    "reason": "騎小馬或自行車的人",
+    "other": [
+      [
+        "driver",
+        "駕駛員"
+      ],
+      [
+        "viewer",
+        "觀看者"
+      ],
+      [
+        "pedestrian",
+        "行人"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The youngest ___ fell off her pony and stood up immediately.",
+        "translation": "年紀最小的騎手從小馬背上掉下來，立刻站了起來。",
+        "reason": "騎小馬或自行車的人"
+      },
+      "cloze": {
+        "sentence": "The cycling club gives every new ___ a helmet before anyone gets on a bike.",
+        "translation": "自行車社在大家騎車前，先發給每名新車手一頂安全帽。",
+        "reason": "騎小馬或自行車的人"
+      }
+    },
+    "pairId": "rider-person-riding-20261208-0500"
+  },
+  {
+    "id": "rubber:elastic-material",
+    "word": "rubber",
+    "pos": "名詞",
+    "zh": "橡膠",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "natural rubber；made of rubber",
+    "studyExamples": [
+      [
+        "The cover is made of rubber.",
+        "這個護套是橡膠製的。"
+      ],
+      [
+        "The repair kit includes a small piece of rubber that stretches without pulling away from the hose.",
+        "修理工具包裡有一小片橡膠，拉長時也不會從軟管上脫落。"
+      ]
+    ],
+    "sentence": "The manufacturer chose stretchy ___ for the seal so it could bend without cracking.",
+    "translation": "製造商選用有彈性的橡膠做密封條，這樣彎折也不會龜裂。",
+    "reason": "具彈性、能彎折的材料",
+    "other": [
+      [
+        "glass",
+        "玻璃"
+      ],
+      [
+        "chalk",
+        "粉筆"
+      ],
+      [
+        "steel",
+        "鋼"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A layer of ___ kept the metal handle from slipping in her hand.",
+        "translation": "一層橡膠防止金屬把手在她手中滑動。",
+        "reason": "具彈性、能彎折的材料"
+      },
+      "cloze": {
+        "sentence": "The manufacturer chose stretchy ___ for the seal so it could bend without cracking.",
+        "translation": "製造商選用有彈性的橡膠做密封條，這樣彎折也不會龜裂。",
+        "reason": "具彈性、能彎折的材料"
+      }
+    },
+    "pairId": "rubber-elastic-material-20261208-0500"
+  },
+  {
+    "id": "rubber:eraser",
+    "word": "rubber",
+    "pos": "名詞",
+    "zh": "橡皮擦（英式英語）",
+    "level": 6,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "a pencil and rubber；美式多用 eraser",
+    "studyExamples": [
+      [
+        "Could I borrow your rubber?",
+        "我可以借你的橡皮擦嗎？"
+      ],
+      [
+        "The sketchbook came with a soft rubber that lifted pencil marks without tearing the paper.",
+        "這本素描簿附了一塊軟橡皮擦，可以擦掉鉛筆痕又不會弄破紙。"
+      ]
+    ],
+    "sentence": "My British cousin calls it a ___, but my American teacher calls the same pencil-mark remover an eraser.",
+    "translation": "我的英國表親把這種擦鉛筆痕的東西叫橡皮擦，而我的美國老師用 eraser 一詞。",
+    "reason": "英式用詞，指擦掉鉛筆痕的物件",
+    "other": [
+      [
+        "ruler",
+        "直尺"
+      ],
+      [
+        "stapler",
+        "釘書機"
+      ],
+      [
+        "sharpener",
+        "削鉛筆機"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In the London classroom the teacher lent me a ___ to remove a pencil mark.",
+        "translation": "在倫敦的教室裡，老師借我一塊橡皮擦，讓我擦掉鉛筆痕。",
+        "reason": "英式用詞，指擦掉鉛筆痕的物件"
+      },
+      "cloze": {
+        "sentence": "My British cousin calls it a ___, but my American teacher calls the same pencil-mark remover an eraser.",
+        "translation": "我的英國表親把這種擦鉛筆痕的東西叫橡皮擦，而我的美國老師用 eraser 一詞。",
+        "reason": "英式用詞，指擦掉鉛筆痕的物件"
+      }
+    },
+    "pairId": "rubber-eraser-20261208-0500"
+  },
+  {
+    "id": "safely:without-harm",
+    "word": "safely",
+    "pos": "副詞",
+    "zh": "安全地；平安地",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "arrive safely；store something safely",
+    "studyExamples": [
+      [
+        "Everyone arrived safely.",
+        "大家都平安抵達了。"
+      ],
+      [
+        "The carpenter showed us how to store the ladder safely so it would not slide down the wall.",
+        "木工示範如何安全收好梯子，才不會沿著牆滑下來。"
+      ]
+    ],
+    "sentence": "The handler packed the glassware so it could travel ___ without breaking along the way.",
+    "translation": "裝運員把玻璃器皿包好，使它在運送途中不致破損。",
+    "reason": "移動或運送時沒有受傷或受損",
+    "other": [
+      [
+        "carelessly",
+        "粗心地"
+      ],
+      [
+        "recklessly",
+        "不顧安全地"
+      ],
+      [
+        "roughly",
+        "粗暴地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The rescue team carried the hikers ___ across the stream.",
+        "translation": "救援隊安全地帶健行者渡過溪流。",
+        "reason": "移動或運送時沒有受傷或受損"
+      },
+      "cloze": {
+        "sentence": "The handler packed the glassware so it could travel ___ without breaking along the way.",
+        "translation": "裝運員把玻璃器皿包好，使它在運送途中不致破損。",
+        "reason": "移動或運送時沒有受傷或受損"
+      }
+    },
+    "pairId": "safely-without-harm-20261208-0500"
+  },
+  {
+    "id": "salad:mixed-dish",
+    "word": "salad",
+    "pos": "名詞",
+    "zh": "沙拉",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a fruit salad；salad dressing",
+    "studyExamples": [
+      [
+        "We ordered a tomato salad.",
+        "我們點了一份番茄沙拉。"
+      ],
+      [
+        "The salad tastes better if you toss the cucumbers with the dressing just before serving.",
+        "上桌前才把小黃瓜和醬汁拌一拌，沙拉會更好吃。"
+      ]
+    ],
+    "sentence": "Toss the raw lettuce and chopped radishes with lemon dressing just before serving the ___.",
+    "translation": "沙拉上桌前，再把生萵苣和切好的蘿蔔拌上檸檬醬汁。",
+    "reason": "把蔬果拌入醬汁的料理",
+    "other": [
+      [
+        "stew",
+        "燉菜"
+      ],
+      [
+        "bread",
+        "麵包"
+      ],
+      [
+        "broth",
+        "高湯"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We made a ___ with spinach, oranges and toasted nuts.",
+        "translation": "我們用菠菜、柳橙和烤堅果做了一道沙拉。",
+        "reason": "把蔬果拌入醬汁的料理"
+      },
+      "cloze": {
+        "sentence": "Toss the raw lettuce and chopped radishes with lemon dressing just before serving the ___.",
+        "translation": "沙拉上桌前，再把生萵苣和切好的蘿蔔拌上檸檬醬汁。",
+        "reason": "把蔬果拌入醬汁的料理"
+      }
+    },
+    "pairId": "salad-mixed-dish-20261208-0500"
+  },
+  {
+    "id": "salesperson:seller-role",
+    "word": "salesperson",
+    "pos": "名詞",
+    "zh": "銷售員；業務人員",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a car salesperson；ask a salesperson；複數 salespeople",
+    "studyExamples": [
+      [
+        "The salesperson checked the stock.",
+        "銷售員查了一下庫存。"
+      ],
+      [
+        "The salesperson measured the doorway before suggesting a desk that could fit through it.",
+        "銷售員先量門口的尺寸，才推薦一張能搬得進去的書桌。"
+      ]
+    ],
+    "sentence": "Ask the ___ on duty how much the bike costs and whether the store offers a warranty.",
+    "translation": "向值班的銷售員詢問自行車售價，以及店家是否提供保固。",
+    "reason": "店中協助顧客選購商品的人",
+    "other": [
+      [
+        "patient",
+        "病人"
+      ],
+      [
+        "tenant",
+        "房客"
+      ],
+      [
+        "neighbor",
+        "鄰居"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ demonstrated three models before we chose a printer.",
+        "translation": "我們挑選印表機前，銷售員先展示了三種型號。",
+        "reason": "店中協助顧客選購商品的人"
+      },
+      "cloze": {
+        "sentence": "Ask the ___ on duty how much the bike costs and whether the store offers a warranty.",
+        "translation": "向值班的銷售員詢問自行車售價，以及店家是否提供保固。",
+        "reason": "店中協助顧客選購商品的人"
+      }
+    },
+    "pairId": "salesperson-seller-role-20261208-0500"
+  },
+  {
+    "id": "sandwich:food",
+    "word": "sandwich",
+    "pos": "名詞",
+    "zh": "三明治",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a cheese sandwich；make a sandwich",
+    "studyExamples": [
+      [
+        "I packed a cucumber sandwich.",
+        "我帶了一個小黃瓜三明治。"
+      ],
+      [
+        "The shop wrapped each sandwich separately so the bread would stay dry on our train ride.",
+        "店家把每個三明治分開包好，這樣搭火車時麵包才不會弄濕。"
+      ]
+    ],
+    "sentence": "Place the filling between two slices of bread to make a ___.",
+    "translation": "把內餡夾在兩片麵包中間，就能做成三明治。",
+    "reason": "用兩片麵包夾住內餡",
+    "other": [
+      [
+        "pudding",
+        "布丁"
+      ],
+      [
+        "salad",
+        "沙拉"
+      ],
+      [
+        "stew",
+        "燉菜"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She ate a bean-and-cheese ___ made with two slices of rye bread during the break.",
+        "translation": "她在休息時間吃了一份用兩片黑麥麵包做的豆泥起司三明治。",
+        "reason": "two slices of bread 指夾住內餡的三明治。"
+      },
+      "cloze": {
+        "sentence": "Place the filling between two slices of bread to make a ___.",
+        "translation": "把內餡夾在兩片麵包中間，就能做成三明治。",
+        "reason": "用兩片麵包夾住內餡"
+      }
+    },
+    "pairId": "sandwich-food-20261208-0500"
+  },
+  {
+    "id": "satellite:orbiting-object",
+    "word": "satellite",
+    "pos": "名詞",
+    "zh": "衛星",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an artificial satellite；a satellite in orbit",
+    "studyExamples": [
+      [
+        "The satellite passed over the coast.",
+        "那顆衛星飛越海岸上空。"
+      ],
+      [
+        "Images from a satellite helped scientists see where the river had moved after the flood.",
+        "衛星影像幫助科學家看出洪水之後河道移到了哪裡。"
+      ]
+    ],
+    "sentence": "Once released by the rocket, the ___ entered orbit to transmit signals back to Earth.",
+    "translation": "火箭把它釋放後，這顆衛星進入軌道，把訊號傳回地球。",
+    "reason": "在地球附近進入軌道的物體",
+    "other": [
+      [
+        "antenna",
+        "天線"
+      ],
+      [
+        "submarine",
+        "潛艇"
+      ],
+      [
+        "runway",
+        "跑道"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We receive the weather images from a ___ above Earth.",
+        "translation": "我們從地球上空的一顆衛星接收氣象影像。",
+        "reason": "在地球附近進入軌道的物體"
+      },
+      "cloze": {
+        "sentence": "Once released by the rocket, the ___ entered orbit to transmit signals back to Earth.",
+        "translation": "火箭把它釋放後，這顆衛星進入軌道，把訊號傳回地球。",
+        "reason": "在地球附近進入軌道的物體"
+      }
+    },
+    "pairId": "satellite-orbiting-object-20261208-0500"
+  },
+  {
+    "id": "scarf:neckwear",
+    "word": "scarf",
+    "pos": "名詞",
+    "zh": "圍巾；頭巾",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "wear/tie a scarf；複數 scarves 或 scarfs",
+    "studyExamples": [
+      [
+        "He wore a wool scarf.",
+        "他戴著一條羊毛圍巾。"
+      ],
+      [
+        "She wrapped a scarf around her ears before stepping outside to bring in the laundry.",
+        "她用圍巾包住耳朵，才走到外面收衣服。"
+      ]
+    ],
+    "sentence": "She knitted a long wool ___ to keep her neck warm without a high collar.",
+    "translation": "她織了一條羊毛長圍巾，不穿高領也能讓脖子保暖。",
+    "reason": "圍在頸部保暖的長布料",
+    "other": [
+      [
+        "mitten",
+        "連指手套"
+      ],
+      [
+        "shoe",
+        "鞋"
+      ],
+      [
+        "belt",
+        "腰帶"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I wrapped a ___ around my neck when the wind picked up.",
+        "translation": "風變大時，我用圍巾圍住脖子。",
+        "reason": "圍在頸部保暖的長布料"
+      },
+      "cloze": {
+        "sentence": "She knitted a long wool ___ to keep her neck warm without a high collar.",
+        "translation": "她織了一條羊毛長圍巾，不穿高領也能讓脖子保暖。",
+        "reason": "圍在頸部保暖的長布料"
+      }
+    },
+    "pairId": "scarf-neckwear-20261208-0500"
+  },
+  {
+    "id": "scenery:landscape",
+    "word": "scenery",
+    "pos": "名詞",
+    "zh": "風景；景色",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "enjoy the scenery；通常不可數",
+    "studyExamples": [
+      [
+        "The mountain scenery is beautiful.",
+        "山景很美。"
+      ],
+      [
+        "Although the train stops at every village, we chose it for the scenery along the river.",
+        "那班火車每個村莊都停，但我們還是選了它，因為沿河的風景很美。"
+      ]
+    ],
+    "sentence": "The route is known for its ___: cliffs, green hills and a river visible for miles.",
+    "translation": "這條路線以沿途景色聞名，有峭壁、青翠的山丘，還能望見延伸數英里的河流。",
+    "reason": "綜合描述沿途可欣賞的自然景色",
+    "other": [
+      [
+        "schedule",
+        "時刻表"
+      ],
+      [
+        "traffic",
+        "車流"
+      ],
+      [
+        "fare",
+        "車資"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We booked a window seat to enjoy the coastal ___.",
+        "translation": "我們訂靠窗的座位來欣賞海岸風景。",
+        "reason": "綜合描述沿途可欣賞的自然景色"
+      },
+      "cloze": {
+        "sentence": "The route is known for its ___: cliffs, green hills and a river visible for miles.",
+        "translation": "這條路線以沿途景色聞名，有峭壁、青翠的山丘，還能望見延伸數英里的河流。",
+        "reason": "綜合描述沿途可欣賞的自然景色"
+      }
+    },
+    "pairId": "scenery-landscape-20261208-0500"
+  },
+  {
+    "id": "sculpture:artwork",
+    "word": "sculpture",
+    "pos": "名詞",
+    "zh": "雕塑；雕塑作品",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a sculpture of + 對象；a bronze sculpture",
+    "studyExamples": [
+      [
+        "The sculpture is made of wire.",
+        "那件雕塑是用金屬線做的。"
+      ],
+      [
+        "A small sculpture of a heron stands beside the pond where the artist used to watch birds.",
+        "一件小型蒼鷺雕塑立在池塘旁，藝術家以前常在那裡賞鳥。"
+      ]
+    ],
+    "sentence": "The artist carved a three-dimensional ___ out of a block of stone.",
+    "translation": "那位藝術家用一整塊石頭雕出一件立體雕塑。",
+    "reason": "從石材刻出或用金屬做出的立體作品",
+    "other": [
+      [
+        "sketch",
+        "素描"
+      ],
+      [
+        "poem",
+        "詩"
+      ],
+      [
+        "photograph",
+        "照片"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A metal ___ of a horse stood at the entrance.",
+        "translation": "入口立著一件金屬馬雕塑。",
+        "reason": "從石材刻出或用金屬做出的立體作品"
+      },
+      "cloze": {
+        "sentence": "The artist carved a three-dimensional ___ out of a block of stone.",
+        "translation": "那位藝術家用一整塊石頭雕出一件立體雕塑。",
+        "reason": "從石材刻出或用金屬做出的立體作品"
+      }
+    },
+    "pairId": "sculpture-artwork-20261208-0500"
+  },
+  {
+    "id": "correctly:accurately",
+    "word": "correctly",
+    "pos": "副詞",
+    "zh": "正確地",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "answer correctly；correctly identify + 事物",
+    "studyExamples": [
+      [
+        "She spelled my name correctly.",
+        "她把我的名字拼對了。"
+      ],
+      [
+        "Check that the label is attached correctly before you hand the sample to the lab assistant.",
+        "把樣本交給實驗室助理之前，先確定標籤貼得正確。"
+      ]
+    ],
+    "sentence": "If you set the date ___, the screen will show the first of May, not the first of June.",
+    "translation": "如果日期設對，螢幕會顯示五月一日，而非六月一日。",
+    "reason": "與正確答案或預定日期一致",
+    "other": [
+      [
+        "randomly",
+        "隨機地"
+      ],
+      [
+        "incorrectly",
+        "錯誤地"
+      ],
+      [
+        "loudly",
+        "大聲地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Most pupils answered the last question ___: they gave the same number as the answer key.",
+        "translation": "多數學生答對最後一題：他們寫的數字跟解答相同。",
+        "reason": "答案和解答一致。"
+      },
+      "cloze": {
+        "sentence": "If you set the date ___, the screen will show the first of May, not the first of June.",
+        "translation": "如果日期設對，螢幕會顯示五月一日，而非六月一日。",
+        "reason": "與正確答案或預定日期一致"
+      }
+    },
+    "pairId": "correctly-accurately-20261208-0500"
+  },
+  {
+    "id": "cure:remedy",
+    "word": "cure",
+    "pos": "名詞",
+    "zh": "療法；能治癒疾病的方法",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a cure for + 疾病",
+    "studyExamples": [
+      [
+        "There is no known cure for it.",
+        "目前沒有已知方法能治癒這種病。"
+      ],
+      [
+        "The new treatment relieves pain, but the researchers are careful not to call it a cure.",
+        "新療法能緩解疼痛，但研究人員很謹慎，不稱它為能治癒疾病的方法。"
+      ]
+    ],
+    "sentence": "The tablets ease the pain but do not provide a ___ for the underlying condition.",
+    "translation": "藥錠能緩解疼痛，但無法根治造成疼痛的疾病。",
+    "reason": "消除原本的病，不只是緩解症狀",
+    "other": [
+      [
+        "cause",
+        "原因"
+      ],
+      [
+        "record",
+        "紀錄"
+      ],
+      [
+        "test",
+        "檢驗"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The scientist hopes to find a ___ that eliminates the illness.",
+        "translation": "科學家希望找到能根治這種病的方法。",
+        "reason": "消除原本的病，不只是緩解症狀"
+      },
+      "cloze": {
+        "sentence": "The tablets ease the pain but do not provide a ___ for the underlying condition.",
+        "translation": "藥錠能緩解疼痛，但無法根治造成疼痛的疾病。",
+        "reason": "消除原本的病，不只是緩解症狀"
+      }
+    },
+    "pairId": "cure-remedy-20261208-0500"
+  },
+  {
+    "id": "cure:heal",
+    "word": "cure",
+    "pos": "動詞",
+    "zh": "治癒；根治",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "cure + 疾病；cure someone of + 病症",
+    "studyExamples": [
+      [
+        "The medicine cured the infection.",
+        "藥物治癒了感染。"
+      ],
+      [
+        "The procedure may cure the condition, although some patients still need months to recover their strength.",
+        "這項處置可能治癒該病，不過有些患者仍需幾個月才能恢復體力。"
+      ]
+    ],
+    "sentence": "The aim is to ___ the infection completely, not simply to make the fever less uncomfortable.",
+    "translation": "目標是徹底治癒感染，而不只是減輕發燒的不適。",
+    "reason": "把疾病治好而不只緩和症狀",
+    "other": [
+      [
+        "spread",
+        "傳播"
+      ],
+      [
+        "detect",
+        "偵測"
+      ],
+      [
+        "describe",
+        "描述"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Will the medicine ___ the infection or merely relieve the itching?",
+        "translation": "這藥會治好感染，還是只能緩解搔癢？",
+        "reason": "把疾病治好而不只緩和症狀"
+      },
+      "cloze": {
+        "sentence": "The aim is to ___ the infection completely, not simply to make the fever less uncomfortable.",
+        "translation": "目標是徹底治癒感染，而不只是減輕發燒的不適。",
+        "reason": "把疾病治好而不只緩和症狀"
+      }
+    },
+    "pairId": "cure-heal-20261208-0500"
+  },
+  {
+    "id": "demonstrator:protester",
+    "word": "demonstrator",
+    "pos": "名詞",
+    "zh": "示威者",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a peaceful demonstrator；a group of demonstrators",
+    "studyExamples": [
+      [
+        "A demonstrator held a cardboard sign.",
+        "一名示威者舉著紙板標語。"
+      ],
+      [
+        "The demonstrators gathered outside the council building to oppose the closure of the public pool.",
+        "示威者聚集在議會大樓外，反對關閉公共游泳池。"
+      ]
+    ],
+    "sentence": "The only ___ still outside after the protest was holding a sign objecting to the plan.",
+    "translation": "抗議結束後，唯一還留在外面的示威者手舉標語，反對這項計畫。",
+    "reason": "拿標語表達反對、參與抗議的人",
+    "other": [
+      [
+        "passerby",
+        "路人"
+      ],
+      [
+        "photographer",
+        "攝影師"
+      ],
+      [
+        "onlooker",
+        "旁觀者"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "One ___ joined the march to oppose the closure and carried a sign asking the council to keep the gardens open.",
+        "translation": "一名示威者加入反對關閉花園的遊行，手舉標語要求議會維持開放。",
+        "reason": "加入反對政策的遊行，是示威者。"
+      },
+      "cloze": {
+        "sentence": "The only ___ still outside after the protest was holding a sign objecting to the plan.",
+        "translation": "抗議結束後，唯一還留在外面的示威者手舉標語，反對這項計畫。",
+        "reason": "拿標語表達反對、參與抗議的人"
+      }
+    },
+    "pairId": "demonstrator-protester-20261208-0500"
+  },
+  {
+    "id": "demonstrator:person-showing",
+    "word": "demonstrator",
+    "pos": "名詞",
+    "zh": "示範者；展示操作的人",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a product demonstrator；a demonstrator at + 地點",
+    "studyExamples": [
+      [
+        "The demonstrator folded a paper boat.",
+        "示範者折了一艘紙船。"
+      ],
+      [
+        "At the science fair, a demonstrator showed children how a water wheel could light a small bulb.",
+        "在科學展上，一名示範者讓孩子看水輪如何點亮小燈泡。"
+      ]
+    ],
+    "sentence": "At the sewing fair, a product ___ operated each machine in front of the visitors and explained its settings.",
+    "translation": "在縫紉展上，產品示範人員當著參觀者的面操作每臺機器，並說明各項設定。",
+    "reason": "當眾操作並教別人使用的人",
+    "other": [
+      [
+        "protester",
+        "抗議者"
+      ],
+      [
+        "observer",
+        "觀察者"
+      ],
+      [
+        "accountant",
+        "會計人員"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The store hired a ___ to show shoppers how to fit the filter before they tried it themselves.",
+        "translation": "店家聘用了一位示範人員，在顧客自己操作前，先讓他們看怎麼裝濾網。",
+        "reason": "受聘親自展示產品操作的人。"
+      },
+      "cloze": {
+        "sentence": "At the sewing fair, a product ___ operated each machine in front of the visitors and explained its settings.",
+        "translation": "在縫紉展上，產品示範人員當著參觀者的面操作每臺機器，並說明各項設定。",
+        "reason": "當眾操作並教別人使用的人"
+      }
+    },
+    "pairId": "demonstrator-person-showing-20261208-0500"
+  },
+  {
+    "id": "disability:condition",
+    "word": "disability",
+    "pos": "名詞",
+    "zh": "身心障礙；障礙",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a person with a disability；a learning disability",
+    "studyExamples": [
+      [
+        "She has a visual disability.",
+        "她有視覺障礙。"
+      ],
+      [
+        "The form lets people describe which accommodations they need without disclosing details about their disability.",
+        "這份表單讓使用者說明需要哪些調整，不必透露身心障礙的細節。"
+      ]
+    ],
+    "sentence": "Because he has a visual ___, he uses software that reads screen text aloud.",
+    "translation": "他有視覺障礙，因此使用會朗讀螢幕文字的軟體。",
+    "reason": "身體或心智功能的障礙影響日常使用",
+    "other": [
+      [
+        "appointment",
+        "預約"
+      ],
+      [
+        "qualification",
+        "資格"
+      ],
+      [
+        "destination",
+        "目的地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The form asks whether a ___ affects the applicant's access to public transport.",
+        "translation": "表單詢問申請人是否有影響搭乘大眾運輸的身心障礙。",
+        "reason": "身體或心智功能的障礙影響日常使用"
+      },
+      "cloze": {
+        "sentence": "Because he has a visual ___, he uses software that reads screen text aloud.",
+        "translation": "他有視覺障礙，因此使用會朗讀螢幕文字的軟體。",
+        "reason": "身體或心智功能的障礙影響日常使用"
+      }
+    },
+    "pairId": "disability-condition-20261208-0500"
+  },
+  {
+    "id": "elite:top-group",
+    "word": "elite",
+    "pos": "名詞",
+    "zh": "菁英；具特權或影響力的少數人",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the political elite；an elite of + 群體",
+    "studyExamples": [
+      [
+        "The law benefited a small elite.",
+        "這項法律讓少數特權階層受益。"
+      ],
+      [
+        "For decades, the city's financial elite kept control of the land around the harbour.",
+        "數十年來，這座城市的金融菁英始終掌控港口周邊的土地。"
+      ]
+    ],
+    "sentence": "The ruler relied on a wealthy ___ whose families owned almost all the city's banks.",
+    "translation": "統治者倚賴一群富裕的菁英，他們的家族幾乎擁有全城所有銀行。",
+    "reason": "少數掌握財富和影響力的人",
+    "other": [
+      [
+        "majority",
+        "多數"
+      ],
+      [
+        "audience",
+        "觀眾"
+      ],
+      [
+        "crew",
+        "工作人員"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A tiny ___ controlled most of the land around the capital.",
+        "translation": "一小群特權階層控制首都周邊大部分土地。",
+        "reason": "少數掌握財富和影響力的人"
+      },
+      "cloze": {
+        "sentence": "The ruler relied on a wealthy ___ whose families owned almost all the city's banks.",
+        "translation": "統治者倚賴一群富裕的菁英，他們的家族幾乎擁有全城所有銀行。",
+        "reason": "少數掌握財富和影響力的人"
+      }
+    },
+    "pairId": "elite-top-group-20261208-0500"
+  },
+  {
+    "id": "elite:top-level",
+    "word": "elite",
+    "pos": "形容詞",
+    "zh": "頂尖的；精銳的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an elite athlete/team；elite training",
+    "studyExamples": [
+      [
+        "She trains with elite cyclists.",
+        "她和頂尖自行車選手一起訓練。"
+      ],
+      [
+        "The clinic treats both elite swimmers and beginners who have never competed in a race.",
+        "這間診所的患者既有頂尖游泳選手，也有從未參賽的初學者。"
+      ]
+    ],
+    "sentence": "Only the five highest-ranked players qualified to join the ___ training squad.",
+    "translation": "只有排名最高的五位選手有資格加入頂尖訓練隊。",
+    "reason": "指從高水準成員選出的頂尖團隊",
+    "other": [
+      [
+        "novice",
+        "新手的"
+      ],
+      [
+        "recreational",
+        "休閒的"
+      ],
+      [
+        "remedial",
+        "補救的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "An ___ team was selected from the fastest swimmers.",
+        "translation": "從最快的游泳選手中選出一支精銳隊伍。",
+        "reason": "指從高水準成員選出的頂尖團隊"
+      },
+      "cloze": {
+        "sentence": "Only the five highest-ranked players qualified to join the ___ training squad.",
+        "translation": "只有排名最高的五位選手有資格加入頂尖訓練隊。",
+        "reason": "指從高水準成員選出的頂尖團隊"
+      }
+    },
+    "pairId": "elite-top-level-20261208-0500"
+  },
+  {
+    "id": "flip:turn-over",
+    "word": "flip",
+    "pos": "動詞",
+    "zh": "翻轉；快速翻面",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "flip something over；flip a coin",
+    "studyExamples": [
+      [
+        "Flip the card and read the answer.",
+        "把卡片翻面，讀一下答案。"
+      ],
+      [
+        "Wait until the edges are firm before you flip the pancake, or the batter will spread across the pan.",
+        "等邊緣定形再翻面，否則麵糊會散到整個平底鍋。"
+      ]
+    ],
+    "sentence": "When the underside turns golden, ___ the pancake so the top can cook too.",
+    "translation": "底面變金黃時，把煎餅翻面，讓上面也能煎熟。",
+    "reason": "把物體的上下或正反面對調",
+    "other": [
+      [
+        "tear",
+        "撕破"
+      ],
+      [
+        "hide",
+        "藏起來"
+      ],
+      [
+        "freeze",
+        "冷凍"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___ the sign to show that the shop is open.",
+        "translation": "把牌子翻面，顯示商店正在營業。",
+        "reason": "把物體的上下或正反面對調"
+      },
+      "cloze": {
+        "sentence": "When the underside turns golden, ___ the pancake so the top can cook too.",
+        "translation": "底面變金黃時，把煎餅翻面，讓上面也能煎熟。",
+        "reason": "把物體的上下或正反面對調"
+      }
+    },
+    "pairId": "flip-turn-over-20261208-0500"
+  },
+  {
+    "id": "freely:without-restriction",
+    "word": "freely",
+    "pos": "副詞",
+    "zh": "自由地；不受限制地",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "move freely；speak freely",
+    "studyExamples": [
+      [
+        "The gate swings freely now.",
+        "這扇門現在可以自由轉動了。"
+      ],
+      [
+        "Members may speak freely during the workshop, and no names will appear in the final report.",
+        "成員可以在工作坊自由發言，最終報告不會列出任何人的姓名。"
+      ]
+    ],
+    "sentence": "The visitors may speak ___ because the host has promised not to restrict what topics anyone raises.",
+    "translation": "主辦人保證不限制發言主題，訪客因此可以自由發言。",
+    "reason": "行動或發言不受限制",
+    "other": [
+      [
+        "rarely",
+        "很少"
+      ],
+      [
+        "blindly",
+        "盲目地"
+      ],
+      [
+        "sparingly",
+        "節制地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "With the barrier gone, the penguins could move ___ between the pools.",
+        "translation": "屏障移除後，企鵝能在水池間自由走動。",
+        "reason": "行動或發言不受限制"
+      },
+      "cloze": {
+        "sentence": "The visitors may speak ___ because the host has promised not to restrict what topics anyone raises.",
+        "translation": "主辦人保證不限制發言主題，訪客因此可以自由發言。",
+        "reason": "行動或發言不受限制"
+      }
+    },
+    "pairId": "freely-without-restriction-20261208-0500"
+  },
+  {
+    "id": "fringe:outer-edge",
+    "word": "fringe",
+    "pos": "名詞",
+    "zh": "邊緣；外圍",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "on the fringe of + 地方／群體；the urban fringe",
+    "studyExamples": [
+      [
+        "The farm lies on the fringe of town.",
+        "農場位在鎮郊。"
+      ],
+      [
+        "Building on the fringe of the wetland is restricted because the ground floods every spring.",
+        "那片濕地邊緣每年春天都會淹水，因此禁止任意開發。"
+      ]
+    ],
+    "sentence": "The farm lies on the southern ___ of the city, exactly where the houses give way to fields.",
+    "translation": "農場坐落在城市南緣，正是住宅區變成田地之處。",
+    "reason": "某地區與外部相接的外緣",
+    "other": [
+      [
+        "center",
+        "中央"
+      ],
+      [
+        "depth",
+        "深處"
+      ],
+      [
+        "warehouse",
+        "倉庫"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The campsite sits on the ___ of the forest, next to an open field.",
+        "translation": "營地在森林邊緣，旁邊就是一塊空地。",
+        "reason": "某地區與外部相接的外緣"
+      },
+      "cloze": {
+        "sentence": "The farm lies on the southern ___ of the city, exactly where the houses give way to fields.",
+        "translation": "農場坐落在城市南緣，正是住宅區變成田地之處。",
+        "reason": "某地區與外部相接的外緣"
+      }
+    },
+    "pairId": "fringe-outer-edge-20261208-0500"
+  },
+  {
+    "id": "fringe:hair",
+    "word": "fringe",
+    "pos": "名詞",
+    "zh": "瀏海（英式英語）",
+    "level": 7,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "a straight fringe；美式多用 bangs",
+    "studyExamples": [
+      [
+        "She trimmed her fringe.",
+        "她修剪了瀏海。"
+      ],
+      [
+        "The wind blew his fringe into his eyes every time he lifted his helmet visor.",
+        "他每次掀起安全帽護目鏡，瀏海就被風吹到眼前。"
+      ]
+    ],
+    "sentence": "In the UK, the hair that hangs forward over the forehead is often called a ___.",
+    "translation": "在英國，垂在額頭前的頭髮通常叫作瀏海。",
+    "reason": "垂在額前的頭髮",
+    "other": [
+      [
+        "ponytail",
+        "馬尾"
+      ],
+      [
+        "parting",
+        "髮線分界"
+      ],
+      [
+        "sideburn",
+        "鬢角"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I asked the hairdresser to cut my ___ just above my eyebrows.",
+        "translation": "我請髮型師把我的瀏海剪到眉毛上方。",
+        "reason": "垂在額前的頭髮"
+      },
+      "cloze": {
+        "sentence": "In the UK, the hair that hangs forward over the forehead is often called a ___.",
+        "translation": "在英國，垂在額頭前的頭髮通常叫作瀏海。",
+        "reason": "垂在額前的頭髮"
+      }
+    },
+    "pairId": "fringe-hair-20261208-0500"
+  },
+  {
+    "id": "fundamentally:at-root",
+    "word": "fundamentally",
+    "pos": "副詞",
+    "zh": "根本上；從本質來看",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "fundamentally different；fundamentally change + 事物",
+    "studyExamples": [
+      [
+        "The two designs are fundamentally different.",
+        "這兩種設計有根本上的差異。"
+      ],
+      [
+        "Moving the clinic online fundamentally changed how people in remote villages could speak with a nurse.",
+        "診所改成線上服務，從根本上改變了偏遠村莊居民聯繫護理師的方式。"
+      ]
+    ],
+    "sentence": "The new rule changed the process ___: employees now control their own schedules instead of needing permission for every shift.",
+    "translation": "新規定從根本改變了流程：員工現在能自己安排工作時間，不用每次排班都先取得同意。",
+    "reason": "改變的是流程的核心原則",
+    "other": [
+      [
+        "briefly",
+        "短暫地"
+      ],
+      [
+        "slightly",
+        "稍微"
+      ],
+      [
+        "accidentally",
+        "意外地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The plans look alike but differ ___ in who makes the final decision.",
+        "translation": "兩個計畫看來相似，但由誰做最終決定這點有根本差異。",
+        "reason": "改變的是流程的核心原則"
+      },
+      "cloze": {
+        "sentence": "The new rule changed the process ___: employees now control their own schedules instead of needing permission for every shift.",
+        "translation": "新規定從根本改變了流程：員工現在能自己安排工作時間，不用每次排班都先取得同意。",
+        "reason": "改變的是流程的核心原則"
+      }
+    },
+    "pairId": "fundamentally-at-root-20261208-0500"
+  },
+  {
+    "id": "gauge:estimate",
+    "word": "gauge",
+    "pos": "動詞",
+    "zh": "衡量；估計",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "gauge the effect of + 事物；gauge whether + 子句",
+    "studyExamples": [
+      [
+        "It's hard to gauge their interest.",
+        "很難判斷他們有多感興趣。"
+      ],
+      [
+        "The library ran a trial morning session to gauge whether parents wanted a regular reading group.",
+        "圖書館在早上試辦一場活動，以了解家長是否想要固定的讀書會。"
+      ]
+    ],
+    "sentence": "Before raising the fee, the manager surveyed members to ___ how many would stop coming.",
+    "translation": "漲價之前，經理調查會員，估計有多少人會不再來。",
+    "reason": "根據調查或回覆估量情況",
+    "other": [
+      [
+        "celebrate",
+        "慶祝"
+      ],
+      [
+        "forbid",
+        "禁止"
+      ],
+      [
+        "conceal",
+        "隱瞞"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The organizers counted returned forms to ___ interest in a Sunday class.",
+        "translation": "主辦人員清點收回的表單，估計大家對週日課程的興趣。",
+        "reason": "根據調查或回覆估量情況"
+      },
+      "cloze": {
+        "sentence": "Before raising the fee, the manager surveyed members to ___ how many would stop coming.",
+        "translation": "漲價之前，經理調查會員，估計有多少人會不再來。",
+        "reason": "根據調查或回覆估量情況"
+      }
+    },
+    "pairId": "gauge-estimate-20261208-0500"
+  },
+  {
+    "id": "gauge:instrument",
+    "word": "gauge",
+    "pos": "名詞",
+    "zh": "測量儀表；量表",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a pressure gauge；read/check the gauge",
+    "studyExamples": [
+      [
+        "The pressure gauge read zero.",
+        "壓力表顯示為零。"
+      ],
+      [
+        "A gauge next to the pump shows whether there is enough water to run the sprinklers.",
+        "泵浦旁的儀表會顯示水量是否足以供應灑水設備。"
+      ]
+    ],
+    "sentence": "The mechanic attached a pressure ___ to the tyre valve to check the reading in psi.",
+    "translation": "技師把壓力表接到輪胎氣嘴上，查以 psi 為單位的讀值。",
+    "reason": "能讀出壓力等數值的儀表",
+    "other": [
+      [
+        "funnel",
+        "漏斗"
+      ],
+      [
+        "hinge",
+        "鉸鏈"
+      ],
+      [
+        "plug",
+        "塞子"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The fuel ___ showed that the tank was nearly empty.",
+        "translation": "油量表顯示油箱幾乎空了。",
+        "reason": "能讀出壓力等數值的儀表"
+      },
+      "cloze": {
+        "sentence": "The mechanic attached a pressure ___ to the tyre valve to check the reading in psi.",
+        "translation": "技師把壓力表接到輪胎氣嘴上，查以 psi 為單位的讀值。",
+        "reason": "能讀出壓力等數值的儀表"
+      }
+    },
+    "pairId": "gauge-instrument-20261208-0500"
+  },
+  {
+    "id": "generalize:form-general-rule",
+    "word": "generalize",
+    "pos": "動詞",
+    "zh": "概括；一概而論",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "generalize from + 例子；generalize about + 群體",
+    "studyExamples": [
+      [
+        "Don't generalize from one interview.",
+        "別只靠一次訪談就下概括結論。"
+      ],
+      [
+        "The reviewers warned us not to generalize about all commuters from responses gathered at one station.",
+        "審查者提醒我們，不要根據只在一個車站收集到的回覆，就對所有通勤者一概而論。"
+      ]
+    ],
+    "sentence": "Do not ___ from one unusually warm day and assume the whole winter will be mild.",
+    "translation": "別只因某一天特別暖，就推論整個冬天都不冷。",
+    "reason": "把少數個案當成普遍情況",
+    "other": [
+      [
+        "quote",
+        "引述"
+      ],
+      [
+        "calculate",
+        "計算"
+      ],
+      [
+        "decorate",
+        "裝飾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We should not ___ about an entire town from two postcards.",
+        "translation": "不應只靠兩張明信片就對整座鎮一概下結論。",
+        "reason": "把少數個案當成普遍情況"
+      },
+      "cloze": {
+        "sentence": "Do not ___ from one unusually warm day and assume the whole winter will be mild.",
+        "translation": "別只因某一天特別暖，就推論整個冬天都不冷。",
+        "reason": "把少數個案當成普遍情況"
+      }
+    },
+    "pairId": "generalize-form-general-rule-20261208-0500"
+  },
+  {
+    "id": "genetics:study-of-heredity",
+    "word": "genetics",
+    "pos": "名詞",
+    "zh": "遺傳學；遺傳特徵",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "study genetics；the genetics of + 主題",
+    "studyExamples": [
+      [
+        "He teaches genetics at a college.",
+        "他在大學教遺傳學。"
+      ],
+      [
+        "The lecture on the genetics of fruit colour began with a simple comparison of red and yellow peppers.",
+        "這堂探討果實顏色遺傳的課，從簡單比較紅椒和黃椒開始。"
+      ]
+    ],
+    "sentence": "The students studied ___ to learn how children inherit traits from their parents.",
+    "translation": "學生研讀遺傳學，了解子女如何從父母遺傳特徵。",
+    "reason": "inherit traits 指特徵跨代傳遞。",
+    "other": [
+      [
+        "geography",
+        "地理學"
+      ],
+      [
+        "astronomy",
+        "天文學"
+      ],
+      [
+        "acoustics",
+        "聲學"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her research in ___ looks at why certain traits run in families.",
+        "translation": "她的遺傳學研究探討某些特徵為什麼會在家族中代代相傳。",
+        "reason": "研究特徵如何由親代傳給下一代"
+      },
+      "cloze": {
+        "sentence": "The students studied ___ to learn how children inherit traits from their parents.",
+        "translation": "學生研讀遺傳學，了解子女如何從父母遺傳特徵。",
+        "reason": "inherit traits 指特徵跨代傳遞。"
+      }
+    },
+    "pairId": "genetics-study-of-heredity-20261208-0500"
+  },
+  {
+    "id": "ghost:spirit",
+    "word": "ghost",
+    "pos": "名詞",
+    "zh": "鬼魂；幽靈",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a ghost story；see a ghost",
+    "studyExamples": [
+      [
+        "The children told a ghost story.",
+        "孩子們講了一個鬼故事。"
+      ],
+      [
+        "The play opens with a ghost who wanders through a railway station after the last train leaves.",
+        "這齣戲開場時，末班車已開走，一個鬼魂在火車站裡徘徊。"
+      ]
+    ],
+    "sentence": "The children said they saw a ___: a pale figure they believed was the spirit of a woman who died years earlier.",
+    "translation": "孩子們說看到一個鬼魂：他們相信那道蒼白身影是多年前過世女子的靈魂。",
+    "reason": "傳說中死者的靈魂",
+    "other": [
+      [
+        "tenant",
+        "房客"
+      ],
+      [
+        "witness",
+        "見證者"
+      ],
+      [
+        "stranger",
+        "陌生人"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In the tale, the dead miller returns to the mill as a ___ whose footsteps cannot be heard.",
+        "translation": "故事中，死去的磨坊主人化成沒有腳步聲的鬼魂回到磨坊。",
+        "reason": "死者以靈魂型態回來。"
+      },
+      "cloze": {
+        "sentence": "The children said they saw a ___: a pale figure they believed was the spirit of a woman who died years earlier.",
+        "translation": "孩子們說看到一個鬼魂：他們相信那道蒼白身影是多年前過世女子的靈魂。",
+        "reason": "傳說中死者的靈魂"
+      }
+    },
+    "pairId": "ghost-spirit-20261208-0500"
+  },
+  {
+    "id": "grammatical:grammar-related",
+    "word": "grammatical",
+    "pos": "形容詞",
+    "zh": "文法的；合乎文法的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "grammatical rules；a grammatical sentence",
+    "studyExamples": [
+      [
+        "Her sentence is grammatical.",
+        "她的句子合乎文法。"
+      ],
+      [
+        "The phrase is grammatical, but it sounds too formal for a note to your neighbour.",
+        "這個說法合乎文法，但用在給鄰居的便條上太正式了。"
+      ]
+    ],
+    "sentence": "We changed the word order to make the sentence ___ rather than leaving it in a form the language does not allow.",
+    "translation": "我們調整語序使句子合乎文法，而不是沿用不符合該語言規則的排列。",
+    "reason": "句子遵循語序等文法規則",
+    "other": [
+      [
+        "handwritten",
+        "手寫的"
+      ],
+      [
+        "humorous",
+        "幽默的"
+      ],
+      [
+        "optional",
+        "可選的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The editor said my sentence was ___: every verb and noun agreed correctly, though the style was stiff.",
+        "translation": "編輯說我的句子合乎文法：動詞都和相應的名詞正確搭配，只是文風生硬。",
+        "reason": "句子遵循文法規則，不等於文字風格自然。"
+      },
+      "cloze": {
+        "sentence": "We changed the word order to make the sentence ___ rather than leaving it in a form the language does not allow.",
+        "translation": "我們調整語序使句子合乎文法，而不是沿用不符合該語言規則的排列。",
+        "reason": "句子遵循語序等文法規則"
+      }
+    },
+    "pairId": "grammatical-grammar-related-20261208-0500"
+  },
+  {
+    "id": "slob:untidy-person",
+    "word": "slob",
+    "pos": "名詞",
+    "zh": "邋遢鬼；不愛整潔的人",
+    "level": 8,
+    "kind": "word",
+    "register": "非正式，可能冒犯",
+    "pattern": "call someone a slob（非正式且可能冒犯）",
+    "studyExamples": [
+      [
+        "Her brother called her a slob.",
+        "她哥哥說她是個邋遢鬼。"
+      ],
+      [
+        "His roommate jokingly called him a slob after finding socks stuffed inside a clean cooking pot.",
+        "室友在乾淨的鍋子裡發現塞了襪子，開玩笑說他是個邋遢鬼。"
+      ]
+    ],
+    "sentence": "Ever since I found his socks in the fruit bowl and his books under the sink, I've jokingly called him a ___.",
+    "translation": "自從我發現他把襪子放在水果碗、把書堆在水槽下，就開玩笑叫他邋遢鬼。",
+    "reason": "取笑生活習慣不整潔的人",
+    "other": [
+      [
+        "snob",
+        "勢利的人"
+      ],
+      [
+        "guest",
+        "客人"
+      ],
+      [
+        "coach",
+        "教練"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "His sister called him a ___ after he left dirty plates under the bed.",
+        "translation": "他把髒盤子留在床底下，姊姊說他是個邋遢鬼。",
+        "reason": "取笑生活習慣不整潔的人"
+      },
+      "cloze": {
+        "sentence": "Ever since I found his socks in the fruit bowl and his books under the sink, I've jokingly called him a ___.",
+        "translation": "自從我發現他把襪子放在水果碗、把書堆在水槽下，就開玩笑叫他邋遢鬼。",
+        "reason": "取笑生活習慣不整潔的人"
+      }
+    },
+    "pairId": "slob-untidy-person-20261208-0500"
+  },
+  {
+    "id": "snail:mollusc",
+    "word": "snail",
+    "pos": "名詞",
+    "zh": "蝸牛；螺（依物種）",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a garden snail；a snail shell",
+    "studyExamples": [
+      [
+        "A snail crawled across the step.",
+        "一隻蝸牛爬過台階。"
+      ],
+      [
+        "We found a snail on the underside of the board, where it was sheltered from the afternoon sun.",
+        "我們在木板底下發現一隻蝸牛，那裡曬不到午後的太陽。"
+      ]
+    ],
+    "sentence": "The child watched a slow ___ pull its soft body inside its spiral shell.",
+    "translation": "孩子看著慢吞吞的蝸牛把柔軟身體縮進螺旋狀殼裡。",
+    "reason": "行動慢、有螺旋殼的動物",
+    "other": [
+      [
+        "beetle",
+        "甲蟲"
+      ],
+      [
+        "sparrow",
+        "麻雀"
+      ],
+      [
+        "worm",
+        "蠕蟲"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ with a spiral shell crawled across the lettuce leaf and left a shiny trail.",
+        "translation": "一隻有螺旋形外殼的蝸牛爬過萵苣葉，留下一道發亮的痕跡。",
+        "reason": "外殼、緩慢爬行和亮痕符合蝸牛特徵。"
+      },
+      "cloze": {
+        "sentence": "The child watched a slow ___ pull its soft body inside its spiral shell.",
+        "translation": "孩子看著慢吞吞的蝸牛把柔軟身體縮進螺旋狀殼裡。",
+        "reason": "行動慢、有螺旋殼的動物"
+      }
+    },
+    "pairId": "snail-mollusc-20261208-0500"
+  },
+  {
+    "id": "snooze:nap",
+    "word": "snooze",
+    "pos": "動詞",
+    "zh": "打盹；小睡（非正式）",
+    "level": 8,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "snooze on the sofa；snooze for + 時間",
+    "studyExamples": [
+      [
+        "He snoozed on the sofa.",
+        "他在沙發上打了個盹。"
+      ],
+      [
+        "I snoozed for twenty minutes while my sister waited for the bread to finish baking.",
+        "姊姊等麵包烤好的時候，我打了二十分鐘的盹。"
+      ]
+    ],
+    "sentence": "I had barely slept, so I decided to ___ on the sofa for twenty minutes before making dinner.",
+    "translation": "我幾乎沒睡，所以決定煮晚餐前先在沙發上打盹二十分鐘。",
+    "reason": "twenty minutes 和沙發上的情境表示短時間打盹。",
+    "other": [
+      [
+        "kneel",
+        "跪下"
+      ],
+      [
+        "pace",
+        "踱步"
+      ],
+      [
+        "shiver",
+        "發抖"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The baby would ___ for half an hour in the warm afternoon.",
+        "translation": "溫暖的下午，嬰兒通常會小睡半小時。",
+        "reason": "half an hour 說明不是長時間睡眠，而是一小段午睡。"
+      },
+      "cloze": {
+        "sentence": "I had barely slept, so I decided to ___ on the sofa for twenty minutes before making dinner.",
+        "translation": "我幾乎沒睡，所以決定煮晚餐前先在沙發上打盹二十分鐘。",
+        "reason": "twenty minutes 和沙發上的情境表示短時間打盹。"
+      }
+    },
+    "pairId": "snooze-nap-20261208-0500"
+  },
+  {
+    "id": "snooze:delay-notification",
+    "word": "snooze",
+    "pos": "動詞",
+    "zh": "暫緩鬧鐘或提醒",
+    "level": 8,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "snooze an alarm/notification；hit snooze",
+    "studyExamples": [
+      [
+        "I snoozed the alarm twice.",
+        "我把鬧鐘延後了兩次。"
+      ],
+      [
+        "If you snooze the reminder until tomorrow, it will disappear from the calendar panel for the rest of today.",
+        "如果把提醒延到明天，今天剩下的時間它就不會出現在行事曆面板上。"
+      ]
+    ],
+    "sentence": "Choose to ___ the alarm so it rings again in ten minutes instead of switching it off altogether.",
+    "translation": "選擇暫延鬧鐘，讓它十分鐘後再響，而不是把它關掉。",
+    "reason": "暫時延後但保留再次提醒",
+    "other": [
+      [
+        "cancel",
+        "取消"
+      ],
+      [
+        "delete",
+        "刪除"
+      ],
+      [
+        "replace",
+        "更換"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I decided to ___ the overdue reminder until my break.",
+        "translation": "我決定把逾期提醒延到休息時間再通知。",
+        "reason": "暫時延後但保留再次提醒"
+      },
+      "cloze": {
+        "sentence": "Choose to ___ the alarm so it rings again in ten minutes instead of switching it off altogether.",
+        "translation": "選擇暫延鬧鐘，讓它十分鐘後再響，而不是把它關掉。",
+        "reason": "暫時延後但保留再次提醒"
+      }
+    },
+    "pairId": "snooze-delay-notification-20261208-0500"
+  },
+  {
+    "id": "socialization:social-learning",
+    "word": "socialization",
+    "pos": "名詞",
+    "zh": "社會化；學習社會規範的過程",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "early socialization；socialization through + 活動",
+    "studyExamples": [
+      [
+        "Play is part of early socialization.",
+        "遊戲是早期社會化的一部分。"
+      ],
+      [
+        "The study describes how shared chores contribute to socialization by teaching children what others expect of them.",
+        "研究說明共同分擔家務如何讓孩子明白別人對他們的期待，從而促進社會化。"
+      ]
+    ],
+    "sentence": "During ___, children learn shared expectations such as waiting their turn and taking responsibility for group tasks.",
+    "translation": "孩子在社會化過程中學到共同規範，例如輪流等待和負責團體任務。",
+    "reason": "學會群體規範及互動方式的過程",
+    "other": [
+      [
+        "isolation",
+        "隔離"
+      ],
+      [
+        "navigation",
+        "導航"
+      ],
+      [
+        "evaporation",
+        "蒸發"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Playgroups give young children a place for early ___.",
+        "translation": "遊戲團體提供幼兒早期社會化的機會。",
+        "reason": "學會群體規範及互動方式的過程"
+      },
+      "cloze": {
+        "sentence": "During ___, children learn shared expectations such as waiting their turn and taking responsibility for group tasks.",
+        "translation": "孩子在社會化過程中學到共同規範，例如輪流等待和負責團體任務。",
+        "reason": "學會群體規範及互動方式的過程"
+      }
+    },
+    "pairId": "socialization-social-learning-20261208-0500"
+  },
+  {
+    "id": "somber:gloomy",
+    "word": "somber",
+    "pos": "形容詞",
+    "zh": "陰沉的；莊重而憂傷的；色調暗沉的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a somber tone/mood；英式拼作 sombre",
+    "studyExamples": [
+      [
+        "The announcement set a somber mood.",
+        "這項公告讓氣氛變得沉重。"
+      ],
+      [
+        "The designer chose somber colours for the memorial so the names would be the first thing visitors noticed.",
+        "設計師為紀念館選了暗沉莊重的色調，讓參觀者一眼先看到那些姓名。"
+      ]
+    ],
+    "sentence": "The speech turned ___ when the mayor began naming the victims one by one.",
+    "translation": "市長開始逐一念出罹難者姓名時，演說的氣氛轉為沉重。",
+    "reason": "嚴肅而哀傷的氣氛",
+    "other": [
+      [
+        "cheerful",
+        "歡樂的"
+      ],
+      [
+        "playful",
+        "玩鬧的"
+      ],
+      [
+        "festive",
+        "喜慶的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The memorial service ended on a ___ note.",
+        "translation": "追思儀式在莊重哀傷的氣氛中結束。",
+        "reason": "嚴肅而哀傷的氣氛"
+      },
+      "cloze": {
+        "sentence": "The speech turned ___ when the mayor began naming the victims one by one.",
+        "translation": "市長開始逐一念出罹難者姓名時，演說的氣氛轉為沉重。",
+        "reason": "嚴肅而哀傷的氣氛"
+      }
+    },
+    "pairId": "somber-gloomy-20261208-0500"
+  },
+  {
+    "id": "somberly:gravely",
+    "word": "somberly",
+    "pos": "副詞",
+    "zh": "神情凝重地；氣氛沉重地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "speak/nod somberly；英式拼作 sombrely",
+    "studyExamples": [
+      [
+        "She nodded somberly.",
+        "她神情凝重地點了頭。"
+      ],
+      [
+        "The principal spoke somberly when he told the parents that the old pool could not be repaired.",
+        "校長告知家長舊游泳池無法修復時，語氣十分凝重。"
+      ]
+    ],
+    "sentence": "The doctor spoke ___, without a smile, as she explained that the damage could not be repaired.",
+    "translation": "醫師語氣凝重，沒有笑容，說明損傷已無法修復。",
+    "reason": "說話或表現得嚴肅凝重",
+    "other": [
+      [
+        "gleefully",
+        "歡天喜地"
+      ],
+      [
+        "playfully",
+        "鬧著玩地"
+      ],
+      [
+        "proudly",
+        "自豪地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The orchestra played ___ at the close of the memorial.",
+        "translation": "追思會結束時，樂團以凝重的風格演奏。",
+        "reason": "說話或表現得嚴肅凝重"
+      },
+      "cloze": {
+        "sentence": "The doctor spoke ___, without a smile, as she explained that the damage could not be repaired.",
+        "translation": "醫師語氣凝重，沒有笑容，說明損傷已無法修復。",
+        "reason": "說話或表現得嚴肅凝重"
+      }
+    },
+    "pairId": "somberly-gravely-20261208-0500"
+  },
+  {
+    "id": "speculation:conjecture",
+    "word": "speculation",
+    "pos": "名詞",
+    "zh": "推測；猜測",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "speculation about + 主題；speculation that + 子句",
+    "studyExamples": [
+      [
+        "There was speculation about the delay.",
+        "外界對延誤原因有不少猜測。"
+      ],
+      [
+        "The empty shelves prompted speculation that the shop was closing, but the owner was only repainting.",
+        "空貨架讓人猜測那家店要歇業，其實老闆只是在重新粉刷。"
+      ]
+    ],
+    "sentence": "Since the mayor has not announced a date and no documents confirm one, reports about the opening are only ___.",
+    "translation": "市長還沒公布日期，也沒有文件證實，因此開幕日期的報導仍只是推測。",
+    "reason": "在缺乏確證時做的推測",
+    "other": [
+      [
+        "proof",
+        "證據"
+      ],
+      [
+        "authorization",
+        "授權"
+      ],
+      [
+        "instructions",
+        "指示"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The locked entrance led to ___ about whether the store had been sold.",
+        "translation": "入口上了鎖，引發店家是否已經賣掉的猜測。",
+        "reason": "在缺乏確證時做的推測"
+      },
+      "cloze": {
+        "sentence": "Since the mayor has not announced a date and no documents confirm one, reports about the opening are only ___.",
+        "translation": "市長還沒公布日期，也沒有文件證實，因此開幕日期的報導仍只是推測。",
+        "reason": "在缺乏確證時做的推測"
+      }
+    },
+    "pairId": "speculation-conjecture-20261208-0500"
+  },
+  {
+    "id": "speculation:risky-investment",
+    "word": "speculation",
+    "pos": "名詞",
+    "zh": "投機買賣",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "property speculation；speculation in + 資產",
+    "studyExamples": [
+      [
+        "Land speculation drove up prices.",
+        "土地投機推高了價格。"
+      ],
+      [
+        "The new tax was intended to discourage speculation in empty flats rather than penalize families who lived in them.",
+        "新稅的目的是抑制炒作空置公寓，而不是處罰住在裡面的家庭。"
+      ]
+    ],
+    "sentence": "The tax aimed to discourage ___ by people buying homes only to resell them quickly at a profit.",
+    "translation": "這項稅制希望抑制只為短期轉賣獲利而買房的投機行為。",
+    "reason": "買進資產以求短期轉賣獲利",
+    "other": [
+      [
+        "conservation",
+        "保育"
+      ],
+      [
+        "maintenance",
+        "維護"
+      ],
+      [
+        "donation",
+        "捐贈"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The rapid rise in land prices encouraged ___ rather than new construction.",
+        "translation": "地價迅速上漲，鼓勵的是投機而非新建工程。",
+        "reason": "買進資產以求短期轉賣獲利"
+      },
+      "cloze": {
+        "sentence": "The tax aimed to discourage ___ by people buying homes only to resell them quickly at a profit.",
+        "translation": "這項稅制希望抑制只為短期轉賣獲利而買房的投機行為。",
+        "reason": "買進資產以求短期轉賣獲利"
+      }
+    },
+    "pairId": "speculation-risky-investment-20261208-0500"
+  },
+  {
+    "id": "spontaneously:without-planning",
+    "word": "spontaneously",
+    "pos": "副詞",
+    "zh": "自發地；沒有事先安排地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "arise spontaneously；act spontaneously",
+    "studyExamples": [
+      [
+        "The crowd began singing spontaneously.",
+        "人群自發地唱了起來。"
+      ],
+      [
+        "When the lights suddenly went out, several diners spontaneously switched on their phone flashlights so the staff could see.",
+        "電燈突然熄了，幾位用餐客人自發打開手機手電筒，好讓店員看得見。"
+      ]
+    ],
+    "sentence": "No one had rehearsed or given a signal; the children began singing ___ while they waited for the bus.",
+    "translation": "沒有人排練或打暗號，孩子們等公車時自己唱了起來。",
+    "reason": "沒有預先安排或提示，自然發生",
+    "other": [
+      [
+        "as rehearsed",
+        "如事先排練地"
+      ],
+      [
+        "at a signal",
+        "收到信號後"
+      ],
+      [
+        "on command",
+        "聽從指令"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "After the last note, the audience began to clap ___, without any prompting from the conductor.",
+        "translation": "最後一個音落下後，觀眾未經指揮示意就自發鼓掌。",
+        "reason": "without any prompting 指沒有事先指示。"
+      },
+      "cloze": {
+        "sentence": "No one had rehearsed or given a signal; the children began singing ___ while they waited for the bus.",
+        "translation": "沒有人排練或打暗號，孩子們等公車時自己唱了起來。",
+        "reason": "沒有預先安排或提示，自然發生"
+      }
+    },
+    "pairId": "spontaneously-without-planning-20261208-0500"
+  },
+  {
+    "id": "staple:essential",
+    "word": "staple",
+    "pos": "名詞",
+    "zh": "主食；基本原料；經常用到的事物",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a dietary staple；a staple of + 活動／供應",
+    "studyExamples": [
+      [
+        "Rice is a staple here.",
+        "米飯是這裡的一項主食。"
+      ],
+      [
+        "A short quiz has become a staple of our Friday lessons because it shows which topics we need to revisit.",
+        "短測驗成了我們星期五課程的固定內容，因為可以看出哪些主題需要複習。"
+      ]
+    ],
+    "sentence": "Bread has long been a dietary ___ there and appears on the table at almost every meal.",
+    "translation": "麵包一直是當地的主食，幾乎每餐都會出現在餐桌上。",
+    "reason": "飲食中經常食用的基本食物",
+    "other": [
+      [
+        "luxury",
+        "奢侈品"
+      ],
+      [
+        "garnish",
+        "裝飾配料"
+      ],
+      [
+        "appliance",
+        "家電"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Lentils are a ___ in many households in the region.",
+        "translation": "扁豆是這一帶許多家庭的基本食材。",
+        "reason": "飲食中經常食用的基本食物"
+      },
+      "cloze": {
+        "sentence": "Bread has long been a dietary ___ there and appears on the table at almost every meal.",
+        "translation": "麵包一直是當地的主食，幾乎每餐都會出現在餐桌上。",
+        "reason": "飲食中經常食用的基本食物"
+      }
+    },
+    "pairId": "staple-essential-20261208-0500"
+  },
+  {
+    "id": "staple:fastener",
+    "word": "staple",
+    "pos": "名詞",
+    "zh": "釘書針；U 形固定釘",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "remove a staple；a box of staples",
+    "studyExamples": [
+      [
+        "A staple held the pages together.",
+        "一枚釘書針把這幾頁紙釘在一起。"
+      ],
+      [
+        "Remove the metal staple from the corner so the papers will pass through the scanner without jamming.",
+        "先把紙張角落的釘書針取下，這樣紙張通過掃描器時才不會卡住。"
+      ]
+    ],
+    "sentence": "Use a remover to pull the U-shaped ___ out of the paper without tearing it.",
+    "translation": "用拔釘器取出紙上 U 形的釘書針，以免撕破紙。",
+    "reason": "用來釘合紙張的 U 形金屬釘",
+    "other": [
+      [
+        "label",
+        "標籤"
+      ],
+      [
+        "stamp",
+        "郵票"
+      ],
+      [
+        "washer",
+        "墊圈"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A metal ___ holding the pages together at one corner caught on my sleeve.",
+        "translation": "一枚把紙釘在同一角的金屬釘書針勾住了我的袖子。",
+        "reason": "金屬製、用來把多頁紙釘在一起。"
+      },
+      "cloze": {
+        "sentence": "Use a remover to pull the U-shaped ___ out of the paper without tearing it.",
+        "translation": "用拔釘器取出紙上 U 形的釘書針，以免撕破紙。",
+        "reason": "用來釘合紙張的 U 形金屬釘"
+      }
+    },
+    "pairId": "staple-fastener-20261208-0500"
+  },
+  {
+    "id": "staple:attach",
+    "word": "staple",
+    "pos": "動詞",
+    "zh": "用釘書針釘住；用固定釘固定",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "staple A to B；staple pages together",
+    "studyExamples": [
+      [
+        "Staple the receipt to the form.",
+        "把收據釘在表單上。"
+      ],
+      [
+        "Print the route twice and staple one copy to each of the two permission slips.",
+        "把路線圖印兩份，在兩張家長同意書上各釘一份。"
+      ]
+    ],
+    "sentence": "To fasten the pages with a small metal pin, ___ the top left corner of the packet.",
+    "translation": "要用小金屬釘固定這疊紙，就在左上角釘一下。",
+    "reason": "用金屬釘將紙張固定在一起",
+    "other": [
+      [
+        "fold",
+        "折疊"
+      ],
+      [
+        "glue",
+        "黏合"
+      ],
+      [
+        "number",
+        "編號"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Could you ___ the spare ticket to the schedule with this stapler?",
+        "translation": "你可以用這台釘書機把備用票券釘在時刻表上嗎？",
+        "reason": "stapler 指工具，動作是用針把兩張紙釘起來。"
+      },
+      "cloze": {
+        "sentence": "To fasten the pages with a small metal pin, ___ the top left corner of the packet.",
+        "translation": "要用小金屬釘固定這疊紙，就在左上角釘一下。",
+        "reason": "用金屬釘將紙張固定在一起"
+      }
+    },
+    "pairId": "staple-attach-20261208-0500"
+  },
+  {
+    "id": "startling:surprising",
+    "word": "startling",
+    "pos": "形容詞",
+    "zh": "令人吃驚的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a startling contrast/result",
+    "studyExamples": [
+      [
+        "The drop in sales was startling.",
+        "銷量下滑的幅度令人吃驚。"
+      ],
+      [
+        "The report revealed a startling contrast between rents near the river and those around the railway station.",
+        "報告顯示河畔和車站周邊的租金差距大得令人吃驚。"
+      ]
+    ],
+    "sentence": "The ___ increase surprised even the analysts who had predicted a small rise.",
+    "translation": "漲幅大得讓人吃驚，連原本預測只會微幅上升的分析師也很意外。",
+    "reason": "程度出乎意料，令人吃驚",
+    "other": [
+      [
+        "predictable",
+        "可預料的"
+      ],
+      [
+        "ordinary",
+        "普通的"
+      ],
+      [
+        "expected",
+        "預期中的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The final number was so ___ that people gasped and checked their notes for a possible error.",
+        "translation": "最後的數字令人吃驚，大家倒抽一口氣，又核對筆記有沒有抄錯。",
+        "reason": "gasped 表示結果出乎意料。"
+      },
+      "cloze": {
+        "sentence": "The ___ increase surprised even the analysts who had predicted a small rise.",
+        "translation": "漲幅大得讓人吃驚，連原本預測只會微幅上升的分析師也很意外。",
+        "reason": "程度出乎意料，令人吃驚"
+      }
+    },
+    "pairId": "startling-surprising-20261208-0500"
+  },
+  {
+    "id": "startlingly:surprisingly",
+    "word": "startlingly",
+    "pos": "副詞",
+    "zh": "令人吃驚地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "startlingly clear/close",
+    "studyExamples": [
+      [
+        "The studio was startlingly quiet.",
+        "工作室安靜得讓人吃驚。"
+      ],
+      [
+        "The photos were startlingly clear for a camera that had spent two winters in a damp shed.",
+        "那臺相機在潮濕棚屋裡放了兩個冬天，拍出的照片卻清晰得令人吃驚。"
+      ]
+    ],
+    "sentence": "The tiny speaker sounded ___ clear, far better than anyone expected from such a small device.",
+    "translation": "小喇叭的聲音清楚得令人吃驚，遠超大家對這麼小裝置的預期。",
+    "reason": "以令人意外的程度修飾形容詞",
+    "other": [
+      [
+        "barely",
+        "幾乎不"
+      ],
+      [
+        "predictably",
+        "如預期地"
+      ],
+      [
+        "rather faintly",
+        "相當微弱地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We expected a dull yellow, but the paint looked ___ bright under the kitchen light.",
+        "translation": "我們預期是黯淡的黃色，但油漆在廚房燈下亮得讓人吃驚。",
+        "reason": "原本預期黯淡，實際亮度讓人吃驚。"
+      },
+      "cloze": {
+        "sentence": "The tiny speaker sounded ___ clear, far better than anyone expected from such a small device.",
+        "translation": "小喇叭的聲音清楚得令人吃驚，遠超大家對這麼小裝置的預期。",
+        "reason": "以令人意外的程度修飾形容詞"
+      }
+    },
+    "pairId": "startlingly-surprisingly-20261208-0500"
+  },
+  {
+    "id": "stock:inventory",
+    "word": "stock",
+    "pos": "名詞",
+    "zh": "庫存；現貨",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in stock；stock of + 商品",
+    "studyExamples": [
+      [
+        "We have three lamps in stock.",
+        "我們有三盞燈的現貨。"
+      ],
+      [
+        "The shop keeps a small stock of spare filters for people whose machines are no longer sold.",
+        "這家店保留少量備用濾網，供已停產機型的使用者購買。"
+      ]
+    ],
+    "sentence": "The customer asked whether any lamps were still in ___ or whether she would need to place an order.",
+    "translation": "顧客詢問檯燈是否仍有現貨，還是得先下訂單。",
+    "reason": "商店持有、可立即供應的貨品",
+    "other": [
+      [
+        "debt",
+        "債務"
+      ],
+      [
+        "transit",
+        "運送中"
+      ],
+      [
+        "charge",
+        "收費"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We have a ___ of spare parts in the back room.",
+        "translation": "我們在後面房間存了一批備用零件。",
+        "reason": "商店持有、可立即供應的貨品"
+      },
+      "cloze": {
+        "sentence": "The customer asked whether any lamps were still in ___ or whether she would need to place an order.",
+        "translation": "顧客詢問檯燈是否仍有現貨，還是得先下訂單。",
+        "reason": "商店持有、可立即供應的貨品"
+      }
+    },
+    "pairId": "stock-inventory-20261208-0500"
+  },
+  {
+    "id": "stock:share",
+    "word": "stock",
+    "pos": "名詞",
+    "zh": "股票；股本",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "buy/sell stock in + 公司；own stocks",
+    "studyExamples": [
+      [
+        "She bought stock in the company.",
+        "她買了那家公司的股票。"
+      ],
+      [
+        "The report explains why employees who receive stock may still need cash to pay their bills.",
+        "報告說明為什麼即使員工獲得股票，繳帳單時仍可能需要現金。"
+      ]
+    ],
+    "sentence": "If you buy ___ in the firm, you own a small part of the company rather than borrowing money from it.",
+    "translation": "如果買進那家公司的股票，你就擁有公司的一小部分，而不是向公司借錢。",
+    "reason": "代表公司部分所有權",
+    "other": [
+      [
+        "merchandise",
+        "商品"
+      ],
+      [
+        "credit",
+        "信用額度"
+      ],
+      [
+        "insurance",
+        "保險"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He received company ___ instead of an increase in salary.",
+        "translation": "他獲配公司股票，而不是加薪。",
+        "reason": "代表公司部分所有權"
+      },
+      "cloze": {
+        "sentence": "If you buy ___ in the firm, you own a small part of the company rather than borrowing money from it.",
+        "translation": "如果買進那家公司的股票，你就擁有公司的一小部分，而不是向公司借錢。",
+        "reason": "代表公司部分所有權"
+      }
+    },
+    "pairId": "stock-share-20261208-0500"
+  },
+  {
+    "id": "stock:broth",
+    "word": "stock",
+    "pos": "名詞",
+    "zh": "高湯",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "vegetable stock；add stock to + 料理",
+    "studyExamples": [
+      [
+        "I added chicken stock to the soup.",
+        "我在湯裡加了雞高湯。"
+      ],
+      [
+        "Simmer the onion ends and mushroom stems to make a stock for tomorrow's noodle soup.",
+        "把洋蔥頭和香菇梗慢慢熬煮，做成明天湯麵用的高湯。"
+      ]
+    ],
+    "sentence": "Strain the liquid after simmering the bones and use the ___ to make risotto tomorrow.",
+    "translation": "把骨頭熬煮後濾出湯汁，明天用這份高湯煮燉飯。",
+    "reason": "用食材熬煮後留下、可作菜餚基底的湯汁",
+    "other": [
+      [
+        "dough",
+        "麵糰"
+      ],
+      [
+        "crumb",
+        "碎屑"
+      ],
+      [
+        "icing",
+        "糖霜"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The kitchen uses mushroom ___ as the base for its sauces.",
+        "translation": "這間廚房用香菇高湯當醬汁底。",
+        "reason": "用食材熬煮後留下、可作菜餚基底的湯汁"
+      },
+      "cloze": {
+        "sentence": "Strain the liquid after simmering the bones and use the ___ to make risotto tomorrow.",
+        "translation": "把骨頭熬煮後濾出湯汁，明天用這份高湯煮燉飯。",
+        "reason": "用食材熬煮後留下、可作菜餚基底的湯汁"
+      }
+    },
+    "pairId": "stock-broth-20261208-0500"
+  },
+  {
+    "id": "strap:band",
+    "word": "strap",
+    "pos": "名詞",
+    "zh": "帶子；背帶",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a shoulder strap；adjust the strap",
+    "studyExamples": [
+      [
+        "The shoulder strap is too loose.",
+        "那條肩背帶太鬆了。"
+      ],
+      [
+        "He tightened the strap across his chest so the bag would not bounce on the rocky path.",
+        "他把胸前的帶子拉緊，免得包包在石子路上一路晃動。"
+      ]
+    ],
+    "sentence": "Tighten the adjustable ___ under your chin to keep the helmet in place.",
+    "translation": "拉緊下巴底下可調整的帶子，把安全帽固定好。",
+    "reason": "固定安全帽或背包的帶子",
+    "other": [
+      [
+        "zipper",
+        "拉鍊"
+      ],
+      [
+        "pocket",
+        "口袋"
+      ],
+      [
+        "sleeve",
+        "袖子"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The broad shoulder ___ on the backpack broke before we reached the hostel.",
+        "translation": "我們還沒到旅舍，背包的一條寬肩帶就斷了。",
+        "reason": "背包搭到肩膀上的是背帶。"
+      },
+      "cloze": {
+        "sentence": "Tighten the adjustable ___ under your chin to keep the helmet in place.",
+        "translation": "拉緊下巴底下可調整的帶子，把安全帽固定好。",
+        "reason": "固定安全帽或背包的帶子"
+      }
+    },
+    "pairId": "strap-band-20261208-0500"
+  },
+  {
+    "id": "stray:wander",
+    "word": "stray",
+    "pos": "動詞",
+    "zh": "離開原路；偏離",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "stray from/off + 路線／主題",
+    "studyExamples": [
+      [
+        "Don't stray from the marked path.",
+        "別偏離有標示的步道。"
+      ],
+      [
+        "The conversation began to stray from the repair costs when someone asked about last year's rent.",
+        "有人問起去年的租金後，話題開始偏離修理費用。"
+      ]
+    ],
+    "sentence": "Follow the markers carefully; if you ___ from the route, you may end up at the wrong lake.",
+    "translation": "請仔細跟著標記；如果偏離路線，可能會走到另一座湖。",
+    "reason": "走出或偏離原先指定路線",
+    "other": [
+      [
+        "recover",
+        "恢復"
+      ],
+      [
+        "remain",
+        "留下"
+      ],
+      [
+        "arrive",
+        "抵達"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Hikers who ___ from the marked trail can miss the only safe crossing.",
+        "translation": "偏離標示步道的健行者可能會錯過唯一安全的過溪處。",
+        "reason": "走出或偏離原先指定路線"
+      },
+      "cloze": {
+        "sentence": "Follow the markers carefully; if you ___ from the route, you may end up at the wrong lake.",
+        "translation": "請仔細跟著標記；如果偏離路線，可能會走到另一座湖。",
+        "reason": "走出或偏離原先指定路線"
+      }
+    },
+    "pairId": "stray-wander-20261208-0500"
+  },
+  {
+    "id": "stray:lost",
+    "word": "stray",
+    "pos": "形容詞",
+    "zh": "走失的；流浪的；零落的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a stray dog；a stray hair",
+    "studyExamples": [
+      [
+        "We found a stray cat.",
+        "我們發現了一隻流浪貓。"
+      ],
+      [
+        "A stray piece of paper had blown under the fence and was blocking the small drainage channel.",
+        "一張不知從哪裡飛來的紙吹到圍欄底下，堵住了小排水溝。"
+      ]
+    ],
+    "sentence": "The shelter takes in ___ cats found outside that appear to have no home or owner.",
+    "translation": "收容所接收在外頭發現、似乎沒有家或主人的流浪貓。",
+    "reason": "在外遊蕩、看來沒有主人的動物",
+    "other": [
+      [
+        "indoor",
+        "養在室內的"
+      ],
+      [
+        "pedigree",
+        "有血統證明的"
+      ],
+      [
+        "adopted",
+        "已被領養的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ dog with no collar was wandering alone near the station, and nobody knew where it belonged.",
+        "translation": "一隻沒有項圈的流浪狗獨自在車站附近遊蕩，沒有人知道牠是哪裡來的。",
+        "reason": "動物獨自遊蕩，找不到飼主。"
+      },
+      "cloze": {
+        "sentence": "The shelter takes in ___ cats found outside that appear to have no home or owner.",
+        "translation": "收容所接收在外頭發現、似乎沒有家或主人的流浪貓。",
+        "reason": "在外遊蕩、看來沒有主人的動物"
+      }
+    },
+    "pairId": "stray-lost-20261208-0500"
+  },
+  {
+    "id": "structural:relating-to-structure",
+    "word": "structural",
+    "pos": "形容詞",
+    "zh": "結構的；體制層面的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "structural damage；structural inequality",
+    "studyExamples": [
+      [
+        "An engineer found structural damage.",
+        "工程師發現了結構損壞。"
+      ],
+      [
+        "More weekend trains would ease one symptom, but they would not fix the structural funding problems.",
+        "多開幾班週末列車能稍微緩解眼前的問題，卻不能解決經費制度的根本問題。"
+      ]
+    ],
+    "sentence": "The engineers closed the hall because the damaged beams posed a ___ risk to the entire building.",
+    "translation": "受損梁柱對整棟建築的結構構成風險，所以工程師關閉了大廳。",
+    "reason": "涉及支撐整棟建築的結構",
+    "other": [
+      [
+        "cosmetic",
+        "外觀上的"
+      ],
+      [
+        "financial",
+        "財務上的"
+      ],
+      [
+        "temporary",
+        "暫時的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The crack turned out to be ___, not just a mark in the paint.",
+        "translation": "裂痕涉及建築結構，而不只是油漆上的痕跡。",
+        "reason": "涉及支撐整棟建築的結構"
+      },
+      "cloze": {
+        "sentence": "The engineers closed the hall because the damaged beams posed a ___ risk to the entire building.",
+        "translation": "受損梁柱對整棟建築的結構構成風險，所以工程師關閉了大廳。",
+        "reason": "涉及支撐整棟建築的結構"
+      }
+    },
+    "pairId": "structural-relating-to-structure-20261208-0500"
+  },
+  {
+    "id": "grasp:understand",
+    "word": "grasp",
+    "pos": "動詞",
+    "zh": "理解；領會",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "grasp a concept；grasp why + 子句",
+    "studyExamples": [
+      [
+        "I grasp the basic idea now.",
+        "我現在懂基本概念了。"
+      ],
+      [
+        "The diagram helped me grasp why the same volume of ice takes up less space after it melts.",
+        "那張圖讓我理解為什麼同樣一塊冰融化後占的空間會變小。"
+      ]
+    ],
+    "sentence": "The animation helped the class ___ a concept that no one had understood from the diagram alone.",
+    "translation": "只看圖時沒有人理解那個概念，動畫卻讓全班弄懂了。",
+    "reason": "弄懂原本不明白的原因或概念",
+    "other": [
+      [
+        "dictate",
+        "口述"
+      ],
+      [
+        "erase",
+        "抹去"
+      ],
+      [
+        "announce",
+        "宣告"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I could not ___ why the total went down until I checked the formula again.",
+        "translation": "直到再檢查一次公式，我才明白為何總數下降。",
+        "reason": "弄懂原本不明白的原因或概念"
+      },
+      "cloze": {
+        "sentence": "The animation helped the class ___ a concept that no one had understood from the diagram alone.",
+        "translation": "只看圖時沒有人理解那個概念，動畫卻讓全班弄懂了。",
+        "reason": "弄懂原本不明白的原因或概念"
+      }
+    },
+    "pairId": "grasp-understand-20261208-0500"
+  },
+  {
+    "id": "grasp:hold",
+    "word": "grasp",
+    "pos": "動詞",
+    "zh": "抓住；緊握",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "grasp the handle/rail；grasp something firmly",
+    "studyExamples": [
+      [
+        "She grasped the rail.",
+        "她緊抓住欄杆。"
+      ],
+      [
+        "I grasped the handle with both hands because the bucket was heavier than I had expected.",
+        "我用雙手緊握提把，因為水桶比我原先想的更重。"
+      ]
+    ],
+    "sentence": "Use both hands to ___ the handle firmly so the heavy tool cannot slip.",
+    "translation": "用雙手牢牢抓住把手，以免沉重的工具滑掉。",
+    "reason": "用手把物體牢牢抓住",
+    "other": [
+      [
+        "polish",
+        "擦亮"
+      ],
+      [
+        "weigh",
+        "秤重"
+      ],
+      [
+        "release",
+        "放開"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The toddler tried to ___ the floating ball with both hands.",
+        "translation": "幼兒試著用雙手抓住飄浮的球。",
+        "reason": "用手把物體牢牢抓住"
+      },
+      "cloze": {
+        "sentence": "Use both hands to ___ the handle firmly so the heavy tool cannot slip.",
+        "translation": "用雙手牢牢抓住把手，以免沉重的工具滑掉。",
+        "reason": "用手把物體牢牢抓住"
+      }
+    },
+    "pairId": "grasp-hold-20261208-0500"
+  },
+  {
+    "id": "solipsism:philosophy",
+    "word": "solipsism",
+    "pos": "名詞",
+    "zh": "唯我論",
+    "level": 9,
+    "kind": "word",
+    "register": "哲學",
+    "pattern": "philosophical solipsism；the problem of solipsism",
+    "studyExamples": [
+      [
+        "The lecture introduced solipsism.",
+        "這堂課介紹了唯我論。"
+      ],
+      [
+        "To introduce solipsism, the lecturer asked what evidence could prove that a person outside one's own mind really existed.",
+        "為了帶出唯我論，講師問什麼證據能證明自己心智之外的另一個人確實存在。"
+      ]
+    ],
+    "sentence": "The novel flirts with ___ when its narrator suggests that only his own mind can be known to exist.",
+    "translation": "小說的敘事者暗示只有自己的心智能確知存在，觸及了唯我論。",
+    "reason": "認為只有自己的心智可確知存在的哲學觀念",
+    "other": [
+      [
+        "pluralism",
+        "多元論"
+      ],
+      [
+        "altruism",
+        "利他主義"
+      ],
+      [
+        "materialism",
+        "唯物論"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The discussion moved from doubt about other minds to the problem of ___.",
+        "translation": "討論從懷疑他人的心智，轉到唯我論的問題。",
+        "reason": "認為只有自己的心智可確知存在的哲學觀念"
+      },
+      "cloze": {
+        "sentence": "The novel flirts with ___ when its narrator suggests that only his own mind can be known to exist.",
+        "translation": "小說的敘事者暗示只有自己的心智能確知存在，觸及了唯我論。",
+        "reason": "認為只有自己的心智可確知存在的哲學觀念"
+      }
+    },
+    "pairId": "solipsism-philosophy-20261208-0500"
+  },
+  {
+    "id": "solitary:alone",
+    "word": "solitary",
+    "pos": "形容詞",
+    "zh": "獨自的；單獨存在的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a solitary walk；a solitary animal",
+    "studyExamples": [
+      [
+        "She went for a solitary walk.",
+        "她獨自去散步。"
+      ],
+      [
+        "A solitary cottage stood beyond the bend, with no other buildings in sight across the marsh.",
+        "沼澤另一頭的轉彎處有一間孤零零的小屋，視野內再也看不到其他建築。"
+      ]
+    ],
+    "sentence": "Unlike its social relatives, this species is usually ___ and leaves its burrow alone.",
+    "translation": "和群居的近緣物種不同，這個物種通常獨居，獨自離開洞穴。",
+    "reason": "沒有同類陪伴、單獨生活",
+    "other": [
+      [
+        "gregarious",
+        "愛群居的"
+      ],
+      [
+        "paired",
+        "成對的"
+      ],
+      [
+        "accompanied",
+        "有人陪同的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ figure crossed the bridge at dawn, with no one else in sight.",
+        "translation": "黎明時，一個孤零零的人影走過橋，周圍看不到其他人。",
+        "reason": "no one else in sight 指只有一人。"
+      },
+      "cloze": {
+        "sentence": "Unlike its social relatives, this species is usually ___ and leaves its burrow alone.",
+        "translation": "和群居的近緣物種不同，這個物種通常獨居，獨自離開洞穴。",
+        "reason": "沒有同類陪伴、單獨生活"
+      }
+    },
+    "pairId": "solitary-alone-20261208-0500"
+  },
+  {
+    "id": "spatially:in-space",
+    "word": "spatially",
+    "pos": "副詞",
+    "zh": "在空間上；就位置分布而言",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "spatially separated；spatially uneven",
+    "studyExamples": [
+      [
+        "The two sensors are spatially separated.",
+        "這兩個感測器在空間上分開設置。"
+      ],
+      [
+        "Heat is distributed unevenly across the floor, so the team mapped each reading spatially rather than averaging them.",
+        "地板熱度分布不均，所以團隊把每筆讀值依位置標在圖上，而不是取平均。"
+      ]
+    ],
+    "sentence": "The scientist asked whether the two populations were separated ___ by a river rather than appearing at different times.",
+    "translation": "科學家問，這兩個族群是否被河流從空間上隔開，而不是出現在不同時段。",
+    "reason": "差異在空間位置而非時間",
+    "other": [
+      [
+        "temporally",
+        "時間上"
+      ],
+      [
+        "randomly",
+        "隨機地"
+      ],
+      [
+        "verbally",
+        "口頭地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The displays are separated ___, but visitors can view both on the same afternoon.",
+        "translation": "兩區展覽的位置分開，但參觀者可以在同一天下午看完。",
+        "reason": "差異在空間位置而非時間"
+      },
+      "cloze": {
+        "sentence": "The scientist asked whether the two populations were separated ___ by a river rather than appearing at different times.",
+        "translation": "科學家問，這兩個族群是否被河流從空間上隔開，而不是出現在不同時段。",
+        "reason": "差異在空間位置而非時間"
+      }
+    },
+    "pairId": "spatially-in-space-20261208-0500"
+  },
+  {
+    "id": "splinter:fragment",
+    "word": "splinter",
+    "pos": "名詞",
+    "zh": "刺入皮膚的細片；尖碎片",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a splinter of wood/glass；remove a splinter",
+    "studyExamples": [
+      [
+        "A splinter stuck in my thumb.",
+        "一根木刺扎進了我的拇指。"
+      ],
+      [
+        "The chair left a narrow splinter in her palm when she ran a hand along its unfinished edge.",
+        "她用手滑過椅子未磨平的邊緣，一根細木刺就扎進她的手掌。"
+      ]
+    ],
+    "sentence": "Remove the thin, sharp ___ of wood lodged just under the skin.",
+    "translation": "把嵌在皮膚下又細又尖的木刺取出來。",
+    "reason": "木頭裂開後形成的尖細碎片",
+    "other": [
+      [
+        "bruise",
+        "瘀青"
+      ],
+      [
+        "stain",
+        "污漬"
+      ],
+      [
+        "bandage",
+        "繃帶"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ from the broken broom handle pricked his finger.",
+        "translation": "斷掉的掃帚柄上有根木刺刺到他的手指。",
+        "reason": "木頭裂開後形成的尖細碎片"
+      },
+      "cloze": {
+        "sentence": "Remove the thin, sharp ___ of wood lodged just under the skin.",
+        "translation": "把嵌在皮膚下又細又尖的木刺取出來。",
+        "reason": "木頭裂開後形成的尖細碎片"
+      }
+    },
+    "pairId": "splinter-fragment-20261208-0500"
+  },
+  {
+    "id": "splinter:split-up",
+    "word": "splinter",
+    "pos": "動詞",
+    "zh": "裂成碎片；分裂成小派系",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "splinter into + 小塊／派系；a splinter group",
+    "studyExamples": [
+      [
+        "The dry board began to splinter.",
+        "乾木板開始裂成碎片。"
+      ],
+      [
+        "The association splintered into three groups after members failed to agree on how to use the hall.",
+        "會員對大廳的使用方式無法達成共識，協會便分裂成三個團體。"
+      ]
+    ],
+    "sentence": "Without an agreement on funding, the association may ___ into several smaller organisations.",
+    "translation": "如果無法就經費達成共識，協會可能分裂成幾個較小的組織。",
+    "reason": "從整體裂成小片或小團體",
+    "other": [
+      [
+        "merge",
+        "合併"
+      ],
+      [
+        "expand",
+        "擴張"
+      ],
+      [
+        "solidify",
+        "凝固"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The wooden slats may ___ if you bend them that far.",
+        "translation": "木板條如果折到那種程度，可能會裂成碎片。",
+        "reason": "從整體裂成小片或小團體"
+      },
+      "cloze": {
+        "sentence": "Without an agreement on funding, the association may ___ into several smaller organisations.",
+        "translation": "如果無法就經費達成共識，協會可能分裂成幾個較小的組織。",
+        "reason": "從整體裂成小片或小團體"
+      }
+    },
+    "pairId": "splinter-split-up-20261208-0500"
+  },
+  {
+    "id": "standing:status",
+    "word": "standing",
+    "pos": "名詞",
+    "zh": "地位；聲望",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "professional standing；in good standing",
+    "studyExamples": [
+      [
+        "The award improved her standing.",
+        "那座獎提升了她的地位。"
+      ],
+      [
+        "A member in good standing can reserve a room without paying a deposit before the meeting.",
+        "資格有效且未違反規定的會員，不用在會議前付押金就能預訂房間。"
+      ]
+    ],
+    "sentence": "After years of dependable work, the architect earned considerable ___ among her peers.",
+    "translation": "多年工作表現可靠後，這名建築師在同業中贏得相當高的聲望。",
+    "reason": "在同業心中的地位和尊重程度",
+    "other": [
+      [
+        "address",
+        "地址"
+      ],
+      [
+        "absence",
+        "缺席"
+      ],
+      [
+        "equipment",
+        "設備"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The teaching award improved her professional ___ in the district.",
+        "translation": "教學獎提升了她在該區的專業聲望。",
+        "reason": "在同業心中的地位和尊重程度"
+      },
+      "cloze": {
+        "sentence": "After years of dependable work, the architect earned considerable ___ among her peers.",
+        "translation": "多年工作表現可靠後，這名建築師在同業中贏得相當高的聲望。",
+        "reason": "在同業心中的地位和尊重程度"
+      }
+    },
+    "pairId": "standing-status-20261208-0500"
+  },
+  {
+    "id": "standing:permanent",
+    "word": "standing",
+    "pos": "形容詞",
+    "zh": "常設的；長期有效的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a standing committee；a standing invitation",
+    "studyExamples": [
+      [
+        "We have a standing agreement.",
+        "我們有一項長期有效的協議。"
+      ],
+      [
+        "The board created a standing committee so repair requests could be reviewed throughout the year.",
+        "董事會成立常設委員會，讓維修申請全年都能審查。"
+      ]
+    ],
+    "sentence": "Instead of forming a panel for each new case, the board appointed a ___ committee to operate every year.",
+    "translation": "董事會沒有每一案都另組小組，而是任命一個每年運作的常設委員會。",
+    "reason": "長期有效或持續存在，不限單一場合",
+    "other": [
+      [
+        "temporary",
+        "臨時的"
+      ],
+      [
+        "retired",
+        "退休的"
+      ],
+      [
+        "informal",
+        "非正式的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The librarian has a ___ invitation to all future meetings and does not need to be invited again each month.",
+        "translation": "圖書館員受到長期邀請，可參加未來每場會議，不必每月重新發出邀請。",
+        "reason": "all future meetings 說明邀請不限一次。"
+      },
+      "cloze": {
+        "sentence": "Instead of forming a panel for each new case, the board appointed a ___ committee to operate every year.",
+        "translation": "董事會沒有每一案都另組小組，而是任命一個每年運作的常設委員會。",
+        "reason": "長期有效或持續存在，不限單一場合"
+      }
+    },
+    "pairId": "standing-permanent-20261208-0500"
+  },
+  {
+    "id": "sterility:free-of-microbes",
+    "word": "sterility",
+    "pos": "名詞",
+    "zh": "無菌狀態",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "maintain sterility；test for sterility",
+    "studyExamples": [
+      [
+        "The seal helps maintain sterility.",
+        "封膜有助於維持無菌狀態。"
+      ],
+      [
+        "The nurse checked the wrapper for tears because even a small hole could compromise sterility.",
+        "護理師檢查包裝有沒有破損，因為即使是小洞也可能破壞無菌狀態。"
+      ]
+    ],
+    "sentence": "The manufacturer tested each sealed batch for ___ to make sure no living microbes were present.",
+    "translation": "製造商檢測每批密封產品的無菌狀態，確認沒有活微生物。",
+    "reason": "確認沒有活微生物的狀態",
+    "other": [
+      [
+        "flexibility",
+        "彈性"
+      ],
+      [
+        "visibility",
+        "可見度"
+      ],
+      [
+        "fertility",
+        "生育力"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A small rip in the package can compromise the ___ of the instruments.",
+        "translation": "包裝上有一道小裂口，就可能破壞器械的無菌狀態。",
+        "reason": "確認沒有活微生物的狀態"
+      },
+      "cloze": {
+        "sentence": "The manufacturer tested each sealed batch for ___ to make sure no living microbes were present.",
+        "translation": "製造商檢測每批密封產品的無菌狀態，確認沒有活微生物。",
+        "reason": "確認沒有活微生物的狀態"
+      }
+    },
+    "pairId": "sterility-free-of-microbes-20261208-0500"
+  },
+  {
+    "id": "sterility:infertility",
+    "word": "sterility",
+    "pos": "名詞",
+    "zh": "不育；無法繁殖",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "male sterility；sterility in + 生物",
+    "studyExamples": [
+      [
+        "The trait causes sterility in some plants.",
+        "這項性狀使某些植株無法繁殖。"
+      ],
+      [
+        "The botanist tested whether pollen from the heat-exposed plants could fertilize any flowers, to find out if the plants showed temporary sterility.",
+        "植物學家測試受過高溫的植株花粉能不能讓花朵受精，以判斷植株是否暫時不育。"
+      ]
+    ],
+    "sentence": "Because pollen from these plants could not fertilise any flowers, the breeder recorded male ___.",
+    "translation": "由於這些植株的花粉無法使花朵受精，育種者記為雄性不育。",
+    "reason": "生物喪失繁殖能力",
+    "other": [
+      [
+        "fertility",
+        "生殖能力"
+      ],
+      [
+        "longevity",
+        "長壽"
+      ],
+      [
+        "diversity",
+        "多樣性"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Prolonged heat caused ___ in some of the fruit flies.",
+        "translation": "長時間高溫使某些果蠅無法繁殖。",
+        "reason": "生物喪失繁殖能力"
+      },
+      "cloze": {
+        "sentence": "Because pollen from these plants could not fertilise any flowers, the breeder recorded male ___.",
+        "translation": "由於這些植株的花粉無法使花朵受精，育種者記為雄性不育。",
+        "reason": "生物喪失繁殖能力"
+      }
+    },
+    "pairId": "sterility-infertility-20261208-0500"
+  },
+  {
+    "id": "surge:sudden-rise",
+    "word": "surge",
+    "pos": "名詞",
+    "zh": "激增；突然湧升",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a surge in + 數量／需求；a power surge",
+    "studyExamples": [
+      [
+        "We saw a surge in orders.",
+        "我們看到訂單突然增加。"
+      ],
+      [
+        "A surge in visitors on rainy weekends persuaded the museum to open its upstairs gallery earlier.",
+        "下雨的週末來客數猛增，讓博物館決定提早開放樓上的展廳。"
+      ]
+    ],
+    "sentence": "The call centre hired temporary staff to handle the ___ in calls after the billing error.",
+    "translation": "帳單出錯後，客服中心雇用臨時人員來應付電話量激增。",
+    "reason": "在短時間內突然大幅增加",
+    "other": [
+      [
+        "decline",
+        "減少"
+      ],
+      [
+        "lull",
+        "暫歇"
+      ],
+      [
+        "ceiling",
+        "上限"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There was a sudden ___ in demand when the discount was announced.",
+        "translation": "折扣一公布，需求便突然激增。",
+        "reason": "在短時間內突然大幅增加"
+      },
+      "cloze": {
+        "sentence": "The call centre hired temporary staff to handle the ___ in calls after the billing error.",
+        "translation": "帳單出錯後，客服中心雇用臨時人員來應付電話量激增。",
+        "reason": "在短時間內突然大幅增加"
+      }
+    },
+    "pairId": "surge-sudden-rise-20261208-0500"
+  },
+  {
+    "id": "surge:rush",
+    "word": "surge",
+    "pos": "動詞",
+    "zh": "湧動；猛增",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "surge through + 地方；surge by + 數量",
+    "studyExamples": [
+      [
+        "Water surged through the opening.",
+        "水從開口湧了進來。"
+      ],
+      [
+        "Attendance surged after the evening classes moved to a building beside the station.",
+        "夜間課程移到車站旁的大樓後，出席人數大增。"
+      ]
+    ],
+    "sentence": "When the sluice gate opens, water will ___ through the gap in a sudden rush.",
+    "translation": "水閘一開，水就會突然從缺口湧入。",
+    "reason": "水流突然湧出，或數量突然大增",
+    "other": [
+      [
+        "trickle",
+        "緩緩流動"
+      ],
+      [
+        "freeze",
+        "結冰"
+      ],
+      [
+        "recede",
+        "退去"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Orders began to ___ after the recipe was shared online.",
+        "translation": "食譜在網路上傳開後，訂單開始猛增。",
+        "reason": "水流突然湧出，或數量突然大增"
+      },
+      "cloze": {
+        "sentence": "When the sluice gate opens, water will ___ through the gap in a sudden rush.",
+        "translation": "水閘一開，水就會突然從缺口湧入。",
+        "reason": "水流突然湧出，或數量突然大增"
+      }
+    },
+    "pairId": "surge-rush-20261208-0500"
+  },
+  {
+    "id": "surrealist:artist",
+    "word": "surrealist",
+    "pos": "名詞",
+    "zh": "超現實主義者；超現實主義藝術家",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a surrealist painter；an exhibition of surrealists",
+    "studyExamples": [
+      [
+        "The painter was a surrealist.",
+        "那名畫家是超現實主義者。"
+      ],
+      [
+        "The gallery devoted one room to a surrealist whose paintings put familiar kitchen tools in impossible settings.",
+        "美術館用一個展間介紹某位超現實主義畫家，他在畫中把常見廚具放進不可能存在的場景。"
+      ]
+    ],
+    "sentence": "The gallery described the artist as a ___ whose work combined dreams with ordinary household objects.",
+    "translation": "美術館稱這位藝術家為超現實主義者，他把夢境和日常家用品放在同一幅作品裡。",
+    "reason": "以夢境與不合現實的組合創作的藝術家",
+    "other": [
+      [
+        "realist",
+        "寫實主義者"
+      ],
+      [
+        "auctioneer",
+        "拍賣員"
+      ],
+      [
+        "portraitist",
+        "肖像畫家"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ painted teacups floating above a desert.",
+        "translation": "那位超現實主義畫家畫了飄浮在沙漠上方的茶杯。",
+        "reason": "以夢境與不合現實的組合創作的藝術家"
+      },
+      "cloze": {
+        "sentence": "The gallery described the artist as a ___ whose work combined dreams with ordinary household objects.",
+        "translation": "美術館稱這位藝術家為超現實主義者，他把夢境和日常家用品放在同一幅作品裡。",
+        "reason": "以夢境與不合現實的組合創作的藝術家"
+      }
+    },
+    "pairId": "surrealist-artist-20261208-0500"
+  },
+  {
+    "id": "syllabic:syllable-based",
+    "word": "syllabic",
+    "pos": "形容詞",
+    "zh": "音節的；以音節為單位的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a syllabic writing system；a syllabic consonant",
+    "studyExamples": [
+      [
+        "The script is syllabic.",
+        "這套文字以音節為單位。"
+      ],
+      [
+        "The teacher described the writing system as syllabic because each basic sign represents a syllable rather than a single sound.",
+        "老師說這套文字屬於音節文字，因為每個基本符號代表一個音節，而非單一語音。"
+      ]
+    ],
+    "sentence": "In the ___ script, each basic symbol represents a complete syllable, such as a consonant followed by a vowel.",
+    "translation": "這套音節文字中，每個基本符號代表一個完整音節，例如輔音後接母音。",
+    "reason": "以一個音節而非單一語音為表示單位",
+    "other": [
+      [
+        "decimal",
+        "十進位的"
+      ],
+      [
+        "pictorial",
+        "圖畫式的"
+      ],
+      [
+        "chronological",
+        "按時間順序的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The teacher contrasted the ___ signs with letters that stand for single sounds.",
+        "translation": "老師對比代表音節的符號和只代表單個語音的字母。",
+        "reason": "以一個音節而非單一語音為表示單位"
+      },
+      "cloze": {
+        "sentence": "In the ___ script, each basic symbol represents a complete syllable, such as a consonant followed by a vowel.",
+        "translation": "這套音節文字中，每個基本符號代表一個完整音節，例如輔音後接母音。",
+        "reason": "以一個音節而非單一語音為表示單位"
+      }
+    },
+    "pairId": "syllabic-syllable-based-20261208-0500"
+  },
+  {
+    "id": "taciturnity:habitual-silence",
+    "word": "taciturnity",
+    "pos": "名詞",
+    "zh": "寡言；沉默少語",
+    "level": 9,
+    "kind": "word",
+    "register": "正式",
+    "pattern": "someone's taciturnity；characteristic taciturnity（正式）",
+    "studyExamples": [
+      [
+        "His taciturnity sometimes seemed unfriendly.",
+        "他不愛說話，有時顯得不太友善。"
+      ],
+      [
+        "The narrator mistakes her uncle's taciturnity for anger until he leaves a cheerful note by her plate.",
+        "敘事者一直以為叔叔沉默少語是因為生氣，直到他在她的餐盤旁留下一張語氣愉快的便條。"
+      ]
+    ],
+    "sentence": "The old caretaker was famous for his ___ and rarely said more than a word or two.",
+    "translation": "那位老管理員出了名的沉默寡言，很少說超過一兩個字。",
+    "reason": "很少說超過一兩個字，表明一貫沉默寡言，不是偶爾安靜。",
+    "other": [
+      [
+        "enthusiasm",
+        "熱忱"
+      ],
+      [
+        "loquacity",
+        "健談"
+      ],
+      [
+        "clumsiness",
+        "笨拙"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She rarely spoke, even among friends; the noisy guests mistook her ___ for boredom.",
+        "translation": "她連在朋友面前都很少說話；喧鬧的客人把她的寡言誤認為無聊。",
+        "reason": "平常話少，不單指當下安靜。"
+      },
+      "cloze": {
+        "sentence": "The old caretaker was famous for his ___ and rarely said more than a word or two.",
+        "translation": "那位老管理員出了名的沉默寡言，很少說超過一兩個字。",
+        "reason": "很少說超過一兩個字，表明一貫沉默寡言，不是偶爾安靜。"
+      }
+    },
+    "pairId": "taciturnity-habitual-silence-20261208-0500"
+  },
+  {
+    "id": "tactic:specific-method",
+    "word": "tactic",
+    "pos": "名詞",
+    "zh": "策略手段；具體做法",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "use a tactic to + 動詞；a negotiating tactic",
+    "studyExamples": [
+      [
+        "That tactic saved us time.",
+        "那個做法幫我們省下時間。"
+      ],
+      [
+        "One tactic for reducing waste was to serve smaller portions first and invite guests to ask for more.",
+        "減少浪費的一種做法是先提供小份量，不夠的客人可以再添。"
+      ]
+    ],
+    "sentence": "When glare made the signs unreadable, one useful ___ was to angle each board away from the sun.",
+    "translation": "眩光使標示讀不清楚時，一個有效做法是讓每塊板斜向背離太陽。",
+    "reason": "為達成特定目的採用的手段",
+    "other": [
+      [
+        "obstacle",
+        "阻礙"
+      ],
+      [
+        "symptom",
+        "症狀"
+      ],
+      [
+        "forecast",
+        "預測"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The organiser's first ___ was to try a shorter route.",
+        "translation": "主辦人的第一種做法是試走一條較短的路線。",
+        "reason": "為達成特定目的採用的手段"
+      },
+      "cloze": {
+        "sentence": "When glare made the signs unreadable, one useful ___ was to angle each board away from the sun.",
+        "translation": "眩光使標示讀不清楚時，一個有效做法是讓每塊板斜向背離太陽。",
+        "reason": "為達成特定目的採用的手段"
+      }
+    },
+    "pairId": "tactic-specific-method-20261208-0500"
+  },
+  {
+    "id": "tactical:for-immediate-goal",
+    "word": "tactical",
+    "pos": "形容詞",
+    "zh": "戰術性的；為達眼前目標而採取的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a tactical decision/change；相對於長期 strategic",
+    "studyExamples": [
+      [
+        "It was a tactical decision.",
+        "那是為達眼前目標做的決定。"
+      ],
+      [
+        "Delaying the second proposal was a tactical choice to give committee members time to read the first one.",
+        "延後第二項提案是一項策略性安排，目的是給委員先讀完第一項提案的時間。"
+      ]
+    ],
+    "sentence": "Moving the vote by one day was a ___ decision to bring more supporters into the room, not a change in long-term policy.",
+    "translation": "把表決延後一天是為了讓更多支持者到場的短期安排，不是長期政策的改變。",
+    "reason": "為達眼前目的做的安排，不是長期規劃",
+    "other": [
+      [
+        "accidental",
+        "意外的"
+      ],
+      [
+        "permanent",
+        "永久的"
+      ],
+      [
+        "decorative",
+        "裝飾性的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The group made a ___ retreat from that proposal to win support for another.",
+        "translation": "團體為爭取另一案的支持，策略性地暫時撤回那項提案。",
+        "reason": "為達眼前目的做的安排，不是長期規劃"
+      },
+      "cloze": {
+        "sentence": "Moving the vote by one day was a ___ decision to bring more supporters into the room, not a change in long-term policy.",
+        "translation": "把表決延後一天是為了讓更多支持者到場的短期安排，不是長期政策的改變。",
+        "reason": "為達眼前目的做的安排，不是長期規劃"
+      }
+    },
+    "pairId": "tactical-for-immediate-goal-20261208-0500"
+  },
+  {
+    "id": "telescopic:distant-view",
+    "word": "telescopic",
+    "pos": "形容詞",
+    "zh": "望遠的；用望遠鏡觀察的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a telescopic lens/view",
+    "studyExamples": [
+      [
+        "We used a telescopic lens.",
+        "我們用了望遠鏡頭。"
+      ],
+      [
+        "With a telescopic lens, she could distinguish the rings on the bird's legs from the opposite bank.",
+        "她用望遠鏡頭，從對岸就能辨認那隻鳥腿上的腳環。"
+      ]
+    ],
+    "sentence": "Only a ___ lens could enlarge the distant birds enough to show their leg bands in the film.",
+    "translation": "只有遠攝鏡頭能讓遠處的鳥放大到影片中看得清腳環。",
+    "reason": "enlarge the distant birds 表明要放大遠處物體。",
+    "other": [
+      [
+        "microscopic",
+        "顯微的"
+      ],
+      [
+        "wide-angle",
+        "廣角的"
+      ],
+      [
+        "opaque",
+        "不透明的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The photographer needed a ___ lens to capture close-up details of the climbers from the valley floor.",
+        "translation": "攝影師要從谷底拍到攀登者的特寫細節，需要遠攝鏡頭。",
+        "reason": "近拍效果來自遠處，需使用放大遠物的鏡頭。"
+      },
+      "cloze": {
+        "sentence": "Only a ___ lens could enlarge the distant birds enough to show their leg bands in the film.",
+        "translation": "只有遠攝鏡頭能讓遠處的鳥放大到影片中看得清腳環。",
+        "reason": "enlarge the distant birds 表明要放大遠處物體。"
+      }
+    },
+    "pairId": "telescopic-distant-view-20261208-0500"
+  },
+  {
+    "id": "telescopic:extendable",
+    "word": "telescopic",
+    "pos": "形容詞",
+    "zh": "伸縮式的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a telescopic handle/pole",
+    "studyExamples": [
+      [
+        "The suitcase has a telescopic handle.",
+        "這個行李箱有伸縮式拉桿。"
+      ],
+      [
+        "The window cleaner left the heavy ladder in the van and reached the upper panes with a telescopic pole.",
+        "窗戶清潔員把沉重的梯子留在車上，改用伸縮桿清理高處的玻璃。"
+      ]
+    ],
+    "sentence": "The ___ pole extends to twice its stored length as its nested sections slide out.",
+    "translation": "伸縮桿內部各節滑出後，可以延伸到收納時長度的兩倍。",
+    "reason": "套在一起的部件可滑出或收回調整長度",
+    "other": [
+      [
+        "rigid",
+        "僵硬不可調的"
+      ],
+      [
+        "brittle",
+        "易碎的"
+      ],
+      [
+        "fixed",
+        "固定不動的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The handle is ___: it extends when the sections slide apart and collapses for storage.",
+        "translation": "這支握把是伸縮式的：各段拉開可伸長，收起來方便收納。",
+        "reason": "幾節可滑出、收回，代表可以伸縮。"
+      },
+      "cloze": {
+        "sentence": "The ___ pole extends to twice its stored length as its nested sections slide out.",
+        "translation": "伸縮桿內部各節滑出後，可以延伸到收納時長度的兩倍。",
+        "reason": "套在一起的部件可滑出或收回調整長度"
+      }
+    },
+    "pairId": "telescopic-extendable-20261208-0500"
+  },
+  {
+    "id": "tenaciously:persistently",
+    "word": "tenaciously",
+    "pos": "副詞",
+    "zh": "堅持不懈地；牢牢地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "work/cling tenaciously；hold on tenaciously",
+    "studyExamples": [
+      [
+        "The child clung tenaciously to the rail.",
+        "孩子牢牢抓住欄杆。"
+      ],
+      [
+        "The volunteers worked tenaciously for months to restore the footbridge after two storms damaged it.",
+        "兩場暴風雨破壞了人行橋後，志工不懈地努力了好幾個月，才把橋修復。"
+      ]
+    ],
+    "sentence": "She argued ___ for the library to stay open and kept presenting evidence after three setbacks.",
+    "translation": "她堅持不懈地爭取圖書館維持開放，遇到三次挫折後仍持續提出證據。",
+    "reason": "遇到阻力仍牢牢抓住或堅持做下去",
+    "other": [
+      [
+        "indifferently",
+        "漠不關心地"
+      ],
+      [
+        "hesitantly",
+        "猶豫地"
+      ],
+      [
+        "briefly",
+        "短暫地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He held ___ to the rope despite the current.",
+        "translation": "儘管水流湍急，他仍牢牢抓住繩索。",
+        "reason": "遇到阻力仍牢牢抓住或堅持做下去"
+      },
+      "cloze": {
+        "sentence": "She argued ___ for the library to stay open and kept presenting evidence after three setbacks.",
+        "translation": "她堅持不懈地爭取圖書館維持開放，遇到三次挫折後仍持續提出證據。",
+        "reason": "遇到阻力仍牢牢抓住或堅持做下去"
+      }
+    },
+    "pairId": "tenaciously-persistently-20261208-0500"
+  },
+  {
+    "id": "in advance:beforehand",
+    "word": "in advance",
+    "pos": "副詞片語",
+    "zh": "事先；預先",
+    "level": 6,
+    "kind": "prepositional",
+    "register": "中性",
+    "pattern": "book/pay in advance；in advance of + 活動",
+    "studyExamples": [
+      [
+        "Please book in advance.",
+        "請先預約。"
+      ],
+      [
+        "If the group needs a projector, let the librarian know two days in advance so one can be reserved.",
+        "如果團體需要投影機，請提前兩天通知圖書館員，以便先保留一臺。"
+      ]
+    ],
+    "sentence": "You must pay ___: the money has to arrive before we dispatch the parcel.",
+    "translation": "你必須預先付款：我們發出包裹之前就要收到款項。",
+    "reason": "在到場、發貨等預定事項以前",
+    "other": [
+      [
+        "afterwards",
+        "事後"
+      ],
+      [
+        "on arrival",
+        "抵達時"
+      ],
+      [
+        "at random",
+        "隨機地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Please send the room numbers ___ so we can print the signs before you arrive.",
+        "translation": "請事先把房號寄來，好讓我們在你抵達前印好標示。",
+        "reason": "在到場、發貨等預定事項以前"
+      },
+      "cloze": {
+        "sentence": "You must pay ___: the money has to arrive before we dispatch the parcel.",
+        "translation": "你必須預先付款：我們發出包裹之前就要收到款項。",
+        "reason": "在到場、發貨等預定事項以前"
+      }
+    },
+    "pairId": "in-advance-beforehand-20261208-0500"
+  },
+  {
+    "id": "run out of:use-all",
+    "word": "run out of",
+    "pos": "片語動詞",
+    "zh": "用完；耗盡",
+    "level": 7,
+    "kind": "phrasal",
+    "register": "中性",
+    "pattern": "run out of + 物資／時間；比較 supplies run out",
+    "studyExamples": [
+      [
+        "We ran out of tape.",
+        "我們的膠帶用完了。"
+      ],
+      [
+        "We may run out of flour before the last tray is ready, so I set aside enough for a small batch.",
+        "最後一盤還沒做好前麵粉可能就會用完，所以我另外留了夠做一小批的量。"
+      ]
+    ],
+    "sentence": "We packed spare batteries so we would not ___ power halfway through the recording.",
+    "translation": "我們帶了備用電池，免得錄音錄到一半就沒電。",
+    "reason": "把可用的物資或電力耗盡",
+    "other": [
+      [
+        "stock up on",
+        "囤積"
+      ],
+      [
+        "save up for",
+        "存錢準備購買"
+      ],
+      [
+        "look after",
+        "照料"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We might ___ clean jars before the jam has cooled.",
+        "translation": "果醬冷卻之前，我們可能就用完乾淨的罐子。",
+        "reason": "把可用的物資或電力耗盡"
+      },
+      "cloze": {
+        "sentence": "We packed spare batteries so we would not ___ power halfway through the recording.",
+        "translation": "我們帶了備用電池，免得錄音錄到一半就沒電。",
+        "reason": "把可用的物資或電力耗盡"
+      }
+    },
+    "pairId": "run-out-of-use-all-20261208-0500"
+  },
+  {
+    "id": "disturb:interrupt",
+    "word": "disturb",
+    "pos": "動詞",
+    "zh": "打擾；干擾",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "disturb someone；disturb someone's sleep",
+    "studyExamples": [
+      [
+        "Please don't disturb the baby.",
+        "請不要打擾寶寶。"
+      ],
+      [
+        "We turned off the vacuum cleaner so we would not disturb the neighbour who works at night.",
+        "我們關掉吸塵器，以免打擾那位上夜班的鄰居。"
+      ]
+    ],
+    "sentence": "I switched off my phone before the recital so it would not ___ anyone during the quiet passages.",
+    "translation": "我在演奏會開始前關掉手機，免得它在安靜的樂段打擾任何人。",
+    "reason": "打斷別人的安靜或專注",
+    "other": [
+      [
+        "invite",
+        "邀請"
+      ],
+      [
+        "thank",
+        "道謝"
+      ],
+      [
+        "guide",
+        "引導"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Close the door quietly so you won't ___ the readers.",
+        "translation": "請輕聲關門，免得打擾正在閱讀的人。",
+        "reason": "打斷別人的安靜或專注"
+      },
+      "cloze": {
+        "sentence": "I switched off my phone before the recital so it would not ___ anyone during the quiet passages.",
+        "translation": "我在演奏會開始前關掉手機，免得它在安靜的樂段打擾任何人。",
+        "reason": "打斷別人的安靜或專注"
+      }
+    },
+    "pairId": "disturb-interrupt-20261208-0530"
+  },
+  {
+    "id": "divide:separate",
+    "word": "divide",
+    "pos": "動詞",
+    "zh": "分開；劃分；分配",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "divide A into + 組／部分；divide A among + 人",
+    "studyExamples": [
+      [
+        "Divide the dough into four pieces.",
+        "把麵糰分成四塊。"
+      ],
+      [
+        "The volunteers divided the harvested apples among six kitchens that prepare meals for older residents.",
+        "志工把採收的蘋果分給六間為年長居民備餐的廚房。"
+      ]
+    ],
+    "sentence": "Please ___ the cards into three piles according to their colour.",
+    "translation": "請依顏色把卡片分成三疊。",
+    "reason": "把整體分成數部分",
+    "other": [
+      [
+        "combine",
+        "合併"
+      ],
+      [
+        "conceal",
+        "藏起來"
+      ],
+      [
+        "discard",
+        "丟棄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We agreed to ___ the supplies between the two classrooms.",
+        "translation": "我們同意把用品分給兩間教室。",
+        "reason": "把整體分成數部分"
+      },
+      "cloze": {
+        "sentence": "Please ___ the cards into three piles according to their colour.",
+        "translation": "請依顏色把卡片分成三疊。",
+        "reason": "把整體分成數部分"
+      }
+    },
+    "pairId": "divide-separate-20261208-0530"
+  },
+  {
+    "id": "divide:arithmetic",
+    "word": "divide",
+    "pos": "動詞",
+    "zh": "除；做除法",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "divide A by B；A divided by B",
+    "studyExamples": [
+      [
+        "Divide twelve by three.",
+        "用十二除以三。"
+      ],
+      [
+        "To find the average cost per visitor, divide the total cost by the number of tickets used.",
+        "要算每位訪客的平均費用，就用總費用除以已使用的票數。"
+      ]
+    ],
+    "sentence": "If ninety people form five teams of equal size, ___ ninety by five to find the number on each team.",
+    "translation": "若九十人分成五隊且隊伍大小相同，把九十除以五就能算出每隊人數。",
+    "reason": "把前一數量除以後一數量",
+    "other": [
+      [
+        "multiply",
+        "乘"
+      ],
+      [
+        "subtract",
+        "減"
+      ],
+      [
+        "add",
+        "加"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "To calculate the price per box, ___ the total by six.",
+        "translation": "要算每盒的價格，請把總價除以六。",
+        "reason": "把前一數量除以後一數量"
+      },
+      "cloze": {
+        "sentence": "If ninety people form five teams of equal size, ___ ninety by five to find the number on each team.",
+        "translation": "若九十人分成五隊且隊伍大小相同，把九十除以五就能算出每隊人數。",
+        "reason": "把前一數量除以後一數量"
+      }
+    },
+    "pairId": "divide-arithmetic-20261208-0530"
+  },
+  {
+    "id": "division:splitting",
+    "word": "division",
+    "pos": "名詞",
+    "zh": "劃分；分配",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "division of labour；division into + 組別",
+    "studyExamples": [
+      [
+        "The division of work seemed fair.",
+        "這樣分工看似公平。"
+      ],
+      [
+        "The division of the garden into narrow plots gave each resident direct access to the path.",
+        "把花園劃成狹長的小區塊，讓每位住戶都能直接走到步道。"
+      ]
+    ],
+    "sentence": "The chef's written ___ of tasks assigned one person to the sauces and another to desserts.",
+    "translation": "主廚寫下分工安排，指派一人做醬汁，另一人負責甜點。",
+    "reason": "將工作劃分給不同的人",
+    "other": [
+      [
+        "repetition",
+        "重複"
+      ],
+      [
+        "inspection",
+        "檢查"
+      ],
+      [
+        "postponement",
+        "延後"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A clear ___ of responsibilities prevented the two teams from doing the same work.",
+        "translation": "責任劃分清楚，兩組就不會做重複的事。",
+        "reason": "將工作劃分給不同的人"
+      },
+      "cloze": {
+        "sentence": "The chef's written ___ of tasks assigned one person to the sauces and another to desserts.",
+        "translation": "主廚寫下分工安排，指派一人做醬汁，另一人負責甜點。",
+        "reason": "將工作劃分給不同的人"
+      }
+    },
+    "pairId": "division-splitting-20261208-0530"
+  },
+  {
+    "id": "division:department",
+    "word": "division",
+    "pos": "名詞",
+    "zh": "部門；組；處",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a division of + 組織；the research division",
+    "studyExamples": [
+      [
+        "I work in the training division.",
+        "我在培訓部門工作。"
+      ],
+      [
+        "The transport division is updating its maps while the planning team reviews the proposed bus stops.",
+        "運輸部門正在更新地圖，規劃小組則在審查提議新增的公車站。"
+      ]
+    ],
+    "sentence": "The company created a new ___ staffed by engineers whose only job is to design reusable packaging.",
+    "translation": "公司成立一個新部門，工程師的職責只有設計可重複使用的包裝。",
+    "reason": "公司裡負責特定業務的部門",
+    "other": [
+      [
+        "invoice",
+        "發票"
+      ],
+      [
+        "sample",
+        "樣品"
+      ],
+      [
+        "deadline",
+        "截止期限"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The design ___ is moving to the top floor.",
+        "translation": "設計部門要搬到頂樓。",
+        "reason": "公司裡負責特定業務的部門"
+      },
+      "cloze": {
+        "sentence": "The company created a new ___ staffed by engineers whose only job is to design reusable packaging.",
+        "translation": "公司成立一個新部門，工程師的職責只有設計可重複使用的包裝。",
+        "reason": "公司裡負責特定業務的部門"
+      }
+    },
+    "pairId": "division-department-20261208-0530"
+  },
+  {
+    "id": "division:arithmetic-operation",
+    "word": "division",
+    "pos": "名詞",
+    "zh": "除法",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "do long division；division by + 數字",
+    "studyExamples": [
+      [
+        "We practised long division.",
+        "我們練習了長除法。"
+      ],
+      [
+        "The pupils checked their division by multiplying the quotient by the original divisor.",
+        "學生把商乘以原來的除數，檢查除法有沒有算對。"
+      ]
+    ],
+    "sentence": "To find how many whole groups of seven fit into fifty, use ___ and write down the remainder.",
+    "translation": "要算五十能分成幾個完整的七人組，就用除法並寫下餘數。",
+    "reason": "以七為除數計算可組成幾組；五十無法整除，因此還要寫下餘數。",
+    "other": [
+      [
+        "addition",
+        "加法"
+      ],
+      [
+        "multiplication",
+        "乘法"
+      ],
+      [
+        "rounding",
+        "四捨五入"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The pupil solved the problem with long ___.",
+        "translation": "學生用直式除法算出了答案。",
+        "reason": "long division 指直式除法：用除數求出商，必要時記下餘數。"
+      },
+      "cloze": {
+        "sentence": "To find how many whole groups of seven fit into fifty, use ___ and write down the remainder.",
+        "translation": "要算五十能分成幾個完整的七人組，就用除法並寫下餘數。",
+        "reason": "以七為除數計算可組成幾組；五十無法整除，因此還要寫下餘數。"
+      }
+    },
+    "pairId": "division-arithmetic-operation-20261208-0530"
+  },
+  {
+    "id": "divorce:marriage-ending",
+    "word": "divorce",
+    "pos": "名詞",
+    "zh": "離婚",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "get a divorce；file for divorce",
+    "studyExamples": [
+      [
+        "They decided to get a divorce.",
+        "他們決定離婚。"
+      ],
+      [
+        "After the divorce, they arranged to take turns picking their children up from school on Fridays.",
+        "離婚後，他們安排每週五輪流到學校接孩子。"
+      ]
+    ],
+    "sentence": "They filed for ___ because both wanted to end the marriage legally.",
+    "translation": "兩人因為都想依法解除婚姻而提出離婚。",
+    "reason": "以法律程序終止婚姻",
+    "other": [
+      [
+        "adoption",
+        "收養"
+      ],
+      [
+        "engagement",
+        "訂婚"
+      ],
+      [
+        "promotion",
+        "升職"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The couple announced their ___ after ten years of marriage.",
+        "translation": "這對伴侶結婚十年後宣布離婚。",
+        "reason": "以法律程序終止婚姻"
+      },
+      "cloze": {
+        "sentence": "They filed for ___ because both wanted to end the marriage legally.",
+        "translation": "兩人因為都想依法解除婚姻而提出離婚。",
+        "reason": "以法律程序終止婚姻"
+      }
+    },
+    "pairId": "divorce-marriage-ending-20261208-0530"
+  },
+  {
+    "id": "divorce:end-marriage",
+    "word": "divorce",
+    "pos": "動詞",
+    "zh": "與……離婚",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "divorce + 人；get divorced from + 人",
+    "studyExamples": [
+      [
+        "She decided to divorce her husband.",
+        "她決定和丈夫離婚。"
+      ],
+      [
+        "After several years of living apart, Marcos decided to divorce his wife and move closer to his sister.",
+        "分居幾年後，馬可斯決定與妻子離婚，搬到離姊姊近一點的地方。"
+      ]
+    ],
+    "sentence": "She asked her lawyer how she could ___ her spouse and legally end the marriage.",
+    "translation": "她問律師如何與配偶離婚，依法解除婚姻。",
+    "reason": "藉法律程序解除與某人的婚姻",
+    "other": [
+      [
+        "adopt",
+        "收養"
+      ],
+      [
+        "marry",
+        "與……結婚"
+      ],
+      [
+        "introduce",
+        "介紹"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He decided to ___ his wife after years of separation.",
+        "translation": "分居多年後，他決定和妻子離婚。",
+        "reason": "藉法律程序解除與某人的婚姻"
+      },
+      "cloze": {
+        "sentence": "She asked her lawyer how she could ___ her spouse and legally end the marriage.",
+        "translation": "她問律師如何與配偶離婚，依法解除婚姻。",
+        "reason": "藉法律程序解除與某人的婚姻"
+      }
+    },
+    "pairId": "divorce-end-marriage-20261208-0530"
+  },
+  {
+    "id": "do:carry-out",
+    "word": "do",
+    "pos": "動詞",
+    "zh": "做；進行；完成",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "do homework/housework；do a task",
+    "studyExamples": [
+      [
+        "I'll do the dishes tonight.",
+        "今晚我來洗碗。"
+      ],
+      [
+        "We still need to do the final checks before the equipment leaves the repair shop.",
+        "設備離開維修店之前，我們還得做最後一輪檢查。"
+      ]
+    ],
+    "sentence": "Before the guests arrive, we still need to ___ the laundry, so put the dirty towels in the washer.",
+    "translation": "客人來之前我們還得洗衣，先把髒毛巾放進洗衣機吧。",
+    "reason": "dirty towels 與 washer 顯示要洗衣；do the laundry 是固定搭配。",
+    "other": [
+      [
+        "make",
+        "製作"
+      ],
+      [
+        "offer",
+        "提供"
+      ],
+      [
+        "lend",
+        "借給"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Could you ___ me a favour and hold this bag?",
+        "translation": "你能幫我一個忙，拿一下這個袋子嗎？",
+        "reason": "固定搭配 do a favour / do the laundry"
+      },
+      "cloze": {
+        "sentence": "Before the guests arrive, we still need to ___ the laundry, so put the dirty towels in the washer.",
+        "translation": "客人來之前我們還得洗衣，先把髒毛巾放進洗衣機吧。",
+        "reason": "dirty towels 與 washer 顯示要洗衣；do the laundry 是固定搭配。"
+      }
+    },
+    "pairId": "do-carry-out-20261208-0530"
+  },
+  {
+    "id": "do:auxiliary",
+    "word": "do",
+    "pos": "助動詞",
+    "zh": "用於一般現在式的疑問、否定或強調",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "do/does + 主詞 + 原形動詞；do not + 原形",
+    "studyExamples": [
+      [
+        "Do they live nearby?",
+        "他們住得近嗎？"
+      ],
+      [
+        "I do remember locking the side door, but I cannot recall where I set the key afterwards.",
+        "我確實記得有鎖側門，但想不起來之後把鑰匙放在哪裡。"
+      ]
+    ],
+    "sentence": "___ the buses stop here on Sundays, or must we walk to the station?",
+    "translation": "公車星期日會停在這裡嗎，還是我們得走去車站？",
+    "reason": "the buses 是複數主詞；以 Do + 主詞 + 原形動詞 stop 構成一般現在式疑問句。",
+    "other": [
+      [
+        "does",
+        "第三人稱單數助動詞"
+      ],
+      [
+        "are",
+        "是（複數）"
+      ],
+      [
+        "have",
+        "有"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___ you usually walk to work?",
+        "translation": "你通常走路上班嗎？",
+        "reason": "一般現在式以 Do + you + 動詞原形構成疑問句；you 可指一人或多人。"
+      },
+      "cloze": {
+        "sentence": "___ the buses stop here on Sundays, or must we walk to the station?",
+        "translation": "公車星期日會停在這裡嗎，還是我們得走去車站？",
+        "reason": "the buses 是複數主詞；以 Do + 主詞 + 原形動詞 stop 構成一般現在式疑問句。"
+      }
+    },
+    "pairId": "do-auxiliary-20261208-0530"
+  },
+  {
+    "id": "doctor:physician",
+    "word": "doctor",
+    "pos": "名詞",
+    "zh": "醫師",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "see a doctor；a family doctor",
+    "studyExamples": [
+      [
+        "The doctor checked my ear.",
+        "醫師檢查了我的耳朵。"
+      ],
+      [
+        "The doctor asked Ella what she had eaten before the pain started and wrote down the times she gave.",
+        "醫師問艾拉疼痛開始前吃了什麼，並記下她說的時間。"
+      ]
+    ],
+    "sentence": "The patient asked the ___ to explain why she had prescribed a different medicine.",
+    "translation": "病患請醫師說明為什麼這次開的是另一種藥。",
+    "reason": "檢查患者身體及開處方的人",
+    "other": [
+      [
+        "tailor",
+        "裁縫"
+      ],
+      [
+        "clerk",
+        "文書人員"
+      ],
+      [
+        "porter",
+        "搬運工"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ examined her leg after she fell on the stairs.",
+        "translation": "她在樓梯上跌倒後，醫師檢查了她的腿。",
+        "reason": "檢查患者身體及開處方的人"
+      },
+      "cloze": {
+        "sentence": "The patient asked the ___ to explain why she had prescribed a different medicine.",
+        "translation": "病患請醫師說明為什麼這次開的是另一種藥。",
+        "reason": "檢查患者身體及開處方的人"
+      }
+    },
+    "pairId": "doctor-physician-20261208-0530"
+  },
+  {
+    "id": "doctor:tamper-with",
+    "word": "doctor",
+    "pos": "動詞",
+    "zh": "竄改；動手腳",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "doctor a photo/report；a doctored image",
+    "studyExamples": [
+      [
+        "Someone doctored the photo.",
+        "有人竄改了那張照片。"
+      ],
+      [
+        "The editor suspected that someone had doctored the receipt because the amounts used two different fonts.",
+        "編輯懷疑收據被人竄改，因為金額用了兩種不同字體。"
+      ]
+    ],
+    "sentence": "Changing the printed totals to deceive the auditor would be an attempt to ___ the accounts.",
+    "translation": "為了欺騙稽核員而改動列印出的總額，就是企圖竄改帳冊。",
+    "reason": "為了誤導他人而不當修改紀錄",
+    "other": [
+      [
+        "verify",
+        "核實"
+      ],
+      [
+        "file",
+        "歸檔"
+      ],
+      [
+        "translate",
+        "翻譯"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They accused the assistant of trying to ___ the picture.",
+        "translation": "他們指控助理想竄改照片。",
+        "reason": "為了誤導他人而不當修改紀錄"
+      },
+      "cloze": {
+        "sentence": "Changing the printed totals to deceive the auditor would be an attempt to ___ the accounts.",
+        "translation": "為了欺騙稽核員而改動列印出的總額，就是企圖竄改帳冊。",
+        "reason": "為了誤導他人而不當修改紀錄"
+      }
+    },
+    "pairId": "doctor-tamper-with-20261208-0530"
+  },
+  {
+    "id": "dog:animal",
+    "word": "dog",
+    "pos": "名詞",
+    "zh": "狗",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a guide dog；walk the dog",
+    "studyExamples": [
+      [
+        "The dog dropped its toy.",
+        "狗把玩具放下了。"
+      ],
+      [
+        "Our dog waits by the front steps each morning until my neighbour brings her bicycle outside.",
+        "我們家的狗每天早上都在門前臺階旁等，直到鄰居把腳踏車牽出來。"
+      ]
+    ],
+    "sentence": "The trained guide ___ stopped at the curb before leading its handler across the street.",
+    "translation": "受訓的導盲犬先在路緣停下，再帶使用者過街。",
+    "reason": "guide dog 是受訓協助視障人士通行的犬隻。",
+    "other": [
+      [
+        "rabbit",
+        "兔子"
+      ],
+      [
+        "goat",
+        "山羊"
+      ],
+      [
+        "parrot",
+        "鸚鵡"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ wagged its tail when we picked up the leash.",
+        "translation": "我們拿起牽繩時，那隻狗搖了搖尾巴。",
+        "reason": "leash 是牽繩；這裡是拿起牽繩就搖尾巴的家犬。"
+      },
+      "cloze": {
+        "sentence": "The trained guide ___ stopped at the curb before leading its handler across the street.",
+        "translation": "受訓的導盲犬先在路緣停下，再帶使用者過街。",
+        "reason": "guide dog 是受訓協助視障人士通行的犬隻。"
+      }
+    },
+    "pairId": "dog-animal-20261208-0530"
+  },
+  {
+    "id": "dollar:currency",
+    "word": "dollar",
+    "pos": "名詞",
+    "zh": "元（如美元、加元，依幣別）",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a ten-dollar bill；US/Canadian dollars",
+    "studyExamples": [
+      [
+        "The muffin costs one dollar.",
+        "這個瑪芬要一元。"
+      ],
+      [
+        "We each put a dollar into the jar to help replace the broken kettle in the shared kitchen.",
+        "我們各往罐子裡放了一元，好湊錢換掉共用廚房裡壞掉的水壺。"
+      ]
+    ],
+    "sentence": "The total is one Australian ___, which is one hundred Australian cents.",
+    "translation": "總額是一澳元，也就是一百澳分。",
+    "reason": "Australian dollar 是澳洲的貨幣單位，一澳元等於一百澳分。",
+    "other": [
+      [
+        "pound",
+        "英鎊"
+      ],
+      [
+        "yen",
+        "日圓"
+      ],
+      [
+        "peso",
+        "披索"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In Toronto I put a Canadian ___ into the parking meter.",
+        "translation": "在多倫多，我把一枚一加元硬幣投進停車計時器。",
+        "reason": "Canada 的貨幣單位是 Canadian dollar；此處是一加元硬幣。"
+      },
+      "cloze": {
+        "sentence": "The total is one Australian ___, which is one hundred Australian cents.",
+        "translation": "總額是一澳元，也就是一百澳分。",
+        "reason": "Australian dollar 是澳洲的貨幣單位，一澳元等於一百澳分。"
+      }
+    },
+    "pairId": "dollar-currency-20261208-0530"
+  },
+  {
+    "id": "dominate:control",
+    "word": "dominate",
+    "pos": "動詞",
+    "zh": "主宰；支配；佔主要地位",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dominate a market；dominate the discussion",
+    "studyExamples": [
+      [
+        "One company dominates the market.",
+        "一家企業主導市場。"
+      ],
+      [
+        "A single subject began to dominate the meeting, leaving no time to discuss next month's schedule.",
+        "單一議題開始佔據整場會議，結果沒有時間討論下個月的行程。"
+      ]
+    ],
+    "sentence": "With nine out of ten sales in the region, the company continues to ___ the market rather than just participate in it.",
+    "translation": "該公司占全區約九成銷售量，仍主導市場，而不是其中一個普通參與者。",
+    "reason": "掌握市場絕大部分交易",
+    "other": [
+      [
+        "avoid",
+        "避開"
+      ],
+      [
+        "abandon",
+        "退出"
+      ],
+      [
+        "ignore",
+        "不理會"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "One proposal began to ___ the discussion, and the other items received little attention.",
+        "translation": "一項提案漸漸主導了討論，其他議程幾乎沒獲得注意。",
+        "reason": "佔據大部分討論、使其他議題無法獲得關注。"
+      },
+      "cloze": {
+        "sentence": "With nine out of ten sales in the region, the company continues to ___ the market rather than just participate in it.",
+        "translation": "該公司占全區約九成銷售量，仍主導市場，而不是其中一個普通參與者。",
+        "reason": "掌握市場絕大部分交易"
+      }
+    },
+    "pairId": "dominate-control-20261208-0530"
+  },
+  {
+    "id": "double:twice-as-much",
+    "word": "double",
+    "pos": "動詞",
+    "zh": "加倍；變成兩倍",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "double in size；double the amount",
+    "studyExamples": [
+      [
+        "The number may double.",
+        "數字可能翻倍。"
+      ],
+      [
+        "If both floors are open, the library can nearly double the number of seats available after school.",
+        "如果兩層樓都開放，圖書館放學後可用的座位就能增加到將近兩倍。"
+      ]
+    ],
+    "sentence": "To serve twelve people instead of six, ___ every amount in the recipe.",
+    "translation": "要從六人份做成十二人份，每種食材用量都要加倍。",
+    "reason": "原來的量乘二",
+    "other": [
+      [
+        "halve",
+        "減半"
+      ],
+      [
+        "maintain",
+        "維持"
+      ],
+      [
+        "quarter",
+        "降為四分之一"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "If we get a second oven, we can ___ the number of trays we bake at once.",
+        "translation": "如果多一座烤箱，我們可以把同時烤的盤數增加到兩倍。",
+        "reason": "原來的量乘二"
+      },
+      "cloze": {
+        "sentence": "To serve twelve people instead of six, ___ every amount in the recipe.",
+        "translation": "要從六人份做成十二人份，每種食材用量都要加倍。",
+        "reason": "原來的量乘二"
+      }
+    },
+    "pairId": "double-twice-as-much-20261208-0530"
+  },
+  {
+    "id": "double:twofold",
+    "word": "double",
+    "pos": "形容詞",
+    "zh": "兩倍的；雙份的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a double portion；a double room",
+    "studyExamples": [
+      [
+        "He ordered a double portion.",
+        "他點了一份雙倍份量。"
+      ],
+      [
+        "We booked a double room with one large bed, rather than a twin room with two separate beds.",
+        "我們訂了一間有一張大床的雙人房，而不是有兩張分開床鋪的雙床房。"
+      ]
+    ],
+    "sentence": "Before the price rose, ten dollars bought a ___ portion: two servings instead of the usual one.",
+    "translation": "漲價前，十美元買得到雙份：兩份，取代通常的一份。",
+    "reason": "two servings instead of one 指通常份量的兩倍。",
+    "other": [
+      [
+        "single",
+        "單份的"
+      ],
+      [
+        "half",
+        "半份的"
+      ],
+      [
+        "triple",
+        "三倍的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She ordered a ___ scoop of ice cream, one scoop of vanilla and another of chocolate.",
+        "translation": "她點了兩球冰淇淋，一球香草，一球巧克力。",
+        "reason": "double scoop 表示兩球；vanilla 和 chocolate 各一球。"
+      },
+      "cloze": {
+        "sentence": "Before the price rose, ten dollars bought a ___ portion: two servings instead of the usual one.",
+        "translation": "漲價前，十美元買得到雙份：兩份，取代通常的一份。",
+        "reason": "two servings instead of one 指通常份量的兩倍。"
+      }
+    },
+    "pairId": "double-twofold-20261208-0530"
+  },
+  {
+    "id": "doubt:uncertainty",
+    "word": "doubt",
+    "pos": "名詞",
+    "zh": "疑慮；不確定",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "have doubts about + 事物；without a doubt",
+    "studyExamples": [
+      [
+        "I have doubts about the schedule.",
+        "我對時程有些疑慮。"
+      ],
+      [
+        "After seeing two different closing times, we had some doubt about whether the shop would still be open.",
+        "看到兩個不同的打烊時間後，我們不確定店家是否還會營業。"
+      ]
+    ],
+    "sentence": "The two conflicting timetables left us in ___ about the actual departure time.",
+    "translation": "兩張互相矛盾的時刻表讓我們不確定實際發車時間。",
+    "reason": "資訊不一致，導致不確定",
+    "other": [
+      [
+        "certainty",
+        "確定"
+      ],
+      [
+        "agreement",
+        "共識"
+      ],
+      [
+        "relief",
+        "放心"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Even after checking the plans, there was some ___ about whether the bridge could support the extra weight.",
+        "translation": "即使檢查過圖面，大家還是不能確定那座橋能否承受額外重量。",
+        "reason": "some 表示仍然有疑慮，尚不能確定答案。"
+      },
+      "cloze": {
+        "sentence": "The two conflicting timetables left us in ___ about the actual departure time.",
+        "translation": "兩張互相矛盾的時刻表讓我們不確定實際發車時間。",
+        "reason": "資訊不一致，導致不確定"
+      }
+    },
+    "pairId": "doubt-uncertainty-20261208-0530"
+  },
+  {
+    "id": "doubt:question",
+    "word": "doubt",
+    "pos": "動詞",
+    "zh": "懷疑；不太相信",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "doubt that + 子句；doubt someone's claim",
+    "studyExamples": [
+      [
+        "I doubt that he heard you.",
+        "我懷疑他沒有聽到你說話。"
+      ],
+      [
+        "The drivers doubt that the route will reopen by Monday because the main bridge is still unsafe.",
+        "駕駛們不太相信道路能在週一前恢復通行，因為主要橋梁仍不安全。"
+      ]
+    ],
+    "sentence": "After seeing the date on the receipt, she began to ___ the seller's claim that he had bought it the day before.",
+    "translation": "看到收據日期後，她開始懷疑賣家所說「昨天買的」是不是真的。",
+    "reason": "認為某說法可能不真實",
+    "other": [
+      [
+        "repeat",
+        "重複"
+      ],
+      [
+        "summarise",
+        "摘要"
+      ],
+      [
+        "endorse",
+        "認可"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I ___ that the old lift can carry all six boxes at once.",
+        "translation": "我不太相信那部舊電梯能一次裝下六箱。",
+        "reason": "認為某說法可能不真實"
+      },
+      "cloze": {
+        "sentence": "After seeing the date on the receipt, she began to ___ the seller's claim that he had bought it the day before.",
+        "translation": "看到收據日期後，她開始懷疑賣家所說「昨天買的」是不是真的。",
+        "reason": "認為某說法可能不真實"
+      }
+    },
+    "pairId": "doubt-question-20261208-0530"
+  },
+  {
+    "id": "down:towards-lower-place",
+    "word": "down",
+    "pos": "副詞",
+    "zh": "往下；向下",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sit down；look down；put something down",
+    "studyExamples": [
+      [
+        "Please put the box down.",
+        "請把箱子放下。"
+      ],
+      [
+        "When I looked down from the footbridge, I could see three bright kayaks lined up below.",
+        "我從人行橋往下看時，看見下方排著三艘顏色鮮明的獨木舟。"
+      ]
+    ],
+    "sentence": "We went ___ the stairs from the balcony, taking each step from the higher floor to the lobby below.",
+    "translation": "我們從陽臺沿樓梯往下走，每一步都從較高樓層往下方大廳走。",
+    "reason": "由較高位置移到較低位置",
+    "other": [
+      [
+        "up",
+        "往上"
+      ],
+      [
+        "aside",
+        "到旁邊"
+      ],
+      [
+        "indoors",
+        "到室內"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She climbed ___ from the top bunk.",
+        "translation": "她從上鋪爬下來。",
+        "reason": "由較高位置移到較低位置"
+      },
+      "cloze": {
+        "sentence": "We went ___ the stairs from the balcony, taking each step from the higher floor to the lobby below.",
+        "translation": "我們從陽臺沿樓梯往下走，每一步都從較高樓層往下方大廳走。",
+        "reason": "由較高位置移到較低位置"
+      }
+    },
+    "pairId": "down-towards-lower-place-20261208-0530"
+  },
+  {
+    "id": "down:low-in-mood",
+    "word": "down",
+    "pos": "形容詞",
+    "zh": "情緒低落的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "feel down；be a little down",
+    "studyExamples": [
+      [
+        "She felt down after the move.",
+        "搬家後她心情低落。"
+      ],
+      [
+        "He was feeling down after missing the concert, so we brought over some food and played the recording.",
+        "他錯過演唱會後心情很低落，我們就帶些吃的過去，一起播放錄音。"
+      ]
+    ],
+    "sentence": "He felt ___ and discouraged after two employers turned him away on the same morning.",
+    "translation": "同一天早上被兩位雇主拒絕後，他感到低落又灰心。",
+    "reason": "心情低沉而非往低處移動",
+    "other": [
+      [
+        "elated",
+        "喜出望外的"
+      ],
+      [
+        "relieved",
+        "如釋重負的"
+      ],
+      [
+        "upbeat",
+        "樂觀的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Mila was ___ for a few days after her team lost.",
+        "translation": "球隊輸掉後，米拉低落了幾天。",
+        "reason": "心情低沉而非往低處移動"
+      },
+      "cloze": {
+        "sentence": "He felt ___ and discouraged after two employers turned him away on the same morning.",
+        "translation": "同一天早上被兩位雇主拒絕後，他感到低落又灰心。",
+        "reason": "心情低沉而非往低處移動"
+      }
+    },
+    "pairId": "down-low-in-mood-20261208-0530"
+  },
+  {
+    "id": "dozen:twelve",
+    "word": "dozen",
+    "pos": "名詞",
+    "zh": "一打；十二個",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a dozen eggs；two dozen chairs；dozens of + 複數名詞",
+    "studyExamples": [
+      [
+        "We bought a dozen eggs.",
+        "我們買了一打雞蛋。"
+      ],
+      [
+        "The bakery puts half a dozen rolls in each bag, so we need two bags for the picnic.",
+        "麵包店每袋裝半打餐包，所以野餐需要買兩袋。"
+      ]
+    ],
+    "sentence": "The bakery put exactly twelve rolls on each tray because the order called for a ___ on every tray.",
+    "translation": "訂單要求每盤一打，麵包店就在每盤放了剛好十二個麵包捲。",
+    "reason": "一打等於十二個",
+    "other": [
+      [
+        "pair",
+        "一對"
+      ],
+      [
+        "score",
+        "二十個"
+      ],
+      [
+        "trio",
+        "三個一組"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She brought a ___ cupcakes for the twelve guests.",
+        "translation": "她帶了一打杯子蛋糕給十二位客人。",
+        "reason": "一打等於十二個"
+      },
+      "cloze": {
+        "sentence": "The bakery put exactly twelve rolls on each tray because the order called for a ___ on every tray.",
+        "translation": "訂單要求每盤一打，麵包店就在每盤放了剛好十二個麵包捲。",
+        "reason": "一打等於十二個"
+      }
+    },
+    "pairId": "dozen-twelve-20261208-0530"
+  },
+  {
+    "id": "drag:pull-along",
+    "word": "drag",
+    "pos": "動詞",
+    "zh": "拖；拉著移動",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drag something across + 地點；drag and drop",
+    "studyExamples": [
+      [
+        "Don't drag the chair.",
+        "別拖椅子。"
+      ],
+      [
+        "We had to drag the empty canoe across a stretch of soft mud before it would float again.",
+        "我們得把空獨木舟拖過一段軟泥地，它才會再浮起來。"
+      ]
+    ],
+    "sentence": "Hold the mouse button and ___ the icon across the screen into the folder.",
+    "translation": "按住滑鼠鍵，把圖示拖過螢幕，移進資料夾。",
+    "reason": "拉著物體或圖示移動",
+    "other": [
+      [
+        "paste",
+        "貼上"
+      ],
+      [
+        "delete",
+        "刪除"
+      ],
+      [
+        "rename",
+        "重新命名"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We had to ___ the trunk across the attic floor.",
+        "translation": "我們只能沿閣樓地板拖動大箱子。",
+        "reason": "拉著物體或圖示移動"
+      },
+      "cloze": {
+        "sentence": "Hold the mouse button and ___ the icon across the screen into the folder.",
+        "translation": "按住滑鼠鍵，把圖示拖過螢幕，移進資料夾。",
+        "reason": "拉著物體或圖示移動"
+      }
+    },
+    "pairId": "drag-pull-along-20261208-0530"
+  },
+  {
+    "id": "drag:last-too-long",
+    "word": "drag",
+    "pos": "動詞",
+    "zh": "拖延；漫長地進行",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drag on；a meeting drags",
+    "studyExamples": [
+      [
+        "The meeting began to drag.",
+        "會議開始拖得很久。"
+      ],
+      [
+        "Without a firm end time, the discussion can drag on until people have to leave to catch the last bus.",
+        "沒有明確的結束時間，討論可能一直拖下去，直到有人得離場去趕末班公車。"
+      ]
+    ],
+    "sentence": "The discussion could ___ on for hours unless someone sets a time to stop.",
+    "translation": "若沒人訂下結束時間，討論可能拖個好幾小時。",
+    "reason": "一件事進行太久而且遲遲不結束",
+    "other": [
+      [
+        "finish",
+        "結束"
+      ],
+      [
+        "end",
+        "終止"
+      ],
+      [
+        "speed",
+        "加速"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The workshop began to ___ after the final speaker missed the time limit.",
+        "translation": "最後一位講者超時後，工作坊開始拖得很久。",
+        "reason": "一件事進行太久而且遲遲不結束"
+      },
+      "cloze": {
+        "sentence": "The discussion could ___ on for hours unless someone sets a time to stop.",
+        "translation": "若沒人訂下結束時間，討論可能拖個好幾小時。",
+        "reason": "一件事進行太久而且遲遲不結束"
+      }
+    },
+    "pairId": "drag-last-too-long-20261208-0530"
+  },
+  {
+    "id": "drama:dramatic-work",
+    "word": "drama",
+    "pos": "名詞",
+    "zh": "戲劇；劇作；戲劇類作品",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a radio drama；study drama",
+    "studyExamples": [
+      [
+        "She acted in a radio drama.",
+        "她演了一部廣播劇。"
+      ],
+      [
+        "The drama follows a young cook who travels back to her hometown to reopen a family restaurant.",
+        "這齣戲講的是一位年輕廚師回到家鄉，重開家族餐館的故事。"
+      ]
+    ],
+    "sentence": "The festival staged a ___ in which actors played three brothers competing to inherit a theatre.",
+    "translation": "藝術節上演了一齣戲，演員扮演爭著繼承劇院的三兄弟。",
+    "reason": "由演員演出的戲劇作品",
+    "other": [
+      [
+        "debate",
+        "辯論"
+      ],
+      [
+        "documentary",
+        "紀錄片"
+      ],
+      [
+        "lecture",
+        "講座"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My grandmother follows a weekly ___ about a family bakery.",
+        "translation": "我祖母每週追看一部講述家族麵包店的戲劇。",
+        "reason": "由演員演出的戲劇作品"
+      },
+      "cloze": {
+        "sentence": "The festival staged a ___ in which actors played three brothers competing to inherit a theatre.",
+        "translation": "藝術節上演了一齣戲，演員扮演爭著繼承劇院的三兄弟。",
+        "reason": "由演員演出的戲劇作品"
+      }
+    },
+    "pairId": "drama-dramatic-work-20261208-0530"
+  },
+  {
+    "id": "drama:tense-events",
+    "word": "drama",
+    "pos": "名詞",
+    "zh": "戲劇性場面；風波",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "avoid unnecessary drama；the drama surrounding + 事件",
+    "studyExamples": [
+      [
+        "I don't want any more drama.",
+        "我不想再有什麼風波。"
+      ],
+      [
+        "There was plenty of drama on moving day when two trucks arrived at the same time and blocked the gate.",
+        "搬家當天可是狀況連連，兩輛卡車同時抵達，還把大門堵住了。"
+      ]
+    ],
+    "sentence": "A simple change of seats caused a lot of ___: two people argued and one left the hall in tears.",
+    "translation": "換個座位就引發一陣風波：兩人吵了起來，還有一人哭著離開大廳。",
+    "reason": "日常事件引發的激烈反應或風波",
+    "other": [
+      [
+        "calm",
+        "平靜"
+      ],
+      [
+        "silence",
+        "寂靜"
+      ],
+      [
+        "agreement",
+        "共識"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The family's holiday began with ___ when their only house key went missing.",
+        "translation": "唯一的家門鑰匙不見了，這家人的假期一開始就起了風波。",
+        "reason": "日常事件引發的激烈反應或風波"
+      },
+      "cloze": {
+        "sentence": "A simple change of seats caused a lot of ___: two people argued and one left the hall in tears.",
+        "translation": "換個座位就引發一陣風波：兩人吵了起來，還有一人哭著離開大廳。",
+        "reason": "日常事件引發的激烈反應或風波"
+      }
+    },
+    "pairId": "drama-tense-events-20261208-0530"
+  },
+  {
+    "id": "seafood:food-from-sea",
+    "word": "seafood",
+    "pos": "名詞",
+    "zh": "海鮮；海產",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "fresh seafood；a seafood restaurant；通常不可數",
+    "studyExamples": [
+      [
+        "We ordered fresh seafood.",
+        "我們點了新鮮的海鮮。"
+      ],
+      [
+        "The market sells seafood delivered each morning by small fishing boats from the bay.",
+        "這個市場販售灣內小漁船每天早上送來的海鮮。"
+      ]
+    ],
+    "sentence": "We ordered a plate of mixed ___ with clams, prawns and squid.",
+    "translation": "我們點了一盤綜合海鮮，有蛤蜊、蝦和魷魚。",
+    "reason": "可食用的海產，如蝦、貝、魷魚",
+    "other": [
+      [
+        "poultry",
+        "家禽肉"
+      ],
+      [
+        "produce",
+        "蔬果"
+      ],
+      [
+        "pastry",
+        "糕點"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The menu lists ___ caught near the harbour.",
+        "translation": "菜單列有在港口附近捕撈的海鮮。",
+        "reason": "可食用的海產，如蝦、貝、魷魚"
+      },
+      "cloze": {
+        "sentence": "We ordered a plate of mixed ___ with clams, prawns and squid.",
+        "translation": "我們點了一盤綜合海鮮，有蛤蜊、蝦和魷魚。",
+        "reason": "可食用的海產，如蝦、貝、魷魚"
+      }
+    },
+    "pairId": "seafood-food-from-sea-20261208-0530"
+  },
+  {
+    "id": "seaside:coast",
+    "word": "seaside",
+    "pos": "名詞",
+    "zh": "海邊；海濱",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "at the seaside；a seaside town",
+    "studyExamples": [
+      [
+        "They spent Sunday at the seaside.",
+        "他們星期日到海邊玩。"
+      ],
+      [
+        "The small seaside town is quiet in winter, but the bakery near the pier still opens before sunrise.",
+        "這座海濱小鎮冬天很安靜，不過碼頭旁的麵包店仍在日出前開門。"
+      ]
+    ],
+    "sentence": "At the ___ resort, guests can walk directly from the hotel to the beach.",
+    "translation": "在這座海濱度假區，旅客可以從旅館直接走到沙灘。",
+    "reason": "面海、可走到沙灘的地方",
+    "other": [
+      [
+        "desert",
+        "沙漠"
+      ],
+      [
+        "inland",
+        "內陸"
+      ],
+      [
+        "mountain",
+        "高山"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Our neighbours rented a cottage at the ___.",
+        "translation": "我們的鄰居在海邊租了間小屋。",
+        "reason": "面海、可走到沙灘的地方"
+      },
+      "cloze": {
+        "sentence": "At the ___ resort, guests can walk directly from the hotel to the beach.",
+        "translation": "在這座海濱度假區，旅客可以從旅館直接走到沙灘。",
+        "reason": "面海、可走到沙灘的地方"
+      }
+    },
+    "pairId": "seaside-coast-20261208-0530"
+  },
+  {
+    "id": "sedan:car-type",
+    "word": "sedan",
+    "pos": "名詞",
+    "zh": "轎車（北美用語，通常為四門）",
+    "level": 6,
+    "kind": "word",
+    "register": "北美英語",
+    "pattern": "a compact sedan；英式 saloon；通常有與座艙分開的行李廂",
+    "studyExamples": [
+      [
+        "They rented a small sedan.",
+        "他們租了一輛小型四門轎車。"
+      ],
+      [
+        "The agency offered a sedan with a separate trunk because we wanted to keep our suitcases out of sight.",
+        "我們不想讓行李箱從外面看得見，所以租車公司提供了一輛有獨立行李廂的四門轎車。"
+      ]
+    ],
+    "sentence": "With four passenger doors and a trunk separate from the cabin, the car is classed as a ___.",
+    "translation": "這輛車有四扇乘客車門，行李廂與座艙分開，因此屬於四門轎車。",
+    "reason": "獨立行李廂及四扇車門是典型的 sedan 特徵。",
+    "other": [
+      [
+        "van",
+        "廂型車"
+      ],
+      [
+        "hatchback",
+        "掀背車"
+      ],
+      [
+        "motorcycle",
+        "機車"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The family chose a ___ instead of a pickup truck.",
+        "translation": "那家人選了一輛四門轎車，而不是皮卡。",
+        "reason": "sedan 是北美常用車型名稱，通常四門，並有獨立行李廂。"
+      },
+      "cloze": {
+        "sentence": "With four passenger doors and a trunk separate from the cabin, the car is classed as a ___.",
+        "translation": "這輛車有四扇乘客車門，行李廂與座艙分開，因此屬於四門轎車。",
+        "reason": "獨立行李廂及四扇車門是典型的 sedan 特徵。"
+      }
+    },
+    "pairId": "sedan-car-type-20261208-0530"
+  },
+  {
+    "id": "seeker:person-looking",
+    "word": "seeker",
+    "pos": "名詞",
+    "zh": "尋求者",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a job seeker；a seeker of + 事物",
+    "studyExamples": [
+      [
+        "The website helps job seekers.",
+        "這個網站幫助求職者。"
+      ],
+      [
+        "Each job seeker can bring a draft résumé to the workshop for advice on how to improve it.",
+        "每位求職者都可以帶履歷草稿到工作坊，請人給修改建議。"
+      ]
+    ],
+    "sentence": "Each job ___ must register before applying for one of the positions advertised on the portal.",
+    "translation": "每位求職者必須先註冊，才能申請網站公告的職缺。",
+    "reason": "申請職缺的人是 job seeker，也就是求職者。",
+    "other": [
+      [
+        "holder",
+        "持有人"
+      ],
+      [
+        "employer",
+        "雇主"
+      ],
+      [
+        "donor",
+        "捐贈者"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Each job ___ had five minutes to explain what kind of work they wanted.",
+        "translation": "每名求職者有五分鐘說明自己想找哪一類工作。",
+        "reason": "主動尋找工作或資助的人"
+      },
+      "cloze": {
+        "sentence": "Each job ___ must register before applying for one of the positions advertised on the portal.",
+        "translation": "每位求職者必須先註冊，才能申請網站公告的職缺。",
+        "reason": "申請職缺的人是 job seeker，也就是求職者。"
+      }
+    },
+    "pairId": "seeker-person-looking-20261208-0530"
+  },
+  {
+    "id": "seldom:infrequently",
+    "word": "seldom",
+    "pos": "副詞",
+    "zh": "很少；不常",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "seldom + 一般動詞；be seldom + 形容詞",
+    "studyExamples": [
+      [
+        "I seldom buy bottled water.",
+        "我很少買瓶裝水。"
+      ],
+      [
+        "She seldom takes the bus on weekdays because cycling gets her to the office before the first bus arrives.",
+        "她平日很少搭公車，因為騎車到辦公室時，第一班公車通常還沒到。"
+      ]
+    ],
+    "sentence": "Although the clock runs every day, its bell ___ rings; it sounded only twice last month.",
+    "translation": "雖然時鐘天天走，鐘聲卻很少響；上個月只響了兩次。",
+    "reason": "只偶爾發生，相對於經常",
+    "other": [
+      [
+        "often",
+        "經常"
+      ],
+      [
+        "constantly",
+        "不斷地"
+      ],
+      [
+        "daily",
+        "每天"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We ___ eat outside because the wind usually picks up by noon.",
+        "translation": "我們很少在戶外吃飯，因為通常中午前風就會變大。",
+        "reason": "只偶爾發生，相對於經常"
+      },
+      "cloze": {
+        "sentence": "Although the clock runs every day, its bell ___ rings; it sounded only twice last month.",
+        "translation": "雖然時鐘天天走，鐘聲卻很少響；上個月只響了兩次。",
+        "reason": "只偶爾發生，相對於經常"
+      }
+    },
+    "pairId": "seldom-infrequently-20261208-0530"
+  },
+  {
+    "id": "seller:merchant",
+    "word": "seller",
+    "pos": "名詞",
+    "zh": "賣方；銷售者",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an online seller；contact the seller；a best seller",
+    "studyExamples": [
+      [
+        "I contacted the seller directly.",
+        "我直接聯絡了賣家。"
+      ],
+      [
+        "The seller included a photograph of the scratches so buyers could judge the condition for themselves.",
+        "賣家附了一張刮痕照片，讓買家可以自行判斷物品狀況。"
+      ]
+    ],
+    "sentence": "Ask the ___ to confirm who is offering the item and whether the quoted price includes delivery.",
+    "translation": "請賣方確認是誰出售這件商品，並說明報價是否含配送。",
+    "reason": "提供出售商品並收款的一方",
+    "other": [
+      [
+        "buyer",
+        "買家"
+      ],
+      [
+        "borrower",
+        "借用者"
+      ],
+      [
+        "tenant",
+        "房客"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ agreed to show me the bicycle before I paid.",
+        "translation": "賣家同意讓我先看自行車再付錢。",
+        "reason": "提供出售商品並收款的一方"
+      },
+      "cloze": {
+        "sentence": "Ask the ___ to confirm who is offering the item and whether the quoted price includes delivery.",
+        "translation": "請賣方確認是誰出售這件商品，並說明報價是否含配送。",
+        "reason": "提供出售商品並收款的一方"
+      }
+    },
+    "pairId": "seller-merchant-20261208-0530"
+  },
+  {
+    "id": "serial:in-series",
+    "word": "serial",
+    "pos": "形容詞",
+    "zh": "連續發生的；按順序編列的",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a serial number；serial publication",
+    "studyExamples": [
+      [
+        "Check the serial number first.",
+        "先確認序號。"
+      ],
+      [
+        "The serial number printed under the handle helped the repair shop identify the exact production batch.",
+        "印在手柄下方的序號，幫助維修店找出確切的生產批次。"
+      ]
+    ],
+    "sentence": "Because the parts look identical, the repair shop traces each individual motor by its unique ___ number.",
+    "translation": "由於零件外觀看起來一樣，維修店以每具馬達獨有的序號追蹤。",
+    "reason": "固定搭配 serial number，依序或個別編定的識別號碼",
+    "other": [
+      [
+        "house",
+        "門牌的"
+      ],
+      [
+        "page",
+        "頁面的"
+      ],
+      [
+        "room",
+        "房間的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Enter the device's ___ number in the warranty form.",
+        "translation": "請在保固表單填入設備序號。",
+        "reason": "固定搭配 serial number，依序或個別編定的識別號碼"
+      },
+      "cloze": {
+        "sentence": "Because the parts look identical, the repair shop traces each individual motor by its unique ___ number.",
+        "translation": "由於零件外觀看起來一樣，維修店以每具馬達獨有的序號追蹤。",
+        "reason": "固定搭配 serial number，依序或個別編定的識別號碼"
+      }
+    },
+    "pairId": "serial-in-series-20261208-0530"
+  },
+  {
+    "id": "serial:installment-story",
+    "word": "serial",
+    "pos": "名詞",
+    "zh": "連載作品；連續劇",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a radio/TV serial；publish a serial",
+    "studyExamples": [
+      [
+        "I listened to a radio serial.",
+        "我聽了一部廣播連續劇。"
+      ],
+      [
+        "The newspaper printed the mystery as a weekly serial, so readers had to wait for the next chapter.",
+        "報紙把推理故事當成每週連載，讀者得等下一期才看得到後續。"
+      ]
+    ],
+    "sentence": "The detective story came out as a ___, with the magazine publishing only one chapter every week.",
+    "translation": "這部偵探小說是連載，雜誌每週只刊登一章。",
+    "reason": "作品分期刊登或播出",
+    "other": [
+      [
+        "anthology",
+        "選集"
+      ],
+      [
+        "dictionary",
+        "字典"
+      ],
+      [
+        "newsletter",
+        "通訊刊物"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A radio ___ occupied the same slot every Thursday.",
+        "translation": "同一時段每週四都播出一部廣播連續劇。",
+        "reason": "作品分期刊登或播出"
+      },
+      "cloze": {
+        "sentence": "The detective story came out as a ___, with the magazine publishing only one chapter every week.",
+        "translation": "這部偵探小說是連載，雜誌每週只刊登一章。",
+        "reason": "作品分期刊登或播出"
+      }
+    },
+    "pairId": "serial-installment-story-20261208-0530"
+  },
+  {
+    "id": "sew:stitch",
+    "word": "sew",
+    "pos": "動詞",
+    "zh": "縫；縫紉",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sew A onto B；sew up a hole",
+    "studyExamples": [
+      [
+        "Can you sew this button on?",
+        "你能把這顆扣子縫上去嗎？"
+      ],
+      [
+        "I learned to sew a patch onto the jacket without leaving visible stitches around the edge.",
+        "我學會把補丁縫到外套上，而且外緣看不見針腳。"
+      ]
+    ],
+    "sentence": "Use a needle and blue thread to ___ the two edges together.",
+    "translation": "用針和藍線把兩邊縫在一起。",
+    "reason": "用針線連合布料",
+    "other": [
+      [
+        "glue",
+        "用膠黏"
+      ],
+      [
+        "fold",
+        "折疊"
+      ],
+      [
+        "pin",
+        "用別針固定"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Could you ___ a name tag onto my coat?",
+        "translation": "你能把名牌縫到我的外套上嗎？",
+        "reason": "用針線連合布料"
+      },
+      "cloze": {
+        "sentence": "Use a needle and blue thread to ___ the two edges together.",
+        "translation": "用針和藍線把兩邊縫在一起。",
+        "reason": "用針線連合布料"
+      }
+    },
+    "pairId": "sew-stitch-20261208-0530"
+  },
+  {
+    "id": "sewer:drainage-pipe",
+    "word": "sewer",
+    "pos": "名詞",
+    "zh": "污水管；污水道",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a sewer pipe；a sewer system；本義讀音不同於 sew 衍生的「縫紉者」",
+    "studyExamples": [
+      [
+        "The sewer backed up overnight.",
+        "污水道昨晚發生了倒灌。"
+      ],
+      [
+        "Workers inspected the sewer after dirty water began rising through grates in the narrow alley.",
+        "巷子裡的排水孔開始冒出污水後，工人檢查了污水管。"
+      ]
+    ],
+    "sentence": "The underground ___ carries wastewater away from homes to the treatment plant.",
+    "translation": "地下污水管把住戶排放的污水送往處理廠。",
+    "reason": "地下運送污水的管道",
+    "other": [
+      [
+        "gutter",
+        "屋簷排水槽"
+      ],
+      [
+        "reservoir",
+        "水庫"
+      ],
+      [
+        "chimney",
+        "煙囪"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A blocked ___ caused dirty water to rise through the grate.",
+        "translation": "污水管堵塞，污水從格柵往上冒。",
+        "reason": "地下運送污水的管道"
+      },
+      "cloze": {
+        "sentence": "The underground ___ carries wastewater away from homes to the treatment plant.",
+        "translation": "地下污水管把住戶排放的污水送往處理廠。",
+        "reason": "地下運送污水的管道"
+      }
+    },
+    "pairId": "sewer-drainage-pipe-20261208-0530"
+  },
+  {
+    "id": "sharply:steeply",
+    "word": "sharply",
+    "pos": "副詞",
+    "zh": "急劇地；驟然地",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "rise/fall sharply；turn sharply",
+    "studyExamples": [
+      [
+        "Sales fell sharply in July.",
+        "銷量在七月大幅下降。"
+      ],
+      [
+        "The trail turns sharply just beyond the footbridge, so make sure to follow the blue arrows.",
+        "小徑過了人行橋就急轉彎，務必照著藍色箭頭走。"
+      ]
+    ],
+    "sentence": "The graph rose ___ in just one hour, jumping from ten cases to nearly a hundred.",
+    "translation": "圖上的數值在短短一小時內急升，從十起跳到將近一百起。",
+    "reason": "短時間內幅度大",
+    "other": [
+      [
+        "gradually",
+        "逐漸地"
+      ],
+      [
+        "slightly",
+        "略微"
+      ],
+      [
+        "steadily",
+        "平穩地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Temperatures dropped ___ after the wind changed direction.",
+        "translation": "風向改變後，氣溫急遽下降。",
+        "reason": "短時間內幅度大"
+      },
+      "cloze": {
+        "sentence": "The graph rose ___ in just one hour, jumping from ten cases to nearly a hundred.",
+        "translation": "圖上的數值在短短一小時內急升，從十起跳到將近一百起。",
+        "reason": "短時間內幅度大"
+      }
+    },
+    "pairId": "sharply-steeply-20261208-0530"
+  },
+  {
+    "id": "sharply:sternly",
+    "word": "sharply",
+    "pos": "副詞",
+    "zh": "嚴厲地；尖銳地",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "speak sharply；reply sharply to + 人",
+    "studyExamples": [
+      [
+        "She replied sharply.",
+        "她語氣尖銳地回話。"
+      ],
+      [
+        "The librarian spoke sharply when the visitors began throwing paper across the reading room.",
+        "訪客開始在閱覽室裡互丟紙張時，圖書館員用嚴厲的語氣開口。"
+      ]
+    ],
+    "sentence": "When the boy knocked down the third warning sign, the guard told him ___ to stop, in an unmistakably stern voice.",
+    "translation": "男孩打倒第三面警告牌後，警衛以明顯嚴厲的口氣要他住手。",
+    "reason": "形容說話嚴厲、尖銳",
+    "other": [
+      [
+        "gently",
+        "溫和地"
+      ],
+      [
+        "warmly",
+        "熱情地"
+      ],
+      [
+        "playfully",
+        "鬧著玩地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The chair spoke ___ to the member who kept cutting in.",
+        "translation": "主席對一再插話的委員嚴厲開口。",
+        "reason": "形容說話嚴厲、尖銳"
+      },
+      "cloze": {
+        "sentence": "When the boy knocked down the third warning sign, the guard told him ___ to stop, in an unmistakably stern voice.",
+        "translation": "男孩打倒第三面警告牌後，警衛以明顯嚴厲的口氣要他住手。",
+        "reason": "形容說話嚴厲、尖銳"
+      }
+    },
+    "pairId": "sharply-sternly-20261208-0530"
+  },
+  {
+    "id": "shopper:person-shopping",
+    "word": "shopper",
+    "pos": "名詞",
+    "zh": "購物者；顧客",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an online shopper；a bargain shopper",
+    "studyExamples": [
+      [
+        "One shopper asked about returns.",
+        "有一位顧客詢問退貨方式。"
+      ],
+      [
+        "A shopper noticed that the price at the checkout was higher than the one printed on the shelf label.",
+        "有位顧客發現結帳的價格比貨架標籤上的價格高。"
+      ]
+    ],
+    "sentence": "A ___ compared the prices on three boxes before taking the cheapest one to the checkout.",
+    "translation": "一位購物者比較三個盒子的價格，再拿最便宜的一盒去結帳。",
+    "reason": "在店裡比較價格並挑選商品的人",
+    "other": [
+      [
+        "cashier",
+        "收銀員"
+      ],
+      [
+        "manufacturer",
+        "製造商"
+      ],
+      [
+        "porter",
+        "搬運工"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ asked where she could find the shoe department.",
+        "translation": "一位顧客問鞋類部門在哪。",
+        "reason": "在店裡比較價格並挑選商品的人"
+      },
+      "cloze": {
+        "sentence": "A ___ compared the prices on three boxes before taking the cheapest one to the checkout.",
+        "translation": "一位購物者比較三個盒子的價格，再拿最便宜的一盒去結帳。",
+        "reason": "在店裡比較價格並挑選商品的人"
+      }
+    },
+    "pairId": "shopper-person-shopping-20261208-0530"
+  },
+  {
+    "id": "shorten:make-shorter",
+    "word": "shorten",
+    "pos": "動詞",
+    "zh": "縮短；變短",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "shorten a meeting/route；shorten by + 數量",
+    "studyExamples": [
+      [
+        "We should shorten the meeting.",
+        "我們應該縮短會議時間。"
+      ],
+      [
+        "Taking the pedestrian bridge should shorten the walk to the concert hall by about ten minutes.",
+        "走人行橋去音樂廳，應該可以少走大約十分鐘。"
+      ]
+    ],
+    "sentence": "To make the curtains stop above the heater, we need to ___ them by fifteen centimetres.",
+    "translation": "要讓窗簾下緣停在暖氣上方，就得把它縮短十五公分。",
+    "reason": "減少長度或時間",
+    "other": [
+      [
+        "lengthen",
+        "延長"
+      ],
+      [
+        "hang",
+        "懸掛"
+      ],
+      [
+        "sort",
+        "分類"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We can ___ the lesson by removing the final video.",
+        "translation": "刪掉最後的影片，就能縮短課程。",
+        "reason": "減少長度或時間"
+      },
+      "cloze": {
+        "sentence": "To make the curtains stop above the heater, we need to ___ them by fifteen centimetres.",
+        "translation": "要讓窗簾下緣停在暖氣上方，就得把它縮短十五公分。",
+        "reason": "減少長度或時間"
+      }
+    },
+    "pairId": "shorten-make-shorter-20261208-0530"
+  },
+  {
+    "id": "sidewalk:pedestrian-path",
+    "word": "sidewalk",
+    "pos": "名詞",
+    "zh": "人行道（北美英語）",
+    "level": 6,
+    "kind": "word",
+    "register": "北美英語",
+    "pattern": "on the sidewalk；英式 pavement",
+    "studyExamples": [
+      [
+        "Bikes blocked the sidewalk.",
+        "自行車把人行道堵住了。"
+      ],
+      [
+        "The town widened the sidewalk near the school so parents with strollers could walk past one another.",
+        "鎮上拓寬了學校旁的人行道，讓推嬰兒車的家長能交會通過。"
+      ]
+    ],
+    "sentence": "The city built a concrete ___ along the road so children could walk to school apart from vehicle traffic.",
+    "translation": "市府沿馬路建了混凝土人行道，讓孩子能和車流分開走去上學。",
+    "reason": "沿道路供行人走的路面",
+    "other": [
+      [
+        "driveway",
+        "車道入口"
+      ],
+      [
+        "overpass",
+        "高架通道"
+      ],
+      [
+        "median",
+        "中央分隔帶"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I parked the scooter next to the ___ without blocking the pedestrians.",
+        "translation": "我把電動滑板車停在人行道旁，沒有擋住行人。",
+        "reason": "沿道路供行人走的路面"
+      },
+      "cloze": {
+        "sentence": "The city built a concrete ___ along the road so children could walk to school apart from vehicle traffic.",
+        "translation": "市府沿馬路建了混凝土人行道，讓孩子能和車流分開走去上學。",
+        "reason": "沿道路供行人走的路面"
+      }
+    },
+    "pairId": "sidewalk-pedestrian-path-20261208-0530"
+  },
+  {
+    "id": "sightsee:visit-landmarks",
+    "word": "sightsee",
+    "pos": "動詞",
+    "zh": "觀光；遊覽",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sightsee around + 地方；常見 go sightseeing",
+    "studyExamples": [
+      [
+        "We plan to sightsee tomorrow.",
+        "我們打算明天去觀光。"
+      ],
+      [
+        "Our train arrived too late to sightsee around the old town, so we went out early the next morning.",
+        "火車到站太晚，來不及逛老城，所以我們隔天一早就出門。"
+      ]
+    ],
+    "sentence": "On their final day, the visitors had time to ___ around town, taking in the town hall, the old bridge and the hilltop chapel.",
+    "translation": "最後一天訪客有時間在鎮上觀光，參觀市政廳、老橋和山頂小教堂。",
+    "reason": "遊覽有特色的景點",
+    "other": [
+      [
+        "commute",
+        "通勤"
+      ],
+      [
+        "relocate",
+        "搬遷"
+      ],
+      [
+        "hibernate",
+        "冬眠"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We saved the first afternoon to ___ in the historic quarter.",
+        "translation": "第一天下午我們特地留來遊覽歷史街區。",
+        "reason": "遊覽有特色的景點"
+      },
+      "cloze": {
+        "sentence": "On their final day, the visitors had time to ___ around town, taking in the town hall, the old bridge and the hilltop chapel.",
+        "translation": "最後一天訪客有時間在鎮上觀光，參觀市政廳、老橋和山頂小教堂。",
+        "reason": "遊覽有特色的景點"
+      }
+    },
+    "pairId": "sightsee-visit-landmarks-20261208-0530"
+  },
+  {
+    "id": "silently:without-sound",
+    "word": "silently",
+    "pos": "副詞",
+    "zh": "安靜地；不出聲地",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "wait silently；read silently",
+    "studyExamples": [
+      [
+        "They waited silently outside.",
+        "他們在外面默默等候。"
+      ],
+      [
+        "The audience sat silently for several seconds before anyone began to clap for the young pianist.",
+        "觀眾安靜坐了幾秒鐘，才有人開始為那位年輕鋼琴家鼓掌。"
+      ]
+    ],
+    "sentence": "So she would not wake her roommate, Rosa closed the door ___ and slipped out of the room.",
+    "translation": "羅莎為了不吵醒室友，輕聲關好門，悄悄溜出房間。",
+    "reason": "沒有發出聲音",
+    "other": [
+      [
+        "noisily",
+        "吵鬧地"
+      ],
+      [
+        "loudly",
+        "大聲地"
+      ],
+      [
+        "with a bang",
+        "砰地一聲"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The students read ___ while the teacher helped a classmate.",
+        "translation": "老師協助一位同學時，其他學生安靜地默讀。",
+        "reason": "沒有發出聲音"
+      },
+      "cloze": {
+        "sentence": "So she would not wake her roommate, Rosa closed the door ___ and slipped out of the room.",
+        "translation": "羅莎為了不吵醒室友，輕聲關好門，悄悄溜出房間。",
+        "reason": "沒有發出聲音"
+      }
+    },
+    "pairId": "silently-without-sound-20261208-0530"
+  },
+  {
+    "id": "gross:before-deductions",
+    "word": "gross",
+    "pos": "形容詞",
+    "zh": "總額的；扣除前的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "gross income/pay；對照 net 淨額",
+    "studyExamples": [
+      [
+        "Her gross pay increased.",
+        "她扣除稅金等項目前的薪資提高了。"
+      ],
+      [
+        "The form asks for your gross monthly pay, so enter the amount before taxes and other deductions.",
+        "表單要填每月總薪資，因此應填扣稅及其他項目之前的金額。"
+      ]
+    ],
+    "sentence": "The payroll table labels the figure before taxes and pension contributions as ___ pay.",
+    "translation": "薪資表把扣稅及扣退休金提撥前的金額標為總薪資。",
+    "reason": "扣除稅金等款項以前的總額",
+    "other": [
+      [
+        "net",
+        "扣除後的"
+      ],
+      [
+        "unpaid",
+        "未支薪的"
+      ],
+      [
+        "donated",
+        "捐出的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The contract gives a ___ salary before deductions.",
+        "translation": "合約列出扣除前的總薪資。",
+        "reason": "扣除稅金等款項以前的總額"
+      },
+      "cloze": {
+        "sentence": "The payroll table labels the figure before taxes and pension contributions as ___ pay.",
+        "translation": "薪資表把扣稅及扣退休金提撥前的金額標為總薪資。",
+        "reason": "扣除稅金等款項以前的總額"
+      }
+    },
+    "pairId": "gross-before-deductions-20261208-0530"
+  },
+  {
+    "id": "gross:disgusting",
+    "word": "gross",
+    "pos": "形容詞",
+    "zh": "噁心的；令人反感的",
+    "level": 7,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "That looks/smells gross.（口語）",
+    "studyExamples": [
+      [
+        "The smell was gross.",
+        "那股味道很噁心。"
+      ],
+      [
+        "I thought the sink looked gross after dirty dishes had piled up around the drain all week.",
+        "髒碗盤在排水口旁堆了整整一週，水槽看起來令人作嘔。"
+      ]
+    ],
+    "sentence": "The jar was so ___ inside, with fuzzy mould covering the lid, that no one wanted to touch it.",
+    "translation": "罐子裡噁心得不得了，罐蓋滿是毛茸茸的黴菌，沒有人想碰。",
+    "reason": "讓人作嘔或反感",
+    "other": [
+      [
+        "sterile",
+        "無菌的"
+      ],
+      [
+        "pristine",
+        "潔淨如新的"
+      ],
+      [
+        "pleasant",
+        "宜人的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "That forgotten lunchbox smells ___.",
+        "translation": "那個忘了清理的便當盒聞起來很噁心。",
+        "reason": "讓人作嘔或反感"
+      },
+      "cloze": {
+        "sentence": "The jar was so ___ inside, with fuzzy mould covering the lid, that no one wanted to touch it.",
+        "translation": "罐子裡噁心得不得了，罐蓋滿是毛茸茸的黴菌，沒有人想碰。",
+        "reason": "讓人作嘔或反感"
+      }
+    },
+    "pairId": "gross-disgusting-20261208-0530"
+  },
+  {
+    "id": "gut:digestive-tract",
+    "word": "gut",
+    "pos": "名詞",
+    "zh": "腸道；消化道",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "gut health；the gut；gut bacteria",
+    "studyExamples": [
+      [
+        "The gut contains many bacteria.",
+        "腸道裡有許多細菌。"
+      ],
+      [
+        "The lesson explained how the gut breaks down food and absorbs substances the body can use.",
+        "課程解釋腸道如何分解食物，並吸收人體能利用的物質。"
+      ]
+    ],
+    "sentence": "Many of the microbes living in the human ___ are found in the large intestine.",
+    "translation": "住在人體腸道的微生物，許多分布在大腸。",
+    "reason": "消化道中處理食物的部位",
+    "other": [
+      [
+        "lung",
+        "肺"
+      ],
+      [
+        "throat",
+        "喉嚨"
+      ],
+      [
+        "skin",
+        "皮膚"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The doctor explained how the ___ absorbs nutrients.",
+        "translation": "醫師解釋腸道如何吸收養分。",
+        "reason": "消化道中處理食物的部位"
+      },
+      "cloze": {
+        "sentence": "Many of the microbes living in the human ___ are found in the large intestine.",
+        "translation": "住在人體腸道的微生物，許多分布在大腸。",
+        "reason": "消化道中處理食物的部位"
+      }
+    },
+    "pairId": "gut-digestive-tract-20261208-0530"
+  },
+  {
+    "id": "gut:instinct",
+    "word": "gut",
+    "pos": "名詞",
+    "zh": "直覺",
+    "level": 7,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "a gut feeling；trust your gut（口語）",
+    "studyExamples": [
+      [
+        "My gut told me to wait.",
+        "我的直覺告訴我先等等。"
+      ],
+      [
+        "Although the form looked normal, she had a gut feeling that she should check the return address again.",
+        "表單看起來沒問題，但她直覺應該再確認一次回郵地址。"
+      ]
+    ],
+    "sentence": "There was no evidence that the message was fake, but a ___ feeling warned her not to reply.",
+    "translation": "沒有證據顯示訊息造假，但直覺警告她不要回覆。",
+    "reason": "沒有明確證據而憑感覺判斷",
+    "other": [
+      [
+        "recorded",
+        "已記錄的"
+      ],
+      [
+        "calculated",
+        "算過的"
+      ],
+      [
+        "documented",
+        "有文獻證明的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I went with my ___ and refused the invitation.",
+        "translation": "我相信自己的直覺，拒絕了邀請。",
+        "reason": "沒有明確證據而憑感覺判斷"
+      },
+      "cloze": {
+        "sentence": "There was no evidence that the message was fake, but a ___ feeling warned her not to reply.",
+        "translation": "沒有證據顯示訊息造假，但直覺警告她不要回覆。",
+        "reason": "沒有明確證據而憑感覺判斷"
+      }
+    },
+    "pairId": "gut-instinct-20261208-0530"
+  },
+  {
+    "id": "halfway:midpoint",
+    "word": "halfway",
+    "pos": "副詞",
+    "zh": "走到一半；在中途",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "halfway through + 過程；halfway between A and B",
+    "studyExamples": [
+      [
+        "We stopped halfway up the hill.",
+        "我們在半山腰停下來。"
+      ],
+      [
+        "I noticed halfway through the film that I had left my jacket in the restaurant next door.",
+        "電影看到一半，我才發現外套留在隔壁餐廳。"
+      ]
+    ],
+    "sentence": "At the sign reading five kilometres out of ten, we knew we were ___ to the campsite.",
+    "translation": "看到標示十公里已走五公里，便知道到營地的路已走了一半。",
+    "reason": "正好到了全程的一半",
+    "other": [
+      [
+        "a quarter of the way",
+        "走了四分之一"
+      ],
+      [
+        "three quarters of the way",
+        "走了四分之三"
+      ],
+      [
+        "one tenth of the way",
+        "走了十分之一"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I lost my place ___ through the speech.",
+        "translation": "演講到一半時，我忘了講到哪裡。",
+        "reason": "正好到了全程的一半"
+      },
+      "cloze": {
+        "sentence": "At the sign reading five kilometres out of ten, we knew we were ___ to the campsite.",
+        "translation": "看到標示十公里已走五公里，便知道到營地的路已走了一半。",
+        "reason": "正好到了全程的一半"
+      }
+    },
+    "pairId": "halfway-midpoint-20261208-0530"
+  },
+  {
+    "id": "hawk:bird",
+    "word": "hawk",
+    "pos": "名詞",
+    "zh": "鷹；鷹類猛禽",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a hawk overhead；like a hawk 目不轉睛地",
+    "studyExamples": [
+      [
+        "A hawk circled above us.",
+        "一隻鷹在我們上空盤旋。"
+      ],
+      [
+        "The hawk perched on a fence post for several minutes before diving towards the field.",
+        "那隻鷹在圍欄柱上停了幾分鐘，才朝田野俯衝。"
+      ]
+    ],
+    "sentence": "The ranger saw a ___ clutch a vole in its talons after diving from a tall tree.",
+    "translation": "巡護員看到鷹從高樹俯衝，用利爪抓住一隻田鼠。",
+    "reason": "會用利爪獵食的猛禽",
+    "other": [
+      [
+        "pigeon",
+        "鴿子"
+      ],
+      [
+        "swallow",
+        "燕子"
+      ],
+      [
+        "woodpecker",
+        "啄木鳥"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ swept low over the meadow, looking for mice.",
+        "translation": "一隻鷹低飛掠過草地，尋找老鼠。",
+        "reason": "會用利爪獵食的猛禽"
+      },
+      "cloze": {
+        "sentence": "The ranger saw a ___ clutch a vole in its talons after diving from a tall tree.",
+        "translation": "巡護員看到鷹從高樹俯衝，用利爪抓住一隻田鼠。",
+        "reason": "會用利爪獵食的猛禽"
+      }
+    },
+    "pairId": "hawk-bird-20261208-0530"
+  },
+  {
+    "id": "hawk:hardliner",
+    "word": "hawk",
+    "pos": "名詞",
+    "zh": "鷹派人士；立場強硬者",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a policy hawk；對照 dove",
+    "studyExamples": [
+      [
+        "He is known as a budget hawk.",
+        "他以主張嚴格控制預算著稱。"
+      ],
+      [
+        "Even a budget hawk on the committee supported the repair once she saw the rising maintenance costs.",
+        "委員會裡一位一向嚴控預算的委員，看到維護費用攀升後也支持進行修繕。"
+      ]
+    ],
+    "sentence": "He earned the reputation of a budget ___ by insisting on the strictest possible limits on government spending.",
+    "translation": "他一貫要求對政府支出採取最嚴格的上限，因此被視為預算鷹派。",
+    "reason": "在特定政策上立場強硬的人",
+    "other": [
+      [
+        "dove",
+        "溫和派人士"
+      ],
+      [
+        "clerk",
+        "辦事員"
+      ],
+      [
+        "referee",
+        "裁判"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The finance editor described the councillor as a deficit ___.",
+        "translation": "財經編輯稱那名議員是主張嚴控赤字的鷹派。",
+        "reason": "在特定政策上立場強硬的人"
+      },
+      "cloze": {
+        "sentence": "He earned the reputation of a budget ___ by insisting on the strictest possible limits on government spending.",
+        "translation": "他一貫要求對政府支出採取最嚴格的上限，因此被視為預算鷹派。",
+        "reason": "在特定政策上立場強硬的人"
+      }
+    },
+    "pairId": "hawk-hardliner-20261208-0530"
+  },
+  {
+    "id": "hedge:living-fence",
+    "word": "hedge",
+    "pos": "名詞",
+    "zh": "樹籬；綠籬",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "trim a hedge；a hedge around + 地方",
+    "studyExamples": [
+      [
+        "A hedge surrounds the garden.",
+        "花園周圍有一圈樹籬。"
+      ],
+      [
+        "The tenants agreed to leave the hedge untrimmed until the birds had finished nesting inside it.",
+        "房客們同意先不修剪樹籬，等鳥兒在裡面築巢繁殖完再處理。"
+      ]
+    ],
+    "sentence": "We planted a row of shrubs close together to create a living ___ between the two gardens.",
+    "translation": "我們密植一排灌木，在兩座花園之間形成活的樹籬。",
+    "reason": "用一排活灌木形成的屏障",
+    "other": [
+      [
+        "ditch",
+        "水溝"
+      ],
+      [
+        "gate",
+        "大門"
+      ],
+      [
+        "pavement",
+        "鋪面"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A tall ___ runs along the western edge of the yard.",
+        "translation": "院子西側沿線有一道高高的樹籬。",
+        "reason": "用一排活灌木形成的屏障"
+      },
+      "cloze": {
+        "sentence": "We planted a row of shrubs close together to create a living ___ between the two gardens.",
+        "translation": "我們密植一排灌木，在兩座花園之間形成活的樹籬。",
+        "reason": "用一排活灌木形成的屏障"
+      }
+    },
+    "pairId": "hedge-living-fence-20261208-0530"
+  },
+  {
+    "id": "hedge:reduce-risk",
+    "word": "hedge",
+    "pos": "動詞",
+    "zh": "避險；設法降低風險",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "hedge against + 風險；hedge one's bets",
+    "studyExamples": [
+      [
+        "We hedged against a late delivery.",
+        "我們採取措施降低延遲交貨的風險。"
+      ],
+      [
+        "The organisers booked a small indoor room to hedge against the chance of heavy rain during the outdoor event.",
+        "主辦人預訂了一間小型室內場地，以防戶外活動遇上大雨。"
+      ]
+    ],
+    "sentence": "To ___ against the risk of the only projector failing, the organisers arranged for a spare as well.",
+    "translation": "為降低唯一一臺投影機故障的風險，主辦方也安排了一臺備用機。",
+    "reason": "預先採取措施抵銷或降低風險",
+    "other": [
+      [
+        "insist",
+        "堅持"
+      ],
+      [
+        "vote",
+        "投票"
+      ],
+      [
+        "argue",
+        "爭論"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We booked an indoor hall to ___ against bad weather.",
+        "translation": "我們訂了室內場地，以防天氣不好。",
+        "reason": "預先採取措施抵銷或降低風險"
+      },
+      "cloze": {
+        "sentence": "To ___ against the risk of the only projector failing, the organisers arranged for a spare as well.",
+        "translation": "為降低唯一一臺投影機故障的風險，主辦方也安排了一臺備用機。",
+        "reason": "預先採取措施抵銷或降低風險"
+      }
+    },
+    "pairId": "hedge-reduce-risk-20261208-0530"
+  },
+  {
+    "id": "hepatitis:liver-inflammation",
+    "word": "hepatitis",
+    "pos": "名詞",
+    "zh": "肝炎",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "viral hepatitis；hepatitis B；通常不可數",
+    "studyExamples": [
+      [
+        "The lesson covered viral hepatitis.",
+        "那堂課涵蓋病毒性肝炎。"
+      ],
+      [
+        "The information sheet explains that hepatitis is inflammation of the liver and that it can have several causes.",
+        "這張說明單指出，肝炎是肝臟發炎，也說明肝炎可能有數種成因。"
+      ]
+    ],
+    "sentence": "The word ___ refers specifically to inflammation of the liver, not the lungs or kidneys.",
+    "translation": "肝炎專指肝臟發炎，不是肺部或腎臟發炎。",
+    "reason": "肝臟發炎的名稱",
+    "other": [
+      [
+        "bronchitis",
+        "支氣管炎"
+      ],
+      [
+        "dermatitis",
+        "皮膚炎"
+      ],
+      [
+        "gastritis",
+        "胃炎"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The article describes several causes of ___.",
+        "translation": "文章介紹了肝炎的幾種成因。",
+        "reason": "肝臟發炎的名稱"
+      },
+      "cloze": {
+        "sentence": "The word ___ refers specifically to inflammation of the liver, not the lungs or kidneys.",
+        "translation": "肝炎專指肝臟發炎，不是肺部或腎臟發炎。",
+        "reason": "肝臟發炎的名稱"
+      }
+    },
+    "pairId": "hepatitis-liver-inflammation-20261208-0530"
+  },
+  {
+    "id": "herbicide:weedkiller",
+    "word": "herbicide",
+    "pos": "名詞",
+    "zh": "除草劑",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "apply a herbicide；a herbicide used on + 作物",
+    "studyExamples": [
+      [
+        "They used a herbicide on the weeds.",
+        "他們對雜草使用除草劑。"
+      ],
+      [
+        "The team compared two approaches for the lawn: removing the weeds by hand and using a herbicide.",
+        "團隊比較兩種整理草地的方法：徒手拔除雜草和使用除草劑。"
+      ]
+    ],
+    "sentence": "The label identifies the chemical as a ___ made to kill unwanted plants rather than insects.",
+    "translation": "標籤註明這種化學品是用來消除不需要植物的除草劑，不是用來殺蟲。",
+    "reason": "以不需要的植物或雜草為對象",
+    "other": [
+      [
+        "insecticide",
+        "殺蟲劑"
+      ],
+      [
+        "fertilizer",
+        "肥料"
+      ],
+      [
+        "disinfectant",
+        "消毒劑"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The growers avoided using a ___ near the wildflowers.",
+        "translation": "種植者避免在野花附近使用除草劑。",
+        "reason": "以不需要的植物或雜草為對象"
+      },
+      "cloze": {
+        "sentence": "The label identifies the chemical as a ___ made to kill unwanted plants rather than insects.",
+        "translation": "標籤註明這種化學品是用來消除不需要植物的除草劑，不是用來殺蟲。",
+        "reason": "以不需要的植物或雜草為對象"
+      }
+    },
+    "pairId": "herbicide-weedkiller-20261208-0530"
+  },
+  {
+    "id": "hip:body-joint",
+    "word": "hip",
+    "pos": "名詞",
+    "zh": "髖部；髖關節",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a hip injury；hands on one's hips",
+    "studyExamples": [
+      [
+        "She hurt her right hip.",
+        "她的右髖受傷了。"
+      ],
+      [
+        "When the coach showed us how to land, he bent slightly at the hip instead of leaning from the waist.",
+        "教練示範如何落地時，微屈髖部，而不是只從腰部往前彎。"
+      ]
+    ],
+    "sentence": "The physiotherapist asked him to move the joint where the thigh meets the pelvis, his right ___.",
+    "translation": "物理治療師請他活動大腿與骨盆交會的關節，也就是右側髖關節。",
+    "reason": "大腿與骨盆交會的部位",
+    "other": [
+      [
+        "knee",
+        "膝部"
+      ],
+      [
+        "ankle",
+        "腳踝"
+      ],
+      [
+        "shoulder",
+        "肩部"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The skater landed on her left ___.",
+        "translation": "那名溜冰者摔在左側髖部。",
+        "reason": "大腿與骨盆交會的部位"
+      },
+      "cloze": {
+        "sentence": "The physiotherapist asked him to move the joint where the thigh meets the pelvis, his right ___.",
+        "translation": "物理治療師請他活動大腿與骨盆交會的關節，也就是右側髖關節。",
+        "reason": "大腿與骨盆交會的部位"
+      }
+    },
+    "pairId": "hip-body-joint-20261208-0530"
+  },
+  {
+    "id": "hip:fashionable",
+    "word": "hip",
+    "pos": "形容詞",
+    "zh": "時髦的；潮流的（非正式）",
+    "level": 7,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "a hip café；look hip",
+    "studyExamples": [
+      [
+        "They opened a hip café.",
+        "他們開了一間時髦的咖啡館。"
+      ],
+      [
+        "The once empty warehouse is now a hip venue for small concerts and weekend craft markets.",
+        "一度空著的倉庫，現在是小型演唱會和週末手作市集的潮流場地。"
+      ]
+    ],
+    "sentence": "Young designers gather at that ___ night market because every stall follows the latest fashions.",
+    "translation": "年輕設計師聚集在那座潮流夜市，因為各攤位都追蹤最新時尚。",
+    "reason": "符合時下潮流的（非正式）",
+    "other": [
+      [
+        "dated",
+        "過時的"
+      ],
+      [
+        "unfashionable",
+        "不時髦的"
+      ],
+      [
+        "formal",
+        "正式的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ new tea shop opened inside the old station.",
+        "translation": "一間時髦的新茶館開在舊車站裡。",
+        "reason": "符合時下潮流的（非正式）"
+      },
+      "cloze": {
+        "sentence": "Young designers gather at that ___ night market because every stall follows the latest fashions.",
+        "translation": "年輕設計師聚集在那座潮流夜市，因為各攤位都追蹤最新時尚。",
+        "reason": "符合時下潮流的（非正式）"
+      }
+    },
+    "pairId": "hip-fashionable-20261208-0530"
+  },
+  {
+    "id": "historically:in-the-past",
+    "word": "historically",
+    "pos": "副詞",
+    "zh": "從歷史來看；過往一向",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "historically important；historically low",
+    "studyExamples": [
+      [
+        "The harbour was historically important.",
+        "這座港口過去具有重要地位。"
+      ],
+      [
+        "The river historically marked the boundary between two towns, even though it has changed course several times.",
+        "這條河過去一直是兩個城鎮的分界，儘管河道已改變過好幾次。"
+      ]
+    ],
+    "sentence": "Old shipping records show that the port was ___ a timber centre, long before the modern tourist ferries appeared.",
+    "translation": "舊航運紀錄顯示，早在現代觀光渡輪出現之前，這座港口在歷史上就是木材交易中心。",
+    "reason": "提到早年紀錄與過去情形",
+    "other": [
+      [
+        "currently",
+        "目前"
+      ],
+      [
+        "hypothetically",
+        "假設地"
+      ],
+      [
+        "artificially",
+        "人為地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The village has ___ depended on the river for trade.",
+        "translation": "這個村落過往一直靠河流做貿易。",
+        "reason": "提到早年紀錄與過去情形"
+      },
+      "cloze": {
+        "sentence": "Old shipping records show that the port was ___ a timber centre, long before the modern tourist ferries appeared.",
+        "translation": "舊航運紀錄顯示，早在現代觀光渡輪出現之前，這座港口在歷史上就是木材交易中心。",
+        "reason": "提到早年紀錄與過去情形"
+      }
+    },
+    "pairId": "historically-in-the-past-20261208-0530"
+  },
+  {
+    "id": "homework:school-assignment",
+    "word": "homework",
+    "pos": "名詞",
+    "zh": "家庭作業；功課",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "do/finish homework；不可數，不說 a homework",
+    "studyExamples": [
+      [
+        "I finished my homework early.",
+        "我提早寫完了作業。"
+      ],
+      [
+        "The teacher assigned homework that students could complete by interviewing someone at home about a family recipe.",
+        "老師出的家庭作業，可以在家訪問家人一道家傳食譜來完成。"
+      ]
+    ],
+    "sentence": "The teacher gave us class time to start the ___ that must be finished at home by Friday.",
+    "translation": "老師留了上課時間讓我們開始做週五前要在家完成的功課。",
+    "reason": "課後需完成並繳交的學校作業",
+    "other": [
+      [
+        "attendance",
+        "出席"
+      ],
+      [
+        "recess",
+        "課間休息"
+      ],
+      [
+        "tuition",
+        "學費"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Nina forgot her math ___ on the kitchen table.",
+        "translation": "妮娜把數學作業忘在廚房桌上。",
+        "reason": "課後需完成並繳交的學校作業"
+      },
+      "cloze": {
+        "sentence": "The teacher gave us class time to start the ___ that must be finished at home by Friday.",
+        "translation": "老師留了上課時間讓我們開始做週五前要在家完成的功課。",
+        "reason": "課後需完成並繳交的學校作業"
+      }
+    },
+    "pairId": "homework-school-assignment-20261208-0530"
+  },
+  {
+    "id": "immune:protected",
+    "word": "immune",
+    "pos": "形容詞",
+    "zh": "有免疫力的；不受影響的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "immune to + 疾病／影響；immune system",
+    "studyExamples": [
+      [
+        "No office is immune to delays.",
+        "沒有哪間辦公室能完全避免延誤。"
+      ],
+      [
+        "Some people may be immune to a particular infection, but that does not mean they are protected against every strain.",
+        "有些人可能對某種感染有免疫力，但這不代表他們對每一種病原株都受到保護。"
+      ]
+    ],
+    "sentence": "The guide warns that no computer is completely ___ to every kind of failure.",
+    "translation": "指南警告，沒有電腦能完全免於各種故障。",
+    "reason": "有抵抗力；不受某種情況影響",
+    "other": [
+      [
+        "susceptible",
+        "容易受影響的"
+      ],
+      [
+        "similar",
+        "相似的"
+      ],
+      [
+        "exposed",
+        "暴露於其中的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The plant variety seems ___ to a disease found in nearby fields.",
+        "translation": "這個植物品種似乎能抵抗附近田地出現的一種病害。",
+        "reason": "有抵抗力；不受某種情況影響"
+      },
+      "cloze": {
+        "sentence": "The guide warns that no computer is completely ___ to every kind of failure.",
+        "translation": "指南警告，沒有電腦能完全免於各種故障。",
+        "reason": "有抵抗力；不受某種情況影響"
+      }
+    },
+    "pairId": "immune-protected-20261208-0530"
+  },
+  {
+    "id": "impact:effect",
+    "word": "impact",
+    "pos": "名詞",
+    "zh": "影響；衝擊",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "have an impact on + 對象；environmental impact",
+    "studyExamples": [
+      [
+        "The change had little impact.",
+        "這項改變影響不大。"
+      ],
+      [
+        "The library surveyed families to assess the impact of longer weekend hours on the number of children who visited.",
+        "圖書館訪問家庭，評估延長週末營業時間對兒童來館人數的影響。"
+      ]
+    ],
+    "sentence": "The noise rules had a lasting ___ on the neighbourhood, making evenings significantly quieter.",
+    "translation": "噪音規範為鄰里帶來持久影響，讓夜晚明顯安靜許多。",
+    "reason": "其中一件事對另一情況造成的效果",
+    "other": [
+      [
+        "name",
+        "名稱"
+      ],
+      [
+        "deadline",
+        "期限"
+      ],
+      [
+        "shortcut",
+        "捷徑"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The survey measures the ___ of the new buses on commuting time.",
+        "translation": "調查衡量新公車對通勤時間的影響。",
+        "reason": "其中一件事對另一情況造成的效果"
+      },
+      "cloze": {
+        "sentence": "The noise rules had a lasting ___ on the neighbourhood, making evenings significantly quieter.",
+        "translation": "噪音規範為鄰里帶來持久影響，讓夜晚明顯安靜許多。",
+        "reason": "其中一件事對另一情況造成的效果"
+      }
+    },
+    "pairId": "impact-effect-20261208-0530"
+  },
+  {
+    "id": "impact:collision",
+    "word": "impact",
+    "pos": "名詞",
+    "zh": "撞擊；撞擊力",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "on impact；the force of impact",
+    "studyExamples": [
+      [
+        "The screen cracked on impact.",
+        "螢幕一撞就裂了。"
+      ],
+      [
+        "The foam protected the lamp from the impact when the parcel slid off the conveyor belt.",
+        "包裹從輸送帶滑落時，泡棉保護了燈具免受撞擊。"
+      ]
+    ],
+    "sentence": "The padding reduced the force of the ___ when the case fell against a concrete wall.",
+    "translation": "箱子掉下撞到混凝土牆時，填充墊減輕了撞擊力。",
+    "reason": "物體相撞時的碰撞",
+    "other": [
+      [
+        "friction",
+        "摩擦力"
+      ],
+      [
+        "gravity",
+        "重力"
+      ],
+      [
+        "current",
+        "電流"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The side mirror came off on ___.",
+        "translation": "側照鏡一受撞擊就脫落了。",
+        "reason": "物體相撞時的碰撞"
+      },
+      "cloze": {
+        "sentence": "The padding reduced the force of the ___ when the case fell against a concrete wall.",
+        "translation": "箱子掉下撞到混凝土牆時，填充墊減輕了撞擊力。",
+        "reason": "物體相撞時的碰撞"
+      }
+    },
+    "pairId": "impact-collision-20261208-0530"
+  },
+  {
+    "id": "impact:affect",
+    "word": "impact",
+    "pos": "動詞",
+    "zh": "影響",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "impact + 對象；也常用 affect",
+    "studyExamples": [
+      [
+        "The change may impact our plans.",
+        "這項變動可能影響我們的計畫。"
+      ],
+      [
+        "Reduced evening service could impact residents who depend on the last bus to get home from work.",
+        "減少晚間班次，可能影響那些下班仰賴末班公車回家的人。"
+      ]
+    ],
+    "sentence": "The transport agency warned that the closure would ___ thousands of commuters by adding travel time to their usual routes.",
+    "translation": "交通主管機關警告，封閉路段會拉長平日通勤時間，影響數千名通勤者。",
+    "reason": "對活動或人造成影響",
+    "other": [
+      [
+        "enrol",
+        "登記入學"
+      ],
+      [
+        "interview",
+        "訪問"
+      ],
+      [
+        "hire",
+        "雇用"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Construction noise could ___ afternoon classes.",
+        "translation": "施工噪音可能影響下午的課。",
+        "reason": "對活動或人造成影響"
+      },
+      "cloze": {
+        "sentence": "The transport agency warned that the closure would ___ thousands of commuters by adding travel time to their usual routes.",
+        "translation": "交通主管機關警告，封閉路段會拉長平日通勤時間，影響數千名通勤者。",
+        "reason": "對活動或人造成影響"
+      }
+    },
+    "pairId": "impact-affect-20261208-0530"
+  },
+  {
+    "id": "importantly:notably",
+    "word": "importantly",
+    "pos": "副詞",
+    "zh": "重要的是；值得注意的是",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "more/most importantly；置於子句前",
+    "studyExamples": [
+      [
+        "More importantly, nobody was hurt.",
+        "更重要的是，沒有人受傷。"
+      ],
+      [
+        "The new room is cheaper to rent, and more importantly, every participant can reach it without using stairs.",
+        "新場地租金比較低，更重要的是，所有參加者不用爬樓梯就能到達。"
+      ]
+    ],
+    "sentence": "The part is cheaper and, more ___, it can be installed without making changes to the machine.",
+    "translation": "零件比較便宜，更重要的是，安裝時不必改造機器。",
+    "reason": "強調後一項理由更重要",
+    "other": [
+      [
+        "expensively",
+        "昂貴地"
+      ],
+      [
+        "rarely",
+        "很少地"
+      ],
+      [
+        "secretly",
+        "祕密地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "More ___, the new crossing makes it safer to reach the school.",
+        "translation": "更重要的是，新行人穿越道讓去學校的路更安全。",
+        "reason": "強調後一項理由更重要"
+      },
+      "cloze": {
+        "sentence": "The part is cheaper and, more ___, it can be installed without making changes to the machine.",
+        "translation": "零件比較便宜，更重要的是，安裝時不必改造機器。",
+        "reason": "強調後一項理由更重要"
+      }
+    },
+    "pairId": "importantly-notably-20261208-0530"
+  },
+  {
+    "id": "incredible:astonishing",
+    "word": "incredible",
+    "pos": "形容詞",
+    "zh": "驚人的；極好的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an incredible view/result；口語常作褒義",
+    "studyExamples": [
+      [
+        "The view was incredible.",
+        "那片景色美極了。"
+      ],
+      [
+        "The team made an incredible recovery after its strongest player left the match with a sprained ankle.",
+        "最強的選手因扭傷腳踝退場後，整隊仍以驚人表現扳回局勢。"
+      ]
+    ],
+    "sentence": "The visitor called the waterfall ___ because its scale and beauty were far beyond anything she had expected.",
+    "translation": "規模和美景遠超預期，訪客說這道瀑布太驚人了。",
+    "reason": "超出預期，令人驚嘆",
+    "other": [
+      [
+        "ordinary",
+        "普通的"
+      ],
+      [
+        "insignificant",
+        "微不足道的"
+      ],
+      [
+        "invisible",
+        "看不見的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The balcony gives an ___ view over the entire bay.",
+        "translation": "從陽臺可以看到整座海灣，景色美極了。",
+        "reason": "超出預期，令人驚嘆"
+      },
+      "cloze": {
+        "sentence": "The visitor called the waterfall ___ because its scale and beauty were far beyond anything she had expected.",
+        "translation": "規模和美景遠超預期，訪客說這道瀑布太驚人了。",
+        "reason": "超出預期，令人驚嘆"
+      }
+    },
+    "pairId": "incredible-astonishing-20261208-0530"
+  },
+  {
+    "id": "incredible:hard-to-believe",
+    "word": "incredible",
+    "pos": "形容詞",
+    "zh": "難以置信的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "it seems incredible that + 子句；an incredible claim",
+    "studyExamples": [
+      [
+        "His explanation seemed incredible.",
+        "他的解釋聽起來難以置信。"
+      ],
+      [
+        "It seemed incredible that a letter posted to the wrong country had arrived before the correctly addressed parcel.",
+        "一封寄錯國家的信竟然比地址正確的包裹還早送達，實在難以置信。"
+      ]
+    ],
+    "sentence": "The claim sounded so ___ that nobody at the meeting believed it without seeing the documents.",
+    "translation": "那項主張聽起來太難以置信，會議上沒人願意在看到文件前相信它。",
+    "reason": "讓人因不合預期而很難相信",
+    "other": [
+      [
+        "credible",
+        "可信的"
+      ],
+      [
+        "straightforward",
+        "清楚直接的"
+      ],
+      [
+        "predictable",
+        "可以預料的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It seemed ___ that one small key opened both gates.",
+        "translation": "一把小鑰匙居然能打開兩道門，讓人難以置信。",
+        "reason": "讓人因不合預期而很難相信"
+      },
+      "cloze": {
+        "sentence": "The claim sounded so ___ that nobody at the meeting believed it without seeing the documents.",
+        "translation": "那項主張聽起來太難以置信，會議上沒人願意在看到文件前相信它。",
+        "reason": "讓人因不合預期而很難相信"
+      }
+    },
+    "pairId": "incredible-hard-to-believe-20261208-0530"
+  },
+  {
+    "id": "incredibly:extremely",
+    "word": "incredibly",
+    "pos": "副詞",
+    "zh": "極其；非常",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "incredibly difficult/useful；用於加強語氣",
+    "studyExamples": [
+      [
+        "The soup was incredibly salty.",
+        "這碗湯鹹得不得了。"
+      ],
+      [
+        "The narrow path felt incredibly slippery after sunset because a thin layer of ice had formed over the wet stones.",
+        "日落後，那條小徑變得非常滑，因為濕石頭上結了一層薄冰。"
+      ]
+    ],
+    "sentence": "The tea was ___ hot, so hot that I had to wait ten minutes to take my first sip.",
+    "translation": "茶非常燙，燙到我得等十分鐘才能喝第一口。",
+    "reason": "加強程度，表示非常",
+    "other": [
+      [
+        "barely",
+        "勉強只有"
+      ],
+      [
+        "moderately",
+        "適度地"
+      ],
+      [
+        "slightly",
+        "稍微"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The guest room was ___ cold by sunrise.",
+        "translation": "日出時，客房冷得不得了。",
+        "reason": "加強程度，表示非常"
+      },
+      "cloze": {
+        "sentence": "The tea was ___ hot, so hot that I had to wait ten minutes to take my first sip.",
+        "translation": "茶非常燙，燙到我得等十分鐘才能喝第一口。",
+        "reason": "加強程度，表示非常"
+      }
+    },
+    "pairId": "incredibly-extremely-20261208-0530"
+  },
+  {
+    "id": "structurally:with-regard-to-structure",
+    "word": "structurally",
+    "pos": "副詞",
+    "zh": "在結構上；就構造而言",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "structurally sound；structurally similar to + 對象",
+    "studyExamples": [
+      [
+        "The old bridge is structurally sound.",
+        "這座老橋的結構仍然穩固。"
+      ],
+      [
+        "Although the balconies look different from the street, they are structurally identical and use the same brackets.",
+        "從街上看，這些陽臺雖然外觀不同，但結構完全一樣，也用相同的支架。"
+      ]
+    ],
+    "sentence": "The inspector judged the two buildings to be ___ different because one relies on steel beams and the other on concrete walls.",
+    "translation": "檢查員判斷兩棟樓在結構上不同，因為一棟靠鋼樑支撐，另一棟靠混凝土牆。",
+    "reason": "著眼於組成及承重方式",
+    "other": [
+      [
+        "financially",
+        "財務上"
+      ],
+      [
+        "temporarily",
+        "暫時地"
+      ],
+      [
+        "politically",
+        "政治上"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The doorway is wider, but the wall is still ___ sound.",
+        "translation": "門口加寬了，但牆體結構仍然穩固。",
+        "reason": "著眼於組成及承重方式"
+      },
+      "cloze": {
+        "sentence": "The inspector judged the two buildings to be ___ different because one relies on steel beams and the other on concrete walls.",
+        "translation": "檢查員判斷兩棟樓在結構上不同，因為一棟靠鋼樑支撐，另一棟靠混凝土牆。",
+        "reason": "著眼於組成及承重方式"
+      }
+    },
+    "pairId": "structurally-with-regard-to-structure-20261208-0530"
+  },
+  {
+    "id": "stuffiness:lack-of-fresh-air",
+    "word": "stuffiness",
+    "pos": "名詞",
+    "zh": "空氣不流通；悶熱",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the stuffiness of + 房間；relieve stuffiness",
+    "studyExamples": [
+      [
+        "The stuffiness made me sleepy.",
+        "空氣太悶，讓我昏昏欲睡。"
+      ],
+      [
+        "Our guide opened the side doors to reduce the stuffiness before the next group arrived.",
+        "下一組來之前，導覽員打開側門，讓室內沒那麼悶。"
+      ]
+    ],
+    "sentence": "With the windows sealed and no fresh air coming in, the audience complained of ___ in the crowded room.",
+    "translation": "窗戶封死、沒有新鮮空氣進來，觀眾抱怨擁擠的房間很悶。",
+    "reason": "空間缺乏新鮮空氣而悶",
+    "other": [
+      [
+        "draft",
+        "穿堂風"
+      ],
+      [
+        "dampness",
+        "潮濕"
+      ],
+      [
+        "brightness",
+        "明亮"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Opening the hall doors relieved the ___ at once.",
+        "translation": "大廳的門一打開，悶熱立刻緩解。",
+        "reason": "空間缺乏新鮮空氣而悶"
+      },
+      "cloze": {
+        "sentence": "With the windows sealed and no fresh air coming in, the audience complained of ___ in the crowded room.",
+        "translation": "窗戶封死、沒有新鮮空氣進來，觀眾抱怨擁擠的房間很悶。",
+        "reason": "空間缺乏新鮮空氣而悶"
+      }
+    },
+    "pairId": "stuffiness-lack-of-fresh-air-20261208-0530"
+  },
+  {
+    "id": "stuffiness:stuffy-nose",
+    "word": "stuffiness",
+    "pos": "名詞",
+    "zh": "鼻塞",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "nasal stuffiness；wake up with stuffiness",
+    "studyExamples": [
+      [
+        "The dust caused some nasal stuffiness.",
+        "灰塵讓鼻子有點塞。"
+      ],
+      [
+        "I noticed the stuffiness only after coming indoors, where dust from the old carpet was still in the air.",
+        "我進屋才發覺鼻塞，舊地毯飄散的灰塵還留在空氣中。"
+      ]
+    ],
+    "sentence": "The blocked feeling in her nose was the only symptom; the nurse recorded it as nasal ___.",
+    "translation": "鼻子堵塞是她唯一的症狀，護理師把它記為鼻塞。",
+    "reason": "鼻腔感覺阻塞",
+    "other": [
+      [
+        "bleeding",
+        "出血"
+      ],
+      [
+        "discharge",
+        "分泌液流出"
+      ],
+      [
+        "itching",
+        "發癢"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The pharmacist asked when the nasal ___ began.",
+        "translation": "藥師問她鼻塞是什麼時候開始的。",
+        "reason": "鼻腔感覺阻塞"
+      },
+      "cloze": {
+        "sentence": "The blocked feeling in her nose was the only symptom; the nurse recorded it as nasal ___.",
+        "translation": "鼻子堵塞是她唯一的症狀，護理師把它記為鼻塞。",
+        "reason": "鼻腔感覺阻塞"
+      }
+    },
+    "pairId": "stuffiness-stuffy-nose-20261208-0530"
+  },
+  {
+    "id": "stylistic:relating-to-style",
+    "word": "stylistic",
+    "pos": "形容詞",
+    "zh": "風格上的；文體上的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a stylistic choice；stylistic differences",
+    "studyExamples": [
+      [
+        "The change was purely stylistic.",
+        "那只是風格上的改變。"
+      ],
+      [
+        "The two poems tell the same story, but their stylistic differences make one feel playful and the other solemn.",
+        "這兩首詩講的是同一個故事，但文體不同，一首讀來俏皮，另一首則很莊重。"
+      ]
+    ],
+    "sentence": "The designer described the change from straight lines to curves as purely ___ because it did not affect how the chair worked.",
+    "translation": "設計師表示改用曲線純屬風格選擇，因為這不影響椅子的功能。",
+    "reason": "變動關乎風格，不改變事實或功能",
+    "other": [
+      [
+        "factual",
+        "事實上的"
+      ],
+      [
+        "financial",
+        "財務上的"
+      ],
+      [
+        "legal",
+        "法律上的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Removing the extra commas was a ___ choice, not a factual correction.",
+        "translation": "刪掉多餘的逗號是風格取捨，並不是更正事實。",
+        "reason": "變動關乎風格，不改變事實或功能"
+      },
+      "cloze": {
+        "sentence": "The designer described the change from straight lines to curves as purely ___ because it did not affect how the chair worked.",
+        "translation": "設計師表示改用曲線純屬風格選擇，因為這不影響椅子的功能。",
+        "reason": "變動關乎風格，不改變事實或功能"
+      }
+    },
+    "pairId": "stylistic-relating-to-style-20261208-0530"
+  },
+  {
+    "id": "stylistically:in-manner-of-style",
+    "word": "stylistically",
+    "pos": "副詞",
+    "zh": "從風格上看；就文體而言",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "stylistically similar/different",
+    "studyExamples": [
+      [
+        "The essays are stylistically very different.",
+        "這些文章的文體差異很大。"
+      ],
+      [
+        "Stylistically, the new station resembles the old market, with low arches and brick walls.",
+        "從風格上看，新車站有低矮的拱門和磚牆，和舊市場很像。"
+      ]
+    ],
+    "sentence": "The two editions are ___ distinct: one uses an informal conversational voice and the other sounds like a legal notice.",
+    "translation": "這兩個版本文體不同：一個採口語語調，另一個讀起來像法律公告。",
+    "reason": "說的是語調及寫法上的差別",
+    "other": [
+      [
+        "numerically",
+        "數量上"
+      ],
+      [
+        "chronologically",
+        "按時序"
+      ],
+      [
+        "geographically",
+        "地理上"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The kitchen and dining room differ ___, though they use the same wood.",
+        "translation": "廚房和餐廳雖用同一種木材，風格不同。",
+        "reason": "材料相同，兩個空間仍可能採不同設計風格。"
+      },
+      "cloze": {
+        "sentence": "The two editions are ___ distinct: one uses an informal conversational voice and the other sounds like a legal notice.",
+        "translation": "這兩個版本文體不同：一個採口語語調，另一個讀起來像法律公告。",
+        "reason": "說的是語調及寫法上的差別"
+      }
+    },
+    "pairId": "stylistically-in-manner-of-style-20261208-0530"
+  },
+  {
+    "id": "subtly:not-obviously",
+    "word": "subtly",
+    "pos": "副詞",
+    "zh": "不著痕跡地；細微地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "subtly different；subtly change + 事物",
+    "studyExamples": [
+      [
+        "The colours are subtly different.",
+        "這些顏色有細微差異。"
+      ],
+      [
+        "The baker subtly changed the flavour by rubbing a little orange zest into the sugar before mixing the batter.",
+        "烘焙師在拌麵糊前，把少許橙皮屑揉入糖中，讓成品的味道產生細微變化。"
+      ]
+    ],
+    "sentence": "The two samples differ ___ in flavour; most customers cannot tell them apart without tasting them side by side.",
+    "translation": "兩份樣品的味道只有細微差異；大多數顧客若不是同時試吃，就分辨不出來。",
+    "reason": "差異細小，不容易察覺",
+    "other": [
+      [
+        "drastically",
+        "劇烈地"
+      ],
+      [
+        "obviously",
+        "明顯地"
+      ],
+      [
+        "randomly",
+        "隨機地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The painter ___ altered the shade near the window.",
+        "translation": "畫家把窗邊的色調稍作微妙調整。",
+        "reason": "差異細小，不容易察覺"
+      },
+      "cloze": {
+        "sentence": "The two samples differ ___ in flavour; most customers cannot tell them apart without tasting them side by side.",
+        "translation": "兩份樣品的味道只有細微差異；大多數顧客若不是同時試吃，就分辨不出來。",
+        "reason": "差異細小，不容易察覺"
+      }
+    },
+    "pairId": "subtly-not-obviously-20261208-0530"
+  },
+  {
+    "id": "suburban:relating-to-suburbs",
+    "word": "suburban",
+    "pos": "形容詞",
+    "zh": "郊區的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a suburban home；a suburban train line",
+    "studyExamples": [
+      [
+        "She teaches at a suburban school.",
+        "她在郊區的一所學校教書。"
+      ],
+      [
+        "The suburban train stops at several residential areas before reaching the fields outside the town.",
+        "郊區列車會先停靠幾個住宅區，再抵達鎮外的田野。"
+      ]
+    ],
+    "sentence": "The library serves a ___ community in residential neighbourhoods just beyond the city boundary.",
+    "translation": "圖書館的服務對象是城界外住宅地帶的郊區居民。",
+    "reason": "靠近城市、但不在市中心的住宅區",
+    "other": [
+      [
+        "downtown",
+        "市中心的"
+      ],
+      [
+        "offshore",
+        "外海的"
+      ],
+      [
+        "nomadic",
+        "遊牧的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He takes a ___ train from his housing estate to the centre.",
+        "translation": "他從住宅區坐郊區列車到市中心。",
+        "reason": "靠近城市、但不在市中心的住宅區"
+      },
+      "cloze": {
+        "sentence": "The library serves a ___ community in residential neighbourhoods just beyond the city boundary.",
+        "translation": "圖書館的服務對象是城界外住宅地帶的郊區居民。",
+        "reason": "靠近城市、但不在市中心的住宅區"
+      }
+    },
+    "pairId": "suburban-relating-to-suburbs-20261208-0530"
+  },
+  {
+    "id": "suburbia:suburban-life",
+    "word": "suburbia",
+    "pos": "名詞",
+    "zh": "郊區住宅地帶；郊區生活",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "life in suburbia；通常不可數",
+    "studyExamples": [
+      [
+        "He grew up in suburbia.",
+        "他在郊區長大。"
+      ],
+      [
+        "The photograph of identical garages and tidy hedges reminded her of the suburbia she had left years earlier.",
+        "照片裡整排一模一樣的車庫和整齊樹籬，讓她想起多年前離開的郊區。"
+      ]
+    ],
+    "sentence": "After years in a downtown apartment, she moved to ___, where most streets were lined with family homes and parking spaces.",
+    "translation": "在市中心公寓住了多年後，她搬到郊區，那裡大多數街道旁都是家庭住宅和停車位。",
+    "reason": "市區周邊以住宅為主的地帶",
+    "other": [
+      [
+        "downtown",
+        "市中心"
+      ],
+      [
+        "wilderness",
+        "荒野"
+      ],
+      [
+        "campus",
+        "校園"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The film is set in ___, among quiet rows of detached houses.",
+        "translation": "電影場景在郊區，一排排獨棟房子顯得很安靜。",
+        "reason": "市區周邊以住宅為主的地帶"
+      },
+      "cloze": {
+        "sentence": "After years in a downtown apartment, she moved to ___, where most streets were lined with family homes and parking spaces.",
+        "translation": "在市中心公寓住了多年後，她搬到郊區，那裡大多數街道旁都是家庭住宅和停車位。",
+        "reason": "市區周邊以住宅為主的地帶"
+      }
+    },
+    "pairId": "suburbia-suburban-life-20261208-0530"
+  },
+  {
+    "id": "succession:sequence",
+    "word": "succession",
+    "pos": "名詞",
+    "zh": "一連串；接續",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a succession of + 複數名詞；in quick succession",
+    "studyExamples": [
+      [
+        "We heard three knocks in quick succession.",
+        "我們接連聽到三聲敲門聲。"
+      ],
+      [
+        "A succession of small delays meant the last group did not begin its tour until the museum was about to close.",
+        "一連串小延誤讓最後一組直到博物館快打烊時才開始參觀。"
+      ]
+    ],
+    "sentence": "The bell rang four times in quick ___, with almost no pause between rings.",
+    "translation": "鐘聲接連響了四下，每一響之間幾乎沒有停頓。",
+    "reason": "事件接二連三出現",
+    "other": [
+      [
+        "isolation",
+        "隔絕"
+      ],
+      [
+        "contrast",
+        "對照"
+      ],
+      [
+        "silence",
+        "寂靜"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ of late trains left the platform crowded.",
+        "translation": "一班接一班的火車誤點，月臺因而人滿為患。",
+        "reason": "事件接二連三出現"
+      },
+      "cloze": {
+        "sentence": "The bell rang four times in quick ___, with almost no pause between rings.",
+        "translation": "鐘聲接連響了四下，每一響之間幾乎沒有停頓。",
+        "reason": "事件接二連三出現"
+      }
+    },
+    "pairId": "succession-sequence-20261208-0530"
+  },
+  {
+    "id": "succession:taking-over",
+    "word": "succession",
+    "pos": "名詞",
+    "zh": "繼任；繼承",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "succession to + 職位；succession planning",
+    "studyExamples": [
+      [
+        "The committee discussed succession planning.",
+        "委員會討論了接班規劃。"
+      ],
+      [
+        "Rules for succession to the chair were revised so the next leader could be chosen before the incumbent retired.",
+        "主席繼任規則經過修訂，讓團體能在現任主席退休前選出下一任。"
+      ]
+    ],
+    "sentence": "After the director announced her retirement, the board began planning for ___ and chose who would permanently take over her position.",
+    "translation": "主任宣布退休後，董事會開始規劃接班，選定長期接替她的人。",
+    "reason": "一人離任後由另一人接任職位",
+    "other": [
+      [
+        "dismissal",
+        "解職"
+      ],
+      [
+        "expansion",
+        "擴張"
+      ],
+      [
+        "relocation",
+        "遷移"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A dispute arose over ___ to the presidency after he resigned.",
+        "translation": "他辭職後，誰來繼任會長一職引發爭議。",
+        "reason": "一人離任後由另一人接任職位"
+      },
+      "cloze": {
+        "sentence": "After the director announced her retirement, the board began planning for ___ and chose who would permanently take over her position.",
+        "translation": "主任宣布退休後，董事會開始規劃接班，選定長期接替她的人。",
+        "reason": "一人離任後由另一人接任職位"
+      }
+    },
+    "pairId": "succession-taking-over-20261208-0530"
+  },
+  {
+    "id": "superficial:surface-level",
+    "word": "superficial",
+    "pos": "形容詞",
+    "zh": "表淺的；只達表面的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "superficial damage；a superficial layer",
+    "studyExamples": [
+      [
+        "The wood had only superficial scratches.",
+        "木頭上只有表面刮痕。"
+      ],
+      [
+        "The inspector found that the scorch marks were superficial and the tiles underneath could still be reused.",
+        "檢查員發現焦痕只在表層，下面的磁磚仍可再用。"
+      ]
+    ],
+    "sentence": "The scratch is only ___ because it stops at the paint and does not reach the metal underneath.",
+    "translation": "刮痕只在表面，因為只傷到漆面，沒有刮到下面的金屬。",
+    "reason": "影響僅限於物體表層",
+    "other": [
+      [
+        "internal",
+        "內部的"
+      ],
+      [
+        "deep",
+        "深的"
+      ],
+      [
+        "structural",
+        "與結構有關的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The inspector described the damage as ___, since it did not reach the interior.",
+        "translation": "檢查員說損壞只在表層，沒有深入內部。",
+        "reason": "影響僅限於物體表層"
+      },
+      "cloze": {
+        "sentence": "The scratch is only ___ because it stops at the paint and does not reach the metal underneath.",
+        "translation": "刮痕只在表面，因為只傷到漆面，沒有刮到下面的金屬。",
+        "reason": "影響僅限於物體表層"
+      }
+    },
+    "pairId": "superficial-surface-level-20261208-0530"
+  },
+  {
+    "id": "superficial:shallow",
+    "word": "superficial",
+    "pos": "形容詞",
+    "zh": "膚淺的；草率的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a superficial analysis；a superficial understanding",
+    "studyExamples": [
+      [
+        "The article gave a superficial explanation.",
+        "文章只給了很膚淺的解釋。"
+      ],
+      [
+        "A superficial reading could make the policy seem simple, but the exceptions affect almost every application.",
+        "草草讀過可能會覺得政策很簡單，但那些例外規定幾乎影響每件申請。"
+      ]
+    ],
+    "sentence": "The review was ___: it briefly listed sources without analysing their arguments or checking their evidence.",
+    "translation": "這篇評論很粗淺，只列了一下資料來源，沒有分析論點，也沒有核對證據。",
+    "reason": "只看淺層而缺少分析",
+    "other": [
+      [
+        "thorough",
+        "徹底的"
+      ],
+      [
+        "rigorous",
+        "嚴謹的"
+      ],
+      [
+        "exhaustive",
+        "詳盡無遺的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "His response was ___ and did not address the main problem.",
+        "translation": "他的回應很膚淺，沒有觸及主要問題。",
+        "reason": "只看淺層而缺少分析"
+      },
+      "cloze": {
+        "sentence": "The review was ___: it briefly listed sources without analysing their arguments or checking their evidence.",
+        "translation": "這篇評論很粗淺，只列了一下資料來源，沒有分析論點，也沒有核對證據。",
+        "reason": "只看淺層而缺少分析"
+      }
+    },
+    "pairId": "superficial-shallow-20261208-0530"
+  },
+  {
+    "id": "superficially:on-the-surface",
+    "word": "superficially",
+    "pos": "副詞",
+    "zh": "表面上；浮淺地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "superficially similar；examine something superficially",
+    "studyExamples": [
+      [
+        "The two rooms look superficially alike.",
+        "這兩個房間表面上很像。"
+      ],
+      [
+        "The proposals are superficially similar, but only the second sets aside money for routine maintenance.",
+        "兩項提案表面上相似，但只有第二項編列日常維護經費。"
+      ]
+    ],
+    "sentence": "The accounts are ___ in agreement: their totals match, but the records show different transactions underneath.",
+    "translation": "兩份帳表表面上一致：總額相同，但明細顯示是不同的交易。",
+    "reason": "外觀看似一樣，深入看卻不同",
+    "other": [
+      [
+        "entirely",
+        "完全地"
+      ],
+      [
+        "permanently",
+        "永久地"
+      ],
+      [
+        "independently",
+        "獨立地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The two boxes look ___ identical but have different locks.",
+        "translation": "兩個盒子表面上看起來一模一樣，鎖卻不同。",
+        "reason": "外觀看似一樣，深入看卻不同"
+      },
+      "cloze": {
+        "sentence": "The accounts are ___ in agreement: their totals match, but the records show different transactions underneath.",
+        "translation": "兩份帳表表面上一致：總額相同，但明細顯示是不同的交易。",
+        "reason": "外觀看似一樣，深入看卻不同"
+      }
+    },
+    "pairId": "superficially-on-the-surface-20261208-0530"
+  },
+  {
+    "id": "synthetically:artificially",
+    "word": "synthetically",
+    "pos": "副詞",
+    "zh": "以人工合成方式",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "synthetically produced；make something synthetically",
+    "studyExamples": [
+      [
+        "The dye was made synthetically.",
+        "這種染料是人工合成的。"
+      ],
+      [
+        "The manufacturer produces the fragrance synthetically so the factory does not have to buy hundreds of kilograms of flowers.",
+        "製造商以人工合成方式製作這種香料，工廠就不必採購數百公斤的花。"
+      ]
+    ],
+    "sentence": "The chemists made the compound ___ in a laboratory instead of extracting it from flowers.",
+    "translation": "化學家在實驗室合成這種化合物，沒有從花朵萃取。",
+    "reason": "透過合成而不是直接從自然材料中提取",
+    "other": [
+      [
+        "naturally",
+        "天然地"
+      ],
+      [
+        "accidentally",
+        "意外地"
+      ],
+      [
+        "seasonally",
+        "按季節地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "This flavouring is produced ___ rather than taken from fruit.",
+        "translation": "這種香料是合成的，不是從水果取得。",
+        "reason": "透過合成而不是直接從自然材料中提取"
+      },
+      "cloze": {
+        "sentence": "The chemists made the compound ___ in a laboratory instead of extracting it from flowers.",
+        "translation": "化學家在實驗室合成這種化合物，沒有從花朵萃取。",
+        "reason": "透過合成而不是直接從自然材料中提取"
+      }
+    },
+    "pairId": "synthetically-artificially-20261208-0530"
+  },
+  {
+    "id": "tactfully:with-tact",
+    "word": "tactfully",
+    "pos": "副詞",
+    "zh": "委婉地；得體地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "tactfully decline/suggest；respond tactfully to + 對象",
+    "studyExamples": [
+      [
+        "She tactfully declined the invitation.",
+        "她婉拒了邀請。"
+      ],
+      [
+        "The coach tactfully explained why the new player needed more practice without embarrassing him in front of the team.",
+        "教練委婉解釋新隊員為什麼需要再練，沒有讓他在隊友面前難堪。"
+      ]
+    ],
+    "sentence": "He ___ pointed out the error in private so the speaker could correct it without embarrassment.",
+    "translation": "他私下委婉指出錯誤，讓講者能更正又不難堪。",
+    "reason": "pointed out … without embarrassment 表示提醒錯誤時顧及講者感受。",
+    "other": [
+      [
+        "rudely",
+        "粗魯地"
+      ],
+      [
+        "mockingly",
+        "嘲弄地"
+      ],
+      [
+        "publicly",
+        "公開地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She ___ interrupted before the discussion became personal.",
+        "translation": "討論變成人身攻訐前，她委婉地打斷了談話。",
+        "reason": "顧及他人的感受，得體說明"
+      },
+      "cloze": {
+        "sentence": "He ___ pointed out the error in private so the speaker could correct it without embarrassment.",
+        "translation": "他私下委婉指出錯誤，讓講者能更正又不難堪。",
+        "reason": "pointed out … without embarrassment 表示提醒錯誤時顧及講者感受。"
+      }
+    },
+    "pairId": "tactfully-with-tact-20261208-0530"
+  },
+  {
+    "id": "tailor:clothes-maker",
+    "word": "tailor",
+    "pos": "名詞",
+    "zh": "裁縫師",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "take an item to a tailor；a tailor's shop",
+    "studyExamples": [
+      [
+        "The tailor shortened my sleeves.",
+        "裁縫師把我的袖子改短了。"
+      ],
+      [
+        "The tailor measured my shoulders twice before marking where the jacket needed to be taken in.",
+        "裁縫師量了兩次肩寬，才在外套上標出需要收窄的位置。"
+      ]
+    ],
+    "sentence": "Take the suit to a ___ who can alter both the shoulders and the sleeves to fit you.",
+    "translation": "把西裝拿給能把肩線和袖子改得合身的裁縫師。",
+    "reason": "專門製作或修改衣服的人",
+    "other": [
+      [
+        "carpenter",
+        "木工"
+      ],
+      [
+        "plumber",
+        "水管工"
+      ],
+      [
+        "locksmith",
+        "鎖匠"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ pinned the cuff at the right length.",
+        "translation": "裁縫師把袖口別在合適的長度。",
+        "reason": "專門製作或修改衣服的人"
+      },
+      "cloze": {
+        "sentence": "Take the suit to a ___ who can alter both the shoulders and the sleeves to fit you.",
+        "translation": "把西裝拿給能把肩線和袖子改得合身的裁縫師。",
+        "reason": "專門製作或修改衣服的人"
+      }
+    },
+    "pairId": "tailor-clothes-maker-20261208-0530"
+  },
+  {
+    "id": "tailor:adapt",
+    "word": "tailor",
+    "pos": "動詞",
+    "zh": "依需求調整；量身訂做",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "tailor A to B；tailored to + 需求",
+    "studyExamples": [
+      [
+        "We tailor lessons to each group.",
+        "我們依各組需要調整課程。"
+      ],
+      [
+        "The library tailored the workshop to beginners who had never used a digital catalogue before.",
+        "圖書館依從未用過數位目錄的初學者需求調整了工作坊。"
+      ]
+    ],
+    "sentence": "Before handing over the training package, the team will ___ the activities to the volunteers' particular needs.",
+    "translation": "交付培訓材料之前，團隊會依照志工的特定需求調整活動。",
+    "reason": "配合特定對象的需求調整內容",
+    "other": [
+      [
+        "standardise",
+        "統一規格"
+      ],
+      [
+        "cancel",
+        "取消"
+      ],
+      [
+        "ignore",
+        "忽視"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We can ___ the briefing to a group with no technical experience.",
+        "translation": "我們可以把簡報調整成適合沒有技術經驗的聽眾。",
+        "reason": "配合特定對象的需求調整內容"
+      },
+      "cloze": {
+        "sentence": "Before handing over the training package, the team will ___ the activities to the volunteers' particular needs.",
+        "translation": "交付培訓材料之前，團隊會依照志工的特定需求調整活動。",
+        "reason": "配合特定對象的需求調整內容"
+      }
+    },
+    "pairId": "tailor-adapt-20261208-0530"
+  },
+  {
+    "id": "talkative:fond-of-talking",
+    "word": "talkative",
+    "pos": "形容詞",
+    "zh": "健談的；話多的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a talkative child；become more talkative",
+    "studyExamples": [
+      [
+        "My uncle gets talkative after dinner.",
+        "我叔叔晚飯後話特別多。"
+      ],
+      [
+        "The usually quiet driver became talkative when she found out I had grown up in the same village.",
+        "平常安靜的司機發現我也在同一個村莊長大後，變得很健談。"
+      ]
+    ],
+    "sentence": "Her ___ neighbour spent forty minutes telling her about a two-minute walk to the shop.",
+    "translation": "健談的鄰居光說一趟走兩分鐘就到的購物路程，就講了四十分鐘。",
+    "reason": "喜歡說話、話很多",
+    "other": [
+      [
+        "reserved",
+        "寡言的"
+      ],
+      [
+        "silent",
+        "沉默的"
+      ],
+      [
+        "withdrawn",
+        "不愛與人接觸的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The normally ___ guest, who could chat all evening, was unexpectedly quiet at lunch.",
+        "translation": "那位平常能聊一整晚的健談客人，午餐時出奇安靜。",
+        "reason": "喜歡說話、話很多"
+      },
+      "cloze": {
+        "sentence": "Her ___ neighbour spent forty minutes telling her about a two-minute walk to the shop.",
+        "translation": "健談的鄰居光說一趟走兩分鐘就到的購物路程，就講了四十分鐘。",
+        "reason": "喜歡說話、話很多"
+      }
+    },
+    "pairId": "talkative-fond-of-talking-20261208-0530"
+  },
+  {
+    "id": "tangled:knotted",
+    "word": "tangled",
+    "pos": "形容詞",
+    "zh": "纏結的；糾纏難解的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "tangled wires；get tangled in + 物件",
+    "studyExamples": [
+      [
+        "The kite string got tangled.",
+        "風箏線纏在一起了。"
+      ],
+      [
+        "Two tangled charging cables lay under the desk, so it took me a minute to find the end of mine.",
+        "桌下有兩條打結的充電線，我花了一點時間才找到自己那條的接頭。"
+      ]
+    ],
+    "sentence": "The ropes were so ___ after the move that we had to undo several knots before using them.",
+    "translation": "搬完後繩索纏得太亂，得先解開好幾個結才能用。",
+    "reason": "繩線彼此纏繞或打結",
+    "other": [
+      [
+        "straight",
+        "筆直的"
+      ],
+      [
+        "severed",
+        "割斷的"
+      ],
+      [
+        "stacked",
+        "堆疊的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I pulled a ___ bundle of thread from the drawer.",
+        "translation": "我從抽屜拉出一團打結的線。",
+        "reason": "繩線彼此纏繞或打結"
+      },
+      "cloze": {
+        "sentence": "The ropes were so ___ after the move that we had to undo several knots before using them.",
+        "translation": "搬完後繩索纏得太亂，得先解開好幾個結才能用。",
+        "reason": "繩線彼此纏繞或打結"
+      }
+    },
+    "pairId": "tangled-knotted-20261208-0530"
+  },
+  {
+    "id": "tautly:tightly-stretched",
+    "word": "tautly",
+    "pos": "副詞",
+    "zh": "緊繃地；拉緊地",
+    "level": 8,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "stretch tautly across + 表面；日常亦常說 pull something taut",
+    "studyExamples": [
+      [
+        "The canvas stretched tautly across the frame.",
+        "畫布緊繃地張在畫框上。"
+      ],
+      [
+        "The tent fabric had been pulled tautly across the poles so rainwater would run off without collecting.",
+        "帳篷布在支桿上拉得很緊，雨水會直接流掉而不會積在上面。"
+      ]
+    ],
+    "sentence": "The photographer pulled the background cloth ___ across its frame so it would hang without wrinkles.",
+    "translation": "攝影師把背景布在框上拉得很緊，使它沒有皺褶。",
+    "reason": "拉得很緊、不鬆弛",
+    "other": [
+      [
+        "loosely",
+        "鬆鬆地"
+      ],
+      [
+        "casually",
+        "隨意地"
+      ],
+      [
+        "haphazardly",
+        "隨便地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A net stretched ___ over the open tray.",
+        "translation": "網子緊繃地罩在敞開的托盤上。",
+        "reason": "拉得很緊、不鬆弛"
+      },
+      "cloze": {
+        "sentence": "The photographer pulled the background cloth ___ across its frame so it would hang without wrinkles.",
+        "translation": "攝影師把背景布在框上拉得很緊，使它沒有皺褶。",
+        "reason": "拉得很緊、不鬆弛"
+      }
+    },
+    "pairId": "tautly-tightly-stretched-20261208-0530"
+  },
+  {
+    "id": "topographically:in-terrain",
+    "word": "topographically",
+    "pos": "副詞",
+    "zh": "就地形而言；按地形分布",
+    "level": 9,
+    "kind": "word",
+    "register": "地理／地形",
+    "pattern": "topographically diverse；topographically distinct",
+    "studyExamples": [
+      [
+        "The two routes differ topographically.",
+        "這兩條路線的地形不同。"
+      ],
+      [
+        "Topographically, the low coastal route is quite different from the steep path that cuts across the ridge.",
+        "就地形來看，地勢低的沿岸路線和翻過山脊的陡峭小路很不一樣。"
+      ]
+    ],
+    "sentence": "The map groups areas ___ by sorting them into high ridges, steep slopes and flat basins.",
+    "translation": "這張地圖依地形分區，劃分為高山脊、陡坡與平坦盆地。",
+    "reason": "依地表高低起伏及形狀",
+    "other": [
+      [
+        "linguistically",
+        "語言上"
+      ],
+      [
+        "chronologically",
+        "按時序"
+      ],
+      [
+        "legally",
+        "法律上"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The western part of the region is ___ different from the flat east.",
+        "translation": "這區域西部的地形與平坦的東部不同。",
+        "reason": "依地表高低起伏及形狀"
+      },
+      "cloze": {
+        "sentence": "The map groups areas ___ by sorting them into high ridges, steep slopes and flat basins.",
+        "translation": "這張地圖依地形分區，劃分為高山脊、陡坡與平坦盆地。",
+        "reason": "依地表高低起伏及形狀"
+      }
+    },
+    "pairId": "topographically-in-terrain-20261208-0530"
+  },
+  {
+    "id": "totemic:emblematic",
+    "word": "totemic",
+    "pos": "形容詞",
+    "zh": "圖騰的；具有象徵地位的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a totemic symbol；totemic importance for + 群體",
+    "studyExamples": [
+      [
+        "The old stadium has totemic significance.",
+        "那座老體育場有象徵意義。"
+      ],
+      [
+        "For many residents, the tower took on totemic importance long after it had stopped serving any practical purpose.",
+        "即使早已失去實際用途，那座塔後來仍成了許多居民的重要象徵。"
+      ]
+    ],
+    "sentence": "No one wanted to sell or decorate the old factory: its significance was ___, a representation of the trade that defined their town.",
+    "translation": "沒有人想賣掉或粉飾舊工廠；它的意義在於象徵塑造這個城鎮的行業。",
+    "reason": "重要性在於象徵群體的認同",
+    "other": [
+      [
+        "monetary",
+        "金錢上的"
+      ],
+      [
+        "temporary",
+        "暫時的"
+      ],
+      [
+        "decorative",
+        "裝飾性的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The old train station became a ___ landmark for people who had left the town.",
+        "translation": "對離鄉的人來說，舊車站成了具有象徵意義的地標。",
+        "reason": "重要性在於象徵群體的認同"
+      },
+      "cloze": {
+        "sentence": "No one wanted to sell or decorate the old factory: its significance was ___, a representation of the trade that defined their town.",
+        "translation": "沒有人想賣掉或粉飾舊工廠；它的意義在於象徵塑造這個城鎮的行業。",
+        "reason": "重要性在於象徵群體的認同"
+      }
+    },
+    "pairId": "totemic-emblematic-20261208-0530"
+  },
+  {
+    "id": "transmitter:signal-sender",
+    "word": "transmitter",
+    "pos": "名詞",
+    "zh": "發射器；傳送器",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a radio transmitter；a transmitter sends + 訊號",
+    "studyExamples": [
+      [
+        "The transmitter sends a weak signal.",
+        "發射器送出微弱的訊號。"
+      ],
+      [
+        "A small transmitter on the tagged bird lets the researchers receive occasional signals as it moves between islands.",
+        "加掛在鳥身上的小型發射器，讓研究人員能在牠飛越各島時不時收到訊號。"
+      ]
+    ],
+    "sentence": "The faulty ___ could no longer send a signal, even though all the receivers still worked.",
+    "translation": "故障的發射器無法再傳送訊號，儘管所有接收器仍能運作。",
+    "reason": "將訊號發送出去的裝置",
+    "other": [
+      [
+        "receiver",
+        "接收器"
+      ],
+      [
+        "earphone",
+        "耳機"
+      ],
+      [
+        "tripod",
+        "三腳架"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The radio station switched on a backup ___ after the storm.",
+        "translation": "暴風雨過後，那家電臺啟用了備用發射器。",
+        "reason": "將訊號發送出去的裝置"
+      },
+      "cloze": {
+        "sentence": "The faulty ___ could no longer send a signal, even though all the receivers still worked.",
+        "translation": "故障的發射器無法再傳送訊號，儘管所有接收器仍能運作。",
+        "reason": "將訊號發送出去的裝置"
+      }
+    },
+    "pairId": "transmitter-signal-sender-20261208-0530"
+  },
+  {
+    "id": "treacherously:dangerously",
+    "word": "treacherously",
+    "pos": "副詞",
+    "zh": "險惡地；危險得難以察覺地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "treacherously slippery/steep",
+    "studyExamples": [
+      [
+        "The frozen steps were treacherously slippery.",
+        "結冰的臺階滑得很危險。"
+      ],
+      [
+        "The otherwise dry road was treacherously slick under the trees, where a thin layer of frost remained in the shade.",
+        "路面其他地方都乾了，偏偏樹下陰影仍留著一層薄霜，滑得讓人措手不及。"
+      ]
+    ],
+    "sentence": "After the thaw, the apparently clear path became ___ icy in shaded patches where melted water had refrozen.",
+    "translation": "融雪後，看似乾淨的小路在陰影處因融水結冰，變得暗藏危險。",
+    "reason": "危險不容易從外表看出",
+    "other": [
+      [
+        "harmlessly",
+        "無害地"
+      ],
+      [
+        "deliberately",
+        "故意地"
+      ],
+      [
+        "uniformly",
+        "均勻地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The path was ___ slippery under its cover of dry leaves.",
+        "translation": "步道被乾葉蓋住，底下滑得很危險。",
+        "reason": "危險不容易從外表看出"
+      },
+      "cloze": {
+        "sentence": "After the thaw, the apparently clear path became ___ icy in shaded patches where melted water had refrozen.",
+        "translation": "融雪後，看似乾淨的小路在陰影處因融水結冰，變得暗藏危險。",
+        "reason": "危險不容易從外表看出"
+      }
+    },
+    "pairId": "treacherously-dangerously-20261208-0530"
+  },
+  {
+    "id": "undemonstratively:without-showing-feeling",
+    "word": "undemonstratively",
+    "pos": "副詞",
+    "zh": "不表露情緒地；不動聲色地",
+    "level": 9,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "react/respond undemonstratively",
+    "studyExamples": [
+      [
+        "He accepted the award undemonstratively.",
+        "他不動聲色地領了獎。"
+      ],
+      [
+        "She thanked the hosts undemonstratively, with a small nod and no outward show of excitement.",
+        "她不動聲色地點了點頭，向主辦人致謝，沒有顯露興奮之情。"
+      ]
+    ],
+    "sentence": "Though the news mattered deeply to him, he responded ___ and showed almost no emotion.",
+    "translation": "消息對他很重要，但他不動聲色地回應，幾乎沒有表露情緒。",
+    "reason": "外表幾乎不露情緒",
+    "other": [
+      [
+        "tearfully",
+        "含淚地"
+      ],
+      [
+        "exuberantly",
+        "情緒高昂地"
+      ],
+      [
+        "dramatically",
+        "誇張地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She greeted her returning brother ___ with an ordinary handshake.",
+        "translation": "哥哥回來時，她只是平靜地握手，沒有流露太多情緒。",
+        "reason": "外表幾乎不露情緒"
+      },
+      "cloze": {
+        "sentence": "Though the news mattered deeply to him, he responded ___ and showed almost no emotion.",
+        "translation": "消息對他很重要，但他不動聲色地回應，幾乎沒有表露情緒。",
+        "reason": "外表幾乎不露情緒"
+      }
+    },
+    "pairId": "undemonstratively-without-showing-feeling-20261208-0530"
+  },
+  {
+    "id": "undiminishing:not-decreasing",
+    "word": "undiminishing",
+    "pos": "形容詞",
+    "zh": "未減退的；不減弱的",
+    "level": 9,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "undiminishing interest/support",
+    "studyExamples": [
+      [
+        "Interest in the event was undiminishing.",
+        "這活動引起的關注始終不減。"
+      ],
+      [
+        "She maintained an undiminishing interest in restoring the old piano even after several repairs had failed.",
+        "即使好幾次修理都沒成功，她修復那臺老鋼琴的興趣絲毫未減。"
+      ]
+    ],
+    "sentence": "The caretaker kept an ___ enthusiasm for the garden: even after twenty winters, she was just as eager to plant each spring.",
+    "translation": "管理員對花園的熱情始終不減，過了二十個冬季，每年春天仍同樣熱切地開始種植。",
+    "reason": "程度隨時間仍不減弱",
+    "other": [
+      [
+        "fading",
+        "逐漸減退的"
+      ],
+      [
+        "fleeting",
+        "短暫的"
+      ],
+      [
+        "reluctant",
+        "不情願的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They showed ___ interest after the second workshop.",
+        "translation": "第二場工作坊後，他們的興趣絲毫未減。",
+        "reason": "程度隨時間仍不減弱"
+      },
+      "cloze": {
+        "sentence": "The caretaker kept an ___ enthusiasm for the garden: even after twenty winters, she was just as eager to plant each spring.",
+        "translation": "管理員對花園的熱情始終不減，過了二十個冬季，每年春天仍同樣熱切地開始種植。",
+        "reason": "程度隨時間仍不減弱"
+      }
+    },
+    "pairId": "undiminishing-not-decreasing-20261208-0530"
+  },
+  {
+    "id": "unexceptionally:ordinarily",
+    "word": "unexceptionally",
+    "pos": "副詞",
+    "zh": "平凡地；不特別出色地",
+    "level": 9,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "perform unexceptionally；unexceptionally ordinary",
+    "studyExamples": [
+      [
+        "The team performed unexceptionally.",
+        "這支隊伍表現平平。"
+      ],
+      [
+        "The second speaker performed unexceptionally, meeting the standard without doing anything especially impressive.",
+        "第二位講者表現尚可，符合標準，但沒有特別令人印象深刻的地方。"
+      ]
+    ],
+    "sentence": "The choir performed ___: every note was acceptable, but the judges found the performance entirely ordinary.",
+    "translation": "合唱團演出平平：每個音都過得去，但評審覺得整場很普通。",
+    "reason": "達到一般標準，但沒特別突出",
+    "other": [
+      [
+        "brilliantly",
+        "出色地"
+      ],
+      [
+        "uniquely",
+        "獨特地"
+      ],
+      [
+        "memorably",
+        "令人難忘地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The restaurant performed ___ in a survey despite its elegant dining room.",
+        "translation": "那間餐廳的用餐空間很優雅，但在調查中表現平平。",
+        "reason": "達到一般標準，但沒特別突出"
+      },
+      "cloze": {
+        "sentence": "The choir performed ___: every note was acceptable, but the judges found the performance entirely ordinary.",
+        "translation": "合唱團演出平平：每個音都過得去，但評審覺得整場很普通。",
+        "reason": "達到一般標準，但沒特別突出"
+      }
+    },
+    "pairId": "unexceptionally-ordinarily-20261208-0530"
+  },
+  {
+    "id": "unexcused:without-valid-excuse",
+    "word": "unexcused",
+    "pos": "形容詞",
+    "zh": "未獲准的；沒有正當理由的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an unexcused absence；unexcused lateness",
+    "studyExamples": [
+      [
+        "The absence was recorded as unexcused.",
+        "這次缺席被登記為未請假。"
+      ],
+      [
+        "An absence stays unexcused until the attendance office receives and approves a written explanation.",
+        "出缺席管理單位收到並核准書面說明以前，這次缺席都會記為未獲准。"
+      ]
+    ],
+    "sentence": "Without an approved reason or a note from home, the absence will be marked ___.",
+    "translation": "沒有核准的理由或家長證明，缺席會被記為未請假。",
+    "reason": "未經准許或未提出合理理由",
+    "other": [
+      [
+        "authorised",
+        "已核准的"
+      ],
+      [
+        "anticipated",
+        "預期的"
+      ],
+      [
+        "voluntary",
+        "自願的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The school warned him about three ___ absences.",
+        "translation": "校方因他三次無故缺席而通知他。",
+        "reason": "未經准許或未提出合理理由"
+      },
+      "cloze": {
+        "sentence": "Without an approved reason or a note from home, the absence will be marked ___.",
+        "translation": "沒有核准的理由或家長證明，缺席會被記為未請假。",
+        "reason": "未經准許或未提出合理理由"
+      }
+    },
+    "pairId": "unexcused-without-valid-excuse-20261208-0530"
+  },
+  {
+    "id": "unfeasibly:impracticably",
+    "word": "unfeasibly",
+    "pos": "副詞",
+    "zh": "不可行地；高到或低到不切實際地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "unfeasibly high/low；unfeasibly expensive",
+    "studyExamples": [
+      [
+        "The deadline seemed unfeasibly short.",
+        "期限短得不切實際。"
+      ],
+      [
+        "Keeping the small museum open all night would be unfeasibly expensive with only two people on staff.",
+        "館內只有兩名員工，要讓這座小博物館通宵開放，費用高得不切實際。"
+      ]
+    ],
+    "sentence": "The editor called the schedule ___ tight because two days could not possibly cover a week of editing.",
+    "translation": "編輯說時程緊得不可行，兩天根本做不完一週的編輯工作。",
+    "reason": "程度過度，以致根本不可行",
+    "other": [
+      [
+        "reasonably",
+        "合理地"
+      ],
+      [
+        "comfortably",
+        "從容地"
+      ],
+      [
+        "strategically",
+        "有策略地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The proposed room was ___ small for the entire choir.",
+        "translation": "提議使用的房間小得不切實際，整個合唱團無法使用。",
+        "reason": "程度過度，以致根本不可行"
+      },
+      "cloze": {
+        "sentence": "The editor called the schedule ___ tight because two days could not possibly cover a week of editing.",
+        "translation": "編輯說時程緊得不可行，兩天根本做不完一週的編輯工作。",
+        "reason": "程度過度，以致根本不可行"
+      }
+    },
+    "pairId": "unfeasibly-impracticably-20261208-0530"
+  },
+  {
+    "id": "unharried:unhurried-and-untroubled",
+    "word": "unharried",
+    "pos": "形容詞",
+    "zh": "不被催逼的；從容不受擾的",
+    "level": 9,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "an unharried morning；seem unharried",
+    "studyExamples": [
+      [
+        "She looked remarkably unharried.",
+        "她看起來十分從容。"
+      ],
+      [
+        "We enjoyed an unharried breakfast because there were no appointments and nobody needed the kitchen after us.",
+        "我們從容吃了早餐，既沒有約要赴，也沒人在我們之後等著用廚房。"
+      ]
+    ],
+    "sentence": "After moving the deadline and clearing her diary, she could finally spend an ___ afternoon drawing without pressure.",
+    "translation": "延後期限又清空行事曆後，她終於能度過一個無壓力、從容作畫的下午。",
+    "reason": "deadline 延後，當天下午可不受催逼地畫畫，重點是沒有外在壓力。",
+    "other": [
+      [
+        "frantic",
+        "慌亂的"
+      ],
+      [
+        "hectic",
+        "忙亂的"
+      ],
+      [
+        "pressured",
+        "有壓力的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The clerk looked ___ despite a long queue outside.",
+        "translation": "儘管外面排了長隊，店員仍顯得從容。",
+        "reason": "不被催促或壓力打擾"
+      },
+      "cloze": {
+        "sentence": "After moving the deadline and clearing her diary, she could finally spend an ___ afternoon drawing without pressure.",
+        "translation": "延後期限又清空行事曆後，她終於能度過一個無壓力、從容作畫的下午。",
+        "reason": "deadline 延後，當天下午可不受催逼地畫畫，重點是沒有外在壓力。"
+      }
+    },
+    "pairId": "unharried-unhurried-and-untroubled-20261208-0530"
+  },
+  {
+    "id": "unnervingly:in-an-unsettling-way",
+    "word": "unnervingly",
+    "pos": "副詞",
+    "zh": "令人不安地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "unnervingly quiet；unnervingly accurate",
+    "studyExamples": [
+      [
+        "The waiting room was unnervingly quiet.",
+        "候診室安靜得讓人不安。"
+      ],
+      [
+        "The recording sounded unnervingly like my voice even though I had never read those words aloud.",
+        "錄音像我的聲音，像得讓人不安，明明我從未朗讀過那段話。"
+      ]
+    ],
+    "sentence": "The deserted platform was ___ silent; everyone in the group felt uneasy as they waited.",
+    "translation": "荒無人跡的月臺安靜得令人不安；全團的人等候時都覺得不自在。",
+    "reason": "造成不安或緊張的感覺",
+    "other": [
+      [
+        "comfortingly",
+        "令人安心地"
+      ],
+      [
+        "cheerfully",
+        "愉快地"
+      ],
+      [
+        "reassuringly",
+        "令人放心地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The lights flickered ___ as we entered the empty hall.",
+        "translation": "我們走進空蕩的大廳時，燈閃得令人不安。",
+        "reason": "造成不安或緊張的感覺"
+      },
+      "cloze": {
+        "sentence": "The deserted platform was ___ silent; everyone in the group felt uneasy as they waited.",
+        "translation": "荒無人跡的月臺安靜得令人不安；全團的人等候時都覺得不自在。",
+        "reason": "造成不安或緊張的感覺"
+      }
+    },
+    "pairId": "unnervingly-in-an-unsettling-way-20261208-0530"
+  },
+  {
+    "id": "unobtrusiveness:not-drawing-attention",
+    "word": "unobtrusiveness",
+    "pos": "名詞",
+    "zh": "低調不顯眼；不造成干擾",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the unobtrusiveness of + 設計／物件",
+    "studyExamples": [
+      [
+        "I liked the unobtrusiveness of the design.",
+        "我喜歡這個設計低調不顯眼。"
+      ],
+      [
+        "The unobtrusiveness of the small lights let visitors focus on the photographs rather than on the display fixtures.",
+        "小燈不搶眼，讓訪客能專注看照片，而非注意展示器材。"
+      ]
+    ],
+    "sentence": "The designers prized the ___ of the new signs: visitors could find them when needed, but they did not distract from the paintings.",
+    "translation": "設計者看重標牌不顯眼的特質：訪客需要時找得到，又不會分散看畫的注意力。",
+    "reason": "需要時找得到，但不會搶去訪客看畫的注意力。",
+    "other": [
+      [
+        "brightness",
+        "亮度"
+      ],
+      [
+        "prominence",
+        "顯眼"
+      ],
+      [
+        "intrusiveness",
+        "侵擾性"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ of the microphones made the interview feel natural.",
+        "translation": "麥克風不顯眼，訪談感覺很自然。",
+        "reason": "麥克風不顯眼，沒有讓受訪者特別注意錄音設備。"
+      },
+      "cloze": {
+        "sentence": "The designers prized the ___ of the new signs: visitors could find them when needed, but they did not distract from the paintings.",
+        "translation": "設計者看重標牌不顯眼的特質：訪客需要時找得到，又不會分散看畫的注意力。",
+        "reason": "需要時找得到，但不會搶去訪客看畫的注意力。"
+      }
+    },
+    "pairId": "unobtrusiveness-not-drawing-attention-20261208-0530"
+  },
+  {
+    "id": "utilisation:use-of-resources",
+    "word": "utilisation",
+    "pos": "名詞",
+    "zh": "利用；使用率（依語境）",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "resource utilisation；capacity utilisation；英式拼法，美式 utilization",
+    "studyExamples": [
+      [
+        "Room utilisation rose after the change.",
+        "變更後，空間使用率上升了。"
+      ],
+      [
+        "The figures showed uneven utilisation because large rooms stood empty while smaller ones were reserved all day.",
+        "數據顯示使用情況不平均：大房間很空，小房間卻整天有人預訂。"
+      ]
+    ],
+    "sentence": "The report measures room ___ as the percentage of available hours during which each classroom is actually used.",
+    "translation": "報告用實際使用時數占可用時數的百分比衡量教室使用率。",
+    "reason": "設備或空間實際被使用的情況",
+    "other": [
+      [
+        "decoration",
+        "裝飾"
+      ],
+      [
+        "ownership",
+        "所有權"
+      ],
+      [
+        "renovation",
+        "翻修"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The manager tracked the ___ of the shared workshop.",
+        "translation": "管理員追蹤共用工作室的使用情況。",
+        "reason": "設備或空間實際被使用的情況"
+      },
+      "cloze": {
+        "sentence": "The report measures room ___ as the percentage of available hours during which each classroom is actually used.",
+        "translation": "報告用實際使用時數占可用時數的百分比衡量教室使用率。",
+        "reason": "設備或空間實際被使用的情況"
+      }
+    },
+    "pairId": "utilisation-use-of-resources-20261208-0530"
+  },
+  {
+    "id": "venomously:maliciously",
+    "word": "venomously",
+    "pos": "副詞",
+    "zh": "惡毒地；充滿怨恨地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "speak/reply venomously",
+    "studyExamples": [
+      [
+        "He spoke venomously about his rival.",
+        "他談到對手時言辭惡毒。"
+      ],
+      [
+        "She replied venomously to an ordinary request for help, and the rest of the room fell silent.",
+        "有人提出一個普通的求助，她卻語帶惡意地回話，其他人頓時安靜下來。"
+      ]
+    ],
+    "sentence": "When asked about the winner, she replied ___ with a cutting insult instead of a neutral answer.",
+    "translation": "被問到獲勝者時，她沒有中性回答，反而惡毒地說出尖刻的侮辱。",
+    "reason": "帶有強烈敵意或惡意",
+    "other": [
+      [
+        "kindly",
+        "親切地"
+      ],
+      [
+        "neutrally",
+        "中性地"
+      ],
+      [
+        "apologetically",
+        "歉疚地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He spoke ___ about his former business partner.",
+        "translation": "他提到以前的生意夥伴時措辭惡毒。",
+        "reason": "帶有強烈敵意或惡意"
+      },
+      "cloze": {
+        "sentence": "When asked about the winner, she replied ___ with a cutting insult instead of a neutral answer.",
+        "translation": "被問到獲勝者時，她沒有中性回答，反而惡毒地說出尖刻的侮辱。",
+        "reason": "帶有強烈敵意或惡意"
+      }
+    },
+    "pairId": "venomously-maliciously-20261208-0530"
+  },
+  {
+    "id": "vestigially:as-a-remnant",
+    "word": "vestigially",
+    "pos": "副詞",
+    "zh": "作為殘留痕跡；以退化殘跡的形式",
+    "level": 9,
+    "kind": "word",
+    "register": "正式／較少見",
+    "pattern": "persist vestigially；remain vestigially in + 形態",
+    "studyExamples": [
+      [
+        "The old rule survives vestigially.",
+        "那條舊規則只留下些許痕跡。"
+      ],
+      [
+        "The once regular ceremony survives vestigially in a brief announcement at the start of the meeting.",
+        "曾經定期舉行的儀式，如今只以會議開始時一段簡短宣告的形式殘留。"
+      ]
+    ],
+    "sentence": "The language survives ___ in a single greeting, though nobody here speaks it in full anymore.",
+    "translation": "雖然這裡已沒有人完整使用那種語言，它仍在一句問候語裡留下痕跡。",
+    "reason": "只有一個問候語流傳，原本完整的語言並未保留。",
+    "other": [
+      [
+        "unchanged",
+        "原封不動地"
+      ],
+      [
+        "completely",
+        "完整地"
+      ],
+      [
+        "frequently",
+        "頻繁地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The old court ritual survives ___ in a single phrase.",
+        "translation": "舊法庭儀式僅殘留在一句話裡。",
+        "reason": "原先完整的形式現在只留殘跡"
+      },
+      "cloze": {
+        "sentence": "The language survives ___ in a single greeting, though nobody here speaks it in full anymore.",
+        "translation": "雖然這裡已沒有人完整使用那種語言，它仍在一句問候語裡留下痕跡。",
+        "reason": "只有一個問候語流傳，原本完整的語言並未保留。"
+      }
+    },
+    "pairId": "vestigially-as-a-remnant-20261208-0530"
+  },
+  {
+    "id": "on the whole:overall",
+    "word": "on the whole",
+    "pos": "副詞片語",
+    "zh": "總體來說；大致上",
+    "level": 6,
+    "kind": "fixed",
+    "register": "中性",
+    "pattern": "on the whole, + 子句；中性",
+    "studyExamples": [
+      [
+        "On the whole, the trip went well.",
+        "總的來說，這趟旅行很順利。"
+      ],
+      [
+        "On the whole, the new bus timetable suits students, although the earliest trip is still too late for some.",
+        "整體而言，新公車時刻表符合學生需要，不過對有些人來說，最早一班仍太晚。"
+      ]
+    ],
+    "sentence": "___, the concert was a success; the late start was only a minor problem.",
+    "translation": "總體而言，音樂會很成功；開場晚了一點只是小問題。",
+    "reason": "綜合優缺點下總評",
+    "other": [
+      [
+        "for example",
+        "例如"
+      ],
+      [
+        "by accident",
+        "意外地"
+      ],
+      [
+        "at first",
+        "起初"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___, I prefer the new layout despite its smaller kitchen.",
+        "translation": "整體而言，雖然廚房小了一點，我還是比較喜歡新格局。",
+        "reason": "綜合優缺點下總評"
+      },
+      "cloze": {
+        "sentence": "___, the concert was a success; the late start was only a minor problem.",
+        "translation": "總體而言，音樂會很成功；開場晚了一點只是小問題。",
+        "reason": "綜合優缺點下總評"
+      }
+    },
+    "pairId": "on-the-whole-overall-20261208-0530"
+  },
+  {
+    "id": "break the ice:ease-social-tension",
+    "word": "break the ice",
+    "pos": "慣用語",
+    "zh": "打破冷場；緩和初見時的尷尬",
+    "level": 7,
+    "kind": "idiom",
+    "register": "中性",
+    "pattern": "break the ice with + 話題／活動",
+    "studyExamples": [
+      [
+        "A joke helped break the ice.",
+        "一句玩笑打破了冷場。"
+      ],
+      [
+        "To break the ice at the first meeting, the host asked everyone to introduce the person sitting next to them.",
+        "為了讓第一次開會不那麼尷尬，主持人請大家介紹坐在自己旁邊的人。"
+      ]
+    ],
+    "sentence": "Since nobody in the group knew one another, Mari asked an easy question to ___ and get people talking.",
+    "translation": "大家原本互不相識，所以瑪莉問了個簡單的問題打破尷尬，讓大家聊了起來。",
+    "reason": "讓陌生人開始自然互動",
+    "other": [
+      [
+        "change the subject",
+        "轉移話題"
+      ],
+      [
+        "call it a day",
+        "今天到此為止"
+      ],
+      [
+        "miss the point",
+        "沒有理解重點"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The host told a funny story to ___ before the interviews began.",
+        "translation": "訪談開始前，主持人說了個有趣的故事打破冷場。",
+        "reason": "讓陌生人開始自然互動"
+      },
+      "cloze": {
+        "sentence": "Since nobody in the group knew one another, Mari asked an easy question to ___ and get people talking.",
+        "translation": "大家原本互不相識，所以瑪莉問了個簡單的問題打破尷尬，讓大家聊了起來。",
+        "reason": "讓陌生人開始自然互動"
+      }
+    },
+    "pairId": "break-the-ice-ease-social-tension-20261208-0530"
+  },
+  {
+    "id": "dramatic:striking",
+    "word": "dramatic",
+    "pos": "形容詞",
+    "zh": "顯著的；驚人的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a dramatic change/drop",
+    "studyExamples": [
+      [
+        "We saw a dramatic improvement.",
+        "我們看到顯著改善。"
+      ],
+      [
+        "The larger signs led to a dramatic drop in the number of visitors who waited at the wrong entrance.",
+        "改用較大的標誌後，在錯誤入口等候的訪客人數明顯減少。"
+      ]
+    ],
+    "sentence": "There was a ___ reduction in calls after the fix: from nine hundred a day to fewer than forty.",
+    "translation": "修正後電話量顯著減少，從每天九百通降到不到四十通。",
+    "reason": "變化幅度大且清楚可見",
+    "other": [
+      [
+        "slight",
+        "微小的"
+      ],
+      [
+        "unmeasurable",
+        "無法測量的"
+      ],
+      [
+        "nonexistent",
+        "不存在的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A new route brought a ___ improvement in delivery times.",
+        "translation": "新路線讓配送時間有顯著改善。",
+        "reason": "變化幅度大且清楚可見"
+      },
+      "cloze": {
+        "sentence": "There was a ___ reduction in calls after the fix: from nine hundred a day to fewer than forty.",
+        "translation": "修正後電話量顯著減少，從每天九百通降到不到四十通。",
+        "reason": "變化幅度大且清楚可見"
+      }
+    },
+    "pairId": "dramatic-striking-20261208-0600"
+  },
+  {
+    "id": "dramatically:markedly",
+    "word": "dramatically",
+    "pos": "副詞",
+    "zh": "顯著地；劇烈地",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "rise/fall dramatically",
+    "studyExamples": [
+      [
+        "The cost fell dramatically.",
+        "費用大幅下降。"
+      ],
+      [
+        "The time needed to unload the van fell dramatically after we moved the storage racks next to the door.",
+        "把置物架搬到門邊後，貨車卸貨所需的時間大幅縮短。"
+      ]
+    ],
+    "sentence": "Attendance increased ___ overnight, jumping from fifteen people to a hundred by the next morning.",
+    "translation": "出席人數一夜之間大幅攀升，隔天早上已從十五人跳到一百人。",
+    "reason": "隔天人數從十五增到一百，表示幅度大，也不是漸進或平穩上升。",
+    "other": [
+      [
+        "slightly",
+        "稍微地"
+      ],
+      [
+        "gradually",
+        "逐漸地"
+      ],
+      [
+        "steadily",
+        "穩定地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The shop's heating bill fell ___ after the roof was insulated.",
+        "translation": "屋頂隔熱之後，店裡的暖氣費猛降。",
+        "reason": "幅度極大，不是小幅變化"
+      },
+      "cloze": {
+        "sentence": "Attendance increased ___ overnight, jumping from fifteen people to a hundred by the next morning.",
+        "translation": "出席人數一夜之間大幅攀升，隔天早上已從十五人跳到一百人。",
+        "reason": "隔天人數從十五增到一百，表示幅度大，也不是漸進或平穩上升。"
+      }
+    },
+    "pairId": "dramatically-markedly-20261208-0600"
+  },
+  {
+    "id": "draw:make-picture",
+    "word": "draw",
+    "pos": "動詞",
+    "zh": "畫；描繪",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "draw a picture/map；draw with + 工具",
+    "studyExamples": [
+      [
+        "Please draw a circle here.",
+        "請在這裡畫一個圓。"
+      ],
+      [
+        "The teacher drew a map on the board so we could find the entrance without walking around the building.",
+        "老師在白板上畫地圖，讓我們不用繞著建築走就能找到入口。"
+      ]
+    ],
+    "sentence": "Use a pencil to ___ a picture of the front of the house before you start painting.",
+    "translation": "開始上色前，先拿鉛筆畫出房子的正面。",
+    "reason": "用筆畫出線條或圖像",
+    "other": [
+      [
+        "fold",
+        "摺疊"
+      ],
+      [
+        "sing",
+        "唱"
+      ],
+      [
+        "weigh",
+        "秤重"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Can you ___ the route on my notebook cover with this pencil?",
+        "translation": "你能用這支鉛筆把路線畫在我筆記本的封面上嗎？",
+        "reason": "鉛筆和紙面是畫出路線的線索。"
+      },
+      "cloze": {
+        "sentence": "Use a pencil to ___ a picture of the front of the house before you start painting.",
+        "translation": "開始上色前，先拿鉛筆畫出房子的正面。",
+        "reason": "用筆畫出線條或圖像"
+      }
+    },
+    "pairId": "draw-make-picture-20261208-0600"
+  },
+  {
+    "id": "draw:pull",
+    "word": "draw",
+    "pos": "動詞",
+    "zh": "拉；抽出；拉開",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "draw the curtains；draw water from + 來源",
+    "studyExamples": [
+      [
+        "She drew the curtains shut.",
+        "她拉上窗簾。"
+      ],
+      [
+        "He drew the folded letter out of his pocket and read it aloud to his older brother.",
+        "他從口袋抽出摺好的信，念給哥哥聽。"
+      ]
+    ],
+    "sentence": "Reach through the door and ___ the tray gently towards you without tipping it.",
+    "translation": "從門口伸手進去，把托盤輕輕往自己方向拉，別讓它傾斜。",
+    "reason": "朝某一位置或方向拉動",
+    "other": [
+      [
+        "push",
+        "推"
+      ],
+      [
+        "release",
+        "放開"
+      ],
+      [
+        "drop",
+        "丟下"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He tried to ___ the curtain shut by sliding it along the rail.",
+        "translation": "他試著沿著滑軌拉上窗簾。",
+        "reason": "窗簾沿滑軌移動，指用拉的動作把它關上。"
+      },
+      "cloze": {
+        "sentence": "Reach through the door and ___ the tray gently towards you without tipping it.",
+        "translation": "從門口伸手進去，把托盤輕輕往自己方向拉，別讓它傾斜。",
+        "reason": "朝某一位置或方向拉動"
+      }
+    },
+    "pairId": "draw-pull-20261208-0600"
+  },
+  {
+    "id": "draw:attract",
+    "word": "draw",
+    "pos": "動詞",
+    "zh": "吸引；引起",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "draw attention to + 事物；draw a crowd",
+    "studyExamples": [
+      [
+        "The puppet show drew a crowd.",
+        "布偶戲吸引了一群人。"
+      ],
+      [
+        "The notice draws attention to the fact that the riverside gate is now locked earlier on Sundays.",
+        "這張告示提醒大家，現在星期日河畔大門會提早上鎖。"
+      ]
+    ],
+    "sentence": "Put a bright border around the note to ___ attention to the changed departure time.",
+    "translation": "在通知周圍加上醒目的邊框，讓人注意變更的發車時間。",
+    "reason": "把注意力或人群吸引到某處",
+    "other": [
+      [
+        "withdraw",
+        "撤回"
+      ],
+      [
+        "ignore",
+        "忽視"
+      ],
+      [
+        "disperse",
+        "驅散"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Outdoor music can ___ people to the square.",
+        "translation": "戶外音樂可以吸引人群來到廣場。",
+        "reason": "把注意力或人群吸引到某處"
+      },
+      "cloze": {
+        "sentence": "Put a bright border around the note to ___ attention to the changed departure time.",
+        "translation": "在通知周圍加上醒目的邊框，讓人注意變更的發車時間。",
+        "reason": "把注意力或人群吸引到某處"
+      }
+    },
+    "pairId": "draw-attract-20261208-0600"
+  },
+  {
+    "id": "draw:tie",
+    "word": "draw",
+    "pos": "名詞",
+    "zh": "平手；和局",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "end in a draw；a draw against + 對手",
+    "studyExamples": [
+      [
+        "The match ended in a draw.",
+        "比賽以平手收場。"
+      ],
+      [
+        "Both sides scored in the final minute of added time, so the derby still ended in a draw.",
+        "雙方都在補時的最後一分鐘進球，因此這場同城對決依然以和局告終。"
+      ]
+    ],
+    "sentence": "Both teams scored two goals, so the match ended in a ___ rather than a win for either side.",
+    "translation": "兩隊各進兩球，比賽因此以平手結束，雙方都沒有獲勝。",
+    "reason": "雙方分數相同沒有勝負",
+    "other": [
+      [
+        "defeat",
+        "落敗"
+      ],
+      [
+        "forfeit",
+        "棄權"
+      ],
+      [
+        "playoff",
+        "附加賽"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Neither side won because the first match finished in a ___.",
+        "translation": "第一場比賽打成平手，雙方都沒贏。",
+        "reason": "雙方都未獲勝且正常完賽，這裡的 draw 指和局。"
+      },
+      "cloze": {
+        "sentence": "Both teams scored two goals, so the match ended in a ___ rather than a win for either side.",
+        "translation": "兩隊各進兩球，比賽因此以平手結束，雙方都沒有獲勝。",
+        "reason": "雙方分數相同沒有勝負"
+      }
+    },
+    "pairId": "draw-tie-20261208-0600"
+  },
+  {
+    "id": "dream:sleep-experience",
+    "word": "dream",
+    "pos": "名詞",
+    "zh": "夢",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "have a dream about + 事物；in a dream",
+    "studyExamples": [
+      [
+        "I had a strange dream.",
+        "我做了一個奇怪的夢。"
+      ],
+      [
+        "In her dream the tram travelled straight into the library and stopped beside the returns desk.",
+        "她夢到電車直接開進圖書館，停在還書櫃臺旁。"
+      ]
+    ],
+    "sentence": "When Lia woke up, she wrote down the strange ___ she had while asleep.",
+    "translation": "莉雅醒來後，把睡著時做的怪夢記下來。",
+    "reason": "在睡眠中出現的經歷",
+    "other": [
+      [
+        "plan",
+        "計畫"
+      ],
+      [
+        "rumour",
+        "謠言"
+      ],
+      [
+        "appointment",
+        "預約"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In my ___ the hotel floated down a river.",
+        "translation": "我夢到那間旅館沿著河漂走了。",
+        "reason": "在睡眠中出現的經歷"
+      },
+      "cloze": {
+        "sentence": "When Lia woke up, she wrote down the strange ___ she had while asleep.",
+        "translation": "莉雅醒來後，把睡著時做的怪夢記下來。",
+        "reason": "在睡眠中出現的經歷"
+      }
+    },
+    "pairId": "dream-sleep-experience-20261208-0600"
+  },
+  {
+    "id": "dream:aspiration",
+    "word": "dream",
+    "pos": "名詞",
+    "zh": "夢想；理想",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a dream of + V-ing；a dream comes true",
+    "studyExamples": [
+      [
+        "Her dream was to teach music.",
+        "她的夢想是教音樂。"
+      ],
+      [
+        "After years of saving, he finally realised his dream of turning the closed post office into a café.",
+        "存錢多年後，他終於實現夢想，把歇業的郵局改成咖啡館。"
+      ]
+    ],
+    "sentence": "After decades of saving, he finally fulfilled his childhood ___ of owning a farm.",
+    "translation": "存錢幾十年後，他終於實現童年夢想，擁有一座農場。",
+    "reason": "長期想實現的心願",
+    "other": [
+      [
+        "fear",
+        "恐懼"
+      ],
+      [
+        "habit",
+        "習慣"
+      ],
+      [
+        "complaint",
+        "抱怨"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her ___ was to open a tiny bookshop.",
+        "translation": "她夢想開一家小書店。",
+        "reason": "長期想實現的心願"
+      },
+      "cloze": {
+        "sentence": "After decades of saving, he finally fulfilled his childhood ___ of owning a farm.",
+        "translation": "存錢幾十年後，他終於實現童年夢想，擁有一座農場。",
+        "reason": "長期想實現的心願"
+      }
+    },
+    "pairId": "dream-aspiration-20261208-0600"
+  },
+  {
+    "id": "dream:imagine-while-sleeping",
+    "word": "dream",
+    "pos": "動詞",
+    "zh": "夢見；做夢",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dream about/of + 事物；dream that + 子句",
+    "studyExamples": [
+      [
+        "I dreamed that I could fly.",
+        "我夢見自己會飛。"
+      ],
+      [
+        "Lina dreamed about missing the ferry even though she had already put the ticket beside her keys.",
+        "莉娜把票放在鑰匙旁了，卻還是夢見自己錯過渡輪。"
+      ]
+    ],
+    "sentence": "I often ___ about houses with too many doors, then wake up wondering why I was in them.",
+    "translation": "我常夢到門多得奇怪的房子，醒來就想自己怎麼會出現在裡面。",
+    "reason": "睡著時在腦中經歷的情景",
+    "other": [
+      [
+        "complain",
+        "抱怨"
+      ],
+      [
+        "read",
+        "閱讀"
+      ],
+      [
+        "argue",
+        "爭論"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Sometimes I ___ about my first classroom, then wake up thinking I am still there.",
+        "translation": "我有時夢見第一間教室，醒來時還以為自己仍在那裡。",
+        "reason": "醒來才發覺情景並不是真的，表示睡覺時做夢。"
+      },
+      "cloze": {
+        "sentence": "I often ___ about houses with too many doors, then wake up wondering why I was in them.",
+        "translation": "我常夢到門多得奇怪的房子，醒來就想自己怎麼會出現在裡面。",
+        "reason": "睡著時在腦中經歷的情景"
+      }
+    },
+    "pairId": "dream-imagine-while-sleeping-20261208-0600"
+  },
+  {
+    "id": "dress:garment",
+    "word": "dress",
+    "pos": "名詞",
+    "zh": "洋裝；連身裙",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "wear a dress；a dress with + 特徵",
+    "studyExamples": [
+      [
+        "She wore a blue dress.",
+        "她穿一件藍色洋裝。"
+      ],
+      [
+        "I chose a dress with deep pockets so I could take my ticket and keys without carrying a bag.",
+        "我挑了一件口袋很深的洋裝，帶票券和鑰匙就不必另外拿包包。"
+      ]
+    ],
+    "sentence": "The seamstress made a sleeveless ___ that combined the fitted top and pleated skirt into one garment.",
+    "translation": "裁縫師做了一件無袖連身裙，把合身上身和百褶裙縫成一件。",
+    "reason": "上半身和裙身連在一起的衣物",
+    "other": [
+      [
+        "blouse",
+        "女用上衣"
+      ],
+      [
+        "coat",
+        "外套"
+      ],
+      [
+        "scarf",
+        "圍巾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her green ___ reached just below her knees.",
+        "translation": "她的綠色洋裝長到膝蓋下方一點。",
+        "reason": "上半身和裙身連在一起的衣物"
+      },
+      "cloze": {
+        "sentence": "The seamstress made a sleeveless ___ that combined the fitted top and pleated skirt into one garment.",
+        "translation": "裁縫師做了一件無袖連身裙，把合身上身和百褶裙縫成一件。",
+        "reason": "上半身和裙身連在一起的衣物"
+      }
+    },
+    "pairId": "dress-garment-20261208-0600"
+  },
+  {
+    "id": "dress:put-clothes-on",
+    "word": "dress",
+    "pos": "動詞",
+    "zh": "穿衣；替……穿衣",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dress oneself；dress for + 場合；get dressed",
+    "studyExamples": [
+      [
+        "I dressed for the party.",
+        "我換好衣服準備赴宴。"
+      ],
+      [
+        "We dressed in layers because the early bus was cold but the hall would be warm by lunchtime.",
+        "我們穿了好幾層衣服，因為早班公車很冷，但大廳到午餐時間就會暖起來。"
+      ]
+    ],
+    "sentence": "You need to ___ in warm layers before going out into the snow.",
+    "translation": "出門走到雪地前，要穿上幾層保暖衣服。",
+    "reason": "把衣服穿到身上",
+    "other": [
+      [
+        "bathe",
+        "洗澡"
+      ],
+      [
+        "undress",
+        "脫衣"
+      ],
+      [
+        "stretch",
+        "伸展"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He had to ___ quickly to catch the train.",
+        "translation": "為了趕火車，他得趕緊穿好衣服。",
+        "reason": "把衣服穿到身上"
+      },
+      "cloze": {
+        "sentence": "You need to ___ in warm layers before going out into the snow.",
+        "translation": "出門走到雪地前，要穿上幾層保暖衣服。",
+        "reason": "把衣服穿到身上"
+      }
+    },
+    "pairId": "dress-put-clothes-on-20261208-0600"
+  },
+  {
+    "id": "drink:consume-liquid",
+    "word": "drink",
+    "pos": "動詞",
+    "zh": "喝；飲用",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drink water；drink from + 容器",
+    "studyExamples": [
+      [
+        "I always drink water first.",
+        "我一定先喝水。"
+      ],
+      [
+        "The hikers stopped at the shelter to drink from their bottles before climbing the last stretch.",
+        "健行的人在休息棚停下來，先喝水壺裡的水，再爬最後一段。"
+      ]
+    ],
+    "sentence": "After the run, sit in the shade and ___ plenty of water to replace the fluid you lost.",
+    "translation": "跑完步後坐在陰涼處多喝水，補充流失的水分。",
+    "reason": "把液體喝進去",
+    "other": [
+      [
+        "pour",
+        "倒出"
+      ],
+      [
+        "boil",
+        "煮沸"
+      ],
+      [
+        "spill",
+        "弄灑"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We could ___ from the water bottles by the door.",
+        "translation": "我們可以喝門旁水壺裡的水。",
+        "reason": "把液體喝進去"
+      },
+      "cloze": {
+        "sentence": "After the run, sit in the shade and ___ plenty of water to replace the fluid you lost.",
+        "translation": "跑完步後坐在陰涼處多喝水，補充流失的水分。",
+        "reason": "把液體喝進去"
+      }
+    },
+    "pairId": "drink-consume-liquid-20261208-0600"
+  },
+  {
+    "id": "drink:beverage",
+    "word": "drink",
+    "pos": "名詞",
+    "zh": "飲料；一杯飲品",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a cold drink；order a drink",
+    "studyExamples": [
+      [
+        "He ordered a cold drink.",
+        "他點了一杯冷飲。"
+      ],
+      [
+        "The ticket includes a hot drink in the waiting room, where there is a shelf of old magazines.",
+        "票價包含候車室的一杯熱飲，候車室裡有一架舊雜誌。"
+      ]
+    ],
+    "sentence": "The voucher covers one ___ from the beverage list, such as tea or orange juice.",
+    "translation": "這張券包含飲料單上的一杯飲品，例如茶或柳橙汁。",
+    "reason": "可飲用的液體；一杯飲品",
+    "other": [
+      [
+        "snack",
+        "點心"
+      ],
+      [
+        "plate",
+        "盤子"
+      ],
+      [
+        "receipt",
+        "收據"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "May I bring you a ___ while you wait?",
+        "translation": "等候時要不要幫你拿一杯飲料？",
+        "reason": "可飲用的液體；一杯飲品"
+      },
+      "cloze": {
+        "sentence": "The voucher covers one ___ from the beverage list, such as tea or orange juice.",
+        "translation": "這張券包含飲料單上的一杯飲品，例如茶或柳橙汁。",
+        "reason": "可飲用的液體；一杯飲品"
+      }
+    },
+    "pairId": "drink-beverage-20261208-0600"
+  },
+  {
+    "id": "drive:operate-vehicle",
+    "word": "drive",
+    "pos": "動詞",
+    "zh": "開車；駕駛",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drive to + 地點；drive someone home",
+    "studyExamples": [
+      [
+        "Can you drive me home?",
+        "你能開車載我回家嗎？"
+      ],
+      [
+        "We decided to drive to the station instead of waiting for the slow bus in the rain.",
+        "我們決定開車去車站，不在雨中等那班很慢的公車。"
+      ]
+    ],
+    "sentence": "Because the buses stop running early, I'll ___ you home in my car after the performance.",
+    "translation": "因為公車很早就收班，演出結束後我會開車送你回家。",
+    "reason": "in my car 和 you home 指開車把對方送到家。",
+    "other": [
+      [
+        "follow",
+        "跟隨"
+      ],
+      [
+        "phone",
+        "打電話給"
+      ],
+      [
+        "meet",
+        "見面"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He does not like to ___ his car when the roads are icy.",
+        "translation": "路面結冰時，他不喜歡開車。",
+        "reason": "car 和 roads 使「駕駛車輛」義明確。"
+      },
+      "cloze": {
+        "sentence": "Because the buses stop running early, I'll ___ you home in my car after the performance.",
+        "translation": "因為公車很早就收班，演出結束後我會開車送你回家。",
+        "reason": "in my car 和 you home 指開車把對方送到家。"
+      }
+    },
+    "pairId": "drive-operate-vehicle-20261208-0600"
+  },
+  {
+    "id": "drive:cause-change",
+    "word": "drive",
+    "pos": "動詞",
+    "zh": "帶動；推動；迫使",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drive demand/prices；drive someone to + 動作",
+    "studyExamples": [
+      [
+        "High costs drove prices up.",
+        "成本高把價格推升了。"
+      ],
+      [
+        "A series of power failures drove the landlord to replace the wiring throughout the old building.",
+        "一連串停電迫使房東更換整棟老建築的線路。"
+      ]
+    ],
+    "sentence": "A shortage of building materials can ___ up the final price of a house, because builders pass the added cost on to buyers.",
+    "translation": "建材短缺可能推高房屋的最終價格，因為建商會把增加的成本轉嫁給買方。",
+    "reason": "建材短缺造成買方支付更高價格；drive up 表示推高。",
+    "other": [
+      [
+        "reduce",
+        "減少"
+      ],
+      [
+        "limit",
+        "限制"
+      ],
+      [
+        "freeze",
+        "凍結"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Cheaper repairs could ___ more people to keep their old appliances longer.",
+        "translation": "維修費變低，可能促使更多人把舊家電多用幾年。",
+        "reason": "造成趨勢或促使行為發生"
+      },
+      "cloze": {
+        "sentence": "A shortage of building materials can ___ up the final price of a house, because builders pass the added cost on to buyers.",
+        "translation": "建材短缺可能推高房屋的最終價格，因為建商會把增加的成本轉嫁給買方。",
+        "reason": "建材短缺造成買方支付更高價格；drive up 表示推高。"
+      }
+    },
+    "pairId": "drive-cause-change-20261208-0600"
+  },
+  {
+    "id": "drive:journey",
+    "word": "drive",
+    "pos": "名詞",
+    "zh": "開車行程；開車兜風",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "go for a drive；a two-hour drive",
+    "studyExamples": [
+      [
+        "The lake is a short drive away.",
+        "開車一下就會到湖邊。"
+      ],
+      [
+        "We went for a drive along the coast after dinner to see the lights on the far side of the bay.",
+        "晚餐後我們沿海岸開車兜風，看海灣另一側的燈火。"
+      ]
+    ],
+    "sentence": "We went for a ___ along the seafront, staying in the car until we reached the lighthouse.",
+    "translation": "我們開車沿濱海地帶兜風，一直坐在車上，直到抵達燈塔。",
+    "reason": "乘車行經某路線或開車兜風",
+    "other": [
+      [
+        "stroll",
+        "散步"
+      ],
+      [
+        "swim",
+        "游泳"
+      ],
+      [
+        "hike",
+        "健行"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It's a pleasant ___ through the orchard district.",
+        "translation": "開車穿過果園區是一段愉快的路程。",
+        "reason": "乘車行經某路線或開車兜風"
+      },
+      "cloze": {
+        "sentence": "We went for a ___ along the seafront, staying in the car until we reached the lighthouse.",
+        "translation": "我們開車沿濱海地帶兜風，一直坐在車上，直到抵達燈塔。",
+        "reason": "乘車行經某路線或開車兜風"
+      }
+    },
+    "pairId": "drive-journey-20261208-0600"
+  },
+  {
+    "id": "driver:vehicle-operator",
+    "word": "driver",
+    "pos": "名詞",
+    "zh": "駕駛人；司機",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a bus driver；a learner driver",
+    "studyExamples": [
+      [
+        "The driver stopped at the gate.",
+        "司機把車停在大門口。"
+      ],
+      [
+        "The driver checked both mirrors before moving the car away from the crowded pavement.",
+        "駕駛確認兩側照後鏡之後，才把車開離擁擠的人行道旁。"
+      ]
+    ],
+    "sentence": "The bus ___ at the wheel checked the mirrors before reversing into the depot.",
+    "translation": "握著方向盤的公車司機在倒車進站前先看了照後鏡。",
+    "reason": "駕駛車輛的人",
+    "other": [
+      [
+        "passenger",
+        "乘客"
+      ],
+      [
+        "ticket inspector",
+        "查票員"
+      ],
+      [
+        "pedestrian",
+        "行人"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The bus ___ waited at the wheel until all the passengers were seated.",
+        "translation": "公車司機坐在駕駛座上等所有乘客坐好。",
+        "reason": "坐在方向盤前的是駕駛，不是查票員或乘客。"
+      },
+      "cloze": {
+        "sentence": "The bus ___ at the wheel checked the mirrors before reversing into the depot.",
+        "translation": "握著方向盤的公車司機在倒車進站前先看了照後鏡。",
+        "reason": "駕駛車輛的人"
+      }
+    },
+    "pairId": "driver-vehicle-operator-20261208-0600"
+  },
+  {
+    "id": "driver:cause",
+    "word": "driver",
+    "pos": "名詞",
+    "zh": "推動因素；驅動力",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a key driver of + 現象",
+    "studyExamples": [
+      [
+        "Cost is a driver of change.",
+        "成本是推動變革的因素。"
+      ],
+      [
+        "The researchers found that convenience, rather than price, was the main driver of customers' decisions.",
+        "研究人員發現，顧客決策最主要取決於方便程度，而不是價格。"
+      ]
+    ],
+    "sentence": "The survey identified convenience as the main ___ of customer loyalty: people kept returning because the location was easy to reach.",
+    "translation": "調查認為方便是顧客忠誠度的主要因素：大家一再光顧，是因為地點容易到達。",
+    "reason": "影響結果的主要推動因素",
+    "other": [
+      [
+        "barrier",
+        "障礙"
+      ],
+      [
+        "consequence",
+        "結果"
+      ],
+      [
+        "measure",
+        "衡量方式"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The price of tickets is a major ___ of demand.",
+        "translation": "票價是左右需求的重要因素。",
+        "reason": "影響結果的主要推動因素"
+      },
+      "cloze": {
+        "sentence": "The survey identified convenience as the main ___ of customer loyalty: people kept returning because the location was easy to reach.",
+        "translation": "調查認為方便是顧客忠誠度的主要因素：大家一再光顧，是因為地點容易到達。",
+        "reason": "影響結果的主要推動因素"
+      }
+    },
+    "pairId": "driver-cause-20261208-0600"
+  },
+  {
+    "id": "drop:fall",
+    "word": "drop",
+    "pos": "動詞",
+    "zh": "落下；下降；使掉落",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "drop to/by + 數值；drop something",
+    "studyExamples": [
+      [
+        "Don't drop the glass.",
+        "別讓玻璃杯掉下去。"
+      ],
+      [
+        "Temperatures can drop below zero soon after sunset when the sky is clear and the wind dies down.",
+        "天空晴朗、風停後，氣溫可能在日落後不久降到零度以下。"
+      ]
+    ],
+    "sentence": "Hold the bowl with both hands so you don't ___ it onto the tiled floor.",
+    "translation": "雙手拿住碗，才不會讓它掉到磁磚地上。",
+    "reason": "往下落或使東西掉下去",
+    "other": [
+      [
+        "lift",
+        "舉起"
+      ],
+      [
+        "raise",
+        "提高"
+      ],
+      [
+        "catch",
+        "接住"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The temperature could ___ below freezing after the sun goes down.",
+        "translation": "太陽下山後，氣溫可能降到冰點以下。",
+        "reason": "below freezing 表示降到較低的數值。"
+      },
+      "cloze": {
+        "sentence": "Hold the bowl with both hands so you don't ___ it onto the tiled floor.",
+        "translation": "雙手拿住碗，才不會讓它掉到磁磚地上。",
+        "reason": "往下落或使東西掉下去"
+      }
+    },
+    "pairId": "drop-fall-20261208-0600"
+  },
+  {
+    "id": "drop:small-amount-liquid",
+    "word": "drop",
+    "pos": "名詞",
+    "zh": "一滴；液滴",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a drop of + 液體；a single drop；雨滴多用 raindrop",
+    "studyExamples": [
+      [
+        "Add a drop of oil.",
+        "加一滴油。"
+      ],
+      [
+        "A drop of ink fell onto the wooden desk and left a small blue mark beside the notebook.",
+        "一滴墨水落在木桌上，在筆記本旁留下小小的藍色痕跡。"
+      ]
+    ],
+    "sentence": "Place one tiny ___ of water on the microscope slide instead of pouring out the whole cup.",
+    "translation": "在顯微鏡載玻片上滴一小滴水，不要把整杯倒出來。",
+    "reason": "顯微鏡載玻片只需要一滴液體，非水流或水窪。",
+    "other": [
+      [
+        "stream",
+        "水流"
+      ],
+      [
+        "pool",
+        "水窪"
+      ],
+      [
+        "crystal",
+        "晶體"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ of tea landed on my cuff.",
+        "translation": "一滴茶落在我的袖口。",
+        "reason": "液體凝聚的一小滴"
+      },
+      "cloze": {
+        "sentence": "Place one tiny ___ of water on the microscope slide instead of pouring out the whole cup.",
+        "translation": "在顯微鏡載玻片上滴一小滴水，不要把整杯倒出來。",
+        "reason": "顯微鏡載玻片只需要一滴液體，非水流或水窪。"
+      }
+    },
+    "pairId": "drop-small-amount-liquid-20261208-0600"
+  },
+  {
+    "id": "drop:decline",
+    "word": "drop",
+    "pos": "名詞",
+    "zh": "減少；下降",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a drop in + 數據；a drop of + 幅度",
+    "studyExamples": [
+      [
+        "There was a drop in attendance.",
+        "出席人數下降了。"
+      ],
+      [
+        "A fifteen percent drop in food waste persuaded the cafeteria to keep serving smaller portions.",
+        "食物浪費減少百分之十五後，員工餐廳決定繼續供應較小的份量。"
+      ]
+    ],
+    "sentence": "Attendance went from fifty last week to twenty this week, a ___ of thirty people.",
+    "translation": "出席人數從上週的五十人降到本週的二十人，共減少三十人。",
+    "reason": "出席人數由五十變二十，變少三十，是 a drop。",
+    "other": [
+      [
+        "rise",
+        "增加"
+      ],
+      [
+        "gain",
+        "增量"
+      ],
+      [
+        "total",
+        "總數"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A slight ___ in prices brought a few customers back.",
+        "translation": "價格略微下跌，讓一些顧客回來了。",
+        "reason": "數量相較於之前減少的幅度"
+      },
+      "cloze": {
+        "sentence": "Attendance went from fifty last week to twenty this week, a ___ of thirty people.",
+        "translation": "出席人數從上週的五十人降到本週的二十人，共減少三十人。",
+        "reason": "出席人數由五十變二十，變少三十，是 a drop。"
+      }
+    },
+    "pairId": "drop-decline-20261208-0600"
+  },
+  {
+    "id": "drug:medicine",
+    "word": "drug",
+    "pos": "名詞",
+    "zh": "藥物",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "prescribe a drug；a drug for + 病症",
+    "studyExamples": [
+      [
+        "The drug reduces swelling.",
+        "這種藥物能減輕腫脹。"
+      ],
+      [
+        "The clinic explained how often to take the drug and which side effects should be reported.",
+        "診所說明應多久服藥一次，以及哪些副作用需要通報。"
+      ]
+    ],
+    "sentence": "The pharmacist explained that the prescribed ___ treats the condition and must be used as directed.",
+    "translation": "藥師說明處方藥是用來治療這項病症，必須依指示使用。",
+    "reason": "醫療上使用的藥物",
+    "other": [
+      [
+        "appointment",
+        "預約"
+      ],
+      [
+        "bandage",
+        "繃帶"
+      ],
+      [
+        "diagnosis",
+        "診斷"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The clinic is comparing a new ___ with the usual treatment.",
+        "translation": "診所正在比較一種新藥和常用的治療方式。",
+        "reason": "醫療上使用的藥物"
+      },
+      "cloze": {
+        "sentence": "The pharmacist explained that the prescribed ___ treats the condition and must be used as directed.",
+        "translation": "藥師說明處方藥是用來治療這項病症，必須依指示使用。",
+        "reason": "醫療上使用的藥物"
+      }
+    },
+    "pairId": "drug-medicine-20261208-0600"
+  },
+  {
+    "id": "dry:without-moisture",
+    "word": "dry",
+    "pos": "形容詞",
+    "zh": "乾的；乾燥的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "keep something dry；dry weather",
+    "studyExamples": [
+      [
+        "The towels are still dry.",
+        "這些毛巾還是乾的。"
+      ],
+      [
+        "Keep the spare matches in a dry pocket so they will still light after you cross the stream.",
+        "把備用火柴放在乾燥的口袋裡，這樣過溪之後還能點得著。"
+      ]
+    ],
+    "sentence": "Put the paper labels in a ___ cupboard where they cannot come into contact with moisture.",
+    "translation": "把紙標籤放入乾燥的櫃子，不要讓它們接觸到水氣。",
+    "reason": "沒有水分或潮氣",
+    "other": [
+      [
+        "damp",
+        "潮濕的"
+      ],
+      [
+        "soaked",
+        "濕透的"
+      ],
+      [
+        "humid",
+        "濕氣重的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Are the socks ___ enough to pack?",
+        "translation": "襪子夠乾、能收進行李了嗎？",
+        "reason": "沒有水分或潮氣"
+      },
+      "cloze": {
+        "sentence": "Put the paper labels in a ___ cupboard where they cannot come into contact with moisture.",
+        "translation": "把紙標籤放入乾燥的櫃子，不要讓它們接觸到水氣。",
+        "reason": "沒有水分或潮氣"
+      }
+    },
+    "pairId": "dry-without-moisture-20261208-0600"
+  },
+  {
+    "id": "dry:remove-moisture",
+    "word": "dry",
+    "pos": "動詞",
+    "zh": "弄乾；乾燥",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dry clothes；dry out；let something dry",
+    "studyExamples": [
+      [
+        "Let the paint dry first.",
+        "先讓油漆乾。"
+      ],
+      [
+        "We hung the wet map over the radiator to dry it before folding it back into the pocket.",
+        "我們把濕地圖掛在暖氣片上晾乾，才摺起來放回口袋。"
+      ]
+    ],
+    "sentence": "Use a clean towel to ___ the dripping tray so no water is left on it.",
+    "translation": "用乾淨毛巾把滴水的托盤擦乾，不要留下水。",
+    "reason": "去除表面的水分",
+    "other": [
+      [
+        "soak",
+        "浸濕"
+      ],
+      [
+        "dampen",
+        "弄潮"
+      ],
+      [
+        "splash",
+        "潑水"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Let's ___ the cups before putting them away.",
+        "translation": "先把杯子擦乾再收吧。",
+        "reason": "去除表面的水分"
+      },
+      "cloze": {
+        "sentence": "Use a clean towel to ___ the dripping tray so no water is left on it.",
+        "translation": "用乾淨毛巾把滴水的托盤擦乾，不要留下水。",
+        "reason": "去除表面的水分"
+      }
+    },
+    "pairId": "dry-remove-moisture-20261208-0600"
+  },
+  {
+    "id": "due:expected",
+    "word": "due",
+    "pos": "形容詞",
+    "zh": "預定的；到期的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "due to arrive；be due on/by + 時間",
+    "studyExamples": [
+      [
+        "The payment is due tomorrow.",
+        "款項明天到期。"
+      ],
+      [
+        "The ferry is due to leave at six, but passengers with bicycles should arrive half an hour earlier.",
+        "渡輪預計六點出發，但帶自行車的乘客應提早半小時抵達。"
+      ]
+    ],
+    "sentence": "Our flight is ___ to land at ten, according to the published schedule.",
+    "translation": "依公告班表，我們的班機預定十點降落。",
+    "reason": "已安排在某個時間發生或截止",
+    "other": [
+      [
+        "late",
+        "遲到的"
+      ],
+      [
+        "unlikely",
+        "不太可能的"
+      ],
+      [
+        "cancelled",
+        "已取消的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The report is ___ at the start of class.",
+        "translation": "報告要在上課開始時繳交。",
+        "reason": "已安排在某個時間發生或截止"
+      },
+      "cloze": {
+        "sentence": "Our flight is ___ to land at ten, according to the published schedule.",
+        "translation": "依公告班表，我們的班機預定十點降落。",
+        "reason": "已安排在某個時間發生或截止"
+      }
+    },
+    "pairId": "due-expected-20261208-0600"
+  },
+  {
+    "id": "during:within-time",
+    "word": "during",
+    "pos": "介係詞",
+    "zh": "在……期間；在……的過程中",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "during + 時段／活動；在期間內某時或整段時間。接名詞，與 while + 子句區別",
+    "studyExamples": [
+      [
+        "We talked during the break.",
+        "我們在休息時聊天。"
+      ],
+      [
+        "During the museum renovation, visitors could collect borrowed equipment from a side entrance on Park Street.",
+        "博物館整修期間，訪客可以到公園街的側門領取借用的器材。"
+      ]
+    ],
+    "sentence": "The power went out twice ___ the concert itself, not before it began or after it ended.",
+    "translation": "演出期間停電兩次，不是在開演前或結束後。",
+    "reason": "兩次停電發生於演出期間內，不一定持續整場。",
+    "other": [
+      [
+        "before",
+        "之前"
+      ],
+      [
+        "after",
+        "之後"
+      ],
+      [
+        "outside",
+        "在……之外"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The doors stayed locked ___ the break and reopened as soon as it ended.",
+        "translation": "休息期間門一直鎖著，休息一結束就重新打開。",
+        "reason": "鎖門狀態持續於休息這段時間。"
+      },
+      "cloze": {
+        "sentence": "The power went out twice ___ the concert itself, not before it began or after it ended.",
+        "translation": "演出期間停電兩次，不是在開演前或結束後。",
+        "reason": "兩次停電發生於演出期間內，不一定持續整場。"
+      }
+    },
+    "pairId": "during-within-time-20261208-0600"
+  },
+  {
+    "id": "dust:fine-particles",
+    "word": "dust",
+    "pos": "名詞",
+    "zh": "灰塵；塵土",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a layer of dust；covered in dust",
+    "studyExamples": [
+      [
+        "Dust covered the old desk.",
+        "舊書桌上覆滿灰塵。"
+      ],
+      [
+        "Dust had built up around the unopened parcel, so lifting it exposed a clean rectangle on the shelf.",
+        "未拆封的包裹周圍積了灰，拿起它才露出架上一塊乾淨的長方形。"
+      ]
+    ],
+    "sentence": "Renovations filled the air with fine ___ that settled later on tables and shelves.",
+    "translation": "整修讓空中充滿細灰，後來灰塵落在桌面和架子上。",
+    "reason": "空氣漂浮或附著於表面的細小乾燥顆粒",
+    "other": [
+      [
+        "steam",
+        "蒸氣"
+      ],
+      [
+        "dew",
+        "露水"
+      ],
+      [
+        "ink",
+        "墨水"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A thin layer of ___ lay over the unused window frame.",
+        "translation": "沒在用的窗框上積著一層薄灰。",
+        "reason": "空氣漂浮或附著於表面的細小乾燥顆粒"
+      },
+      "cloze": {
+        "sentence": "Renovations filled the air with fine ___ that settled later on tables and shelves.",
+        "translation": "整修讓空中充滿細灰，後來灰塵落在桌面和架子上。",
+        "reason": "空氣漂浮或附著於表面的細小乾燥顆粒"
+      }
+    },
+    "pairId": "dust-fine-particles-20261208-0600"
+  },
+  {
+    "id": "duty:responsibility",
+    "word": "duty",
+    "pos": "名詞",
+    "zh": "責任；職責",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "have a duty to + 動詞；on duty = 正在值勤",
+    "studyExamples": [
+      [
+        "It's my duty to lock up.",
+        "鎖門是我的職責。"
+      ],
+      [
+        "The volunteers take turns being on duty at the front desk so everyone can attend part of the event.",
+        "志工輪流在櫃臺值班，這樣每個人都能參加一部分活動。"
+      ]
+    ],
+    "sentence": "The contract requires the caretaker to lock every gate each evening, so it is his ___ to check them before leaving.",
+    "translation": "契約要求管理員每晚鎖上所有大門，因此離開前逐一確認是他的職責。",
+    "reason": "requires 明確表示要求履行的義務，不只是得到許可。",
+    "other": [
+      [
+        "prohibition",
+        "禁令"
+      ],
+      [
+        "reward",
+        "獎賞"
+      ],
+      [
+        "permission",
+        "許可"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It was his ___ to turn off the lights at night.",
+        "translation": "晚上關燈是他的職責。",
+        "reason": "角色或協議要求履行的責任"
+      },
+      "cloze": {
+        "sentence": "The contract requires the caretaker to lock every gate each evening, so it is his ___ to check them before leaving.",
+        "translation": "契約要求管理員每晚鎖上所有大門，因此離開前逐一確認是他的職責。",
+        "reason": "requires 明確表示要求履行的義務，不只是得到許可。"
+      }
+    },
+    "pairId": "duty-responsibility-20261208-0600"
+  },
+  {
+    "id": "duty:tax",
+    "word": "duty",
+    "pos": "名詞",
+    "zh": "關稅；特定稅費",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "import duty；pay duty on + 物品",
+    "studyExamples": [
+      [
+        "We paid duty on the goods.",
+        "我們為這些貨物繳了關稅。"
+      ],
+      [
+        "Before you order a machine from overseas, check whether the price already includes any import duty.",
+        "從海外訂購機器前，先確認價格是否已經包含進口關稅。"
+      ]
+    ],
+    "sentence": "When the parcel arrived from overseas, customs collected an import ___ on the equipment.",
+    "translation": "海外包裹抵達時，海關向這件器材徵收進口關稅。",
+    "reason": "海關就進口貨物徵收的稅",
+    "other": [
+      [
+        "deposit",
+        "押金"
+      ],
+      [
+        "warranty",
+        "保固"
+      ],
+      [
+        "donation",
+        "捐款"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The goods were subject to import ___.",
+        "translation": "這批貨物須繳進口關稅。",
+        "reason": "海關就進口貨物徵收的稅"
+      },
+      "cloze": {
+        "sentence": "When the parcel arrived from overseas, customs collected an import ___ on the equipment.",
+        "translation": "海外包裹抵達時，海關向這件器材徵收進口關稅。",
+        "reason": "海關就進口貨物徵收的稅"
+      }
+    },
+    "pairId": "duty-tax-20261208-0600"
+  },
+  {
+    "id": "skate:glide-on-skates",
+    "word": "skate",
+    "pos": "動詞",
+    "zh": "溜冰；滑冰；滑行",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "skate on ice；go skating",
+    "studyExamples": [
+      [
+        "Can you skate backwards?",
+        "你會倒著滑冰嗎？"
+      ],
+      [
+        "We learned to skate on the rink during a quiet morning session when there was plenty of space.",
+        "我們選了早上人少、空間充足的時段，在溜冰場學滑冰。"
+      ]
+    ],
+    "sentence": "She put on boots with blades to ___ across the ice rink rather than walk around it.",
+    "translation": "她穿上有冰刀的冰鞋，要滑過溜冰場，而不是繞過去。",
+    "reason": "冰刀和冰面說明是滑冰。",
+    "other": [
+      [
+        "row",
+        "划船"
+      ],
+      [
+        "cycle",
+        "騎自行車"
+      ],
+      [
+        "crawl",
+        "爬行"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The twins wanted to ___ on the frozen pond.",
+        "translation": "雙胞胎想在結冰的池塘上溜冰。",
+        "reason": "用冰刀在冰面滑行"
+      },
+      "cloze": {
+        "sentence": "She put on boots with blades to ___ across the ice rink rather than walk around it.",
+        "translation": "她穿上有冰刀的冰鞋，要滑過溜冰場，而不是繞過去。",
+        "reason": "冰刀和冰面說明是滑冰。"
+      }
+    },
+    "pairId": "skate-glide-on-skates-20261208-0600"
+  },
+  {
+    "id": "skateboard:board",
+    "word": "skateboard",
+    "pos": "名詞",
+    "zh": "滑板",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "ride a skateboard；a skateboard deck",
+    "studyExamples": [
+      [
+        "His skateboard rolled under a bench.",
+        "他的滑板滑到長椅底下。"
+      ],
+      [
+        "She painted the bottom of her skateboard so she could identify it in the pile by the ramp.",
+        "她在滑板底面上色，這樣就能在坡道旁的一堆滑板裡認出自己的。"
+      ]
+    ],
+    "sentence": "He pushed once with his back foot, then stood with both feet on the ___ as its four wheels carried him along the walkway.",
+    "translation": "他用後腳蹬了一下，接著雙腳站上滑板，讓四個輪子載著他沿步道前進。",
+    "reason": "可站在上面滑行、底下有四輪的板子",
+    "other": [
+      [
+        "surfboard",
+        "衝浪板"
+      ],
+      [
+        "scooter",
+        "滑板車"
+      ],
+      [
+        "sled",
+        "雪橇"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ with four small wheels lay beside the ramp near the park gate.",
+        "translation": "公園大門附近的斜坡旁放了一塊有四個小輪子的滑板。",
+        "reason": "小輪子的板與坡道是滑板的線索。"
+      },
+      "cloze": {
+        "sentence": "He pushed once with his back foot, then stood with both feet on the ___ as its four wheels carried him along the walkway.",
+        "translation": "他用後腳蹬了一下，接著雙腳站上滑板，讓四個輪子載著他沿步道前進。",
+        "reason": "可站在上面滑行、底下有四輪的板子"
+      }
+    },
+    "pairId": "skateboard-board-20261208-0600"
+  },
+  {
+    "id": "sleepy:drowsy",
+    "word": "sleepy",
+    "pos": "形容詞",
+    "zh": "想睡的；睏倦的",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "feel sleepy；too sleepy to + 動詞",
+    "studyExamples": [
+      [
+        "I feel sleepy after lunch.",
+        "我吃完午飯會想睡。"
+      ],
+      [
+        "By the time the train reached our station, I was too sleepy to remember where I had put my ticket.",
+        "火車到站時，我已經睏到忘記把車票放在哪裡。"
+      ]
+    ],
+    "sentence": "The toddler grew ___ and could barely keep her eyes open by the end of the story.",
+    "translation": "故事快講完時，幼兒開始想睡，幾乎睜不開眼睛。",
+    "reason": "想入睡、眼睛快睜不開",
+    "other": [
+      [
+        "alert",
+        "警覺的"
+      ],
+      [
+        "restless",
+        "坐立不安的"
+      ],
+      [
+        "startled",
+        "嚇到的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Ali felt ___ after staying up late to finish the puzzle.",
+        "translation": "阿里熬夜拼完拼圖後覺得很睏。",
+        "reason": "想入睡、眼睛快睜不開"
+      },
+      "cloze": {
+        "sentence": "The toddler grew ___ and could barely keep her eyes open by the end of the story.",
+        "translation": "故事快講完時，幼兒開始想睡，幾乎睜不開眼睛。",
+        "reason": "想入睡、眼睛快睜不開"
+      }
+    },
+    "pairId": "sleepy-drowsy-20261208-0600"
+  },
+  {
+    "id": "sleeve:part-of-garment",
+    "word": "sleeve",
+    "pos": "名詞",
+    "zh": "袖子；衣袖",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "roll up one's sleeves；a short-sleeved shirt",
+    "studyExamples": [
+      [
+        "She rolled up one sleeve.",
+        "她捲起一邊袖子。"
+      ],
+      [
+        "A splash of sauce from the pan left a stain on the sleeve of his freshly washed shirt.",
+        "鍋裡濺出的醬汁，在他剛洗過的襯衫袖子上留下污漬。"
+      ]
+    ],
+    "sentence": "The jacket's left ___ was too long and covered her whole hand.",
+    "translation": "夾克的左袖太長，蓋住了她整隻手。",
+    "reason": "衣服覆蓋手臂的部分",
+    "other": [
+      [
+        "collar",
+        "衣領"
+      ],
+      [
+        "pocket",
+        "口袋"
+      ],
+      [
+        "zipper",
+        "拉鍊"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My shirt ___ caught on a nail as I stretched out my left arm.",
+        "translation": "我伸出左臂時，襯衫的袖子勾到釘子。",
+        "reason": "伸出手臂時勾到的是包覆手臂的衣服部位。"
+      },
+      "cloze": {
+        "sentence": "The jacket's left ___ was too long and covered her whole hand.",
+        "translation": "夾克的左袖太長，蓋住了她整隻手。",
+        "reason": "衣服覆蓋手臂的部分"
+      }
+    },
+    "pairId": "sleeve-part-of-garment-20261208-0600"
+  },
+  {
+    "id": "sleeve:protective-cover",
+    "word": "sleeve",
+    "pos": "名詞",
+    "zh": "套子；護套；封套",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a laptop sleeve；a record sleeve",
+    "studyExamples": [
+      [
+        "I put the map in a plastic sleeve.",
+        "我把地圖放進塑膠護套。"
+      ],
+      [
+        "The cardboard sleeve protected the record from scratches when we carried it home in a paper bag.",
+        "我們用紙袋把唱片帶回家時，硬紙封套保護唱片不被刮傷。"
+      ]
+    ],
+    "sentence": "Slide the laptop into its padded ___ so its surface does not rub against other things in the bag.",
+    "translation": "把筆電滑進有襯墊的保護套，免得外殼與袋裡其他東西摩擦。",
+    "reason": "包覆物品以保護表面的套子",
+    "other": [
+      [
+        "sticker",
+        "貼紙"
+      ],
+      [
+        "cable",
+        "電線"
+      ],
+      [
+        "hinge",
+        "鉸鏈"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The paper ___ around the record was torn, but the disc itself was fine.",
+        "translation": "唱片外的紙封套撕破了，但唱片本身沒受損。",
+        "reason": "套在唱片外面的紙製保護層是封套。"
+      },
+      "cloze": {
+        "sentence": "Slide the laptop into its padded ___ so its surface does not rub against other things in the bag.",
+        "translation": "把筆電滑進有襯墊的保護套，免得外殼與袋裡其他東西摩擦。",
+        "reason": "包覆物品以保護表面的套子"
+      }
+    },
+    "pairId": "sleeve-protective-cover-20261208-0600"
+  },
+  {
+    "id": "smartphone:mobile-computer",
+    "word": "smartphone",
+    "pos": "名詞",
+    "zh": "智慧型手機",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "use a smartphone；a smartphone app",
+    "studyExamples": [
+      [
+        "My smartphone needs charging.",
+        "我的智慧型手機需要充電。"
+      ],
+      [
+        "You can use a smartphone to scan the ticket code instead of printing a copy at home.",
+        "你可以用智慧型手機掃描票券條碼，不必先在家列印。"
+      ]
+    ],
+    "sentence": "Unlike her old phone, the ___ runs apps, connects to the internet and has a touch screen.",
+    "translation": "這支智慧型手機和她的舊手機不同，可以使用應用程式、上網，還有觸控螢幕。",
+    "reason": "能上網、執行應用程式的手機",
+    "other": [
+      [
+        "pager",
+        "呼叫器"
+      ],
+      [
+        "calculator",
+        "計算機"
+      ],
+      [
+        "remote control",
+        "遙控器"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I opened an app on my ___ to check both the timetable and the weather.",
+        "translation": "我打開智慧型手機上的應用程式，查了時刻表和天氣。",
+        "reason": "能執行應用程式，是智慧型手機的線索。"
+      },
+      "cloze": {
+        "sentence": "Unlike her old phone, the ___ runs apps, connects to the internet and has a touch screen.",
+        "translation": "這支智慧型手機和她的舊手機不同，可以使用應用程式、上網，還有觸控螢幕。",
+        "reason": "能上網、執行應用程式的手機"
+      }
+    },
+    "pairId": "smartphone-mobile-computer-20261208-0600"
+  },
+  {
+    "id": "snack:light-food",
+    "word": "snack",
+    "pos": "名詞",
+    "zh": "點心；零食",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a light snack；have a snack",
+    "studyExamples": [
+      [
+        "I packed a snack for later.",
+        "我帶了點心等一下吃。"
+      ],
+      [
+        "We bought a small snack at the station because there would not be time for dinner until after the show.",
+        "我們在車站買了點心，因為得等演出結束才有時間吃晚餐。"
+      ]
+    ],
+    "sentence": "Instead of a full meal, Omar brought a small ___ to eat between lunch and dinner.",
+    "translation": "奧馬爾帶了少量點心，在午晚餐之間吃，而不是再吃一頓正餐。",
+    "reason": "正餐之間吃的少量食物",
+    "other": [
+      [
+        "banquet",
+        "宴席"
+      ],
+      [
+        "entrée",
+        "主菜"
+      ],
+      [
+        "feast",
+        "盛宴"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We ate a quick ___ on the platform to tide us over until dinner.",
+        "translation": "我們在月臺上匆匆吃了點心墊墊肚子，好撐到晚餐。",
+        "reason": "只是墊肚子而非正餐，指點心。"
+      },
+      "cloze": {
+        "sentence": "Instead of a full meal, Omar brought a small ___ to eat between lunch and dinner.",
+        "translation": "奧馬爾帶了少量點心，在午晚餐之間吃，而不是再吃一頓正餐。",
+        "reason": "正餐之間吃的少量食物"
+      }
+    },
+    "pairId": "snack-light-food-20261208-0600"
+  },
+  {
+    "id": "snowy:with-snow",
+    "word": "snowy",
+    "pos": "形容詞",
+    "zh": "下雪的；積雪的",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a snowy day；snowy roads",
+    "studyExamples": [
+      [
+        "It was a snowy morning.",
+        "那天早上下著雪。"
+      ],
+      [
+        "The shuttle took a different road because the usual climb through the snowy hills was closed.",
+        "往常穿越積雪丘陵的上坡道路封閉了，接駁車改走另一條路。"
+      ]
+    ],
+    "sentence": "The morning was so ___ that fresh flakes covered the path from the gate to the bus stop.",
+    "translation": "早上下了不少雪，新落的雪花蓋住大門到公車站之間的小路。",
+    "reason": "新雪堆在路面上，表示下雪。",
+    "other": [
+      [
+        "dusty",
+        "有灰塵的"
+      ],
+      [
+        "rainy",
+        "多雨的"
+      ],
+      [
+        "clear",
+        "晴朗的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ mountains shone in the afternoon sun.",
+        "translation": "覆雪的山在下午的陽光下閃耀。",
+        "reason": "下雪或被雪覆蓋"
+      },
+      "cloze": {
+        "sentence": "The morning was so ___ that fresh flakes covered the path from the gate to the bus stop.",
+        "translation": "早上下了不少雪，新落的雪花蓋住大門到公車站之間的小路。",
+        "reason": "新雪堆在路面上，表示下雪。"
+      }
+    },
+    "pairId": "snowy-with-snow-20261208-0600"
+  },
+  {
+    "id": "soap:cleaning-substance",
+    "word": "soap",
+    "pos": "名詞",
+    "zh": "肥皂；皂類",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a bar of soap；wash with soap",
+    "studyExamples": [
+      [
+        "We need a bar of soap.",
+        "我們需要一塊肥皂。"
+      ],
+      [
+        "The caretaker put a bottle of liquid soap with a pump beside the sink after the old dispenser broke.",
+        "舊給皂器壞掉後，管理員在洗手臺旁放了一瓶按壓式洗手乳。"
+      ]
+    ],
+    "sentence": "Rub a little ___ between your wet hands until it forms a lather, then rinse away the dirt.",
+    "translation": "取一點肥皂在濕手間揉出泡沫，再把污垢沖掉。",
+    "reason": "遇水可起泡、用來清潔的物質",
+    "other": [
+      [
+        "pepper",
+        "胡椒"
+      ],
+      [
+        "starch",
+        "澱粉"
+      ],
+      [
+        "wax",
+        "蠟"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Do not use this ___ on the wool rug.",
+        "translation": "別用這種肥皂洗羊毛地毯。",
+        "reason": "遇水可起泡、用來清潔的物質"
+      },
+      "cloze": {
+        "sentence": "Rub a little ___ between your wet hands until it forms a lather, then rinse away the dirt.",
+        "translation": "取一點肥皂在濕手間揉出泡沫，再把污垢沖掉。",
+        "reason": "遇水可起泡、用來清潔的物質"
+      }
+    },
+    "pairId": "soap-cleaning-substance-20261208-0600"
+  },
+  {
+    "id": "soar:rise-quickly",
+    "word": "soar",
+    "pos": "動詞",
+    "zh": "猛升；激增",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "prices soar；soar to + 數值",
+    "studyExamples": [
+      [
+        "Rents began to soar.",
+        "租金開始飆漲。"
+      ],
+      [
+        "Sales of portable fans soared after the weather service warned that the heat would last all week.",
+        "氣象單位警告高溫將持續一整週後，攜帶式電風扇的銷量迅速攀升。"
+      ]
+    ],
+    "sentence": "If the stadium hosts the final, ticket prices could ___ to several times their usual level.",
+    "translation": "如果決賽在這座體育場舉行，票價可能飆到平常的好幾倍。",
+    "reason": "迅速升到高水準",
+    "other": [
+      [
+        "fall",
+        "下降"
+      ],
+      [
+        "stabilise",
+        "趨穩"
+      ],
+      [
+        "plateau",
+        "持平"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The queue grew longer as demand began to ___.",
+        "translation": "需求開始猛增，隊伍隨之越排越長。",
+        "reason": "迅速升到高水準"
+      },
+      "cloze": {
+        "sentence": "If the stadium hosts the final, ticket prices could ___ to several times their usual level.",
+        "translation": "如果決賽在這座體育場舉行，票價可能飆到平常的好幾倍。",
+        "reason": "迅速升到高水準"
+      }
+    },
+    "pairId": "soar-rise-quickly-20261208-0600"
+  },
+  {
+    "id": "soar:fly-high",
+    "word": "soar",
+    "pos": "動詞",
+    "zh": "高飛；在空中翱翔",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "soar above/over + 地點",
+    "studyExamples": [
+      [
+        "We watched the eagle soar.",
+        "我們看著老鷹翱翔。"
+      ],
+      [
+        "The glider soared above the fields long after the small plane that towed it had landed.",
+        "拖曳它的小飛機落地很久之後，滑翔機仍在田野上空翱翔。"
+      ]
+    ],
+    "sentence": "With wings spread in rising air, the hawk began to ___, climbing higher with barely a wingbeat.",
+    "translation": "鷹在上升氣流中張開雙翼，幾乎不拍翅就一路向上翱翔。",
+    "reason": "climbing higher 明確描述向上飛，而非下沉或降落。",
+    "other": [
+      [
+        "sink",
+        "下沉"
+      ],
+      [
+        "dive",
+        "俯衝"
+      ],
+      [
+        "land",
+        "降落"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Kites ___ above the beach on windy afternoons.",
+        "translation": "有風的下午，風箏在沙灘上空高飛。",
+        "reason": "在高空上升或翱翔"
+      },
+      "cloze": {
+        "sentence": "With wings spread in rising air, the hawk began to ___, climbing higher with barely a wingbeat.",
+        "translation": "鷹在上升氣流中張開雙翼，幾乎不拍翅就一路向上翱翔。",
+        "reason": "climbing higher 明確描述向上飛，而非下沉或降落。"
+      }
+    },
+    "pairId": "soar-fly-high-20261208-0600"
+  },
+  {
+    "id": "soccer:sport",
+    "word": "soccer",
+    "pos": "名詞",
+    "zh": "足球運動（北美用語）",
+    "level": 6,
+    "kind": "word",
+    "register": "北美英語",
+    "pattern": "play soccer；a soccer field；英式通常說 football",
+    "studyExamples": [
+      [
+        "We play soccer after school.",
+        "我們放學後踢足球。"
+      ],
+      [
+        "The school moved its soccer practice indoors when heavy rain left standing water across the field.",
+        "大雨讓球場四處積水，學校把足球練習移到室內。"
+      ]
+    ],
+    "sentence": "In Canada, the game with eleven players a side and goals scored mainly by kicking the ball is usually called ___.",
+    "translation": "在加拿大，這種每隊十一人、主要靠踢球射門得分的運動通常叫 soccer，也就是足球。",
+    "reason": "soccer 是北美對通常也稱為 football 的足球運動用語。",
+    "other": [
+      [
+        "baseball",
+        "棒球"
+      ],
+      [
+        "basketball",
+        "籃球"
+      ],
+      [
+        "volleyball",
+        "排球"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My cousin plays ___ on a team near her school.",
+        "translation": "我表妹在學校附近的一支隊伍踢足球。",
+        "reason": "北美稱以踢球射門為主的十一人制足球"
+      },
+      "cloze": {
+        "sentence": "In Canada, the game with eleven players a side and goals scored mainly by kicking the ball is usually called ___.",
+        "translation": "在加拿大，這種每隊十一人、主要靠踢球射門得分的運動通常叫 soccer，也就是足球。",
+        "reason": "soccer 是北美對通常也稱為 football 的足球運動用語。"
+      }
+    },
+    "pairId": "soccer-sport-20261208-0600"
+  },
+  {
+    "id": "sock:clothing",
+    "word": "sock",
+    "pos": "名詞",
+    "zh": "短襪；襪子",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a pair of socks；put on one's socks",
+    "studyExamples": [
+      [
+        "I lost one striped sock.",
+        "我弄丟了一隻條紋襪。"
+      ],
+      [
+        "An extra pair of wool socks kept my feet warm after water leaked into my walking shoes.",
+        "健行鞋進水後，多帶的一雙羊毛襪讓我的腳保持暖和。"
+      ]
+    ],
+    "sentence": "Put on one warm ___ over each bare foot before you lace up your boots.",
+    "translation": "綁靴子鞋帶以前，先在左右兩隻光腳上各穿一隻保暖襪。",
+    "reason": "穿在腳上、鞋裡的織物",
+    "other": [
+      [
+        "glove",
+        "手套"
+      ],
+      [
+        "scarf",
+        "圍巾"
+      ],
+      [
+        "cuff",
+        "袖口"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There was a hole in my right ___.",
+        "translation": "我的右腳襪子破了一個洞。",
+        "reason": "穿在腳上、鞋裡的織物"
+      },
+      "cloze": {
+        "sentence": "Put on one warm ___ over each bare foot before you lace up your boots.",
+        "translation": "綁靴子鞋帶以前，先在左右兩隻光腳上各穿一隻保暖襪。",
+        "reason": "穿在腳上、鞋裡的織物"
+      }
+    },
+    "pairId": "sock-clothing-20261208-0600"
+  },
+  {
+    "id": "sofa:couch",
+    "word": "sofa",
+    "pos": "名詞",
+    "zh": "沙發",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sit on the sofa；a two-seat sofa",
+    "studyExamples": [
+      [
+        "The sofa faces the window.",
+        "沙發朝向窗戶。"
+      ],
+      [
+        "We turned the sofa sideways to get it through the narrow door without scraping the walls.",
+        "我們把沙發側過來，這樣就能搬進窄門又不刮到牆。"
+      ]
+    ],
+    "sentence": "Three of us sat side by side on the big cushioned ___ while the others used separate chairs.",
+    "translation": "我們三人並排坐在大型軟墊沙發上，其他人各坐一張椅子。",
+    "reason": "能供數人並排坐的軟墊家具",
+    "other": [
+      [
+        "stool",
+        "凳子"
+      ],
+      [
+        "armchair",
+        "單人扶手椅"
+      ],
+      [
+        "desk",
+        "書桌"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We moved the ___ closer to the television.",
+        "translation": "我們把沙發搬得離電視近一點。",
+        "reason": "能供數人並排坐的軟墊家具"
+      },
+      "cloze": {
+        "sentence": "Three of us sat side by side on the big cushioned ___ while the others used separate chairs.",
+        "translation": "我們三人並排坐在大型軟墊沙發上，其他人各坐一張椅子。",
+        "reason": "能供數人並排坐的軟墊家具"
+      }
+    },
+    "pairId": "sofa-couch-20261208-0600"
+  },
+  {
+    "id": "someday:one-day",
+    "word": "someday",
+    "pos": "副詞",
+    "zh": "有朝一日；將來某天",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "常修飾未來的願望或計畫；常見於句尾",
+    "studyExamples": [
+      [
+        "I hope to visit someday.",
+        "我希望有一天能去看看。"
+      ],
+      [
+        "She wants to turn the empty room into a studio someday, once she has saved enough for good lighting.",
+        "等存夠錢買合適的照明設備，她希望有朝一日把空房間改成工作室。"
+      ]
+    ],
+    "sentence": "She has no date in mind, but she hopes to open her own shop ___.",
+    "translation": "她還沒想好確切日期，但希望有朝一日開自己的店。",
+    "reason": "沒有定日期，指的是未來某天。",
+    "other": [
+      [
+        "yesterday",
+        "昨天"
+      ],
+      [
+        "ago",
+        "以前"
+      ],
+      [
+        "formerly",
+        "從前"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___ I'd like to grow tomatoes on the roof.",
+        "translation": "有一天我想在屋頂種番茄。",
+        "reason": "沒有指定日期的未來某天"
+      },
+      "cloze": {
+        "sentence": "She has no date in mind, but she hopes to open her own shop ___.",
+        "translation": "她還沒想好確切日期，但希望有朝一日開自己的店。",
+        "reason": "沒有定日期，指的是未來某天。"
+      }
+    },
+    "pairId": "someday-one-day-20261208-0600"
+  },
+  {
+    "id": "soup:liquid-food",
+    "word": "soup",
+    "pos": "名詞",
+    "zh": "湯；湯品",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a bowl of soup；vegetable soup",
+    "studyExamples": [
+      [
+        "The soup needs more salt.",
+        "這湯還要加點鹽。"
+      ],
+      [
+        "The cafe serves a different soup each afternoon depending on which vegetables arrived at the market that morning.",
+        "咖啡店每天下午供應不同的湯，取決於當天早上市場到貨哪些蔬菜。"
+      ]
+    ],
+    "sentence": "Serve the hot vegetable ___ in a bowl with a spoon, because it is mostly liquid.",
+    "translation": "熱蔬菜湯以液體為主，要裝在碗裡配湯匙端上桌。",
+    "reason": "以湯汁為主、用碗盛裝的菜餚",
+    "other": [
+      [
+        "bread",
+        "麵包"
+      ],
+      [
+        "salad",
+        "沙拉"
+      ],
+      [
+        "pie",
+        "派"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The lentil ___ came with two slices of toast.",
+        "translation": "扁豆湯附兩片吐司。",
+        "reason": "以湯汁為主、用碗盛裝的菜餚"
+      },
+      "cloze": {
+        "sentence": "Serve the hot vegetable ___ in a bowl with a spoon, because it is mostly liquid.",
+        "translation": "熱蔬菜湯以液體為主，要裝在碗裡配湯匙端上桌。",
+        "reason": "以湯汁為主、用碗盛裝的菜餚"
+      }
+    },
+    "pairId": "soup-liquid-food-20261208-0600"
+  },
+  {
+    "id": "spa:wellness-venue",
+    "word": "spa",
+    "pos": "名詞",
+    "zh": "水療中心；養生度假設施",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a day spa；a spa hotel",
+    "studyExamples": [
+      [
+        "The hotel has a small spa.",
+        "旅館有一間小型水療中心。"
+      ],
+      [
+        "The spa stays open after the last train arrives so overnight guests can still use its warm pools.",
+        "水療中心在末班車到站後仍開放，讓住宿旅客還能使用溫水池。"
+      ]
+    ],
+    "sentence": "The resort's ___ offers massages, steam rooms and warm baths for guests who want to relax.",
+    "translation": "度假村的水療中心提供按摩、蒸氣室和溫水池，讓旅客放鬆。",
+    "reason": "提供泡澡、按摩等放鬆設施的場所",
+    "other": [
+      [
+        "cafeteria",
+        "自助餐廳"
+      ],
+      [
+        "laundry",
+        "洗衣房"
+      ],
+      [
+        "arcade",
+        "遊樂場"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They spent the last morning at the hotel ___.",
+        "translation": "他們最後一個早上在旅館的水療中心度過。",
+        "reason": "提供泡澡、按摩等放鬆設施的場所"
+      },
+      "cloze": {
+        "sentence": "The resort's ___ offers massages, steam rooms and warm baths for guests who want to relax.",
+        "translation": "度假村的水療中心提供按摩、蒸氣室和溫水池，讓旅客放鬆。",
+        "reason": "提供泡澡、按摩等放鬆設施的場所"
+      }
+    },
+    "pairId": "spa-wellness-venue-20261208-0600"
+  },
+  {
+    "id": "indifference:lack-of-interest",
+    "word": "indifference",
+    "pos": "名詞",
+    "zh": "漠不關心；冷淡",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "indifference to/towards + 事物",
+    "studyExamples": [
+      [
+        "His indifference surprised us.",
+        "他的冷淡讓我們很意外。"
+      ],
+      [
+        "The tenants' complaints were met with indifference until photos of the broken lift spread around the building.",
+        "住戶的抱怨一直無人關心，直到故障電梯的照片在整棟樓傳開。"
+      ]
+    ],
+    "sentence": "His complete ___ to the competition was obvious: he did not care who won and did not bother to watch.",
+    "translation": "他顯然對比賽毫不在意：既不在乎誰贏，也懶得看。",
+    "reason": "不關心結果，沒有興趣",
+    "other": [
+      [
+        "enthusiasm",
+        "熱衷"
+      ],
+      [
+        "commitment",
+        "投入"
+      ],
+      [
+        "curiosity",
+        "好奇"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The residents met the proposed merger with ___.",
+        "translation": "居民對提議的合併漠不關心。",
+        "reason": "不關心結果，沒有興趣"
+      },
+      "cloze": {
+        "sentence": "His complete ___ to the competition was obvious: he did not care who won and did not bother to watch.",
+        "translation": "他顯然對比賽毫不在意：既不在乎誰贏，也懶得看。",
+        "reason": "不關心結果，沒有興趣"
+      }
+    },
+    "pairId": "indifference-lack-of-interest-20261208-0600"
+  },
+  {
+    "id": "induce:bring-about",
+    "word": "induce",
+    "pos": "動詞",
+    "zh": "引發；導致",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "induce a response/state",
+    "studyExamples": [
+      [
+        "Warm air can induce drowsiness.",
+        "暖空氣會讓人想睡。"
+      ],
+      [
+        "Researchers used a slow rhythm to induce a sense of calm before asking the volunteers to solve puzzles.",
+        "研究人員用舒緩的節奏讓志願者平靜下來，再請他們解謎。"
+      ]
+    ],
+    "sentence": "Looking down from that height can ___ dizziness in some visitors, causing them to hold the railing.",
+    "translation": "從那個高度往下看可能引起部分訪客暈眩，使他們抓緊欄杆。",
+    "reason": "某種事物會引起反應",
+    "other": [
+      [
+        "eliminate",
+        "消除"
+      ],
+      [
+        "prevent",
+        "預防"
+      ],
+      [
+        "relieve",
+        "緩解"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Long stretches of silence can ___ a feeling of calm.",
+        "translation": "長時間的安靜可以讓人感到平靜。",
+        "reason": "某種事物會引起反應"
+      },
+      "cloze": {
+        "sentence": "Looking down from that height can ___ dizziness in some visitors, causing them to hold the railing.",
+        "translation": "從那個高度往下看可能引起部分訪客暈眩，使他們抓緊欄杆。",
+        "reason": "某種事物會引起反應"
+      }
+    },
+    "pairId": "induce-bring-about-20261208-0600"
+  },
+  {
+    "id": "infect:cause-infection",
+    "word": "infect",
+    "pos": "動詞",
+    "zh": "使感染；傳染給",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "infect someone with + 病原；be infected with + 名詞",
+    "studyExamples": [
+      [
+        "The cut became infected.",
+        "那道傷口感染了。"
+      ],
+      [
+        "She stayed home from choir practice because she did not want to infect the other singers.",
+        "她沒有去合唱練習，因為不想傳染給其他團員。"
+      ]
+    ],
+    "sentence": "A person who is sick can sometimes ___ someone else, causing the second person to become ill too.",
+    "translation": "生病者有時會傳染給另一個人，使對方也生病。",
+    "reason": "把感染傳給他人",
+    "other": [
+      [
+        "cure",
+        "治癒"
+      ],
+      [
+        "protect",
+        "保護"
+      ],
+      [
+        "examine",
+        "檢查"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The notice asked people to stay home so they would not ___ others.",
+        "translation": "告示請大家待在家，以免傳染給別人。",
+        "reason": "把感染傳給他人"
+      },
+      "cloze": {
+        "sentence": "A person who is sick can sometimes ___ someone else, causing the second person to become ill too.",
+        "translation": "生病者有時會傳染給另一個人，使對方也生病。",
+        "reason": "把感染傳給他人"
+      }
+    },
+    "pairId": "infect-cause-infection-20261208-0600"
+  },
+  {
+    "id": "infectious:transmissible",
+    "word": "infectious",
+    "pos": "形容詞",
+    "zh": "具傳染性的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an infectious disease；be infectious",
+    "studyExamples": [
+      [
+        "Some illnesses are infectious.",
+        "有些疾病會傳染。"
+      ],
+      [
+        "The school asked families to keep children with infectious illnesses at home during the first days of recovery.",
+        "學校請家長讓罹患傳染性疾病的孩子在康復初期待在家中。"
+      ]
+    ],
+    "sentence": "The illness is ___: people can pass it on to each other, so the organizers asked those who felt ill not to visit.",
+    "translation": "這種病具傳染性，可能在人與人之間傳開，因此主辦方請身體不適的人不要來訪。",
+    "reason": "pass it on to each other 表明具有傳染性。",
+    "other": [
+      [
+        "hereditary",
+        "遺傳的"
+      ],
+      [
+        "noncommunicable",
+        "不傳染的"
+      ],
+      [
+        "temporary",
+        "暫時的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The clinic separated patients with potentially ___ illnesses.",
+        "translation": "診所隔開了可能患有傳染病的病人。",
+        "reason": "疾病能從一個人傳給另一人"
+      },
+      "cloze": {
+        "sentence": "The illness is ___: people can pass it on to each other, so the organizers asked those who felt ill not to visit.",
+        "translation": "這種病具傳染性，可能在人與人之間傳開，因此主辦方請身體不適的人不要來訪。",
+        "reason": "pass it on to each other 表明具有傳染性。"
+      }
+    },
+    "pairId": "infectious-transmissible-20261208-0600"
+  },
+  {
+    "id": "inject:introduce-into",
+    "word": "inject",
+    "pos": "動詞",
+    "zh": "加入；給……增添某種元素",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "inject A into B；inject humour into + 事物（比喻用法）",
+    "studyExamples": [
+      [
+        "The host injected some humour.",
+        "主持人加入了一點幽默。"
+      ],
+      [
+        "The librarians hoped to inject some fun into the orientation by setting up a short scavenger hunt.",
+        "圖書館員安排了一場簡短的尋寶活動，希望讓導覽更有趣。"
+      ]
+    ],
+    "sentence": "To ___ some variety into the lessons, the school added short games and outdoor activities.",
+    "translation": "為了讓課程更多樣化，學校加入了短遊戲和戶外活動。",
+    "reason": "為原有活動加入新元素",
+    "other": [
+      [
+        "remove",
+        "移除"
+      ],
+      [
+        "subtract",
+        "扣除"
+      ],
+      [
+        "extract",
+        "抽取"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The editor hoped to ___ warmth into the opening paragraph.",
+        "translation": "編輯希望為開頭那一段加入溫暖的感覺。",
+        "reason": "為原有活動加入新元素"
+      },
+      "cloze": {
+        "sentence": "To ___ some variety into the lessons, the school added short games and outdoor activities.",
+        "translation": "為了讓課程更多樣化，學校加入了短遊戲和戶外活動。",
+        "reason": "為原有活動加入新元素"
+      }
+    },
+    "pairId": "inject-introduce-into-20261208-0600"
+  },
+  {
+    "id": "injection:delivered-dose",
+    "word": "injection",
+    "pos": "名詞",
+    "zh": "注射；一針",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "give/receive an injection；an injection of + 物質",
+    "studyExamples": [
+      [
+        "The doctor gave an injection.",
+        "醫師打了一針。"
+      ],
+      [
+        "The clinic asked the patient to wait in the hall after the injection so staff could check how she felt.",
+        "診所請病人打完針後在走廊稍候，讓人員確認她的狀況。"
+      ]
+    ],
+    "sentence": "The nurse used a syringe to give the patient an ___ of the prescribed medication.",
+    "translation": "護理師用注射器為病人打了一針處方藥。",
+    "reason": "使用注射器給藥，指注射。",
+    "other": [
+      [
+        "tablet",
+        "藥錠"
+      ],
+      [
+        "bandage",
+        "繃帶"
+      ],
+      [
+        "massage",
+        "按摩"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The child held her father's hand during the ___.",
+        "translation": "打針時，小朋友握著爸爸的手。",
+        "reason": "用注射器將藥物注入"
+      },
+      "cloze": {
+        "sentence": "The nurse used a syringe to give the patient an ___ of the prescribed medication.",
+        "translation": "護理師用注射器為病人打了一針處方藥。",
+        "reason": "使用注射器給藥，指注射。"
+      }
+    },
+    "pairId": "injection-delivered-dose-20261208-0600"
+  },
+  {
+    "id": "integration:combining",
+    "word": "integration",
+    "pos": "名詞",
+    "zh": "整合；融入",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "integration of A into B；integration with + 系統",
+    "studyExamples": [
+      [
+        "The integration took three weeks.",
+        "整合花了三週。"
+      ],
+      [
+        "The integration of the booking calendar into the website meant staff no longer had to enter appointments twice.",
+        "把預約行事曆整合進網站後，人員就不必把預約輸入兩遍。"
+      ]
+    ],
+    "sentence": "The successful ___ of booking and payment meant users no longer had to visit two separate sites.",
+    "translation": "預訂和付款成功整合後，使用者就不用去兩個各自獨立的網站。",
+    "reason": "把原本分開的部分合成一套",
+    "other": [
+      [
+        "separation",
+        "分離"
+      ],
+      [
+        "deletion",
+        "刪除"
+      ],
+      [
+        "postponement",
+        "延後"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The developers scheduled a meeting about the ___ of the two calendars.",
+        "translation": "開發者安排會議，討論兩套行事曆的整合。",
+        "reason": "把原本分開的部分合成一套"
+      },
+      "cloze": {
+        "sentence": "The successful ___ of booking and payment meant users no longer had to visit two separate sites.",
+        "translation": "預訂和付款成功整合後，使用者就不用去兩個各自獨立的網站。",
+        "reason": "把原本分開的部分合成一套"
+      }
+    },
+    "pairId": "integration-combining-20261208-0600"
+  },
+  {
+    "id": "intensive:high-effort",
+    "word": "intensive",
+    "pos": "形容詞",
+    "zh": "密集的；高強度的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an intensive course；labour-intensive",
+    "studyExamples": [
+      [
+        "She took an intensive course.",
+        "她上了一門密集課程。"
+      ],
+      [
+        "The intensive weekend course combines six hours of swimming practice with two evenings of classroom instruction.",
+        "這門週末密集課程包含六小時游泳練習，以及兩晚的教室授課。"
+      ]
+    ],
+    "sentence": "The course is ___: students attend classes from nine to six, six days a week.",
+    "translation": "課程十分密集：學員每週上六天課，每天從九點到六點。",
+    "reason": "在有限時間內集中大量活動",
+    "other": [
+      [
+        "occasional",
+        "偶爾的"
+      ],
+      [
+        "unstructured",
+        "無組織的"
+      ],
+      [
+        "self-paced",
+        "自訂進度的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The team had an ___ week of practice before the show.",
+        "translation": "團隊在演出前進行一週密集練習。",
+        "reason": "在有限時間內集中大量活動"
+      },
+      "cloze": {
+        "sentence": "The course is ___: students attend classes from nine to six, six days a week.",
+        "translation": "課程十分密集：學員每週上六天課，每天從九點到六點。",
+        "reason": "在有限時間內集中大量活動"
+      }
+    },
+    "pairId": "intensive-high-effort-20261208-0600"
+  },
+  {
+    "id": "interact:engage-with",
+    "word": "interact",
+    "pos": "動詞",
+    "zh": "互動；交互作用",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "interact with + 人／事物",
+    "studyExamples": [
+      [
+        "The children interacted with the guide.",
+        "孩子們和導覽員互動。"
+      ],
+      [
+        "At the open day, visitors could interact with the pilot exhibit by changing the lights and listening as the sounds changed too.",
+        "開放參觀當天，訪客可以改變燈光，聽聲音也跟著變化，親自與試驗展品互動。"
+      ]
+    ],
+    "sentence": "In the game the two teams ___ with each other by exchanging clues and asking one another questions.",
+    "translation": "遊戲中兩支隊伍會互相交換線索、提問，藉此互動。",
+    "reason": "彼此交流或相互作用",
+    "other": [
+      [
+        "comply",
+        "遵從"
+      ],
+      [
+        "hide",
+        "躲藏"
+      ],
+      [
+        "separate",
+        "分開"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Customers can ___ with the artist after the demonstration.",
+        "translation": "示範之後，顧客可以和藝術家互動。",
+        "reason": "彼此交流或相互作用"
+      },
+      "cloze": {
+        "sentence": "In the game the two teams ___ with each other by exchanging clues and asking one another questions.",
+        "translation": "遊戲中兩支隊伍會互相交換線索、提問，藉此互動。",
+        "reason": "彼此交流或相互作用"
+      }
+    },
+    "pairId": "interact-engage-with-20261208-0600"
+  },
+  {
+    "id": "interestingly:worth-noting",
+    "word": "interestingly",
+    "pos": "副詞",
+    "zh": "有趣的是；值得注意的是",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "interestingly, + 子句；修飾全句",
+    "studyExamples": [
+      [
+        "Interestingly, nobody chose the blue one.",
+        "有趣的是，沒有人選藍色的。"
+      ],
+      [
+        "Interestingly, the tiniest stamp in the collection took the artist longer to design than the largest one.",
+        "有趣的是，收藏中最小的郵票比最大那張還花了設計師更多時間。"
+      ]
+    ],
+    "sentence": "___, none of the smallest springs failed during testing, even though everyone had expected them to break first.",
+    "translation": "有趣的是，測試中最小的彈簧一個也沒有失效，原本大家以為它們會先斷。",
+    "reason": "提醒讀者接下來是不尋常或值得注意的觀察",
+    "other": [
+      [
+        "predictably",
+        "可預料地"
+      ],
+      [
+        "mechanically",
+        "機械式地"
+      ],
+      [
+        "privately",
+        "私下地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___, the older recipe takes less time than the new one, even though the new version was designed to be faster.",
+        "translation": "有趣的是，舊食譜花的時間比新食譜少，儘管新版本原本是為了省時而設計。",
+        "reason": "有趣且值得指出的是結果與原本的設計相反。"
+      },
+      "cloze": {
+        "sentence": "___, none of the smallest springs failed during testing, even though everyone had expected them to break first.",
+        "translation": "有趣的是，測試中最小的彈簧一個也沒有失效，原本大家以為它們會先斷。",
+        "reason": "提醒讀者接下來是不尋常或值得注意的觀察"
+      }
+    },
+    "pairId": "interestingly-worth-noting-20261208-0600"
+  },
+  {
+    "id": "intermediate:middle-level",
+    "word": "intermediate",
+    "pos": "形容詞",
+    "zh": "中級的；介於兩者之間的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an intermediate class/stage；intermediate between A and B",
+    "studyExamples": [
+      [
+        "I'm taking intermediate Spanish.",
+        "我在上中級西班牙文。"
+      ],
+      [
+        "The intermediate route is longer than the beginner loop but avoids the steep rocky path used by advanced hikers.",
+        "中階路線比初學者環線長，但避開進階健行者會走的陡峭岩石路。"
+      ]
+    ],
+    "sentence": "The language group offers a beginner course, an ___ course and an advanced course.",
+    "translation": "這個語言團體開設初級、中級和高級課程。",
+    "reason": "位於初級和進階之間",
+    "other": [
+      [
+        "elementary",
+        "初級的"
+      ],
+      [
+        "advanced",
+        "進階的"
+      ],
+      [
+        "ungraded",
+        "不計分的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I signed up for the ___ guitar class because I was past the beginner level but not ready for advanced work.",
+        "translation": "我報名了中級吉他班，因為已不是初學者，但還沒準備好上進階課。",
+        "reason": "程度介於初級和進階之間。"
+      },
+      "cloze": {
+        "sentence": "The language group offers a beginner course, an ___ course and an advanced course.",
+        "translation": "這個語言團體開設初級、中級和高級課程。",
+        "reason": "位於初級和進階之間"
+      }
+    },
+    "pairId": "intermediate-middle-level-20261208-0600"
+  },
+  {
+    "id": "intervene:step-in",
+    "word": "intervene",
+    "pos": "動詞",
+    "zh": "介入；干預",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "intervene in + 局勢；intervene to + 目的",
+    "studyExamples": [
+      [
+        "The referee had to intervene.",
+        "裁判不得不介入。"
+      ],
+      [
+        "The teacher intervened when two groups began arguing over which table had reserved the shared projector.",
+        "兩組人開始為哪桌預約了共用投影機爭執時，老師出面處理。"
+      ]
+    ],
+    "sentence": "The moderator agreed to ___ in the dispute and hear both sides before it disrupted the whole meeting.",
+    "translation": "主持人同意介入爭議並聽取雙方意見，以免它影響整場會議。",
+    "reason": "進到原本別人之間的情況處理問題",
+    "other": [
+      [
+        "withdraw",
+        "退出"
+      ],
+      [
+        "observe",
+        "旁觀"
+      ],
+      [
+        "apologise",
+        "道歉"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Someone had to ___ when the shouting drowned out the speaker.",
+        "translation": "吵鬧聲蓋過講者時，需要有人出面制止。",
+        "reason": "進到原本別人之間的情況處理問題"
+      },
+      "cloze": {
+        "sentence": "The moderator agreed to ___ in the dispute and hear both sides before it disrupted the whole meeting.",
+        "translation": "主持人同意介入爭議並聽取雙方意見，以免它影響整場會議。",
+        "reason": "進到原本別人之間的情況處理問題"
+      }
+    },
+    "pairId": "intervene-step-in-20261208-0600"
+  },
+  {
+    "id": "interviewer:person-who-interviews",
+    "word": "interviewer",
+    "pos": "名詞",
+    "zh": "面試官；訪問者",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a job interviewer；answer the interviewer",
+    "studyExamples": [
+      [
+        "The interviewer asked about my work.",
+        "面試官問了我的工作經驗。"
+      ],
+      [
+        "The interviewer paused the recording to give the guest time to check an old diary entry.",
+        "訪問者暫停錄音，讓受訪者有時間核對一則舊日記。"
+      ]
+    ],
+    "sentence": "During the recorded conversation, the ___ asked the questions and the visiting scientist answered them.",
+    "translation": "錄音訪談中，訪問者負責提問，來訪的科學家負責回答。",
+    "reason": "在面試或訪談中主動提問的人",
+    "other": [
+      [
+        "interviewee",
+        "受訪者"
+      ],
+      [
+        "translator",
+        "翻譯員"
+      ],
+      [
+        "audience",
+        "聽眾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ asked me to describe a difficult project during the job interview.",
+        "translation": "求職面試時，面試官請我描述一件有挑戰性的專案。",
+        "reason": "求職面試中主動負責提問的人是面試官。"
+      },
+      "cloze": {
+        "sentence": "During the recorded conversation, the ___ asked the questions and the visiting scientist answered them.",
+        "translation": "錄音訪談中，訪問者負責提問，來訪的科學家負責回答。",
+        "reason": "在面試或訪談中主動提問的人"
+      }
+    },
+    "pairId": "interviewer-person-who-interviews-20261208-0600"
+  },
+  {
+    "id": "invade:enter-by-force",
+    "word": "invade",
+    "pos": "動詞",
+    "zh": "入侵；侵犯",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "invade a country/territory；invade someone's privacy",
+    "studyExamples": [
+      [
+        "The army invaded a neighbouring country.",
+        "軍隊入侵了鄰國。"
+      ],
+      [
+        "The residents felt that the camera pointing into the courtyard would invade their privacy.",
+        "住戶覺得攝影機對著中庭，會侵犯他們的隱私。"
+      ]
+    ],
+    "sentence": "The residents said that reading their unopened letters would ___ their privacy.",
+    "translation": "住戶表示，閱讀他們還沒拆封的信件會侵犯隱私。",
+    "reason": "未經同意進入領地或侵犯私人界線",
+    "other": [
+      [
+        "respect",
+        "尊重"
+      ],
+      [
+        "safeguard",
+        "保障"
+      ],
+      [
+        "preserve",
+        "保全"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The historian wrote about an attempt to ___ the island.",
+        "translation": "歷史學家寫了一次試圖入侵島嶼的事件。",
+        "reason": "未經同意進入領地或侵犯私人界線"
+      },
+      "cloze": {
+        "sentence": "The residents said that reading their unopened letters would ___ their privacy.",
+        "translation": "住戶表示，閱讀他們還沒拆封的信件會侵犯隱私。",
+        "reason": "未經同意進入領地或侵犯私人界線"
+      }
+    },
+    "pairId": "invade-enter-by-force-20261208-0600"
+  },
+  {
+    "id": "invasion:intrusion",
+    "word": "invasion",
+    "pos": "名詞",
+    "zh": "入侵；侵害",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an invasion of privacy；an invasion of + 地方",
+    "studyExamples": [
+      [
+        "The article described the invasion.",
+        "文章描述了這場入侵。"
+      ],
+      [
+        "Opening personal letters without permission would be an invasion of privacy even if they were delivered to your house by mistake.",
+        "即使私人信件誤投到你家，未經同意拆閱仍是侵犯隱私。"
+      ]
+    ],
+    "sentence": "Posting pictures of a stranger's private room without permission can constitute an ___ of privacy.",
+    "translation": "未經許可公布陌生人私人房間的照片，可能構成侵犯隱私。",
+    "reason": "違反私人界線；固定搭配 invasion of privacy",
+    "other": [
+      [
+        "protection",
+        "保護"
+      ],
+      [
+        "recognition",
+        "承認"
+      ],
+      [
+        "promise",
+        "承諾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The museum documented the ___, tracing how the foreign army marched across the border.",
+        "translation": "博物館記錄了那場入侵，追溯外國軍隊如何越過邊界進軍。",
+        "reason": "武裝部隊未經同意越境，這裡考「入侵」義。"
+      },
+      "cloze": {
+        "sentence": "Posting pictures of a stranger's private room without permission can constitute an ___ of privacy.",
+        "translation": "未經許可公布陌生人私人房間的照片，可能構成侵犯隱私。",
+        "reason": "違反私人界線；固定搭配 invasion of privacy"
+      }
+    },
+    "pairId": "invasion-intrusion-20261208-0600"
+  },
+  {
+    "id": "tediously:in-a-boring-way",
+    "word": "tediously",
+    "pos": "副詞",
+    "zh": "乏味地；冗長費力地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "tediously long；work tediously through + 事物",
+    "studyExamples": [
+      [
+        "The speech went on tediously.",
+        "那場演講冗長乏味。"
+      ],
+      [
+        "The tediously repetitive forms made an otherwise straightforward registration take most of the afternoon.",
+        "表單一再要求填寫相同資訊，原本簡單的登記因此拖了大半個下午。"
+      ]
+    ],
+    "sentence": "The speaker described each button ___, taking an hour to cover functions that could have been explained in five minutes.",
+    "translation": "講者逐一冗長解說每個按鈕，原本五分鐘能講完的功能說了一小時。",
+    "reason": "事情冗長、重複而乏味",
+    "other": [
+      [
+        "concisely",
+        "簡潔地"
+      ],
+      [
+        "briefly",
+        "簡短地"
+      ],
+      [
+        "engagingly",
+        "引人入勝地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The briefing moved ___ from one nearly identical slide to the next for two hours.",
+        "translation": "簡報接連播了兩小時幾乎一樣的投影片，冗長乏味。",
+        "reason": "時間很長、內容重複，造成乏味的感受。"
+      },
+      "cloze": {
+        "sentence": "The speaker described each button ___, taking an hour to cover functions that could have been explained in five minutes.",
+        "translation": "講者逐一冗長解說每個按鈕，原本五分鐘能講完的功能說了一小時。",
+        "reason": "事情冗長、重複而乏味"
+      }
+    },
+    "pairId": "tediously-in-a-boring-way-20261208-0600"
+  },
+  {
+    "id": "temperamentally:by-personality",
+    "word": "temperamentally",
+    "pos": "副詞",
+    "zh": "在性情上；就氣質而言",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "temperamentally suited to + 事物；temperamentally different",
+    "studyExamples": [
+      [
+        "They are temperamentally quite different.",
+        "他們的性情很不一樣。"
+      ],
+      [
+        "Although easily bored by paperwork, she was temperamentally suited to dealing with callers who needed someone patient.",
+        "她雖然很容易對文書工作感到無聊，性情上卻適合接待需要人耐心傾聽的來電者。"
+      ]
+    ],
+    "sentence": "The partners are ___ different: one becomes impatient quickly while the other is usually calm and tolerant.",
+    "translation": "兩人在性情上不同：一人很快就不耐煩，另一人通常冷靜又包容。",
+    "reason": "以情緒傾向或性格來看",
+    "other": [
+      [
+        "geographically",
+        "在地理上"
+      ],
+      [
+        "numerically",
+        "在數字上"
+      ],
+      [
+        "financially",
+        "在財務上"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He's ___ unsuited to sitting at a desk all day.",
+        "translation": "以他的性情來說，不適合整天坐在書桌前。",
+        "reason": "以情緒傾向或性格來看"
+      },
+      "cloze": {
+        "sentence": "The partners are ___ different: one becomes impatient quickly while the other is usually calm and tolerant.",
+        "translation": "兩人在性情上不同：一人很快就不耐煩，另一人通常冷靜又包容。",
+        "reason": "以情緒傾向或性格來看"
+      }
+    },
+    "pairId": "temperamentally-by-personality-20261208-0600"
+  },
+  {
+    "id": "till:until",
+    "word": "till",
+    "pos": "介係詞／連接詞",
+    "zh": "直到……；到……為止",
+    "level": 8,
+    "kind": "word",
+    "register": "非正式",
+    "pattern": "wait till + 時刻／子句；口語常見，同 until",
+    "studyExamples": [
+      [
+        "Wait till noon.",
+        "等到中午。"
+      ],
+      [
+        "We kept the back door open till the last boxes had been carried into the building.",
+        "我們一直開著後門，直到最後幾箱都搬進大樓。"
+      ]
+    ],
+    "sentence": "The library is open ___ eight and closes as soon as the clock reaches that hour.",
+    "translation": "圖書館開到八點，時鐘一到八點就關門。",
+    "reason": "表示活動持續到終點",
+    "other": [
+      [
+        "after",
+        "在……之後"
+      ],
+      [
+        "since",
+        "自從"
+      ],
+      [
+        "throughout",
+        "整段期間"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Stay here ___ the guide comes back.",
+        "translation": "待在這裡，直到導覽員回來。",
+        "reason": "表示活動持續到終點"
+      },
+      "cloze": {
+        "sentence": "The library is open ___ eight and closes as soon as the clock reaches that hour.",
+        "translation": "圖書館開到八點，時鐘一到八點就關門。",
+        "reason": "表示活動持續到終點"
+      }
+    },
+    "pairId": "till-until-20261208-0600"
+  },
+  {
+    "id": "till:cash-register",
+    "word": "till",
+    "pos": "名詞",
+    "zh": "收銀機；收銀抽屜（英式常見）",
+    "level": 8,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "at the till；cash in the till",
+    "studyExamples": [
+      [
+        "Pay at the till, please.",
+        "請到收銀處付款。"
+      ],
+      [
+        "At closing time, the cashier counted the cash in the till before printing the day's sales report.",
+        "打烊時，收銀員先清點收銀機裡的現金，再印出當日銷售報表。"
+      ]
+    ],
+    "sentence": "She put the banknote in the shop's ___ and used the open cash drawer to make change.",
+    "translation": "她把紙鈔放進店裡的收銀機，再從打開的現金抽屜找零。",
+    "reason": "收款及放置找零現金的設備",
+    "other": [
+      [
+        "shelf",
+        "架子"
+      ],
+      [
+        "safe",
+        "保險箱"
+      ],
+      [
+        "display",
+        "展示架"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There were several customers waiting at the ___.",
+        "translation": "有幾位顧客在收銀處等著。",
+        "reason": "收款及放置找零現金的設備"
+      },
+      "cloze": {
+        "sentence": "She put the banknote in the shop's ___ and used the open cash drawer to make change.",
+        "translation": "她把紙鈔放進店裡的收銀機，再從打開的現金抽屜找零。",
+        "reason": "收款及放置找零現金的設備"
+      }
+    },
+    "pairId": "till-cash-register-20261208-0600"
+  },
+  {
+    "id": "tomb:burial-place",
+    "word": "tomb",
+    "pos": "名詞",
+    "zh": "墳墓；墓室",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a stone tomb；the tomb of + 人",
+    "studyExamples": [
+      [
+        "They found a stone tomb.",
+        "他們發現一座石墓。"
+      ],
+      [
+        "The archaeologists drew a diagram of the tomb before moving the objects they found inside.",
+        "考古學家先繪製墓室的示意圖，再移動在裡頭找到的物品。"
+      ]
+    ],
+    "sentence": "The stone ___ held the remains of a ruler buried there with his personal ornaments.",
+    "translation": "那座石墓安置一名統治者的遺骸，他的佩飾也隨葬在那裡。",
+    "reason": "安葬死者的墓穴或墓室",
+    "other": [
+      [
+        "quarry",
+        "採石場"
+      ],
+      [
+        "tower",
+        "高塔"
+      ],
+      [
+        "statue",
+        "雕像"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The guide took us to a royal ___ in the valley.",
+        "translation": "導覽員帶我們到山谷裡的一座王室陵墓。",
+        "reason": "安葬死者的墓穴或墓室"
+      },
+      "cloze": {
+        "sentence": "The stone ___ held the remains of a ruler buried there with his personal ornaments.",
+        "translation": "那座石墓安置一名統治者的遺骸，他的佩飾也隨葬在那裡。",
+        "reason": "安葬死者的墓穴或墓室"
+      }
+    },
+    "pairId": "tomb-burial-place-20261208-0600"
+  },
+  {
+    "id": "tone:manner-of-speaking",
+    "word": "tone",
+    "pos": "名詞",
+    "zh": "語氣；口吻",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in a calm tone；tone of voice",
+    "studyExamples": [
+      [
+        "His tone sounded impatient.",
+        "他的語氣聽起來不耐煩。"
+      ],
+      [
+        "She changed her tone when she realized the receptionist was trying to help rather than refusing the request.",
+        "發現櫃臺人員其實是在幫忙，而不是拒絕請求時，她換了語氣。"
+      ]
+    ],
+    "sentence": "He used a gentle ___ rather than a harsh one so the child would not be afraid to answer.",
+    "translation": "他用溫和、不嚴厲的語氣，免得孩子不敢回答。",
+    "reason": "說話時傳達的態度或口吻",
+    "other": [
+      [
+        "outline",
+        "大綱"
+      ],
+      [
+        "address",
+        "地址"
+      ],
+      [
+        "pause",
+        "停頓"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her question was polite, but her ___ made it sound like a warning.",
+        "translation": "她的問題用字客氣，但語氣聽來像警告。",
+        "reason": "說話時傳達的態度或口吻"
+      },
+      "cloze": {
+        "sentence": "He used a gentle ___ rather than a harsh one so the child would not be afraid to answer.",
+        "translation": "他用溫和、不嚴厲的語氣，免得孩子不敢回答。",
+        "reason": "說話時傳達的態度或口吻"
+      }
+    },
+    "pairId": "tone-manner-of-speaking-20261208-0600"
+  },
+  {
+    "id": "torment:great-suffering",
+    "word": "torment",
+    "pos": "名詞",
+    "zh": "折磨；痛苦",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "mental torment；in torment",
+    "studyExamples": [
+      [
+        "The wait felt like torment.",
+        "等候的過程讓人備感折磨。"
+      ],
+      [
+        "The character's torment comes from knowing the truth but being unable to tell anyone without breaking a promise.",
+        "這個角色明明知道真相，卻不能說給任何人聽，否則會違背承諾，因此深受折磨。"
+      ]
+    ],
+    "sentence": "Her diary records months of emotional ___ during which she felt deeply distressed and could not enjoy anything.",
+    "translation": "日記記錄她幾個月來受到的情緒折磨，期間她非常痛苦，無法從任何事得到樂趣。",
+    "reason": "令人長期感到痛苦的折磨",
+    "other": [
+      [
+        "relief",
+        "解脫"
+      ],
+      [
+        "comfort",
+        "安慰"
+      ],
+      [
+        "pleasure",
+        "快樂"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "For the character, waiting without news was a kind of ___.",
+        "translation": "對角色而言，等不到消息是一種折磨。",
+        "reason": "令人長期感到痛苦的折磨"
+      },
+      "cloze": {
+        "sentence": "Her diary records months of emotional ___ during which she felt deeply distressed and could not enjoy anything.",
+        "translation": "日記記錄她幾個月來受到的情緒折磨，期間她非常痛苦，無法從任何事得到樂趣。",
+        "reason": "令人長期感到痛苦的折磨"
+      }
+    },
+    "pairId": "torment-great-suffering-20261208-0600"
+  },
+  {
+    "id": "torturous:causing-great-pain",
+    "word": "torturous",
+    "pos": "形容詞",
+    "zh": "極為痛苦的；折磨人的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a torturous wait；勿和 tortuous 曲折的混淆",
+    "studyExamples": [
+      [
+        "It was a torturous wait.",
+        "等待過程非常折磨人。"
+      ],
+      [
+        "With no benches and no updates about the delay, even a short wait at the station became torturous.",
+        "車站沒有長椅，也沒有更新延誤情況，即使只等一小會兒也令人難受。"
+      ]
+    ],
+    "sentence": "With a painful injury and no place to sit, the last minutes of the journey were ___ for him.",
+    "translation": "他受傷疼痛，也無處可坐，最後幾分鐘的旅程對他極其折磨。",
+    "reason": "讓人感到強烈痛苦",
+    "other": [
+      [
+        "soothing",
+        "舒緩的"
+      ],
+      [
+        "restorative",
+        "使人恢復的"
+      ],
+      [
+        "pleasant",
+        "愉快的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The passengers faced a ___ wait in the hot terminal.",
+        "translation": "乘客們得在炎熱的航廈裡煎熬地等候。",
+        "reason": "讓人感到強烈痛苦"
+      },
+      "cloze": {
+        "sentence": "With a painful injury and no place to sit, the last minutes of the journey were ___ for him.",
+        "translation": "他受傷疼痛，也無處可坐，最後幾分鐘的旅程對他極其折磨。",
+        "reason": "讓人感到強烈痛苦"
+      }
+    },
+    "pairId": "torturous-causing-great-pain-20261208-0600"
+  },
+  {
+    "id": "toughness:resistance-to-damage",
+    "word": "toughness",
+    "pos": "名詞",
+    "zh": "韌性；耐損性",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the toughness of + 材料；consider toughness and weight",
+    "studyExamples": [
+      [
+        "We tested the material's toughness.",
+        "我們測試材料的韌性。"
+      ],
+      [
+        "The designer chose the shell for its toughness because it had to absorb impacts without cracking.",
+        "設計師看中外殼的韌性，因為它必須承受衝擊而不龜裂。"
+      ]
+    ],
+    "sentence": "We chose the shell for its ___: it can absorb several hard impacts without cracking.",
+    "translation": "選用這種外殼是看中它的韌性：承受數次重擊也不裂。",
+    "reason": "承受外力且不易破裂",
+    "other": [
+      [
+        "fragility",
+        "脆弱"
+      ],
+      [
+        "transparency",
+        "透明度"
+      ],
+      [
+        "conductivity",
+        "導電性"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The material's ___ makes it useful for protective cases.",
+        "translation": "材料的韌性使它適合做防護盒。",
+        "reason": "承受外力且不易破裂"
+      },
+      "cloze": {
+        "sentence": "We chose the shell for its ___: it can absorb several hard impacts without cracking.",
+        "translation": "選用這種外殼是看中它的韌性：承受數次重擊也不裂。",
+        "reason": "承受外力且不易破裂"
+      }
+    },
+    "pairId": "toughness-resistance-to-damage-20261208-0600"
+  },
+  {
+    "id": "trampoline:jumping-equipment",
+    "word": "trampoline",
+    "pos": "名詞",
+    "zh": "彈跳床；蹦床",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "jump on a trampoline；a trampoline park",
+    "studyExamples": [
+      [
+        "They jumped on a small trampoline.",
+        "他們在一張小彈翻床上跳。"
+      ],
+      [
+        "After the instructor checked that the safety net was closed, the children took turns on the trampoline.",
+        "教練確認安全網關妥後，孩子們才輪流上彈跳床。"
+      ]
+    ],
+    "sentence": "The springy platform that lets gymnasts bounce repeatedly into the air is called a ___.",
+    "translation": "能讓體操選手反覆彈到空中的器材叫做彈跳床。",
+    "reason": "重複彈跳靠的是有彈性的床面。",
+    "other": [
+      [
+        "balance beam",
+        "平衡木"
+      ],
+      [
+        "treadmill",
+        "跑步機"
+      ],
+      [
+        "hammock",
+        "吊床"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We fastened a net around the ___.",
+        "translation": "我們在蹦床周圍固定了一圈網子。",
+        "reason": "利用彈性床面向上彈跳的設備"
+      },
+      "cloze": {
+        "sentence": "The springy platform that lets gymnasts bounce repeatedly into the air is called a ___.",
+        "translation": "能讓體操選手反覆彈到空中的器材叫做彈跳床。",
+        "reason": "重複彈跳靠的是有彈性的床面。"
+      }
+    },
+    "pairId": "trampoline-jumping-equipment-20261208-0600"
+  },
+  {
+    "id": "tranquility:calm",
+    "word": "tranquility",
+    "pos": "名詞",
+    "zh": "寧靜；平靜",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the tranquility of + 地點；英式常拼作 tranquillity",
+    "studyExamples": [
+      [
+        "I enjoyed the garden's tranquility.",
+        "我喜歡花園的寧靜。"
+      ],
+      [
+        "The park's tranquility returned once the evening crowd had left and the fountains had been turned off.",
+        "晚間人潮離去、噴泉關閉之後，公園又恢復了寧靜。"
+      ]
+    ],
+    "sentence": "When the last boat left and the voices faded, the quiet ___ of the lake returned.",
+    "translation": "最後一艘船離去、人聲漸遠後，湖面恢復了寧靜。",
+    "reason": "平靜、沒有噪音或紛擾",
+    "other": [
+      [
+        "commotion",
+        "騷動"
+      ],
+      [
+        "tension",
+        "緊張"
+      ],
+      [
+        "traffic",
+        "車流"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The silence after the rain restored the valley's ___.",
+        "translation": "雨後一片寂靜，使山谷恢復寧靜。",
+        "reason": "平靜、沒有噪音或紛擾"
+      },
+      "cloze": {
+        "sentence": "When the last boat left and the voices faded, the quiet ___ of the lake returned.",
+        "translation": "最後一艘船離去、人聲漸遠後，湖面恢復了寧靜。",
+        "reason": "平靜、沒有噪音或紛擾"
+      }
+    },
+    "pairId": "tranquility-calm-20261208-0600"
+  },
+  {
+    "id": "trying:difficult-to-bear",
+    "word": "trying",
+    "pos": "形容詞",
+    "zh": "令人難熬的；考驗耐心的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a trying day/time；find something trying",
+    "studyExamples": [
+      [
+        "It was a trying morning.",
+        "那真是一個難熬的早上。"
+      ],
+      [
+        "Looking for a lost wallet in three busy stations was a trying experience, especially with a train to catch.",
+        "在三座忙碌的車站找遺失錢包很折騰，尤其還得趕火車。"
+      ]
+    ],
+    "sentence": "Losing power twice while caring for three sick children made for a ___ weekend that tested everyone's patience.",
+    "translation": "照顧三個病童時又停電兩次，讓那個週末很難熬，考驗了大家的耐心。",
+    "reason": "遇到困難而考驗耐心",
+    "other": [
+      [
+        "effortless",
+        "毫不費力的"
+      ],
+      [
+        "relaxing",
+        "放鬆的"
+      ],
+      [
+        "carefree",
+        "無憂無慮的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It was a ___ week for the repair crew: each fixed pipe seemed to be followed by another leak.",
+        "translation": "對維修團隊來說，那是難熬的一週：才修好一根管子，似乎又有另一處漏水。",
+        "reason": "修理一再受阻，考驗耐心。"
+      },
+      "cloze": {
+        "sentence": "Losing power twice while caring for three sick children made for a ___ weekend that tested everyone's patience.",
+        "translation": "照顧三個病童時又停電兩次，讓那個週末很難熬，考驗了大家的耐心。",
+        "reason": "遇到困難而考驗耐心"
+      }
+    },
+    "pairId": "trying-difficult-to-bear-20261208-0600"
+  },
+  {
+    "id": "tune:melody",
+    "word": "tune",
+    "pos": "名詞",
+    "zh": "曲調；旋律",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "hum a tune；to the tune of + 曲名",
+    "studyExamples": [
+      [
+        "She hummed a familiar tune.",
+        "她哼了一段熟悉的旋律。"
+      ],
+      [
+        "Everyone remembered the tune from the festival, but no one could agree on the words of the final verse.",
+        "大家都記得那場節慶裡的旋律，但沒人能說定最後一段的歌詞。"
+      ]
+    ],
+    "sentence": "He remembered the sequence of notes well enough to whistle the ___ although he had forgotten the words.",
+    "translation": "他把音符順序記得很清楚，雖忘了歌詞，還能吹口哨吹出曲調。",
+    "reason": "由一連串音符組成的旋律",
+    "other": [
+      [
+        "lyrics",
+        "歌詞"
+      ],
+      [
+        "pause",
+        "停頓"
+      ],
+      [
+        "instrument",
+        "樂器"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Do you recognise the ___ she is playing?",
+        "translation": "你認得她彈的旋律嗎？",
+        "reason": "由一連串音符組成的旋律"
+      },
+      "cloze": {
+        "sentence": "He remembered the sequence of notes well enough to whistle the ___ although he had forgotten the words.",
+        "translation": "他把音符順序記得很清楚，雖忘了歌詞，還能吹口哨吹出曲調。",
+        "reason": "由一連串音符組成的旋律"
+      }
+    },
+    "pairId": "tune-melody-20261208-0600"
+  },
+  {
+    "id": "tune:adjust-instrument",
+    "word": "tune",
+    "pos": "動詞",
+    "zh": "調音；調整至指定頻道或狀態",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "tune an instrument；tune a radio to + 頻率",
+    "studyExamples": [
+      [
+        "Can you tune the guitar?",
+        "你會幫這把吉他調音嗎？"
+      ],
+      [
+        "The technician tuned the old radio to the local station so we could hear the weather forecast clearly.",
+        "技師把老收音機調到本地電臺，讓我們清楚聽見氣象預報。"
+      ]
+    ],
+    "sentence": "Before rehearsing, ___ each guitar string so it matches the correct pitch.",
+    "translation": "排練前，調整吉他的每一條弦，使它符合正確音高。",
+    "reason": "調整樂器以符合正確音高",
+    "other": [
+      [
+        "label",
+        "貼標籤"
+      ],
+      [
+        "sever",
+        "割斷"
+      ],
+      [
+        "mute",
+        "消音"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The pianist asked someone to ___ the old instrument because several notes sounded too sharp.",
+        "translation": "有幾個音聽起來偏高，鋼琴家便請人為那臺老樂器調音。",
+        "reason": "音高不準，需要調音。"
+      },
+      "cloze": {
+        "sentence": "Before rehearsing, ___ each guitar string so it matches the correct pitch.",
+        "translation": "排練前，調整吉他的每一條弦，使它符合正確音高。",
+        "reason": "調整樂器以符合正確音高"
+      }
+    },
+    "pairId": "tune-adjust-instrument-20261208-0600"
+  },
+  {
+    "id": "unconvincingly:without-persuasion",
+    "word": "unconvincingly",
+    "pos": "副詞",
+    "zh": "缺乏說服力地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "argue/explain unconvincingly",
+    "studyExamples": [
+      [
+        "He denied it rather unconvincingly.",
+        "他的否認不太有說服力。"
+      ],
+      [
+        "She explained the missing pages unconvincingly, claiming there had never been an appendix despite the contents page listing one.",
+        "她沒能令人信服地解釋缺頁，明明目錄列有附錄，她卻說從來沒有。"
+      ]
+    ],
+    "sentence": "The delegate argued ___ against the report: none of her reasons persuaded the board.",
+    "translation": "委員對報告提出的反對缺乏說服力：董事會沒被她的任何一項理由說服。",
+    "reason": "未能使聽者信服",
+    "other": [
+      [
+        "persuasively",
+        "有說服力地"
+      ],
+      [
+        "convincingly",
+        "令人信服地"
+      ],
+      [
+        "effectively",
+        "有效地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He ___ insisted that he had not seen the broken vase.",
+        "translation": "他堅稱沒有看見破花瓶，但說得不太可信。",
+        "reason": "未能使聽者信服"
+      },
+      "cloze": {
+        "sentence": "The delegate argued ___ against the report: none of her reasons persuaded the board.",
+        "translation": "委員對報告提出的反對缺乏說服力：董事會沒被她的任何一項理由說服。",
+        "reason": "未能使聽者信服"
+      }
+    },
+    "pairId": "unconvincingly-without-persuasion-20261208-0600"
+  },
+  {
+    "id": "unenviably:in-an-unpleasant-position",
+    "word": "unenviably",
+    "pos": "副詞",
+    "zh": "處於不值得羨慕的處境；吃力地",
+    "level": 8,
+    "kind": "word",
+    "register": "較少見",
+    "pattern": "unenviably placed；unenviably responsible for + 任務",
+    "studyExamples": [
+      [
+        "The organiser was unenviably placed.",
+        "主辦人處境相當棘手。"
+      ],
+      [
+        "The receptionist was unenviably caught between guests demanding refunds and a manager who refused to authorise them.",
+        "櫃臺人員夾在要求退款的客人和拒絕核准退款的經理之間，處境很為難。"
+      ]
+    ],
+    "sentence": "The new coordinator was ___ stuck between two angry groups, with no power to give either what it wanted.",
+    "translation": "新協調人夾在兩個憤怒團體間，兩邊的要求他都無權答應，處境尷尬。",
+    "reason": "落在沒人羨慕的困難位置",
+    "other": [
+      [
+        "luckily",
+        "幸運地"
+      ],
+      [
+        "advantageously",
+        "有利地"
+      ],
+      [
+        "comfortably",
+        "自在地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The judge was ___ placed between two contradictory sets of rules.",
+        "translation": "裁判夾在兩套互相矛盾的規則間，處境棘手。",
+        "reason": "落在沒人羨慕的困難位置"
+      },
+      "cloze": {
+        "sentence": "The new coordinator was ___ stuck between two angry groups, with no power to give either what it wanted.",
+        "translation": "新協調人夾在兩個憤怒團體間，兩邊的要求他都無權答應，處境尷尬。",
+        "reason": "落在沒人羨慕的困難位置"
+      }
+    },
+    "pairId": "unenviably-in-an-unpleasant-position-20261208-0600"
+  },
+  {
+    "id": "uninspiring:not-inspiring",
+    "word": "uninspiring",
+    "pos": "形容詞",
+    "zh": "缺乏吸引力的；無法激發興趣的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an uninspiring speech/design",
+    "studyExamples": [
+      [
+        "The first draft was uninspiring.",
+        "初稿平淡無趣。"
+      ],
+      [
+        "The menu looked uninspiring until the cook began explaining where the unusual vegetables came from.",
+        "菜單看起來沒什麼吸引力，直到主廚開始說明那些少見蔬菜的產地。"
+      ]
+    ],
+    "sentence": "The lecture was ___: it offered no fresh ideas or examples to spark anyone's curiosity.",
+    "translation": "那堂課很無趣：沒有新想法或例子能激起任何人的好奇心。",
+    "reason": "不能引起興趣或啟發",
+    "other": [
+      [
+        "stimulating",
+        "啟發思考的"
+      ],
+      [
+        "captivating",
+        "引人入勝的"
+      ],
+      [
+        "imaginative",
+        "富想像力的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The empty hall felt ___ before the exhibits arrived.",
+        "translation": "展品還沒到時，空蕩的大廳讓人提不起勁。",
+        "reason": "不能引起興趣或啟發"
+      },
+      "cloze": {
+        "sentence": "The lecture was ___: it offered no fresh ideas or examples to spark anyone's curiosity.",
+        "translation": "那堂課很無趣：沒有新想法或例子能激起任何人的好奇心。",
+        "reason": "不能引起興趣或啟發"
+      }
+    },
+    "pairId": "uninspiring-not-inspiring-20261208-0600"
+  },
+  {
+    "id": "instantaneously:immediately",
+    "word": "instantaneously",
+    "pos": "副詞",
+    "zh": "瞬間地；即時地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "respond instantaneously；happen almost instantaneously",
+    "studyExamples": [
+      [
+        "The screen went dark instantaneously.",
+        "螢幕瞬間暗了下來。"
+      ],
+      [
+        "The indicator changes almost instantaneously when the lid closes, so there is barely a pause before the green light appears.",
+        "蓋子合上時，指示燈幾乎立刻改變，綠燈幾乎不用等就會亮起來。"
+      ]
+    ],
+    "sentence": "The sensor sent the reading ___, with no detectable delay between the event and the display.",
+    "translation": "感測器立即傳送讀數，從事件發生到螢幕顯示，幾乎察覺不到延遲。",
+    "reason": "no detectable delay 表示瞬間完成。",
+    "other": [
+      [
+        "gradually",
+        "逐漸地"
+      ],
+      [
+        "eventually",
+        "最後才"
+      ],
+      [
+        "intermittently",
+        "間歇地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The room went dark ___ when the switch broke.",
+        "translation": "開關一壞，房間瞬間變暗。",
+        "reason": "當下發生、沒有時間延遲"
+      },
+      "cloze": {
+        "sentence": "The sensor sent the reading ___, with no detectable delay between the event and the display.",
+        "translation": "感測器立即傳送讀數，從事件發生到螢幕顯示，幾乎察覺不到延遲。",
+        "reason": "no detectable delay 表示瞬間完成。"
+      }
+    },
+    "pairId": "instantaneously-immediately-20261208-0600"
+  },
+  {
+    "id": "interlocking:fitting-together",
+    "word": "interlocking",
+    "pos": "形容詞",
+    "zh": "相互咬合的；彼此扣合的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "interlocking tiles/parts；an interlocking pattern",
+    "studyExamples": [
+      [
+        "The floor has interlocking tiles.",
+        "地板鋪了互相扣接的地磚。"
+      ],
+      [
+        "Two interlocking wooden frames hold the panels upright without the need for nails or glue.",
+        "兩個互相咬合的木框能使板子直立，不用釘子或膠水。"
+      ]
+    ],
+    "sentence": "The ___ edges of the floor tiles fit like puzzle pieces, so the tiles do not slide apart.",
+    "translation": "地磚邊緣像拼圖一樣互相扣住，因此不會滑開。",
+    "reason": "不同部件相扣或互相咬合",
+    "other": [
+      [
+        "separated",
+        "分開的"
+      ],
+      [
+        "unconnected",
+        "不相連的"
+      ],
+      [
+        "misaligned",
+        "未對準的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The box is held together by ___ joints.",
+        "translation": "盒子靠互相咬合的接合處固定。",
+        "reason": "不同部件相扣或互相咬合"
+      },
+      "cloze": {
+        "sentence": "The ___ edges of the floor tiles fit like puzzle pieces, so the tiles do not slide apart.",
+        "translation": "地磚邊緣像拼圖一樣互相扣住，因此不會滑開。",
+        "reason": "不同部件相扣或互相咬合"
+      }
+    },
+    "pairId": "interlocking-fitting-together-20261208-0600"
+  },
+  {
+    "id": "intrinsically:by-nature",
+    "word": "intrinsically",
+    "pos": "副詞",
+    "zh": "本質上；內在地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "intrinsically valuable；intrinsically linked to + 事物",
+    "studyExamples": [
+      [
+        "The question is intrinsically interesting.",
+        "問題本身就有趣。"
+      ],
+      [
+        "For the participants, making costumes was intrinsically rewarding quite apart from the attention their performance received.",
+        "對參加者而言，製作戲服本身就很有成就感，跟演出受到多少關注無關。"
+      ]
+    ],
+    "sentence": "Keeping accurate records is ___ useful: the benefit comes from knowing what happened, not from receiving a prize for it.",
+    "translation": "正確記錄本身就有用：好處在於了解發生了什麼，而不是因此獲獎。",
+    "reason": "價值來自事物本身，不依賴外在獎勵",
+    "other": [
+      [
+        "extrinsically",
+        "從外在因素來看"
+      ],
+      [
+        "accidentally",
+        "意外地"
+      ],
+      [
+        "temporarily",
+        "暫時地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She considered the work ___ worthwhile, regardless of payment.",
+        "translation": "不管報酬如何，她認為這項工作本身就有價值。",
+        "reason": "價值來自事物本身，不依賴外在獎勵"
+      },
+      "cloze": {
+        "sentence": "Keeping accurate records is ___ useful: the benefit comes from knowing what happened, not from receiving a prize for it.",
+        "translation": "正確記錄本身就有用：好處在於了解發生了什麼，而不是因此獲獎。",
+        "reason": "價值來自事物本身，不依賴外在獎勵"
+      }
+    },
+    "pairId": "intrinsically-by-nature-20261208-0600"
+  },
+  {
+    "id": "ironic:unexpected-contrast",
+    "word": "ironic",
+    "pos": "形容詞",
+    "zh": "諷刺的；與預期矛盾而有反諷意味的",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "it is ironic that + 子句；an ironic twist",
+    "studyExamples": [
+      [
+        "The outcome was rather ironic.",
+        "結果頗具反諷意味。"
+      ],
+      [
+        "It was ironic that the lecture on efficient scheduling began forty minutes later than advertised.",
+        "那堂談如何有效排程的課，比公告時間晚了四十分鐘才開始，實在諷刺。"
+      ]
+    ],
+    "sentence": "The embarrassing fact that the fire station itself needed help putting out a kitchen fire struck people as ___.",
+    "translation": "消防隊自己的廚房失火，還得請別人幫忙滅火，這件尷尬事讓大家覺得諷刺。",
+    "reason": "結果和自然會有的預期恰成反差",
+    "other": [
+      [
+        "literal",
+        "字面的"
+      ],
+      [
+        "routine",
+        "例行的"
+      ],
+      [
+        "predictable",
+        "可預料的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It was ___ that the clockmaker who never missed a delivery deadline forgot to set his own alarm.",
+        "translation": "諷刺的是，那名從未延誤交貨的鐘錶師，卻忘了設定自己的鬧鐘。",
+        "reason": "一向準時的鐘錶師忘記設定鬧鐘，結果與人物形象成反差。"
+      },
+      "cloze": {
+        "sentence": "The embarrassing fact that the fire station itself needed help putting out a kitchen fire struck people as ___.",
+        "translation": "消防隊自己的廚房失火，還得請別人幫忙滅火，這件尷尬事讓大家覺得諷刺。",
+        "reason": "結果和自然會有的預期恰成反差"
+      }
+    },
+    "pairId": "ironic-unexpected-contrast-20261208-0600"
+  },
+  {
+    "id": "lark:bird",
+    "word": "lark",
+    "pos": "名詞",
+    "zh": "百靈鳥；雲雀",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a lark in flight；hear a lark sing",
+    "studyExamples": [
+      [
+        "A lark sang above the field.",
+        "一隻雲雀在田野上方鳴唱。"
+      ],
+      [
+        "We stopped at the gate to listen to a lark that had risen high above the grass.",
+        "我們在門口停下來，聽一隻高飛到草地上方的雲雀鳴叫。"
+      ]
+    ],
+    "sentence": "The guide identified the small brown bird singing high above the grassland as a ___.",
+    "translation": "導覽員辨認出在草地上空鳴唱的褐色小鳥是雲雀。",
+    "reason": "常在開闊草地上空鳴唱的鳥",
+    "other": [
+      [
+        "penguin",
+        "企鵝"
+      ],
+      [
+        "ostrich",
+        "鴕鳥"
+      ],
+      [
+        "pelican",
+        "鵜鶘"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ rose singing from the meadow at dawn.",
+        "translation": "黎明時，一隻雲雀鳴唱著飛離草地。",
+        "reason": "常在開闊草地上空鳴唱的鳥"
+      },
+      "cloze": {
+        "sentence": "The guide identified the small brown bird singing high above the grassland as a ___.",
+        "translation": "導覽員辨認出在草地上空鳴唱的褐色小鳥是雲雀。",
+        "reason": "常在開闊草地上空鳴唱的鳥"
+      }
+    },
+    "pairId": "lark-bird-20261208-0600"
+  },
+  {
+    "id": "leavening:raising-agent-or-effect",
+    "word": "leavening",
+    "pos": "名詞",
+    "zh": "膨發作用（使麵糰或麵糊膨起）",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "chemical leavening；leavening agent = 膨鬆劑",
+    "studyExamples": [
+      [
+        "The recipe uses chemical leavening.",
+        "這個食譜使用化學膨鬆方式。"
+      ],
+      [
+        "The class compared yeast with baking powder to see how different forms of leavening affect the texture of bread.",
+        "班上比較酵母和泡打粉，觀察不同膨鬆方式會如何影響麵包的口感。"
+      ]
+    ],
+    "sentence": "The dough relies on yeast for ___, which creates bubbles that make the loaf rise.",
+    "translation": "這個麵糰靠酵母膨發，產生氣泡讓整條麵包隆起。",
+    "reason": "使麵糰充氣膨起的作用",
+    "other": [
+      [
+        "seasoning",
+        "調味"
+      ],
+      [
+        "icing",
+        "糖霜裝飾"
+      ],
+      [
+        "kneading",
+        "揉麵"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The recipe relies on chemical ___ to make the batter rise.",
+        "translation": "這份食譜利用化學膨發讓麵糊膨起。",
+        "reason": "make the batter rise 描述麵糊膨起的作用，不是調味或揉麵。"
+      },
+      "cloze": {
+        "sentence": "The dough relies on yeast for ___, which creates bubbles that make the loaf rise.",
+        "translation": "這個麵糰靠酵母膨發，產生氣泡讓整條麵包隆起。",
+        "reason": "使麵糰充氣膨起的作用"
+      }
+    },
+    "pairId": "leavening-raising-agent-or-effect-20261208-0600"
+  },
+  {
+    "id": "lyrically:in-lyrical-language",
+    "word": "lyrically",
+    "pos": "副詞",
+    "zh": "抒情地；以富詩意的方式",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "write lyrically about + 主題；也可指從歌詞角度",
+    "studyExamples": [
+      [
+        "She wrote lyrically about winter.",
+        "她以詩意的筆觸描寫冬天。"
+      ],
+      [
+        "The novelist describes the river lyrically, giving the movement of the water a rhythm that shapes the whole chapter.",
+        "小說家用抒情筆觸描寫河流，讓流水的節奏貫穿整個章節。"
+      ]
+    ],
+    "sentence": "Rather than list the trees and rocks in technical terms, she wrote ___ about the landscape, using rhythm and vivid imagery.",
+    "translation": "她沒有用專門術語列出樹和岩石，而以節奏和鮮明意象抒情地描寫風景。",
+    "reason": "以有節奏及富意象的詩意語言表達",
+    "other": [
+      [
+        "bureaucratically",
+        "以官僚口吻"
+      ],
+      [
+        "statistically",
+        "以統計方式"
+      ],
+      [
+        "literally",
+        "照字面地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The memoir describes the coast ___, in language that almost sounds like verse.",
+        "translation": "回憶錄以抒情筆調描寫海岸，文字近似詩句。",
+        "reason": "以有節奏及富意象的詩意語言表達"
+      },
+      "cloze": {
+        "sentence": "Rather than list the trees and rocks in technical terms, she wrote ___ about the landscape, using rhythm and vivid imagery.",
+        "translation": "她沒有用專門術語列出樹和岩石，而以節奏和鮮明意象抒情地描寫風景。",
+        "reason": "以有節奏及富意象的詩意語言表達"
+      }
+    },
+    "pairId": "lyrically-in-lyrical-language-20261208-0600"
+  },
+  {
+    "id": "magnanimity:generosity-toward-others",
+    "word": "magnanimity",
+    "pos": "名詞",
+    "zh": "寬宏大量；寬容氣度",
+    "level": 9,
+    "kind": "word",
+    "register": "正式",
+    "pattern": "show magnanimity towards + 對象；an act of magnanimity",
+    "studyExamples": [
+      [
+        "She accepted the apology with magnanimity.",
+        "她寬容地接受了道歉。"
+      ],
+      [
+        "His magnanimity surprised the audience when he invited his fiercest critic to share credit for the final design.",
+        "他邀請批評最嚴厲的人一同分享最終設計的功勞，寬大的氣度令觀眾意外。"
+      ]
+    ],
+    "sentence": "Instead of holding a grudge, the mayor showed ___ by forgiving the insult and offering the critic a chance to speak.",
+    "translation": "市長沒有懷恨，反而寬恕侮辱、讓批評者發言，展現寬宏大量。",
+    "reason": "對自己的批評者仍慷慨寬容",
+    "other": [
+      [
+        "resentment",
+        "怨恨"
+      ],
+      [
+        "pettiness",
+        "小心眼"
+      ],
+      [
+        "vindictiveness",
+        "報復心"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The winner's ___ was evident when she praised her closest rival.",
+        "translation": "獲勝者稱讚最具競爭力的對手，展現了她寬大的氣度。",
+        "reason": "對自己的批評者仍慷慨寬容"
+      },
+      "cloze": {
+        "sentence": "Instead of holding a grudge, the mayor showed ___ by forgiving the insult and offering the critic a chance to speak.",
+        "translation": "市長沒有懷恨，反而寬恕侮辱、讓批評者發言，展現寬宏大量。",
+        "reason": "對自己的批評者仍慷慨寬容"
+      }
+    },
+    "pairId": "magnanimity-generosity-toward-others-20261208-0600"
+  },
+  {
+    "id": "maliciously:with-intent-to-harm",
+    "word": "maliciously",
+    "pos": "副詞",
+    "zh": "惡意地；出於傷害他人的意圖",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "act maliciously；maliciously spread a rumour",
+    "studyExamples": [
+      [
+        "The rumour was spread maliciously.",
+        "那則謠言是有人惡意散播的。"
+      ],
+      [
+        "The panel decided the error was not made maliciously because the writer had already tried to correct the figures.",
+        "審查小組認為錯誤並非出於惡意，因為撰稿人已嘗試更正數字。"
+      ]
+    ],
+    "sentence": "The writer spread the story ___, knowing it was false and intending to damage her neighbour's reputation.",
+    "translation": "作者明知故事不實，仍為了損害鄰居聲譽而惡意散布。",
+    "reason": "明知不實，且以傷害名譽為目的，符合惡意。",
+    "other": [
+      [
+        "innocently",
+        "無辜地"
+      ],
+      [
+        "unwittingly",
+        "不知情地"
+      ],
+      [
+        "kindly",
+        "友善地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The label was changed ___ to make a colleague look careless.",
+        "translation": "有人惡意更動標籤，想讓同事看起來很粗心。",
+        "reason": "明知並故意要傷害他人"
+      },
+      "cloze": {
+        "sentence": "The writer spread the story ___, knowing it was false and intending to damage her neighbour's reputation.",
+        "translation": "作者明知故事不實，仍為了損害鄰居聲譽而惡意散布。",
+        "reason": "明知不實，且以傷害名譽為目的，符合惡意。"
+      }
+    },
+    "pairId": "maliciously-with-intent-to-harm-20261208-0600"
+  },
+  {
+    "id": "manoeuvre:controlled-movement",
+    "word": "manoeuvre",
+    "pos": "名詞",
+    "zh": "操控動作；機動動作",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "a parking manoeuvre；英式拼法，美式 maneuver",
+    "studyExamples": [
+      [
+        "It was a tricky parking manoeuvre.",
+        "那是一個難度頗高的停車動作。"
+      ],
+      [
+        "The driver made one careful manoeuvre to bring the long trailer around the narrow corner without touching the kerb.",
+        "駕駛做了一次小心的操控，讓長拖車繞過狹窄彎角而沒有碰到路緣。"
+      ]
+    ],
+    "sentence": "Backing the long van into such a short space required a careful parking ___.",
+    "translation": "要把那輛長廂型車倒進這麼短的車位，需要小心完成停車動作。",
+    "reason": "為使車輛到達指定位置而操控的動作",
+    "other": [
+      [
+        "receipt",
+        "收據"
+      ],
+      [
+        "restriction",
+        "限制"
+      ],
+      [
+        "interval",
+        "間隔"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The truck completed a slow ___ around the corner.",
+        "translation": "貨車慢慢操控著轉過彎。",
+        "reason": "為使車輛到達指定位置而操控的動作"
+      },
+      "cloze": {
+        "sentence": "Backing the long van into such a short space required a careful parking ___.",
+        "translation": "要把那輛長廂型車倒進這麼短的車位，需要小心完成停車動作。",
+        "reason": "為使車輛到達指定位置而操控的動作"
+      }
+    },
+    "pairId": "manoeuvre-controlled-movement-20261208-0600"
+  },
+  {
+    "id": "meagre:scant",
+    "word": "meagre",
+    "pos": "形容詞",
+    "zh": "少得不足的；微薄的",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "a meagre income/supply；英式拼法，美式 meager",
+    "studyExamples": [
+      [
+        "They lived on a meagre income.",
+        "他們靠微薄收入生活。"
+      ],
+      [
+        "The group stretched its meagre supply of paper by using both sides of every sheet for the workshop notes.",
+        "紙張存量不多，小組把每張紙的兩面都用來做工作坊筆記，以節省用紙。"
+      ]
+    ],
+    "sentence": "There were twelve pupils and only one brush: the teacher apologized for the ___ supply of painting equipment.",
+    "translation": "有十二名學生卻只有一支畫筆；老師為畫具短缺致歉。",
+    "reason": "唯一確立的原因是數量不足，不知道畫具價格或是否用過。",
+    "other": [
+      [
+        "abundant",
+        "充足的"
+      ],
+      [
+        "unused",
+        "未用過的"
+      ],
+      [
+        "expensive",
+        "昂貴的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They made dinner with their ___ supply of rice.",
+        "translation": "他們用少得可憐的米煮晚餐。",
+        "reason": "數量少到難以滿足需要"
+      },
+      "cloze": {
+        "sentence": "There were twelve pupils and only one brush: the teacher apologized for the ___ supply of painting equipment.",
+        "translation": "有十二名學生卻只有一支畫筆；老師為畫具短缺致歉。",
+        "reason": "唯一確立的原因是數量不足，不知道畫具價格或是否用過。"
+      }
+    },
+    "pairId": "meagre-scant-20261208-0600"
+  },
+  {
+    "id": "practitioner:professional",
+    "word": "practitioner",
+    "pos": "名詞",
+    "zh": "執業者；從業者",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a medical/legal practitioner；a practitioner of + 領域",
+    "studyExamples": [
+      [
+        "She is a medical practitioner.",
+        "她是醫療從業人員。"
+      ],
+      [
+        "Each practitioner in the clinic keeps a separate record of appointments and shares only the relevant notes with colleagues.",
+        "診所裡的每位從業人員分開記錄約診，只和同事分享相關的筆記。"
+      ]
+    ],
+    "sentence": "Rather than ask an untrained neighbour, they sought advice from a qualified legal ___ who was authorised to handle the matter.",
+    "translation": "他們沒問未受訓的鄰居，而找有資格處理這件事的法律從業人員提供建議。",
+    "reason": "具專業資格並實際從事某行業的人",
+    "other": [
+      [
+        "spectator",
+        "旁觀者"
+      ],
+      [
+        "applicant",
+        "申請人"
+      ],
+      [
+        "novice",
+        "新手"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A licensed local health ___ explained how to make an appointment with the clinic.",
+        "translation": "一位當地持照醫療從業人員說明如何向診所預約。",
+        "reason": "licensed 與 health 指持照從業人員。"
+      },
+      "cloze": {
+        "sentence": "Rather than ask an untrained neighbour, they sought advice from a qualified legal ___ who was authorised to handle the matter.",
+        "translation": "他們沒問未受訓的鄰居，而找有資格處理這件事的法律從業人員提供建議。",
+        "reason": "具專業資格並實際從事某行業的人"
+      }
+    },
+    "pairId": "practitioner-professional-20261208-0600"
+  },
+  {
+    "id": "wax:waxy-substance",
+    "word": "wax",
+    "pos": "名詞",
+    "zh": "蠟；蠟狀物",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "candle wax；a coat of wax",
+    "studyExamples": [
+      [
+        "The wax cooled slowly.",
+        "蠟慢慢冷卻了。"
+      ],
+      [
+        "A drop of warm wax fell onto the paper when the reading lamp bumped against the candleholder.",
+        "閱讀燈碰到燭台時，一滴溫熱的蠟落到紙上。"
+      ]
+    ],
+    "sentence": "The drops that melted from the candle hardened into small lumps of ___ on the plate.",
+    "translation": "從蠟燭熔落的液滴在盤子上凝固成一小塊一小塊的蠟。",
+    "reason": "從蠟燭熔出、冷卻會凝固的材料",
+    "other": [
+      [
+        "ink",
+        "墨水"
+      ],
+      [
+        "steam",
+        "蒸氣"
+      ],
+      [
+        "soot",
+        "煤煙"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I scraped some cooled ___ off the brass candleholder.",
+        "translation": "我從黃銅燭臺刮掉一些冷卻的蠟。",
+        "reason": "從蠟燭熔出、冷卻會凝固的材料"
+      },
+      "cloze": {
+        "sentence": "The drops that melted from the candle hardened into small lumps of ___ on the plate.",
+        "translation": "從蠟燭熔落的液滴在盤子上凝固成一小塊一小塊的蠟。",
+        "reason": "從蠟燭熔出、冷卻會凝固的材料"
+      }
+    },
+    "pairId": "wax-waxy-substance-20261208-0600"
+  },
+  {
+    "id": "wordsmith:skilful-writer",
+    "word": "wordsmith",
+    "pos": "名詞",
+    "zh": "遣詞造句的高手；善用文字的人",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a gifted wordsmith；通常帶稱讚意味",
+    "studyExamples": [
+      [
+        "He's a clever wordsmith.",
+        "他很擅長推敲文字。"
+      ],
+      [
+        "The editor hired a skilled wordsmith to make the museum labels more engaging without adding a single line.",
+        "編輯找來一位善用文字的寫手，在不增加篇幅的前提下讓博物館標牌更吸引人。"
+      ]
+    ],
+    "sentence": "The speech showed the work of a gifted ___: even the familiar ideas sounded fresh because the phrasing was so skilful.",
+    "translation": "這篇演說顯現了文字高手的功力：遣詞精巧，連熟悉的觀念聽來都很新鮮。",
+    "reason": "擅長選字並把文字寫得生動的人",
+    "other": [
+      [
+        "typesetter",
+        "排版工"
+      ],
+      [
+        "proofreader",
+        "校對員"
+      ],
+      [
+        "stenographer",
+        "速記員"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The producer needed a ___ who could turn a dry outline into lively dialogue.",
+        "translation": "製作人需要一位能把枯燥大綱寫成活潑對白的文字高手。",
+        "reason": "擅長選字並把文字寫得生動的人"
+      },
+      "cloze": {
+        "sentence": "The speech showed the work of a gifted ___: even the familiar ideas sounded fresh because the phrasing was so skilful.",
+        "translation": "這篇演說顯現了文字高手的功力：遣詞精巧，連熟悉的觀念聽來都很新鮮。",
+        "reason": "擅長選字並把文字寫得生動的人"
+      }
+    },
+    "pairId": "wordsmith-skilful-writer-20261208-0600"
+  },
+  {
+    "id": "zoologist:animal-scientist",
+    "word": "zoologist",
+    "pos": "名詞",
+    "zh": "動物學家",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a field zoologist；work as a zoologist",
+    "studyExamples": [
+      [
+        "The zoologist studied river otters.",
+        "這位動物學家研究水獺。"
+      ],
+      [
+        "A zoologist spent the summer comparing the feeding habits of two bird species that nest on the same cliffs.",
+        "一位動物學家花了一個夏天，比較在同一片峭壁築巢的兩種鳥類的覓食習性。"
+      ]
+    ],
+    "sentence": "The research centre hired a ___ to study how local mammals find food and raise their young.",
+    "translation": "研究中心雇用一位動物學家，研究當地哺乳動物如何覓食和育幼。",
+    "reason": "研究動物及其行為的科學家",
+    "other": [
+      [
+        "botanist",
+        "植物學家"
+      ],
+      [
+        "geologist",
+        "地質學家"
+      ],
+      [
+        "astronomer",
+        "天文學家"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ spent two months watching a colony of seals.",
+        "translation": "動物學家觀察一群海豹兩個月。",
+        "reason": "研究動物及其行為的科學家"
+      },
+      "cloze": {
+        "sentence": "The research centre hired a ___ to study how local mammals find food and raise their young.",
+        "translation": "研究中心雇用一位動物學家，研究當地哺乳動物如何覓食和育幼。",
+        "reason": "研究動物及其行為的科學家"
+      }
+    },
+    "pairId": "zoologist-animal-scientist-20261208-0600"
+  },
+  {
+    "id": "by the way:introduce-aside",
+    "word": "by the way",
+    "pos": "固定片語",
+    "zh": "順帶一提；對了",
+    "level": 6,
+    "kind": "fixed",
+    "register": "中性",
+    "pattern": "By the way, + 子句；多用於談話",
+    "studyExamples": [
+      [
+        "By the way, your keys are here.",
+        "對了，你的鑰匙在這裡。"
+      ],
+      [
+        "By the way, the bookshop we passed this morning stays open late on Tuesdays if you still want to visit.",
+        "順帶一提，如果你還想逛，我們早上經過的那家書店星期二會開得比較晚。"
+      ]
+    ],
+    "sentence": "We've finished talking about the budget. ___, did you ever find your umbrella?",
+    "translation": "預算已經談完了。對了，你後來有找到雨傘嗎？",
+    "reason": "轉入順帶想提的另一件事",
+    "other": [
+      [
+        "as a result",
+        "因此"
+      ],
+      [
+        "in summary",
+        "總結來說"
+      ],
+      [
+        "on the contrary",
+        "正相反"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___, I left the spare charger in your blue bag.",
+        "translation": "對了，我把備用充電器留在你的藍色包包裡了。",
+        "reason": "轉入順帶想提的另一件事"
+      },
+      "cloze": {
+        "sentence": "We've finished talking about the budget. ___, did you ever find your umbrella?",
+        "translation": "預算已經談完了。對了，你後來有找到雨傘嗎？",
+        "reason": "轉入順帶想提的另一件事"
+      }
+    },
+    "pairId": "by-the-way-introduce-aside-20261208-0600"
+  },
+  {
+    "id": "come up with:think-of",
+    "word": "come up with",
+    "pos": "片語動詞",
+    "zh": "想出；提出（構想或辦法）",
+    "level": 7,
+    "kind": "phrasal",
+    "register": "中性",
+    "pattern": "come up with + idea/plan/solution",
+    "studyExamples": [
+      [
+        "She came up with a better plan.",
+        "她想出了一個更好的計畫。"
+      ],
+      [
+        "We had only one long table, so the host came up with a way to seat everyone in two smaller groups.",
+        "我們只有一張長桌，所以主辦人想出一個辦法，把大家分成兩小組入座。"
+      ]
+    ],
+    "sentence": "When nobody could agree on a schedule, Anya managed to ___ a plan that gave everyone a turn.",
+    "translation": "大家無法就行程達成共識時，安雅成功想出一個讓每人都能輪到的做法。",
+    "reason": "思考後提出新方案或點子",
+    "other": [
+      [
+        "give up on",
+        "放棄"
+      ],
+      [
+        "run out of",
+        "用完"
+      ],
+      [
+        "turn down",
+        "拒絕"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Can you ___ a name for the new reading group?",
+        "translation": "你能替新讀書會想個名字嗎？",
+        "reason": "思考後提出新方案或點子"
+      },
+      "cloze": {
+        "sentence": "When nobody could agree on a schedule, Anya managed to ___ a plan that gave everyone a turn.",
+        "translation": "大家無法就行程達成共識時，安雅成功想出一個讓每人都能輪到的做法。",
+        "reason": "思考後提出新方案或點子"
+      }
+    },
+    "pairId": "come-up-with-think-of-20261208-0600"
+  },
+  {
+    "id": "each:every-individual",
+    "word": "each",
+    "pos": "限定詞／代名詞",
+    "zh": "每一個；各自",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "each + 單數名詞；each of + the／these／our 等限定詞 + 複數名詞；each of us／them",
+    "studyExamples": [
+      [
+        "Each desk has a lamp.",
+        "每張書桌都有一盞燈。"
+      ],
+      [
+        "Each of the volunteers received a different map showing where they needed to go that morning.",
+        "每位志工都收到不同的地圖，標示各自當天早上要前往的地點。"
+      ]
+    ],
+    "sentence": "There was a different photo on ___ page, from the first page right through to the last.",
+    "translation": "從第一頁到最後一頁，每頁都有一張不同的照片。",
+    "reason": "逐一指所有個別成員",
+    "other": [
+      [
+        "no",
+        "沒有任何"
+      ],
+      [
+        "neither",
+        "兩者都不"
+      ],
+      [
+        "half",
+        "一半的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___ guest received a map.",
+        "translation": "每位訪客都領到一張地圖。",
+        "reason": "逐一指所有個別成員"
+      },
+      "cloze": {
+        "sentence": "There was a different photo on ___ page, from the first page right through to the last.",
+        "translation": "從第一頁到最後一頁，每頁都有一張不同的照片。",
+        "reason": "逐一指所有個別成員"
+      }
+    },
+    "pairId": "each-every-individual-20261208-0630"
+  },
+  {
+    "id": "ear:hearing-organ",
+    "word": "ear",
+    "pos": "名詞",
+    "zh": "耳朵",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in one ear；behind one's ear；cover one's ears",
+    "studyExamples": [
+      [
+        "My left ear feels cold.",
+        "我的左耳覺得冷。"
+      ],
+      [
+        "She pulled her hat down over her ears before stepping out into the wind.",
+        "她先把帽子往下拉、遮住雙耳，才頂著風走出去。"
+      ]
+    ],
+    "sentence": "She held the phone to one ___ so she could hear the caller more clearly over the noise.",
+    "translation": "她把手機靠到一邊耳朵，才能在噪音中聽清來電者的聲音。",
+    "reason": "接收聲音的身體部位",
+    "other": [
+      [
+        "elbow",
+        "手肘"
+      ],
+      [
+        "ankle",
+        "腳踝"
+      ],
+      [
+        "chin",
+        "下巴"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He touched his ___ to check that the earring was still there.",
+        "translation": "他摸了摸耳朵，確認耳環還戴著。",
+        "reason": "接收聲音的身體部位"
+      },
+      "cloze": {
+        "sentence": "She held the phone to one ___ so she could hear the caller more clearly over the noise.",
+        "translation": "她把手機靠到一邊耳朵，才能在噪音中聽清來電者的聲音。",
+        "reason": "接收聲音的身體部位"
+      }
+    },
+    "pairId": "ear-hearing-organ-20261208-0630"
+  },
+  {
+    "id": "earn:gain-through-work",
+    "word": "earn",
+    "pos": "動詞",
+    "zh": "賺得；掙得",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "earn money/a salary；earn a living",
+    "studyExamples": [
+      [
+        "I earn extra money on Saturdays.",
+        "我星期六賺點外快。"
+      ],
+      [
+        "The students earned enough from weekend jobs to pay for the train tickets and one night at a hostel.",
+        "學生靠週末打工賺到足夠的錢，支付火車票和一晚青年旅舍住宿。"
+      ]
+    ],
+    "sentence": "Instead of borrowing money for the trip, we will ___ it by working extra shifts.",
+    "translation": "我們不借錢旅行，而是多上幾個班自己把錢賺到。",
+    "reason": "透過工作取得收入",
+    "other": [
+      [
+        "owe",
+        "欠"
+      ],
+      [
+        "inherit",
+        "繼承"
+      ],
+      [
+        "refund",
+        "退還"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "You can ___ a little money by walking dogs.",
+        "translation": "你可以幫人遛狗賺一點錢。",
+        "reason": "透過工作取得收入"
+      },
+      "cloze": {
+        "sentence": "Instead of borrowing money for the trip, we will ___ it by working extra shifts.",
+        "translation": "我們不借錢旅行，而是多上幾個班自己把錢賺到。",
+        "reason": "透過工作取得收入"
+      }
+    },
+    "pairId": "earn-gain-through-work-20261208-0630"
+  },
+  {
+    "id": "earth:soil",
+    "word": "earth",
+    "pos": "名詞",
+    "zh": "泥土；土壤",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dig into the earth；a mound of earth",
+    "studyExamples": [
+      [
+        "The earth was wet.",
+        "泥土是濕的。"
+      ],
+      [
+        "We loosened the earth around the young tree without disturbing its roots or damaging the nearby plants.",
+        "我們鬆開小樹周圍的泥土，沒有擾動樹根，也沒有弄傷旁邊的植物。"
+      ]
+    ],
+    "sentence": "Use a spade to lift the soft ___ from around the roots before you move the shrub.",
+    "translation": "搬移灌木前，用鏟子挖起根周圍的鬆土。",
+    "reason": "地表可挖取和種植植物的泥土",
+    "other": [
+      [
+        "stone",
+        "石頭"
+      ],
+      [
+        "wool",
+        "羊毛"
+      ],
+      [
+        "plastic",
+        "塑膠"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The seeds were covered with damp ___.",
+        "translation": "種子上蓋了一層濕土。",
+        "reason": "地表可挖取和種植植物的泥土"
+      },
+      "cloze": {
+        "sentence": "Use a spade to lift the soft ___ from around the roots before you move the shrub.",
+        "translation": "搬移灌木前，用鏟子挖起根周圍的鬆土。",
+        "reason": "地表可挖取和種植植物的泥土"
+      }
+    },
+    "pairId": "earth-soil-20261208-0630"
+  },
+  {
+    "id": "ease:lack-of-difficulty",
+    "word": "ease",
+    "pos": "名詞",
+    "zh": "輕鬆；不費力",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "with ease；ease of use",
+    "studyExamples": [
+      [
+        "He finished the puzzle with ease.",
+        "他輕鬆地解開了謎題。"
+      ],
+      [
+        "The new lid improved ease of use for people who found the old lid difficult to open.",
+        "原來的蓋子有些人不容易打開，換了新蓋子後，操作起來更方便。"
+      ]
+    ],
+    "sentence": "The novice assembled the chair with ___, without needing any help or even checking the manual.",
+    "translation": "初學者毫不費力地組好了椅子，既沒請人幫忙，甚至沒查說明書。",
+    "reason": "不需額外努力或協助",
+    "other": [
+      [
+        "difficulty",
+        "困難"
+      ],
+      [
+        "hesitation",
+        "猶豫"
+      ],
+      [
+        "reluctance",
+        "不情願"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He fitted the final piece with ___; it slid into place on the first try.",
+        "translation": "他輕鬆拼上最後一塊；它一次就滑進正確位置。",
+        "reason": "不需額外努力或協助"
+      },
+      "cloze": {
+        "sentence": "The novice assembled the chair with ___, without needing any help or even checking the manual.",
+        "translation": "初學者毫不費力地組好了椅子，既沒請人幫忙，甚至沒查說明書。",
+        "reason": "不需額外努力或協助"
+      }
+    },
+    "pairId": "ease-lack-of-difficulty-20261208-0630"
+  },
+  {
+    "id": "easily:without-difficulty",
+    "word": "easily",
+    "pos": "副詞",
+    "zh": "容易地；毫不費力地",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "easily accessible；do something easily",
+    "studyExamples": [
+      [
+        "It opens easily from inside.",
+        "從裡面很容易打開。"
+      ],
+      [
+        "With the pages numbered at the top, you can easily locate the form mentioned in the notice.",
+        "頁碼印在頁首，你就能輕易找到告示提到的表單。"
+      ]
+    ],
+    "sentence": "With the wider doorway, visitors can ___ move the trolley through without turning it sideways.",
+    "translation": "門口加寬後，訪客不用把手推車轉成側面就能輕鬆推過。",
+    "reason": "不用特別費力就能做到",
+    "other": [
+      [
+        "barely",
+        "勉強地"
+      ],
+      [
+        "secretly",
+        "偷偷地"
+      ],
+      [
+        "reluctantly",
+        "不情願地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The seal lifts ___ without a knife.",
+        "translation": "不用刀就能輕鬆掀起封膜。",
+        "reason": "不用特別費力就能做到"
+      },
+      "cloze": {
+        "sentence": "With the wider doorway, visitors can ___ move the trolley through without turning it sideways.",
+        "translation": "門口加寬後，訪客不用把手推車轉成側面就能輕鬆推過。",
+        "reason": "不用特別費力就能做到"
+      }
+    },
+    "pairId": "easily-without-difficulty-20261208-0630"
+  },
+  {
+    "id": "east:direction",
+    "word": "east",
+    "pos": "名詞／副詞",
+    "zh": "東方；往東",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "to the east of + 地方；head east；the east of + 區域",
+    "studyExamples": [
+      [
+        "The road heads east.",
+        "道路向東延伸。"
+      ],
+      [
+        "Cyclists headed east along the abandoned railway because the coastal path had been closed for repairs.",
+        "沿岸道路因整修封閉，自行車騎士沿廢棄鐵道往東行。"
+      ]
+    ],
+    "sentence": "On this map, travel ___ towards the point marked E rather than west towards the mountains.",
+    "translation": "在這張地圖上，要朝標成 E 的方向往東走，不要往西朝山脈前進。",
+    "reason": "指南針字母 E 標示的方向",
+    "other": [
+      [
+        "west",
+        "西方"
+      ],
+      [
+        "north",
+        "北方"
+      ],
+      [
+        "south",
+        "南方"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We drove ___, following the E on our compass, until we reached the coast.",
+        "translation": "我們照著指南針上的 E 一路往東開，直到抵達海岸。",
+        "reason": "指南針字母 E 標示的方向"
+      },
+      "cloze": {
+        "sentence": "On this map, travel ___ towards the point marked E rather than west towards the mountains.",
+        "translation": "在這張地圖上，要朝標成 E 的方向往東走，不要往西朝山脈前進。",
+        "reason": "指南針字母 E 標示的方向"
+      }
+    },
+    "pairId": "east-direction-20261208-0630"
+  },
+  {
+    "id": "eastern:located-in-east",
+    "word": "eastern",
+    "pos": "形容詞",
+    "zh": "東部的；東方的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the eastern coast；the eastern edge of + 區域",
+    "studyExamples": [
+      [
+        "We live on the eastern coast.",
+        "我們住在東岸。"
+      ],
+      [
+        "Shops on the eastern side of the square stayed open while the western side was being repaved.",
+        "廣場西側重新鋪路時，東側的商家仍照常營業。"
+      ]
+    ],
+    "sentence": "The sun rose behind hills on the ___ side of the town, directly opposite its western suburbs.",
+    "translation": "太陽從小鎮東側山丘後方升起，正好在西郊的對面。",
+    "reason": "日出在東方，且山丘在西郊對面，因此是東側山丘。",
+    "other": [
+      [
+        "western",
+        "西方的"
+      ],
+      [
+        "central",
+        "中央的"
+      ],
+      [
+        "southern",
+        "南方的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They live near the ___ border, on the opposite side of the region from the western coast.",
+        "translation": "他們住在東側邊界附近，和區域西面的海岸遙遙相對。",
+        "reason": "和西岸相對的邊界在東側，eastern 指位於東部。"
+      },
+      "cloze": {
+        "sentence": "The sun rose behind hills on the ___ side of the town, directly opposite its western suburbs.",
+        "translation": "太陽從小鎮東側山丘後方升起，正好在西郊的對面。",
+        "reason": "日出在東方，且山丘在西郊對面，因此是東側山丘。"
+      }
+    },
+    "pairId": "eastern-located-in-east-20261208-0630"
+  },
+  {
+    "id": "easy:not-difficult",
+    "word": "easy",
+    "pos": "形容詞",
+    "zh": "容易的；不費力的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "easy to + 動詞；it is easy for + 人 + to + 動詞",
+    "studyExamples": [
+      [
+        "The puzzle was easy to solve.",
+        "這道謎題容易解開。"
+      ],
+      [
+        "The scanner is easy to use once you know which side of the card goes face down.",
+        "只要知道卡片哪一面要朝下，掃描機就很好用。"
+      ]
+    ],
+    "sentence": "The riddle was so ___ that even the youngest child solved it at once.",
+    "translation": "謎題很容易，連年紀最小的孩子都立刻解開。",
+    "reason": "做起來沒有多少困難",
+    "other": [
+      [
+        "confusing",
+        "令人困惑的"
+      ],
+      [
+        "unsolvable",
+        "無法解開的"
+      ],
+      [
+        "demanding",
+        "費力的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The handle is ___ to grip.",
+        "translation": "把手容易握住。",
+        "reason": "做起來沒有多少困難"
+      },
+      "cloze": {
+        "sentence": "The riddle was so ___ that even the youngest child solved it at once.",
+        "translation": "謎題很容易，連年紀最小的孩子都立刻解開。",
+        "reason": "做起來沒有多少困難"
+      }
+    },
+    "pairId": "easy-not-difficult-20261208-0630"
+  },
+  {
+    "id": "eat:consume-food",
+    "word": "eat",
+    "pos": "動詞",
+    "zh": "吃；進食",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "eat breakfast；eat at + 地點；eat out 外食",
+    "studyExamples": [
+      [
+        "We eat breakfast at seven.",
+        "我們七點吃早餐。"
+      ],
+      [
+        "We normally eat at home on Sundays, but this week we are meeting my grandparents at a noodle shop.",
+        "我們星期日通常在家吃飯，不過這週要和祖父母在麵店碰面。"
+      ]
+    ],
+    "sentence": "Save the sandwich until the longer break, when you will have time to ___ it bite by bite.",
+    "translation": "把三明治留到比較長的休息時間，那時你才有空一口一口吃完。",
+    "reason": "把食物吃進去",
+    "other": [
+      [
+        "peel",
+        "去皮"
+      ],
+      [
+        "wash",
+        "清洗"
+      ],
+      [
+        "store",
+        "存放"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We stopped to ___ sandwiches beside the canal.",
+        "translation": "我們在運河旁停下來吃三明治。",
+        "reason": "把食物吃進去"
+      },
+      "cloze": {
+        "sentence": "Save the sandwich until the longer break, when you will have time to ___ it bite by bite.",
+        "translation": "把三明治留到比較長的休息時間，那時你才有空一口一口吃完。",
+        "reason": "把食物吃進去"
+      }
+    },
+    "pairId": "eat-consume-food-20261208-0630"
+  },
+  {
+    "id": "economic:related-to-economy",
+    "word": "economic",
+    "pos": "形容詞",
+    "zh": "經濟的；與經濟活動有關的",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "economic growth/policy；economic conditions",
+    "studyExamples": [
+      [
+        "Economic growth slowed last year.",
+        "去年的經濟成長放緩了。"
+      ],
+      [
+        "The committee studied the possible economic effects of moving the wholesale market to another district.",
+        "委員會研究把批發市場搬到別區可能造成的經濟影響。"
+      ]
+    ],
+    "sentence": "The council commissioned an ___ study of how the closure would affect jobs, prices and trade.",
+    "translation": "地方議會委託研究這次停業對就業、物價和貿易的影響。",
+    "reason": "與就業、價格、交易等經濟活動有關",
+    "other": [
+      [
+        "astronomical",
+        "天文的"
+      ],
+      [
+        "linguistic",
+        "語言的"
+      ],
+      [
+        "botanical",
+        "植物學的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The report covers the town's ___ recovery.",
+        "translation": "報告談到該鎮的經濟復甦。",
+        "reason": "與就業、價格、交易等經濟活動有關"
+      },
+      "cloze": {
+        "sentence": "The council commissioned an ___ study of how the closure would affect jobs, prices and trade.",
+        "translation": "地方議會委託研究這次停業對就業、物價和貿易的影響。",
+        "reason": "與就業、價格、交易等經濟活動有關"
+      }
+    },
+    "pairId": "economic-related-to-economy-20261208-0630"
+  },
+  {
+    "id": "economy:economic-system",
+    "word": "economy",
+    "pos": "名詞",
+    "zh": "經濟；經濟體",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the local economy；a market economy",
+    "studyExamples": [
+      [
+        "Tourism supports the local economy.",
+        "觀光支撐當地經濟。"
+      ],
+      [
+        "Several repair businesses kept the town's economy active after the factory switched to a much smaller site.",
+        "工廠搬到規模小得多的場地後，幾家維修業者仍維持了鎮上的經濟活力。"
+      ]
+    ],
+    "sentence": "With farming, manufacturing and tourism all affected, the storm disrupted the entire regional ___.",
+    "translation": "農業、製造業與觀光全都受到影響，暴風雨擾亂了整個區域經濟。",
+    "reason": "一個地區生產及交易活動的整體",
+    "other": [
+      [
+        "weather",
+        "天氣"
+      ],
+      [
+        "landscape",
+        "地貌"
+      ],
+      [
+        "dialect",
+        "方言"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Fishing is important to the island's ___.",
+        "translation": "漁業對該島的經濟很重要。",
+        "reason": "一個地區生產及交易活動的整體"
+      },
+      "cloze": {
+        "sentence": "With farming, manufacturing and tourism all affected, the storm disrupted the entire regional ___.",
+        "translation": "農業、製造業與觀光全都受到影響，暴風雨擾亂了整個區域經濟。",
+        "reason": "一個地區生產及交易活動的整體"
+      }
+    },
+    "pairId": "economy-economic-system-20261208-0630"
+  },
+  {
+    "id": "edge:outer-boundary",
+    "word": "edge",
+    "pos": "名詞",
+    "zh": "邊緣；邊沿",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "at/on the edge of + 地方；along the edge",
+    "studyExamples": [
+      [
+        "Set it near the edge.",
+        "把它放在靠邊的地方。"
+      ],
+      [
+        "A low stone wall runs along the edge of the field and separates it from the vegetable plot.",
+        "一道矮石牆沿著田邊延伸，把田地和菜園隔開。"
+      ]
+    ],
+    "sentence": "Keep behind the painted line at the platform's ___ so there is space between you and the track.",
+    "translation": "請留在月臺邊緣的標線後方，與鐵軌保持距離。",
+    "reason": "表面或區域終止的邊沿",
+    "other": [
+      [
+        "centre",
+        "中央"
+      ],
+      [
+        "ceiling",
+        "天花板"
+      ],
+      [
+        "roof",
+        "屋頂"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The notebook slid off the ___ of the desk.",
+        "translation": "筆記本從書桌邊緣滑落。",
+        "reason": "表面或區域終止的邊沿"
+      },
+      "cloze": {
+        "sentence": "Keep behind the painted line at the platform's ___ so there is space between you and the track.",
+        "translation": "請留在月臺邊緣的標線後方，與鐵軌保持距離。",
+        "reason": "表面或區域終止的邊沿"
+      }
+    },
+    "pairId": "edge-outer-boundary-20261208-0630"
+  },
+  {
+    "id": "edit:revise",
+    "word": "edit",
+    "pos": "動詞",
+    "zh": "編輯；修訂；剪輯",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "edit a draft/video；edit something out",
+    "studyExamples": [
+      [
+        "We need to edit the video.",
+        "我們得剪輯影片。"
+      ],
+      [
+        "The teacher asked us to edit the draft for clarity before worrying about the size of the title.",
+        "老師要我們先把草稿改得更清楚，再考慮標題字級。"
+      ]
+    ],
+    "sentence": "Please ___ the recording by cutting the first minute and removing the long pause at the end.",
+    "translation": "請剪輯錄音，刪掉開頭一分鐘和最後那段長停頓。",
+    "reason": "修改文章或影音內容",
+    "other": [
+      [
+        "publish",
+        "發表"
+      ],
+      [
+        "play",
+        "播放"
+      ],
+      [
+        "archive",
+        "存檔"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Can you ___ my draft before I send it?",
+        "translation": "我寄出前，你能先編修草稿嗎？",
+        "reason": "修改文章或影音內容"
+      },
+      "cloze": {
+        "sentence": "Please ___ the recording by cutting the first minute and removing the long pause at the end.",
+        "translation": "請剪輯錄音，刪掉開頭一分鐘和最後那段長停頓。",
+        "reason": "修改文章或影音內容"
+      }
+    },
+    "pairId": "edit-revise-20261208-0630"
+  },
+  {
+    "id": "edition:publication-version",
+    "word": "edition",
+    "pos": "名詞",
+    "zh": "版本；版次",
+    "level": 5,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a revised edition；the first edition of + 刊物",
+    "studyExamples": [
+      [
+        "I found an older edition.",
+        "我找到較舊的版本。"
+      ],
+      [
+        "The revised edition of the walking guide includes both the new bridge and an alternate route for cyclists.",
+        "步行指南修訂版收錄了新橋，以及供自行車騎士使用的替代路線。"
+      ]
+    ],
+    "sentence": "The fourth ___ of the school atlas corrects several errors that remained in the previous version.",
+    "translation": "這本學校地圖集的第四版修正了前一版未改正的幾項錯誤。",
+    "reason": "第四版是同一本地圖集的新版，不是其中一冊或一章。",
+    "other": [
+      [
+        "chapter",
+        "章節"
+      ],
+      [
+        "paragraph",
+        "段落"
+      ],
+      [
+        "volume",
+        "冊"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I bought the paperback ___ of her novel.",
+        "translation": "我買了她小說的平裝版。",
+        "reason": "指某部作品以特定形式或在特定版次發行的版本。"
+      },
+      "cloze": {
+        "sentence": "The fourth ___ of the school atlas corrects several errors that remained in the previous version.",
+        "translation": "這本學校地圖集的第四版修正了前一版未改正的幾項錯誤。",
+        "reason": "第四版是同一本地圖集的新版，不是其中一冊或一章。"
+      }
+    },
+    "pairId": "edition-publication-version-20261208-0630"
+  },
+  {
+    "id": "spam:junk-messages",
+    "word": "spam",
+    "pos": "名詞",
+    "zh": "垃圾郵件；大量不請自來的訊息",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a spam folder；filter out spam",
+    "studyExamples": [
+      [
+        "The filter catches most spam.",
+        "篩選器能擋掉大部分垃圾信。"
+      ],
+      [
+        "Check the spam folder if the booking confirmation does not appear in your inbox within a few minutes.",
+        "如果預訂確認信幾分鐘內沒出現在收件匣，記得查看垃圾郵件資料夾。"
+      ]
+    ],
+    "sentence": "The filter blocks ___, such as bulk advertisements that nobody on the mailing list asked to receive.",
+    "translation": "篩選器會擋下垃圾郵件，例如大量寄送、但收件名單上沒人主動要求接收的廣告信。",
+    "reason": "未被索取、大量發送的廣告或訊息",
+    "other": [
+      [
+        "receipts",
+        "收據"
+      ],
+      [
+        "reminders",
+        "提醒"
+      ],
+      [
+        "replies",
+        "回覆"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Our inbox was full of ___ by noon.",
+        "translation": "中午時我們的收件匣已塞滿垃圾郵件。",
+        "reason": "未被索取、大量發送的廣告或訊息"
+      },
+      "cloze": {
+        "sentence": "The filter blocks ___, such as bulk advertisements that nobody on the mailing list asked to receive.",
+        "translation": "篩選器會擋下垃圾郵件，例如大量寄送、但收件名單上沒人主動要求接收的廣告信。",
+        "reason": "未被索取、大量發送的廣告或訊息"
+      }
+    },
+    "pairId": "spam-junk-messages-20261208-0630"
+  },
+  {
+    "id": "specially:for-a-particular-purpose",
+    "word": "specially",
+    "pos": "副詞",
+    "zh": "特地；為特定用途而做",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "specially designed for + 對象；specially made",
+    "studyExamples": [
+      [
+        "This handle was specially designed.",
+        "這個把手是特別設計的。"
+      ],
+      [
+        "The library ordered shelves specially made for large picture books that would not fit on the standard units.",
+        "圖書館訂製了一批書架，專門收放一般書架擺不下的大開本繪本。"
+      ]
+    ],
+    "sentence": "The ramp was ___ built for the extra-wide carts used to move equipment to the loading area.",
+    "translation": "這座斜坡是特地為加寬的推車打造的，好把器材推到裝卸區。",
+    "reason": "為某個特定目的專門做",
+    "other": [
+      [
+        "accidentally",
+        "意外地"
+      ],
+      [
+        "randomly",
+        "隨機地"
+      ],
+      [
+        "generally",
+        "一般地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The costume was ___ made for the opening scene.",
+        "translation": "這套戲服是特地為開場場景製作的。",
+        "reason": "為某個特定目的專門做"
+      },
+      "cloze": {
+        "sentence": "The ramp was ___ built for the extra-wide carts used to move equipment to the loading area.",
+        "translation": "這座斜坡是特地為加寬的推車打造的，好把器材推到裝卸區。",
+        "reason": "為某個特定目的專門做"
+      }
+    },
+    "pairId": "specially-for-a-particular-purpose-20261208-0630"
+  },
+  {
+    "id": "spill:accidentally-pour",
+    "word": "spill",
+    "pos": "動詞",
+    "zh": "使灑出；溢出；流出",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "spill water on + 表面；spill out of + 容器",
+    "studyExamples": [
+      [
+        "Don't spill the juice.",
+        "不要把果汁灑出來。"
+      ],
+      [
+        "She nearly spilled the soup when the crowded bus braked suddenly near the station.",
+        "公車上人不少，車子在車站附近突然煞車，她的湯差點灑出來。"
+      ]
+    ],
+    "sentence": "Leave some room at the top of the pitcher so the water won't ___ out when you lift it.",
+    "translation": "水壺頂端留點空間，提起時水才不會灑出來。",
+    "reason": "容器內的液體不慎流到外面",
+    "other": [
+      [
+        "freeze",
+        "凍結"
+      ],
+      [
+        "evaporate",
+        "蒸發"
+      ],
+      [
+        "condense",
+        "凝結"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Try not to ___ the coffee on the rug.",
+        "translation": "盡量別把咖啡灑在地毯上。",
+        "reason": "容器內的液體不慎流到外面"
+      },
+      "cloze": {
+        "sentence": "Leave some room at the top of the pitcher so the water won't ___ out when you lift it.",
+        "translation": "水壺頂端留點空間，提起時水才不會灑出來。",
+        "reason": "容器內的液體不慎流到外面"
+      }
+    },
+    "pairId": "spill-accidentally-pour-20261208-0630"
+  },
+  {
+    "id": "spite:malice",
+    "word": "spite",
+    "pos": "名詞",
+    "zh": "惡意；怨恨",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "out of spite；do something to spite + 人（後者用作動詞）；in spite of 另指「儘管」",
+    "studyExamples": [
+      [
+        "He said it out of spite.",
+        "他是出於惡意才那樣說。"
+      ],
+      [
+        "The manager hoped the timetable had not been changed out of spite after the argument about weekend shifts.",
+        "經理希望排班表不是有人在爭論週末班次後故意報復才改的。"
+      ]
+    ],
+    "sentence": "They removed his name purely out of ___: they wanted to hurt him after the disagreement.",
+    "translation": "他們把他的名字拿掉純粹出於惡意：意見不合後，他們想讓他不好受。",
+    "reason": "因怨恨而故意傷害或為難別人。",
+    "other": [
+      [
+        "gratitude",
+        "感激"
+      ],
+      [
+        "kindness",
+        "善意"
+      ],
+      [
+        "sympathy",
+        "同情"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She hid the spare key out of ___, hoping her roommate would be locked out after their argument.",
+        "translation": "兩人爭吵後，她為了報復把備用鑰匙藏起來，希望室友被鎖在門外。",
+        "reason": "因怨恨而故意做一件讓別人受苦的事。"
+      },
+      "cloze": {
+        "sentence": "They removed his name purely out of ___: they wanted to hurt him after the disagreement.",
+        "translation": "他們把他的名字拿掉純粹出於惡意：意見不合後，他們想讓他不好受。",
+        "reason": "因怨恨而故意傷害或為難別人。"
+      }
+    },
+    "pairId": "spite-malice-20261208-0630"
+  },
+  {
+    "id": "statue:sculpted-figure",
+    "word": "statue",
+    "pos": "名詞",
+    "zh": "雕像；塑像",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a statue of + 人／動物；a bronze statue",
+    "studyExamples": [
+      [
+        "A statue stands by the gate.",
+        "大門旁立著一座雕像。"
+      ],
+      [
+        "The town moved the bronze statue to a lower platform so visitors could see the inscription on its base.",
+        "鎮上把青銅像移到較低的臺座，讓訪客看得清基座上的銘文。"
+      ]
+    ],
+    "sentence": "The square contains a bronze ___ shaped like the town's founder, standing on a tall stone base.",
+    "translation": "廣場上有一座鎮上創建者的青銅雕像，立在高高的石座上。",
+    "reason": "放在石座上的是立體人物造像，不是壁畫、肖像畫或噴泉。",
+    "other": [
+      [
+        "mural",
+        "壁畫"
+      ],
+      [
+        "portrait",
+        "肖像畫"
+      ],
+      [
+        "fountain",
+        "噴泉"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A stone ___ of a child stands in the courtyard.",
+        "translation": "中庭立了一座孩童石雕像。",
+        "reason": "以雕刻、塑形或鑄造做成的人物或動物立體造像。"
+      },
+      "cloze": {
+        "sentence": "The square contains a bronze ___ shaped like the town's founder, standing on a tall stone base.",
+        "translation": "廣場上有一座鎮上創建者的青銅雕像，立在高高的石座上。",
+        "reason": "放在石座上的是立體人物造像，不是壁畫、肖像畫或噴泉。"
+      }
+    },
+    "pairId": "statue-sculpted-figure-20261208-0630"
+  },
+  {
+    "id": "steak:cut-of-meat-or-fish",
+    "word": "steak",
+    "pos": "名詞",
+    "zh": "牛排；肉排；魚排",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a sirloin steak；a tuna steak",
+    "studyExamples": [
+      [
+        "He ordered a tuna steak.",
+        "他點了一份鮪魚排。"
+      ],
+      [
+        "The cook sliced the steak before serving it so everyone at the table could take a piece.",
+        "廚師在上桌前先把肉排切片，讓同桌每個人都能分到一片。"
+      ]
+    ],
+    "sentence": "The cook cut one thick ___ from the beef loin and seared it in a hot pan.",
+    "translation": "廚師從牛腰脊肉切下一塊厚牛排，用熱鍋把表面煎上色。",
+    "reason": "厚切為單份的肉排",
+    "other": [
+      [
+        "broth",
+        "高湯"
+      ],
+      [
+        "stew",
+        "燉菜"
+      ],
+      [
+        "pastry",
+        "酥皮點心"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They split a grilled ___ and ordered extra potatoes.",
+        "translation": "他們分了一份烤肉排，另外多點了馬鈴薯。",
+        "reason": "厚切為單份的肉排"
+      },
+      "cloze": {
+        "sentence": "The cook cut one thick ___ from the beef loin and seared it in a hot pan.",
+        "translation": "廚師從牛腰脊肉切下一塊厚牛排，用熱鍋把表面煎上色。",
+        "reason": "厚切為單份的肉排"
+      }
+    },
+    "pairId": "steak-cut-of-meat-or-fish-20261208-0630"
+  },
+  {
+    "id": "steer:control-direction",
+    "word": "steer",
+    "pos": "動詞",
+    "zh": "掌舵；操控方向；引導",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "steer something towards + 地點；steer someone away from + 事物",
+    "studyExamples": [
+      [
+        "Let me steer the boat.",
+        "讓我來掌舵。"
+      ],
+      [
+        "I had to steer the trolley around the puddle because the cardboard boxes were stacked very close to the ground.",
+        "紙箱堆得幾乎貼地，我只好推著手推車繞過水窪。"
+      ]
+    ],
+    "sentence": "Turn the wheel slowly to ___ the electric cart around the corner without hitting the rail.",
+    "translation": "慢慢轉動方向盤，讓電動搬運車繞過彎角而不撞到欄杆。",
+    "reason": "操控運具往某個方向走",
+    "other": [
+      [
+        "load",
+        "裝載"
+      ],
+      [
+        "fold",
+        "折起"
+      ],
+      [
+        "store",
+        "存放"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Could you ___ the canoe while I check the map?",
+        "translation": "我查看地圖時，你能掌控獨木舟的方向嗎？",
+        "reason": "操控運具往某個方向走"
+      },
+      "cloze": {
+        "sentence": "Turn the wheel slowly to ___ the electric cart around the corner without hitting the rail.",
+        "translation": "慢慢轉動方向盤，讓電動搬運車繞過彎角而不撞到欄杆。",
+        "reason": "操控運具往某個方向走"
+      }
+    },
+    "pairId": "steer-control-direction-20261208-0630"
+  },
+  {
+    "id": "stereo:two-channel-audio",
+    "word": "stereo",
+    "pos": "名詞／形容詞",
+    "zh": "立體聲；立體聲音響設備",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in stereo；a stereo system",
+    "studyExamples": [
+      [
+        "Does it play in stereo?",
+        "它能以立體聲播放嗎？"
+      ],
+      [
+        "The old stereo still plays both channels clearly, even though one of the wooden speaker cabinets is scratched.",
+        "這組老音響的其中一只木質喇叭箱雖然有刮痕，兩個聲道都還能清楚播放。"
+      ]
+    ],
+    "sentence": "We installed a ___ system that plays separate left and right channels rather than one combined channel.",
+    "translation": "我們安裝了能分開播放左右聲道的立體聲系統，而不是合併成單一聲道。",
+    "reason": "左右分開的聲道或相應設備",
+    "other": [
+      [
+        "mono",
+        "單聲道"
+      ],
+      [
+        "silent",
+        "靜音的"
+      ],
+      [
+        "analogue",
+        "類比的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The song sounds better in ___ through these headphones.",
+        "translation": "用這副耳機以立體聲聽這首歌更好聽。",
+        "reason": "左右分開的聲道或相應設備"
+      },
+      "cloze": {
+        "sentence": "We installed a ___ system that plays separate left and right channels rather than one combined channel.",
+        "translation": "我們安裝了能分開播放左右聲道的立體聲系統，而不是合併成單一聲道。",
+        "reason": "左右分開的聲道或相應設備"
+      }
+    },
+    "pairId": "stereo-two-channel-audio-20261208-0630"
+  },
+  {
+    "id": "sticker:adhesive-label",
+    "word": "sticker",
+    "pos": "名詞",
+    "zh": "貼紙；黏貼標籤",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "put a sticker on + 表面；peel off a sticker",
+    "studyExamples": [
+      [
+        "A sticker covered the price.",
+        "有一張貼紙遮住了價格。"
+      ],
+      [
+        "The warehouse staff placed a red sticker on each box that needed to be opened before storage.",
+        "倉庫人員在每個須於入庫前拆封的箱子上貼一張紅色貼紙。"
+      ]
+    ],
+    "sentence": "Peel the backing off the ___ and press its sticky side onto the notebook cover.",
+    "translation": "撕下貼紙背面的底紙，再把黏的一面按到筆記本封面上。",
+    "reason": "背面有黏性，可以直接貼附",
+    "other": [
+      [
+        "stamp pad",
+        "印臺"
+      ],
+      [
+        "ribbon",
+        "緞帶"
+      ],
+      [
+        "clip",
+        "夾子"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A round ___ showed that the box had been checked.",
+        "translation": "圓形貼紙表示箱子已經查驗。",
+        "reason": "背面有黏性，可以直接貼附"
+      },
+      "cloze": {
+        "sentence": "Peel the backing off the ___ and press its sticky side onto the notebook cover.",
+        "translation": "撕下貼紙背面的底紙，再把黏的一面按到筆記本封面上。",
+        "reason": "背面有黏性，可以直接貼附"
+      }
+    },
+    "pairId": "sticker-adhesive-label-20261208-0630"
+  },
+  {
+    "id": "stockbroker:securities-agent",
+    "word": "stockbroker",
+    "pos": "名詞",
+    "zh": "股票經紀人；證券經紀人",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "work as a stockbroker；through a stockbroker",
+    "studyExamples": [
+      [
+        "Her father was a stockbroker.",
+        "她爸爸以前是股票經紀人。"
+      ],
+      [
+        "The novel follows a stockbroker who leaves the city and teaches mathematics at a small coastal school.",
+        "小說描述一位證券經紀人離開城市，到海邊的一間小學校教數學。"
+      ]
+    ],
+    "sentence": "In the story, a licensed ___ buys and sells company shares on behalf of clients.",
+    "translation": "故事中的持照股票經紀人代表客戶買賣公司股票。",
+    "reason": "替客戶處理股票交易的專業人士",
+    "other": [
+      [
+        "landlord",
+        "房東"
+      ],
+      [
+        "architect",
+        "建築師"
+      ],
+      [
+        "translator",
+        "譯者"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Years ago, she called her ___ to place an order to buy company shares.",
+        "translation": "幾年前，她會打給自己的股票經紀人，委託對方買進公司股票。",
+        "reason": "替客戶處理股票交易的專業人士"
+      },
+      "cloze": {
+        "sentence": "In the story, a licensed ___ buys and sells company shares on behalf of clients.",
+        "translation": "故事中的持照股票經紀人代表客戶買賣公司股票。",
+        "reason": "替客戶處理股票交易的專業人士"
+      }
+    },
+    "pairId": "stockbroker-securities-agent-20261208-0630"
+  },
+  {
+    "id": "stockholder:share-owner",
+    "word": "stockholder",
+    "pos": "名詞",
+    "zh": "股東（美式常見）",
+    "level": 6,
+    "kind": "word",
+    "register": "美式英語",
+    "pattern": "a stockholder in + 公司；a stockholder meeting；也常用 shareholder",
+    "studyExamples": [
+      [
+        "Each stockholder received a notice.",
+        "每位股東都收到通知。"
+      ],
+      [
+        "A stockholder asked whether the company would publish more details about the voting process before the annual meeting.",
+        "有位股東詢問，公司會不會在年會前公布更多表決程序的細節。"
+      ]
+    ],
+    "sentence": "By owning shares in the company, she became a ___ and could attend its annual meeting.",
+    "translation": "她持有公司的股票，因而成為股東，可以出席公司年會。",
+    "reason": "持有公司股份的人",
+    "other": [
+      [
+        "tenant",
+        "房客"
+      ],
+      [
+        "borrower",
+        "借款人"
+      ],
+      [
+        "employee",
+        "受雇者"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "One ___ asked why the company had postponed its meeting.",
+        "translation": "一位股東問公司為何延後開會。",
+        "reason": "持有公司股份的人"
+      },
+      "cloze": {
+        "sentence": "By owning shares in the company, she became a ___ and could attend its annual meeting.",
+        "translation": "她持有公司的股票，因而成為股東，可以出席公司年會。",
+        "reason": "持有公司股份的人"
+      }
+    },
+    "pairId": "stockholder-share-owner-20261208-0630"
+  },
+  {
+    "id": "storeroom:room-for-storage",
+    "word": "storeroom",
+    "pos": "名詞",
+    "zh": "儲藏室",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "keep supplies in the storeroom；a locked storeroom",
+    "studyExamples": [
+      [
+        "The chairs are in the storeroom.",
+        "椅子放在儲藏室。"
+      ],
+      [
+        "The spare paint went into a locked storeroom so visitors would not trip over the cans in the corridor.",
+        "多出的油漆收進上鎖的儲藏室，以免訪客在走廊被罐子絆倒。"
+      ]
+    ],
+    "sentence": "After the reception, staff moved the spare chairs back to the ___ where supplies are kept between events.",
+    "translation": "接待活動結束後，工作人員把備用椅子搬回儲藏室；兩場活動之間，物資都放在那裡。",
+    "reason": "專門存放物品的房間",
+    "other": [
+      [
+        "reception",
+        "接待處"
+      ],
+      [
+        "kitchen",
+        "廚房"
+      ],
+      [
+        "stage",
+        "舞臺"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The caretaker unlocked the ___ for us.",
+        "translation": "管理員替我們打開儲藏室。",
+        "reason": "專門存放物品的房間"
+      },
+      "cloze": {
+        "sentence": "After the reception, staff moved the spare chairs back to the ___ where supplies are kept between events.",
+        "translation": "接待活動結束後，工作人員把備用椅子搬回儲藏室；兩場活動之間，物資都放在那裡。",
+        "reason": "專門存放物品的房間"
+      }
+    },
+    "pairId": "storeroom-room-for-storage-20261208-0630"
+  },
+  {
+    "id": "subway:urban-rail",
+    "word": "subway",
+    "pos": "名詞",
+    "zh": "地鐵；捷運（北美用法）",
+    "level": 6,
+    "kind": "word",
+    "register": "北美英語",
+    "pattern": "take the subway；a subway station；英式常用 underground；部分路段可在地面或高架行駛",
+    "studyExamples": [
+      [
+        "We took the subway downtown.",
+        "我們搭地鐵去市中心。"
+      ],
+      [
+        "At rush hour the subway is often faster than a bus because it does not stop at traffic lights.",
+        "尖峰時刻，地鐵通常比公車快，因為不必等紅燈。"
+      ]
+    ],
+    "sentence": "In New York, we followed the signs for the ___ and took an underground train to the museum.",
+    "translation": "在紐約，我們沿著地鐵指標去搭車，坐地下列車到博物館。",
+    "reason": "在紐約，subway 指城市地鐵，不是渡輪、計程車或長途巴士。",
+    "other": [
+      [
+        "ferry",
+        "渡輪"
+      ],
+      [
+        "taxi",
+        "計程車"
+      ],
+      [
+        "coach",
+        "長途巴士"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ stopped between two stations for five minutes.",
+        "translation": "地鐵在兩站之間停了五分鐘。",
+        "reason": "指北美城市的地鐵或捷運系統，部分路段也在地面或高架行駛。"
+      },
+      "cloze": {
+        "sentence": "In New York, we followed the signs for the ___ and took an underground train to the museum.",
+        "translation": "在紐約，我們沿著地鐵指標去搭車，坐地下列車到博物館。",
+        "reason": "在紐約，subway 指城市地鐵，不是渡輪、計程車或長途巴士。"
+      }
+    },
+    "pairId": "subway-urban-rail-20261208-0630"
+  },
+  {
+    "id": "suitcase:case-for-clothes",
+    "word": "suitcase",
+    "pos": "名詞",
+    "zh": "行李箱",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "pack/unpack a suitcase；a carry-on suitcase",
+    "studyExamples": [
+      [
+        "Her suitcase was almost empty.",
+        "她的行李箱幾乎空了。"
+      ],
+      [
+        "He put his wet boots into a separate bag so they would not soil the clean shirts in his suitcase.",
+        "他把濕靴另外裝袋，免得弄髒行李箱裡的乾淨襯衫。"
+      ]
+    ],
+    "sentence": "Before heading to the airport, she packed her holiday clothes into a wheeled ___ and zipped it shut.",
+    "translation": "去機場前，她把度假的衣物裝進有輪行李箱，再拉好拉鍊。",
+    "reason": "旅行時裝衣物的箱子",
+    "other": [
+      [
+        "bookshelf",
+        "書架"
+      ],
+      [
+        "umbrella",
+        "雨傘"
+      ],
+      [
+        "pillowcase",
+        "枕頭套"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My ___ has a broken wheel.",
+        "translation": "我的行李箱有一顆輪子壞掉了。",
+        "reason": "旅行時裝衣物的箱子"
+      },
+      "cloze": {
+        "sentence": "Before heading to the airport, she packed her holiday clothes into a wheeled ___ and zipped it shut.",
+        "translation": "去機場前，她把度假的衣物裝進有輪行李箱，再拉好拉鍊。",
+        "reason": "旅行時裝衣物的箱子"
+      }
+    },
+    "pairId": "suitcase-case-for-clothes-20261208-0630"
+  },
+  {
+    "id": "sunny:bright-with-sun",
+    "word": "sunny",
+    "pos": "形容詞",
+    "zh": "晴朗的；陽光充足的",
+    "level": 6,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a sunny day；a sunny balcony",
+    "studyExamples": [
+      [
+        "It will be sunny tomorrow.",
+        "明天會是晴天。"
+      ],
+      [
+        "On sunny afternoons, the reading group meets in the courtyard instead of using the small room upstairs.",
+        "陽光充足的下午，讀書會會在中庭聚會，不用樓上的小房間。"
+      ]
+    ],
+    "sentence": "After three overcast days, the sky was clear and ___, with direct light on the garden all afternoon.",
+    "translation": "陰了三天後，天空轉晴，陽光照了花園一整個下午。",
+    "reason": "天空有陽光、日照充足",
+    "other": [
+      [
+        "cloudy",
+        "多雲的"
+      ],
+      [
+        "foggy",
+        "有霧的"
+      ],
+      [
+        "stormy",
+        "有暴風雨的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It was too ___ to read the screen outdoors.",
+        "translation": "戶外陽光太強，看不清螢幕。",
+        "reason": "天空有陽光、日照充足"
+      },
+      "cloze": {
+        "sentence": "After three overcast days, the sky was clear and ___, with direct light on the garden all afternoon.",
+        "translation": "陰了三天後，天空轉晴，陽光照了花園一整個下午。",
+        "reason": "天空有陽光、日照充足"
+      }
+    },
+    "pairId": "sunny-bright-with-sun-20261208-0630"
+  },
+  {
+    "id": "inversion:reversal-of-order",
+    "word": "inversion",
+    "pos": "名詞",
+    "zh": "倒置；次序顛倒",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "inversion of + 順序；subject–verb inversion 主詞動詞倒裝",
+    "studyExamples": [
+      [
+        "The question requires inversion.",
+        "這個問句需要倒裝。"
+      ],
+      [
+        "The example illustrates inversion by placing the auxiliary verb before the subject rather than after it.",
+        "這個例子把助動詞放在主詞前，而不是主詞後，藉此示範倒裝。"
+      ]
+    ],
+    "sentence": "Changing the usual subject-verb order to verb-subject order is an example of ___.",
+    "translation": "把平常的主詞、動詞次序改成動詞、主詞，是倒裝的一個例子。",
+    "reason": "把標準順序顛倒",
+    "other": [
+      [
+        "omission",
+        "省略"
+      ],
+      [
+        "repetition",
+        "重複"
+      ],
+      [
+        "contraction",
+        "縮寫"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The question illustrates ___ because the auxiliary verb comes before the subject.",
+        "translation": "這個問句示範倒裝，因為助動詞放在主詞之前。",
+        "reason": "把標準順序顛倒"
+      },
+      "cloze": {
+        "sentence": "Changing the usual subject-verb order to verb-subject order is an example of ___.",
+        "translation": "把平常的主詞、動詞次序改成動詞、主詞，是倒裝的一個例子。",
+        "reason": "把標準順序顛倒"
+      }
+    },
+    "pairId": "inversion-reversal-of-order-20261208-0630"
+  },
+  {
+    "id": "invert:turn-upside-down",
+    "word": "invert",
+    "pos": "動詞",
+    "zh": "使倒置；反轉",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "invert + 物件／順序；invert A to + 目的",
+    "studyExamples": [
+      [
+        "Invert the bowl over the plate.",
+        "把碗倒扣在盤上。"
+      ],
+      [
+        "Once the cake has cooled, invert the tin onto a board and tap the base until the cake comes loose.",
+        "等蛋糕冷卻後，把烤模倒扣在板子上，輕拍底部，直到蛋糕脫模。"
+      ]
+    ],
+    "sentence": "To make the open end face down instead of up, ___ the jar over the bowl.",
+    "translation": "要讓罐口朝下而不是朝上，把罐子倒扣在碗上。",
+    "reason": "要讓罐口由朝上改成朝下，需把罐子倒過來。",
+    "other": [
+      [
+        "shake",
+        "搖晃"
+      ],
+      [
+        "seal",
+        "密封"
+      ],
+      [
+        "fill",
+        "裝滿"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She had to ___ the lid to reach the label on the underside.",
+        "translation": "她得把蓋子翻過來才能看到底下的標籤。",
+        "reason": "要看原本朝下的標籤，須把蓋子翻轉到與原朝向相反。"
+      },
+      "cloze": {
+        "sentence": "To make the open end face down instead of up, ___ the jar over the bowl.",
+        "translation": "要讓罐口朝下而不是朝上，把罐子倒扣在碗上。",
+        "reason": "要讓罐口由朝上改成朝下，需把罐子倒過來。"
+      }
+    },
+    "pairId": "invert-turn-upside-down-20261208-0630"
+  },
+  {
+    "id": "lab:laboratory",
+    "word": "lab",
+    "pos": "名詞",
+    "zh": "實驗室（laboratory 的簡稱）",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a science lab；results from the lab",
+    "studyExamples": [
+      [
+        "The new lab opened today.",
+        "新的實驗室今天啟用了。"
+      ],
+      [
+        "Students in the lab tested how quickly different brands of paper towel absorbed a measured amount of water.",
+        "實驗室裡的學生測試不同品牌的紙巾吸收固定水量的速度。"
+      ]
+    ],
+    "sentence": "The students went to the science ___ to carry out an experiment using the school microscopes.",
+    "translation": "學生到科學實驗室，用學校的顯微鏡做實驗。",
+    "reason": "設有器材、供實驗使用的房間",
+    "other": [
+      [
+        "gym",
+        "體育館"
+      ],
+      [
+        "canteen",
+        "食堂"
+      ],
+      [
+        "office",
+        "辦公室"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ has a sink and long benches for experiments.",
+        "translation": "實驗室有水槽和做實驗用的長桌。",
+        "reason": "設有器材、供實驗使用的房間"
+      },
+      "cloze": {
+        "sentence": "The students went to the science ___ to carry out an experiment using the school microscopes.",
+        "translation": "學生到科學實驗室，用學校的顯微鏡做實驗。",
+        "reason": "設有器材、供實驗使用的房間"
+      }
+    },
+    "pairId": "lab-laboratory-20261208-0630"
+  },
+  {
+    "id": "leaf:plant-part",
+    "word": "leaf",
+    "pos": "名詞",
+    "zh": "葉；葉片",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a leaf on + 植物；複數 leaves",
+    "studyExamples": [
+      [
+        "A leaf fell into the pond.",
+        "一片葉子掉進池塘裡。"
+      ],
+      [
+        "The wet leaf clung to the underside of her shoe until she crossed the dry wooden bridge.",
+        "那片濕葉一直黏在她鞋底，直到她走過乾燥的木橋。"
+      ]
+    ],
+    "sentence": "The botanist examined one broad ___ and traced the smaller veins from its central vein to its edges.",
+    "translation": "植物學家檢查一片寬大的葉子，沿著支脈從主脈看到葉緣。",
+    "reason": "植物枝莖上的扁平葉片",
+    "other": [
+      [
+        "seed",
+        "種子"
+      ],
+      [
+        "root",
+        "根"
+      ],
+      [
+        "petal",
+        "花瓣"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I pressed a red ___ from the maple tree between two sheets of paper.",
+        "translation": "我把一片紅色楓葉壓在兩張紙之間。",
+        "reason": "植物枝莖上的扁平葉片"
+      },
+      "cloze": {
+        "sentence": "The botanist examined one broad ___ and traced the smaller veins from its central vein to its edges.",
+        "translation": "植物學家檢查一片寬大的葉子，沿著支脈從主脈看到葉緣。",
+        "reason": "植物枝莖上的扁平葉片"
+      }
+    },
+    "pairId": "leaf-plant-part-20261208-0630"
+  },
+  {
+    "id": "legend:traditional-story",
+    "word": "legend",
+    "pos": "名詞",
+    "zh": "傳說；傳奇故事",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "according to legend；a local legend",
+    "studyExamples": [
+      [
+        "The bridge has its own legend.",
+        "這座橋有自己的傳說。"
+      ],
+      [
+        "According to a local legend, the hill once moved overnight to make room for the river.",
+        "根據地方傳說，這座山曾在一夜間移位，讓河流有空間通過。"
+      ]
+    ],
+    "sentence": "The village's oldest ___ is a traditional tale about a well that supposedly grants wishes.",
+    "translation": "村中最古老的傳說講一口據說能實現願望的井。",
+    "reason": "長期流傳、未必是真事的故事",
+    "other": [
+      [
+        "invoice",
+        "發票"
+      ],
+      [
+        "inventory",
+        "存貨清單"
+      ],
+      [
+        "schedule",
+        "時程"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "According to ___, a giant once slept under the hill.",
+        "translation": "傳說有個巨人曾睡在山丘底下。",
+        "reason": "長期流傳、未必是真事的故事"
+      },
+      "cloze": {
+        "sentence": "The village's oldest ___ is a traditional tale about a well that supposedly grants wishes.",
+        "translation": "村中最古老的傳說講一口據說能實現願望的井。",
+        "reason": "長期流傳、未必是真事的故事"
+      }
+    },
+    "pairId": "legend-traditional-story-20261208-0630"
+  },
+  {
+    "id": "liter:volume-unit",
+    "word": "liter",
+    "pos": "名詞",
+    "zh": "公升（美式拼法）",
+    "level": 7,
+    "kind": "word",
+    "register": "美式英語",
+    "pattern": "a liter of + 液體；英式 litre",
+    "studyExamples": [
+      [
+        "I bought a liter of milk.",
+        "我買了一公升牛奶。"
+      ],
+      [
+        "The recipe calls for half a liter of broth, but this carton holds twice that amount.",
+        "食譜需要半公升高湯，但這盒裝的是兩倍份量。"
+      ]
+    ],
+    "sentence": "Fill the jug with one ___ of water, the same volume as a thousand milliliters.",
+    "translation": "在水壺裝一公升水，也就是一千毫升。",
+    "reason": "一千毫升的容量單位",
+    "other": [
+      [
+        "gram",
+        "公克"
+      ],
+      [
+        "meter",
+        "公尺"
+      ],
+      [
+        "minute",
+        "分鐘"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The small bottle holds one ___ of juice.",
+        "translation": "小瓶子能裝一公升果汁。",
+        "reason": "一千毫升的容量單位"
+      },
+      "cloze": {
+        "sentence": "Fill the jug with one ___ of water, the same volume as a thousand milliliters.",
+        "translation": "在水壺裝一公升水，也就是一千毫升。",
+        "reason": "一千毫升的容量單位"
+      }
+    },
+    "pairId": "liter-volume-unit-20261208-0630"
+  },
+  {
+    "id": "loop:closed-curve-or-route",
+    "word": "loop",
+    "pos": "名詞",
+    "zh": "環圈；繞回起點的路線",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a loop of rope；a loop around + 地點",
+    "studyExamples": [
+      [
+        "The footpath forms a loop.",
+        "這條步道繞成一圈。"
+      ],
+      [
+        "We walked the shorter loop around the garden so we could get back to the gate before the rain.",
+        "我們走花園周圍較短的環線，好在下雨前回到大門口。"
+      ]
+    ],
+    "sentence": "The circular trail is a ___: it returns hikers to the gate where they started.",
+    "translation": "這條圓形步道是環線，健行者最後會回到起點的大門。",
+    "reason": "繞行並回到起點的路線",
+    "other": [
+      [
+        "shortcut",
+        "捷徑"
+      ],
+      [
+        "dead end",
+        "死路"
+      ],
+      [
+        "stairway",
+        "樓梯"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The path makes a ___ around the pond.",
+        "translation": "小徑繞池塘一圈。",
+        "reason": "繞行並回到起點的路線"
+      },
+      "cloze": {
+        "sentence": "The circular trail is a ___: it returns hikers to the gate where they started.",
+        "translation": "這條圓形步道是環線，健行者最後會回到起點的大門。",
+        "reason": "繞行並回到起點的路線"
+      }
+    },
+    "pairId": "loop-closed-curve-or-route-20261208-0630"
+  },
+  {
+    "id": "media:communication-channels",
+    "word": "media",
+    "pos": "名詞",
+    "zh": "媒體；傳播管道",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "the news media；social media；集合用法",
+    "studyExamples": [
+      [
+        "The news reached local media.",
+        "消息傳到地方媒體。"
+      ],
+      [
+        "Local media covered the opening, but the event was also streamed online for people outside the district.",
+        "地方媒體報導了開幕活動，活動也同步在線上直播，方便區外民眾觀看。"
+      ]
+    ],
+    "sentence": "Reports about the bridge appeared across the news ___, from radio and television to local newspapers.",
+    "translation": "從廣播、電視到地方報紙，各新聞媒體都刊播了橋梁的消息。",
+    "reason": "向公眾傳播資訊的各種管道",
+    "other": [
+      [
+        "jurors",
+        "陪審員"
+      ],
+      [
+        "libraries",
+        "圖書館"
+      ],
+      [
+        "markets",
+        "市場"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The news quickly reached the national ___.",
+        "translation": "消息很快傳到全國性媒體。",
+        "reason": "向公眾傳播資訊的各種管道"
+      },
+      "cloze": {
+        "sentence": "Reports about the bridge appeared across the news ___, from radio and television to local newspapers.",
+        "translation": "從廣播、電視到地方報紙，各新聞媒體都刊播了橋梁的消息。",
+        "reason": "向公眾傳播資訊的各種管道"
+      }
+    },
+    "pairId": "media-communication-channels-20261208-0630"
+  },
+  {
+    "id": "mid:middle-of-period",
+    "word": "mid",
+    "pos": "形容詞／構詞成分",
+    "zh": "中間的；……中期的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "in mid-June；a mid-career move；常與後詞用連字號或合寫",
+    "studyExamples": [
+      [
+        "The repairs start in mid-June.",
+        "維修會在六月中旬開始。"
+      ],
+      [
+        "Visitors usually book early in mid-August because the small guesthouse fills up before the festival begins.",
+        "八月中旬，訪客通常會提早預訂，因為節慶開始前這間小旅店就會客滿。"
+      ]
+    ],
+    "sentence": "Applications open on the fifteenth of July, in ___-July rather than at the month's beginning or end.",
+    "translation": "申請在七月十五日開放，也就是七月中旬，不是月初或月底。",
+    "reason": "mid- 是表示中段的構詞成分，mid-July 表示七月中旬。",
+    "other": [
+      [
+        "early",
+        "初期，月初"
+      ],
+      [
+        "late",
+        "後期，月底"
+      ],
+      [
+        "post",
+        "……之後的（前綴）"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The festival will take place in ___-August.",
+        "translation": "節慶會在八月中旬舉辦。",
+        "reason": "表示在一個時段中段"
+      },
+      "cloze": {
+        "sentence": "Applications open on the fifteenth of July, in ___-July rather than at the month's beginning or end.",
+        "translation": "申請在七月十五日開放，也就是七月中旬，不是月初或月底。",
+        "reason": "mid- 是表示中段的構詞成分，mid-July 表示七月中旬。"
+      }
+    },
+    "pairId": "mid-middle-of-period-20261208-0630"
+  },
+  {
+    "id": "minus:subtraction",
+    "word": "minus",
+    "pos": "介係詞",
+    "zh": "減；扣掉",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "A minus B；ten minus three",
+    "studyExamples": [
+      [
+        "Ten minus six is four.",
+        "十減六等於四。"
+      ],
+      [
+        "The remaining amount is the original budget minus the money already spent on printing and delivery.",
+        "剩餘金額是原始預算減去已花在印刷和配送上的錢。"
+      ]
+    ],
+    "sentence": "To get the balance, take the total deposits ___ all withdrawals.",
+    "translation": "要算餘額，用總存款減去全部提款。",
+    "reason": "從第一項數量扣掉第二項",
+    "other": [
+      [
+        "plus",
+        "加"
+      ],
+      [
+        "times",
+        "乘"
+      ],
+      [
+        "over",
+        "除以"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Twenty ___ four equals sixteen.",
+        "translation": "二十減四等於十六。",
+        "reason": "從第一項數量扣掉第二項"
+      },
+      "cloze": {
+        "sentence": "To get the balance, take the total deposits ___ all withdrawals.",
+        "translation": "要算餘額，用總存款減去全部提款。",
+        "reason": "從第一項數量扣掉第二項"
+      }
+    },
+    "pairId": "minus-subtraction-20261208-0630"
+  },
+  {
+    "id": "monkey:primate",
+    "word": "monkey",
+    "pos": "名詞",
+    "zh": "猴子",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a troop of monkeys；a monkey in a tree",
+    "studyExamples": [
+      [
+        "A monkey grabbed a branch.",
+        "一隻猴子抓住樹枝。"
+      ],
+      [
+        "The young monkey copied the adults and searched the fallen leaves for small pieces of fruit.",
+        "幼猴模仿成猴，在落葉裡找水果碎塊。"
+      ]
+    ],
+    "sentence": "The guide pointed out a long-tailed ___ that had grabbed a branch with both hands and feet.",
+    "translation": "導覽員指出一隻用雙手雙腳抓住樹枝的長尾猴。",
+    "reason": "句中的動物是會用手腳抓樹枝的長尾猴；長尾描述的是這隻猴子，不是所有猴子的共同特徵。",
+    "other": [
+      [
+        "giraffe",
+        "長頸鹿"
+      ],
+      [
+        "badger",
+        "獾"
+      ],
+      [
+        "peacock",
+        "孔雀"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ swung from the lowest branch.",
+        "translation": "一隻猴子從最下方的樹枝盪過去。",
+        "reason": "猴子是一類靈長類動物，許多種類善於攀爬，不同種類的尾巴長短不一。"
+      },
+      "cloze": {
+        "sentence": "The guide pointed out a long-tailed ___ that had grabbed a branch with both hands and feet.",
+        "translation": "導覽員指出一隻用雙手雙腳抓住樹枝的長尾猴。",
+        "reason": "句中的動物是會用手腳抓樹枝的長尾猴；長尾描述的是這隻猴子，不是所有猴子的共同特徵。"
+      }
+    },
+    "pairId": "monkey-primate-20261208-0630"
+  },
+  {
+    "id": "morphological:form-and-structure",
+    "word": "morphological",
+    "pos": "形容詞",
+    "zh": "形態的；形態學的；詞形構造的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "morphological differences；morphological analysis",
+    "studyExamples": [
+      [
+        "The terms show morphological differences.",
+        "這些用語在詞形構造上不同。"
+      ],
+      [
+        "A morphological analysis identifies the root and suffixes before explaining how they combine to make a word.",
+        "形態分析先辨識詞根與字尾，再說明它們如何組合成單字。"
+      ]
+    ],
+    "sentence": "A ___ analysis breaks the word into its smallest meaningful parts, such as a root and a prefix.",
+    "translation": "詞形構造分析會把單字拆成最小的有意義部分，例如詞根與前綴。",
+    "reason": "關於詞由哪些部分構成",
+    "other": [
+      [
+        "phonetic",
+        "語音的"
+      ],
+      [
+        "geographical",
+        "地理的"
+      ],
+      [
+        "historical",
+        "歷史的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The linguist traced the ___ changes in the verb.",
+        "translation": "語言學家追溯那個動詞的詞形變化。",
+        "reason": "關於詞由哪些部分構成"
+      },
+      "cloze": {
+        "sentence": "A ___ analysis breaks the word into its smallest meaningful parts, such as a root and a prefix.",
+        "translation": "詞形構造分析會把單字拆成最小的有意義部分，例如詞根與前綴。",
+        "reason": "關於詞由哪些部分構成"
+      }
+    },
+    "pairId": "morphological-form-and-structure-20261208-0630"
+  },
+  {
+    "id": "naked:without-clothes",
+    "word": "naked",
+    "pos": "形容詞",
+    "zh": "赤裸的；未穿衣服的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "completely naked；with the naked eye 另指「用肉眼」",
+    "studyExamples": [
+      [
+        "He slept naked.",
+        "他沒穿衣服睡覺。"
+      ],
+      [
+        "The painting shows a naked figure sitting beside a pile of neatly folded clothes.",
+        "畫中的人物一絲不掛，坐在一疊摺好的衣服旁。"
+      ]
+    ],
+    "sentence": "The artist drew a ___ figure without a single article of clothing.",
+    "translation": "畫家畫了一個一絲不掛的裸體人物。",
+    "reason": "沒有衣物遮蔽",
+    "other": [
+      [
+        "clothed",
+        "穿著衣服的"
+      ],
+      [
+        "masked",
+        "蒙面的"
+      ],
+      [
+        "armoured",
+        "穿盔甲的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The little statue had a ___ torso.",
+        "translation": "小雕像的上身裸露。",
+        "reason": "沒有衣物遮蔽"
+      },
+      "cloze": {
+        "sentence": "The artist drew a ___ figure without a single article of clothing.",
+        "translation": "畫家畫了一個一絲不掛的裸體人物。",
+        "reason": "沒有衣物遮蔽"
+      }
+    },
+    "pairId": "naked-without-clothes-20261208-0630"
+  },
+  {
+    "id": "nasty:unpleasant-or-unkind",
+    "word": "nasty",
+    "pos": "形容詞",
+    "zh": "令人不快的；惡劣的；不友善的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a nasty smell；a nasty remark",
+    "studyExamples": [
+      [
+        "The fridge had a nasty smell.",
+        "冰箱有股難聞的味道。"
+      ],
+      [
+        "His nasty comment upset the new volunteer, who had only been trying to help carry the chairs.",
+        "他那句刻薄的話讓新志工很難過，對方本來只是想幫忙搬椅子。"
+      ]
+    ],
+    "sentence": "Her ___ reply insulted the host instead of addressing the polite request.",
+    "translation": "她的回覆很刻薄，不但沒好好回答客氣的請求，還侮辱主辦人。",
+    "reason": "令人反感或刻薄不友善",
+    "other": [
+      [
+        "kind",
+        "善良的"
+      ],
+      [
+        "considerate",
+        "體貼的"
+      ],
+      [
+        "gracious",
+        "客氣的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ odour came from the old drain.",
+        "translation": "老排水孔散發一股難聞的味道。",
+        "reason": "令人反感或刻薄不友善"
+      },
+      "cloze": {
+        "sentence": "Her ___ reply insulted the host instead of addressing the polite request.",
+        "translation": "她的回覆很刻薄，不但沒好好回答客氣的請求，還侮辱主辦人。",
+        "reason": "令人反感或刻薄不友善"
+      }
+    },
+    "pairId": "nasty-unpleasant-or-unkind-20261208-0630"
+  },
+  {
+    "id": "neat:tidy",
+    "word": "neat",
+    "pos": "形容詞",
+    "zh": "整潔的；整齊的",
+    "level": 7,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "keep things neat；a neat pile",
+    "studyExamples": [
+      [
+        "Keep your notes neat.",
+        "把筆記整理整齊。"
+      ],
+      [
+        "The usher stacked the programmes in neat piles so visitors could easily take just one as they entered.",
+        "引導員把節目單整齊疊好，訪客進場時就能輕鬆只取一份。"
+      ]
+    ],
+    "sentence": "The machinist laid out the tools in ___ rows, lining up each handle with the edge of the bench.",
+    "translation": "技師把工具分成整齊的幾排，讓每個把手都和工作桌邊緣對齊。",
+    "reason": "排列整齊、秩序清楚",
+    "other": [
+      [
+        "messy",
+        "凌亂的"
+      ],
+      [
+        "random",
+        "隨意的"
+      ],
+      [
+        "scattered",
+        "分散的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "His notebooks were in a ___ stack.",
+        "translation": "他的筆記本疊得整整齊齊。",
+        "reason": "排列整齊、秩序清楚"
+      },
+      "cloze": {
+        "sentence": "The machinist laid out the tools in ___ rows, lining up each handle with the edge of the bench.",
+        "translation": "技師把工具分成整齊的幾排，讓每個把手都和工作桌邊緣對齊。",
+        "reason": "排列整齊、秩序清楚"
+      }
+    },
+    "pairId": "neat-tidy-20261208-0630"
+  },
+  {
+    "id": "unmanned:without-people-operating-on-site",
+    "word": "unmanned",
+    "pos": "形容詞",
+    "zh": "無人操作的；無人值守的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an unmanned station/platform；無人值守也可用 unstaffed，無乘員則可用 uncrewed",
+    "studyExamples": [
+      [
+        "The booth was unmanned.",
+        "亭子沒有人值守。"
+      ],
+      [
+        "Tickets are still available at the unmanned station because there is a machine beside the entrance.",
+        "這座車站沒有人值守，但入口旁有售票機，還是買得到票。"
+      ]
+    ],
+    "sentence": "The ticket booth is ___: no employee sits there, but the payment machine still works.",
+    "translation": "售票亭無人值守，沒有員工坐在那裡，但付款機仍可使用。",
+    "reason": "無人值守或操作",
+    "other": [
+      [
+        "staffed",
+        "有人員值守的"
+      ],
+      [
+        "crowded",
+        "擁擠的"
+      ],
+      [
+        "supervised",
+        "有人監督的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The train station is ___ overnight.",
+        "translation": "火車站夜間沒有人值守。",
+        "reason": "無人值守或操作"
+      },
+      "cloze": {
+        "sentence": "The ticket booth is ___: no employee sits there, but the payment machine still works.",
+        "translation": "售票亭無人值守，沒有員工坐在那裡，但付款機仍可使用。",
+        "reason": "無人值守或操作"
+      }
+    },
+    "pairId": "unmanned-without-people-operating-on-site-20261208-0630"
+  },
+  {
+    "id": "unmusical:lacking-musical-quality",
+    "word": "unmusical",
+    "pos": "形容詞",
+    "zh": "不悅耳的；缺乏音樂性的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an unmusical sound；an unmusical voice",
+    "studyExamples": [
+      [
+        "The bell made an unmusical clang.",
+        "鈴發出不悅耳的哐啷聲。"
+      ],
+      [
+        "The worn hinge made an unmusical squeak whenever someone opened the backstage door during the recital.",
+        "演奏會中只要有人打開後臺門，磨損的鉸鏈就會發出刺耳的吱聲。"
+      ]
+    ],
+    "sentence": "Every key squeaked at a different pitch, producing an ___ sound without harmony.",
+    "translation": "每個琴鍵都發出不同音高的吱聲，合起來很不悅耳。",
+    "reason": "不和諧、缺乏音樂性",
+    "other": [
+      [
+        "agreeable",
+        "悅耳的"
+      ],
+      [
+        "euphonious",
+        "聲音和諧悅耳的"
+      ],
+      [
+        "even",
+        "均勻一致的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The metal lid landed with an ___ clatter.",
+        "translation": "金屬蓋落下，發出不悅耳的喀啦聲。",
+        "reason": "不和諧、缺乏音樂性"
+      },
+      "cloze": {
+        "sentence": "Every key squeaked at a different pitch, producing an ___ sound without harmony.",
+        "translation": "每個琴鍵都發出不同音高的吱聲，合起來很不悅耳。",
+        "reason": "不和諧、缺乏音樂性"
+      }
+    },
+    "pairId": "unmusical-lacking-musical-quality-20261208-0630"
+  },
+  {
+    "id": "unmusically:without-musical-quality",
+    "word": "unmusically",
+    "pos": "副詞",
+    "zh": "不悅耳地；缺乏樂感地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sing/play unmusically",
+    "studyExamples": [
+      [
+        "He whistled unmusically.",
+        "他的口哨吹得不悅耳。"
+      ],
+      [
+        "The toys chimed unmusically because each sounded at a slightly different pitch with no clear rhythm.",
+        "玩具發出的鈴聲不太悅耳，因為每個音高略有不同，也聽不出明確節奏。"
+      ]
+    ],
+    "sentence": "The damaged instruments chimed ___, clashing in pitch and never keeping a clear rhythm.",
+    "translation": "受損的樂器發出不悅耳的聲響，音高衝突，也一直沒有明確節拍。",
+    "reason": "演奏或發聲缺乏音高與節奏的協調",
+    "other": [
+      [
+        "harmoniously",
+        "和諧地"
+      ],
+      [
+        "melodiously",
+        "悅耳地"
+      ],
+      [
+        "rhythmically",
+        "有節奏地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He sang ___ enough to make the conductor wince.",
+        "translation": "他唱得毫無樂感，讓指揮皺了眉。",
+        "reason": "演奏或發聲缺乏音高與節奏的協調"
+      },
+      "cloze": {
+        "sentence": "The damaged instruments chimed ___, clashing in pitch and never keeping a clear rhythm.",
+        "translation": "受損的樂器發出不悅耳的聲響，音高衝突，也一直沒有明確節拍。",
+        "reason": "演奏或發聲缺乏音高與節奏的協調"
+      }
+    },
+    "pairId": "unmusically-without-musical-quality-20261208-0630"
+  },
+  {
+    "id": "unsustainably:in-a-way-that-cannot-continue",
+    "word": "unsustainably",
+    "pos": "副詞",
+    "zh": "以無法持續的方式；到難以長久維持的程度",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "unsustainably high/low；operate unsustainably",
+    "studyExamples": [
+      [
+        "The costs are unsustainably high.",
+        "成本高到無法長期負擔。"
+      ],
+      [
+        "The café kept prices unsustainably low during its first year and had to raise them to keep paying its staff.",
+        "咖啡館第一年把價格壓得太低而無法長久維持，後來必須漲價才能繼續支付員工薪水。"
+      ]
+    ],
+    "sentence": "The centre was running at an ___ high cost: continuing at that level would empty its savings in a month.",
+    "translation": "中心的營運成本高到無法維持，照這樣下去一個月就會用光儲蓄。",
+    "reason": "程度到難以長久維持",
+    "other": [
+      [
+        "reasonably",
+        "合理地"
+      ],
+      [
+        "affordably",
+        "負擔得起地"
+      ],
+      [
+        "sustainably",
+        "可持續地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The work was spread across an ___ small team.",
+        "translation": "工作分給人手少到無法持續應付的小組。",
+        "reason": "程度到難以長久維持"
+      },
+      "cloze": {
+        "sentence": "The centre was running at an ___ high cost: continuing at that level would empty its savings in a month.",
+        "translation": "中心的營運成本高到無法維持，照這樣下去一個月就會用光儲蓄。",
+        "reason": "程度到難以長久維持"
+      }
+    },
+    "pairId": "unsustainably-in-a-way-that-cannot-continue-20261208-0630"
+  },
+  {
+    "id": "untangled:free-of-knots",
+    "word": "untangled",
+    "pos": "形容詞",
+    "zh": "已解開纏結的；未打結的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "keep wires untangled；get something untangled",
+    "studyExamples": [
+      [
+        "Leave the cords untangled.",
+        "讓這些電線保持不打結。"
+      ],
+      [
+        "We laid the now untangled ropes on separate hooks to keep them from catching on each other again.",
+        "我們把已理順的繩子分別掛好，免得它們又勾在一起。"
+      ]
+    ],
+    "sentence": "To keep the cords ___ and prevent any new knots, wind each one around its own holder.",
+    "translation": "為了讓線材保持無纏結、不再打新結，把每條各自繞在不同的收線架上。",
+    "reason": "已解開，彼此沒有再纏住",
+    "other": [
+      [
+        "knotted",
+        "打結的"
+      ],
+      [
+        "intertwined",
+        "交纏的"
+      ],
+      [
+        "twisted",
+        "扭在一起的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She packed the ___ wires in separate pockets.",
+        "translation": "她把已理順的電線分別收進不同口袋。",
+        "reason": "已解開，彼此沒有再纏住"
+      },
+      "cloze": {
+        "sentence": "To keep the cords ___ and prevent any new knots, wind each one around its own holder.",
+        "translation": "為了讓線材保持無纏結、不再打新結，把每條各自繞在不同的收線架上。",
+        "reason": "已解開，彼此沒有再纏住"
+      }
+    },
+    "pairId": "untangled-free-of-knots-20261208-0630"
+  },
+  {
+    "id": "unwaveringly:steadfastly",
+    "word": "unwaveringly",
+    "pos": "副詞",
+    "zh": "堅定不移地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "remain unwaveringly committed；unwaveringly support + 人／事",
+    "studyExamples": [
+      [
+        "She remained unwaveringly calm.",
+        "她始終保持沉著。"
+      ],
+      [
+        "He unwaveringly supported the library's weekend programme even when other committee members wanted to cancel it.",
+        "即使其他委員想取消這個週末計畫，他始終堅定支持圖書館繼續辦下去。"
+      ]
+    ],
+    "sentence": "She ___ backed the proposal through three defeats, never once changing her position.",
+    "translation": "提案三次受挫，她都堅定支持，從沒改變立場。",
+    "reason": "立場從始至終不動搖",
+    "other": [
+      [
+        "halfheartedly",
+        "不太熱心地；敷衍地"
+      ],
+      [
+        "inconsistently",
+        "不一致地"
+      ],
+      [
+        "reluctantly",
+        "勉強地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The volunteers remained ___ loyal to the cause.",
+        "translation": "志工對這項事業始終堅定支持。",
+        "reason": "立場從始至終不動搖"
+      },
+      "cloze": {
+        "sentence": "She ___ backed the proposal through three defeats, never once changing her position.",
+        "translation": "提案三次受挫，她都堅定支持，從沒改變立場。",
+        "reason": "立場從始至終不動搖"
+      }
+    },
+    "pairId": "unwaveringly-steadfastly-20261208-0630"
+  },
+  {
+    "id": "verandah:covered-porch",
+    "word": "verandah",
+    "pos": "名詞",
+    "zh": "有屋頂的走廊；外廊",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "sit on the verandah；亦作 veranda",
+    "studyExamples": [
+      [
+        "We ate lunch on the verandah.",
+        "我們在有屋頂的外廊吃午餐。"
+      ],
+      [
+        "When a sudden shower started, everyone took their books onto the verandah and kept reading under its roof.",
+        "陣雨突然下起來時，大家把書帶到有頂的外廊，繼續閱讀。"
+      ]
+    ],
+    "sentence": "The table stands on a covered ___ attached to the house, open to the garden on two sides.",
+    "translation": "桌子放在與房屋相連的有頂外廊上，外廊兩側面向花園敞開。",
+    "reason": "房屋外部有頂的開放式空間",
+    "other": [
+      [
+        "attic",
+        "閣樓"
+      ],
+      [
+        "cellar",
+        "地窖"
+      ],
+      [
+        "courtyard",
+        "中庭"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They waited on the ___ until the rain eased.",
+        "translation": "他們在有屋頂的外廊等雨勢轉小。",
+        "reason": "房屋外部有頂的開放式空間"
+      },
+      "cloze": {
+        "sentence": "The table stands on a covered ___ attached to the house, open to the garden on two sides.",
+        "translation": "桌子放在與房屋相連的有頂外廊上，外廊兩側面向花園敞開。",
+        "reason": "房屋外部有頂的開放式空間"
+      }
+    },
+    "pairId": "verandah-covered-porch-20261208-0630"
+  },
+  {
+    "id": "viciously:fiercely-or-cruelly",
+    "word": "viciously",
+    "pos": "副詞",
+    "zh": "兇狠地；惡毒地；猛烈地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "attack/criticise viciously；bite viciously",
+    "studyExamples": [
+      [
+        "The dog snapped viciously at the gate.",
+        "那隻狗在門邊兇狠地作勢咬人。"
+      ],
+      [
+        "The reviews attacked the director viciously, criticising her personally instead of discussing the play.",
+        "評論文章惡毒地攻擊導演本人，而不是討論劇作。"
+      ]
+    ],
+    "sentence": "Rather than object mildly, he ___ attacked the singer with personal insults.",
+    "translation": "他並未溫和表示異議，而以人身侮辱惡毒地攻擊歌手。",
+    "reason": "用殘酷或兇狠的方式",
+    "other": [
+      [
+        "gently",
+        "溫和地"
+      ],
+      [
+        "respectfully",
+        "尊重地"
+      ],
+      [
+        "courteously",
+        "有禮地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "They criticised her ___ instead of debating the proposal.",
+        "translation": "他們不討論提案，而是惡毒地批評她。",
+        "reason": "用殘酷或兇狠的方式"
+      },
+      "cloze": {
+        "sentence": "Rather than object mildly, he ___ attacked the singer with personal insults.",
+        "translation": "他並未溫和表示異議，而以人身侮辱惡毒地攻擊歌手。",
+        "reason": "用殘酷或兇狠的方式"
+      }
+    },
+    "pairId": "viciously-fiercely-or-cruelly-20261208-0630"
+  },
+  {
+    "id": "victoriously:with-a-sense-of-victory",
+    "word": "victoriously",
+    "pos": "副詞",
+    "zh": "得勝地；勝利地",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "smile victoriously；emerge victoriously",
+    "studyExamples": [
+      [
+        "The goalkeeper grinned victoriously.",
+        "守門員露出了勝利的笑容。"
+      ],
+      [
+        "The children lifted their paper bridge victoriously after it survived the final weight test without bending.",
+        "紙橋通過最後的負重測試而沒有彎曲時，孩子們高舉作品慶祝成功。"
+      ]
+    ],
+    "sentence": "After beating the last team, the players raised their medals ___ as the crowd cheered.",
+    "translation": "擊敗最後一隊後，球員在觀眾歡呼中舉起獎牌慶祝勝利。",
+    "reason": "帶著獲勝的喜悅",
+    "other": [
+      [
+        "defeatedly",
+        "頹喪地"
+      ],
+      [
+        "regretfully",
+        "遺憾地"
+      ],
+      [
+        "apologetically",
+        "抱歉地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She held the trophy ___ above her head.",
+        "translation": "她把獎盃高舉過頭，慶祝勝利。",
+        "reason": "帶著獲勝的喜悅"
+      },
+      "cloze": {
+        "sentence": "After beating the last team, the players raised their medals ___ as the crowd cheered.",
+        "translation": "擊敗最後一隊後，球員在觀眾歡呼中舉起獎牌慶祝勝利。",
+        "reason": "帶著獲勝的喜悅"
+      }
+    },
+    "pairId": "victoriously-with-a-sense-of-victory-20261208-0630"
+  },
+  {
+    "id": "voice:speech-sound",
+    "word": "voice",
+    "pos": "名詞",
+    "zh": "嗓音；說話的聲音",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a soft voice；raise one's voice",
+    "studyExamples": [
+      [
+        "I knew her voice immediately.",
+        "我立刻聽出她的聲音。"
+      ],
+      [
+        "During the recording, the director asked him to lower his voice so the next line would sound more intimate.",
+        "錄音時，導演請他放低聲音，讓下一句聽起來更親密。"
+      ]
+    ],
+    "sentence": "The microphone captured his speaking ___ but barely picked up the instruments behind him.",
+    "translation": "麥克風收進他的說話聲，幾乎沒錄到他身後樂器的聲音。",
+    "reason": "人說話時發出的聲音",
+    "other": [
+      [
+        "accent mark",
+        "重音符號"
+      ],
+      [
+        "handwriting",
+        "筆跡"
+      ],
+      [
+        "gesture",
+        "手勢"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I recognised the caller's ___ before she gave her name.",
+        "translation": "來電者還沒報姓名，我就認出她的聲音。",
+        "reason": "人說話時發出的聲音"
+      },
+      "cloze": {
+        "sentence": "The microphone captured his speaking ___ but barely picked up the instruments behind him.",
+        "translation": "麥克風收進他的說話聲，幾乎沒錄到他身後樂器的聲音。",
+        "reason": "人說話時發出的聲音"
+      }
+    },
+    "pairId": "voice-speech-sound-20261208-0630"
+  },
+  {
+    "id": "voluntary:optional",
+    "word": "voluntary",
+    "pos": "形容詞",
+    "zh": "自願的；非強制的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "voluntary participation；on a voluntary basis",
+    "studyExamples": [
+      [
+        "Participation is entirely voluntary.",
+        "參與完全出於自願。"
+      ],
+      [
+        "The recycling programme remains voluntary, although the building manager encourages every household to sign up.",
+        "雖然大樓管理員鼓勵每戶都報名，這項回收計畫仍採自願參加。"
+      ]
+    ],
+    "sentence": "The programme is strictly ___, and nobody is penalised for declining to take part.",
+    "translation": "這個計畫完全自願，拒絕參加不會受到處罰。",
+    "reason": "可以自己決定，沒有強迫",
+    "other": [
+      [
+        "compulsory",
+        "強制的"
+      ],
+      [
+        "required",
+        "必須的"
+      ],
+      [
+        "mandatory",
+        "規定強制的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Attendance at the evening session is ___.",
+        "translation": "是否參加晚間場完全自願。",
+        "reason": "可以自己決定，沒有強迫"
+      },
+      "cloze": {
+        "sentence": "The programme is strictly ___, and nobody is penalised for declining to take part.",
+        "translation": "這個計畫完全自願，拒絕參加不會受到處罰。",
+        "reason": "可以自己決定，沒有強迫"
+      }
+    },
+    "pairId": "voluntary-optional-20261208-0630"
+  },
+  {
+    "id": "washtub:tub-for-washing",
+    "word": "washtub",
+    "pos": "名詞",
+    "zh": "洗衣盆；洗濯盆",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "wash clothes in a washtub；a metal washtub",
+    "studyExamples": [
+      [
+        "The washtub held warm water.",
+        "洗衣盆裡裝著溫水。"
+      ],
+      [
+        "Her grandfather used a shallow washtub to rinse muddy overalls before hanging them outside to dry.",
+        "她祖父用淺洗衣盆把沾泥的工作服沖洗乾淨，再掛到外面晾乾。"
+      ]
+    ],
+    "sentence": "Before the house got a washing machine, clothes were scrubbed in a deep ___ filled with soapy water.",
+    "translation": "屋裡有洗衣機以前，衣服都是放在裝肥皂水的深洗衣盆搓洗。",
+    "reason": "盛水用來手洗衣物的盆子",
+    "other": [
+      [
+        "dustbin",
+        "垃圾桶"
+      ],
+      [
+        "frying pan",
+        "平底鍋"
+      ],
+      [
+        "rain gauge",
+        "雨量計"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He soaked the apron in a ___ outside.",
+        "translation": "他在屋外用洗衣盆泡圍裙。",
+        "reason": "盛水用來手洗衣物的盆子"
+      },
+      "cloze": {
+        "sentence": "Before the house got a washing machine, clothes were scrubbed in a deep ___ filled with soapy water.",
+        "translation": "屋裡有洗衣機以前，衣服都是放在裝肥皂水的深洗衣盆搓洗。",
+        "reason": "盛水用來手洗衣物的盆子"
+      }
+    },
+    "pairId": "washtub-tub-for-washing-20261208-0630"
+  },
+  {
+    "id": "wicked:morally-bad",
+    "word": "wicked",
+    "pos": "形容詞",
+    "zh": "邪惡的；惡毒的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a wicked character；a wicked act",
+    "studyExamples": [
+      [
+        "The tale features a wicked queen.",
+        "故事裡有個邪惡的女王。"
+      ],
+      [
+        "The mechanic turned out not to be wicked at all, despite being blamed for every strange event in the village.",
+        "村裡每發生一件怪事，大家都怪到修理工頭上，但後來才發現他一點也不邪惡。"
+      ]
+    ],
+    "sentence": "The story portrays the king as ___ because he knowingly hurts his subjects and enjoys making them suffer.",
+    "translation": "故事把國王描寫成邪惡的人，因為他刻意傷害臣民並以他們受苦為樂。",
+    "reason": "有意作惡或殘害他人",
+    "other": [
+      [
+        "benevolent",
+        "仁慈的"
+      ],
+      [
+        "honourable",
+        "可敬的"
+      ],
+      [
+        "compassionate",
+        "有同情心的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The children cheered when the ___ witch lost her powers.",
+        "translation": "邪惡女巫失去法力時，孩子都歡呼了。",
+        "reason": "有意作惡或殘害他人"
+      },
+      "cloze": {
+        "sentence": "The story portrays the king as ___ because he knowingly hurts his subjects and enjoys making them suffer.",
+        "translation": "故事把國王描寫成邪惡的人，因為他刻意傷害臣民並以他們受苦為樂。",
+        "reason": "有意作惡或殘害他人"
+      }
+    },
+    "pairId": "wicked-morally-bad-20261208-0630"
+  },
+  {
+    "id": "wooded:covered-with-trees",
+    "word": "wooded",
+    "pos": "形容詞",
+    "zh": "長滿樹木的；有林木覆蓋的",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a wooded hillside；a heavily wooded area",
+    "studyExamples": [
+      [
+        "The trail crosses a wooded valley.",
+        "步道穿過樹木茂密的山谷。"
+      ],
+      [
+        "A wooded slope hides the houses from the main road, even after most leaves have fallen.",
+        "即使大部分葉子已經落下，長滿樹的坡地仍把房屋擋住，從大馬路上看不到。"
+      ]
+    ],
+    "sentence": "The hill is densely ___, with trees so close together that little sunlight reaches the ground.",
+    "translation": "這座山丘林木茂密，樹木靠得很近，陽光幾乎照不到地面。",
+    "reason": "有大量樹木覆蓋",
+    "other": [
+      [
+        "treeless",
+        "沒有樹木的"
+      ],
+      [
+        "paved",
+        "鋪面的"
+      ],
+      [
+        "bare",
+        "光禿的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We walked through a ___ stretch of the reserve.",
+        "translation": "我們穿過保護區裡一段樹木茂密的地帶。",
+        "reason": "有大量樹木覆蓋"
+      },
+      "cloze": {
+        "sentence": "The hill is densely ___, with trees so close together that little sunlight reaches the ground.",
+        "translation": "這座山丘林木茂密，樹木靠得很近，陽光幾乎照不到地面。",
+        "reason": "有大量樹木覆蓋"
+      }
+    },
+    "pairId": "wooded-covered-with-trees-20261208-0630"
+  },
+  {
+    "id": "wrench:tool-for-turning",
+    "word": "wrench",
+    "pos": "名詞",
+    "zh": "扳手（美式常見）",
+    "level": 8,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an adjustable wrench；tighten with a wrench；英式常用 spanner",
+    "studyExamples": [
+      [
+        "I need a smaller wrench.",
+        "我需要一把小一點的扳手。"
+      ],
+      [
+        "We used an adjustable wrench to hold the old nut still while turning the fitting by hand.",
+        "我們用活動扳手固定舊螺帽，再用手轉動接頭。"
+      ]
+    ],
+    "sentence": "Use an adjustable ___ with jaws that fit tightly around the nut before you turn it.",
+    "translation": "轉動螺帽前，用活動扳手的鉗口緊緊夾住螺帽。",
+    "reason": "專門用來咬緊和轉動螺帽的工具",
+    "other": [
+      [
+        "hammer",
+        "鐵鎚"
+      ],
+      [
+        "chisel",
+        "鑿子"
+      ],
+      [
+        "file",
+        "銼刀"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The mechanic looked for a larger ___.",
+        "translation": "維修師傅去找一把大一點的扳手。",
+        "reason": "專門用來咬緊和轉動螺帽的工具"
+      },
+      "cloze": {
+        "sentence": "Use an adjustable ___ with jaws that fit tightly around the nut before you turn it.",
+        "translation": "轉動螺帽前，用活動扳手的鉗口緊緊夾住螺帽。",
+        "reason": "專門用來咬緊和轉動螺帽的工具"
+      }
+    },
+    "pairId": "wrench-tool-for-turning-20261208-0630"
+  },
+  {
+    "id": "ardour:passionate-enthusiasm",
+    "word": "ardour",
+    "pos": "名詞",
+    "zh": "熱忱；熱情（英式拼法）",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "with ardour；ardour for + 主題；美式 ardor",
+    "studyExamples": [
+      [
+        "He spoke about music with ardour.",
+        "他熱情地談起音樂。"
+      ],
+      [
+        "Her ardour for restoring the theatre persuaded volunteers to keep working long after the novelty had worn off.",
+        "她對修復劇院的熱忱，說服志工在新鮮感消退很久之後仍繼續投入。"
+      ]
+    ],
+    "sentence": "Even after a year of setbacks, he spoke of the project with ___ and still believed in it passionately.",
+    "translation": "儘管一年來屢遭挫折，他談到這個專案依然充滿熱情，對它的信念也沒有動搖。",
+    "reason": "遭遇挫折後仍然熱切投入；選項中的冷淡或漠不關心都與語境相反。",
+    "other": [
+      [
+        "apathy",
+        "漠不關心"
+      ],
+      [
+        "indifference",
+        "冷淡"
+      ],
+      [
+        "boredom",
+        "無聊"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "She defended the project with great ___.",
+        "translation": "她非常熱切地為這個專案辯護。",
+        "reason": "對事物懷有強烈的熱情或熱忱。"
+      },
+      "cloze": {
+        "sentence": "Even after a year of setbacks, he spoke of the project with ___ and still believed in it passionately.",
+        "translation": "儘管一年來屢遭挫折，他談到這個專案依然充滿熱情，對它的信念也沒有動搖。",
+        "reason": "遭遇挫折後仍然熱切投入；選項中的冷淡或漠不關心都與語境相反。"
+      }
+    },
+    "pairId": "ardour-passionate-enthusiasm-20261208-0630"
+  },
+  {
+    "id": "computerise:make-computer-based",
+    "word": "computerise",
+    "pos": "動詞",
+    "zh": "使電腦化；將資料轉成電子管理（英式拼法）",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "computerise records；美式 computerize",
+    "studyExamples": [
+      [
+        "They computerised their booking records.",
+        "他們把預訂紀錄電腦化了。"
+      ],
+      [
+        "The archive intends to computerise its handwritten catalogue without throwing away the original cards.",
+        "檔案館打算把手寫目錄電腦化，但不會丟掉原始卡片。"
+      ]
+    ],
+    "sentence": "After years of handwritten forms, the council will ___ its booking service so all records can be processed electronically.",
+    "translation": "委員會用手寫表單多年後，將把預約服務電腦化，讓所有紀錄能用電子方式處理。",
+    "reason": "改採電腦處理資料或流程",
+    "other": [
+      [
+        "handwrite",
+        "手寫"
+      ],
+      [
+        "laminate",
+        "護貝"
+      ],
+      [
+        "shred",
+        "粉碎"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The school plans to ___ its registration records.",
+        "translation": "學校計畫把註冊紀錄電腦化。",
+        "reason": "改採電腦處理資料或流程"
+      },
+      "cloze": {
+        "sentence": "After years of handwritten forms, the council will ___ its booking service so all records can be processed electronically.",
+        "translation": "委員會用手寫表單多年後，將把預約服務電腦化，讓所有紀錄能用電子方式處理。",
+        "reason": "改採電腦處理資料或流程"
+      }
+    },
+    "pairId": "computerise-make-computer-based-20261208-0630"
+  },
+  {
+    "id": "confabulation:unintentional-false-memory",
+    "word": "confabulation",
+    "pos": "名詞",
+    "zh": "虛構症；無意間以不實細節填補記憶（心理學）",
+    "level": 9,
+    "kind": "word",
+    "register": "心理學",
+    "pattern": "memory confabulation；a case of confabulation",
+    "studyExamples": [
+      [
+        "Confabulation is not deliberate lying.",
+        "記憶填補並不是故意說謊。"
+      ],
+      [
+        "The case study describes confabulation in which a person unknowingly filled a memory gap with details that had not occurred.",
+        "案例研究描述記憶填補：當事人在不自知的情況下，用未曾發生的細節補上記憶空白。"
+      ]
+    ],
+    "sentence": "The specialist described the sincere but inaccurate account as ___ because the speaker unknowingly filled gaps in memory with invented details.",
+    "translation": "專家認為這段不準確的敘述是虛構症的表現：敘述者並非故意說謊，而是在不自知的情況下用不實細節填補記憶空白。",
+    "reason": "並非故意欺騙，而是不自覺地補出記憶",
+    "other": [
+      [
+        "calculation",
+        "計算"
+      ],
+      [
+        "quotation",
+        "引用"
+      ],
+      [
+        "deception",
+        "欺騙"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The lecturer distinguished ___ from an intentional lie.",
+        "translation": "講師區分了無意的記憶填補和故意說謊。",
+        "reason": "並非故意欺騙，而是不自覺地補出記憶"
+      },
+      "cloze": {
+        "sentence": "The specialist described the sincere but inaccurate account as ___ because the speaker unknowingly filled gaps in memory with invented details.",
+        "translation": "專家認為這段不準確的敘述是虛構症的表現：敘述者並非故意說謊，而是在不自知的情況下用不實細節填補記憶空白。",
+        "reason": "並非故意欺騙，而是不自覺地補出記憶"
+      }
+    },
+    "pairId": "confabulation-unintentional-false-memory-20261208-0630"
+  },
+  {
+    "id": "confrontationally:in-a-challenging-way",
+    "word": "confrontationally",
+    "pos": "副詞",
+    "zh": "以對抗方式；挑釁地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "behave/respond confrontationally",
+    "studyExamples": [
+      [
+        "He responded confrontationally.",
+        "他以對抗的態度回話。"
+      ],
+      [
+        "Instead of raising the issue calmly, she spoke confrontationally and turned a simple request into an argument.",
+        "她沒有平靜提出問題，而是以對抗的態度說話，把一個簡單請求變成爭執。"
+      ]
+    ],
+    "sentence": "Rather than address the complaint calmly, the manager responded ___ and challenged the customer to argue with him.",
+    "translation": "經理沒有冷靜處理客訴，反而用挑釁的口吻回應，存心激顧客跟他爭吵。",
+    "reason": "以挑戰對方、容易激起衝突的方式",
+    "other": [
+      [
+        "diplomatically",
+        "圓融地"
+      ],
+      [
+        "reassuringly",
+        "令人安心地"
+      ],
+      [
+        "amicably",
+        "友善地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He spoke ___ to a volunteer who had only asked for directions.",
+        "translation": "有位志工只是問路，他卻以對抗口吻回答。",
+        "reason": "以挑戰對方、容易激起衝突的方式"
+      },
+      "cloze": {
+        "sentence": "Rather than address the complaint calmly, the manager responded ___ and challenged the customer to argue with him.",
+        "translation": "經理沒有冷靜處理客訴，反而用挑釁的口吻回應，存心激顧客跟他爭吵。",
+        "reason": "以挑戰對方、容易激起衝突的方式"
+      }
+    },
+    "pairId": "confrontationally-in-a-challenging-way-20261208-0630"
+  },
+  {
+    "id": "cordon:barrier-line",
+    "word": "cordon",
+    "pos": "名詞",
+    "zh": "封鎖線；警戒線",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "a police cordon；behind the cordon",
+    "studyExamples": [
+      [
+        "They stood behind the cordon.",
+        "他們站在封鎖線後。"
+      ],
+      [
+        "The staff set up a cordon around the broken fountain to stop visitors stepping into the flooded area.",
+        "人員在故障噴泉周圍設了封鎖線，防止訪客走進淹水區。"
+      ]
+    ],
+    "sentence": "The stewards formed a ___ by standing in a line around the damaged platform to stop anyone approaching.",
+    "translation": "引導人員在受損平臺周圍站成一圈封鎖線，阻止任何人靠近。",
+    "reason": "圍住區域、禁止靠近的線",
+    "other": [
+      [
+        "shortcut",
+        "捷徑"
+      ],
+      [
+        "queue",
+        "等候隊伍"
+      ],
+      [
+        "crossing",
+        "穿越道"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Staff put up a ___ around the flooded floor and told visitors not to cross it.",
+        "translation": "工作人員在積水區周圍拉起封鎖線，請訪客不要跨越。",
+        "reason": "圍住區域、禁止靠近的線"
+      },
+      "cloze": {
+        "sentence": "The stewards formed a ___ by standing in a line around the damaged platform to stop anyone approaching.",
+        "translation": "引導人員在受損平臺周圍站成一圈封鎖線，阻止任何人靠近。",
+        "reason": "圍住區域、禁止靠近的線"
+      }
+    },
+    "pairId": "cordon-barrier-line-20261208-0630"
+  },
+  {
+    "id": "declination:astronomical-angle",
+    "word": "declination",
+    "pos": "名詞",
+    "zh": "赤緯（天文）",
+    "level": 9,
+    "kind": "word",
+    "register": "天文",
+    "pattern": "declination of a star；right ascension and declination",
+    "studyExamples": [
+      [
+        "The map shows the star's declination.",
+        "地圖標出那顆星的赤緯。"
+      ],
+      [
+        "The class used declination to describe how far north or south each star lies from the celestial equator.",
+        "班上用赤緯描述每顆星位於天球赤道以北或以南多遠的位置。"
+      ]
+    ],
+    "sentence": "In astronomy, ___ gives an object's angular position north or south of the celestial equator.",
+    "translation": "天文學的赤緯用角度表示天體在天球赤道以北或以南的位置。",
+    "reason": "測量天體相對天球赤道的南北角度",
+    "other": [
+      [
+        "longitude",
+        "經度"
+      ],
+      [
+        "altitude",
+        "高度角"
+      ],
+      [
+        "right ascension",
+        "赤經"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The chart records each star's ___.",
+        "translation": "星圖記載每顆星的赤緯。",
+        "reason": "測量天體相對天球赤道的南北角度"
+      },
+      "cloze": {
+        "sentence": "In astronomy, ___ gives an object's angular position north or south of the celestial equator.",
+        "translation": "天文學的赤緯用角度表示天體在天球赤道以北或以南的位置。",
+        "reason": "測量天體相對天球赤道的南北角度"
+      }
+    },
+    "pairId": "declination-astronomical-angle-20261208-0630"
+  },
+  {
+    "id": "deficiently:inadequately",
+    "word": "deficiently",
+    "pos": "副詞",
+    "zh": "不足地；有缺陷地（正式、少見）",
+    "level": 9,
+    "kind": "word",
+    "register": "正式、較少見",
+    "pattern": "deficiently documented；較常說 inadequately",
+    "studyExamples": [
+      [
+        "The results were deficiently documented.",
+        "試驗結果記錄得不完整。"
+      ],
+      [
+        "Because the process was deficiently explained, operators could not tell which checklist they were supposed to use.",
+        "由於流程解釋不全，操作人員不知道應該用哪張檢查清單。"
+      ]
+    ],
+    "sentence": "The steps were explained ___, without enough detail for anyone to repeat the procedure.",
+    "translation": "這些步驟交代不清，細節不夠，沒人能重做同樣的程序。",
+    "reason": "說明不完整，沒有滿足所需",
+    "other": [
+      [
+        "fully",
+        "完整地"
+      ],
+      [
+        "thoroughly",
+        "徹底地"
+      ],
+      [
+        "exhaustively",
+        "詳盡地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The procedure was ___ documented, so no one knew how to complete the missing step.",
+        "translation": "流程記錄不全，所以沒人知道該怎麼完成漏寫的那一步。",
+        "reason": "說明不完整，沒有滿足所需"
+      },
+      "cloze": {
+        "sentence": "The steps were explained ___, without enough detail for anyone to repeat the procedure.",
+        "translation": "這些步驟交代不清，細節不夠，沒人能重做同樣的程序。",
+        "reason": "說明不完整，沒有滿足所需"
+      }
+    },
+    "pairId": "deficiently-inadequately-20261208-0630"
+  },
+  {
+    "id": "dive:plunge-into-water",
+    "word": "dive",
+    "pos": "動詞",
+    "zh": "跳水；潛入水中",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "dive into + 水域；dive from + 地點",
+    "studyExamples": [
+      [
+        "She dived into the pool.",
+        "她跳進游泳池。"
+      ],
+      [
+        "After checking that the water was deep enough, the swimmers took turns diving from the end of the dock.",
+        "確認水夠深後，游泳的人輪流從碼頭末端跳進水裡。"
+      ]
+    ],
+    "sentence": "On the coach's signal, ___ headfirst from the low board into the pool.",
+    "translation": "聽到教練指示後，從低跳板頭朝下跳進泳池。",
+    "reason": "從較高處跳進水裡",
+    "other": [
+      [
+        "float",
+        "漂浮"
+      ],
+      [
+        "sit",
+        "坐下"
+      ],
+      [
+        "climb",
+        "攀爬"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The swimmers waited for a signal to ___ into the water.",
+        "translation": "游泳選手等候信號跳進水裡。",
+        "reason": "從較高處跳進水裡"
+      },
+      "cloze": {
+        "sentence": "On the coach's signal, ___ headfirst from the low board into the pool.",
+        "translation": "聽到教練指示後，從低跳板頭朝下跳進泳池。",
+        "reason": "從較高處跳進水裡"
+      }
+    },
+    "pairId": "dive-plunge-into-water-20261208-0630"
+  },
+  {
+    "id": "echo:reflected-sound",
+    "word": "echo",
+    "pos": "名詞",
+    "zh": "回音；迴響",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "hear an echo；an echo in + 地點",
+    "studyExamples": [
+      [
+        "We heard an echo in the stairwell.",
+        "我們在樓梯間聽見回音。"
+      ],
+      [
+        "The guide clapped once to show how a single sound returns as an echo from the far wall.",
+        "導覽員拍了一下手，示範聲音如何從遠處的牆面反射回來，形成回音。"
+      ]
+    ],
+    "sentence": "We made one sound, but the cliff reflected it a moment later, producing an ___.",
+    "translation": "我們只發出一次聲音，峭壁稍後把它反射回來，產生回音。",
+    "reason": "聲音反射後再次被聽見",
+    "other": [
+      [
+        "whisper",
+        "低語"
+      ],
+      [
+        "song",
+        "歌曲"
+      ],
+      [
+        "alarm",
+        "警報"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her shout came back as an ___ from the tunnel.",
+        "translation": "她的喊聲從隧道反射回來，成了回音。",
+        "reason": "聲音反射後再次被聽見"
+      },
+      "cloze": {
+        "sentence": "We made one sound, but the cliff reflected it a moment later, producing an ___.",
+        "translation": "我們只發出一次聲音，峭壁稍後把它反射回來，產生回音。",
+        "reason": "聲音反射後再次被聽見"
+      }
+    },
+    "pairId": "echo-reflected-sound-20261208-0630"
+  },
+  {
+    "id": "economise:spend-less",
+    "word": "economise",
+    "pos": "動詞",
+    "zh": "節省；節約（英式拼法）",
+    "level": 9,
+    "kind": "word",
+    "register": "英式英語",
+    "pattern": "economise on + 項目；美式 economize",
+    "studyExamples": [
+      [
+        "We need to economise on fuel.",
+        "我們得節省燃料。"
+      ],
+      [
+        "The club decided to economise on paper by sending the weekly newsletter by email instead of printing it.",
+        "為了節省用紙，社團決定用電子郵件發送每週通訊，不再印出來。"
+      ]
+    ],
+    "sentence": "To ___ on heating costs, the library closed its unused upper floor for the winter.",
+    "translation": "為節省暖氣費，圖書館冬天關閉了沒在使用的樓層。",
+    "reason": "節省資源或開支",
+    "other": [
+      [
+        "splurge",
+        "揮霍"
+      ],
+      [
+        "insist",
+        "堅持"
+      ],
+      [
+        "report",
+        "報告"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The club needs to ___ on electricity.",
+        "translation": "社團得節省用電。",
+        "reason": "節省資源或開支"
+      },
+      "cloze": {
+        "sentence": "To ___ on heating costs, the library closed its unused upper floor for the winter.",
+        "translation": "為節省暖氣費，圖書館冬天關閉了沒在使用的樓層。",
+        "reason": "節省資源或開支"
+      }
+    },
+    "pairId": "economise-spend-less-20261208-0630"
+  },
+  {
+    "id": "enabler:one-who-makes-possible",
+    "word": "enabler",
+    "pos": "名詞",
+    "zh": "促成者；使某事得以發生的條件",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an enabler of + 發展；也可指助長問題行為的人",
+    "studyExamples": [
+      [
+        "Funding was the key enabler.",
+        "資金是促成這件事的關鍵。"
+      ],
+      [
+        "The access ramp was an enabler of independent visits for residents who had previously needed help at the entrance.",
+        "無障礙坡道讓先前在入口需要協助的居民，也能獨自進去參觀。"
+      ]
+    ],
+    "sentence": "Without the new ramp, many residents could not enter independently, so staff called it an ___ of equal access.",
+    "translation": "沒有新坡道，許多居民無法獨自進入，所以工作人員把這座坡道視為讓所有人都能平等進入的條件。",
+    "reason": "讓本來難以做到的事情得以發生",
+    "other": [
+      [
+        "barrier",
+        "障礙"
+      ],
+      [
+        "obstacle",
+        "阻礙"
+      ],
+      [
+        "penalty",
+        "處罰"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Affordable childcare was the chief ___ of the training programme.",
+        "translation": "負擔得起的托育是促成培訓計畫的主要條件。",
+        "reason": "讓本來難以做到的事情得以發生"
+      },
+      "cloze": {
+        "sentence": "Without the new ramp, many residents could not enter independently, so staff called it an ___ of equal access.",
+        "translation": "沒有新坡道，許多居民無法獨自進入，所以工作人員把這座坡道視為讓所有人都能平等進入的條件。",
+        "reason": "讓本來難以做到的事情得以發生"
+      }
+    },
+    "pairId": "enabler-one-who-makes-possible-20261208-0630"
+  },
+  {
+    "id": "enduringly:lastingly",
+    "word": "enduringly",
+    "pos": "副詞",
+    "zh": "持久地；長久地",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "enduringly popular/relevant",
+    "studyExamples": [
+      [
+        "The series is enduringly popular.",
+        "這個系列長久以來都很受歡迎。"
+      ],
+      [
+        "The map remains enduringly popular with walkers because its simple symbols are easy to recognise in bad weather.",
+        "這張地圖一直深受健行者喜愛，因為簡單的符號在天氣不好時仍容易辨認。"
+      ]
+    ],
+    "sentence": "The board game is ___ popular: children still borrow it decades after it first appeared.",
+    "translation": "這款桌遊多年來一直很受歡迎；推出幾十年後，孩子們還是會借來玩。",
+    "reason": "多年後仍然維持原本的影響",
+    "other": [
+      [
+        "momentarily",
+        "短暫地"
+      ],
+      [
+        "briefly",
+        "片刻地"
+      ],
+      [
+        "temporarily",
+        "暫時地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Her songs remain ___ popular with local musicians.",
+        "translation": "她的歌長久以來仍受本地音樂人歡迎。",
+        "reason": "多年後仍然維持原本的影響"
+      },
+      "cloze": {
+        "sentence": "The board game is ___ popular: children still borrow it decades after it first appeared.",
+        "translation": "這款桌遊多年來一直很受歡迎；推出幾十年後，孩子們還是會借來玩。",
+        "reason": "多年後仍然維持原本的影響"
+      }
+    },
+    "pairId": "enduringly-lastingly-20261208-0630"
+  },
+  {
+    "id": "enthuse:express-strong-enthusiasm",
+    "word": "enthuse",
+    "pos": "動詞",
+    "zh": "熱情談論；表現出熱忱",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "enthuse about/over + 事物；enthuse someone about + 主題",
+    "studyExamples": [
+      [
+        "She enthused about the new studio.",
+        "她興奮地談起新工作室。"
+      ],
+      [
+        "The librarian enthused about the new reading group because its members brought books from so many different countries.",
+        "圖書館員熱情談起新讀書會，因為成員帶來許多不同國家的書。"
+      ]
+    ],
+    "sentence": "The pupils began to ___ about the trip, excitedly telling their teacher which exhibits they wanted to see.",
+    "translation": "學生熱切談起校外教學，興奮地告訴老師想看哪些展品。",
+    "reason": "以明顯的興奮和熱情談論",
+    "other": [
+      [
+        "complain",
+        "抱怨"
+      ],
+      [
+        "worry",
+        "擔心"
+      ],
+      [
+        "protest",
+        "抗議"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My neighbours still ___ about their visit to the gardens.",
+        "translation": "我的鄰居至今仍興奮地談他們逛花園的那趟行程。",
+        "reason": "以明顯的興奮和熱情談論"
+      },
+      "cloze": {
+        "sentence": "The pupils began to ___ about the trip, excitedly telling their teacher which exhibits they wanted to see.",
+        "translation": "學生熱切談起校外教學，興奮地告訴老師想看哪些展品。",
+        "reason": "以明顯的興奮和熱情談論"
+      }
+    },
+    "pairId": "enthuse-express-strong-enthusiasm-20261208-0630"
+  },
+  {
+    "id": "etching:etched-print",
+    "word": "etching",
+    "pos": "名詞",
+    "zh": "蝕刻版畫；蝕刻圖案",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "an etching of + 景物；a copperplate etching",
+    "studyExamples": [
+      [
+        "He bought an etching of the harbour.",
+        "他買了一幅港口的蝕刻版畫。"
+      ],
+      [
+        "The small etching shows every stone in the old bridge, even though the print is narrower than my hand.",
+        "那幅蝕刻版畫雖比我的手還窄，卻描繪出老橋上的每一塊石頭。"
+      ]
+    ],
+    "sentence": "The delicate lines were bitten into a metal plate with acid, then printed on paper to make the ___.",
+    "translation": "先用酸在金屬版上蝕刻出細線，再印到紙上，就做成了這幅蝕刻版畫。",
+    "reason": "由蝕刻金屬版印出的圖像",
+    "other": [
+      [
+        "watercolour",
+        "水彩畫"
+      ],
+      [
+        "photograph",
+        "照片"
+      ],
+      [
+        "mosaic",
+        "馬賽克拼貼"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The museum displayed a small ___ of the old market.",
+        "translation": "博物館展出一幅舊市場的小型蝕刻版畫。",
+        "reason": "由蝕刻金屬版印出的圖像"
+      },
+      "cloze": {
+        "sentence": "The delicate lines were bitten into a metal plate with acid, then printed on paper to make the ___.",
+        "translation": "先用酸在金屬版上蝕刻出細線，再印到紙上，就做成了這幅蝕刻版畫。",
+        "reason": "由蝕刻金屬版印出的圖像"
+      }
+    },
+    "pairId": "etching-etched-print-20261208-0630"
+  },
+  {
+    "id": "euphemistically:with-a-milder-expression",
+    "word": "euphemistically",
+    "pos": "副詞",
+    "zh": "委婉地；用較不刺耳的說法",
+    "level": 9,
+    "kind": "word",
+    "register": "中性",
+    "pattern": "euphemistically refer to A as B；call A B euphemistically",
+    "studyExamples": [
+      [
+        "They spoke euphemistically about cuts.",
+        "他們用委婉措辭談經費刪減。"
+      ],
+      [
+        "The memo euphemistically called the closure a change in service, without explaining that the branch would never reopen.",
+        "備忘錄委婉地把關閉稱為服務調整，沒說分部永遠不會再營業。"
+      ]
+    ],
+    "sentence": "The memo ___ described the layoffs as “resizing” rather than saying outright that jobs would be cut.",
+    "translation": "備忘錄委婉地把裁員說成「調整規模」，沒有直接說會裁減職位。",
+    "reason": "用較溫和、沒那麼直接的措辭",
+    "other": [
+      [
+        "bluntly",
+        "直白地"
+      ],
+      [
+        "graphically",
+        "露骨地"
+      ],
+      [
+        "precisely",
+        "精確地"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The brochure described the cramped room rather ___ as compact.",
+        "translation": "小冊子頗委婉地把狹窄房間稱為小巧。",
+        "reason": "用較溫和、沒那麼直接的措辭"
+      },
+      "cloze": {
+        "sentence": "The memo ___ described the layoffs as “resizing” rather than saying outright that jobs would be cut.",
+        "translation": "備忘錄委婉地把裁員說成「調整規模」，沒有直接說會裁減職位。",
+        "reason": "用較溫和、沒那麼直接的措辭"
+      }
+    },
+    "pairId": "euphemistically-with-a-milder-expression-20261208-0630"
+  },
+  {
+    "id": "in the meantime:during-intervening-time",
+    "word": "in the meantime",
+    "pos": "副詞片語",
+    "zh": "在這段時間；同時",
+    "level": 6,
+    "kind": "fixed",
+    "register": "中性",
+    "pattern": "in the meantime, + 子句；用於等待另一件事時",
+    "studyExamples": [
+      [
+        "In the meantime, we can eat.",
+        "這段時間我們可以先吃飯。"
+      ],
+      [
+        "The electrician will not arrive until four; in the meantime, the staff can answer calls from the front office.",
+        "電工四點才到；在這之前，工作人員可以先在前面的辦公室接電話。"
+      ]
+    ],
+    "sentence": "The bread needs thirty minutes in the oven; ___, we can wash the mixing bowls.",
+    "translation": "麵包要在烤箱烤三十分鐘；這段時間我們可以清洗攪拌盆。",
+    "reason": "等待下一件事發生期間",
+    "other": [
+      [
+        "afterwards",
+        "之後"
+      ],
+      [
+        "last year",
+        "去年"
+      ],
+      [
+        "from then on",
+        "從那時起"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Dinner won't be ready for a while. ___, let's set the table.",
+        "translation": "晚餐還要等一會兒。這段時間我們先擺餐具吧。",
+        "reason": "等待下一件事發生期間"
+      },
+      "cloze": {
+        "sentence": "The bread needs thirty minutes in the oven; ___, we can wash the mixing bowls.",
+        "translation": "麵包要在烤箱烤三十分鐘；這段時間我們可以清洗攪拌盆。",
+        "reason": "等待下一件事發生期間"
+      }
+    },
+    "pairId": "in-the-meantime-during-intervening-time-20261208-0630"
+  },
+  {
+    "id": "make do with:manage-with-available-resources",
+    "word": "make do with",
+    "pos": "固定動詞片語",
+    "zh": "用手邊的東西將就；勉強應付",
+    "level": 7,
+    "kind": "fixed",
+    "register": "中性",
+    "pattern": "make do with + 現有事物；過去式 made do with",
+    "studyExamples": [
+      [
+        "We had to make do with candles.",
+        "我們只好先用蠟燭將就。"
+      ],
+      [
+        "Until the new shelves arrive, the volunteers will make do with two wooden crates and a folding table.",
+        "新架子送到之前，志工只能先用兩個木箱和一張折疊桌。"
+      ]
+    ],
+    "sentence": "Until the larger classroom becomes available, the group will ___ the cramped room and arrange the chairs in two rows.",
+    "translation": "在較大的教室能使用之前，小組只好先用這個擁擠的房間，把椅子排成兩列。",
+    "reason": "缺少理想資源時用現有的來應付",
+    "other": [
+      [
+        "do away with",
+        "廢除"
+      ],
+      [
+        "run out of",
+        "用完"
+      ],
+      [
+        "hold out for",
+        "堅持等待得到"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The large frying pan was missing, so we had to ___ a small one.",
+        "translation": "大平底鍋找不到，我們只好拿小的將就。",
+        "reason": "缺少理想資源時用現有的來應付"
+      },
+      "cloze": {
+        "sentence": "Until the larger classroom becomes available, the group will ___ the cramped room and arrange the chairs in two rows.",
+        "translation": "在較大的教室能使用之前，小組只好先用這個擁擠的房間，把椅子排成兩列。",
+        "reason": "缺少理想資源時用現有的來應付"
+      }
+    },
+    "pairId": "make-do-with-manage-with-available-resources-20261208-0630"
+  },
+  {
+    "id": "each other:main",
+    "word": "each other",
+    "pos": "phr.",
+    "zh": "互相；彼此",
+    "level": 1,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "help / know each other",
+    "studyExamples": [
+      [
+        "We help each other.",
+        "我們互相幫忙。"
+      ],
+      [
+        "The two neighbors look after each other's pets when one of them goes away.",
+        "兩個鄰居有一人外出時，會互相照顧對方的寵物。"
+      ]
+    ],
+    "sentence": "Only Maya and Leo are in the room, and they are taking turns helping ___.",
+    "translation": "房間裡只有瑪雅和里歐，他們輪流幫助彼此。",
+    "reason": "只有兩人且輪流幫忙，each other 指彼此。",
+    "other": [
+      [
+        "nobody",
+        "沒有人"
+      ],
+      [
+        "only the teacher",
+        "只有老師"
+      ],
+      [
+        "the coach",
+        "教練"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The twins send ___ a photo every morning.",
+        "translation": "這對雙胞胎每天早上都互相傳一張照片。",
+        "reason": "雙胞胎各自把照片傳給對方；each other 表示「彼此」。"
+      },
+      "cloze": {
+        "sentence": "Only Maya and Leo are in the room, and they are taking turns helping ___.",
+        "translation": "房間裡只有瑪雅和里歐，他們輪流幫助彼此。",
+        "reason": "只有兩人且輪流幫忙，each other 指彼此。"
+      }
+    },
+    "pairId": "each-other-main-20261209-0700"
+  },
+  {
+    "id": "next door:main",
+    "word": "next door",
+    "pos": "phr.",
+    "zh": "在隔壁",
+    "level": 1,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "live next door；next door to + 地點",
+    "studyExamples": [
+      [
+        "I live next door.",
+        "我住在隔壁。"
+      ],
+      [
+        "A new family moved in next door, so we took them some cookies on Saturday.",
+        "有一家人新搬到隔壁，所以我們週六拿了一些餅乾去拜訪。"
+      ]
+    ],
+    "sentence": "Our neighbors live ___, in the house immediately to the left of ours.",
+    "translation": "鄰居就住在隔壁，在我們家左邊緊鄰的房子裡。",
+    "reason": "immediately to the left of ours 表示房子緊鄰。",
+    "other": [
+      [
+        "across town",
+        "在城鎮另一端"
+      ],
+      [
+        "upstairs",
+        "在樓上"
+      ],
+      [
+        "far away",
+        "在很遠的地方"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We can hear the dog that lives ___.",
+        "translation": "我們聽得見隔壁那隻狗。",
+        "reason": "住在緊鄰的房子就用 live next door。"
+      },
+      "cloze": {
+        "sentence": "Our neighbors live ___, in the house immediately to the left of ours.",
+        "translation": "鄰居就住在隔壁，在我們家左邊緊鄰的房子裡。",
+        "reason": "immediately to the left of ours 表示房子緊鄰。"
+      }
+    },
+    "pairId": "next-door-main-20261209-0700"
+  },
+  {
+    "id": "a lot of:main",
+    "word": "a lot of",
+    "pos": "phr.",
+    "zh": "很多；大量",
+    "level": 1,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "a lot of + 可數複數或不可數名詞",
+    "studyExamples": [
+      [
+        "We have a lot of time.",
+        "我們有很多時間。"
+      ],
+      [
+        "A lot of children came to the park because the new playground opened that morning.",
+        "那天早上新遊樂區開放，所以很多小朋友來到公園。"
+      ]
+    ],
+    "sentence": "The tree was covered with fruit, so we picked ___ apples and filled three baskets.",
+    "translation": "樹上結滿果實，所以我們摘了很多蘋果，裝滿三個籃子。",
+    "reason": "裝滿三個籃子的數量很多，選 a lot of。",
+    "other": [
+      [
+        "no",
+        "沒有"
+      ],
+      [
+        "only two",
+        "只有兩個"
+      ],
+      [
+        "very few",
+        "寥寥幾個"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There are ___ chairs in the hall, so everyone can sit.",
+        "translation": "大廳裡有很多張椅子，所以人人都能坐。",
+        "reason": "人人都有位子坐，這裡的 a lot of chairs 指「許多張椅子」。"
+      },
+      "cloze": {
+        "sentence": "The tree was covered with fruit, so we picked ___ apples and filled three baskets.",
+        "translation": "樹上結滿果實，所以我們摘了很多蘋果，裝滿三個籃子。",
+        "reason": "裝滿三個籃子的數量很多，選 a lot of。"
+      }
+    },
+    "pairId": "a-lot-of-main-20261209-0700"
+  },
+  {
+    "id": "right now:main",
+    "word": "right now",
+    "pos": "phr.",
+    "zh": "此刻；現在就",
+    "level": 2,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "be doing something right now；do it right now",
+    "studyExamples": [
+      [
+        "I'm busy right now.",
+        "我現在正忙。"
+      ],
+      [
+        "My brother is using the shower right now, but he'll be out in a few minutes.",
+        "我弟現在正在洗澡，不過他幾分鐘後就會出來。"
+      ]
+    ],
+    "sentence": "Don't wait until you get home; call the office ___.",
+    "translation": "別等回家才打，現在就打給辦公室。",
+    "reason": "don't wait 要求人立刻行動。",
+    "other": [
+      [
+        "next week",
+        "下週"
+      ],
+      [
+        "tomorrow",
+        "明天"
+      ],
+      [
+        "later tonight",
+        "今晚稍晚"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I can't talk ___ because I'm in class.",
+        "translation": "我現在不能講話，因為我正在上課。",
+        "reason": "正在上課的這一刻不能講話，right now 指「現在」。"
+      },
+      "cloze": {
+        "sentence": "Don't wait until you get home; call the office ___.",
+        "translation": "別等回家才打，現在就打給辦公室。",
+        "reason": "don't wait 要求人立刻行動。"
+      }
+    },
+    "pairId": "right-now-main-20261209-0700"
+  },
+  {
+    "id": "by yourself:alone-or-without-help",
+    "word": "by yourself",
+    "pos": "phr.",
+    "zh": "獨自；靠自己",
+    "level": 2,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "go / do something by yourself",
+    "studyExamples": [
+      [
+        "Did you come by yourself?",
+        "你是一個人來的嗎？"
+      ],
+      [
+        "You can build the shelf by yourself if you follow the pictures and take your time.",
+        "只要照著圖片慢慢做，你可以自己把架子組好。"
+      ]
+    ],
+    "sentence": "Nobody can come with you, so you'll have to make the trip ___.",
+    "translation": "沒有人能陪你，所以你得自己走這一趟。",
+    "reason": "nobody can come 說明必須獨自前往。",
+    "other": [
+      [
+        "with the group",
+        "跟大家一起"
+      ],
+      [
+        "with a friend",
+        "跟朋友一起"
+      ],
+      [
+        "with your sister",
+        "跟姊妹一起"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "You finished the puzzle ___, without any help.",
+        "translation": "你是靠自己完成拼圖的，沒有人幫忙。",
+        "reason": "without any help 表示靠自己，沒有別人幫忙。"
+      },
+      "cloze": {
+        "sentence": "Nobody can come with you, so you'll have to make the trip ___.",
+        "translation": "沒有人能陪你，所以你得自己走這一趟。",
+        "reason": "nobody can come 說明必須獨自前往。"
+      }
+    },
+    "pairId": "by-yourself-alone-or-without-help-20261209-0700"
+  },
+  {
+    "id": "in front of:main",
+    "word": "in front of",
+    "pos": "phr.",
+    "zh": "在……前面；在……前方",
+    "level": 1,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "in front of + 人／地點／物品",
+    "studyExamples": [
+      [
+        "The bus stopped in front of the school.",
+        "公車停在學校門前。"
+      ],
+      [
+        "We took a group photo in front of the library before going inside for the event.",
+        "活動入場前，我們在圖書館前拍了團體照。"
+      ]
+    ],
+    "sentence": "Please stand ___ me, face to face, so we can talk.",
+    "translation": "請站在我前面，面對面說話。",
+    "reason": "face to face 表示面對面，站在我前面。",
+    "other": [
+      [
+        "behind",
+        "在後面"
+      ],
+      [
+        "under",
+        "在下方"
+      ],
+      [
+        "away from",
+        "遠離"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The taxi is waiting ___ the store's main entrance, right where people walk in.",
+        "translation": "計程車在店家正門前等，就在人們走進店裡的地方。",
+        "reason": "這裡說的是正門外的前方位置，不是在店家後方。"
+      },
+      "cloze": {
+        "sentence": "Please stand ___ me, face to face, so we can talk.",
+        "translation": "請站在我前面，面對面說話。",
+        "reason": "face to face 表示面對面，站在我前面。"
+      }
+    },
+    "pairId": "in-front-of-main-20261209-0700"
+  },
+  {
+    "id": "at first:main",
+    "word": "at first",
+    "pos": "phr.",
+    "zh": "起初；剛開始",
+    "level": 2,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "at first 常與後來的變化對比",
+    "studyExamples": [
+      [
+        "At first, I was nervous.",
+        "一開始我很緊張。"
+      ],
+      [
+        "At first the game seemed hard, but it got easier once we understood the rules.",
+        "一開始遊戲好像很難，但了解規則後就簡單多了。"
+      ]
+    ],
+    "sentence": "___, I didn't know the rules; after two games, I understood them.",
+    "translation": "我一開始不懂規則；玩了兩局就懂了。",
+    "reason": "after two games 與最初狀態形成對比。",
+    "other": [
+      [
+        "at last",
+        "終於"
+      ],
+      [
+        "from then on",
+        "從那時之後"
+      ],
+      [
+        "by the end",
+        "到了最後"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___, the soup tasted bland, but a little lemon made it delicious.",
+        "translation": "湯一開始沒什麼味道，加一點檸檬後就變得好喝。",
+        "reason": "加檸檬後味道改變；at first 指改變之前的起初。"
+      },
+      "cloze": {
+        "sentence": "___, I didn't know the rules; after two games, I understood them.",
+        "translation": "我一開始不懂規則；玩了兩局就懂了。",
+        "reason": "after two games 與最初狀態形成對比。"
+      }
+    },
+    "pairId": "at-first-main-20261209-0700"
+  },
+  {
+    "id": "all day:main",
+    "word": "all day",
+    "pos": "phr.",
+    "zh": "整天；一整日",
+    "level": 1,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "work / stay / rain all day",
+    "studyExamples": [
+      [
+        "It rained all day.",
+        "雨下了一整天。"
+      ],
+      [
+        "We spent all day at the beach and didn't head home until the sun went down.",
+        "我們在海邊待了一整天，直到太陽下山才回家。"
+      ]
+    ],
+    "sentence": "We played at the park ___: we got there before breakfast and left just before dinner.",
+    "translation": "我們在公園玩了一整天：早餐前就到了，快吃晚餐才離開。",
+    "reason": "早餐前到、晚餐前才離開，說明在公園玩了一整天。",
+    "other": [
+      [
+        "for a minute",
+        "一分鐘"
+      ],
+      [
+        "just at noon",
+        "只在中午"
+      ],
+      [
+        "only after dinner",
+        "只在晚餐後"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The repair crew worked ___, from dawn until dusk.",
+        "translation": "維修工班從早到晚工作，做了一整天。",
+        "reason": "from dawn until dusk 指從清晨到黃昏，也就是做了一整天。"
+      },
+      "cloze": {
+        "sentence": "We played at the park ___: we got there before breakfast and left just before dinner.",
+        "translation": "我們在公園玩了一整天：早餐前就到了，快吃晚餐才離開。",
+        "reason": "早餐前到、晚餐前才離開，說明在公園玩了一整天。"
+      }
+    },
+    "pairId": "all-day-main-20261209-0700"
+  },
+  {
+    "id": "up to:no-more-than",
+    "word": "up to",
+    "pos": "phr.",
+    "zh": "最多；上限為",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "up to + 數量；上限不保證達到",
+    "studyExamples": [
+      [
+        "The lift holds up to eight people.",
+        "電梯最多可搭八人。"
+      ],
+      [
+        "Each student can borrow up to four books, but most borrow only one or two.",
+        "每位學生最多能借四本書，不過多數人只借一兩本。"
+      ]
+    ],
+    "sentence": "The maximum group size is twelve, but smaller groups are allowed; we can take ___ twelve visitors on each tour.",
+    "translation": "團體人數的上限是十二人，也可以更少；每次導覽最多能帶十二位訪客。",
+    "reason": "maximum 指不可超過的上限。",
+    "other": [
+      [
+        "more than",
+        "多於"
+      ],
+      [
+        "at least",
+        "至少"
+      ],
+      [
+        "no fewer than",
+        "不少於"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The label says six bottles is the limit. This bag can hold ___ six bottles.",
+        "translation": "標籤寫著上限是六瓶。這個袋子最多可裝六瓶。",
+        "reason": "袋子的安全容量有上限，up to six 指「最多六瓶」。"
+      },
+      "cloze": {
+        "sentence": "The maximum group size is twelve, but smaller groups are allowed; we can take ___ twelve visitors on each tour.",
+        "translation": "團體人數的上限是十二人，也可以更少；每次導覽最多能帶十二位訪客。",
+        "reason": "maximum 指不可超過的上限。"
+      }
+    },
+    "pairId": "up-to-no-more-than-20261209-0700"
+  },
+  {
+    "id": "up to:someone-decides",
+    "word": "up to",
+    "pos": "phr.",
+    "zh": "由……決定；取決於……",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "it's up to + 人；it's up to someone to + 動詞",
+    "studyExamples": [
+      [
+        "The choice is up to you.",
+        "由你決定。"
+      ],
+      [
+        "We can take either route, so it's up to you whether we walk along the river or through town.",
+        "兩條路都可以，所以由你決定沿河走還是穿過城鎮。"
+      ]
+    ],
+    "sentence": "Either restaurant works for me, so it's ___ you to decide where we eat.",
+    "translation": "兩家餐廳我都可以，所以由你決定我們去哪裡吃。",
+    "reason": "to decide 明確說由某人作決定。",
+    "other": [
+      [
+        "instead of",
+        "取代"
+      ],
+      [
+        "behind",
+        "在後面"
+      ],
+      [
+        "away from",
+        "遠離"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It's ___ the teacher whether the class meets online tomorrow.",
+        "translation": "明天是否線上上課，由老師決定。",
+        "reason": "句型 it is up to + 人，表示由該人作決定。"
+      },
+      "cloze": {
+        "sentence": "Either restaurant works for me, so it's ___ you to decide where we eat.",
+        "translation": "兩家餐廳我都可以，所以由你決定我們去哪裡吃。",
+        "reason": "to decide 明確說由某人作決定。"
+      }
+    },
+    "pairId": "up-to-someone-decides-20261209-0700"
+  },
+  {
+    "id": "bite:mark-or-injury-from-teeth",
+    "word": "bite",
+    "pos": "n.",
+    "zh": "咬痕；咬傷",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "a dog bite；a bite on + 部位",
+    "studyExamples": [
+      [
+        "The bite left a red mark.",
+        "那一口咬出了一道紅痕。"
+      ],
+      [
+        "The nurse cleaned the dog bite on his wrist and asked when he had last had a tetanus shot.",
+        "護理師清理他手腕上被狗咬傷的地方，並問他上次何時打破傷風疫苗。"
+      ]
+    ],
+    "sentence": "Two small punctures showed where the snake's teeth had entered; the nurse cleaned the ___.",
+    "translation": "兩個小穿刺點顯示蛇牙刺入的位置；護理師清理了咬傷。",
+    "reason": "蛇牙留下的傷口稱為 bite。",
+    "other": [
+      [
+        "bruise",
+        "瘀傷"
+      ],
+      [
+        "burn",
+        "灼傷"
+      ],
+      [
+        "scrape",
+        "擦傷"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The doctor cleaned the ___ on the boy's hand where the dog's teeth broke the skin.",
+        "translation": "狗牙咬破男孩手上的皮，醫師清理了那處咬傷。",
+        "reason": "牙齒造成的傷口叫作 bite，在這裡是名詞。"
+      },
+      "cloze": {
+        "sentence": "Two small punctures showed where the snake's teeth had entered; the nurse cleaned the ___.",
+        "translation": "兩個小穿刺點顯示蛇牙刺入的位置；護理師清理了咬傷。",
+        "reason": "蛇牙留下的傷口稱為 bite。"
+      }
+    },
+    "pairId": "bite-mark-or-injury-from-teeth-20261209-0700"
+  },
+  {
+    "id": "swing:suspended-playground-seat",
+    "word": "swing",
+    "pos": "n.",
+    "zh": "鞦韆",
+    "level": 2,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "sit on a swing；push someone on the swing",
+    "studyExamples": [
+      [
+        "May I sit on the swing?",
+        "我可以坐鞦韆嗎？"
+      ],
+      [
+        "The smallest child sat on the swing while her sister pushed her gently from behind.",
+        "最小的孩子坐在鞦韆上，姊姊在後面輕輕推她。"
+      ]
+    ],
+    "sentence": "The empty ___ hung from two chains and rocked back and forth in the breeze.",
+    "translation": "空的鞦韆由兩條鏈子吊著，在微風中前後搖擺。",
+    "reason": "兩條鏈子吊住、可前後擺動的座位是鞦韆。",
+    "other": [
+      [
+        "slide",
+        "溜滑梯"
+      ],
+      [
+        "bench",
+        "長椅"
+      ],
+      [
+        "sandbox",
+        "沙坑"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Tara sat on the ___ and moved back and forth while her brother pushed her gently.",
+        "translation": "塔拉坐在鞦韆上前後擺動，她哥哥輕輕推著她。",
+        "reason": "坐著讓人推動的遊樂座椅是鞦韆。"
+      },
+      "cloze": {
+        "sentence": "The empty ___ hung from two chains and rocked back and forth in the breeze.",
+        "translation": "空的鞦韆由兩條鏈子吊著，在微風中前後搖擺。",
+        "reason": "兩條鏈子吊住、可前後擺動的座位是鞦韆。"
+      }
+    },
+    "pairId": "swing-suspended-playground-seat-20261209-0700"
+  },
+  {
+    "id": "cold:unfriendly-and-distant",
+    "word": "cold",
+    "pos": "adj.",
+    "zh": "冷淡的；不友善的",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "a cold reply / reception；cold toward + 人",
+    "studyExamples": [
+      [
+        "His reply sounded cold.",
+        "他的回答聽起來很冷淡。"
+      ],
+      [
+        "I expected a friendly welcome, but the manager gave me a cold reply and went back to looking at her screen.",
+        "我原以為會受到熱情歡迎，主管卻冷淡地回了一句，又繼續看螢幕。"
+      ]
+    ],
+    "sentence": "Her response was ___ and distant; she barely looked up while I was speaking.",
+    "translation": "她反應冷淡疏遠，我說話時她幾乎沒抬頭。",
+    "reason": "distant 說明態度冷漠，非氣溫低。",
+    "other": [
+      [
+        "warm",
+        "熱情的"
+      ],
+      [
+        "welcoming",
+        "友善歡迎的"
+      ],
+      [
+        "enthusiastic",
+        "熱烈的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I expected a warm welcome, but their reception was ___.",
+        "translation": "我以為會受到熱情歡迎，他們態度卻很冷淡。",
+        "reason": "warm welcome 是熱情歡迎；相對的 cold 指態度冷淡，不是氣溫低。"
+      },
+      "cloze": {
+        "sentence": "Her response was ___ and distant; she barely looked up while I was speaking.",
+        "translation": "她反應冷淡疏遠，我說話時她幾乎沒抬頭。",
+        "reason": "distant 說明態度冷漠，非氣溫低。"
+      }
+    },
+    "pairId": "cold-unfriendly-and-distant-20261209-0700"
+  },
+  {
+    "id": "drink:consume-alcohol",
+    "word": "drink",
+    "pos": "v.",
+    "zh": "喝酒；飲用酒精飲品",
+    "level": 3,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "do / don't drink 指是否喝酒時常不加受詞",
+    "studyExamples": [
+      [
+        "My uncle doesn't drink.",
+        "我叔叔不喝酒。"
+      ],
+      [
+        "Some people at the dinner didn't drink, so the host made a nonalcoholic punch for them.",
+        "晚餐聚會有些人不喝酒，所以主人做了無酒精水果潘趣給他們。"
+      ]
+    ],
+    "sentence": "Plenty of guests didn't ___ alcohol at all, so the host offered juice and sparkling water.",
+    "translation": "許多客人完全不喝酒，所以主人準備了果汁和氣泡水。",
+    "reason": "受詞是 alcohol，指飲用酒精飲料。",
+    "other": [
+      [
+        "brew",
+        "釀造"
+      ],
+      [
+        "serve",
+        "供應"
+      ],
+      [
+        "buy",
+        "購買"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Ben doesn't ___, so he chose lemonade instead of wine.",
+        "translation": "班不喝酒，所以選了檸檬汁而不是酒。",
+        "reason": "他選了檸檬汁而不是酒；不帶受詞的 drink 在這裡表示「喝酒」。"
+      },
+      "cloze": {
+        "sentence": "Plenty of guests didn't ___ alcohol at all, so the host offered juice and sparkling water.",
+        "translation": "許多客人完全不喝酒，所以主人準備了果汁和氣泡水。",
+        "reason": "受詞是 alcohol，指飲用酒精飲料。"
+      }
+    },
+    "pairId": "drink-consume-alcohol-20261209-0700"
+  },
+  {
+    "id": "open:not-blocked-or-closed",
+    "word": "open",
+    "pos": "adj.",
+    "zh": "敞開的；沒關的",
+    "level": 2,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "the door / window is open；leave it open",
+    "studyExamples": [
+      [
+        "The back door is open.",
+        "後門開著。"
+      ],
+      [
+        "We kept the kitchen window open for an hour to let the cooking smells out.",
+        "我們讓廚房窗戶開著一小時，好讓烹煮的氣味散出去。"
+      ]
+    ],
+    "sentence": "I found the gate ___, with enough room for a bike to go through.",
+    "translation": "我發現大門開著，有足夠的空間讓自行車通過。",
+    "reason": "可以通過大門，表示門敞開。",
+    "other": [
+      [
+        "locked",
+        "上鎖的"
+      ],
+      [
+        "shut",
+        "關著的"
+      ],
+      [
+        "blocked",
+        "堵住的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Please leave the window ___ so some fresh air can come in.",
+        "translation": "請讓窗戶開著，好讓新鮮空氣進來。",
+        "reason": "要讓新鮮空氣進來，窗戶需保持敞開；open 在這裡是形容詞。"
+      },
+      "cloze": {
+        "sentence": "I found the gate ___, with enough room for a bike to go through.",
+        "translation": "我發現大門開著，有足夠的空間讓自行車通過。",
+        "reason": "可以通過大門，表示門敞開。"
+      }
+    },
+    "pairId": "open-not-blocked-or-closed-20261209-0700"
+  },
+  {
+    "id": "fast:go-without-food",
+    "word": "fast",
+    "pos": "v.",
+    "zh": "禁食；在一段時間內不進食",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "fast before a blood test；fast for + 時間",
+    "studyExamples": [
+      [
+        "He had to fast before the test.",
+        "他必須在檢查前禁食。"
+      ],
+      [
+        "The instructions said to fast overnight before coming in for the morning blood test.",
+        "指示說，早上來抽血前要從前一晚起禁食。"
+      ]
+    ],
+    "sentence": "For the school play, the character has to ___ for a day, drinking only water and not eating any food.",
+    "translation": "學校戲劇裡，這個角色須禁食一天，只喝水、不吃任何東西。",
+    "reason": "only water 和 not eating any food 指不進食。",
+    "other": [
+      [
+        "eat",
+        "進食"
+      ],
+      [
+        "snack",
+        "吃零食"
+      ],
+      [
+        "feast",
+        "大吃一頓"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In the story, some people choose to ___ from sunrise to sunset and eat only after dark.",
+        "translation": "故事裡有些人選擇從日出到日落禁食，天黑後才吃東西。",
+        "reason": "說的是白天不進食；fast 是動詞「禁食」。"
+      },
+      "cloze": {
+        "sentence": "For the school play, the character has to ___ for a day, drinking only water and not eating any food.",
+        "translation": "學校戲劇裡，這個角色須禁食一天，只喝水、不吃任何東西。",
+        "reason": "only water 和 not eating any food 指不進食。"
+      }
+    },
+    "pairId": "fast-go-without-food-20261209-0700"
+  },
+  {
+    "id": "book:bound-set-of-tickets-or-sheets",
+    "word": "book",
+    "pos": "n.",
+    "zh": "裝訂成冊的一套（票券等）",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "a book of tickets / coupons",
+    "studyExamples": [
+      [
+        "I bought a book of bus tickets.",
+        "我買了一本公車票。"
+      ],
+      [
+        "The school sold a book of ten raffle tickets, with a number printed on each one.",
+        "學校販售一本十張的抽獎券，每一張都印有號碼。"
+      ]
+    ],
+    "sentence": "The ten tickets were bound together along one edge, forming a ___ of tickets.",
+    "translation": "這十張票的一側裝訂在一起，成為一本票券冊。",
+    "reason": "bound together along one edge 說明是裝訂成冊。",
+    "other": [
+      [
+        "pile",
+        "堆"
+      ],
+      [
+        "loose bundle",
+        "散裝的一捆"
+      ],
+      [
+        "strip",
+        "長條"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The clerk sold me a ___ of coupons that I could tear out and use one at a time.",
+        "translation": "店員賣我一本優惠券，我可以一張一張撕下來用。",
+        "reason": "能逐張撕下的成冊票券可說 a book of coupons。"
+      },
+      "cloze": {
+        "sentence": "The ten tickets were bound together along one edge, forming a ___ of tickets.",
+        "translation": "這十張票的一側裝訂在一起，成為一本票券冊。",
+        "reason": "bound together along one edge 說明是裝訂成冊。"
+      }
+    },
+    "pairId": "book-bound-set-of-tickets-or-sheets-20261209-0700"
+  },
+  {
+    "id": "move:change-position-noun",
+    "word": "move",
+    "pos": "n.",
+    "zh": "搬家；搬遷",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "a move to + 新住處；during the move",
+    "studyExamples": [
+      [
+        "Our move took two days.",
+        "我們搬家花了兩天。"
+      ],
+      [
+        "During the move to a smaller apartment, we gave our old dining table to a neighbor.",
+        "搬到較小公寓的過程中，我們把舊餐桌送給了鄰居。"
+      ]
+    ],
+    "sentence": "We hired a truck for the ___ because everything had to go from the old house to the new one.",
+    "translation": "因為要把所有東西從舊家搬到新家，我們租了卡車搬家。",
+    "reason": "搬運全部家當至新家是 a move。",
+    "other": [
+      [
+        "visit",
+        "拜訪"
+      ],
+      [
+        "picnic",
+        "野餐"
+      ],
+      [
+        "lesson",
+        "課程"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Our ___ to the new flat took a full weekend.",
+        "translation": "我們搬到新公寓花了整個週末。",
+        "reason": "指搬到新公寓這件事；our move 裡的 move 是名詞。"
+      },
+      "cloze": {
+        "sentence": "We hired a truck for the ___ because everything had to go from the old house to the new one.",
+        "translation": "因為要把所有東西從舊家搬到新家，我們租了卡車搬家。",
+        "reason": "搬運全部家當至新家是 a move。"
+      }
+    },
+    "pairId": "move-change-position-noun-20261209-0700"
+  },
+  {
+    "id": "second:another-or-additional",
+    "word": "second",
+    "pos": "adj.",
+    "zh": "再一次的；額外的一個",
+    "level": 3,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "a second chance / helping / look",
+    "studyExamples": [
+      [
+        "Give the drawing a second look.",
+        "再看這張圖一眼。"
+      ],
+      [
+        "After his first attempt failed, the coach gave him a second chance to qualify for the team.",
+        "第一次沒成功後，教練再給他一次機會爭取入隊資格。"
+      ]
+    ],
+    "sentence": "Two tries are allowed; if your first try fails, you may make a ___ attempt.",
+    "translation": "每人可試兩次；如果第一次失敗，可以再試一次。",
+    "reason": "限兩次，第一次失敗後可試第二次。",
+    "other": [
+      [
+        "third",
+        "第三的"
+      ],
+      [
+        "fourth",
+        "第四的"
+      ],
+      [
+        "fifth",
+        "第五的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "You already had one helping. If you are still hungry, you can have a ___ helping.",
+        "translation": "你已經吃了一份。如果還餓，可以再吃一份。",
+        "reason": "已吃第一份之後再來一份，a second helping 指「再一份」。"
+      },
+      "cloze": {
+        "sentence": "Two tries are allowed; if your first try fails, you may make a ___ attempt.",
+        "translation": "每人可試兩次；如果第一次失敗，可以再試一次。",
+        "reason": "限兩次，第一次失敗後可試第二次。"
+      }
+    },
+    "pairId": "second-another-or-additional-20261209-0700"
+  },
+  {
+    "id": "wrong:unfair-action",
+    "word": "wrong",
+    "pos": "n.",
+    "zh": "不公的事；錯待他人的事",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "right a wrong；do someone a wrong",
+    "studyExamples": [
+      [
+        "An apology can help right a wrong.",
+        "道歉有助於彌補不公。"
+      ],
+      [
+        "The letter acknowledged the wrong done to families who had been denied a fair hearing.",
+        "這封信承認那些家庭被剝奪公平陳述機會，受到了不公待遇。"
+      ]
+    ],
+    "sentence": "The compensation was intended to right a ___ done to workers who had been unfairly denied their wages.",
+    "translation": "補償是為了彌補工人被不公平拖欠工資所受的錯待。",
+    "reason": "right a wrong 是糾正或彌補一件不公之事。",
+    "other": [
+      [
+        "reward",
+        "獎賞"
+      ],
+      [
+        "favor",
+        "恩惠"
+      ],
+      [
+        "gift",
+        "禮物"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The town apologized publicly to right a longstanding ___.",
+        "translation": "鎮公所公開道歉，以彌補長期存在的不公。",
+        "reason": "right a wrong 是糾正或彌補一件不公之事。"
+      },
+      "cloze": {
+        "sentence": "The compensation was intended to right a ___ done to workers who had been unfairly denied their wages.",
+        "translation": "補償是為了彌補工人被不公平拖欠工資所受的錯待。",
+        "reason": "right a wrong 是糾正或彌補一件不公之事。"
+      }
+    },
+    "pairId": "wrong-unfair-action-20261209-0700"
+  },
+  {
+    "id": "left:remaining-after-use",
+    "word": "left",
+    "pos": "adj.",
+    "zh": "剩下的；還有的",
+    "level": 2,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "have something left；there is something left",
+    "studyExamples": [
+      [
+        "We have two tickets left.",
+        "我們還剩兩張票。"
+      ],
+      [
+        "There wasn't enough milk left for another cup of coffee, so I switched to tea.",
+        "剩下的牛奶不夠再加進一杯咖啡，我就改喝茶。"
+      ]
+    ],
+    "sentence": "We had only two batteries ___ after replacing the four in the flashlight.",
+    "translation": "換掉手電筒裡的四顆電池後，我們手上只剩兩顆電池。",
+    "reason": "有四顆已用，left 指尚未使用而剩下的。",
+    "other": [
+      [
+        "used up",
+        "用完"
+      ],
+      [
+        "missing",
+        "不見"
+      ],
+      [
+        "discarded",
+        "丟掉"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Five cookies were ___ after half the batch was eaten.",
+        "translation": "那批餅乾吃掉一半後，還剩五片。",
+        "reason": "一部分餅乾吃掉後沒吃掉的那幾片，就是剩下來的。"
+      },
+      "cloze": {
+        "sentence": "We had only two batteries ___ after replacing the four in the flashlight.",
+        "translation": "換掉手電筒裡的四顆電池後，我們手上只剩兩顆電池。",
+        "reason": "有四顆已用，left 指尚未使用而剩下的。"
+      }
+    },
+    "pairId": "left-remaining-after-use-20261209-0700"
+  },
+  {
+    "id": "right:immediately-or-exactly",
+    "word": "right",
+    "pos": "adv.",
+    "zh": "就；恰好；直接",
+    "level": 3,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "right here / there / now；right after + 事情",
+    "studyExamples": [
+      [
+        "Put the keys right here.",
+        "把鑰匙就放在這裡。"
+      ],
+      [
+        "The children went right outside when the rain stopped, without waiting for their coats.",
+        "雨一停，孩子們連外套都沒等著拿，就直接跑出去了。"
+      ]
+    ],
+    "sentence": "Tune in at noon; the live report starts ___ after the clocks strike twelve.",
+    "translation": "中午記得收看；鐘一敲十二下，現場報導就會開始。",
+    "reason": "正午鐘一敲完就開始，right after 表示「緊接著」。",
+    "other": [
+      [
+        "far",
+        "遠遠地"
+      ],
+      [
+        "well",
+        "相當遠；早已（依搭配）"
+      ],
+      [
+        "long",
+        "很久；遠遠地（依搭配）"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The sign is ___ above the door; the gap is only two centimeters.",
+        "translation": "標誌就在門的正上方，中間只隔兩公分。",
+        "reason": "門的正上方而非偏向一側；right 在這裡強調位置「正好」。"
+      },
+      "cloze": {
+        "sentence": "Tune in at noon; the live report starts ___ after the clocks strike twelve.",
+        "translation": "中午記得收看；鐘一敲十二下，現場報導就會開始。",
+        "reason": "正午鐘一敲完就開始，right after 表示「緊接著」。"
+      }
+    },
+    "pairId": "right-immediately-or-exactly-20261209-0700"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});
