@@ -1923,7 +1923,28 @@ export const legacyStudyExamples = {
   "accident": {"pattern":"have an accident；a minor accident","register":"一般用語","example":["A minor accident delayed traffic near the bridge.","橋附近發生一起小事故，車流因此延誤。"]},
   "adventure": {"pattern":"go on an adventure；an unexpected adventure","register":"一般用語","example":["Our first camping trip felt like an adventure.","第一次去露營，感覺就像一場冒險。"]},
   "agency": {"pattern":"a government agency；a public agency","register":"一般及正式用語","example":["A local agency runs the program for new job seekers.","一個地方機構負責這項為初次求職者開設的計畫。"]},
-  "agriculture": {"pattern":"work in agriculture；depend on agriculture","register":"一般及正式用語","example":["Changes in rainfall affect agriculture in the region.","降雨量的變化會影響這個地區的農業。"]}
+  "agriculture": {"pattern":"work in agriculture；depend on agriculture","register":"一般及正式用語","example":["Changes in rainfall affect agriculture in the region.","降雨量的變化會影響這個地區的農業。"]},
+  "cite": {"pattern":"cite a source；cite A as a reason","register":"一般及學術","example":["Several traders cited higher delivery costs as their reason for raising the price of fresh fruit.","幾位商販指出，配送費用增加是他們調高新鮮水果價格的原因。"]},
+  "counsel": {"pattern":"seek legal counsel；independent legal counsel","register":"法律用語","example":["Her legal counsel advised her to read the entire agreement carefully.","她的法律顧問建議她仔細讀完整份協議。"]},
+  "plane": {"pattern":"a flat plane；the same plane","register":"數學用語","example":["Draw both triangles in the same plane.","請把兩個三角形畫在同一個平面上。"]},
+  "clip": {"pattern":"a video clip；a clip from + 影片","register":"一般及媒體","example":["The teacher played a short clip from a television interview.","老師播放了一小段電視訪談片段。"]},
+  "convict": {"pattern":"convict someone of + 罪名","register":"法律用語","example":["The jury voted to convict him of fraud.","陪審團表決認定他犯有詐欺罪。"]},
+  "craft": {"pattern":"learn a craft；the craft of + 活動","register":"一般用語","example":["Glassblowing is a craft that takes years to master.","吹玻璃是一門需要多年才能熟練的手藝。"]},
+  "drain": {"pattern":"drain water from A；drain A into B","register":"一般用語","example":["Drain the pasta over the sink before adding the sauce.","加入醬汁前，先在水槽上方把義大利麵瀝乾。"]},
+  "drill": {"pattern":"a fire drill；run a drill","register":"一般用語","example":["The crew ran an evacuation drill before the ferry opened to passengers.","渡輪開放乘客上船前，船員進行了疏散演練。"]},
+  "exhaust": {"pattern":"exhaust somebody；be exhausted by + 活動","register":"一般用語","example":["The overnight journey exhausted everyone on the team.","連夜趕路讓隊上的每個人都精疲力竭。"]},
+  "hike": {"pattern":"go on a hike；a long hike","register":"一般用語","example":["We packed extra water for our hike to the lake.","為了健行到湖邊，我們多帶了些水。"]},
+  "incline": {"pattern":"a steep incline；a gentle incline","register":"一般用語","example":["The path ends at a gentle incline near the pond.","這條小徑的盡頭在池塘附近一處平緩的斜坡。"]},
+  "insert": {"pattern":"insert A into B","register":"一般用語","example":["Insert the small tab into the opening at the top.","把小插片插進頂端的開口。"]},
+  "jam": {"pattern":"a traffic jam；be stuck in a jam","register":"一般用語","example":["A traffic jam on the bridge delayed the airport bus.","橋上塞車，機場巴士因此誤點。"]},
+  "launch": {"pattern":"launch a product / service","register":"一般及商業","example":["The library will launch a free delivery service this summer.","圖書館今年夏天將推出免費配送服務。"]},
+  "analyze": {"pattern":"analyze data / results","register":"一般及學術","example":["The researchers analyzed the responses by age group.","研究人員按年齡組別分析回覆。"]},
+  "apparent": {"pattern":"become apparent；it is apparent that + 子句","register":"一般用語","example":["It became apparent that the map was out of date.","很快就看得出這張地圖已經過時。"]},
+  "approve": {"pattern":"approve a request / budget","register":"一般及正式用語","example":["The committee approved the revised budget yesterday.","委員會昨天核准了修訂後的預算。"]},
+  "architect": {"pattern":"hire an architect；an architect designs + 建築","register":"一般及建築","example":["The architect designed the house around a central courtyard.","建築師以中央庭院為核心來設計這棟房子。"]},
+  "argument": {"pattern":"an argument for / against + 主題","register":"一般及學術","example":["His strongest argument against the rule was that it would cost too much.","他反對這項規定最有力的理由是成本會太高。"]},
+  "arrange": {"pattern":"arrange a meeting / pickup","register":"一般用語","example":["We arranged a video call with the tutor for Thursday.","我們和家教老師約了星期四視訊。"]},
+  "asset": {"pattern":"a valuable asset；list assets","register":"商業及金融","example":["The delivery vans are assets owned by the business.","這些送貨廂型車是這家企業擁有的資產。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
