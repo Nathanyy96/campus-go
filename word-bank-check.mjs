@@ -12,7 +12,8 @@ for(const w of words){
       example.sentence.split('___').length!==2 || /\bundefined\b/.test(example.sentence))
       throw Error('題幹或解說不完整：'+senseKey(w));
   }
-  if(w.id!=null&&(!w.id.startsWith(w.word+':')||!/^[a-z0-9 -]+:[a-z0-9-]+$/.test(w.id)))throw Error('義項編號無效：'+w.id);
+  // 與編審匯入允許的詞頭分隔符一致，保留撇號和原有義項編號。
+  if(w.id!=null&&(!w.id.startsWith(w.word+':')||!/^([a-z0-9]+(?:[ '-][a-z0-9]+)*):[a-z0-9-]+$/.test(w.id)))throw Error('義項編號無效：'+w.id);
   if(ids.has(normalize(senseKey(w))))throw Error('義項重複：'+senseKey(w));
   ids.add(normalize(senseKey(w)));
   const cols=[[w.word,w.zh],...w.other];
