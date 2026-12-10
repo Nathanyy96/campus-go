@@ -1899,7 +1899,31 @@ export const legacyStudyExamples = {
   "function": {"pattern":"the main function of + 物品","register":"一般用語","example":["The function of a filter is to remove unwanted particles.","濾網的功能是去除不需要的微粒。"]},
   "gap": {"pattern":"a gap between A and B；leave a gap","register":"一般用語","example":["Leave a small gap between the boxes so air can circulate.","箱子之間留一點縫隙，讓空氣可以流通。"]},
   "gear": {"pattern":"a worn gear；the teeth of a gear","register":"技術用語","example":["A broken gear stopped the clock from ticking.","一個齒輪壞了，時鐘就停止走動了。"]},
-  "gesture": {"pattern":"a hand gesture；make a gesture","register":"一般用語","example":["The referee made a gesture for the players to move back.","裁判做了個手勢，示意球員往後退。"]}
+  "gesture": {"pattern":"a hand gesture；make a gesture","register":"一般用語","example":["The referee made a gesture for the players to move back.","裁判做了個手勢，示意球員往後退。"]},
+  "lap": {"pattern":"a lap of the track；complete a lap","register":"一般及體育","example":["He slowed down during his final lap of the pool.","他游泳的最後一圈放慢了速度。"]},
+  "advance": {"pattern":"a major advance in + 領域","register":"一般及正式用語","example":["Better lenses were an important advance in early photography.","鏡頭改良是早期攝影的一項重要進展。"]},
+  "alarm": {"pattern":"set an alarm；an alarm goes off","register":"一般用語","example":["The fire alarm went off during lunch.","午餐時間，火災警報器響了。"]},
+  "album": {"pattern":"a photo album；look through an album","register":"一般用語","example":["We looked through Grandma’s wedding album together.","我們一起翻看奶奶的結婚相簿。"]},
+  "angle": {"pattern":"a right angle；at an angle","register":"一般用語","example":["Tilt the mirror at an angle so you can see the doorway.","把鏡子斜放一點，這樣就看得到門口了。"]},
+  "associate": {"pattern":"associate A with B","register":"一般用語","example":["I associate that song with my first year in college.","那首歌會讓我想起大一那年。"]},
+  "atmosphere": {"pattern":"a relaxed / friendly atmosphere","register":"一般用語","example":["The small café has a friendly atmosphere even when it is crowded.","即使擠滿人，這家小咖啡館的氣氛仍很親切。"]},
+  "award": {"pattern":"win / receive an award；an award for + 成就","register":"一般用語","example":["She won an award for designing an accessible playground.","她因設計無障礙遊樂場而獲獎。"]},
+  "beam": {"pattern":"a steel / wooden beam；a support beam","register":"建築及一般用語","example":["Two wooden beams support the roof of the porch.","兩根木樑撐住門廊的屋頂。"]},
+  "benefit": {"pattern":"a major benefit of + 名詞／動名詞","register":"一般用語","example":["One benefit of keeping a diary is that you can look back on your progress.","寫日記有個好處，就是可以回頭看看自己進步了多少。"]},
+  "border": {"pattern":"cross the border；near the border","register":"一般用語","example":["The town is close to the border between Austria and Germany.","這座城鎮靠近奧地利與德國的邊界。"]},
+  "bracket": {"pattern":"square brackets；put something in brackets","register":"寫作及數學","example":["Add any editorial notes in square brackets.","請把編者註放在方括號內。"]},
+  "brake": {"pattern":"apply the brake；the front brake","register":"一般及交通","example":["Check the rear brake before you ride downhill.","騎車下坡前，先檢查後煞車。"]},
+  "breed": {"pattern":"breed in + 季節；breed successfully","register":"一般及自然科學","example":["These birds breed in open grasslands.","這些鳥在開闊的草原繁殖。"]},
+  "amateur": {"pattern":"an amateur；an enthusiastic amateur","register":"一般用語","example":["The club welcomes amateurs who want to learn pottery.","社團歡迎想學陶藝的業餘愛好者。"]},
+  "agent": {"pattern":"a literary agent；an agent for + 委託人","register":"一般及商業","example":["The actor asked her agent to read the contract.","這名演員請經紀人過目合約。"]},
+  "annual": {"pattern":"an annual event；an annual report","register":"一般用語","example":["The annual book fair takes place in March.","一年一度的書展在三月舉行。"]},
+  "abundant": {"pattern":"abundant resources；be abundant in + 地點","register":"一般及正式用語","example":["Wildflowers are abundant along the path in early spring.","初春時，小徑兩旁開滿野花。"]},
+  "absent": {"pattern":"be absent from + 活動或地點","register":"一般用語","example":["Mina was absent from class on Monday.","米娜星期一沒來上課。"]},
+  "absolute": {"pattern":"absolute silence；absolute certainty","register":"一般用語","example":["The judge said there was no absolute guarantee.","法官表示沒有絕對的保證。"]},
+  "accident": {"pattern":"have an accident；a minor accident","register":"一般用語","example":["A minor accident delayed traffic near the bridge.","橋附近發生一起小事故，車流因此延誤。"]},
+  "adventure": {"pattern":"go on an adventure；an unexpected adventure","register":"一般用語","example":["Our first camping trip felt like an adventure.","第一次去露營，感覺就像一場冒險。"]},
+  "agency": {"pattern":"a government agency；a public agency","register":"一般及正式用語","example":["A local agency runs the program for new job seekers.","一個地方機構負責這項為初次求職者開設的計畫。"]},
+  "agriculture": {"pattern":"work in agriculture；depend on agriculture","register":"一般及正式用語","example":["Changes in rainfall affect agriculture in the region.","降雨量的變化會影響這個地區的農業。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
