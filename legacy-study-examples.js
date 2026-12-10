@@ -1615,6 +1615,126 @@ export const legacyStudyExamples = {
       "The first draft was an amorphous collection of notes until the writer organized it around one central question.",
       "初稿只是結構鬆散的一堆筆記，直到作者把內容圍繞一個核心問題重新整理。"
     ]
+  },
+  "justify": {
+    "pattern": "justify + 決定或成本",
+    "register": "一般用語",
+    "example": [
+      "It's hard to justify replacing a machine that still works and costs very little to maintain.",
+      "一台機器仍能運作、維護費又很低，很難提出充分理由把它換掉。"
+    ]
+  },
+  "retain": {
+    "pattern": "retain + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The renovated hall retains its original wooden ceiling, although the floor and lights are new.",
+      "翻修後的大廳保留了原有的木製天花板，但地板和燈具都是新的。"
+    ]
+  },
+  "abandon": {
+    "pattern": "abandon + 計畫或活動",
+    "register": "一般用語",
+    "example": [
+      "The publisher abandoned plans for a printed directory after most readers switched to the online version.",
+      "多數讀者改用線上版後，出版社就放棄了印製名錄的計畫。"
+    ]
+  },
+  "annually": {
+    "pattern": "be issued annually",
+    "register": "一般用語",
+    "example": [
+      "The transit survey is published annually so residents can track changes from one year to the next.",
+      "交通調查每年發布一次，讓居民能追蹤逐年的變化。"
+    ]
+  },
+  "anniversary": {
+    "pattern": "the anniversary of + 事件",
+    "register": "一般用語",
+    "example": [
+      "The museum marked the anniversary of the bridge opening with an exhibition of construction photos.",
+      "博物館舉辦施工照片展，紀念大橋通車週年。"
+    ]
+  },
+  "aboard": {
+    "pattern": "come aboard / be aboard",
+    "register": "一般用語",
+    "example": [
+      "Once aboard the train, we stowed our bags and checked the route map above the door.",
+      "上火車後，我們放好行李，再查看車門上方的路線圖。"
+    ]
+  },
+  "archaeology": {
+    "pattern": "study archaeology",
+    "register": "一般用語",
+    "example": [
+      "She chose to study archaeology after volunteering at a site where workers had uncovered an old city wall.",
+      "她在一處挖出古城牆的遺址當過志工後，決定攻讀考古學。"
+    ]
+  },
+  "artifact": {
+    "pattern": "preserve an artifact",
+    "register": "一般用語",
+    "example": [
+      "The museum kept the fragile wooden artifact in a climate-controlled case to protect it from humidity.",
+      "博物館把那件脆弱的木製遺物放在恆溫恆濕展櫃裡，以免受潮。"
+    ]
+  },
+  "accelerate": {
+    "pattern": "accelerate the process",
+    "register": "一般用語",
+    "example": [
+      "Sharing the records electronically helped accelerate the review of the grant applications.",
+      "透過電子方式分享紀錄，有助於加快補助申請的審查。"
+    ]
+  },
+  "apprehensive": {
+    "pattern": "apprehensive about + 名詞或動名詞",
+    "register": "一般用語",
+    "example": [
+      "I felt apprehensive about driving on the mountain road after hearing that snow was expected.",
+      "聽說山上可能下雪後，我對開車走那條山路感到不安。"
+    ]
+  },
+  "apt": {
+    "pattern": "an apt + 比喻或描述",
+    "register": "一般用語",
+    "example": [
+      "Calling the crowded kitchen a dance floor was an apt metaphor for the staff's carefully coordinated movements.",
+      "把擁擠的廚房比作舞池很貼切，因為工作人員的動作配合得十分精準。"
+    ]
+  },
+  "abstraction": {
+    "pattern": "a mathematical abstraction",
+    "register": "一般用語",
+    "example": [
+      "The idea of a point with no size is a mathematical abstraction, even though we draw it as a small dot.",
+      "沒有大小的點是個數學上的抽象概念，即使畫圖時會把它畫成一個小圓點。"
+    ]
+  },
+  "anonymity": {
+    "pattern": "protect someone's anonymity",
+    "register": "一般用語",
+    "example": [
+      "To protect the whistleblower's anonymity, the journalist removed details that could reveal where the person worked.",
+      "為保護檢舉人的身分，記者刪掉了可能透露對方工作地點的資訊。"
+    ]
+  },
+  "anthology": {
+    "pattern": "an anthology of + 作品",
+    "register": "一般用語",
+    "example": [
+      "Our class read an anthology of short stories set in cities around the world.",
+      "我們班讀了一本短篇小說選集，收錄的故事以世界各地的城市為背景。"
+    ]
+  },
+  "abject": {
+    "pattern": "abject poverty",
+    "register": "一般用語",
+    "example": [
+      "After years in abject poverty, the family finally moved into a home with clean water and a working stove.",
+      "陷於極度貧困多年後，這家人終於搬進有乾淨用水和可用爐具的住所。"
+    ]
   }
 };
 
