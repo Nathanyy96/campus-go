@@ -1,0 +1,4530 @@
+{
+  "snapshot": "2026-12-10T17:00:00Z",
+  "intakeCutoff": "2026-12-10T16:30:00Z",
+  "base": "f0d647149dc5bca6325c33aa6234b78fe8ce48fc",
+  "sourceCommits": {
+    "entries-20261210-1444": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+    "questions-20261210-1500": "4df78ffd579c65d7adfd8145c06db344899202b4",
+    "entries-20261210-1514": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+    "questions-20261210-1530": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+    "entries-20261210-1544": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+    "questions-20261210-1600": "7445463681713207db511dc5391f5fb55f2ff256",
+    "entries-20261210-1614": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+    "questions-20261210-1630": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+    "entries-20261209-0244": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+    "questions-20261209-0400": "961f22691d439c9963bd7a4829e35d987182cfb6"
+  },
+  "stats": {
+    "decisions": {
+      "corrected": 285,
+      "approved": 79,
+      "held": 6
+    },
+    "levels": {
+      "4": 43,
+      "6": 68,
+      "8": 36,
+      "7": 64,
+      "2": 30,
+      "3": 35,
+      "5": 72,
+      "9": 13,
+      "1": 3
+    },
+    "addedSenses": 364,
+    "addedQuestions": 728,
+    "heldSenses": 6,
+    "siteSenses": 13971,
+    "siteHeads": 11220,
+    "siteQuestions": 28230,
+    "byEntry": {
+      "20261210-1444": 74,
+      "20261210-1514": 80,
+      "20261210-1544": 95,
+      "20261210-1614": 83,
+      "20261209-0244": 32
+    },
+    "byQuestion": {
+      "20261210-1500": 74,
+      "20261210-1530": 80,
+      "20261210-1600": 95,
+      "20261210-1630": 83,
+      "20261209-0400": 32
+    },
+    "comparisonOldUniqueSentences": 43385,
+    "formalUniqueSentences": 32817,
+    "openExactPlayable": 6503,
+    "openApprovedUnion": 6532,
+    "candidateQuestionCount": 29160,
+    "pendingQuestions": 930,
+    "comparisonNewUniqueSentences": 1456,
+    "normalizedExactMatches": 0,
+    "contiguousEightWordMatches": 0,
+    "priorStableSenseCount": 13607
+  },
+  "rows": [
+    {
+      "senseId": "a close call:narrowly-avoided-bad-outcome",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "straight past 不是擦到臉，明確未撞。"
+    },
+    {
+      "senseId": "a dry run:practice-before-actual-event",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "燈光題無通知情節，改理由；程序可實際運作但不算正式。"
+    },
+    {
+      "senseId": "a place at the table:be-included-in-decision-making",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh",
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "既有正式站及先前核准詞卡未收 a seat/place at the table。同義 a seat at the table 標在這張卡的搭配下，避免未來另立重複詞卡。"
+    },
+    {
+      "senseId": "affiliate:formally-connect-with-organization-verb",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "縮減「獲承認的會員」，兩例一個合作一個加入。"
+    },
+    {
+      "senseId": "assigned seating:tickets-have-specific-seats",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "以「劃位」作常見同義，前後測讀票。"
+    },
+    {
+      "senseId": "backstage pass:credential-to-enter-performance-backstage",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「保全讓人進入更衣室的門前」順句；通行效力視活動。"
+    },
+    {
+      "senseId": "benchmark:measure-against-a-reference-verb",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "公車服務應和其他城市的服務相比；勿比城市本身。"
+    },
+    {
+      "senseId": "box office:venue-ticket-sales-counter",
+      "status": "approved",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "票櫃檯兩題都自然，別另塞票房營收義。"
+    },
+    {
+      "senseId": "bring a friend:invite-one-companion",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "免費額外同伴是克漏唯一線索；保留。"
+    },
+    {
+      "senseId": "bring the house down:get-overwhelming-audience-response",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "先前 raise the roof 可能只指聲響大；本詞還包括哄堂大笑。"
+    },
+    {
+      "senseId": "brokerage:business-of-intermediation",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "貨運經紀與房地產交易不同，皆媒合，維持不同場景。"
+    },
+    {
+      "senseId": "by invitation only:restricted-to-invited-people",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「婉拒入場」不一定委婉；first come first served 另可同時成立，克漏已唯一。"
+    },
+    {
+      "senseId": "concession:right-to-operate-on-others-property",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題只授權三年，未交代館方或所有，修解析。"
+    },
+    {
+      "senseId": "consignment:sell-goods-on-owners-behalf",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「代陶藝家寄賣」釐清。"
+    },
+    {
+      "senseId": "cultural appropriation:taking-cultural-elements-without-respecting-context",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不將任何文化交流都定性為挪用；語義以題中批評者為主。"
+    },
+    {
+      "senseId": "curtain call:performers-return-to-acknowledge-applause",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "兩題同時謝幕但可一個表演不同的觀眾參與方式。"
+    },
+    {
+      "senseId": "do it yourself:do-a-task-without-hiring-or-asking-someone",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "生活常用「不用請人來修」，兩種 DIY 場景獨立。"
+    },
+    {
+      "senseId": "doors open at:venue-admission-start-time",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題是五點，不是九點；分開講開門與開演。"
+    },
+    {
+      "senseId": "draw a crowd:attract-many-onlookers",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題是花車停靠不一定有表演，改解析。"
+    },
+    {
+      "senseId": "enjoy the show:wish-someone-a-good-performance-experience",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "祝語只要一個自然譯法為主。"
+    },
+    {
+      "senseId": "find your seat:locate-own-assigned-seat",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "前題用車廂座號不必有排數；兩例獨立。"
+    },
+    {
+      "senseId": "from the sidelines:observe-or-comment-without-participating",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "前題人只在旁留意，不一定批評，改理由。"
+    },
+    {
+      "senseId": "general admission:admission-with-no-assigned-seat",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "general admission 並非任何身份人人可買，也不必然有椅子。"
+    },
+    {
+      "senseId": "get the show on the road:start-planned-activity",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "先檢查設備再開始和清掃計畫均測由準備進入行動。"
+    },
+    {
+      "senseId": "get your foot in the door:gain-initial-access-to-future-opportunities",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「有薪班」改有薪排班，職涯非一次定。"
+    },
+    {
+      "senseId": "give someone the floor:hand-speaking-turn-to-someone",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "例句測交給某人明確一輪發言。"
+    },
+    {
+      "senseId": "go back to the drawing board:start-planning-again-after-failure",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "重開規劃不是回到字面畫板。"
+    },
+    {
+      "senseId": "hand luggage only:limited-to-carry-on-baggage",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "臺灣通常說「只含手提行李／隨身行李」。"
+    },
+    {
+      "senseId": "have your work cut out:face-a-difficult-task",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "「接下來上午」改「這個上午」；例連結「失效」較自然。"
+    },
+    {
+      "senseId": "hit it out of the park:perform-extremely-well",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "做得非常成功，不一定有評審。"
+    },
+    {
+      "senseId": "hold the floor:keep-speaking-turn-for-a-time",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "keep the floor 不是把時間占光，短例改掌握發言權。"
+    },
+    {
+      "senseId": "hold your own:perform-adequately-against-strong-competition",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "團體競爭語氣不過度承諾；翻成不落下風。"
+    },
+    {
+      "senseId": "in the same league:comparable-in-quality-or-ability",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "三個錯項接 as 均不合語法，改句型不洩題。"
+    },
+    {
+      "senseId": "inventory:list-assets-by-counting-verb",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "計數和記錄皆必要，台灣常說「盤點」。"
+    },
+    {
+      "senseId": "just around the bend:just-beyond-a-curve-in-path",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "中文「轉彎處過去」口語改「一過前面的彎就到」。"
+    },
+    {
+      "senseId": "last-minute:arising-just-before-deadline",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題沒有付印時限；短例用 change 比形容警報自然。"
+    },
+    {
+      "senseId": "let the dust settle:wait-for-disruption-to-calm",
+      "status": "approved",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩題都保留先等情緒平息，不是拖著永遠不處理。"
+    },
+    {
+      "senseId": "limited seating:few-seats-available",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題未說絕對不能增加，解析依限定人數。"
+    },
+    {
+      "senseId": "long story short:introduce-brief-version",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "To spare you the details 重複提示，改引句，中文雙短句更自然。"
+    },
+    {
+      "senseId": "lost in translation:meaning-or-effect-not-carried-across-languages",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題流失的是親切感，不是聲韻。"
+    },
+    {
+      "senseId": "meet by the entrance:use-entrance-as-meeting-point",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題指定 entrance 的線索不足，直接明示入口。"
+    },
+    {
+      "senseId": "no late entry:late-arrivals-not-admitted",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "兩題區分告示與規則。"
+    },
+    {
+      "senseId": "nothing to report:no-relevant-news-to-share",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「沒有新情況要報告」自然可改「沒有新狀況要回報」。"
+    },
+    {
+      "senseId": "on the edge of your seat:be-intensely-engaged-in-suspense",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "與先前 with bated breath 有近義但這個強調觀眾沉浸，不同固定表達。"
+    },
+    {
+      "senseId": "open until late:stay-open-later-in-evening",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "同義營業用語與正式告示，兩題提供夜間線索。"
+    },
+    {
+      "senseId": "opening night:first-night-of-public-performance-run",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不是 first public evening 的直譯；首演未必全部首次。"
+    },
+    {
+      "senseId": "overhead:above-someone-adverb",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "「在地面上與我們並排」改自然；傍晚時分不用重複。"
+    },
+    {
+      "senseId": "pass the hat:collect-voluntary-small-contributions",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "票價不是強制票價，可說「向每個人收門票錢」。"
+    },
+    {
+      "senseId": "payroll:total-amount-paid-to-employees",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "時薪一組／兩組不同計算，週薪與週五的用法符合。"
+    },
+    {
+      "senseId": "play to a full house:perform-before-capacity-audience",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「樂團終於坐滿觀眾」錯主詞；改觀眾席。"
+    },
+    {
+      "senseId": "pull the plug:stop-support-and-end-operation",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "紙本版不一定撤資；重點是斷支持而終止。"
+    },
+    {
+      "senseId": "quota:required-or-allocated-number",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題是貨車件數目標，不是學校名額；補兩義小差別。"
+    },
+    {
+      "senseId": "ready for pickup:available-to-collect",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「修改衣服的店」改「改衣店」，突出美式 pickup。"
+    },
+    {
+      "senseId": "set the stage for:prepare-conditions-making-development-possible",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "科學實驗室題被解成修自行車，修解析。"
+    },
+    {
+      "senseId": "show someone the ropes:teach-how-a-job-or-activity-works",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「帶訓夥伴」撇開術語；短例保留職場。"
+    },
+    {
+      "senseId": "silent auction:auction-with-private-or-written-bidding",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題手機出價不等於單憑手機便為靜默拍賣，補無現場喊價。"
+    },
+    {
+      "senseId": "sold as seen:sold-in-current-condition-without-repairs",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "保留英式二手告示，不引申成沒有退款保障。"
+    },
+    {
+      "senseId": "sold separately:not-included-in-purchase",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題是層板支架不是電池，改理由。"
+    },
+    {
+      "senseId": "speak after the tone:record-speech-after-beep",
+      "status": "held",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "原題均教語音信箱提示音後留言，和已存在的 leave a message after the tone 重複。保留為該詞卡的常見提示語，或另寫確有不同使用目的的項目後再審。"
+    },
+    {
+      "senseId": "stage fright:fear-of-performing-before-audience",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "full hall 翻成台下滿座，知道詞練對照。"
+    },
+    {
+      "senseId": "stay with the group:do-not-separate-from-group",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不要有人和嚮導走散改「才不會有人走散」。"
+    },
+    {
+      "senseId": "steal someone's thunder:preempt-others-attention-or-credit",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "占了風頭不限定宣消息，定義擴到先做；例中英已分。"
+    },
+    {
+      "senseId": "subsidiary:company-controlled-by-another-company",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "長例的 company 與 its parent 使指代混淆，改母公司另外設。"
+    },
+    {
+      "senseId": "surplus:more-than-needed-modifier",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題只說剩椅子沒有五份，改解析。"
+    },
+    {
+      "senseId": "take your seats:sit-down-as-group",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "take your seat 與複數只差對象數量，保留一詞一組，檢查既有。"
+    },
+    {
+      "senseId": "talk over someone:speak-while-someone-else-is-speaking",
+      "status": "held",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "talk over someone 是 talk over 的受詞模式，與 talk over each other 同一搶話義；應一起顯示，不再立重複詞頭。"
+    },
+    {
+      "senseId": "the last mile:final-delivery-leg-to-recipient",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「外送」易以為餐飲，快遞員更合適。"
+    },
+    {
+      "senseId": "the lion's share:largest-part-of-a-total",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題是書店銷量，不是志工時數。"
+    },
+    {
+      "senseId": "throw your hat in the ring:enter-contest-or-put-oneself-forward",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "不只正式公職選，語感也可主動爭取。"
+    },
+    {
+      "senseId": "tickets on sale:tickets-available-for-purchase",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "兩題分未來和已開賣，首題解析不能說現在。"
+    },
+    {
+      "senseId": "underwriter:organization-taking-insurance-risk",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「負責賠付承保損失」可用「按保單約定理賠」。"
+    },
+    {
+      "senseId": "up-and-coming:starting-to-attract-notice-and-likely-to-succeed",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "英語例是新銳歌手，中文「初露」可統一「嶄露」。"
+    },
+    {
+      "senseId": "up for debate:open-to-discussion-or-disagreement",
+      "status": "approved",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "問招牌文案和節慶時間，尚可討論的狀態一致。"
+    },
+    {
+      "senseId": "usher:person-who-guides-audience-to-seats",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「樓座」台灣可用樓上觀眾席。"
+    },
+    {
+      "senseId": "waiting in the wings:ready-to-step-in-when-needed",
+      "status": "held",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "waiting in the wings 是 wait in the wings 的進行式；保留例題但應用基本動詞片語同卡，不單立此詞頭。"
+    },
+    {
+      "senseId": "walk-ins welcome:no-appointment-needed-for-visitors",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "告示用精簡「免預約」，診所的先打電話不必然預約已改。"
+    },
+    {
+      "senseId": "you're all set:everything-needed-is-ready",
+      "status": "corrected",
+      "entrySnapshot": "82cfcb5a901c5a770e74bad6c47e38d369abafa9",
+      "questionSnapshot": "4df78ffd579c65d7adfd8145c06db344899202b4",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題下一櫃檯表示本步完成；兩題驗無缺件。"
+    },
+    {
+      "senseId": "a change of scene:move-to-different-surroundings-for-variety",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「熟悉的書桌讓人覺得膩」改自己在那工作膩了。"
+    },
+    {
+      "senseId": "a second opinion:separate-expert-assessment",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「第二意見」臺灣常用第二醫療意見，泛用再找專業人士。"
+    },
+    {
+      "senseId": "a sense of belonging:feeling-included-in-a-group",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "題和長例同吃午餐，改長例為共同修理練習機。"
+    },
+    {
+      "senseId": "amenities:facilities-that-make-a-place-comfortable",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "房客改住客；保留 amenities 是設施也可服務。"
+    },
+    {
+      "senseId": "appointment:designation-to-position",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "兩題各有職務人事語境，不能與預約混。"
+    },
+    {
+      "senseId": "at a loose end:have-no-plans-or-work-to-do",
+      "status": "approved",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "英式語域有標，辨沒安排和被催。"
+    },
+    {
+      "senseId": "away from my desk:temporarily-not-at-workstation",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "螢幕不是實體牌子，可寫於狀態上。"
+    },
+    {
+      "senseId": "back to normal:return-to-usual-condition",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "第二長例沒用目標 back to normal 而用 returned to normal 同義，改為展示實際搭配。"
+    },
+    {
+      "senseId": "before the end of the day:no-later-than-today-ends",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "by next weekend 可包含今天，改非今天的時間點選項。"
+    },
+    {
+      "senseId": "by appointment:access-requires-prearranged-time",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "第一題 first-come 慣用 first-come, first-served；用臺灣「先到先服務」。"
+    },
+    {
+      "senseId": "call ahead:phone-before-arriving",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「費力搬過半個城鎮」改修車店常見零件。"
+    },
+    {
+      "senseId": "call back during business hours:return-phone-call-when-office-open",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "服務錄音的「等線」改「在線上等」。"
+    },
+    {
+      "senseId": "carefree:without-worries-or-burdens",
+      "status": "approved",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "王道線索不用更多技術，趕時間和壓力有對比。"
+    },
+    {
+      "senseId": "clinic:short-session-for-focused-instruction",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「在志工旁邊」改「有志工在旁指導」。"
+    },
+    {
+      "senseId": "come with a guarantee:include-a-written-assurance",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "翻新攪拌機、頭三個月保零件自然。"
+    },
+    {
+      "senseId": "count me out:decline-inclusion-in-a-plan",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "Vin 的第一句與第二句不同人但未明示；補名字。"
+    },
+    {
+      "senseId": "coverage:scope-of-protection-under-insurance",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「賠」不暗示實際保單，按詞句說明保障範圍。"
+    },
+    {
+      "senseId": "cuisine:characteristic-style-of-cooking",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "台灣較自然「當地料理特色」；菜系例不誤教某一道菜。"
+    },
+    {
+      "senseId": "cut someone some slack:judge-or-treat-someone-less-harshly",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「一次失誤否定整場」可直接說「第一次犯錯」。"
+    },
+    {
+      "senseId": "don't take it personally:do-not-view-as-personal-criticism",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「別往心裡去」在通知處理規則時應清楚不是針對人。"
+    },
+    {
+      "senseId": "drastic:extreme-or-large-in-effect",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "nominal 在價格幅度意 nominal change 可指微小，不譯名義。"
+    },
+    {
+      "senseId": "enrollment:act-of-signing-up-or-registering",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "enrollment 美式，UK enrolment 可加；「開了一場線上註冊場次」重複。"
+    },
+    {
+      "senseId": "feel like a million dollars:feel-excellent-or-full-of-energy",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題不必「說自己開始…又覺得」，改自然。"
+    },
+    {
+      "senseId": "feeling faint:feeling-as-if-about-to-faint",
+      "status": "held",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "應用 feel faint 作基本片語或收在 faint 的瀕昏義卡內，現在的 feeling 不需獨立分組。"
+    },
+    {
+      "senseId": "fit for purpose:suitable-for-intended-use",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原本「no longer be described as」可填 fashionable/price 等有意義，改正向例加實際用途。"
+    },
+    {
+      "senseId": "flamboyant:showy-expressive-or-conspicuous",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「越不低調越好」改清楚正面方向。"
+    },
+    {
+      "senseId": "follow-up appointment:later-visit-to-check-progress",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "第一題主詞是牙醫於患者回診時檢查，而非牙醫自己回診。"
+    },
+    {
+      "senseId": "free time:time-with-no-fixed-obligation",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "「用空閒時間」口語簡化，paid overtime 不是有給。"
+    },
+    {
+      "senseId": "garnish:decorate-a-dish-with-small-edible-item",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "not parsley in mixed sauce; 確認最後裝點的用法。"
+    },
+    {
+      "senseId": "get some rest:stop-activity-and-rest",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "長例「讓客廳保持安靜」不自然。"
+    },
+    {
+      "senseId": "go bananas:become-extremely-excited-or-worked-up",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題解析沒有歡呼；表達常興奮亦可激動生氣。"
+    },
+    {
+      "senseId": "have a lot on your plate:have-many-responsibilities-at-present",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「收尾一門課」改快要修完；不要把 a lot 說成必然應付不來。"
+    },
+    {
+      "senseId": "in good hands:well-taken-care-of-by-capable-person",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "第二題改可信任而不等同已發生妥照。"
+    },
+    {
+      "senseId": "in its own right:merits-recognition-independently",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「副專案」可稱附帶做的計畫；兩題一餐廳另一旅行。"
+    },
+    {
+      "senseId": "in remission:signs-of-illness-have-diminished",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「病況在緩解期」自然一點，指出不是永久。"
+    },
+    {
+      "senseId": "infrastructure:essential-physical-or-organizational-systems",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "新工廠開始營運是 only matching infrastructure。"
+    },
+    {
+      "senseId": "inside out:know-every-detail-of-a-subject-or-object",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「光憑手摸」改「用手一摸」。"
+    },
+    {
+      "senseId": "loud and clear:heard-clearly-or-understood-unambiguously",
+      "status": "approved",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "「很清楚」在無線電回覆成立；一字不漏與漏詞對比自然。"
+    },
+    {
+      "senseId": "make a full recovery:return-to-previous-health-after-problem",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "長短兩個狐狸救治近似，改短例復原到原本活動。"
+    },
+    {
+      "senseId": "native speaker:person-who-learned-language-in-early-childhood",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "母語人士可也做口譯；正解仍由關係詞 Cantonese 對比清楚，換 misleading。"
+    },
+    {
+      "senseId": "no point in:no-use-or-benefit-in-doing",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "長例及第二題都再排隊不值得，替長例加生活不同事。"
+    },
+    {
+      "senseId": "on sick leave:formal-absence-from-work-because-unwell",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題缺 illness marker，出差休訓同樣不開會。"
+    },
+    {
+      "senseId": "out of hours:outside-standard-opening-hours",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "兩題都辦公室電話錄音與長例不同，但彼此重複；首題換維修服務。"
+    },
+    {
+      "senseId": "outpatient:not-requiring-overnight-admission-modifier",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "當天回家可用門診或日間照護，正解可唯一；「須現場過夜的」調整英文可形容 service。"
+    },
+    {
+      "senseId": "outside of work:during-time-not-spent-working",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「工作以外從不碰面」自然「下班後」。"
+    },
+    {
+      "senseId": "patient intake:first-registration-and-information-collection",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "櫃檯不必然適合查病史，改成接待核對基本資料、避免教材暗示。"
+    },
+    {
+      "senseId": "pour your heart out:tell-someone-intimate-feelings-openly",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「向老朋友把心裡話都說」語序。"
+    },
+    {
+      "senseId": "premium:higher-grade-offered-at-higher-price",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "行銷自行標示不保證材質，例句明示型錄定位。"
+    },
+    {
+      "senseId": "public holiday hours:adjusted-hours-for-a-holiday",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "台灣週一國定假日譯直接，別把 hours 只譯班次。"
+    },
+    {
+      "senseId": "put someone at ease:make-another-person-more-relaxed",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「不會淹過頭」會不明看誰，改頭可露出水面。"
+    },
+    {
+      "senseId": "put someone's mind at rest:reassure-person-and-remove-worry",
+      "status": "held",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與已審 put your mind at ease 為同一慣用結構；把 put someone's mind at rest 標英式較常見並放作變體。"
+    },
+    {
+      "senseId": "referral:recommendation-of-client-to-a-service-provider",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "轉薦不常用，標「轉介」兼客戶推薦。"
+    },
+    {
+      "senseId": "savory:not-sweet-and-often-salty-or-spiced",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "cloze 小起司鹹塔語序可「一小個起司塔」；釋義鹹口味不特指鹽很重。"
+    },
+    {
+      "senseId": "scared stiff:extremely-frightened",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「同一聲響一直嚇直到」可順。"
+    },
+    {
+      "senseId": "see someone off:go-with-someone-to-say-goodbye",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "短例「去送瑪雅出發」改口語；碼頭給具體送誰。"
+    },
+    {
+      "senseId": "sheltered:kept-away-from-difficult-realities",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "「過度保護」不能指所有 sheltered 負面到同樣程度，改較少接觸。"
+    },
+    {
+      "senseId": "short of breath:breathing-with-difficulty",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「喘得要緩一會兒」改自然；解析不提題中沒有的感冒。"
+    },
+    {
+      "senseId": "sibling:brother-or-sister",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "詞頭可自然用兄弟姊妹；長例外婆或奶奶原文未指父系，亦保留不限定。"
+    },
+    {
+      "senseId": "sick as a dog:feel-extremely-unwell",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「連午餐都不想考慮」不自然，改想到就沒胃口。"
+    },
+    {
+      "senseId": "sleep-deprived:not-getting-enough-sleep",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「缺覺」不用臺灣少見用語；首題沒說少幾個小時，分開理由。"
+    },
+    {
+      "senseId": "someone will be with you shortly:staff-will-come-help-soon",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "請稍候是自然服務用語，避免「因為」分生硬。"
+    },
+    {
+      "senseId": "spare a thought for:pause-to-consider-someone-else-situation",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "英式常用，晚開門和延長營業不同，改原文 later closing。"
+    },
+    {
+      "senseId": "sweep something under the rug:hide-a-problem-instead-of-dealing-with-it",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「藏起申訴」改「把反映藏起來」或「壓下申訴」兩者自然。"
+    },
+    {
+      "senseId": "take a turn for the better:begin-to-improve-noticeably",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "第二題否定會另造合理答案 didn't grow worse；改契機肯定句。"
+    },
+    {
+      "senseId": "take responsibility for:accept-duty-or-accountability",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "責任也可能不是主管親自寄錯；原題只提承擔。"
+    },
+    {
+      "senseId": "take time off:temporarily-absent-from-regular-work",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "工作請假與畢業典禮因果，先保留慣用搭配；第二題中文簡化。"
+    },
+    {
+      "senseId": "takeout:prepared-food-bought-to-eat-elsewhere",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "takeout 既有名詞，也是每份訂單「takeout」泛稱；cloze 直接可讀成購買食物。"
+    },
+    {
+      "senseId": "that's all for now:nothing-more-at-present",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第二題「公告都講完」自然，通話離開可拆口語。"
+    },
+    {
+      "senseId": "the ball is in your court:next-action-or-decision-is-up-to-you",
+      "status": "approved",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "三選項及買賣文件分成兩情境，適合。"
+    },
+    {
+      "senseId": "the daily grind:repetitive-tiring-everyday-routine",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題「對得不斷」結構不順；中文第二題改「日復一日做著」。"
+    },
+    {
+      "senseId": "tickled pink:very-pleased-or-delighted",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「贏到票」改「抽中門票」但原文 winning tickets 可競賽；不硬猜方式。"
+    },
+    {
+      "senseId": "tight-knit:close-and-supportive-as-a-group",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「新建的／競爭激烈的」不排斥緊密，兩題給互助作可判義項，不依人口。"
+    },
+    {
+      "senseId": "under no illusion:fully-aware-of-an-unpleasant-reality",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "重建非重新建造，口語「很清楚」不必直譯。"
+    },
+    {
+      "senseId": "under observation:being-monitored-over-time",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "企鵝 left under observation 不自然，改 keep；off the record 跟觀察可同時，換。"
+    },
+    {
+      "senseId": "up to your ears:overwhelmed-or-deeply-involved-in-quantity",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "原 distractor 放在 in reports 都不合，移除外部 in 並使兩題空格一致；固定詞形留在選項，三錯項也能接 due to。"
+    },
+    {
+      "senseId": "vivid:clear-strong-and-easy-to-imagine",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "短例 market 和第二題市場過近，換短例為回憶擅長。"
+    },
+    {
+      "senseId": "waiting room:place-to-wait-before-appointment",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "第二題「引導人員同行」太官方。"
+    },
+    {
+      "senseId": "walk-in hours:times-when-no-reservation-needed",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「有公告免預約」可縮，「電腦服務台」文意清楚。"
+    },
+    {
+      "senseId": "well-rested:having-had-enough-rest",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "有興趣和休息夠可並存，第三項換成直接反義但非同字。"
+    },
+    {
+      "senseId": "work-life balance:sustainable-division-between-work-and-personal-life",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "一個用班表和一個晚來電，且學習長例週末家人，保留。"
+    },
+    {
+      "senseId": "work your fingers to the bone:work-extremely-hard-for-long",
+      "status": "corrected",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "首題 don't need to 會接任何輕鬆選項，改正例。"
+    },
+    {
+      "senseId": "workload:quantity-of-work-to-complete",
+      "status": "approved",
+      "entrySnapshot": "84f55094b81fdfd266da3666eed7837a4e0fe25d",
+      "questionSnapshot": "5f1d7e1311e32302c2b0556ea57e3abbbdd3244a",
+      "reviewSlice": "recent-a",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩題不同工作量增加原因；「工作室只好多排一班」留。"
+    },
+    {
+      "senseId": "a fresh pair of eyes:new-reviewer-not-involved-earlier",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "a matter of interpretation:depends-on-understanding-not-objective-agreement",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "a quick learner:person-who-acquires-new-skills-quickly",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "a rough draft:unfinished-version-needing-revision",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "academic record:official-history-of-a-student-academic-performance",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "academic year:yearly-period-of-standard-instruction",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "add a course:enroll-in-additional-course",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "admission requirements:required-criteria-for-entry-to-program",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "as a group:work-or-act-together-collectively",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整例句、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "ask for an extension:request-more-time-before-cutoff",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "audit a class:attend-without-earning-course-credit",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "back row:row-of-seats-at-rear",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "background reading:reading-that-provides-context",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "blank page:page-with-nothing-written-or-printed",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "boarding school:school-where-students-live-during-term",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "by rote:memorize-by-repetition-without-understanding",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "carry the one:move-one-to-next-place-in-column-addition",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "check your answers:review-responses-before-finishing",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "clean slate:new-start-free-from-previous-mistakes-or-obligations",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "clear your desk:remove-items-from-desk-surface",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "close reading:careful-analysis-of-wording-and-details",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "closed-book exam:test-without-access-to-reference-material",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "defer:yield-to-another-authority-or-judgment",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "devour:read-eagerly-and-quickly",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "double-check your work:recheck-work-to-catch-errors",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "double major:study-two-main-fields-in-one-degree-program",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "due tomorrow:scheduled-to-be-submitted-next-day",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "excel:perform-especially-well",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "expel:officially-remove-from-school-or-group",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "fall behind schedule:progress-more-slowly-than-planned",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "final draft:last-revised-version-before-submission",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "full-time student:student-with-full-course-load",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "調整zh、例句、字義題、克漏字、干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "get down to brass tacks:deal-directly-with-essential-practical-details",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "good standing:status-of-meeting-requirements-without-penalty",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "grade-point average:number-expressing-average-grades",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整zh、字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "graduate school:school-or-program-of-post-bachelor-study",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "group project:assignment-done-by-a-team",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "hand your paper in:submit-written-work-to-person-in-charge",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "hit the mark:achieve-intended-result-or-capture-point",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "interim report:progress-report-before-final-result",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "keep your head above water:manage-to-cope-despite-heavy-demands",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "know your stuff:be-knowledgeable-in-your-field",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "late submission:work-sent-after-deadline",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "lifelong learning:ongoing-learning-throughout-life",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "make-up exam:replacement-exam-for-missed-sitting",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "meet the deadline:finish-by-agreed-cutoff",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "misunderstanding:mistaken-understanding-of-what-was-meant",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "moving:emotionally-touching",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "notebook:portable-personal-computer",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整zh、干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "off by one:differ-from-correct-value-by-one",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "off the mark:inaccurate-or-misses-target-point",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "on the syllabus:listed-in-course-outline",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "open-book exam:test-that-allows-use-of-book",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "open-minded:willing-to-consider-different-views",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "part-time student:student-taking-reduced-course-load",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "調整zh、例句、字義題、克漏字、干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "placement test:test-to-find-appropriate-course-level",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "plagiarism:presenting-someone-else-work-as-ones-own",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "pop quiz:short-test-announced-with-little-or-no-warning",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "postgraduate:person-studying-after-first-degree",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [],
+      "reason": "調整register，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "practice test:trial-test-for-preparation",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "primary school:school-for-children-at-first-level",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "private school:school-operated-independently-of-public-system",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "proof of enrollment:document-showing-current-registration",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "put your name at the top:write-name-at-page-upper-edge",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "read the instructions carefully:check-directions-with-care",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "required reading:texts-that-must-be-read-for-class",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "revise for an exam:review-study-material-before-exam",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整register、字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "revision:study-material-again-before-exam-uk",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "rough notes:informal-incomplete-notes",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整例句、干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "run out of time:use-up-available-time-before-finishing",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "self-published:published-by-author-without-traditional-publisher",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "self-study:independent-learning-without-regular-teacher",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "sheet of paper:one-flat-piece-of-paper",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "show of hands:vote-or-count-by-raising-hands",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整例句、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "start on a new page:begin-next-part-on-separate-new-page",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "state school:school-funded-by-the-government-uk",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整register、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "student loan:money-borrowed-to-finance-education",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整zh、例句、字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "study group:group-of-people-studying-together",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "study hall:supervised-school-period-for-quiet-study",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "submit online:send-work-through-internet",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "superstition:traditional-belief-about-unproven-luck-or-events",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "swap papers:exchange-written-work-with-another-person",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "take-home exam:test-completed-outside-class-before-deadline",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "take notes by hand:write-notes-with-pen-not-typing",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "tenure:long-term-protected-academic-appointment",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "throw the book at someone:punish-someone-very-severely-or-to-full-extent",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "tuition fee:amount-charged-for-teaching",
+      "status": "held",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已核准候選有 tuition fees（學費）；單複數變體不另立相同義項，宜補在原卡的用法欄。"
+    },
+    {
+      "senseId": "under time pressure:having-limited-time-to-finish",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "undergraduate:relating-to-first-university-degree",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "use both sides:write-or-print-on-front-and-back",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "vocational training:instruction-for-particular-job-skills",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "well-rounded:developed-across-several-skills-or-areas",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "well-written:written-clearly-and-effectively",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "write your name in full:give-complete-written-name",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "written in ink:recorded-with-an-ink-pen",
+      "status": "corrected",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "you live and learn:accept-a-new-lesson-from-experience",
+      "status": "approved",
+      "entrySnapshot": "4a708f43c77741b327b39ca6bd567e88e49999d1",
+      "questionSnapshot": "7445463681713207db511dc5391f5fb55f2ff256",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "acoustic separation:limitation-of-sound-transfer-between-spaces",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整zh、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "adaptive reuse:repurposing-existing-building-for-new-function",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "anthem:song-symbolizing-a-group-or-country",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "archival storage:storage-designed-to-preserve-records",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "attrition bias:systematic-distortion-from-differential-dropout",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "audible signal:cue-that-can-be-heard",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "audit trail:chronological-record-of-actions-and-revisions",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "baseline model:simple-reference-model-for-comparison",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "bench seat:long-seat-for-several-people",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "bus shelter:roofed-structure-at-bus-stop",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "catalogue entry:individual-record-in-an-organised-list",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "clickbait:exaggerated-online-content-designed-to-attract-clicks",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "coding scheme:set-of-labels-for-classifying-data",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "collections management:systematic-care-and-recording-of-collections",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "comeback:return-to-success-after-period-of-failure",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "complete-case analysis:analysis-limited-to-records-with-no-required-values-missing",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "調整干擾選項，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "confidence interval:estimated-range-produced-by-a-confidence-procedure",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整zh、字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "conservation treatment:intervention-to-stabilize-or-repair-a-cultural-object",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "cosmopolitan:including-people-and-influences-from-many-countries",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "cross-validation:validation-by-rotating-held-out-data-subsets",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "daylight harvesting:using-daylight-to-reduce-electric-lighting",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "defensible space:designed-space-encouraging-resident-oversight",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "desire line:informal-route-reflecting-preferred-movement",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "digital surrogate:digital-copy-serving-in-place-of-original",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "door clearance:usable-space-at-door-opening",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "dropped kerb:lowered-sidewalk-edge",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "register",
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh、register，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "effect modifier:factor-across-whose-levels-an-effect-differs",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "embodied carbon:emissions-associated-with-materials-and-construction",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整zh、字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "environmental monitoring:systematic-measurement-of-physical-surroundings",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "facsimile edition:edition-reproducing-the-original-appearance",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "far-fetched:so-unlikely-as-to-be-hard-to-believe",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "finding aid:guide-to-contents-and-organization-of-archives",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "frugal:careful-about-avoiding-unnecessary-spending",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "glass display case:transparent-cabinet-for-displaying-items",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "guided visit:visit-led-by-a-guide",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "harrowing:deeply-distressing-or-frightening",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "hearing loop:inductive-audio-system-for-hearing-devices",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "調整zh、例句、字義題、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "holdout set:subset-reserved-for-model-evaluation",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "human scale:size-and-form-suited-to-human-perception",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "inter-rater agreement:extent-to-which-raters-assign-same-ratings",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "lifelike rendering:realistic-visualization-of-design",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "light exposure:amount-or-duration-of-light-reaching-something",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "loan agreement:document-setting-terms-of-a-temporary-loan",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "measurement error:difference-between-measured-and-true-value",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "mindfulness:deliberate-attention-to-present-experience",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "missing data:values-not-recorded-for-some-observations",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "museum label:text-identifying-a-displayed-object",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "negative control:comparison-condition-where-no-target-effect-is-expected",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "newsworthy:interesting-or-important-enough-to-report",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "object handling:physical-handling-of-items-especially-collections",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整zh、例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "observer effect:behavior-change-caused-by-being-observed",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "oral history:recorded-recollections-as-historical-evidence",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "outlier detection:identification-of-unusually-distant-observations",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "packing crate:rigid-box-for-packing-and-transport",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "pageantry:elaborate-public-ceremonial-display",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "paper fibre:cellulose-fibres-making-up-paper",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [],
+      "reason": "調整register，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "passive surveillance:informal-observation-by-everyday-users",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "performative:intended-to-display-attitude-rather-than-act-sincerely",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "picturesque:visually-charming-like-a-picture",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "pilot study:small-study-testing-research-design",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "practical significance:real-world-importance-of-an-effect",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "prediction interval:range-for-a-single-future-observation",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整例句、克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "preventive conservation:actions-to-minimize-future-deterioration",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "reachable height:height-within-easy-reach",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "response rate:share-of-contacted-people-who-reply",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "robustness check:test-of-whether-finding-survives-alternative-method",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整字義題，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "sampling frame:list-or-system-from-which-sample-is-drawn",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "sampling interval:fixed-step-between-units-selected",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "selection bias:systematic-distortion-from-how-units-enter-sample",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "sensitivity analysis:test-of-how-assumptions-affect-results",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "shared street:street-designed-for-mixed-users",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "shelf mark:identifier-for-location-of-library-item",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "street frontage:part-of-site-facing-street",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "surface deposit:material-settled-on-a-surface",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "tearjerker:emotionally-sad-story-that-makes-people-cry",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "temporary exhibition:display-open-for-limited-period",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "調整zh，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "thermal bridging:heat-flow-through-insulation-weak-spot",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調整克漏字，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "turning radius:radius-of-space-required-to-turn",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "typecast:assign-actor-the-same-kind-of-role-repeatedly",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "understated:deliberately-subtle-rather-than-showy",
+      "status": "approved",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩情境與兩道練習皆可區分，釋義、翻譯和唯一答案成立。"
+    },
+    {
+      "senseId": "visual contrast:visible-difference-between-adjacent-elements",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "wayfinding signage:signs-that-guide-navigation",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "wholesome:nutritious-and-good-for-health",
+      "status": "corrected",
+      "entrySnapshot": "8a2e4a958b1094e759b9610237fcd05324e46f45",
+      "questionSnapshot": "f315e1e376f4a943e93e98b5628ed5efce4189b4",
+      "reviewSlice": "recent-b",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "調整zh、例句，明確化情境線索、排除其他可答選項，或改善台灣繁中用語。"
+    },
+    {
+      "senseId": "swing:noticeable-shift-in-mood-or-voting",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "把語氣改成台灣常見的「支持度轉變」；移除太接近的停滯／僵局選項。"
+    },
+    {
+      "senseId": "table:postpone-discussion",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "限於美式日常會議的延後語意，不把所有議會程序等同；英國國會 tabling 指正式提出。兩題按各自延後至何時給線索。"
+    },
+    {
+      "senseId": "tag:brief-phrase-at-end-of-question",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "用台灣教材常見的「附加問句」；例句與兩道題都明確依附前面原句，不把片段硬譯成獨立問句。"
+    },
+    {
+      "senseId": "tap:draw-on-a-resource",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "用動用及借重分別對應資金、專長；把找可用資源的目的寫入克漏字，排除只評估的解讀。"
+    },
+    {
+      "senseId": "target:object-aimed-at",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "將標靶和計分板拆清，讓題幹明示投擲的人瞄的是該位置；繁中用「差一點就碰到」呈現 just short。"
+    },
+    {
+      "senseId": "taste:small-sample-or-experience",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "第一題是實際試吃，第二題是比喻的初體驗，兩題分開解釋；把釉工坊翻譯改順。"
+    },
+    {
+      "senseId": "tense:grammatical-time-form",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "題目帶入引號中的過去與現在動詞形式，避免語態、格、性都可一般性切換；修正現在式翻譯。"
+    },
+    {
+      "senseId": "term:condition-in-an-agreement",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "條款、租約限制與兩個場景都具體；只順稿台灣慣用說法。"
+    },
+    {
+      "senseId": "thin:reduce-density-or-become-less-dense",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "原本把霧變稀只解釋成拔苗；保留及物／不及物差異，替換易因型態而猜中的干擾詞。"
+    },
+    {
+      "senseId": "throw:organize-a-social-event",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "throw 是辦派對，不只參加；兩題將預期要辦的行動、籌備線索和主辦者寫清楚。"
+    },
+    {
+      "senseId": "ticket:issue-a-fine-notice",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "把 loading bay 區口翻成裝卸口，不誤指區外；定義與題幹確定是開單，不是繳款。"
+    },
+    {
+      "senseId": "tie:connection-between-people-or-groups",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "單數 a tie 和複數 ties 保持同一義項；短例句的 home 補清楚是家鄉，克漏字換非校際的情境。"
+    },
+    {
+      "senseId": "tight:strictly-controlled-or-enforced",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "保留 tight security 與 tight control 的不同搭配；改掉中譯帶被動痕跡，並明示克漏字的嚴格入場要求。"
+    },
+    {
+      "senseId": "time:period-of-imprisonment",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "把入監及服刑期間線索寫到題面；do time 與 serve time 分開解釋。"
+    },
+    {
+      "senseId": "tip:give-a-gratuity",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "這是人作受詞的給小費義；補上小費不像餐費包含在帳單，修正第二題譯文。"
+    },
+    {
+      "senseId": "touch:small-amount-or-trace",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "色彩題不沿用味道解釋；食物題換熟悉的飲料語境，對比用量清楚。"
+    },
+    {
+      "senseId": "track:follow-a-path-camera",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "明確寫成攝影機移位跟拍，而非單在原位轉鏡或事後裁切；改譯攝影師操控動作。"
+    },
+    {
+      "senseId": "trap:special-drain-fitting",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "存水彎的作用是靠水封隔絕臭味及下水道氣體，不把所有彎管稱存水彎；刪掉直譯的「彎形存水彎」。"
+    },
+    {
+      "senseId": "travel:move-in-a-sport-illegally",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "pattern",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "更正原題暗示傳球前不可抬起軸心腳。改成傳球前抬起並踩回去；以 FIBA 的具體判例核對。"
+    },
+    {
+      "senseId": "treat:pay-for-someone-enjoyment",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "treat someone to 的原搭配與主動請客線索清楚；重寫唯一鍵的對應選項，以免介系詞牽出不相關的語意。"
+    },
+    {
+      "senseId": "trip:activate-a-safety-device",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "將一般的 switch 改為保護裝置，避免把任何開關動作混為 trip；加強第二題保護裝置自動動作線索。"
+    },
+    {
+      "senseId": "trust:financial-or-legal-arrangement",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "把「指定的管理人」改成受託人；避免讓借用讀者誤以為遺產只是實體存放。"
+    },
+    {
+      "senseId": "turn:sudden-change-in-events",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "兩題保留事件轉變功能，但家庭修繕改用 situation 而非生硬的 story；詞譯不要求每個 turn 都有「突然」。"
+    },
+    {
+      "senseId": "type:classify-by-group",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "維持按特徵判型、血型為例，非臨床操作。原先 match samples to correct donor group 不自然，改成分類標示的獨立場景。"
+    },
+    {
+      "senseId": "unit:self-contained-group-or-residence",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "台灣日常用「一戶」而不是「一個住宅單位」；第二題以單戶獨用的門、浴室和小廚房區分。"
+    },
+    {
+      "senseId": "venture:go-somewhere-despite-risk",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "題目保留走進有風險的地方，適合平常不用冒險語氣硬譯；第二題改為地形未知的保守敘事而非無視警示。"
+    },
+    {
+      "senseId": "wake:gathering-before-or-after-funeral",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "悼念聚會按地方習俗，與尾流是不同義。把過弱的字義題線索補足，並順成台灣較自然的說法。"
+    },
+    {
+      "senseId": "wake:trail-left-behind-by-moving-vessel",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "兩個尾流句不把 wake 當成單獨一束浪；自然翻譯靠到浮動碼頭及引擎聲遠去。"
+    },
+    {
+      "senseId": "walk:escort-someone-on-foot",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "將「走路陪」「主動走路送」改自然的「陪……走到／送……回」；英文第二題明示步行。"
+    },
+    {
+      "senseId": "want:lack-or-absence-of-necessity",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "把先前花園「沒能種起來」換成對應 lack 的自然說法；for want of 是「因缺乏」，not for want of 則不是因為缺乏。"
+    },
+    {
+      "senseId": "warm:friendly-and-affectionate",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "pattern",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "兩個學習例原本都是 warm welcome，改一個為 warm tone；理由不限定表情，也覆蓋接待方式。"
+    },
+    {
+      "senseId": "wash:flow-or-be-carried-by-water",
+      "status": "corrected",
+      "entrySnapshot": "51e7191ebe4f550a6be72f78cd52dba67c6231c7",
+      "questionSnapshot": "961f22691d439c9963bd7a4829e35d987182cfb6",
+      "reviewSlice": "backlog-a",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "短例呈現物件被浪沖上岸，長例是水漫過台階；延續舊詞 ID，區別 wash 的清洗義，兩題明示沖帶。"
+    }
+  ]
+}
