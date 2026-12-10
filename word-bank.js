@@ -3760,6 +3760,586 @@ const overlay = w => {
 };
 // 正式站逐筆複審：只覆蓋已驗證的欄位，不改既有義項 ID、題序或本機存檔。
 const reviewedCorrections = {
+  "arcane": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Her grandfather could decipher the arcane notation in the old clockmaker's ledger.",
+        "她外公看得懂老鐘錶匠帳冊裡那些少有人懂的符號。"
+      ],
+      [
+        "The manual was full of arcane terms that even experienced users had to look up.",
+        "手冊充斥難懂的術語，連有經驗的使用者都得查資料。"
+      ]
+    ]
+  },
+  "admire": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I admire the way she listens before answering.",
+        "我很佩服她會先聽完才回答。"
+      ],
+      [
+        "I admire her patience in explaining the same steps calmly to every new volunteer.",
+        "我欽佩她耐心、平靜地對每一位新志工說明同樣的步驟。"
+      ]
+    ]
+  },
+  "admit": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I admit that I forgot the appointment.",
+        "我承認我忘了那個約。"
+      ],
+      [
+        "He finally agreed to admit that he had sent the file to the wrong address.",
+        "他終於願意承認自己寄錯地址。"
+      ]
+    ]
+  },
+  "affect": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Bright screens can affect how easily I fall asleep.",
+        "螢幕太亮會影響我入睡的速度。"
+      ],
+      [
+        "Even a small change in temperature can affect how long the adhesive takes to dry.",
+        "即使溫度只變一點，也會影響黏著劑需要多久才能乾。"
+      ]
+    ]
+  },
+  "afford": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "We can afford one new chair this month.",
+        "我們這個月買得起一張新椅子。"
+      ],
+      [
+        "We cannot afford the larger apartment unless our monthly income goes up.",
+        "除非月收入提高，否則我們負擔不起較大的公寓。"
+      ]
+    ],
+    "other": [
+      [
+        "renovate",
+        "翻修"
+      ],
+      [
+        "inspect",
+        "檢查"
+      ],
+      [
+        "decorate",
+        "布置"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Even at the cheapest rent on offer, the apartment is beyond our budget; we just can't ___ it right now.",
+        "translation": "即使是房東開出的最低租金，還是超出我們的預算。我們目前就是負擔不起這間公寓。",
+        "reason": "最低租金已經超過預算，考的是有沒有能力支付。",
+        "optionFeedback": [
+          [
+            "renovate",
+            "翻修",
+            "句子談租金負擔，不是能不能改造公寓。"
+          ],
+          [
+            "inspect",
+            "檢查",
+            "看屋或檢查不表示付得起租金。"
+          ],
+          [
+            "decorate",
+            "布置",
+            "句中指出租金太貴，沒有討論布置。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Even at the cheapest rent on offer, the apartment is beyond our budget; we just can't ___ it right now.",
+        "translation": "即使是房東開出的最低租金，還是超出我們的預算。我們目前就是負擔不起這間公寓。",
+        "reason": "最低租金已經超過預算，考的是有沒有能力支付。",
+        "optionFeedback": [
+          [
+            "renovate",
+            "翻修",
+            "句子談租金負擔，不是能不能改造公寓。"
+          ],
+          [
+            "inspect",
+            "檢查",
+            "看屋或檢查不表示付得起租金。"
+          ],
+          [
+            "decorate",
+            "布置",
+            "句中指出租金太貴，沒有討論布置。"
+          ]
+        ]
+      }
+    }
+  },
+  "aggressive": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Her tone grew aggressive when I asked for more time.",
+        "我問能不能多給我一點時間，她的語氣就變得咄咄逼人。"
+      ],
+      [
+        "Clients found his sales approach too aggressive because he refused to take no for an answer.",
+        "客戶覺得他的推銷方式過於強勢，因為他不接受拒絕。"
+      ]
+    ]
+  },
+  "allege": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The tenants allege that the invoice includes work that was never done.",
+        "房客聲稱帳單列了根本沒有做過的工程。"
+      ],
+      [
+        "Witnesses allege that the gate was locked, but the investigator has not yet checked the recording.",
+        "目擊者聲稱門上了鎖，但調查人員尚未查看錄影確認。"
+      ]
+    ]
+  },
+  "alter": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Don't alter the recipe until you've tried it once.",
+        "這個食譜先試做一次，再看看要不要改。"
+      ],
+      [
+        "The tailor had to alter the sleeves to make the jacket fit properly.",
+        "裁縫得修改袖長，讓外套穿起來合身。"
+      ]
+    ]
+  },
+  "anticipate": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "We anticipate delays near the bridge tomorrow.",
+        "我們預料明天橋附近會有延誤。"
+      ],
+      [
+        "Because organizers anticipate a large crowd, they reserved a second room before registration opened.",
+        "主辦者預期來的人很多，所以在報名前先預留第二間教室。"
+      ]
+    ]
+  },
+  "attire": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Work attire in this studio usually includes shoes with closed toes.",
+        "在這間工作室，工作服裝通常包含包住腳趾的鞋。"
+      ],
+      [
+        "The invitation requested formal attire, so she chose a dark suit rather than jeans.",
+        "請帖要求正式服裝，因此她選了深色套裝而不是牛仔褲。"
+      ]
+    ]
+  },
+  "audit": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The audit found that several safety checks had not been logged.",
+        "稽核發現有幾次安全檢查沒有留下紀錄。"
+      ],
+      [
+        "During the annual audit, independent accountants checked whether the financial records matched the receipts.",
+        "年度審計期間，獨立會計人員核對財務紀錄是否與收據相符。"
+      ]
+    ]
+  },
+  "authorization": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Keep a copy of the authorization in your bag.",
+        "包包裡留一份授權書的副本。"
+      ],
+      [
+        "You need written authorization from the director before you can access the confidential files.",
+        "在存取機密檔案前，你需要主管的書面授權。"
+      ]
+    ]
+  },
+  "automate": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "We want to automate the lights in the empty hallway.",
+        "我們想讓沒人的走廊自動開關燈。"
+      ],
+      [
+        "The office introduced software to automate invoice reminders that staff had previously sent by hand.",
+        "辦公室導入軟體，將原本由員工手動寄送的請款提醒改成自動發送。"
+      ]
+    ]
+  },
+  "availability": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Please check the technician's availability before booking Wednesday morning.",
+        "預約週三上午前，請確認技術人員是否有空。"
+      ],
+      [
+        "We ask about availability before offering anyone a shift.",
+        "在排班前，我們會先問對方哪些時段有空。"
+      ]
+    ]
+  },
+  "baggage": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I took only a small piece of baggage on board.",
+        "我只帶了一件小行李上機。"
+      ],
+      [
+        "Please collect your checked baggage from carousel four before leaving the airport.",
+        "離開機場前，請到四號轉盤領取託運行李。"
+      ]
+    ]
+  },
+  "applicable": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The same rule is applicable to paper forms.",
+        "同一條規定也適用於紙本表單。"
+      ],
+      [
+        "The discount is applicable only to orders placed before Friday.",
+        "折扣只適用於星期五之前下的訂單。"
+      ]
+    ],
+    "other": [
+      [
+        "inapplicable",
+        "不適用的"
+      ],
+      [
+        "unavailable",
+        "無法取得的"
+      ],
+      [
+        "irrelevant",
+        "不相關的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Only orders placed before Friday qualify, so the discount is ___ to Thursday orders but not to orders placed the following Monday.",
+        "translation": "只有星期五前下的單符合資格，所以週四的訂單適用折扣，下週一的則不適用。",
+        "reason": "星期四下單符合條件，因此折扣適用於這些訂單。",
+        "optionFeedback": [
+          [
+            "inapplicable",
+            "不適用的",
+            "星期四訂單符合明文條件，不是不適用。"
+          ],
+          [
+            "unavailable",
+            "無法取得的",
+            "符合條件的週四訂單可以取得優惠。"
+          ],
+          [
+            "irrelevant",
+            "不相關的",
+            "這項折扣正是用於符合條件的那些訂單。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Only orders placed before Friday qualify, so the discount is ___ to Thursday orders but not to orders placed the following Monday.",
+        "translation": "只有星期五前下的單符合資格，所以週四的訂單適用折扣，下週一的則不適用。",
+        "reason": "星期四下單符合條件，因此折扣適用於這些訂單。",
+        "optionFeedback": [
+          [
+            "inapplicable",
+            "不適用的",
+            "星期四訂單符合明文條件，不是不適用。"
+          ],
+          [
+            "unavailable",
+            "無法取得的",
+            "符合條件的週四訂單可以取得優惠。"
+          ],
+          [
+            "irrelevant",
+            "不相關的",
+            "這項折扣正是用於符合條件的那些訂單。"
+          ]
+        ]
+      }
+    }
+  },
+  "advisory": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "A heat advisory went out just before noon.",
+        "接近中午時發布了高溫警示。"
+      ],
+      [
+        "The airport issued a weather advisory warning travelers that flights might be delayed.",
+        "機場發布天氣警示，提醒旅客班機可能延誤。"
+      ]
+    ]
+  },
+  "acclaim": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Her first album won acclaim overseas.",
+        "她的首張專輯在海外廣受好評。"
+      ],
+      [
+        "The new restaurant opened to widespread acclaim, with several critics praising its menu.",
+        "新餐廳開幕後廣受讚譽，多位評論家稱讚其菜單。"
+      ]
+    ],
+    "other": [
+      [
+        "criticism",
+        "批評"
+      ],
+      [
+        "indifference",
+        "漠不關心"
+      ],
+      [
+        "boycott",
+        "抵制"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Almost every critic praised the food and service, and the new restaurant opened to widespread ___.",
+        "translation": "幾乎每位評論家都稱讚餐點和服務，新餐廳一開幕就廣受讚譽。",
+        "reason": "幾乎每人都給予正面肯定，acclaim 指廣泛而熱烈的稱讚。",
+        "optionFeedback": [
+          [
+            "criticism",
+            "批評",
+            "幾乎一致給好評，不是普遍批評。"
+          ],
+          [
+            "indifference",
+            "漠不關心",
+            "評論家主動稱讚，顯然不是不關心。"
+          ],
+          [
+            "boycott",
+            "抵制",
+            "評論家對餐點及服務給予好評，沒有號召抵制。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Almost every critic praised the food and service, and the new restaurant opened to widespread ___.",
+        "translation": "幾乎每位評論家都稱讚餐點和服務，新餐廳一開幕就廣受讚譽。",
+        "reason": "幾乎每人都給予正面肯定，acclaim 指廣泛而熱烈的稱讚。",
+        "optionFeedback": [
+          [
+            "criticism",
+            "批評",
+            "幾乎一致給好評，不是普遍批評。"
+          ],
+          [
+            "indifference",
+            "漠不關心",
+            "評論家主動稱讚，顯然不是不關心。"
+          ],
+          [
+            "boycott",
+            "抵制",
+            "評論家對餐點及服務給予好評，沒有號召抵制。"
+          ]
+        ]
+      }
+    }
+  },
+  "artificial": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The flowers in the window are artificial.",
+        "櫥窗裡的是人造花。"
+      ],
+      [
+        "The team used artificial lighting because no daylight could reach the underground lab.",
+        "地下實驗室沒有日光可照入，因此團隊使用人工照明。"
+      ]
+    ],
+    "other": [
+      [
+        "natural",
+        "天然的"
+      ],
+      [
+        "outdoor",
+        "戶外的"
+      ],
+      [
+        "daylight-based",
+        "利用日光的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There were no windows or skylights, so the lab relied entirely on ___ lighting from electric fixtures.",
+        "translation": "實驗室沒有窗戶或天窗，所以照明全靠電燈提供的人造光。",
+        "reason": "electric fixtures 明示光是電燈產生，不是自然光。",
+        "optionFeedback": [
+          [
+            "natural",
+            "天然的",
+            "沒有窗戶或天窗，句中光源完全不是自然光。"
+          ],
+          [
+            "outdoor",
+            "戶外的",
+            "電燈是在室內實驗室提供照明。"
+          ],
+          [
+            "daylight-based",
+            "利用日光的",
+            "光源是電燈，且沒有日光能照進來。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "There were no windows or skylights, so the lab relied entirely on ___ lighting from electric fixtures.",
+        "translation": "實驗室沒有窗戶或天窗，所以照明全靠電燈提供的人造光。",
+        "reason": "electric fixtures 明示光是電燈產生，不是自然光。",
+        "optionFeedback": [
+          [
+            "natural",
+            "天然的",
+            "沒有窗戶或天窗，句中光源完全不是自然光。"
+          ],
+          [
+            "outdoor",
+            "戶外的",
+            "電燈是在室內實驗室提供照明。"
+          ],
+          [
+            "daylight-based",
+            "利用日光的",
+            "光源是電燈，且沒有日光能照進來。"
+          ]
+        ]
+      }
+    }
+  },
+  "boast": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I heard him boast about how fast he had finished the puzzle.",
+        "我聽到他吹噓自己拼圖拼得有多快。"
+      ],
+      [
+        "He continued to boast about his record long after the other players had stopped discussing the match.",
+        "其他球員早已不再談比賽，他還一直誇耀自己的紀錄。"
+      ]
+    ],
+    "other": [
+      [
+        "apologize",
+        "道歉"
+      ],
+      [
+        "lament",
+        "哀嘆"
+      ],
+      [
+        "complain",
+        "抱怨"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Even after the game ended, he kept finding excuses to ___ about having the best record and telling everyone how proud he was.",
+        "translation": "比賽結束後，他還一直找機會吹噓自己的紀錄最好，逢人就說自己有多得意。",
+        "reason": "誇自己的紀錄最好，又反覆講給大家聽，是自誇而非不滿。",
+        "optionFeedback": [
+          [
+            "apologize",
+            "道歉",
+            "他以成績為榮，並未為造成麻煩致歉。"
+          ],
+          [
+            "lament",
+            "哀嘆",
+            "他對紀錄感到驕傲，不是因為失望而哀嘆。"
+          ],
+          [
+            "complain",
+            "抱怨",
+            "說自己的紀錄最好是炫耀，不是表示不滿。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Even after the game ended, he kept finding excuses to ___ about having the best record and telling everyone how proud he was.",
+        "translation": "比賽結束後，他還一直找機會吹噓自己的紀錄最好，逢人就說自己有多得意。",
+        "reason": "誇自己的紀錄最好，又反覆講給大家聽，是自誇而非不滿。",
+        "optionFeedback": [
+          [
+            "apologize",
+            "道歉",
+            "他以成績為榮，並未為造成麻煩致歉。"
+          ],
+          [
+            "lament",
+            "哀嘆",
+            "他對紀錄感到驕傲，不是因為失望而哀嘆。"
+          ],
+          [
+            "complain",
+            "抱怨",
+            "說自己的紀錄最好是炫耀，不是表示不滿。"
+          ]
+        ]
+      }
+    }
+  },
   "clean:without-illegal-substances": {
     "quiz": {
       "meaning": {
