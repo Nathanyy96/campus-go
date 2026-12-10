@@ -360799,6 +360799,1006 @@ export const editorialRows = [
       }
     },
     "pairId": "clear-sky-or-weather-become-sunny-20261210-0230"
+  },
+  {
+    "id": "fallen leaves:leaves-that-have-dropped",
+    "word": "fallen leaves",
+    "pos": "phr.",
+    "zh": "落葉；掉落的葉子",
+    "level": 2,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "a pile of fallen leaves",
+    "studyExamples": [
+      [
+        "We swept up the fallen leaves.",
+        "我們把落葉掃了起來。"
+      ],
+      [
+        "The fallen leaves were hiding the small stepping stones, so we swept a clear route down to the gate.",
+        "落葉遮住了小踏腳石，所以我們一路掃出一條通往大門的路。"
+      ]
+    ],
+    "sentence": "Rake up the ___ that dropped from the maple and now cover the driveway.",
+    "translation": "請把從楓樹上掉落、現在鋪滿車道的落葉耙起來。",
+    "reason": "這些葉子已經離開樹枝，掉到地面。",
+    "other": [
+      [
+        "new buds",
+        "新芽"
+      ],
+      [
+        "fresh flower petals",
+        "新鮮花瓣"
+      ],
+      [
+        "unripe fruit",
+        "未成熟的果實"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The pond was almost hidden under ___ blown down from the trees in autumn.",
+        "translation": "秋風從樹上吹落的葉子，幾乎蓋滿了池塘的水面。",
+        "reason": "這些葉子已經離開樹枝，掉到地面。"
+      },
+      "cloze": {
+        "sentence": "Rake up the ___ that dropped from the maple and now cover the driveway.",
+        "translation": "請把從楓樹上掉落、現在鋪滿車道的落葉耙起來。",
+        "reason": "這些葉子已經離開樹枝，掉到地面。"
+      }
+    },
+    "pairId": "fallen-leaves-leaves-that-have-dropped-20261210-0300"
+  },
+  {
+    "id": "rock pool:shallow-seawater-pool-in-coastal-rocks",
+    "word": "rock pool",
+    "pos": "phr.",
+    "zh": "岩岸潮池；退潮後留在岩石凹處的海水池",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "look into a rock pool；英式常用，美式常說 tide pool",
+    "studyExamples": [
+      [
+        "A crab hid in the rock pool.",
+        "一隻螃蟹躲在潮池裡。"
+      ],
+      [
+        "At the edge of the rock pool, we watched a tiny crab squeeze between two stones without disturbing the seaweed.",
+        "我們在潮池邊看著一隻小螃蟹鑽進兩塊石頭間，沒有碰亂海藻。"
+      ]
+    ],
+    "sentence": "As the tide went out, a small ___ remained in a hollow among the rocks, with sea anemones still submerged in it.",
+    "translation": "退潮後，岩石凹處留下了一個小潮池，裡面的海葵仍浸在海水中。",
+    "reason": "退潮時困在岩石凹處的海水形成潮池。",
+    "other": [
+      [
+        "freshwater stream",
+        "淡水溪流"
+      ],
+      [
+        "sand dune",
+        "沙丘"
+      ],
+      [
+        "dry rock ledge",
+        "乾燥的岩石凸緣"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Sea snails were moving slowly along the bottom of a ___ when we explored the shore.",
+        "translation": "我們探索海岸時，海螺正沿著岩岸潮池的底部慢慢爬。",
+        "reason": "退潮時困在岩石凹處的海水形成潮池。"
+      },
+      "cloze": {
+        "sentence": "As the tide went out, a small ___ remained in a hollow among the rocks, with sea anemones still submerged in it.",
+        "translation": "退潮後，岩石凹處留下了一個小潮池，裡面的海葵仍浸在海水中。",
+        "reason": "退潮時困在岩石凹處的海水形成潮池。"
+      }
+    },
+    "pairId": "rock-pool-shallow-seawater-pool-in-coastal-rocks-20261210-0300"
+  },
+  {
+    "id": "bare soil:soil-without-plant-cover",
+    "word": "bare soil",
+    "pos": "phr.",
+    "zh": "裸土；沒有植被覆蓋的土壤",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "cover bare soil with leaves or plants",
+    "studyExamples": [
+      [
+        "There was bare soil under the swing.",
+        "鞦韆底下光禿禿的，只剩泥土。"
+      ],
+      [
+        "The gardeners covered the bare soil with chopped leaves to protect it until the new plants could spread across the bed.",
+        "園丁把碎葉蓋在裸土上，先保護土壤，等新植物長滿整片花圃。"
+      ]
+    ],
+    "sentence": "The yard isn't paved; it is mostly ___ with no grass, shrubs or other plants growing on it.",
+    "translation": "院子沒有鋪路面；大部分是沒有草、灌木或其他植物覆蓋的裸土。",
+    "reason": "有土但沒有植被或人工鋪面，指裸露的土壤。",
+    "other": [
+      [
+        "dense grass",
+        "茂密的草"
+      ],
+      [
+        "thick moss",
+        "厚厚的苔蘚"
+      ],
+      [
+        "stone paving",
+        "石材鋪面"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The seeds blew across the ___ because there was no grass or other growth to stop them.",
+        "translation": "種子被風吹過裸土，因為那裡沒有草或其他植物擋住它們。",
+        "reason": "有土但沒有植被或人工鋪面，指裸露的土壤。"
+      },
+      "cloze": {
+        "sentence": "The yard isn't paved; it is mostly ___ with no grass, shrubs or other plants growing on it.",
+        "translation": "院子沒有鋪路面；大部分是沒有草、灌木或其他植物覆蓋的裸土。",
+        "reason": "有土但沒有植被或人工鋪面，指裸露的土壤。"
+      }
+    },
+    "pairId": "bare-soil-soil-without-plant-cover-20261210-0300"
+  },
+  {
+    "id": "plant pot:container-in-which-a-plant-grows",
+    "word": "plant pot",
+    "pos": "phr.",
+    "zh": "花盆；栽種植物用的盆器",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "put a seedling in a plant pot",
+    "studyExamples": [
+      [
+        "This plant pot has a crack.",
+        "這個花盆有一道裂縫。"
+      ],
+      [
+        "A chipped plant pot by the stairs became a home for the wildflower seedlings we had rescued from the old path.",
+        "樓梯旁一個缺角的花盆，成了我們從舊小徑救回來的野花苗的新家。"
+      ]
+    ],
+    "sentence": "Choose a ___ with a drainage hole, fill it with soil, then plant the young fern in it.",
+    "translation": "選一個有排水孔的花盆，裝上土，把小蕨栽進去。",
+    "reason": "這個容器是裝土來栽種植物的盆器。",
+    "other": [
+      [
+        "spray nozzle",
+        "噴嘴"
+      ],
+      [
+        "plant label",
+        "植物標牌"
+      ],
+      [
+        "garden hose",
+        "園藝水管"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The wind knocked over my cactus, and it fell out of its ___.",
+        "translation": "風吹倒了我的仙人掌，讓它從花盆裡掉了出來。",
+        "reason": "仙人掌原本栽種在容器裡，風吹倒後才從盆裡掉出來。"
+      },
+      "cloze": {
+        "sentence": "Choose a ___ with a drainage hole, fill it with soil, then plant the young fern in it.",
+        "translation": "選一個有排水孔的花盆，裝上土，把小蕨栽進去。",
+        "reason": "這個容器是裝土來栽種植物的盆器。"
+      }
+    },
+    "pairId": "plant-pot-container-in-which-a-plant-grows-20261210-0300"
+  },
+  {
+    "id": "wild berries:berries-growing-without-cultivation",
+    "word": "wild berries",
+    "pos": "phr.",
+    "zh": "野生莓果；非人工栽培的漿果",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "spot wild berries on a bush",
+    "studyExamples": [
+      [
+        "Birds were eating wild berries.",
+        "鳥兒在吃野生莓果。"
+      ],
+      [
+        "We photographed the wild berries from the path and left every fruit in place for the animals that lived nearby.",
+        "我們從步道上拍了野生莓果，把果實全留在原處，給附近的動物吃。"
+      ]
+    ],
+    "sentence": "We saw birds feeding on ___ that had grown naturally at the forest edge without being planted by people.",
+    "translation": "我們看到鳥在吃野生莓果，那些果實是森林邊緣自然長出的，沒有經過人工栽培。",
+    "reason": "自然生長的莓果不同於人工栽培的農作物。",
+    "other": [
+      [
+        "cultivated strawberries",
+        "人工栽培的草莓"
+      ],
+      [
+        "dried cereal grains",
+        "曬乾的穀粒"
+      ],
+      [
+        "flower bulbs",
+        "花卉球根"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The path led past bushes covered in ___ that nobody had planted or tended.",
+        "translation": "步道旁的灌木長滿野生莓果，沒有人栽種或照料。",
+        "reason": "自然生長的莓果不同於人工栽培的農作物。"
+      },
+      "cloze": {
+        "sentence": "We saw birds feeding on ___ that had grown naturally at the forest edge without being planted by people.",
+        "translation": "我們看到鳥在吃野生莓果，那些果實是森林邊緣自然長出的，沒有經過人工栽培。",
+        "reason": "自然生長的莓果不同於人工栽培的農作物。"
+      }
+    },
+    "pairId": "wild-berries-berries-growing-without-cultivation-20261210-0300"
+  },
+  {
+    "id": "water feature:decorative-installation-containing-flowing-or-still-water",
+    "word": "water feature",
+    "pos": "phr.",
+    "zh": "水景設施；噴泉、造景水池等",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "install or maintain a water feature",
+    "studyExamples": [
+      [
+        "The plaza has a water feature.",
+        "廣場設有水景。"
+      ],
+      [
+        "The park’s new water feature sends a thin sheet of water down a stone wall into a shallow basin beside the path.",
+        "公園的新水景讓薄薄一層水沿石牆流下，匯入步道旁的淺池。"
+      ]
+    ],
+    "sentence": "The hotel added a ___ to the lobby: a shallow pool with a small fountain, there for decoration only.",
+    "translation": "旅館在大廳加設了水景：一座有小噴泉的淺水池，只供裝飾。",
+    "reason": "水池和噴泉是景觀的一部分，沒有游泳或供水功能。",
+    "other": [
+      [
+        "drinking station",
+        "飲水站"
+      ],
+      [
+        "swimming lane",
+        "泳道"
+      ],
+      [
+        "dry sculpture",
+        "不設水的雕塑"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ beside the plaza bench includes a small fountain where you can hear the water splash.",
+        "translation": "廣場長椅旁的水景設施有一座小噴泉，可以聽見濺水聲。",
+        "reason": "水池和噴泉是景觀的一部分，沒有游泳或供水功能。"
+      },
+      "cloze": {
+        "sentence": "The hotel added a ___ to the lobby: a shallow pool with a small fountain, there for decoration only.",
+        "translation": "旅館在大廳加設了水景：一座有小噴泉的淺水池，只供裝飾。",
+        "reason": "水池和噴泉是景觀的一部分，沒有游泳或供水功能。"
+      }
+    },
+    "pairId": "water-feature-decorative-installation-containing-flowing-or-still-water-20261210-0300"
+  },
+  {
+    "id": "root ball:mass-of-roots-and-attached-soil",
+    "word": "root ball",
+    "pos": "phr.",
+    "zh": "根球；植物根部連同周圍土壤形成的團塊",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "lift a plant by supporting the root ball",
+    "studyExamples": [
+      [
+        "The root ball held together.",
+        "根球沒有散開。"
+      ],
+      [
+        "Instead of lifting the young tree by its trunk, Ana supported the root ball from underneath while her friend prepared the planting hole.",
+        "安娜沒有抓著樹幹提起小樹，而是從底下托住根球，等朋友挖好種植用的洞。"
+      ]
+    ],
+    "sentence": "When you move the bush, support the ___, the solid mass of roots and the earth held tightly around them.",
+    "translation": "移動灌木時，請托住根球，也就是樹根與緊密包住它們的土所形成的團塊。",
+    "reason": "根和緊附其上的土一起形成整團，並非根旁鬆土。",
+    "other": [
+      [
+        "flower head",
+        "花序"
+      ],
+      [
+        "top of the trunk",
+        "樹幹頂端"
+      ],
+      [
+        "pile of loose soil",
+        "一堆鬆土"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The soil stayed packed around the roots when I eased the rose out of the pot, so its ___ was intact.",
+        "translation": "我小心地把玫瑰移出花盆時，根周圍的土仍緊緊包住根部，根球沒有散開。",
+        "reason": "根和緊附其上的土一起形成整團，並非根旁鬆土。"
+      },
+      "cloze": {
+        "sentence": "When you move the bush, support the ___, the solid mass of roots and the earth held tightly around them.",
+        "translation": "移動灌木時，請托住根球，也就是樹根與緊密包住它們的土所形成的團塊。",
+        "reason": "根和緊附其上的土一起形成整團，並非根旁鬆土。"
+      }
+    },
+    "pairId": "root-ball-mass-of-roots-and-attached-soil-20261210-0300"
+  },
+  {
+    "id": "garden stakes:upright-supports-for-garden-plants",
+    "word": "garden stakes",
+    "pos": "phr.",
+    "zh": "園藝支柱；用來支撐植物的直桿",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "push garden stakes into the soil",
+    "studyExamples": [
+      [
+        "We bought two garden stakes.",
+        "我們買了兩根園藝支柱。"
+      ],
+      [
+        "The volunteers put garden stakes beside the tomato plants before the stems grew too heavy to support on their own.",
+        "番茄莖還沒重到撐不住自己之前，志工就在每株旁插了支柱。"
+      ]
+    ],
+    "sentence": "Push the ___ into the soil beside the tomatoes and tie the stems loosely to the poles for support.",
+    "translation": "把園藝支柱插進番茄旁的土裡，再把莖鬆鬆地綁在桿上支撐。",
+    "reason": "插進土裡並固定植物莖，直接說明支柱的用途。",
+    "other": [
+      [
+        "seed packets",
+        "種子袋"
+      ],
+      [
+        "watering cans",
+        "澆水壺"
+      ],
+      [
+        "plant labels",
+        "植物標牌"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I tied the drooping bean stems to two ___ so they wouldn't fall across the path.",
+        "translation": "我把下垂的豆株莖綁在兩根園藝支柱上，免得它們倒向步道。",
+        "reason": "插進土裡並固定植物莖，直接說明支柱的用途。"
+      },
+      "cloze": {
+        "sentence": "Push the ___ into the soil beside the tomatoes and tie the stems loosely to the poles for support.",
+        "translation": "把園藝支柱插進番茄旁的土裡，再把莖鬆鬆地綁在桿上支撐。",
+        "reason": "插進土裡並固定植物莖，直接說明支柱的用途。"
+      }
+    },
+    "pairId": "garden-stakes-upright-supports-for-garden-plants-20261210-0300"
+  },
+  {
+    "id": "seed tray:shallow-container-for-starting-seeds",
+    "word": "seed tray",
+    "pos": "phr.",
+    "zh": "育苗盤；播種育苗用的淺盤",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "fill a seed tray with potting mix",
+    "studyExamples": [
+      [
+        "The seed tray is near the window.",
+        "育苗盤靠近窗戶。"
+      ],
+      [
+        "Clara divided the seed tray into rows and labeled each one so she could remember which seeds came from which packet.",
+        "克拉拉把育苗盤分成數列並逐一標記，好記住每列的種子是從哪一包拿的。"
+      ]
+    ],
+    "sentence": "Before the seedlings are ready for the garden, keep them in a shallow ___ with separate cells and drainage holes.",
+    "translation": "幼苗還不能移到花園前，先留在有獨立格子和排水孔的淺育苗盤裡。",
+    "reason": "把種子分格播在淺盤中等待發芽，是育苗盤的用途。",
+    "other": [
+      [
+        "watering can",
+        "澆水壺"
+      ],
+      [
+        "compost bin",
+        "堆肥桶"
+      ],
+      [
+        "seed packet",
+        "種子袋"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Kim planted twelve seeds in a ___ and waited for green shoots to appear.",
+        "translation": "金姆在育苗盤裡播了十二顆種子，等著新芽冒出來。",
+        "reason": "把種子分格播在淺盤中等待發芽，是育苗盤的用途。"
+      },
+      "cloze": {
+        "sentence": "Before the seedlings are ready for the garden, keep them in a shallow ___ with separate cells and drainage holes.",
+        "translation": "幼苗還不能移到花園前，先留在有獨立格子和排水孔的淺育苗盤裡。",
+        "reason": "把種子分格播在淺盤中等待發芽，是育苗盤的用途。"
+      }
+    },
+    "pairId": "seed-tray-shallow-container-for-starting-seeds-20261210-0300"
+  },
+  {
+    "id": "stepping stones:stones-placed-for-walking-across-a-surface",
+    "word": "stepping stones",
+    "pos": "phr.",
+    "zh": "踏腳石；供人一步步踩過的石板",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "cross on stepping stones",
+    "studyExamples": [
+      [
+        "Follow the stepping stones.",
+        "請沿著踏腳石走。"
+      ],
+      [
+        "The gardeners put stepping stones across the damp border so that visitors could get to the bench without walking on the planted areas.",
+        "園丁在潮濕的地帶鋪了踏腳石，讓訪客不必踩進植栽區就能走到長椅。"
+      ]
+    ],
+    "sentence": "There was no bridge, but a row of ___ let us cross the stream by walking from one flat rock to the next.",
+    "translation": "那裡沒有橋，但有一排踏腳石，我們可以踩著一塊塊平石越過小溪。",
+    "reason": "放在溪裡供人逐塊踩過的石頭是踏腳石。",
+    "other": [
+      [
+        "fence posts",
+        "圍籬柱"
+      ],
+      [
+        "floating leaves",
+        "漂浮的葉子"
+      ],
+      [
+        "river signs",
+        "河岸路牌"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We kept our shoes dry by using the ___ rather than walking through the puddle.",
+        "translation": "我們踩踏腳石而不是走進積水中，所以鞋子沒有濕。",
+        "reason": "放在溪裡供人逐塊踩過的石頭是踏腳石。"
+      },
+      "cloze": {
+        "sentence": "There was no bridge, but a row of ___ let us cross the stream by walking from one flat rock to the next.",
+        "translation": "那裡沒有橋，但有一排踏腳石，我們可以踩著一塊塊平石越過小溪。",
+        "reason": "放在溪裡供人逐塊踩過的石頭是踏腳石。"
+      }
+    },
+    "pairId": "stepping-stones-stones-placed-for-walking-across-a-surface-20261210-0300"
+  },
+  {
+    "id": "thin out:remove-some-plants-to-reduce-crowding",
+    "word": "thin out",
+    "pos": "phr.",
+    "zh": "間苗；移除部分苗株以免過密",
+    "level": 5,
+    "kind": "phrasal",
+    "register": "neutral",
+    "pattern": "thin out seedlings；thin them out",
+    "studyExamples": [
+      [
+        "We need to thin out the seedlings.",
+        "我們得把太密的幼苗間開。"
+      ],
+      [
+        "The instructor waited for a second pair of leaves to appear before showing us how to thin out the carrots without disturbing the remaining roots.",
+        "第二對葉子長出來後，老師才示範如何疏掉多餘的胡蘿蔔苗，又不弄傷留下的苗根。"
+      ]
+    ],
+    "sentence": "Remove every other seedling to ___ the row, leaving more room for the plants you keep.",
+    "translation": "每隔一株拔掉一株來間苗，讓留下來的小苗有更多空間。",
+    "reason": "目的是移除一部分苗株，讓留下來的苗不那麼擁擠。",
+    "other": [
+      [
+        "pack in",
+        "密集塞入"
+      ],
+      [
+        "add more plants to",
+        "為……再添苗"
+      ],
+      [
+        "crowd",
+        "擠滿"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The row of lettuce was too crowded, so I had to ___ the seedlings.",
+        "translation": "整排萵苣長得太密，我只好拔掉一部分幼苗。",
+        "reason": "目的是移除一部分苗株，讓留下來的苗不那麼擁擠。"
+      },
+      "cloze": {
+        "sentence": "Remove every other seedling to ___ the row, leaving more room for the plants you keep.",
+        "translation": "每隔一株拔掉一株來間苗，讓留下來的小苗有更多空間。",
+        "reason": "目的是移除一部分苗株，讓留下來的苗不那麼擁擠。"
+      }
+    },
+    "pairId": "thin-out-remove-some-plants-to-reduce-crowding-20261210-0300"
+  },
+  {
+    "id": "harden off:gradually-acclimate-a-plant-to-outdoor-conditions",
+    "word": "harden off",
+    "pos": "phr.",
+    "zh": "煉苗；讓室內或溫室育出的苗逐漸適應戶外",
+    "level": 5,
+    "kind": "phrasal",
+    "register": "neutral",
+    "pattern": "harden off seedlings；harden them off",
+    "studyExamples": [
+      [
+        "We need to harden off the seedlings.",
+        "我們得先讓幼苗慢慢適應戶外。"
+      ],
+      [
+        "The gardener chose to harden off the young plants on a sheltered porch before moving them to their permanent bed outside.",
+        "園丁先把幼株放在有遮蔽的門廊逐漸適應戶外，再移到戶外固定的苗床。"
+      ]
+    ],
+    "sentence": "If the seedlings have lived indoors all spring, ___ them gradually before transplanting them into a sunny bed.",
+    "translation": "如果幼苗整個春天都在室內生長，移到有陽光的苗床前，要先讓它們逐步適應戶外。",
+    "reason": "逐步延長戶外時間，是讓室內育出的苗適應新環境。",
+    "other": [
+      [
+        "dig up",
+        "挖起"
+      ],
+      [
+        "pot up",
+        "換栽到盆裡"
+      ],
+      [
+        "discard",
+        "丟棄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We took the pepper seedlings outside for slightly longer each day to ___ the young plants before moving them into the garden beds.",
+        "translation": "我們每天把甜椒小苗搬到戶外稍微久一點，讓它先適應戶外，再移栽到園裡。",
+        "reason": "逐步延長戶外時間，是讓室內育出的苗適應新環境。"
+      },
+      "cloze": {
+        "sentence": "If the seedlings have lived indoors all spring, ___ them gradually before transplanting them into a sunny bed.",
+        "translation": "如果幼苗整個春天都在室內生長，移到有陽光的苗床前，要先讓它們逐步適應戶外。",
+        "reason": "逐步延長戶外時間，是讓室內育出的苗適應新環境。"
+      }
+    },
+    "pairId": "harden-off-gradually-acclimate-a-plant-to-outdoor-conditions-20261210-0300"
+  },
+  {
+    "id": "prune back:trim-growth-by-cutting-branches-or-stems",
+    "word": "prune back",
+    "pos": "phr.",
+    "zh": "回剪；剪短枝條或莖",
+    "level": 5,
+    "kind": "phrasal",
+    "register": "neutral",
+    "pattern": "prune back a shrub；prune it back",
+    "studyExamples": [
+      [
+        "We should prune back this shrub.",
+        "我們應該把這叢灌木剪短。"
+      ],
+      [
+        "Before the path reopened, the grounds crew had to prune back the branches that reached across the gate at shoulder height.",
+        "步道重新開放前，維護人員得先剪短伸過入口、約在人肩膀高度的樹枝。"
+      ]
+    ],
+    "sentence": "Please ___ the shrub by cutting some of the longest stems down to half their length.",
+    "translation": "請把灌木回剪，把其中一些最長的枝條剪到原本的一半。",
+    "reason": "把仍留在植株上的枝條剪短，不是連根移除。",
+    "other": [
+      [
+        "water",
+        "澆水"
+      ],
+      [
+        "dig up",
+        "挖起"
+      ],
+      [
+        "fertilize",
+        "施肥"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The rose stems were blocking the steps, so we used shears to ___ the longest ones.",
+        "translation": "玫瑰枝條擋住臺階，我們就用剪刀把最長的那幾根剪短。",
+        "reason": "把仍留在植株上的枝條剪短，不是連根移除。"
+      },
+      "cloze": {
+        "sentence": "Please ___ the shrub by cutting some of the longest stems down to half their length.",
+        "translation": "請把灌木回剪，把其中一些最長的枝條剪到原本的一半。",
+        "reason": "把仍留在植株上的枝條剪短，不是連根移除。"
+      }
+    },
+    "pairId": "prune-back-trim-growth-by-cutting-branches-or-stems-20261210-0300"
+  },
+  {
+    "id": "set seed:produce-mature-seeds",
+    "word": "set seed",
+    "pos": "phr.",
+    "zh": "結籽；授粉後形成種子",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "allow a plant to set seed",
+    "studyExamples": [
+      [
+        "The plants may set seed soon.",
+        "這些植物可能快結籽了。"
+      ],
+      [
+        "We left the last few flowers in place so the plants could set seed and produce a new generation the following year.",
+        "我們留下最後幾朵花，讓植株能夠結籽，隔年再長出新一代。"
+      ]
+    ],
+    "sentence": "The botanist recorded how long each species took to ___ after pollination.",
+    "translation": "植物學家記錄每種植物授粉後需要多久才會結籽。",
+    "reason": "重點是授粉後長出成熟種子，而不是剛發芽或剛開花。",
+    "other": [
+      [
+        "sprout",
+        "發芽"
+      ],
+      [
+        "lose its leaves",
+        "落葉"
+      ],
+      [
+        "start to flower",
+        "開始開花"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We stopped removing flower heads in late summer so the poppies could ___.",
+        "translation": "夏末我們停止摘除花頭，好讓罌粟結籽。",
+        "reason": "重點是授粉後長出成熟種子，而不是剛發芽或剛開花。"
+      },
+      "cloze": {
+        "sentence": "The botanist recorded how long each species took to ___ after pollination.",
+        "translation": "植物學家記錄每種植物授粉後需要多久才會結籽。",
+        "reason": "重點是授粉後長出成熟種子，而不是剛發芽或剛開花。"
+      }
+    },
+    "pairId": "set-seed-produce-mature-seeds-20261210-0300"
+  },
+  {
+    "id": "in bloom:currently-producing-open-flowers",
+    "word": "in bloom",
+    "pos": "phr.",
+    "zh": "正在開花；花朵盛開",
+    "level": 5,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "be in bloom；come into bloom＝開始開花",
+    "studyExamples": [
+      [
+        "The roses are in bloom.",
+        "玫瑰正在盛開。"
+      ],
+      [
+        "Several apple trees were already in bloom when we visited the orchard, but the smaller trees beside the wall still had closed buds.",
+        "我們去果園時，有幾棵蘋果樹已經開花，牆邊較小的樹卻仍只有沒開的花苞。"
+      ]
+    ],
+    "sentence": "All the flowers on these bushes are wide open today. The bushes are ___ right now.",
+    "translation": "這些灌木上的花今天全都打開了，正是盛開的時候。",
+    "reason": "花朵已經打開，表示目前在開花。",
+    "other": [
+      [
+        "still in bud",
+        "還在含苞"
+      ],
+      [
+        "past flowering",
+        "花期已過"
+      ],
+      [
+        "without any blossoms",
+        "完全沒有花"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The cherry trees were ___, so the path was lined with pink blossoms.",
+        "translation": "櫻花樹正在盛開，步道旁開滿粉色櫻花。",
+        "reason": "花朵已經打開，表示目前在開花。"
+      },
+      "cloze": {
+        "sentence": "All the flowers on these bushes are wide open today. The bushes are ___ right now.",
+        "translation": "這些灌木上的花今天全都打開了，正是盛開的時候。",
+        "reason": "花朵已經打開，表示目前在開花。"
+      }
+    },
+    "pairId": "in-bloom-currently-producing-open-flowers-20261210-0300"
+  },
+  {
+    "id": "in leaf:having-developed-leaves",
+    "word": "in leaf",
+    "pos": "phr.",
+    "zh": "已長葉；有葉片覆蓋",
+    "level": 5,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "be in leaf；come into leaf＝開始長葉",
+    "studyExamples": [
+      [
+        "The oaks are in leaf again.",
+        "橡樹又長滿葉子了。"
+      ],
+      [
+        "We could see straight through the hedge earlier in the year, but now that it is in leaf the house is barely visible.",
+        "前一陣子還能一眼穿過樹籬看見屋子，如今樹籬長了葉，幾乎把屋子全遮住。"
+      ]
+    ],
+    "sentence": "The branches were bare last month, but green leaves now cover them all. The tree is ___.",
+    "translation": "上個月枝條還是光禿禿的，現在全被綠葉覆蓋，這棵樹已經長葉了。",
+    "reason": "枝條由裸露變成被新葉覆蓋，不需要有花。",
+    "other": [
+      [
+        "still bare",
+        "仍然光禿"
+      ],
+      [
+        "without leaves",
+        "沒有葉片"
+      ],
+      [
+        "losing its last leaves",
+        "最後幾片葉子正在掉落"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The maples were finally ___ in April, with fresh green leaves along every branch.",
+        "translation": "四月楓樹終於長葉了，每根枝條都長滿嫩綠葉片。",
+        "reason": "枝條由裸露變成被新葉覆蓋，不需要有花。"
+      },
+      "cloze": {
+        "sentence": "The branches were bare last month, but green leaves now cover them all. The tree is ___.",
+        "translation": "上個月枝條還是光禿禿的，現在全被綠葉覆蓋，這棵樹已經長葉了。",
+        "reason": "枝條由裸露變成被新葉覆蓋，不需要有花。"
+      }
+    },
+    "pairId": "in-leaf-having-developed-leaves-20261210-0300"
+  },
+  {
+    "id": "potting mix:growing-medium-for-potted-plants",
+    "word": "potting mix",
+    "pos": "phr.",
+    "zh": "盆栽培養土；栽培容器用的混合介質",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "fill a pot with potting mix",
+    "studyExamples": [
+      [
+        "This potting mix drains quickly.",
+        "這種盆栽培養土排水很快。"
+      ],
+      [
+        "The nursery used a light potting mix for the seedlings because ordinary garden soil was too heavy for the small containers.",
+        "育苗場給幼苗用質地輕的培養土，因為普通園土對這些小盆子來說太重。"
+      ]
+    ],
+    "sentence": "Fill the empty container with ___, a blend made for plants growing in pots rather than soil dug straight from the yard.",
+    "translation": "在空盆裡裝入盆栽培養土，也就是專為盆器栽種混配的介質，而不是直接從院子挖來的土。",
+    "reason": "材料經過調配，專供盆器裡的植物扎根生長。",
+    "other": [
+      [
+        "weedkiller",
+        "除草劑"
+      ],
+      [
+        "garden paving",
+        "園藝鋪面"
+      ],
+      [
+        "unmixed clay from the yard",
+        "直接從院子挖出、未混配的黏土"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "This bag of ___ contains ingredients selected for growing herbs in containers.",
+        "translation": "這袋盆栽培養土含有專為容器栽種香草選配的材料。",
+        "reason": "材料經過調配，專供盆器裡的植物扎根生長。"
+      },
+      "cloze": {
+        "sentence": "Fill the empty container with ___, a blend made for plants growing in pots rather than soil dug straight from the yard.",
+        "translation": "在空盆裡裝入盆栽培養土，也就是專為盆器栽種混配的介質，而不是直接從院子挖來的土。",
+        "reason": "材料經過調配，專供盆器裡的植物扎根生長。"
+      }
+    },
+    "pairId": "potting-mix-growing-medium-for-potted-plants-20261210-0300"
+  },
+  {
+    "id": "top dressing:material-applied-to-top-of-growing-soil",
+    "word": "top dressing",
+    "pos": "phr.",
+    "zh": "表施材料；鋪在土面的薄層材料",
+    "level": 6,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "apply a top dressing of compost",
+    "studyExamples": [
+      [
+        "The grass needs a top dressing.",
+        "這片草地需要在表面薄鋪一層材料。"
+      ],
+      [
+        "The groundskeeper applied a top dressing of compost and sand to the worn patch without digging up the surrounding grass.",
+        "場地管理員在磨損處薄鋪一層堆肥和沙，沒把周圍的草皮挖起來。"
+      ]
+    ],
+    "sentence": "Spread a thin ___ of organic matter across the soil surface, without working it into the earth below.",
+    "translation": "在土表鋪一薄層有機材料作為表施，不要把材料翻拌進下面的土。",
+    "reason": "材料只覆蓋土面一薄層，並未混進土裡。",
+    "other": [
+      [
+        "deep buried layer",
+        "深埋的一層"
+      ],
+      [
+        "watering system",
+        "灌溉裝置"
+      ],
+      [
+        "subsoil amendment mixed in below",
+        "拌入下層土的改良材料"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The gardener spread a ___ of fine compost over the surface without turning the soil.",
+        "translation": "園丁把細堆肥薄薄表施在土面上，沒有翻土。",
+        "reason": "材料只覆蓋土面一薄層，並未混進土裡。"
+      },
+      "cloze": {
+        "sentence": "Spread a thin ___ of organic matter across the soil surface, without working it into the earth below.",
+        "translation": "在土表鋪一薄層有機材料作為表施，不要把材料翻拌進下面的土。",
+        "reason": "材料只覆蓋土面一薄層，並未混進土裡。"
+      }
+    },
+    "pairId": "top-dressing-material-applied-to-top-of-growing-soil-20261210-0300"
+  },
+  {
+    "id": "ground cover:low-growing-plants-that-cover-soil",
+    "word": "ground cover",
+    "pos": "phr.",
+    "zh": "地被植物；覆蓋土表的低矮植物",
+    "level": 6,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "use low plants as ground cover",
+    "studyExamples": [
+      [
+        "The ivy provides ground cover.",
+        "常春藤把地面蓋住了。"
+      ],
+      [
+        "The designer planted low-growing thyme as ground cover between the stones, where tall plants would have obscured the edge of the path.",
+        "設計者在石頭間種了低矮的百里香作為地被；若改種高大的植物，反而會遮住步道邊緣。"
+      ]
+    ],
+    "sentence": "Under the large tree, low-growing violets provide ___ that protects the soil from heavy rain.",
+    "translation": "大樹下，低矮的紫羅蘭充當地被植物，讓土壤免受大雨沖刷。",
+    "reason": "重點是活的低矮植物覆蓋土壤，不是鋪硬質材料。",
+    "other": [
+      [
+        "stone paving",
+        "石材鋪面"
+      ],
+      [
+        "overhead canopy",
+        "上方的樹冠層"
+      ],
+      [
+        "metal fencing",
+        "金屬圍籬"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We planted creeping plants as ___ beneath the benches to hide the bare soil.",
+        "translation": "我們在長椅底下種匍匐植物作為地被，遮住裸土。",
+        "reason": "重點是活的低矮植物覆蓋土壤，不是鋪硬質材料。"
+      },
+      "cloze": {
+        "sentence": "Under the large tree, low-growing violets provide ___ that protects the soil from heavy rain.",
+        "translation": "大樹下，低矮的紫羅蘭充當地被植物，讓土壤免受大雨沖刷。",
+        "reason": "重點是活的低矮植物覆蓋土壤，不是鋪硬質材料。"
+      }
+    },
+    "pairId": "ground-cover-low-growing-plants-that-cover-soil-20261210-0300"
+  },
+  {
+    "id": "bare-root stock:nursery-plants-supplied-with-uncovered-roots",
+    "word": "bare-root stock",
+    "pos": "phr.",
+    "zh": "裸根苗；根部不帶土團販售的苗木",
+    "level": 6,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "order or plant bare-root stock",
+    "studyExamples": [
+      [
+        "We ordered bare-root stock.",
+        "我們訂了裸根苗。"
+      ],
+      [
+        "The orchard received its bare-root stock in a bundle, with each young tree labeled so its variety could be identified before planting.",
+        "果園收到一捆裸根苗，每棵小樹都貼了標籤，種下前就能分辨品種。"
+      ]
+    ],
+    "sentence": "The nursery sells these young trees without a pot or soil round their roots. Order them as ___.",
+    "translation": "苗圃出售這些幼樹時沒有盆，根周圍也不帶土；請以裸根苗的形式訂購。",
+    "reason": "苗木的根是裸露的，不隨盆土或根球交付。",
+    "other": [
+      [
+        "container-grown plants",
+        "盆栽苗"
+      ],
+      [
+        "trees with soil-wrapped roots",
+        "根部包土球的樹苗"
+      ],
+      [
+        "packaged seeds",
+        "袋裝種子"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We soaked the exposed roots of the ___ soon after the young trees arrived from the nursery.",
+        "translation": "苗圃的幼樹送到不久，我們就泡水讓裸根苗外露的根部吸水。",
+        "reason": "苗木的根是裸露的，不隨盆土或根球交付。"
+      },
+      "cloze": {
+        "sentence": "The nursery sells these young trees without a pot or soil round their roots. Order them as ___.",
+        "translation": "苗圃出售這些幼樹時沒有盆，根周圍也不帶土；請以裸根苗的形式訂購。",
+        "reason": "苗木的根是裸露的，不隨盆土或根球交付。"
+      }
+    },
+    "pairId": "bare-root-stock-nursery-plants-supplied-with-uncovered-roots-20261210-0300"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});
