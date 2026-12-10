@@ -679,6 +679,206 @@ export const legacyStudyExamples = {
       "Before transferring the money, verify the account number with the person receiving it.",
       "轉帳前，請向收款人核實帳號。"
     ]
+  },
+  "sustainable": {
+    "pattern": "sustainable + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The hotel switched to a more sustainable heating system that uses waste heat from its kitchen.",
+      "這家旅館改用更永續的暖氣系統，利用廚房排出的餘熱。"
+    ]
+  },
+  "interpret": {
+    "pattern": "interpret A as B",
+    "register": "一般用語",
+    "example": [
+      "Some readers interpret the locked gate as a symbol of exclusion.",
+      "有些讀者把上鎖的大門解讀為排斥的象徵。"
+    ]
+  },
+  "controversial": {
+    "pattern": "a controversial decision",
+    "register": "一般用語",
+    "example": [
+      "Closing the only public pool was a controversial decision in a town with so few places to swim.",
+      "在幾乎沒有地方游泳的小鎮，關閉唯一的公共游泳池是個有爭議的決定。"
+    ]
+  },
+  "evaluate": {
+    "pattern": "evaluate the effect of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The city will evaluate the effect of the new bus lanes before adding more of them.",
+      "市府會先評估新設公車專用道的成效，再決定是否增設。"
+    ]
+  },
+  "priority": {
+    "pattern": "make A a priority",
+    "register": "一般用語",
+    "example": [
+      "The clinic made shorter waiting times a priority after hearing from patients.",
+      "診所聽取病患意見後，把縮短候診時間列為優先事項。"
+    ]
+  },
+  "invoice": {
+    "pattern": "send an invoice for + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The photographer sent an invoice for the extra hour we booked.",
+      "攝影師針對我們加訂的一個小時寄來請款單。"
+    ]
+  },
+  "reimburse": {
+    "pattern": "reimburse + 人 + for + 費用",
+    "register": "一般用語",
+    "example": [
+      "Keep your parking receipt so the organizer can reimburse you for the fee.",
+      "請保留停車收據，這樣主辦方才能核銷你的停車費。"
+    ]
+  },
+  "inventory": {
+    "pattern": "take inventory",
+    "register": "一般用語",
+    "example": [
+      "We take inventory on Sunday nights, when the café is closed and nothing is being sold.",
+      "我們星期日晚上清點庫存，因為那時咖啡店已打烊，沒有商品售出。"
+    ]
+  },
+  "quotation": {
+    "pattern": "a quotation for + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The contractor gave us a quotation for replacing the kitchen floor.",
+      "承包商給了我們一份更換廚房地板的報價單。"
+    ]
+  },
+  "renew": {
+    "pattern": "renew + 訂閱或證件",
+    "register": "一般用語",
+    "example": [
+      "I have to renew my library card before I can borrow e-books again.",
+      "我得先更新借書證，才能再借電子書。"
+    ]
+  },
+  "empirical": {
+    "pattern": "empirical data",
+    "register": "一般用語",
+    "example": [
+      "We used empirical data from classroom observations to test the teaching model.",
+      "我們用課堂觀察取得的實證資料來檢驗這個教學模式。"
+    ]
+  },
+  "mitigate": {
+    "pattern": "mitigate the risk of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Planting shade trees can mitigate the risk of heat exhaustion at outdoor markets.",
+      "種植遮蔭樹可以降低戶外市集熱衰竭的風險。"
+    ]
+  },
+  "hypothesis": {
+    "pattern": "test a hypothesis",
+    "register": "一般用語",
+    "example": [
+      "To test her hypothesis, Lin grew identical plants under two different kinds of light.",
+      "為了檢驗自己的假說，林在兩種不同的光線下栽種相同的植物。"
+    ]
+  },
+  "correlate": {
+    "pattern": "correlate with + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Higher rents often correlate with shorter commutes in this city, but there are exceptions.",
+      "在這座城市，較高的房租往往和較短的通勤時間相關，但仍有例外。"
+    ]
+  },
+  "preliminary": {
+    "pattern": "preliminary + 名詞",
+    "register": "一般用語",
+    "example": [
+      "A preliminary inspection found moisture behind the wall, so we scheduled a more detailed assessment.",
+      "初步檢查發現牆後有水氣，因此我們安排了更詳細的評估。"
+    ]
+  },
+  "ambivalent": {
+    "pattern": "ambivalent about + 名詞／動名詞",
+    "register": "一般用語",
+    "example": [
+      "He felt ambivalent about moving abroad because he wanted the job but would miss his family.",
+      "他對搬到國外感到矛盾，因為他想要那份工作，卻又會想念家人。"
+    ]
+  },
+  "meticulous": {
+    "pattern": "keep meticulous records",
+    "register": "一般用語",
+    "example": [
+      "The beekeeper keeps meticulous records of each hive's health throughout the winter.",
+      "養蜂人整個冬天都仔細記錄每個蜂箱的健康狀況。"
+    ]
+  },
+  "refute": {
+    "pattern": "refute a claim",
+    "register": "一般用語",
+    "example": [
+      "A dated photograph helped refute the claim that the sculpture had never left the museum.",
+      "一張標有日期的照片有助於駁斥這座雕像從未離開博物館的說法。"
+    ]
+  },
+  "candid": {
+    "pattern": "be candid about + 名詞",
+    "register": "一般用語",
+    "example": [
+      "In the interview, she was candid about the mistakes she made as a new manager.",
+      "她在訪談中坦率談到自己剛當主管時犯的錯。"
+    ]
+  },
+  "undermine": {
+    "pattern": "undermine trust in + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Repeated changes to the promised deadline can undermine trust in the project team.",
+      "一再更改承諾的期限，可能逐漸削弱大家對專案團隊的信任。"
+    ]
+  },
+  "ubiquitous": {
+    "pattern": "become ubiquitous",
+    "register": "一般用語",
+    "example": [
+      "QR codes became ubiquitous in local restaurants after many owners adopted digital menus.",
+      "許多店家採用數位菜單後，QR 碼在當地餐廳變得隨處可見。"
+    ]
+  },
+  "exacerbate": {
+    "pattern": "exacerbate a problem",
+    "register": "一般用語",
+    "example": [
+      "Removing the shade trees could exacerbate the heat problem in the school courtyard.",
+      "移除遮蔭的樹木可能使校園中庭過熱的問題更嚴重。"
+    ]
+  },
+  "epistemology": {
+    "pattern": "a question in epistemology",
+    "register": "一般用語",
+    "example": [
+      "Whether a lucky guess counts as knowledge is a question in epistemology.",
+      "碰巧猜對是否算作知識，是知識論中的一個問題。"
+    ]
+  },
+  "intractable": {
+    "pattern": "an intractable problem",
+    "register": "一般用語",
+    "example": [
+      "The drainage problem seemed intractable until engineers traced it to a buried pipe.",
+      "排水問題看似難以解決，直到工程師發現原因出在一條埋在地下的管線。"
+    ]
+  },
+  "ameliorate": {
+    "pattern": "ameliorate + 不良情況",
+    "register": "一般用語",
+    "example": [
+      "Better sound insulation could ameliorate conditions for tenants who live above the rehearsal space.",
+      "改善隔音可以讓排練場上方住戶的居住條件變好。"
+    ]
   }
 };
 
