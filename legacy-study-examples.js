@@ -1455,6 +1455,166 @@ export const legacyStudyExamples = {
       "We were aghast at the damage the storm had done to the community theater.",
       "看到暴風雨把社區劇場破壞得那麼嚴重，我們大感震驚。"
     ]
+  },
+  "dismiss": {
+    "pattern": "dismiss A as B",
+    "register": "一般用語",
+    "example": [
+      "The editor dismissed the complaint as a misunderstanding until a second reader reported the same problem.",
+      "編輯起初把投訴當成誤會，直到另一位讀者也反映同樣的問題。"
+    ]
+  },
+  "contract": {
+    "pattern": "contract as + 子句",
+    "register": "一般用語",
+    "example": [
+      "The metal ring contracted as it cooled, making it harder to slide off the pipe.",
+      "金屬環冷卻時收縮，因此更難從管子上取下來。"
+    ]
+  },
+  "facilitate": {
+    "pattern": "facilitate + 流程",
+    "register": "一般用語",
+    "example": [
+      "The new ramp will facilitate the movement of equipment between the theater and the loading area.",
+      "新斜坡會讓器材更容易在劇場和裝卸區之間搬運。"
+    ]
+  },
+  "foster": {
+    "pattern": "foster + 能力或關係",
+    "register": "一般用語",
+    "example": [
+      "The teacher used open-ended questions to foster curiosity about the natural world.",
+      "老師用開放式問題培養學生對自然世界的好奇心。"
+    ]
+  },
+  "affordable": {
+    "pattern": "affordable for + 人",
+    "register": "一般用語",
+    "example": [
+      "The city plans to make swimming lessons affordable for families on a tight budget.",
+      "市府計畫讓預算吃緊的家庭也負擔得起游泳課。"
+    ]
+  },
+  "airfare": {
+    "pattern": "include airfare",
+    "register": "一般用語",
+    "example": [
+      "The conference fee does not include airfare, so participants must arrange their own flights.",
+      "研討會費用不包含機票，與會者須自行安排班機。"
+    ]
+  },
+  "aisle": {
+    "pattern": "walk down the aisle",
+    "register": "一般用語",
+    "example": [
+      "I walked down the cereal aisle twice before I spotted the oatmeal on the bottom shelf.",
+      "我在早餐穀片區的走道來回找了兩趟，才看到最下層的燕麥片。"
+    ]
+  },
+  "amenity": {
+    "pattern": "an amenity for + 使用者",
+    "register": "一般用語",
+    "example": [
+      "The bike repair station is a useful amenity for commuters who pass through the plaza.",
+      "自行車維修站對經過廣場的通勤族而言，是一項方便的設施。"
+    ]
+  },
+  "amplitude": {
+    "pattern": "measure the amplitude of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The technician measured the amplitude of the vibrations before and after tightening the bolts.",
+      "技師在鎖緊螺栓前後，分別量測了振動的振幅。"
+    ]
+  },
+  "analogy": {
+    "pattern": "draw an analogy between A and B",
+    "register": "一般用語",
+    "example": [
+      "The coach drew an analogy between a relay race and a newsroom, where each person hands work to the next.",
+      "教練拿接力賽類比新聞編輯室，說明每個人如何把工作交到下一個人手上。"
+    ]
+  },
+  "appendix": {
+    "pattern": "in an appendix to + 報告",
+    "register": "一般用語",
+    "example": [
+      "Detailed maps of the survey area are included in an appendix to the environmental study.",
+      "調查區域的詳細地圖收錄在環境研究的附錄中。"
+    ]
+  },
+  "arbitrary": {
+    "pattern": "seem arbitrary",
+    "register": "一般用語",
+    "example": [
+      "The order of the presentations seemed arbitrary because it followed neither the speakers' names nor their topics.",
+      "簡報順序看起來沒有明確依據，既不是按講者姓名，也不是按主題排列。"
+    ]
+  },
+  "amply": {
+    "pattern": "be amply rewarded",
+    "register": "一般用語",
+    "example": [
+      "Her patience was amply rewarded when the shy students began volunteering to speak.",
+      "原本害羞的學生開始主動發言，她的耐心得到了充分回報。"
+    ]
+  },
+  "antics": {
+    "pattern": "someone's antics",
+    "register": "一般用語",
+    "example": [
+      "The actor's backstage antics made it difficult for the rest of the cast to keep a straight face.",
+      "那名演員在後台的滑稽舉動，讓其他演員很難忍住不笑。"
+    ]
+  },
+  "antiquated": {
+    "pattern": "an antiquated + 制度或設備",
+    "register": "一般用語",
+    "example": [
+      "The museum abandoned its antiquated booking system, which could only handle reservations by fax.",
+      "博物館停用了過時的預約系統，因為它只能透過傳真處理訂位。"
+    ]
+  },
+  "appalling": {
+    "pattern": "appalling + 情況或品質",
+    "register": "一般用語",
+    "example": [
+      "The report documented appalling living conditions, including rooms with no heat or running water.",
+      "報告記錄了駭人的居住條件，包括沒有暖氣或自來水的房間。"
+    ]
+  },
+  "allegory": {
+    "pattern": "an allegory for + 抽象概念",
+    "register": "一般用語",
+    "example": [
+      "In the film, the house that grows smaller whenever its owner lies becomes an allegory for the cost of dishonesty.",
+      "在這部電影裡，屋主每說一次謊，房子就會縮小，藉此象徵不誠實的代價。"
+    ]
+  },
+  "allot": {
+    "pattern": "allot + 數量 + to + 對象",
+    "register": "一般用語",
+    "example": [
+      "The organizers allotted two tables to each school so every team could display its projects.",
+      "主辦方分配兩張桌子給每所學校，讓各隊都能展示自己的作品。"
+    ]
+  },
+  "allusion": {
+    "pattern": "an allusion to + 作品或事件",
+    "register": "一般用語",
+    "example": [
+      "Calling their narrow escape an odyssey was an allusion to a famous story about a long journey home.",
+      "把驚險脫困的經過稱為一場「奧德賽」，是在暗指一則關於漫長歸途的著名故事。"
+    ]
+  },
+  "amorphous": {
+    "pattern": "an amorphous collection of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The first draft was an amorphous collection of notes until the writer organized it around one central question.",
+      "初稿只是結構鬆散的一堆筆記，直到作者把內容圍繞一個核心問題重新整理。"
+    ]
   }
 };
 
