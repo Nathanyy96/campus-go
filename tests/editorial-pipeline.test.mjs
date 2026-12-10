@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {compileEditorial,runEditorialCompiler} from '../scripts/compile-editorial.mjs';
+import {compileEditorial,runEditorialCompiler,renderEditorialRuntime} from '../scripts/compile-editorial.mjs';
 
 const original='Campus English 原創';
 const entry=(word='take place',slug='happen')=>({
@@ -107,4 +107,24 @@ test('CLI roundtrip generates a deterministic module and rejects stale data',asy
   }]));
   await assert.rejects(runEditorialCompiler(root),/duplicate editorial sentences/);
   assert.equal(await readFile(dest,'utf8'),originalText);
+});
+
+test('大型同欄位詞庫減少重複欄名，重建物件和備用欄位不變',async()=>{
+  const rows=Array.from({length:200},(_,i)=>({senseId:'s:'+i,headword:'字'+i,longUsageLabel:'原創搭配',choices:[i,false,null]}));
+  const metadata={old:{level:2}},pending=['later'];
+  const render=rows=>renderEditorialRuntime({rows,metadata,pending});
+  const data=source=>'data:text/javascript;base64,'+Buffer.from(source).toString('base64');
+  const optimized=render(rows);
+  assert.match(optimized,/const rowKeys/);
+  const run=await import(data(optimized));
+  assert.deepEqual(run.editorialRows,rows);
+  assert.equal(Object.getPrototypeOf(run.editorialMetadata),null);
+  assert.deepEqual({...run.editorialMetadata},metadata);
+  assert.deepEqual(run.editorialPending,pending);
+  assert.ok(Buffer.byteLength(optimized)<Buffer.byteLength(JSON.stringify(rows)));
+  for (const mixed of [[], [...rows,{different:true}], [...rows,{...rows[0],headword:undefined}]]) {
+    const s=render(mixed);
+    assert.doesNotMatch(s,/const rowKeys/);
+    assert.deepEqual((await import(data(s))).editorialRows,JSON.parse(JSON.stringify(mixed)));
+  }
 });
