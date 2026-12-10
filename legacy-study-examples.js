@@ -1039,6 +1039,22 @@ export const legacyStudyExamples = {
       "It is risky to extrapolate from one unusually busy weekend when planning staff schedules for the whole summer.",
       "在規劃整個夏天的人力班表時，只根據一個異常忙碌的週末來推估，風險很高。"
     ]
+  },
+  "ad lib": {
+    "pattern": "speak / sing ad lib",
+    "register": "一般用語",
+    "example": [
+      "The singer performed the last verse ad lib.",
+      "歌手即興演唱了最後一段歌詞。"
+    ]
+  },
+  "ad-lib": {
+    "pattern": "ad-lib a line / ad-lib a response",
+    "register": "一般用語",
+    "example": [
+      "Our guide had to ad-lib a response when a visitor asked about an unmarked painting.",
+      "有訪客問起一幅沒有標示的畫時，導覽員只好即興回答。"
+    ]
   }
 };
 
