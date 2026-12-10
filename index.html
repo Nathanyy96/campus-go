@@ -112,9 +112,11 @@ const app=document.querySelector('#app'),nav=document.querySelector('#nav');
 const optionsLevels=(selection=level)=>['全部級別',...levels].map((l,i)=>'<option value="'+i+'" '+(selection===i?'selected':'')+'>'+l+'</option>').join('');
 const isExpression=w=>!!w.kind&&w.kind!=='word';
 const groupKey=text=>text.normalize('NFKC').replace(/[’‘]/g,"'").trim().replace(/\s+/g,' ').toLowerCase();
+const spellingVariants=new Map([['under way','underway'],['ad-lib','ad lib']]);
+const dictionaryKey=word=>{const key=groupKey(word);return spellingVariants.get(key)??key;};
 const dictGroups=new Map();
-for(const w of words){const k=groupKey(w.word);if(!dictGroups.has(k))dictGroups.set(k,[]);dictGroups.get(k).push(w);}
-const vocabGroups=[...dictGroups].map(([key,senses])=>({key,senses,head:senses[0].word,expression:senses.every(isExpression)}))
+for(const w of words){const k=dictionaryKey(w.word);if(!dictGroups.has(k))dictGroups.set(k,[]);dictGroups.get(k).push(w);}
+const vocabGroups=[...dictGroups].map(([key,senses])=>({key,senses,head:senses.some(w=>w.word===key)?key:senses[0].word,expression:senses.every(isExpression)}))
   .sort((a,b)=>Number(a.expression)-Number(b.expression));
 const expressionStart=vocabGroups.findIndex(g=>g.expression);
 const posLabels={
@@ -127,11 +129,11 @@ const displayPos=w=>w.pos==='phr.' ? ({phrasal:'動詞片語',idiom:'慣用語',
 function vocabResults(selection,term){
   const exact=groupKey(term);
   const hits=section=>section.flatMap(g=>{
-    const wordMatch=g.key.includes(exact);
+    const wordMatch=g.senses.some(w=>groupKey(w.word).includes(exact));
     const matching=g.senses.filter(w=>(!selection||w.level===selection)&&
       (wordMatch||[w.zh,w.pattern,w.pos,displayPos(w)].some(text=>groupKey(text??'').includes(exact))));
     return matching.length?[{...g,matching:new Set(matching.map(senseKey))}]:[];
-  }).sort((a,b)=>(a.key===exact?0:a.key.startsWith(exact)?1:2)-(b.key===exact?0:b.key.startsWith(exact)?1:2));
+  }).sort((a,b)=>(a.senses.some(w=>groupKey(w.word)===exact)?0:a.key.startsWith(exact)?1:2)-(b.senses.some(w=>groupKey(w.word)===exact)?0:b.key.startsWith(exact)?1:2));
   return [...hits(vocabGroups.slice(0,expressionStart<0?undefined:expressionStart)),
           ...(expressionStart<0?[]:hits(vocabGroups.slice(expressionStart)))];
 }
@@ -140,7 +142,7 @@ function studyNotes(input){
   const w=withLegacyStudyExamples(input,senseKey(input));
   const id=senseKey(w), attrs='data-sense-examples="'+esc(id)+'"'+(openSenseExamples.has(id)?' open':'');
   if(w.studyExamples)return '<div class="usage">'+(hide?'':'<p><strong>常用搭配／用法：</strong>'+esc(w.pattern)+'</p><small class="muted">語域：'+esc(w.register)+'</small>')+'<details '+attrs+'><summary>例句（短句＋長句）</summary>'+w.studyExamples.map(([en,zh],i)=>'<p><strong>'+(i===0?'短例句':'長例句')+'</strong><br><span lang="en">'+esc(en)+'</span>'+(hide?'':'<br><span class="translation">'+esc(zh)+'</span>')+'</p>').join('')+'</details></div>';
-  return '<details '+attrs+'><summary>例句</summary>'+contexts(w).map(x=>'<p><span lang="en">'+esc(x.sentence.replace('___',w.word))+'</span>'+(hide?'':'<br><span class="translation">'+esc(x.translation)+'</span>')+'</p>').join('')+'</details>';
+  return '<details '+attrs+'><summary>例句（'+contexts(w).length+' 組）</summary>'+contexts(w).map(x=>'<p><span lang="en">'+esc(x.sentence.replace('___',w.word))+'</span>'+(hide?'':'<br><span class="translation">'+esc(x.translation)+'</span>')+'</p>').join('')+'</details>';
 }
 function renderVocabGroup(g,activeFilter){
   const {key:groupId,head,senses,matching}=g;
@@ -152,7 +154,7 @@ function renderVocabGroup(g,activeFilter){
   return '<article class="headword-card" data-headword="'+esc(groupId)+'"><header class="headword-head"><div><h3 lang="en">'+esc(head)+'</h3><p class="headword-meta">'+senses.length+' 義項'+(mixed?' · 已掌握 '+handled+'/'+senses.length:'')+(levelList.length>1?' · 跨級詞條':'')+'</p></div>'+groupButtons+'</header><ol class="sense-list">'+senses.map((w,i)=>{
     const id=senseKey(w),known=isKnown(w),bookmarked=state.bookmarks.includes(id);
     const label=esc(head+'，第 '+(i+1)+' 義');
-    return '<li class="sense-row" data-sense-row="'+esc(id)+'"><div class="sense-index" aria-hidden="true">'+(i+1)+'</div><div class="sense-content"><div class="sense-meta"><span class="sense-pos">'+esc(displayPos(w))+'</span><span>'+esc(levels[w.level-1])+'</span><span>'+ (known?'已會 · 略過練習':mastered(w)?'已掌握':'學習中')+'</span>'+(activeFilter&&mixed&&matching.size<senses.length&&matching.has(id)?'<span class="sense-match">符合篩選</span>':'')+'</div><p class="sense-gloss">'+(hide?'••••••':esc(w.zh))+'</p>'+studyNotes(w)+'</div><div class="sense-tools"><button data-book="'+esc(id)+'" aria-pressed="'+bookmarked+'" aria-label="收藏：'+label+'">'+(bookmarked?'★ 已收藏':'☆ 收藏')+'</button><button data-known="'+esc(id)+'" aria-label="'+(known?'加回練習：':'已會，略過：')+label+'">'+(known?'加回練習':'已會，略過')+'</button><button class="sense-practice" data-sense="'+esc(id)+'" aria-label="練習此義：'+label+'" '+(known?'disabled':'')+'>練習此義</button></div></li>';
+    return '<li class="sense-row" data-sense-row="'+esc(id)+'"><div class="sense-index" aria-hidden="true">'+(i+1)+'</div><div class="sense-content"><div class="sense-meta"><span class="sense-pos">'+esc((w.word===head?'':w.word+' · ')+displayPos(w))+'</span><span>'+esc(levels[w.level-1])+'</span><span>'+ (known?'已會 · 略過練習':mastered(w)?'已掌握':'學習中')+'</span>'+(activeFilter&&mixed&&matching.size<senses.length&&matching.has(id)?'<span class="sense-match">符合篩選</span>':'')+'</div><p class="sense-gloss">'+(hide?'••••••':esc(w.zh))+'</p>'+studyNotes(w)+'</div><div class="sense-tools"><button data-book="'+esc(id)+'" aria-pressed="'+bookmarked+'" aria-label="收藏：'+label+'">'+(bookmarked?'★ 已收藏':'☆ 收藏')+'</button><button data-known="'+esc(id)+'" aria-label="'+(known?'加回練習：':'已會，略過：')+label+'">'+(known?'加回練習':'已會，略過')+'</button><button class="sense-practice" data-sense="'+esc(id)+'" aria-label="練習此義：'+label+'" '+(known?'disabled':'')+'>練習此義</button></div></li>';
   }).join('')+'</ol></article>';
 }
 function go(p){focusSense=null;focusWord=null;if(p==='practice')level=state.startLevel;else if(p==='vocab')level=vocabLevel;else if(p!==page)level=0;if(p==='vocab'&&p!==page)vocabPage=0;page=p;reviewMode=false;q=null;answered=false;render();}
@@ -172,7 +174,7 @@ function renderLobby() {
   const wrong = activeWrong().length;
   const accuracy = state.attempts ? Math.round(100 * state.correct / state.attempts) + '%' : '尚未答題';
   const shortcuts = [
-    ['vocab', '查單字', formatCount.format(groups.size) + ' 個詞頭'],
+    ['vocab', '查單字', formatCount.format(dictGroups.size) + ' 張詞卡'],
     ['review', '複習中心', due + ' 個到期 · ' + wrong + ' 個錯題義項'],
   ];
   const arrow = '<span class="lobby-arrow" aria-hidden="true">→</span>';
@@ -239,7 +241,7 @@ function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.fl
 function newQuestion(){
   answered=false;
   const due=reviewMode==='due'?new Set(activeDue().map(senseKey)):null;
-  let a=words.filter(w=>!isKnown(w)&& (focusSense?senseKey(w)===focusSense:focusWord?groupKey(w.word)===focusWord:(!level||w.level===level))&&
+  let a=words.filter(w=>!isKnown(w)&& (focusSense?senseKey(w)===focusSense:focusWord?dictionaryKey(w.word)===focusWord:(!level||w.level===level))&&
     (due?due.has(senseKey(w)):reviewMode==='wrong'?state.wrong.includes(senseKey(w)):true));
   if(!a.length){q=null;return;}
   const prior=q?senseKey(q.w):null;

@@ -879,6 +879,166 @@ export const legacyStudyExamples = {
       "Better sound insulation could ameliorate conditions for tenants who live above the rehearsal space.",
       "改善隔音可以讓排練場上方住戶的居住條件變好。"
     ]
+  },
+  "consistent": {
+    "pattern": "consistent with + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The figures in the summary are consistent with the numbers in the appendix.",
+      "摘要中的數字和附錄裡的數據一致。"
+    ]
+  },
+  "reinforce": {
+    "pattern": "reinforce a habit",
+    "register": "一般用語",
+    "example": [
+      "A reminder by the front door helped reinforce the habit of taking a reusable bag.",
+      "放在大門旁的提醒，有助於強化出門帶環保袋的習慣。"
+    ]
+  },
+  "constraint": {
+    "pattern": "a constraint on + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The height limit was a major constraint on the design of the new library.",
+      "高度限制是新圖書館設計的一項主要限制條件。"
+    ]
+  },
+  "implicit": {
+    "pattern": "an implicit assumption",
+    "register": "一般用語",
+    "example": [
+      "The schedule rests on an implicit assumption that every volunteer can work on weekends.",
+      "這份排班表有個未明說的假設，也就是每位志工週末都能來。"
+    ]
+  },
+  "shipment": {
+    "pattern": "a shipment of + 貨物",
+    "register": "一般用語",
+    "example": [
+      "A shipment of replacement parts arrived just before the factory ran out.",
+      "工廠的備用零件快用完時，一批替換零件正好送到。"
+    ]
+  },
+  "available": {
+    "pattern": "available for + 用途",
+    "register": "一般用語",
+    "example": [
+      "Two desks are available for rent on the second floor of the building.",
+      "這棟大樓二樓有兩張辦公桌可供出租。"
+    ]
+  },
+  "authorize": {
+    "pattern": "authorize + 人 + to + 原形動詞",
+    "register": "一般用語",
+    "example": [
+      "The owner must authorize the agent to sign the agreement on her behalf.",
+      "屋主必須授權代理人代她簽署協議。"
+    ]
+  },
+  "attendee": {
+    "pattern": "each attendee",
+    "register": "一般用語",
+    "example": [
+      "Each attendee received a link to the recording after the workshop ended.",
+      "工作坊結束後，每位與會者都收到錄影連結。"
+    ]
+  },
+  "methodology": {
+    "pattern": "describe the methodology",
+    "register": "一般用語",
+    "example": [
+      "The report describes the methodology so another team can repeat the survey under the same conditions.",
+      "這份報告說明研究方法，讓另一個團隊能在相同條件下重做調查。"
+    ]
+  },
+  "subsequent": {
+    "pattern": "in a subsequent + 名詞",
+    "register": "一般用語",
+    "example": [
+      "In a subsequent interview, the coach explained why she had changed the lineup.",
+      "在後來的一次訪談中，教練解釋了她更換陣容的原因。"
+    ]
+  },
+  "infer": {
+    "pattern": "infer A from B",
+    "register": "一般用語",
+    "example": [
+      "From the empty shelves and the long line, we could infer that the sale had drawn a crowd.",
+      "從空蕩的貨架和長長的隊伍，我們可以推斷這次特賣吸引了不少人。"
+    ]
+  },
+  "variable": {
+    "pattern": "control a variable",
+    "register": "一般用語",
+    "example": [
+      "We controlled one variable by giving every plant the same amount of water.",
+      "我們讓每株植物得到一樣多的水，以控制其中一個變數。"
+    ]
+  },
+  "discrepancy": {
+    "pattern": "a discrepancy between A and B",
+    "register": "一般用語",
+    "example": [
+      "The teacher noticed a discrepancy between the attendance sheet and the number of students in the room.",
+      "老師發現出席表上的人數和教室裡的實際人數不一致。"
+    ]
+  },
+  "tenuous": {
+    "pattern": "a tenuous link",
+    "register": "一般用語",
+    "example": [
+      "The article makes a tenuous link between the two traditions without citing any historical records.",
+      "這篇文章把兩項傳統勉強連在一起，卻沒有引證任何歷史紀錄。"
+    ]
+  },
+  "scrutinize": {
+    "pattern": "scrutinize + 資料或細節",
+    "register": "一般用語",
+    "example": [
+      "Before signing, we took the time to scrutinize the clauses about late payments.",
+      "簽約前，我們花時間仔細審查關於逾期付款的條款。"
+    ]
+  },
+  "coherent": {
+    "pattern": "a coherent explanation",
+    "register": "一般用語",
+    "example": [
+      "Nora turned a pile of notes into a coherent explanation of what had happened that afternoon.",
+      "諾拉把一堆筆記整理成連貫的說明，交代那天下午發生了什麼事。"
+    ]
+  },
+  "prerogative": {
+    "pattern": "the prerogative of + 人或機構",
+    "register": "一般用語",
+    "example": [
+      "Deciding which cases to hear is the prerogative of the appeals panel under the new rules.",
+      "依新規定，決定受理哪些案件是申訴委員會的專屬權力。"
+    ]
+  },
+  "equivocal": {
+    "pattern": "an equivocal answer",
+    "register": "一般用語",
+    "example": [
+      "The director gave an equivocal answer that left us unsure whether the exhibition would go ahead.",
+      "館長的回答模稜兩可，我們仍不確定展覽會不會如期舉行。"
+    ]
+  },
+  "perpetuate": {
+    "pattern": "perpetuate a myth",
+    "register": "一般用語",
+    "example": [
+      "The documentary repeated a popular myth and may have helped perpetuate it among viewers.",
+      "這部紀錄片重述一個流傳甚廣的迷思，可能使它繼續在觀眾之間流傳。"
+    ]
+  },
+  "extrapolate": {
+    "pattern": "extrapolate from + 資料",
+    "register": "一般用語",
+    "example": [
+      "It is risky to extrapolate from one unusually busy weekend when planning staff schedules for the whole summer.",
+      "在規劃整個夏天的人力班表時，只根據一個異常忙碌的週末來推估，風險很高。"
+    ]
   }
 };
 
