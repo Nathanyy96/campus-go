@@ -1855,7 +1855,13 @@ export const legacyStudyExamples = {
       "The empire sought to annex the valley.",
       "帝國企圖吞併那片山谷。"
     ]
-  }
+  },
+  "float": {"pattern":"float on + 水面或其他液體","register":"一般用語","example":["A few petals floated on the surface of the tea.","幾片花瓣浮在茶面上。"]},
+  "fold": {"pattern":"fold + 物品；fold A into B（把 A 摺成 B）","register":"一般用語","example":["Fold the blanket into a square before putting it away.","把毯子摺成正方形再收起來。"]},
+  "strand": {"pattern":"a strand of + 線、頭髮等細長物","register":"一般用語","example":["She brushed a loose strand of hair out of her eyes.","她把垂到眼前的一縷頭髮撥開。"]},
+  "thread": {"pattern":"a spool of thread（一捲縫紉線）","register":"一般用語","example":["A spool of red thread rolled off the sewing table.","一捲紅線從縫紉桌上滾了下去。"]},
+  "article": {"pattern":"an article about / on + 主題","register":"一般用語","example":["The magazine published an article on how libraries lend tools.","那本雜誌刊出一篇關於圖書館如何出借工具的文章。"]},
+  "bill": {"pattern":"pay the bill；an itemized bill（逐項列出的帳單）","register":"一般用語","example":["The hotel emailed me the bill after I checked out.","退房後，飯店把帳單寄到我的電子郵件。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
