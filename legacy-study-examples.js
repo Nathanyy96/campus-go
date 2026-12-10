@@ -1878,7 +1878,28 @@ export const legacyStudyExamples = {
   "figure": {"pattern":"a figure for + 統計項目；the latest figures","register":"一般及統計用語","example":["The latest unemployment figure is lower than expected.","最新的失業率數字比預期低。"]},
   "premium": {"pattern":"an insurance premium；pay a premium each month","register":"保險用語","example":["The annual premium for their home insurance rose in June.","他們的住宅保險年繳保費在六月調漲了。"]},
   "active": {"pattern":"active in + 組織／活動；an active member","register":"一般用語","example":["He is active in the community garden and helps organize the spring planting.","他積極參與社區菜園的活動，還協助籌辦春季種植。"]},
-  "authority": {"pattern":"have the authority to + 動詞","register":"一般及正式用語","example":["The supervisor has the authority to close the pool during a storm.","遇到暴風雨時，主管有權關閉游泳池。"]}
+  "authority": {"pattern":"have the authority to + 動詞","register":"一般及正式用語","example":["The supervisor has the authority to close the pool during a storm.","遇到暴風雨時，主管有權關閉游泳池。"]},
+  "base": {"pattern":"a broad base；the base of a lamp","register":"一般用語","example":["The glass vase has a thick base that keeps it steady.","玻璃花瓶有厚實的底座，所以放得很穩。"]},
+  "block": {"pattern":"block the door / road / view","register":"一般用語","example":["A delivery truck blocked our view of the stage.","一輛送貨卡車擋住了我們看舞臺的視線。"]},
+  "blow": {"pattern":"the wind blows；blow through an opening","register":"一般用語","example":["An icy wind blew through the open window.","一陣刺骨的冷風吹進敞開的窗戶。"]},
+  "branch": {"pattern":"a local branch；a branch of a bank","register":"商業及金融","example":["Please collect your bank card at the branch on Oak Street.","請到橡樹街的分行領取你的銀行卡。"]},
+  "bridge": {"pattern":"cross a bridge；a bridge over a river","register":"一般用語","example":["We crossed the footbridge to reach the park.","我們走過行人橋到公園。"]},
+  "brush": {"pattern":"a soft brush；use a brush to + 動詞","register":"一般用語","example":["The painter rinsed her brushes at the end of the day.","一天工作結束後，畫家把畫筆洗乾淨。"]},
+  "burn": {"pattern":"burn slowly / brightly","register":"一般用語","example":["The candle burned for two hours before it went out.","那根蠟燭燃燒了兩小時才熄滅。"]},
+  "button": {"pattern":"press / push a button","register":"一般用語","example":["Press the blue button to start the washing machine.","按下藍色按鈕啟動洗衣機。"]},
+  "cabinet": {"pattern":"a kitchen cabinet；a filing cabinet","register":"一般用語","example":["She locked the spare keys in a metal cabinet.","她把備用鑰匙鎖進一個金屬櫃。"]},
+  "channel": {"pattern":"a TV channel；change the channel","register":"一般及媒體","example":["A local channel broadcasts the school games every Friday.","當地一個電視頻道每星期五轉播校際比賽。"]},
+  "climate": {"pattern":"a dry / mild climate","register":"一般及自然科學","example":["Olive trees grow well in a warm Mediterranean climate.","橄欖樹在溫暖的地中海型氣候中長得很好。"]},
+  "discharge": {"pattern":"discharge water into + 地點","register":"正式及技術用語","example":["The facility discharges its treated wastewater through a separate pipe.","這座設施經由一條獨立的管線排放處理過的廢水。"]},
+  "fashion": {"pattern":"in fashion；come back into fashion","register":"一般用語","example":["Denim jackets were back in fashion that spring.","那年春天，牛仔外套又流行起來。"]},
+  "fault": {"pattern":"be someone’s fault；admit fault","register":"一般用語","example":["It wasn’t her fault that the bus arrived late.","公車晚到並不是她的錯。"]},
+  "feature": {"pattern":"a useful feature；a feature of + 產品","register":"一般用語","example":["A new feature lets you save the receipt as a PDF.","新功能讓你可以把收據存成 PDF。"]},
+  "fence": {"pattern":"a wooden fence；a fence around a yard","register":"一般用語","example":["The dog watched us from behind a white fence.","那隻狗在一道白色圍欄後面看著我們。"]},
+  "frame": {"pattern":"a picture frame；a wooden frame","register":"一般用語","example":["We bought a plain frame for the photograph.","我們買了一個樣式簡單的相框來放那張照片。"]},
+  "function": {"pattern":"the main function of + 物品","register":"一般用語","example":["The function of a filter is to remove unwanted particles.","濾網的功能是去除不需要的微粒。"]},
+  "gap": {"pattern":"a gap between A and B；leave a gap","register":"一般用語","example":["Leave a small gap between the boxes so air can circulate.","箱子之間留一點縫隙，讓空氣可以流通。"]},
+  "gear": {"pattern":"a worn gear；the teeth of a gear","register":"技術用語","example":["A broken gear stopped the clock from ticking.","一個齒輪壞了，時鐘就停止走動了。"]},
+  "gesture": {"pattern":"a hand gesture；make a gesture","register":"一般用語","example":["The referee made a gesture for the players to move back.","裁判做了個手勢，示意球員往後退。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
