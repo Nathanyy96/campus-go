@@ -3760,6 +3760,544 @@ const overlay = w => {
 };
 // 正式站逐筆複審：只覆蓋已驗證的欄位，不改既有義項 ID、題序或本機存檔。
 const reviewedCorrections = {
+  "accord": {
+    "pattern": "sign / reach an accord",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The accord gave both clubs access to the hall.",
+        "協議讓兩個社團都能使用會堂。"
+      ],
+      [
+        "After weeks of negotiations, the two councils signed an accord to share maintenance costs.",
+        "兩個議會協商數週後，簽協議分攤維修費。"
+      ]
+    ]
+  },
+  "accuse": {
+    "pattern": "accuse + someone + of + V-ing",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "They wouldn't accuse the cashier without proof.",
+        "沒有證據，他們不願指控收銀員。"
+      ],
+      [
+        "Without checking the security footage, the manager did not want to accuse anyone of taking the missing package.",
+        "在查看監視影像前，經理不願指控任何人拿了遺失的包裹。"
+      ]
+    ]
+  },
+  "acquisition": {
+    "pattern": "acquisition of + 資產或物品",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The museum celebrated its acquisition of a rare map.",
+        "博物館慶祝新收藏了一張稀有地圖。"
+      ],
+      [
+        "The acquisition of the family-run bakery gave the chain its first location on the coast.",
+        "收購這間家族經營的麵包店後，連鎖店首次在海岸地區有了據點。"
+      ]
+    ]
+  },
+  "administration": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Ben oversees the administration of the after-school program.",
+        "Ben 負責管理課後計畫的行政作業。"
+      ],
+      [
+        "The volunteers organize events, but the central office handles the administration of the grant, including payments and records.",
+        "志工辦活動，但補助款的行政管理由總辦公室負責，包括付款與紀錄。"
+      ]
+    ]
+  },
+  "adviser": {
+    "pattern": "an academic / financial adviser",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Our musical adviser suggested a slower tempo.",
+        "我們的音樂顧問建議把速度放慢一點。"
+      ],
+      [
+        "Before changing majors, she met with an academic adviser to discuss which credits could transfer.",
+        "她換主修前先和學業顧問討論可以轉哪些學分。"
+      ]
+    ]
+  },
+  "affair": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The change is an internal affair for the club.",
+        "這項變動是社團的內部事務。"
+      ],
+      [
+        "Members voted to keep the dispute an internal affair rather than ask an outside group to decide it.",
+        "成員表決把爭議當成內部事務，而不請外部團體裁決。"
+      ]
+    ]
+  },
+  "agenda": {
+    "pattern": "on the agenda",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The repair vote is first on the agenda.",
+        "維修案表決是議程上的第一項。"
+      ],
+      [
+        "The budget discussion is the last item on today's meeting agenda.",
+        "預算討論是今天會議議程的最後一項。"
+      ]
+    ]
+  },
+  "assume": {
+    "pattern": "assume (that) + 子句",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I assume the clock is still correct.",
+        "我猜這座鐘現在應該還是準的。"
+      ],
+      [
+        "Do not assume the shop is open on holidays; check its posted hours before leaving.",
+        "不要以為店家假日一定營業，出門前先查看公告時間。"
+      ]
+    ]
+  },
+  "bound": {
+    "pattern": "be bound to + 原形動詞",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "You're bound to notice the new sign.",
+        "你一定會注意到那塊新招牌。"
+      ],
+      [
+        "With all flights fully booked, some travelers are bound to be turned away.",
+        "所有班機都已訂滿，一定有些旅客會被拒絕。"
+      ]
+    ]
+  },
+  "burden": {
+    "pattern": "a burden on someone",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The new fees were a burden on many families.",
+        "新的收費給許多家庭帶來負擔。"
+      ],
+      [
+        "The extra paperwork placed a heavy burden on a team that was already short-staffed.",
+        "增加的文書工作加重了本已人手不足團隊的負擔。"
+      ]
+    ]
+  },
+  "assurance": {
+    "pattern": "give / ask for assurance",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I wanted some assurance that the files were backed up.",
+        "我希望有人確認，那些檔案確實備份過了。"
+      ],
+      [
+        "The supplier gave us written assurance that the replacement parts would arrive by Friday.",
+        "供應商以書面保證更換用的零件會在週五前送達。"
+      ]
+    ]
+  },
+  "banquet": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The winners attended a banquet on Saturday.",
+        "得獎者星期六出席了一場正式宴會。"
+      ],
+      [
+        "The conference ended with a banquet, where more than two hundred guests were served a formal dinner.",
+        "會議以宴會作結，兩百多名來賓享用了正式晚餐。"
+      ]
+    ]
+  },
+  "behalf": {
+    "pattern": "on behalf of + 人或單位",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I thanked the crew on behalf of the visitors.",
+        "我代表訪客向工班道謝。"
+      ],
+      [
+        "The assistant accepted the award on behalf of the entire department, not just for herself.",
+        "助理代表整個部門領獎，而不是只為自己領取。"
+      ]
+    ]
+  },
+  "appetizer": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "We ordered a small appetizer to share.",
+        "我們點了一小份開胃菜一起吃。"
+      ],
+      [
+        "We shared a small appetizer before ordering our main courses.",
+        "我們在點主菜前分吃了一道小前菜。"
+      ]
+    ]
+  },
+  "assignment": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "His next assignment is in the photo archive.",
+        "他的下一項任務是在照片檔案室工作。"
+      ],
+      [
+        "Her first assignment at the magazine was to interview the owners of three local shops.",
+        "她在雜誌社的第一項任務是訪問三家本地店舖的老闆。"
+      ]
+    ]
+  },
+  "auditor": {
+    "pattern": "an independent / internal auditor",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The auditor requested last year's receipts.",
+        "稽核人員要求查看去年的收據。"
+      ],
+      [
+        "An independent auditor checked the accounts against the bank statements and reported the discrepancies.",
+        "獨立稽核人員將帳目與銀行對帳單核對，回報不符之處。"
+      ]
+    ]
+  },
+  "auditorium": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Parents waited outside the school auditorium.",
+        "家長在學校禮堂外等候。"
+      ],
+      [
+        "The keynote will take place in the main auditorium, which seats over six hundred people.",
+        "主題演講將在可容納六百多人的主禮堂舉行。"
+      ]
+    ]
+  },
+  "approximation": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Ten meters is a rough approximation.",
+        "十公尺只是粗略的估計值。"
+      ],
+      [
+        "Since the bus driver did not count every passenger, forty was only an approximation, not an exact figure.",
+        "司機並未逐一清點乘客，所以四十只是概估，不是確切數字。"
+      ]
+    ]
+  },
+  "agility": {
+    "pattern": "依例句搭配",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Her agility helped her jump over the wet patch.",
+        "她身手敏捷，順利跳過那塊積水。"
+      ],
+      [
+        "The athlete's agility let her change direction quickly without falling.",
+        "運動員憑敏捷身手迅速轉向而沒有摔倒。"
+      ]
+    ]
+  },
+  "archival": {
+    "pattern": "archival quality / archival materials",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "He placed the sketch in an archival sleeve.",
+        "他把草圖放進適合長期典藏的保護套。"
+      ],
+      [
+        "The conservator chose archival folders designed to preserve old photographs for decades.",
+        "保存人員選用適合典藏的資料夾，以保護老照片數十年。"
+      ]
+    ]
+  },
+  "close:near-in-space-time-or-relationship": {
+    "studyExamples": [
+      [
+        "Our school is close to the river.",
+        "我們學校離河邊很近。"
+      ],
+      [
+        "The ticket office is so close to the station entrance that a covered walkway connects the two doors.",
+        "售票處離車站入口很近，兩扇門之間還有一條有遮棚的走道。"
+      ]
+    ],
+    "other": [
+      [
+        "far",
+        "遠的"
+      ],
+      [
+        "remote",
+        "偏遠的"
+      ],
+      [
+        "unrelated",
+        "沒有關聯的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The clinic is ___ to my apartment, just two houses farther along the same street.",
+        "translation": "診所離我的公寓很近，沿同一條街再走兩戶就到了。",
+        "reason": "只隔兩戶，直接交代實際距離很短。",
+        "optionFeedback": [
+          [
+            "far",
+            "遠的",
+            "只隔兩戶，不是遠。"
+          ],
+          [
+            "remote",
+            "偏遠的",
+            "門牌就在同一條街附近，沒有偏遠的線索。"
+          ],
+          [
+            "unrelated",
+            "沒有關聯的",
+            "這題在描述兩個地點的距離，不是在判斷彼此有無關聯。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The cafe is ___ to the station, so the walk from the platform takes under a minute.",
+        "translation": "咖啡店離車站很近，從月台走過去不到一分鐘。",
+        "reason": "步行不到一分鐘說明地點很近。",
+        "optionFeedback": [
+          [
+            "far",
+            "遠的",
+            "步行不到一分鐘，和距離遠相反。"
+          ],
+          [
+            "remote",
+            "偏遠的",
+            "就從月台走一下就到了，不是偏遠地點。"
+          ],
+          [
+            "unrelated",
+            "沒有關聯的",
+            "步行時間說明距離，無關這個詞不描述遠近。"
+          ]
+        ]
+      }
+    }
+  },
+  "could:past-ability-or-polite-request": {
+    "other": [
+      [
+        "must",
+        "必須"
+      ],
+      [
+        "did",
+        "過去式助動詞"
+      ],
+      [
+        "will not",
+        "不會；不願"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "___ you pass me the small clip, please?",
+        "translation": "可以麻煩你把小夾子遞給我嗎？",
+        "reason": "用 Could you ...? 請對方幫忙，語氣委婉；不是描述過去做得到。",
+        "optionFeedback": [
+          [
+            "must",
+            "必須",
+            "must 問的是是否非做不可，不是禮貌請對方幫忙。"
+          ],
+          [
+            "did",
+            "過去式助動詞",
+            "Did you pass ...? 詢問對方是否已經做過，不是請對方現在做。"
+          ],
+          [
+            "will not",
+            "不會；不願",
+            "否定式表示未來不做，不適合用來客氣請對方把東西遞過來。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Before the injury, she ___ carry the folding table by herself; her wrist was strong enough then.",
+        "translation": "受傷之前她能自己搬摺疊桌，當時手腕的力氣還夠。",
+        "reason": "before the injury 和 then 指過去，could 在這裡表示她當時有能力做到。",
+        "optionFeedback": [
+          [
+            "must",
+            "必須",
+            "題目是在描述以前有能力，不是在下命令。"
+          ],
+          [
+            "did",
+            "過去式助動詞",
+            "did carry 強調她確實搬過，沒有表示當時具備的能力。"
+          ],
+          [
+            "will not",
+            "不會；不願",
+            "題目明說當時力氣足夠，且不是在談未來或意願。"
+          ]
+        ]
+      }
+    }
+  },
+  "coffee:drink-made-from-roasted-coffee-beans": {
+    "other": [
+      [
+        "tea",
+        "茶"
+      ],
+      [
+        "cocoa",
+        "可可"
+      ],
+      [
+        "juice",
+        "果汁"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "He poured the hot ___ made from dark-roasted beans into two cups.",
+        "translation": "他把深焙咖啡豆剛沖好的熱咖啡倒進兩個杯子。",
+        "reason": "dark-roasted beans 是深焙咖啡豆，用它沖出的是咖啡。",
+        "optionFeedback": [
+          [
+            "tea",
+            "茶",
+            "茶不是這裡由深焙咖啡豆沖出的飲料。"
+          ],
+          [
+            "cocoa",
+            "可可",
+            "可可用可可粉或巧克力，不是深焙咖啡豆。"
+          ],
+          [
+            "juice",
+            "果汁",
+            "果汁來自水果，不是用深焙豆沖泡。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The barista ground roasted beans, added hot water, and handed me a cup of ___.",
+        "translation": "咖啡師把烘過的咖啡豆磨碎、加熱水沖泡，然後遞給我一杯咖啡。",
+        "reason": "烘豆磨粉再沖泡，是這杯咖啡的製作線索。",
+        "optionFeedback": [
+          [
+            "tea",
+            "茶",
+            "茶通常把茶葉泡開，不是將烘過的咖啡豆磨碎。"
+          ],
+          [
+            "cocoa",
+            "可可",
+            "線索是磨碎烘焙咖啡豆，而不是使用可可粉。"
+          ],
+          [
+            "juice",
+            "果汁",
+            "題目沒有榨水果，描述的是咖啡豆沖泡。"
+          ]
+        ]
+      }
+    }
+  },
+  "break off:detach-a-piece-by-breaking": {
+    "other": [
+      [
+        "set aside",
+        "放一旁"
+      ],
+      [
+        "wrap up",
+        "包好"
+      ],
+      [
+        "tape over",
+        "用膠帶蓋住"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Can you ___ a corner of the chocolate bar so I can taste a small piece?",
+        "translation": "可以折一小角巧克力給我試吃嗎？",
+        "reason": "從整條巧克力折下一小角，讓它脫離原本的整塊。",
+        "optionFeedback": [
+          [
+            "set aside",
+            "放一旁",
+            "放到旁邊不會讓巧克力的一角與整條分開。"
+          ],
+          [
+            "wrap up",
+            "包好",
+            "把巧克力包好，試吃的人仍沒拿到一小塊。"
+          ],
+          [
+            "tape over",
+            "用膠帶蓋住",
+            "貼膠帶不能折出一角，亦非吃巧克力的做法。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "First score the clay lightly, then ___ a small piece from the edge without crushing the rest.",
+        "translation": "先在陶土輕輕劃一道線，再從邊緣折下一小塊，別把其他部分壓壞。",
+        "reason": "拿到一個脫離整體的小樣本，需要折離邊緣。",
+        "optionFeedback": [
+          [
+            "set aside",
+            "放一旁",
+            "題目要求從陶土邊緣先取下一塊，不是把整塊放在旁邊。"
+          ],
+          [
+            "wrap up",
+            "包好",
+            "包裝不會分離邊緣。"
+          ],
+          [
+            "tape over",
+            "用膠帶蓋住",
+            "蓋住邊緣並不會取下樣本。"
+          ]
+        ]
+      }
+    }
+  },
   "arcane": {
     "pattern": "依例句搭配",
     "register": "一般用語",
