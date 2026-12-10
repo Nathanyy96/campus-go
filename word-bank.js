@@ -3758,7 +3758,810 @@ const overlay = w => {
   const {extraExamples=[],...meta}=m;
   return {...w,...meta,baseContextCount:1+(w.examples?.length??0),examples:[...(w.examples??[]),...extraExamples]};
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')];
+// 正式站逐筆複審：只覆蓋已驗證的欄位，不改既有義項 ID、題序或本機存檔。
+const reviewedCorrections = {
+  "clean:without-illegal-substances": {
+    "quiz": {
+      "meaning": {
+        "sentence": "After the race, all three cyclists tested ___: the laboratory confirmed that it found none of the banned substances it tested for.",
+        "translation": "賽後三位車手的藥檢都是陰性：實驗室確認沒有驗出任何受檢的禁藥。",
+        "reason": "實驗室明確說沒有驗出受檢的禁藥，clean 指這次藥檢呈陰性。",
+        "optionFeedback": [
+          [
+            "positive",
+            "陽性的",
+            "陽性表示有驗出，和實驗室的結論相反。"
+          ],
+          [
+            "contaminated",
+            "受污染的",
+            "題目沒有說樣本受到外來物質污染。"
+          ],
+          [
+            "clean",
+            "乾淨的",
+            "一般的乾淨不表示藥檢中未驗出指定的物質。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The results were ___: the lab found no banned substance in any of the samples.",
+        "translation": "檢驗結果呈陰性：實驗室在任何樣本中都沒有驗出禁藥。",
+        "reason": "no banned substance 表示藥檢 clean。",
+        "optionFeedback": [
+          [
+            "positive",
+            "陽性的",
+            "陽性表示有驗出，這裡說沒有。"
+          ],
+          [
+            "contaminated",
+            "受污染的",
+            "不能由結果推斷樣本遭到污染。"
+          ],
+          [
+            "inconclusive",
+            "無法下結論的",
+            "實驗室已給出確定的結果，不是無法下結論。"
+          ]
+        ]
+      }
+    }
+  },
+  "pocket:put-in-pocket": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She paused to ___ the brass key, tucking it inside her coat rather than returning it to the hook.",
+        "translation": "她停下來把黃銅鑰匙收進外套口袋，沒有掛回掛鉤上。",
+        "reason": "tucking it inside her coat 指把鑰匙收進外套口袋。",
+        "optionFeedback": [
+          [
+            "discard",
+            "丟掉",
+            "她把鑰匙收在身上，沒有丟掉。"
+          ],
+          [
+            "give away",
+            "送人",
+            "沒有把鑰匙交給任何人。"
+          ],
+          [
+            "pocket",
+            "將錢收入囊中；把錢據為己有",
+            "另一義常指把錢據為己有，這裡只是把鑰匙收進口袋。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Before you leave, ___ the keys so you have them in your jacket when you get home.",
+        "translation": "出門前把鑰匙放進外套口袋，這樣你到家時身上就有鑰匙。",
+        "reason": "把鑰匙收在身上外套的口袋，就是動詞 pocket。",
+        "optionFeedback": [
+          [
+            "discard",
+            "丟掉",
+            "鑰匙要留著開門，不是丟掉。"
+          ],
+          [
+            "give away",
+            "送人",
+            "沒有把鑰匙送給別人。"
+          ],
+          [
+            "leave behind",
+            "留下",
+            "鑰匙要帶在身上，不能留在原地。"
+          ]
+        ]
+      }
+    }
+  },
+  "book:bound-set-of-tickets-or-sheets": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The clerk sold me a ___ of coupons, with a cardboard cover and ten pages stapled together.",
+        "translation": "店員賣我一本優惠券冊，有硬紙封面，裡面十頁用釘書針釘在一起。",
+        "reason": "有封面，票券也裝訂成冊，這裡的 book 是一冊票券。",
+        "optionFeedback": [
+          [
+            "pile",
+            "堆",
+            "pile 只表示疊成一堆，不表示裝訂。"
+          ],
+          [
+            "loose bundle",
+            "散裝的一捆",
+            "散裝的一捆沒有裝訂成冊。"
+          ],
+          [
+            "book",
+            "預約；預訂",
+            "預約是動詞；題目是一本有封面的優惠券冊。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The ten tickets were bound together along one edge, forming a ___ of tickets.",
+        "translation": "這十張票的一側裝訂在一起，成為一本票券冊。",
+        "reason": "bound together along one edge 說明是裝訂成冊。",
+        "optionFeedback": [
+          [
+            "pile",
+            "堆",
+            "疊在一起不等於把一側裝訂起來。"
+          ],
+          [
+            "loose bundle",
+            "散裝的一捆",
+            "散裝的票券沒有固定在同一條裝訂邊。"
+          ],
+          [
+            "strip",
+            "長條",
+            "長條票券通常首尾相連，這裡是整疊沿一側裝訂。"
+          ]
+        ]
+      }
+    }
+  },
+  "right:immediately-or-exactly": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The sign is ___ above the center of the doorway; its middle lines up exactly with the middle of the door.",
+        "translation": "標誌就在門口中央的正上方；標誌和門的中心對得很準。",
+        "reason": "這裡說的是位置完全對準，不是垂直距離有多近。",
+        "optionFeedback": [
+          [
+            "far",
+            "遠遠地",
+            "far 表示相距很遠，不能表達中心精確對準。"
+          ],
+          [
+            "well",
+            "相當遠；早已（依搭配）",
+            "well above 強調比另一處高很多，不是沿同一條中線。"
+          ],
+          [
+            "right",
+            "正確的；合適的",
+            "形容詞的「正確的」不修飾這個位置片語。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Tune in at noon; the live report starts ___ after the clocks strike twelve.",
+        "translation": "中午記得收看；鐘一敲十二下，現場報導就會開始。",
+        "reason": "正午鐘一敲完就開始，right after 表示「緊接著」。",
+        "optionFeedback": [
+          [
+            "far",
+            "遠遠地",
+            "far after 會表示晚很多，這裡是一敲完鐘就開始。"
+          ],
+          [
+            "well",
+            "相當遠；早已（依搭配）",
+            "well after 是晚了相當一段時間，不是緊跟著。"
+          ],
+          [
+            "long",
+            "很久；遠遠地（依搭配）",
+            "long after 是過很久之後，和題意相反。"
+          ]
+        ]
+      }
+    }
+  },
+  "verify": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Before giving the customer a date, please ___ it by comparing the carrier’s signed booking confirmation with our order number.",
+        "translation": "告訴客戶交貨日期前，請核對承運商簽發的訂艙確認書是否對應我們的訂單，以查證日期。",
+        "reason": "有已確認的文件可以核對，要查證日期，不是預測。",
+        "optionFeedback": [
+          [
+            "postpone",
+            "推遲",
+            "延期會更改日期，不是確認那天是否正確。"
+          ],
+          [
+            "estimate",
+            "估計",
+            "文件已有日期，不需要推估。"
+          ],
+          [
+            "omit",
+            "省略",
+            "題目要求確認並通知客戶，不是把日期省略。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The audit asks us to ___ the delivery date with a signed receipt, not guess it from the route plan.",
+        "translation": "稽核要求我們以簽收單核實交貨日期，而不是看路線計畫來猜。",
+        "reason": "有簽收單作為證據，核實實際日期。",
+        "optionFeedback": [
+          [
+            "postpone",
+            "推遲",
+            "延期要把日期往後移，這裡是在查過去的日期。"
+          ],
+          [
+            "estimate",
+            "估計",
+            "路線提供的推估不足，題目要求簽收證據。"
+          ],
+          [
+            "omit",
+            "省略",
+            "不是省略日期，而是查證後填報。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "Before transferring the money, verify the account number with the person receiving it.",
+        "轉帳前，請向收款人核實帳號。"
+      ],
+      [
+        "The stadium manager asked two staff members to verify the gate count against the electronic scans before announcing the attendance figure.",
+        "場館經理請兩位工作人員拿閘門計數跟電子掃票紀錄核對，再公布到場人數。"
+      ]
+    ],
+    "pattern": "verify + 名詞",
+    "register": "一般用語"
+  },
+  "drink:consume-alcohol": {
+    "studyExamples": [
+      [
+        "My uncle doesn't drink.",
+        "我叔叔不喝酒。"
+      ],
+      [
+        "Some people at the dinner didn't drink, so the host made a nonalcoholic punch for them.",
+        "晚餐聚會有些人不喝酒，主人就替他們準備了無酒精水果調飲。"
+      ]
+    ]
+  },
+  "cheap:shoddy-low-quality": {
+    "studyExamples": [
+      [
+        "The clasp feels cheap and flimsy.",
+        "這個扣環的材質摸起來不太好，也不牢靠。"
+      ],
+      [
+        "The handle looked solid in the photo, but up close it was made of cheap plastic that bent easily.",
+        "照片上的把手看起來很結實，近看卻是容易彎折的劣質塑膠。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The umbrella felt ___: the handle bent the first time I opened it.",
+        "translation": "這把傘做工很差，我第一次撐開，把手就彎了。",
+        "reason": "第一次開傘把手就彎了，點出做工很差，而非價格便宜。",
+        "optionFeedback": [
+          [
+            "durable",
+            "耐用的",
+            "耐用就是能承受反覆使用，這把傘一次就彎了。"
+          ],
+          [
+            "well-made",
+            "做工好的",
+            "做工好和第一次就損壞的描述相反。"
+          ],
+          [
+            "cheap",
+            "便宜的",
+            "句子只說品質，沒有提到售價。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The watch was expensive, but its plastic strap looked ___ because the edges were rough and uneven.",
+        "translation": "這只手錶不便宜，但塑膠錶帶的邊緣粗糙不平，看起來做工很差。",
+        "reason": "was expensive 排除低價義，粗糙不平指做工差。",
+        "optionFeedback": [
+          [
+            "durable",
+            "耐用的",
+            "題目提供的線索是粗糙的做工，不是能用很久。"
+          ],
+          [
+            "well-made",
+            "做工好的",
+            "邊緣粗糙不平，和做工良好不符。"
+          ],
+          [
+            "sturdy",
+            "堅固的",
+            "此處描述的是做工，不是帶子能承受多大力量。"
+          ]
+        ]
+      }
+    }
+  },
+  "hand:round-of-cards": {
+    "zh": "一局牌；一輪牌戲",
+    "pattern": "play a hand / after each hand",
+    "quiz": {
+      "meaning": {
+        "sentence": "We played a quick ___ of poker, from the first deal to the final bet, before our bus arrived.",
+        "translation": "公車到站前，我們從發牌到最後下注，快速打完一局撲克牌。",
+        "reason": "打一局牌是從一次發牌開始，這裡指整個回合。",
+        "optionFeedback": [
+          [
+            "suit",
+            "花色",
+            "花色是黑桃、紅心等分類，不是一局牌。"
+          ],
+          [
+            "deck",
+            "整副牌",
+            "整副牌是遊戲用的牌，不是一個回合。"
+          ],
+          [
+            "hand",
+            "掌聲；鼓掌喝采",
+            "這裡是打牌，沒有用鼓掌表示喝采。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The dealer reshuffled the deck after each ___ so the next round began with newly mixed cards.",
+        "translation": "每一局結束後，發牌者重新洗牌，下一局就用重新混好的牌開始。",
+        "reason": "next round 說明重新洗牌前結束的是一局。",
+        "optionFeedback": [
+          [
+            "suit",
+            "花色",
+            "花色並不表示何時完成一個回合。"
+          ],
+          [
+            "deck",
+            "整副牌",
+            "deck 指整副牌，不是下一輪開始前結束的牌局。"
+          ],
+          [
+            "scoreboard",
+            "計分板",
+            "計分板不是玩家打完的一局。"
+          ]
+        ]
+      }
+    }
+  },
+  "above:higher-than": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The mirror hangs ___ the sink, higher than its faucet.",
+        "translation": "鏡子掛在水槽上方，比水龍頭還高。",
+        "reason": "比較垂直高度：鏡子的位置更高。",
+        "optionFeedback": [
+          [
+            "below",
+            "在…下方",
+            "below 是在較低處。"
+          ],
+          [
+            "under",
+            "在…底下",
+            "under 表示在下面，不是比水龍頭高。"
+          ],
+          [
+            "behind",
+            "在…後面",
+            "behind 表示前後關係，不表達題目說的垂直高度。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The map shows that the lookout is ___ the tree line, so no tall trees can grow around it.",
+        "translation": "地圖顯示觀景點高於林木線，周圍因此沒有高大的樹。",
+        "reason": "位置或高度比所提對象高。",
+        "optionFeedback": [
+          [
+            "below",
+            "在…下方",
+            "below 表示在林木線以下，與題意相反。"
+          ],
+          [
+            "under",
+            "在…底下",
+            "under 也是位置在下面，不表示觀景點高於界線。"
+          ],
+          [
+            "behind",
+            "在…後面",
+            "behind 表達前後位置，不是海拔高度。"
+          ]
+        ]
+      }
+    }
+  },
+  "adult:fully-grown-person": {
+    "quiz": {
+      "meaning": {
+        "sentence": "An ___ aged eighteen or over must sign the form.",
+        "translation": "這份表格必須由年滿十八歲的成年人簽名。",
+        "reason": "用年齡資格指定成年人。",
+        "optionFeedback": [
+          [
+            "infant",
+            "嬰兒",
+            "嬰兒遠未滿十八歲。"
+          ],
+          [
+            "child",
+            "兒童",
+            "這裡指定的是成年人，不是兒童本人。"
+          ],
+          [
+            "driver",
+            "駕駛",
+            "不要求簽名的人會開車。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "To enter the pool, every child under ten needs an ___ companion who is at least eighteen.",
+        "translation": "未滿十歲的孩子想入水，必須有年滿十八歲的成人陪同。",
+        "reason": "以十八歲為下限，陪同者必須是成年人。",
+        "optionFeedback": [
+          [
+            "infant",
+            "嬰兒",
+            "嬰兒未滿十八歲。"
+          ],
+          [
+            "child",
+            "兒童",
+            "另一個未成年的孩子也不符合年齡規定。"
+          ],
+          [
+            "driver",
+            "駕駛",
+            "題目要求的是年齡與陪同，不是駕駛資格。"
+          ]
+        ]
+      }
+    }
+  },
+  "after:later-than": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We went home ___ dinner, once we had finished our last course.",
+        "translation": "我們吃完最後一道菜，才在晚餐後回家。",
+        "reason": "回家發生在吃完晚餐之後。",
+        "optionFeedback": [
+          [
+            "before",
+            "在…之前",
+            "before 表示晚餐開始前，和吃完才回去相反。"
+          ],
+          [
+            "while",
+            "當…期間",
+            "while 表示同一段時間內，回家時晚餐已結束。"
+          ],
+          [
+            "until",
+            "直到",
+            "until 標示持續動作的終點；回家不是一直持續到晚餐結束。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "I will close the side gate ___ the final delivery arrives and the driver has taken away the empty crates.",
+        "translation": "最後一批貨送到、司機帶走空箱後，我會關側門。",
+        "reason": "主句事件時間較晚。",
+        "optionFeedback": [
+          [
+            "before",
+            "在…之前",
+            "關門發生在送貨員帶走空箱以後，不是之前。"
+          ],
+          [
+            "while",
+            "當…期間",
+            "關門不是在送貨的同時。"
+          ],
+          [
+            "until",
+            "直到",
+            "這裡是等事件完成後做一次關門動作，不是持續關門直到送貨。"
+          ]
+        ]
+      }
+    }
+  },
+  "tap:gentle-knock": {
+    "zh": "輕敲；輕拍（聲音或動作）"
+  },
+  "reimburse": {
+    "zh": "補還已墊付的費用；報銷",
+    "studyExamples": [
+      [
+        "Keep your parking receipt so the organizer can reimburse you for the fee.",
+        "請保留停車收據，這樣主辦方才能核銷你的停車費。"
+      ],
+      [
+        "Our club will reimburse volunteers for train fares if they submit their tickets before the end of the month.",
+        "志工在月底前交車票，社團就會把他們先墊付的火車票費用補還給他們。"
+      ]
+    ],
+    "pattern": "reimburse + 人 + for + 費用",
+    "register": "一般用語"
+  },
+  "sustainable": {
+    "studyExamples": [
+      [
+        "The hotel switched to a more sustainable heating system that uses waste heat from its kitchen.",
+        "這家旅館改用更永續的暖氣系統，利用廚房排出的餘熱。"
+      ],
+      [
+        "The town replaced disposable cups with washable ones as part of a more sustainable way to run its summer events.",
+        "鎮上舉辦夏季活動時改用可清洗的杯子，取代一次性紙杯，讓活動更符合永續理念。"
+      ]
+    ],
+    "pattern": "sustainable + 名詞",
+    "register": "一般用語"
+  },
+  "interpret": {
+    "studyExamples": [
+      [
+        "Some readers interpret the locked gate as a symbol of exclusion.",
+        "有些讀者把上鎖的大門解讀為排斥的象徵。"
+      ],
+      [
+        "Because the instructions used the word “soon” without a date, different teams began to interpret the deadline in different ways.",
+        "說明只寫「近期」，沒有給日期，各組對截止時間的解讀就不一樣。"
+      ]
+    ],
+    "pattern": "interpret A as B",
+    "register": "一般用語"
+  },
+  "controversial": {
+    "studyExamples": [
+      [
+        "Closing the only public pool was a controversial decision in a town with so few places to swim.",
+        "在幾乎沒有地方游泳的小鎮，關閉唯一的公共游泳池是個有爭議的決定。"
+      ],
+      [
+        "The proposed parking charge became controversial when residents learned that even overnight visitors would have to pay.",
+        "居民得知連過夜訪客都要收費後，這項停車收費提案引發了爭議。"
+      ]
+    ],
+    "pattern": "a controversial decision",
+    "register": "一般用語"
+  },
+  "evaluate": {
+    "studyExamples": [
+      [
+        "The city will evaluate the effect of the new bus lanes before adding more of them.",
+        "市府會先評估新設公車專用道的成效，再決定是否增設。"
+      ],
+      [
+        "At the end of the pilot, teachers will evaluate whether the longer lunch break gives students enough time to eat.",
+        "試辦結束後，老師會評估延長午休是否讓學生有足夠的時間吃飯。"
+      ]
+    ],
+    "pattern": "evaluate the effect of + 名詞",
+    "register": "一般用語"
+  },
+  "invoice": {
+    "studyExamples": [
+      [
+        "The photographer sent an invoice for the extra hour we booked.",
+        "攝影師針對我們加訂的一個小時寄來請款單。"
+      ],
+      [
+        "Once the final batch of mugs arrived, the studio sent an invoice showing the price and the payment deadline.",
+        "最後一批馬克杯送到後，工作室寄出一份請款單，列出價格及付款期限。"
+      ]
+    ],
+    "pattern": "send an invoice for + 名詞",
+    "register": "一般用語"
+  },
+  "inventory": {
+    "studyExamples": [
+      [
+        "We take inventory on Sunday nights, when the café is closed and nothing is being sold.",
+        "我們星期日晚上清點庫存，因為那時咖啡店已打烊，沒有商品售出。"
+      ],
+      [
+        "After an unexpected rush, the grocer checked the inventory to find out whether any rice was left in the stockroom.",
+        "客人突然變多後，雜貨店老闆查了庫存，確認倉庫裡還有沒有米。"
+      ]
+    ],
+    "pattern": "take inventory",
+    "register": "一般用語"
+  },
+  "quotation": {
+    "studyExamples": [
+      [
+        "The contractor gave us a quotation for replacing the kitchen floor.",
+        "承包商給了我們一份更換廚房地板的報價單。"
+      ],
+      [
+        "We asked two carpenters for a quotation to build the same set of shelves so that we could compare the prices.",
+        "我們請兩位木工針對同一組層架報價，好比較兩人的費用。"
+      ]
+    ],
+    "pattern": "a quotation for + 名詞",
+    "register": "一般用語"
+  },
+  "empirical": {
+    "studyExamples": [
+      [
+        "We used empirical data from classroom observations to test the teaching model.",
+        "我們用課堂觀察取得的實證資料來檢驗這個教學模式。"
+      ],
+      [
+        "Rather than relying on predictions alone, the council based its decision on empirical evidence from three winters of traffic counts.",
+        "市議會沒有光靠預測，而是以三個冬天實際測得的車流數據做決定。"
+      ]
+    ],
+    "pattern": "empirical data",
+    "register": "一般用語"
+  },
+  "mitigate": {
+    "studyExamples": [
+      [
+        "Planting shade trees can mitigate the risk of heat exhaustion at outdoor markets.",
+        "種植遮蔭樹可以降低戶外市集熱衰竭的風險。"
+      ],
+      [
+        "Opening a temporary bicycle lane could mitigate some of the delays while crews repair the bridge.",
+        "施工人員修橋期間，開設臨時自行車道可以減輕部分延誤。"
+      ]
+    ],
+    "pattern": "mitigate the risk of + 名詞",
+    "register": "一般用語"
+  },
+  "hypothesis": {
+    "studyExamples": [
+      [
+        "To test her hypothesis, Lin grew identical plants under two different kinds of light.",
+        "為了檢驗自己的假說，林在兩種不同的光線下栽種相同的植物。"
+      ],
+      [
+        "Our hypothesis was that seedlings near the window would grow faster, so we measured both groups every Friday for a month.",
+        "我們假設靠近窗戶的幼苗會長得比較快，所以連續一個月每個星期五量這兩組幼苗。"
+      ]
+    ],
+    "pattern": "test a hypothesis",
+    "register": "一般用語"
+  },
+  "correlate": {
+    "studyExamples": [
+      [
+        "Higher rents often correlate with shorter commutes in this city, but there are exceptions.",
+        "在這座城市，較高的房租往往和較短的通勤時間相關，但仍有例外。"
+      ],
+      [
+        "In the repair logs, longer waits tend to correlate with heavy rain, but that pattern alone cannot establish a cause.",
+        "維修紀錄顯示，等候時間較長往往伴隨大雨，但只看這種關聯還不能確定原因。"
+      ]
+    ],
+    "pattern": "correlate with + 名詞",
+    "register": "一般用語"
+  },
+  "ambivalent": {
+    "studyExamples": [
+      [
+        "He felt ambivalent about moving abroad because he wanted the job but would miss his family.",
+        "他對搬到國外感到矛盾，因為他想要那份工作，卻又會想念家人。"
+      ],
+      [
+        "I felt ambivalent about leaving the team because the new job sounded exciting but I loved working with my colleagues.",
+        "我對離開團隊有些矛盾：新工作聽起來很吸引人，但我也很喜歡和同事一起工作。"
+      ]
+    ],
+    "pattern": "ambivalent about + 名詞／動名詞",
+    "register": "一般用語"
+  },
+  "meticulous": {
+    "studyExamples": [
+      [
+        "The beekeeper keeps meticulous records of each hive's health throughout the winter.",
+        "養蜂人整個冬天都仔細記錄每個蜂箱的健康狀況。"
+      ],
+      [
+        "The jeweler made a meticulous drawing of the engraving before attempting to repair the cracked ring.",
+        "珠寶匠在動手修裂開的戒指前，先仔細畫下上面的雕刻。"
+      ]
+    ],
+    "pattern": "keep meticulous records",
+    "register": "一般用語"
+  },
+  "refute": {
+    "studyExamples": [
+      [
+        "A dated photograph helped refute the claim that the sculpture had never left the museum.",
+        "一張標有日期的照片有助於駁斥這座雕像從未離開博物館的說法。"
+      ],
+      [
+        "To refute the claim that the bridge had never closed, Maya found a dated notice announcing a full closure in 1982.",
+        "為了駁斥那座橋從未封閉的說法，Maya 找到一份有日期的公告，記載一九八二年曾全面封橋。"
+      ]
+    ],
+    "pattern": "refute a claim",
+    "register": "一般用語"
+  },
+  "candid": {
+    "studyExamples": [
+      [
+        "In the interview, she was candid about the mistakes she made as a new manager.",
+        "她在訪談中坦率談到自己剛當主管時犯的錯。"
+      ],
+      [
+        "When the board asked for a candid account of the delays, the manager admitted that the original schedule was unrealistic.",
+        "理事會請主管坦白說明延誤時，主管承認原訂時程不切實際。"
+      ]
+    ],
+    "pattern": "be candid about + 名詞",
+    "register": "一般用語"
+  },
+  "ubiquitous": {
+    "studyExamples": [
+      [
+        "QR codes became ubiquitous in local restaurants after many owners adopted digital menus.",
+        "許多店家採用數位菜單後，QR 碼在當地餐廳變得隨處可見。"
+      ],
+      [
+        "Bicycle bells are so ubiquitous on this path at rush hour that the sound has become part of the neighborhood's evening routine.",
+        "下班尖峰時，這條路上到處都聽得到自行車鈴聲，成了街坊每天傍晚熟悉的聲音。"
+      ]
+    ],
+    "pattern": "become ubiquitous",
+    "register": "一般用語"
+  },
+  "exacerbate": {
+    "studyExamples": [
+      [
+        "Removing the shade trees could exacerbate the heat problem in the school courtyard.",
+        "移除遮蔭的樹木可能使校園中庭過熱的問題更嚴重。"
+      ],
+      [
+        "Taking away the last late-night bus would exacerbate the transport problems of people who finish work after midnight.",
+        "如果取消最後一班深夜公車，午夜以後下班的人就更難搭車回家。"
+      ]
+    ],
+    "pattern": "exacerbate a problem",
+    "register": "一般用語"
+  },
+  "epistemology": {
+    "studyExamples": [
+      [
+        "Whether a lucky guess counts as knowledge is a question in epistemology.",
+        "碰巧猜對是否算作知識，是知識論中的一個問題。"
+      ],
+      [
+        "A course in epistemology might ask whether you know that a clock is right when it stopped twelve hours ago but happens to show the current time.",
+        "知識論課可能會問：一個鐘十二小時前就停了，但剛好顯示現在的時間，你算是知道它顯示的時間沒錯嗎？"
+      ]
+    ],
+    "pattern": "a question in epistemology",
+    "register": "一般用語"
+  },
+  "intractable": {
+    "studyExamples": [
+      [
+        "The drainage problem seemed intractable until engineers traced it to a buried pipe.",
+        "排水問題看似難以解決，直到工程師發現原因出在一條埋在地下的管線。"
+      ],
+      [
+        "The scheduling dispute seemed intractable until the two groups agreed to hold their events on alternating Sundays.",
+        "這場排程爭議原本怎麼談都談不攏，直到雙方同意隔週輪流在星期日辦活動。"
+      ]
+    ],
+    "pattern": "an intractable problem",
+    "register": "一般用語"
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
