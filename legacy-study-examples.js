@@ -1861,7 +1861,24 @@ export const legacyStudyExamples = {
   "strand": {"pattern":"a strand of + 線、頭髮等細長物","register":"一般用語","example":["She brushed a loose strand of hair out of her eyes.","她把垂到眼前的一縷頭髮撥開。"]},
   "thread": {"pattern":"a spool of thread（一捲縫紉線）","register":"一般用語","example":["A spool of red thread rolled off the sewing table.","一捲紅線從縫紉桌上滾了下去。"]},
   "article": {"pattern":"an article about / on + 主題","register":"一般用語","example":["The magazine published an article on how libraries lend tools.","那本雜誌刊出一篇關於圖書館如何出借工具的文章。"]},
-  "bill": {"pattern":"pay the bill；an itemized bill（逐項列出的帳單）","register":"一般用語","example":["The hotel emailed me the bill after I checked out.","退房後，飯店把帳單寄到我的電子郵件。"]}
+  "bill": {"pattern":"pay the bill；an itemized bill（逐項列出的帳單）","register":"一般用語","example":["The hotel emailed me the bill after I checked out.","退房後，飯店把帳單寄到我的電子郵件。"]},
+  "behave": {"pattern":"behave politely / badly；behave oneself","register":"一般用語","example":["The children behaved politely during their first visit to the museum.","孩子們第一次參觀博物館時舉止有禮。"]},
+  "bond": {"pattern":"a bond between A and B；a strong bond","register":"一般用語","example":["A shared love of music helped create a bond between the brothers.","對音樂的共同熱愛讓這對兄弟建立了情感連結。"]},
+  "bright": {"pattern":"a bright room；bright sunlight","register":"一般用語","example":["The kitchen is bright even on cloudy days.","即使是陰天，廚房也很明亮。"]},
+  "brief": {"pattern":"brief someone on + 主題","register":"工作及正式用語","example":["The producer briefed the crew on the schedule before filming started.","開拍前，製作人向工作人員簡要說明了拍攝時程。"]},
+  "capital": {"pattern":"raise capital；invest capital in a business","register":"商業及金融","example":["The bakery needed more capital to open a second location.","麵包店需要更多資金才能開第二家店。"]},
+  "cash": {"pattern":"pay in cash；carry cash","register":"一般用語","example":["I keep a little cash in my bag for the bus.","我包包裡放了一點現金搭公車用。"]},
+  "compound": {"pattern":"a chemical compound；a compound of A and B","register":"科學用語","example":["Table salt is a compound containing sodium and chlorine.","食鹽是一種含有鈉和氯的化合物。"]},
+  "cover": {"pattern":"cover A with B","register":"一般用語","example":["We covered the furniture with old sheets before painting the room.","粉刷房間前，我們用舊床單把家具蓋好。"]},
+  "credit": {"pattern":"give someone credit for + 成就","register":"一般用語","example":["The editor gave Mei credit for spotting the mistake before publication.","編輯稱讚小美在刊登前發現了那個錯誤。"]},
+  "cut": {"pattern":"cut something in half；cut into pieces","register":"一般用語","example":["She cut the ribbon into equal lengths for the decorations.","她把緞帶剪成等長的幾段，拿來做裝飾。"]},
+  "deposit": {"pattern":"pay a deposit；get a deposit back","register":"一般用語","example":["You will get your deposit back when you return the key.","還鑰匙時就可以拿回押金。"]},
+  "draft": {"pattern":"a rough draft；revise a draft","register":"一般及寫作用語","example":["I sent my teacher a rough draft of the essay on Friday.","我星期五把作文初稿寄給老師。"]},
+  "feed": {"pattern":"feed an animal；feed someone something","register":"一般用語","example":["Please feed the dog before we leave for school.","我們出門上學前，請先餵狗。"]},
+  "figure": {"pattern":"a figure for + 統計項目；the latest figures","register":"一般及統計用語","example":["The latest unemployment figure is lower than expected.","最新的失業率數字比預期低。"]},
+  "premium": {"pattern":"an insurance premium；pay a premium each month","register":"保險用語","example":["The annual premium for their home insurance rose in June.","他們的住宅保險年繳保費在六月調漲了。"]},
+  "active": {"pattern":"active in + 組織／活動；an active member","register":"一般用語","example":["He is active in the community garden and helps organize the spring planting.","他積極參與社區菜園的活動，還協助籌辦春季種植。"]},
+  "authority": {"pattern":"have the authority to + 動詞","register":"一般及正式用語","example":["The supervisor has the authority to close the pool during a storm.","遇到暴風雨時，主管有權關閉游泳池。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
