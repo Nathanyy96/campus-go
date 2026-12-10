@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===14290&&groups.size===11539&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===14588&&groups.size===11837&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 28868 questions render and grade both incorrect and correct selections',()=>{
+test('all 29464 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -120,7 +120,7 @@ test('all 28868 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,28868);
+  assert.equal(n,29464);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -220,9 +220,9 @@ test('vocabulary renders at most forty senses and searches the full bank after p
     const first=count();
     click({vocabPage:'1'});
     if(vocabPage!==1||!app.innerHTML.includes('第 41–80 個義項'))throw Error('page did not advance');
-    const word=words.at(-1);
+    const word=entries.get("buyer's remorse:regret-experienced-after-a-purchase")??words.at(-1);
     handlers.input({target:{id:'search',value:word.word}});
-    if(vocabPage!==0||!app.innerHTML.includes('data-sense="'+senseKey(word)+'"'))throw Error('full search did not reset');
+    if(vocabPage!==0||!app.innerHTML.includes('data-sense="'+esc(senseKey(word))+'"'))throw Error('full search did not reset');
     handlers.change({target:{id:'level',value:'1'}});
     if(vocabPage!==0||!app.innerHTML.includes('沒有符合的義項'))throw Error('level filter failed');
     return first;
@@ -647,10 +647,36 @@ test('19:00 editorial pack adds complete first pairs with stable senses',async()
   const qs=JSON.parse(await readFile(new URL('./editorial/questions/qa-approved-20261210-1900.json',import.meta.url),'utf8'));
   const report=JSON.parse(await readFile(new URL('./editorial/reviews/20261210-1900.json',import.meta.url),'utf8'));
   const emitted=new Map(words.map(w=>[senseKey(w),w]));
-  assert.equal(questionCount,report.stats.siteQuestions);
+  assert.ok(questionCount>=report.stats.siteQuestions);
   assert.equal(report.rows.length,325);
   assert.equal(report.rows.filter(row=>row.status==='held').length,report.stats.heldSenses);
   assert.equal(es.length, 319);
+  assert.equal(qs.length, es.length);
+  assert.equal(new Set(es.map(e=>e.id)).size,es.length);
+  assert.equal(report.rows.filter(r=>r.status!=='held').length,es.length);
+  for(const q of qs){
+    const w=emitted.get(q.senseId);
+    assert.ok(w,q.senseId);
+    for(const m of ['meaning','cloze']){
+      const c=contexts(w).find(v=>v.quiz?.[m]?.sentence===q[m].sentence);
+      assert.ok(c,q.senseId);
+      const i=m==='meaning'?1:0,target=i?w.zh:w.word;
+      const o=choicesFor(w,m,c).map(o=>o[i]);
+      assert.equal(new Set(o).size,4,q.senseId);
+      assert.equal(o.filter(x=>x===target).length,1,q.senseId);
+    }
+  }
+});
+
+test('21:00 editorial pack adds complete first pairs with stable senses',async()=>{
+  const es=JSON.parse(await readFile(new URL('./editorial/entries/qa-approved-20261210-2100.json',import.meta.url),'utf8'));
+  const qs=JSON.parse(await readFile(new URL('./editorial/questions/qa-approved-20261210-2100.json',import.meta.url),'utf8'));
+  const report=JSON.parse(await readFile(new URL('./editorial/reviews/20261210-2100.json',import.meta.url),'utf8'));
+  const emitted=new Map(words.map(w=>[senseKey(w),w]));
+  assert.equal(questionCount,report.stats.siteQuestions);
+  assert.equal(report.rows.length,305);
+  assert.equal(report.rows.filter(row=>row.status==='held').length,report.stats.heldSenses);
+  assert.equal(es.length, 298);
   assert.equal(qs.length, es.length);
   assert.equal(new Set(es.map(e=>e.id)).size,es.length);
   assert.equal(report.rows.filter(r=>r.status!=='held').length,es.length);
