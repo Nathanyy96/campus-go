@@ -357349,6 +357349,1056 @@ export const editorialRows = [
       }
     },
     "pairId": "conflict-de-escalation-reducing-intensity-of-a-dispute-20261210-0230"
+  },
+  {
+    "id": "riparian buffer:vegetated-strip-along-waterway",
+    "word": "riparian buffer",
+    "pos": "phr.",
+    "zh": "河岸緩衝帶；水道旁保留的植被帶",
+    "level": 9,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "restore or protect a riparian buffer",
+    "studyExamples": [
+      [
+        "The park restored its riparian buffer.",
+        "公園復育了河岸緩衝帶。"
+      ],
+      [
+        "The new picnic tables were placed away from the riparian buffer so people could reach the water without trampling the native plants beside it.",
+        "新野餐桌設在離河岸緩衝帶較遠的地方，讓民眾能到水邊，同時避開岸旁的原生植物。"
+      ]
+    ],
+    "sentence": "The strip of grasses and trees beside the creek slows runoff before it reaches the water. The group is protecting this ___.",
+    "translation": "溪邊的草木帶能減緩地表逕流流入溪水的速度。團體正在保護這條河岸緩衝帶。",
+    "reason": "水道旁的植被帶可在地表逕流入溪前形成緩衝。",
+    "other": [
+      [
+        "parking lane",
+        "停車帶"
+      ],
+      [
+        "concrete retaining wall",
+        "混凝土擋土牆"
+      ],
+      [
+        "gravel footpath",
+        "碎石步道"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We planted willows beside the stream to restore the ___ that had been cleared for a path.",
+        "translation": "我們沿著溪種柳樹，恢復因開步道而被清除的河岸緩衝帶。",
+        "reason": "水道旁的植被帶可在地表逕流入溪前形成緩衝。"
+      },
+      "cloze": {
+        "sentence": "The strip of grasses and trees beside the creek slows runoff before it reaches the water. The group is protecting this ___.",
+        "translation": "溪邊的草木帶能減緩地表逕流流入溪水的速度。團體正在保護這條河岸緩衝帶。",
+        "reason": "水道旁的植被帶可在地表逕流入溪前形成緩衝。"
+      }
+    },
+    "pairId": "riparian-buffer-vegetated-strip-along-waterway-20261210-0230"
+  },
+  {
+    "id": "participatory budgeting:process-letting-residents-help-decide-public-spending",
+    "word": "participatory budgeting",
+    "pos": "phr.",
+    "zh": "參與式預算；由民眾參與決定部分公共支出",
+    "level": 9,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "use participatory budgeting to fund projects",
+    "studyExamples": [
+      [
+        "The city tried participatory budgeting.",
+        "市府試行了參與式預算。"
+      ],
+      [
+        "Through participatory budgeting, residents weighed up a new basketball court and better lighting before voting on how to spend the available money.",
+        "透過參與式預算，居民比較了新建籃球場與改善照明兩案，再投票決定怎麼用這筆經費。"
+      ]
+    ],
+    "sentence": "In ___, residents propose projects and vote on which ones receive a share of the city's budget.",
+    "translation": "在參與式預算中，居民提出計畫，再投票決定哪些計畫能獲得部分市府經費。",
+    "reason": "民眾不只提供意見，還參與決定公共支出用在哪裡。",
+    "other": [
+      [
+        "closed-door contracting",
+        "閉門決定合約"
+      ],
+      [
+        "private bookkeeping",
+        "私下記帳"
+      ],
+      [
+        "opinion polling without a spending decision",
+        "不涉及經費決策的民意調查"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The mayor used ___ to let local people choose between funding library hours and repairing a park path.",
+        "translation": "市長採用參與式預算，讓居民選擇經費用於延長圖書館開放時間還是修步道。",
+        "reason": "民眾不只提供意見，還參與決定公共支出用在哪裡。"
+      },
+      "cloze": {
+        "sentence": "In ___, residents propose projects and vote on which ones receive a share of the city's budget.",
+        "translation": "在參與式預算中，居民提出計畫，再投票決定哪些計畫能獲得部分市府經費。",
+        "reason": "民眾不只提供意見，還參與決定公共支出用在哪裡。"
+      }
+    },
+    "pairId": "participatory-budgeting-process-letting-residents-help-decide-public-spending-20261210-0230"
+  },
+  {
+    "id": "light rain:gentle-rain",
+    "word": "light rain",
+    "pos": "phr.",
+    "zh": "小雨；雨勢不強",
+    "level": 2,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "in light rain；expect light rain",
+    "studyExamples": [
+      [
+        "We walked in light rain.",
+        "我們在小雨中走路。"
+      ],
+      [
+        "The outdoor market stayed open in light rain, but the book stalls moved beneath the covered walkway.",
+        "市集在小雨中照常營業，不過書攤移到了有屋頂的走道底下。"
+      ]
+    ],
+    "sentence": "The forecast calls for ___, so expect wet pavements but only a small amount of rainfall.",
+    "translation": "預報有小雨，路面可能會濕，但雨量不多。",
+    "reason": "雨量少、雨勢弱，符合小雨的特徵。",
+    "other": [
+      [
+        "heavy rain",
+        "大雨"
+      ],
+      [
+        "hail",
+        "冰雹"
+      ],
+      [
+        "freezing rain",
+        "凍雨"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We kept eating outside in the ___ because only a few small drops were falling.",
+        "translation": "外面只落幾點小雨，我們還是繼續在戶外用餐。",
+        "reason": "雨滴細小且不猛烈，表示雨勢弱。"
+      },
+      "cloze": {
+        "sentence": "The forecast calls for ___, so expect wet pavements but only a small amount of rainfall.",
+        "translation": "預報有小雨，路面可能會濕，但雨量不多。",
+        "reason": "雨量少、雨勢弱，符合小雨的特徵。"
+      }
+    },
+    "pairId": "light-rain-gentle-rain-20261210-0230"
+  },
+  {
+    "id": "a breath of wind:faint-air-movement",
+    "word": "a breath of wind",
+    "pos": "phr.",
+    "zh": "一絲微風",
+    "level": 4,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "not a breath of wind；feel a breath of wind",
+    "studyExamples": [
+      [
+        "There was not a breath of wind.",
+        "當時連一絲風也沒有。"
+      ],
+      [
+        "After hours in the motionless heat, we felt a breath of wind come through the open kitchen door.",
+        "悶熱了好幾個小時後，我們感到一絲微風從敞開的廚房門吹進來。"
+      ]
+    ],
+    "sentence": "We felt ___, just enough to move the very light curtain a little, but not enough to stir the trees.",
+    "translation": "我們感到一絲微風，僅僅夠讓很輕的窗簾動一下，還吹不動樹木。",
+    "reason": "氣流非常微弱，只夠輕輕移動薄窗簾。",
+    "other": [
+      [
+        "a violent gust",
+        "一陣猛烈強風"
+      ],
+      [
+        "a strong gale",
+        "一陣強勁烈風"
+      ],
+      [
+        "a steady strong wind",
+        "持續強風"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The room was almost still, except for ___ that lifted the corner of a single receipt.",
+        "translation": "房間裡幾乎完全沒有氣流，只一絲微風吹起了一張收據的角。",
+        "reason": "風弱到只吹起一張收據的角，表示只有一絲微風。"
+      },
+      "cloze": {
+        "sentence": "We felt ___, just enough to move the very light curtain a little, but not enough to stir the trees.",
+        "translation": "我們感到一絲微風，僅僅夠讓很輕的窗簾動一下，還吹不動樹木。",
+        "reason": "氣流非常微弱，只夠輕輕移動薄窗簾。"
+      }
+    },
+    "pairId": "a-breath-of-wind-faint-air-movement-20261210-0230"
+  },
+  {
+    "id": "bundle up:dress-warmly-in-layers",
+    "word": "bundle up",
+    "pos": "phr.",
+    "zh": "多穿幾件衣服保暖；裹緊衣物",
+    "level": 3,
+    "kind": "phrasal",
+    "register": "口語",
+    "pattern": "bundle up before going out；bundle up in a coat",
+    "studyExamples": [
+      [
+        "You should bundle up today.",
+        "你今天要多穿幾件衣服保暖。"
+      ],
+      [
+        "I always bundle up before taking the dog out at dawn, even if the afternoon is supposed to be warm.",
+        "我清晨帶狗出門前總會多穿幾件衣服，即使預報說下午會變暖也一樣。"
+      ]
+    ],
+    "sentence": "Tomorrow's walk will be cold. Be sure to ___ by putting on several warm layers and a scarf.",
+    "translation": "明天散步時會很冷。一定要多穿幾層保暖衣服，並圍上圍巾。",
+    "reason": "多穿幾層是為了在寒冷天氣保暖。",
+    "other": [
+      [
+        "take off your coat",
+        "脫掉外套"
+      ],
+      [
+        "dress lightly",
+        "穿得輕薄"
+      ],
+      [
+        "wear only shorts",
+        "只穿短褲"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I'll ___ in a sweater and coat before walking across the frozen field.",
+        "translation": "我會先穿厚毛衣和外套保暖，再走過結冰的田野。",
+        "reason": "多穿幾層是為了在寒冷天氣保暖。"
+      },
+      "cloze": {
+        "sentence": "Tomorrow's walk will be cold. Be sure to ___ by putting on several warm layers and a scarf.",
+        "translation": "明天散步時會很冷。一定要多穿幾層保暖衣服，並圍上圍巾。",
+        "reason": "多穿幾層是為了在寒冷天氣保暖。"
+      }
+    },
+    "pairId": "bundle-up-dress-warmly-in-layers-20261210-0230"
+  },
+  {
+    "id": "a dry spell:period-with-little-rain",
+    "word": "a dry spell",
+    "pos": "phr.",
+    "zh": "一段少雨或無雨的時期",
+    "level": 4,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "during a dry spell；after a long dry spell",
+    "studyExamples": [
+      [
+        "The garden survived a dry spell.",
+        "花園撐過了一段乾旱少雨的時期。"
+      ],
+      [
+        "After a dry spell that lasted nearly three weeks, the gardener checked the soil before planting the new seedlings.",
+        "一段將近三週的少雨期過後，園丁先檢查土壤，再種新幼苗。"
+      ]
+    ],
+    "sentence": "After ___ that brought almost no rain for a month, the water level in the pond had dropped sharply.",
+    "translation": "將近一個月幾乎沒下雨，池塘的水位因此大幅下降。",
+    "reason": "較長時段幾乎無降雨，不是短時間的暴雨或陰天。",
+    "other": [
+      [
+        "a wet month",
+        "多雨的一個月"
+      ],
+      [
+        "a period of frequent downpours",
+        "暴雨頻繁的一段時間"
+      ],
+      [
+        "a week of heavy showers",
+        "強陣雨頻繁的一週"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The village saved water during ___ that continued into August.",
+        "translation": "村子在持續到八月的少雨期間節約用水。",
+        "reason": "較長時段幾乎無降雨，不是短時間的暴雨或陰天。"
+      },
+      "cloze": {
+        "sentence": "After ___ that brought almost no rain for a month, the water level in the pond had dropped sharply.",
+        "translation": "將近一個月幾乎沒下雨，池塘的水位因此大幅下降。",
+        "reason": "較長時段幾乎無降雨，不是短時間的暴雨或陰天。"
+      }
+    },
+    "pairId": "a-dry-spell-period-with-little-rain-20261210-0230"
+  },
+  {
+    "id": "turn cooler:become-less-warm",
+    "word": "turn cooler",
+    "pos": "phr.",
+    "zh": "（天氣）轉涼",
+    "level": 4,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "turn cooler after sunset；turn cooler toward evening",
+    "studyExamples": [
+      [
+        "It may turn cooler tonight.",
+        "今晚可能會轉涼。"
+      ],
+      [
+        "The weather will turn cooler after sunset, so bring a light jacket if you plan to stay for the outdoor concert.",
+        "日落後天氣會轉涼，如果打算留下來聽戶外音樂會，記得帶件薄外套。"
+      ]
+    ],
+    "sentence": "The air temperature is expected to drop from 27 to 19 degrees this afternoon, so conditions should ___.",
+    "translation": "預計今天下午氣溫會從二十七度降到十九度，所以天氣應該會轉涼。",
+    "reason": "溫度明顯下降，重點是由暖變涼。",
+    "other": [
+      [
+        "grow warmer",
+        "變得更暖"
+      ],
+      [
+        "remain equally warm",
+        "維持同樣暖和"
+      ],
+      [
+        "turn hotter",
+        "轉熱"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The morning was hot, but it will ___ when the north wind reaches us later today.",
+        "translation": "早上很熱，但今天晚些時候吹起北風，就會轉涼。",
+        "reason": "溫度明顯下降，重點是由暖變涼。"
+      },
+      "cloze": {
+        "sentence": "The air temperature is expected to drop from 27 to 19 degrees this afternoon, so conditions should ___.",
+        "translation": "預計今天下午氣溫會從二十七度降到十九度，所以天氣應該會轉涼。",
+        "reason": "溫度明顯下降，重點是由暖變涼。"
+      }
+    },
+    "pairId": "turn-cooler-become-less-warm-20261210-0230"
+  },
+  {
+    "id": "a high of:forecast-maximum-temperature",
+    "word": "a high of",
+    "pos": "phr.",
+    "zh": "最高溫達到……",
+    "level": 5,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "a high of + 溫度；reach a high of + 溫度",
+    "studyExamples": [
+      [
+        "Expect a high of 24 degrees.",
+        "預計最高溫為 24 度。"
+      ],
+      [
+        "Tomorrow should reach a high of 24 degrees in town, though it will be several degrees cooler up by the lake.",
+        "明天鎮上的最高溫預計達 24 度，不過靠近湖邊的高處會低幾度。"
+      ]
+    ],
+    "sentence": "Tomorrow’s temperature should reach ___ 26 degrees, the top temperature for the entire day, by mid-afternoon.",
+    "translation": "明天下午過半前應會達到全日最高溫二十六度。",
+    "reason": "top temperature for the entire day 說明是預報的日最高溫。",
+    "other": [
+      [
+        "a low of",
+        "最低溫達"
+      ],
+      [
+        "a daily average of",
+        "日平均溫度是"
+      ],
+      [
+        "an overnight minimum of",
+        "夜間最低溫為"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The coastal forecast calls for ___ 21°C on Saturday, the warmest temperature expected that day.",
+        "translation": "沿海地區週六的預報最高溫為攝氏 21 度，是當天預期最暖的溫度。",
+        "reason": "warmest temperature 表示當天預測的最高溫。"
+      },
+      "cloze": {
+        "sentence": "Tomorrow’s temperature should reach ___ 26 degrees, the top temperature for the entire day, by mid-afternoon.",
+        "translation": "明天下午過半前應會達到全日最高溫二十六度。",
+        "reason": "top temperature for the entire day 說明是預報的日最高溫。"
+      }
+    },
+    "pairId": "a-high-of-forecast-maximum-temperature-20261210-0230"
+  },
+  {
+    "id": "a low of:forecast-minimum-temperature",
+    "word": "a low of",
+    "pos": "phr.",
+    "zh": "最低溫來到……",
+    "level": 5,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "a low of + 溫度；drop to a low of + 溫度",
+    "studyExamples": [
+      [
+        "We expect a low of 6 degrees.",
+        "預計最低溫為 6 度。"
+      ],
+      [
+        "The valley could drop to a low of 6 degrees just before dawn, even if the neighboring coast stays warm overnight.",
+        "山谷在黎明前可能降到最低 6 度，即使鄰近海岸整夜都很暖也一樣。"
+      ]
+    ],
+    "sentence": "Just before sunrise the temperature will drop to ___ 4 degrees, the coldest reading in the forecast.",
+    "translation": "日出前氣溫會降到預報最低溫四度。",
+    "reason": "coldest reading 表示預報時段內的最低溫。",
+    "other": [
+      [
+        "a high of",
+        "最高溫達"
+      ],
+      [
+        "a daytime peak of",
+        "白天最高溫是"
+      ],
+      [
+        "a daily average of",
+        "日平均溫度是"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The coldest part of the night should bring ___ minus two degrees.",
+        "translation": "夜裡最冷的時段，最低溫應會來到零下二度。",
+        "reason": "coldest reading 表示預報時段內的最低溫。"
+      },
+      "cloze": {
+        "sentence": "Just before sunrise the temperature will drop to ___ 4 degrees, the coldest reading in the forecast.",
+        "translation": "日出前氣溫會降到預報最低溫四度。",
+        "reason": "coldest reading 表示預報時段內的最低溫。"
+      }
+    },
+    "pairId": "a-low-of-forecast-minimum-temperature-20261210-0230"
+  },
+  {
+    "id": "a chance of showers:brief-rain-possible",
+    "word": "a chance of showers",
+    "pos": "phr.",
+    "zh": "有下陣雨的可能",
+    "level": 5,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "there is a chance of showers；a chance of showers by evening",
+    "studyExamples": [
+      [
+        "There's a chance of showers today.",
+        "今天可能有陣雨。"
+      ],
+      [
+        "The morning should stay dry, but there is a chance of showers by evening, especially near the higher hills.",
+        "上午應該不會下雨，不過到傍晚可能有陣雨，較高的山丘附近尤其如此。"
+      ]
+    ],
+    "sentence": "The weather service says several brief periods of rain are possible, but not certain, so it reports ___ for this evening.",
+    "translation": "氣象單位說可能短暫下幾次雨，但不確定，因此預報今晚有下陣雨的可能。",
+    "reason": "possible but not certain 表示只預測可能出現短暫雨勢。",
+    "other": [
+      [
+        "guaranteed sunshine",
+        "肯定放晴"
+      ],
+      [
+        "certain nonstop rain",
+        "肯定一整段持續下雨"
+      ],
+      [
+        "no possibility of rain",
+        "沒有下雨的可能"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There is ___ after lunch, so I might take a small umbrella.",
+        "translation": "午餐後有下陣雨的可能，我或許會帶把小傘。",
+        "reason": "possible but not certain 表示只預測可能出現短暫雨勢。"
+      },
+      "cloze": {
+        "sentence": "The weather service says several brief periods of rain are possible, but not certain, so it reports ___ for this evening.",
+        "translation": "氣象單位說可能短暫下幾次雨，但不確定，因此預報今晚有下陣雨的可能。",
+        "reason": "possible but not certain 表示只預測可能出現短暫雨勢。"
+      }
+    },
+    "pairId": "a-chance-of-showers-brief-rain-possible-20261210-0230"
+  },
+  {
+    "id": "scattered showers:rain-in-separate-locations",
+    "word": "scattered showers",
+    "pos": "phr.",
+    "zh": "零星陣雨；分散在各地的短暫降雨",
+    "level": 5,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "expect scattered showers；scattered showers across a region",
+    "studyExamples": [
+      [
+        "Expect scattered showers this afternoon.",
+        "預計今天下午有零星陣雨。"
+      ],
+      [
+        "The forecast calls for scattered showers across the county, so one village may get wet while the next stays dry.",
+        "預報說全郡各地會有零星陣雨，因此一個村子可能下雨，隔壁村卻沒下。"
+      ]
+    ],
+    "sentence": "The report says ___ will pass through only a few towns in brief bursts, leaving other nearby places dry.",
+    "translation": "預報指出零星陣雨只會短暫落在少數城鎮，其他鄰近地點仍然乾燥。",
+    "reason": "雨勢短暫而且只出現在少數地點，不是整區一起下。",
+    "other": [
+      [
+        "widespread steady rain",
+        "大範圍持續降雨"
+      ],
+      [
+        "continuous rain everywhere",
+        "各地連續降雨"
+      ],
+      [
+        "clear skies across the region",
+        "全區天氣晴朗"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We drove through ___, getting wet in a few places but staying dry most of the way.",
+        "translation": "我們開車一路遇到零星陣雨，有幾段下了雨，但大部分路程沒下。",
+        "reason": "雨勢短暫而且只出現在少數地點，不是整區一起下。"
+      },
+      "cloze": {
+        "sentence": "The report says ___ will pass through only a few towns in brief bursts, leaving other nearby places dry.",
+        "translation": "預報指出零星陣雨只會短暫落在少數城鎮，其他鄰近地點仍然乾燥。",
+        "reason": "雨勢短暫而且只出現在少數地點，不是整區一起下。"
+      }
+    },
+    "pairId": "scattered-showers-rain-in-separate-locations-20261210-0230"
+  },
+  {
+    "id": "a break in the clouds:opening-in-cloud-cover",
+    "word": "a break in the clouds",
+    "pos": "phr.",
+    "zh": "雲層間短暫露出的缺口",
+    "level": 5,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "wait for a break in the clouds；through a break in the clouds",
+    "studyExamples": [
+      [
+        "We waited for a break in the clouds.",
+        "我們等著雲層露出一個缺口。"
+      ],
+      [
+        "A break in the clouds let a narrow beam of sunlight fall across the stage while the choir was singing.",
+        "合唱團唱歌時，一道窄窄的陽光從雲層的缺口灑落在舞臺上。"
+      ]
+    ],
+    "sentence": "A narrow patch of blue showed briefly in the otherwise cloudy sky. For a moment, there was ___.",
+    "translation": "原本多雲的天空短暫出現一小片藍色。那一瞬間，雲層露出了一個缺口。",
+    "reason": "不是整片天空放晴，只是雲間開出短暫缺口。",
+    "other": [
+      [
+        "a solid blanket of cloud",
+        "全無缺口的雲層"
+      ],
+      [
+        "a cloudless sky",
+        "萬里無雲的天空"
+      ],
+      [
+        "a thick ground fog",
+        "濃厚的地面霧氣"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I waited for ___ so I could get a brief look at the moon.",
+        "translation": "我等著雲層出現一個缺口，好短暫看見月亮。",
+        "reason": "不是整片天空放晴，只是雲間開出短暫缺口。"
+      },
+      "cloze": {
+        "sentence": "A narrow patch of blue showed briefly in the otherwise cloudy sky. For a moment, there was ___.",
+        "translation": "原本多雲的天空短暫出現一小片藍色。那一瞬間，雲層露出了一個缺口。",
+        "reason": "不是整片天空放晴，只是雲間開出短暫缺口。"
+      }
+    },
+    "pairId": "a-break-in-the-clouds-opening-in-cloud-cover-20261210-0230"
+  },
+  {
+    "id": "an early frost:frost-earlier-than-usual",
+    "word": "an early frost",
+    "pos": "phr.",
+    "zh": "比往年來得早的霜凍",
+    "level": 5,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "before an early frost；be damaged by an early frost",
+    "studyExamples": [
+      [
+        "An early frost damaged the beans.",
+        "提早來的霜凍傷了豆子。"
+      ],
+      [
+        "The farmer harvested the last of the squash before an early frost reached the fields at the end of September.",
+        "九月底霜凍提早來到田裡之前，農夫收完了最後一批南瓜。"
+      ]
+    ],
+    "sentence": "The first frost normally arrives in November, but ice crystals formed on the grass in early October this year. It was ___.",
+    "translation": "第一次霜凍通常十一月才來，但今年十月初草地就結了小冰晶，是一波來得早的霜凍。",
+    "reason": "霜凍比當地往年出現時間還早。",
+    "other": [
+      [
+        "a late frost",
+        "偏晚的霜凍"
+      ],
+      [
+        "an early heat wave",
+        "提早出現的熱浪"
+      ],
+      [
+        "the usual first frost in November",
+        "照常於十一月出現的初霜"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We covered the roses when the forecast called for ___ in September, several weeks before we normally see ice crystals on the grass.",
+        "translation": "預報說九月就會出現霜凍，比平常草地出現霜晶早了好幾週，我們便把玫瑰花蓋起來。",
+        "reason": "霜凍比當地往年出現時間還早。"
+      },
+      "cloze": {
+        "sentence": "The first frost normally arrives in November, but ice crystals formed on the grass in early October this year. It was ___.",
+        "translation": "第一次霜凍通常十一月才來，但今年十月初草地就結了小冰晶，是一波來得早的霜凍。",
+        "reason": "霜凍比當地往年出現時間還早。"
+      }
+    },
+    "pairId": "an-early-frost-frost-earlier-than-usual-20261210-0230"
+  },
+  {
+    "id": "unseasonably warm:warmer-than-seasonal-normal",
+    "word": "unseasonably warm",
+    "pos": "phr.",
+    "zh": "暖得不像這個季節；比往年同季暖",
+    "level": 6,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "stay unseasonably warm；be unseasonably warm for + 月份",
+    "studyExamples": [
+      [
+        "It is unseasonably warm for January.",
+        "現在是一月，天氣卻暖得反常。"
+      ],
+      [
+        "If conditions stay unseasonably warm through next week, the park may move its spring flower walk to an earlier date.",
+        "如果到下週仍然暖得不像這個季節，公園可能會把春季賞花健行提前。"
+      ]
+    ],
+    "sentence": "This town is normally near freezing in February, but today it reached 19 degrees. It has been ___.",
+    "translation": "這座城鎮二月通常接近零度，但今天竟達到十九度，暖得不像這個季節。",
+    "reason": "比較基準是當地同月份的常年溫度，而非其他地區。",
+    "other": [
+      [
+        "unusually cold",
+        "異常寒冷"
+      ],
+      [
+        "typical for February",
+        "符合二月常態"
+      ],
+      [
+        "as cold as usual",
+        "和往常一樣冷"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It felt ___ for December, so we left our winter coats at home.",
+        "translation": "十二月竟然暖得不像這個季節，所以我們把冬衣留在家裡。",
+        "reason": "比較基準是當地同月份的常年溫度，而非其他地區。"
+      },
+      "cloze": {
+        "sentence": "This town is normally near freezing in February, but today it reached 19 degrees. It has been ___.",
+        "translation": "這座城鎮二月通常接近零度，但今天竟達到十九度，暖得不像這個季節。",
+        "reason": "比較基準是當地同月份的常年溫度，而非其他地區。"
+      }
+    },
+    "pairId": "unseasonably-warm-warmer-than-seasonal-normal-20261210-0230"
+  },
+  {
+    "id": "an overcast sky:sky-fully-covered-with-clouds",
+    "word": "an overcast sky",
+    "pos": "phr.",
+    "zh": "陰沉、幾乎全被雲遮住的天空",
+    "level": 6,
+    "kind": "collocation",
+    "register": "中性",
+    "pattern": "under an overcast sky；wake up to an overcast sky",
+    "studyExamples": [
+      [
+        "We woke up to an overcast sky.",
+        "我們醒來時天空陰沉沉的。"
+      ],
+      [
+        "Under an overcast sky, the photographer waited on the pier for enough light to bring out the color of the boats.",
+        "天空陰沉沉的，攝影師在碼頭等著光線夠亮，好拍出船隻的色彩。"
+      ]
+    ],
+    "sentence": "There isn't a patch of blue anywhere; a single thick layer of cloud stretches across the whole sky. We are under ___.",
+    "translation": "天空完全沒有一塊藍色，厚雲蓋住整片天空。我們頭頂是一片陰沉的天。",
+    "reason": "整片天空被連續雲層遮住，而不是偶爾有雲。",
+    "other": [
+      [
+        "a clear sky",
+        "晴朗無雲的天空"
+      ],
+      [
+        "a mostly sunny sky",
+        "大致晴朗的天空"
+      ],
+      [
+        "a sky with only a few small clouds",
+        "只有幾片小雲的天空"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We ate lunch outdoors under ___ and never saw the sun.",
+        "translation": "天空陰雲密布，我們在戶外吃午餐時始終沒看到太陽。",
+        "reason": "整片天空被連續雲層遮住，而不是偶爾有雲。"
+      },
+      "cloze": {
+        "sentence": "There isn't a patch of blue anywhere; a single thick layer of cloud stretches across the whole sky. We are under ___.",
+        "translation": "天空完全沒有一塊藍色，厚雲蓋住整片天空。我們頭頂是一片陰沉的天。",
+        "reason": "整片天空被連續雲層遮住，而不是偶爾有雲。"
+      }
+    },
+    "pairId": "an-overcast-sky-sky-fully-covered-with-clouds-20261210-0230"
+  },
+  {
+    "id": "locally heavy rain:heavy-rain-in-some-places",
+    "word": "locally heavy rain",
+    "pos": "phr.",
+    "zh": "局部地區有強降雨",
+    "level": 7,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "expect locally heavy rain；bring locally heavy rain",
+    "studyExamples": [
+      [
+        "Expect locally heavy rain near the coast.",
+        "沿海部分地區預計有強降雨。"
+      ],
+      [
+        "The weather report warned of locally heavy rain near the coast even as inland towns were expected to stay mostly dry.",
+        "氣象報告提醒沿海部分地區會有強降雨，即使內陸城鎮預計大多不會下雨。"
+      ]
+    ],
+    "sentence": "Forecasters expect intense downpours in only two small areas, with no significant rain elsewhere. They are warning of ___.",
+    "translation": "預報人員預料只有兩個小區域有強烈暴雨，其他地方沒有明顯降雨，因此提醒留意局部強降雨。",
+    "reason": "同時限定雨勢強與影響範圍小，和各地大雨不同。",
+    "other": [
+      [
+        "widespread heavy rain",
+        "大範圍強降雨"
+      ],
+      [
+        "light drizzle everywhere",
+        "各地毛毛雨"
+      ],
+      [
+        "dry conditions throughout",
+        "全區乾燥"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The storm may bring ___ to a few lakeside streets while most of the town stays dry.",
+        "translation": "暴風雨可能讓湖邊幾條街出現局部強降雨，但鎮上大部分地方仍乾燥。",
+        "reason": "同時限定雨勢強與影響範圍小，和各地大雨不同。"
+      },
+      "cloze": {
+        "sentence": "Forecasters expect intense downpours in only two small areas, with no significant rain elsewhere. They are warning of ___.",
+        "translation": "預報人員預料只有兩個小區域有強烈暴雨，其他地方沒有明顯降雨，因此提醒留意局部強降雨。",
+        "reason": "同時限定雨勢強與影響範圍小，和各地大雨不同。"
+      }
+    },
+    "pairId": "locally-heavy-rain-heavy-rain-in-some-places-20261210-0230"
+  },
+  {
+    "id": "near-zero visibility:almost-no-distance-visible",
+    "word": "near-zero visibility",
+    "pos": "phr.",
+    "zh": "能見度幾乎為零",
+    "level": 7,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "near-zero visibility in fog；report near-zero visibility",
+    "studyExamples": [
+      [
+        "The fog brought near-zero visibility.",
+        "這場霧讓能見度幾乎降到零。"
+      ],
+      [
+        "The ferry stayed in port after crews reported near-zero visibility, with even the nearest channel markers disappearing in the fog.",
+        "船員通報能見度幾乎為零，連最近的航道標誌都消失在霧裡，渡輪因此留在港內。"
+      ]
+    ],
+    "sentence": "In the dense fog, we could not see beyond the end of the car's hood. That is ___.",
+    "translation": "霧濃到連車頭引擎蓋以外的地方都看不到，能見度幾乎為零。",
+    "reason": "看得見的距離極短，幾乎什麼都看不到。",
+    "other": [
+      [
+        "excellent visibility",
+        "能見度極佳"
+      ],
+      [
+        "visibility for several kilometres",
+        "能看清好幾公里"
+      ],
+      [
+        "a clear view ahead",
+        "前方視野完全清楚"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "There was ___ in the blowing snow; even the nearby fence disappeared from view.",
+        "translation": "風捲著雪時能見度幾乎為零，連附近的圍欄都看不見。",
+        "reason": "看得見的距離極短，幾乎什麼都看不到。"
+      },
+      "cloze": {
+        "sentence": "In the dense fog, we could not see beyond the end of the car's hood. That is ___.",
+        "translation": "霧濃到連車頭引擎蓋以外的地方都看不到，能見度幾乎為零。",
+        "reason": "看得見的距離極短，幾乎什麼都看不到。"
+      }
+    },
+    "pairId": "near-zero-visibility-almost-no-distance-visible-20261210-0230"
+  },
+  {
+    "id": "a wind chill of:felt-temperature-with-wind",
+    "word": "a wind chill of",
+    "pos": "phr.",
+    "zh": "風寒效應下的體感溫度為……",
+    "level": 7,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "a wind chill of + 溫度",
+    "studyExamples": [
+      [
+        "The forecast gives a wind chill of minus five.",
+        "預報說風寒效應下的體感溫度為零下五度。"
+      ],
+      [
+        "With a wind chill of minus five at the exposed bus stop, several passengers waited inside the station until their bus arrived.",
+        "沒有遮蔽的公車站因風寒效應體感只有零下五度，幾位乘客待在站內，等車到才出去。"
+      ]
+    ],
+    "sentence": "The thermometer reads 2 degrees, but the cold wind makes it feel like minus 5. The report gives ___ minus 5 degrees.",
+    "translation": "溫度計顯示兩度，但冷風吹起來像零下五度。預報給出的風寒體感溫度是零下五度。",
+    "reason": "實際溫度和風吹時的感受不同，這裡指風寒效應下的體感。",
+    "other": [
+      [
+        "an actual air temperature of",
+        "實際氣溫為"
+      ],
+      [
+        "a water temperature of",
+        "水溫為"
+      ],
+      [
+        "a sun-warmed surface temperature of",
+        "被日照加熱的表面溫度為"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The air temperature is 0°C, but the wind on the exposed hill produces ___ minus 8°C.",
+        "translation": "氣溫是攝氏零度，但沒有遮蔽的山坡上有風，體感溫度為零下攝氏八度。",
+        "reason": "實際溫度和風吹時的感受不同，這裡指風寒效應下的體感。"
+      },
+      "cloze": {
+        "sentence": "The thermometer reads 2 degrees, but the cold wind makes it feel like minus 5. The report gives ___ minus 5 degrees.",
+        "translation": "溫度計顯示兩度，但冷風吹起來像零下五度。預報給出的風寒體感溫度是零下五度。",
+        "reason": "實際溫度和風吹時的感受不同，這裡指風寒效應下的體感。"
+      }
+    },
+    "pairId": "a-wind-chill-of-felt-temperature-with-wind-20261210-0230"
+  },
+  {
+    "id": "sustained winds:wind-speed-as-average-not-gust",
+    "word": "sustained winds",
+    "pos": "phr.",
+    "zh": "持續風；指定時段內的平均風速",
+    "level": 8,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "report sustained winds of + 風速；strong sustained winds",
+    "studyExamples": [
+      [
+        "The station reported sustained winds of 35 kilometers per hour.",
+        "測站通報持續風速為每小時 35 公里。"
+      ],
+      [
+        "The weather bulletin lists sustained winds separately from stronger gusts so readers can distinguish the average speed from brief spikes.",
+        "氣象快報把持續風和更強的陣風分開列出，好讓讀者分辨平均風速和短暫增強的風速。"
+      ]
+    ],
+    "sentence": "The station reported ___ of 40 kilometres per hour, using the average speed over a fixed interval rather than the highest gust speed.",
+    "translation": "測站通報持續風速每小時四十公里，採用的是固定時段的平均風速，而非最大陣風風速。",
+    "reason": "使用特定時段的平均風速，與短暫陣風尖峰不同。",
+    "other": [
+      [
+        "brief gusts",
+        "短暫的陣風"
+      ],
+      [
+        "peak gusts",
+        "最高陣風"
+      ],
+      [
+        "momentary wind spikes",
+        "瞬間風速峰值"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The storm's ___ reached 50 kilometres per hour, even though brief gusts were much stronger.",
+        "translation": "這場風暴的持續風速達每小時五十公里，但短暫陣風還強得多。",
+        "reason": "使用特定時段的平均風速，與短暫陣風尖峰不同。"
+      },
+      "cloze": {
+        "sentence": "The station reported ___ of 40 kilometres per hour, using the average speed over a fixed interval rather than the highest gust speed.",
+        "translation": "測站通報持續風速每小時四十公里，採用的是固定時段的平均風速，而非最大陣風風速。",
+        "reason": "使用特定時段的平均風速，與短暫陣風尖峰不同。"
+      }
+    },
+    "pairId": "sustained-winds-wind-speed-as-average-not-gust-20261210-0230"
+  },
+  {
+    "id": "diurnal temperature range:difference-between-daily-high-and-low",
+    "word": "diurnal temperature range",
+    "pos": "phr.",
+    "zh": "日溫差；一天內最高與最低氣溫之差",
+    "level": 9,
+    "kind": "collocation",
+    "register": "氣象用語",
+    "pattern": "a large diurnal temperature range；calculate the diurnal temperature range",
+    "studyExamples": [
+      [
+        "The diurnal temperature range was 12 degrees.",
+        "當天的日溫差是 12 度。"
+      ],
+      [
+        "We calculated the diurnal temperature range by subtracting the overnight minimum from the afternoon maximum recorded at the same station.",
+        "我們用同一座測站記錄的午後最高氣溫減去夜間最低氣溫，算出日溫差。"
+      ]
+    ],
+    "sentence": "To compare how much temperatures varied within each day, the researchers calculated the ___ from each day's highest and lowest readings.",
+    "translation": "研究人員從每天的最高與最低讀數算出日溫差，比較一天內氣溫變化多大。",
+    "reason": "用同一天的最高溫減去最低溫。",
+    "other": [
+      [
+        "monthly mean temperature",
+        "月均溫"
+      ],
+      [
+        "maximum wind speed",
+        "最高風速"
+      ],
+      [
+        "overnight low temperature",
+        "夜間最低溫"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Yesterday's high was 28°C and its low was 12°C, so the ___ was 16°C.",
+        "translation": "昨天最高溫二十八度，最低溫十二度，所以日溫差是十六度。",
+        "reason": "用同一天的最高溫減去最低溫。"
+      },
+      "cloze": {
+        "sentence": "To compare how much temperatures varied within each day, the researchers calculated the ___ from each day's highest and lowest readings.",
+        "translation": "研究人員從每天的最高與最低讀數算出日溫差，比較一天內氣溫變化多大。",
+        "reason": "用同一天的最高溫減去最低溫。"
+      }
+    },
+    "pairId": "diurnal-temperature-range-difference-between-daily-high-and-low-20261210-0230"
+  },
+  {
+    "id": "raise a hand:signal-by-lifting-one-hand",
+    "word": "raise a hand",
+    "pos": "phr.",
+    "zh": "舉手",
+    "level": 2,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "raise a hand to + 動詞",
+    "studyExamples": [
+      [
+        "You can raise a hand to ask.",
+        "你可以舉手提問。"
+      ],
+      [
+        "During the lesson, please raise a hand if you want the teacher to repeat an instruction.",
+        "上課時，如果你希望老師再說一次指示，請舉手。"
+      ]
+    ],
+    "sentence": "The coach asked each person to ___ instead of shouting when they wanted a turn to speak.",
+    "translation": "教練請大家想發言時舉手，不要大喊。",
+    "reason": "用抬起一隻手來表示想發言。",
+    "other": [
+      [
+        "clap loudly",
+        "大聲拍手"
+      ],
+      [
+        "look away",
+        "轉開視線"
+      ],
+      [
+        "leave your seat",
+        "離開座位"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The teacher counted how many pupils chose to ___ when she asked who wanted to read aloud.",
+        "translation": "老師問誰想朗讀時，數了數有多少學生選擇舉手。",
+        "reason": "用抬起一隻手來表示想發言。"
+      },
+      "cloze": {
+        "sentence": "The coach asked each person to ___ instead of shouting when they wanted a turn to speak.",
+        "translation": "教練請大家想發言時舉手，不要大喊。",
+        "reason": "用抬起一隻手來表示想發言。"
+      }
+    },
+    "pairId": "raise-a-hand-signal-by-lifting-one-hand-20261210-0230"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});
