@@ -4277,14 +4277,60 @@ const reviewedCorrections = {
     }
   },
   "tap:gentle-knock": {
-    "zh": "輕敲；輕拍（聲音或動作）"
+    "zh": "輕敲；輕拍（聲音或動作）",
+    "quiz": {
+      "meaning": {
+        "sentence": "Just before the race, her teammate gave her a gentle ___ on the back, touching it briefly rather than pushing her forward.",
+        "translation": "比賽開始前，隊友輕輕拍了一下她的背鼓勵她，並不是推她往前。",
+        "reason": "touching it briefly 說明碰觸短促，不是用力推人。",
+        "optionFeedback": [
+          [
+            "push",
+            "推",
+            "推人或把人往前推，不是兩下快速的輕拍。"
+          ],
+          [
+            "crack",
+            "裂縫",
+            "裂縫是物體上的破口，不是隊友的動作。"
+          ],
+          [
+            "tap",
+            "選中；指定某人出任職務（尤美式）",
+            "這個同形義是指定人選，與賽前的肢體動作無關。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Instead of banging on the door, she made a soft knocking sound with a single ___ of her fingertip.",
+        "translation": "她沒有用力敲門，只用指尖輕敲一下，發出小小的敲門聲。",
+        "reason": "soft knocking sound 明確表示輕敲，而不是推門。",
+        "optionFeedback": [
+          [
+            "push",
+            "推",
+            "用力往前推不會解釋「短促、輕微的敲門聲」。"
+          ],
+          [
+            "crack",
+            "裂縫",
+            "裂縫是留下的破口，而非敲擊聲。"
+          ],
+          [
+            "stain",
+            "污漬",
+            "污漬是印子，不是聲音。"
+          ]
+        ]
+      }
+    }
   },
   "reimburse": {
-    "zh": "補還已墊付的費用；報銷",
+    "zh": "把先墊付的費用還給對方；補還代墊款",
     "studyExamples": [
       [
         "Keep your parking receipt so the organizer can reimburse you for the fee.",
-        "請保留停車收據，這樣主辦方才能核銷你的停車費。"
+        "請保留停車收據，這樣主辦方才能把你先付的停車費還給你。"
       ],
       [
         "Our club will reimburse volunteers for train fares if they submit their tickets before the end of the month.",
@@ -4292,7 +4338,55 @@ const reviewedCorrections = {
       ]
     ],
     "pattern": "reimburse + 人 + for + 費用",
-    "register": "一般用語"
+    "register": "一般用語",
+    "translation": "公司會把員工先墊付、且已核准的差旅費還給他們。",
+    "reason": "reimburse + 人 + for + 費用，指把對方先付的費用還給他們。",
+    "quiz": {
+      "meaning": {
+        "sentence": "The company will ___ employees for approved travel expenses they paid themselves.",
+        "translation": "公司會為員工報銷獲准且由他們先行墊付的差旅費。",
+        "reason": "員工先付費再由公司補還，叫報銷。",
+        "optionFeedback": [
+          [
+            "charge",
+            "收費",
+            "收費是公司向員工收錢，這題是把員工代墊的錢還回去。"
+          ],
+          [
+            "dismiss",
+            "解僱",
+            "解僱表示終止雇用，與補還費用不同。"
+          ],
+          [
+            "recruit",
+            "招募",
+            "招募指找新人，不是返還員工先付的錢。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The company will ___ employees for approved travel expenses they paid themselves.",
+        "translation": "公司會為員工報銷獲准且由他們先行墊付的差旅費。",
+        "reason": "員工先付費再由公司補還，叫報銷。",
+        "optionFeedback": [
+          [
+            "charge",
+            "收費",
+            "題目是返還費用，不是向員工收費。"
+          ],
+          [
+            "dismiss",
+            "解僱",
+            "這裡沒有提到雇用關係被終止。"
+          ],
+          [
+            "recruit",
+            "招募",
+            "招募不是補還已支出的款項。"
+          ]
+        ]
+      }
+    }
   },
   "sustainable": {
     "studyExamples": [
@@ -4474,7 +4568,8 @@ const reviewedCorrections = {
       ]
     ],
     "pattern": "keep meticulous records",
-    "register": "一般用語"
+    "register": "一般用語",
+    "translation": "這位編輯做事一絲不苟，仔細核對每個逗號和每處引文。"
   },
   "refute": {
     "studyExamples": [
@@ -4559,6 +4654,815 @@ const reviewedCorrections = {
     ],
     "pattern": "an intractable problem",
     "register": "一般用語"
+  },
+  "acquire": {
+    "studyExamples": [
+      [
+        "Young children often acquire new words by hearing them repeatedly in conversation.",
+        "年幼的孩子常透過反覆在對話中聽到新字來習得詞彙。"
+      ],
+      [
+        "She managed to acquire enough confidence to answer questions after practicing with a friend.",
+        "她和朋友練習過後，逐漸有了足夠的信心回答問題。"
+      ]
+    ],
+    "pattern": "acquire knowledge／a skill",
+    "register": "一般用語"
+  },
+  "adapt": {
+    "studyExamples": [
+      [
+        "The instructor had to adapt the lesson for beginners, replacing advanced formulas with simpler exercises.",
+        "老師必須為初學者調整課程，用較簡單的練習取代進階公式。"
+      ],
+      [
+        "We had to adapt the route for a visitor who couldn't use the stairs.",
+        "我們得為一位不能走樓梯的訪客調整路線。"
+      ]
+    ],
+    "pattern": "adapt something for + 對象",
+    "register": "一般用語"
+  },
+  "appraisal": {
+    "studyExamples": [
+      [
+        "The bank ordered an appraisal to determine the property's market value before approving the loan.",
+        "銀行核准貸款前要求鑑價，以確定房產的市值。"
+      ],
+      [
+        "The owner requested an appraisal of the old violin before listing it for sale.",
+        "琴主在把老小提琴掛牌出售前，先請人估價。"
+      ]
+    ],
+    "pattern": "request an appraisal of + 物件",
+    "register": "一般用語"
+  },
+  "archive": {
+    "studyExamples": [
+      [
+        "Please archive the closed case files in long-term storage instead of deleting them.",
+        "請把已結案的檔案歸入長期儲存，不要刪除。"
+      ],
+      [
+        "We archive last season's menus so the chefs can compare what sold well in previous years.",
+        "我們把上一季的菜單歸檔，讓廚師能比較過去哪幾道菜賣得好。"
+      ]
+    ],
+    "pattern": "archive records／files",
+    "register": "一般用語"
+  },
+  "ancestor": {
+    "studyExamples": [
+      [
+        "The two species may share a common ancestor that lived millions of years ago.",
+        "這兩種生物可能有一個生活在數百萬年前的共同祖先。"
+      ],
+      [
+        "Their ancestor arrived by ship and settled in a village near the eastern coast.",
+        "他們的一位祖先搭船抵達，在東海岸附近的村子定居。"
+      ]
+    ],
+    "pattern": "a common ancestor；an ancestor of + 人",
+    "register": "一般用語"
+  },
+  "anthropology": {
+    "studyExamples": [
+      [
+        "In anthropology, students examine how different societies organize family life, exchange goods, and create rituals.",
+        "在人類學課堂上，學生探討不同社會如何安排家庭生活、交換物品及建立儀式。"
+      ],
+      [
+        "Her anthropology project explores how a market becomes a meeting place for people from different communities.",
+        "她的人類學專題探討市場如何成為不同社區居民的聚會場所。"
+      ]
+    ],
+    "pattern": "study anthropology；an anthropology project",
+    "register": "一般用語"
+  },
+  "anticlimactic": {
+    "studyExamples": [
+      [
+        "After an hour of suspense, the ending felt anticlimactic: the locked box turned out to contain nothing but blank paper.",
+        "懸念鋪陳了一小時，結局卻很掃興：鎖盒裡只有白紙。"
+      ],
+      [
+        "The final match felt anticlimactic after the favorite withdrew and the rival won without playing.",
+        "熱門選手退賽後，對手不用打就獲勝，決賽反倒很掃興。"
+      ]
+    ],
+    "pattern": "an anticlimactic ending／result",
+    "register": "一般用語"
+  },
+  "antediluvian": {
+    "studyExamples": [
+      [
+        "The staff called the office phone system antediluvian because it still relied on equipment their grandparents would recognize.",
+        "員工稱辦公室的電話系統老掉牙，因為它還依賴祖父母那輩都認得的設備。"
+      ],
+      [
+        "I called the library's antediluvian checkout machine a museum piece after it printed my receipt on a roll of pink paper.",
+        "圖書館那臺老掉牙的借書機用一捲粉紅紙列印收據，我就開玩笑說它可以進博物館了。"
+      ]
+    ],
+    "pattern": "an antediluvian machine／attitude",
+    "register": "一般用語"
+  },
+  "accurate": {
+    "studyExamples": [
+      [
+        "The measurements were accurate: each differed from the reference value by less than one percent.",
+        "測量很準確，每筆和參考值的差都不到百分之一。"
+      ],
+      [
+        "The map was accurate enough to show where the old footpath joined the road.",
+        "地圖很準確，連舊步道接上道路的地方都標得出來。"
+      ]
+    ],
+    "pattern": "an accurate map／measurement",
+    "register": "一般用語"
+  },
+  "applicant": {
+    "studyExamples": [
+      [
+        "Each applicant must attach a résumé to the job application.",
+        "每位求職申請人都必須在申請表附上履歷。"
+      ],
+      [
+        "The college interviewed every applicant who had passed the written test.",
+        "學校面試了每一位通過筆試的申請人。"
+      ]
+    ],
+    "pattern": "an applicant for + 職缺／計畫",
+    "register": "一般用語"
+  },
+  "allocation": {
+    "studyExamples": [
+      [
+        "The study compared the allocation of hospital beds across urban and rural districts.",
+        "研究比較了城鄉各區醫院床位如何分配。"
+      ],
+      [
+        "The coach reviewed the allocation of practice courts so every team got enough time before the tournament.",
+        "教練核對各隊練習場地的分配，確保大家在比賽前都有足夠的練習時間。"
+      ]
+    ],
+    "pattern": "allocation of + 資源",
+    "register": "一般用語",
+    "quiz": {
+      "meaning": {
+        "sentence": "The study compared the ___ of hospital beds in urban and rural areas by tracing how many each district received.",
+        "translation": "研究追查各區分到多少病床，藉此比較城鄉病床分配。",
+        "reason": "how many each district received 明確指所分得的數量，不是撤除或短缺。"
+      },
+      "cloze": {
+        "sentence": "The study compared the ___ of hospital beds across urban and rural districts.",
+        "translation": "研究比較了城鄉各區醫院床位如何分配。",
+        "reason": "了解有限床位分到哪些地區，是研究配置。"
+      }
+    }
+  },
+  "anchor": {
+    "studyExamples": [
+      [
+        "The crew dropped the anchor to keep the boat from drifting out of the bay.",
+        "船員放下錨，避免船漂出海灣。"
+      ],
+      [
+        "The crew checked the anchor before spending the night in the sheltered bay.",
+        "船員在避風的海灣過夜前，先檢查船錨。"
+      ]
+    ],
+    "pattern": "drop／raise an anchor",
+    "register": "一般用語"
+  },
+  "allegory": {
+    "zh": "具有象徵寓意的故事或作品"
+  },
+  "appalling": {
+    "zh": "糟糕得令人震驚的；駭人的"
+  },
+  "allusion": {
+    "zh": "暗指；不直接點名的引用"
+  },
+  "rest:support-on-a-surface": {
+    "zh": "把……靠在或放在某處，讓它有支撐",
+    "quiz": {
+      "meaning": {
+        "sentence": "While the label dries, ___ the picture frame against the counter so it stays upright.",
+        "translation": "等標籤晾乾時，把相框靠在檯面邊，讓它立著。",
+        "reason": "against the counter 表示靠著檯面得到支撐，不是在休息。"
+      },
+      "cloze": {
+        "sentence": "When your arm gets tired, ___ your elbow on the desk rather than holding it up.",
+        "translation": "手臂累的時候，就把手肘放在桌上，不用一直抬著。",
+        "reason": "on the desk 表示讓桌面支撐手肘。"
+      }
+    }
+  },
+  "around:approximately": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The trip takes ___ two hours, give or take ten minutes.",
+        "translation": "旅程大約兩小時，前後可差十分鐘。",
+        "reason": "約兩小時，前後可能差十分鐘，表示估計而非精確時間。",
+        "optionFeedback": [
+          [
+            "exactly",
+            "恰好",
+            "前後相差十分鐘表示不一定剛好兩小時。"
+          ],
+          [
+            "more than",
+            "超過",
+            "可能少於兩小時，並不一定超過。"
+          ],
+          [
+            "around",
+            "在……周圍；環繞",
+            "這句談行程多久，不是物體周圍的位置。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Attendance ranged from 85 to 95 people every day, so we can say that ___ 90 showed up each day.",
+        "translation": "每天來的人介於 85 到 95 位，因此可以說每天約有 90 人。",
+        "reason": "90 是概數，不是每天的確切人數、上限或下限。",
+        "optionFeedback": [
+          [
+            "exactly",
+            "恰好",
+            "每天的人數不同，不能說每天恰好 90 人。"
+          ],
+          [
+            "more than",
+            "超過",
+            "最少有 85 人，不能說每天都超過 90 人。"
+          ],
+          [
+            "fewer than",
+            "少於",
+            "最多有 95 人，不能說每天都少於 90 人。"
+          ]
+        ]
+      }
+    }
+  },
+  "cup:unit-of-volume": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The recipe calls for about 237 mL of broth, or one US ___.",
+        "translation": "這道食譜需要約 237 毫升高湯，也就是一美式杯。",
+        "reason": "題目給的是約 237 毫升的美式食譜容量，不是裝飲料的杯子。",
+        "optionFeedback": [
+          [
+            "teaspoon",
+            "茶匙",
+            "約 237 毫升比一美式茶匙大得多。"
+          ],
+          [
+            "pint",
+            "品脫",
+            "一美式品脫是兩杯，不是一杯。"
+          ],
+          [
+            "cup",
+            "杯子",
+            "此處是液體容量，不是盛裝高湯的杯具。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The recipe asks for one ___ of flour, about sixteen US tablespoons by volume.",
+        "translation": "食譜要一杯麵粉，容量約是十六美式大匙。",
+        "reason": "一美式杯等於十六美式大匙；其他地區的杯量標準可能不同。",
+        "optionFeedback": [
+          [
+            "teaspoon",
+            "茶匙",
+            "一美式茶匙比十六美式大匙少得多。"
+          ],
+          [
+            "pint",
+            "品脫",
+            "一美式品脫等於兩美式杯，並非十六大匙。"
+          ],
+          [
+            "gallon",
+            "加侖",
+            "一美式加侖遠大於十六美式大匙。"
+          ]
+        ]
+      }
+    }
+  },
+  "while:contrast-two-facts": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Harper likes early flights, ___ her brother prefers to leave after dinner.",
+        "translation": "哈珀喜歡早班機，她弟弟卻偏好晚餐後出發。",
+        "reason": "一人喜歡早班機，另一人偏好晚餐後出發；while 對照兩個偏好。",
+        "optionFeedback": [
+          [
+            "because",
+            "因為",
+            "不同偏好是並列對照，並不是早班機偏好的原因。"
+          ],
+          [
+            "so that",
+            "為了使",
+            "弟弟的偏好不是她選早班機想達到的目的。"
+          ],
+          [
+            "while",
+            "當……期間；在……的時候",
+            "這裡不涉及時間重疊，是把兩個偏好拿來比較。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "This cafe has a quiet reading room, ___ the one across the street is always noisy.",
+        "translation": "這間咖啡館有安靜的閱讀室，對面那家卻總是很吵。",
+        "reason": "quiet 和 noisy 形成明確對比，不是在交代發生時間。",
+        "optionFeedback": [
+          [
+            "because",
+            "因為",
+            "對面吵不是這間閱讀室安靜的原因。"
+          ],
+          [
+            "so that",
+            "為了使",
+            "閱讀室安靜的目的不是讓對面變吵。"
+          ],
+          [
+            "unless",
+            "除非",
+            "unless 表除非；這句不是反向條件。"
+          ]
+        ]
+      }
+    }
+  },
+  "anybody:any-person": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Has ___ seen my scarf?",
+        "translation": "有人看到我的圍巾嗎？",
+        "reason": "問句的 anybody 表示詢問「有沒有人」，沒有指定某個人。"
+      },
+      "cloze": {
+        "sentence": "I did not tell ___ about the change, because the new date still needed approval from the venue.",
+        "translation": "我沒告訴任何人有變動，因為新日期還得等場地方同意。",
+        "reason": "在否定句指任何一個人都沒有。"
+      }
+    },
+    "other": [
+      [
+        "everywhere",
+        "到處"
+      ],
+      [
+        "anywhere",
+        "任何地方"
+      ],
+      [
+        "anything",
+        "任何事物"
+      ]
+    ]
+  },
+  "anyone:any-person": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Is ___ using this chair?",
+        "translation": "這張椅子有人在用嗎？",
+        "reason": "指不限定身分的任何人。"
+      },
+      "cloze": {
+        "sentence": "The office is open to the whole public. Staff will help ___ who calls, regardless of whether they have called before.",
+        "translation": "辦公室向所有民眾開放。不論是否打過電話，打來的人都會得到協助。",
+        "reason": "the whole public 和 regardless 說明來電者不受身分或過往紀錄限制。"
+      }
+    },
+    "other": [
+      [
+        "no one",
+        "沒有人"
+      ],
+      [
+        "anywhere",
+        "任何地方"
+      ],
+      [
+        "anything",
+        "任何事物"
+      ]
+    ]
+  },
+  "arm:upper-limb": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Jin draped his jacket over his ___, bending it at the elbow to keep the fabric off the floor.",
+        "translation": "小金把外套搭在手臂上，彎起手肘，免得外套拖到地上。",
+        "reason": "elbow 指手肘，連同題幹的搭外套動作指向手臂。"
+      },
+      "cloze": {
+        "sentence": "The nurse asked me to hold my ___ out straight from the shoulder and turn my palm upwards.",
+        "translation": "護理師叫我把手臂從肩膀伸直、手心翻向上。",
+        "reason": "從肩膀延伸到手的部位。"
+      }
+    },
+    "studyExamples": [
+      [
+        "He raised one arm.",
+        "他舉起一隻手臂。"
+      ],
+      [
+        "The driver rested her arm on the open window while waiting for the traffic lights to change.",
+        "駕駛把手臂靠在車窗下緣，等紅綠燈變換。"
+      ]
+    ]
+  },
+  "art:creative-visual-work": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She collects local ___, especially the paintings and prints that independent artists sell on Saturdays.",
+        "translation": "她收藏本地藝術作品，特別是獨立藝術家週六販賣的畫作和版畫。",
+        "reason": "paintings and prints 是視覺藝術作品，不是一般用品。"
+      },
+      "cloze": {
+        "sentence": "The gallery exhibits ___ by young people, including drawings, collages and prints made during the summer workshops.",
+        "translation": "美術館展出年輕人的藝術作品，包括暑期工作坊的畫作、拼貼及版畫。",
+        "reason": "創造性的藝術作品。"
+      }
+    }
+  },
+  "break:violate-rule-or-promise": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I didn't mean to ___ my promise.",
+        "translation": "我不是故意違背承諾。",
+        "reason": "break a promise 是不守承諾，而不是宣布或照著做。"
+      },
+      "cloze": {
+        "sentence": "Anyone who chooses to ___ the pool's rule against running may be asked to leave.",
+        "translation": "任何人若違反泳池禁止奔跑的規定，可能會被要求離開。",
+        "reason": "不遵守已訂下的規則。"
+      }
+    }
+  },
+  "build:gradually-develop": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The team needs to ___ trust.",
+        "translation": "團隊需要逐步建立信任。",
+        "reason": "靠小步累積發展能力。"
+      },
+      "cloze": {
+        "sentence": "Taking short walks each day can help you ___ endurance at a pace that feels manageable.",
+        "translation": "每天走一小段路，能用自己覺得舒服的步調慢慢培養耐力。",
+        "reason": "靠小步累積發展能力。"
+      }
+    }
+  },
+  "by:no-later-than": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Please return it ___ Friday; Friday is the last day we can accept it.",
+        "translation": "請最晚星期五歸還；星期五是我們還能收件的最後一天。",
+        "reason": "last day 明確定出最後期限，by Friday 包含星期五。",
+        "optionFeedback": [
+          [
+            "after",
+            "在……之後",
+            "星期五是最後一天，晚於星期五不行。"
+          ],
+          [
+            "since",
+            "自從",
+            "since 引出從何時持續，這裡是歸還期限。"
+          ],
+          [
+            "by",
+            "透過；由……",
+            "透過某方法與最後歸還日無關。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Applications must arrive ___ noon sharp; later submissions cannot be considered.",
+        "translation": "申請最晚中午整點必須送達，逾時不受理。",
+        "reason": "指定最晚可接受的時間。",
+        "optionFeedback": [
+          [
+            "after",
+            "在……之後",
+            "中午後送達會逾期。"
+          ],
+          [
+            "since",
+            "自從",
+            "since 用於起點，並不設定最後期限。"
+          ],
+          [
+            "around",
+            "大約",
+            "noon sharp 指中午整點，不是大約中午。"
+          ]
+        ]
+      }
+    },
+    "zh": "不晚於……；最遲在……",
+    "studyExamples": [
+      [
+        "Please reply by Friday.",
+        "請最晚星期五回覆。"
+      ],
+      [
+        "All forms must reach the office by four on the final day because nobody will be there to receive them later.",
+        "所有表格最晚須在最後一天下午四點送到辦公室，再晚就沒有人收了。"
+      ]
+    ]
+  },
+  "call:telephone-conversation": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My phone rang while I was in the shower, so I missed a ___ from my doctor.",
+        "translation": "我洗澡時手機響了，所以漏接了醫師的一通電話。",
+        "reason": "phone rang 和 missed 指漏接一通電話。"
+      },
+      "cloze": {
+        "sentence": "During a ten-minute ___ with the supplier, we confirmed the delivery date and chose the color of the new tiles.",
+        "translation": "和供應商通了十分鐘電話，我們確認了送貨日期，也選好了新磁磚的顏色。",
+        "reason": "透過電話進行的交談。"
+      }
+    }
+  },
+  "weight:heavy-object-used-for-training": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The coach asked her to lift a lighter ___ as part of her strength training.",
+        "translation": "教練請她用較輕的啞鈴做重量訓練。",
+        "reason": "lift a lighter 和 strength training 表示用於訓練的配重重物。"
+      },
+      "cloze": {
+        "sentence": "Pick up a five-kilo ___ from the rack and do three practice lifts.",
+        "translation": "從架上拿一個五公斤的配重，試舉三次。",
+        "reason": "從配重架取下並反覆舉起，指拿來訓練的重物。"
+      }
+    }
+  },
+  "quarter:fifteen-minute-time-interval": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The café shuts at a ___ past five; the sign clearly says it closes at 5:15.",
+        "translation": "咖啡館在五點十五分打烊，告示上清楚寫著 5:15。",
+        "reason": "五點十五分比五點整晚十五分鐘，a quarter past 說的是過了一刻鐘。"
+      },
+      "cloze": {
+        "sentence": "The clock shows 7:45, so it's a ___ to eight.",
+        "translation": "時鐘顯示七點四十五分，所以離八點還有一刻鐘。",
+        "reason": "七點四十五分與八點整相差十五分鐘，所以是 a quarter。"
+      }
+    }
+  },
+  "play:operate-recorded-media": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Can this device ___ a recording so we can hear it through the built-in speaker?",
+        "translation": "這臺裝置可以播放錄音，讓我們從內建喇叭聽到嗎？",
+        "reason": "要從喇叭聽現有的錄音，動作是播放，不是錄製或暫停。"
+      },
+      "cloze": {
+        "sentence": "Press the triangle to ___ the saved video from the beginning; you should see the first scene appear.",
+        "translation": "按三角形按鈕，從頭播放儲存好的影片，你應該會看到第一幕出現。",
+        "reason": "三角形是播放鍵，畫面開始出現說明正在播放既有影片。"
+      }
+    }
+  },
+  "about:approximately": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I didn't count exactly, but there were ___ thirty people in the room.",
+        "translation": "我沒仔細數，但房間裡大概有三十個人。",
+        "reason": "didn't count exactly 表示三十只是估計的人數。"
+      },
+      "cloze": {
+        "sentence": "The scale flashed between 498 and 502 grams, so the bag weighed ___ 500 grams.",
+        "translation": "秤上的數字在 498 到 502 公克間變動，所以袋子重約 500 公克。",
+        "reason": "接近該數值，但不是精確數字。"
+      }
+    }
+  },
+  "again:one-more-time": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Could you say the last word ___? I didn't catch it the first time.",
+        "translation": "最後一個字可以再說一次嗎？我剛才沒聽清楚。",
+        "reason": "the first time 說明對方已講過一次，這裡請對方重複。"
+      },
+      "cloze": {
+        "sentence": "The librarian asked the visitors to try the scanner ___ because the first attempt had produced a blank page.",
+        "translation": "圖書館員請訪客再試一次掃描器，因為第一次掃出來是空白頁。",
+        "reason": "動作重做一次。"
+      }
+    }
+  },
+  "all:every-one-or-the-entire-amount": {
+    "quiz": {
+      "meaning": {
+        "sentence": "___ the lights were off; not a single lamp was still on.",
+        "translation": "所有燈都關了，沒有任何一盞還亮著。",
+        "reason": "沒有一盞還亮著，表示所有燈都已經關掉。"
+      },
+      "cloze": {
+        "sentence": "The dentist checked ___ six appointments in the morning list, making sure that not a single one had been missed.",
+        "translation": "牙醫確認上午名單上的六個預約，一個都沒漏。",
+        "reason": "強調全部而非部分。"
+      }
+    }
+  },
+  "almost:not-quite": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The bus is ___ full; there are only two empty seats left.",
+        "translation": "公車快滿了，只剩兩個空位。",
+        "reason": "還剩兩個空位，表示接近坐滿但還沒坐滿。"
+      },
+      "cloze": {
+        "sentence": "The box was ___ empty by closing time, with just a single postcard still at the bottom.",
+        "translation": "到了打烊時間，箱子幾乎空了，底部只剩一張明信片。",
+        "reason": "接近但尚未完全達到。"
+      }
+    }
+  },
+  "also:in-addition": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She already speaks Mandarin and English; she ___ speaks French.",
+        "translation": "她會說華語和英語，還會說法語。",
+        "reason": "already 列出她會的語言，also 加上另一項能力。"
+      },
+      "cloze": {
+        "sentence": "The hall can be hired for dances, and it is ___ used for language classes and weekend craft fairs.",
+        "translation": "會堂可以租來辦舞會，也用於語言課和週末手作市集。",
+        "reason": "引入附加資訊。"
+      }
+    }
+  },
+  "welcome:expression-of-reception": {
+    "quiz": {
+      "meaning": {
+        "sentence": "As the show began, the singer thanked the cheering crowd for its warm ___.",
+        "translation": "演出剛開始時，歌手感謝歡呼的觀眾熱情迎接她。",
+        "reason": "as the show began 表示表演甫開始，觀眾是在歡迎而非送別。"
+      },
+      "cloze": {
+        "sentence": "We gave the new exchange students a friendly ___ when they arrived at school.",
+        "translation": "交換學生第一次到校時，我們友善地迎接他們。",
+        "reason": "when they arrived 表示對來訪者做出的歡迎。"
+      }
+    }
+  },
+  "wet:make-something-wet": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Please ___ the sponge with a little water rather than using it dry.",
+        "translation": "請用一點水把海綿弄溼，不要拿乾海綿用。",
+        "reason": "with a little water 和 using it dry 形成對比，題目是要把海綿弄溼。"
+      },
+      "cloze": {
+        "sentence": "To remove the dust, ___ the cloth with a little water rather than using it dry.",
+        "translation": "要去除灰塵，給布沾一點水，不要乾擦。",
+        "reason": "with a little water 加上 rather than using it dry 指弄濕。"
+      }
+    }
+  },
+  "wide:fully-open-or-spread-apart": {
+    "quiz": {
+      "meaning": {
+        "sentence": "At the sudden whistle, the dog's eyes opened ___, exposing the whites all around.",
+        "translation": "哨聲突然響起，狗把眼睛睜得大大的，眼白都露了出來。",
+        "reason": "眼白都露出來，說的是睜得很大，不是只睜開一點。"
+      },
+      "cloze": {
+        "sentence": "Push both doors ___ open so the two bicycles can go through side by side.",
+        "translation": "把兩扇門都打開到最寬，好讓兩輛自行車能並排通過。",
+        "reason": "兩輛車要一起通過，需把門敞開。"
+      }
+    }
+  },
+  "window:area-on-computer-display": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I opened the map in a separate browser ___.",
+        "translation": "我把地圖開在另一個瀏覽器視窗裡。",
+        "reason": "separate browser 指在瀏覽器開啟的另一個顯示區域，也就是另一個視窗。"
+      },
+      "cloze": {
+        "sentence": "Drag the corner of the ___ to make it fill more of your computer screen.",
+        "translation": "拖曳視窗一角，讓它占據更多電腦畫面。",
+        "reason": "螢幕上可以拖曳角落改變大小的是視窗。"
+      }
+    }
+  },
+  "bubble:rise-in-bubbles": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Soon the water began to ___ around the rim of the pot, with little pockets of air rising to the surface.",
+        "translation": "不久，鍋邊的水開始冒泡，小氣泡浮上水面。",
+        "reason": "氣泡不斷升到水面，描述的是液體開始冒泡。"
+      },
+      "cloze": {
+        "sentence": "When the sauce starts to ___ gently, you'll see small pockets of gas rise to the surface.",
+        "translation": "醬汁開始輕輕冒泡時，會看到小氣泡升到表面。",
+        "reason": "pockets of gas rise 說明液體冒出氣泡。"
+      }
+    }
+  },
+  "wish:desire-as-a-noun": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Each child wrote a ___ for the playground, naming one thing they hoped it would have, such as a taller swing.",
+        "translation": "每個孩子都寫下一項希望遊樂場有的東西，例如更高的鞦韆。",
+        "reason": "hoped it would have 說明寫的是希望實現的事。"
+      },
+      "cloze": {
+        "sentence": "Before you blow out the candles, close your eyes and make a ___.",
+        "translation": "吹蠟燭前閉上眼睛許個願。",
+        "reason": "吹蠟燭前 make a wish 是許願。"
+      }
+    }
+  },
+  "worry:cause-of-anxiety-as-noun": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My biggest ___ is that the package won't come in time.",
+        "translation": "我最擔心的是包裹不能及時送到。",
+        "reason": "說話者擔心包裹無法及時送到，這就是他目前最掛心的事。"
+      },
+      "cloze": {
+        "sentence": "The team felt anxious about several things, but its main ___ was running out of water before help arrived.",
+        "translation": "隊員對幾件事都感到焦慮，但最擔心的是支援抵達前就把水用完。",
+        "reason": "felt anxious 和 running out of water 描述一個具體的擔憂。"
+      }
+    }
+  },
+  "bath:washing-in-a-tub": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The child filled the tub with warm water and took a ___ before bed.",
+        "translation": "孩子把浴缸放滿溫水，睡前泡了個澡。",
+        "reason": "filled the tub 指用浴缸泡澡，不是站著淋浴。"
+      },
+      "cloze": {
+        "sentence": "After gardening all morning, Hana filled the tub with hot water and took a long ___ to relax.",
+        "translation": "做了一上午園藝後，花奈在浴缸裝滿熱水，泡了好久的澡來放鬆。",
+        "reason": "在浴缸用水洗身或泡澡。"
+      }
+    }
+  },
+  "breast:chest-meat-of-bird": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She sliced the cooked chicken ___, a piece of white meat from the front of the bird.",
+        "translation": "她把煮熟的雞胸肉切片；這塊白肉來自雞的胸前。",
+        "reason": "from the front of the bird 說明是雞胸肉，並非腿肉、翅膀或皮。"
+      },
+      "cloze": {
+        "sentence": "Cut the lean chicken ___ into even strips before cooking it; save the wings and legs for tomorrow.",
+        "translation": "烹煮前將脂肪較少的雞胸肉切成均勻條狀；翅膀與腿留到明天。",
+        "reason": "禽類胸部供食用的肉。"
+      }
+    }
+  },
+  "bother:make-the-effort": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She didn't ___ to ask about the fee.",
+        "translation": "她沒特地去問費用。",
+        "reason": "didn't bother to ask 指沒費心或特地開口問，不是打擾別人。"
+      },
+      "cloze": {
+        "sentence": "There's no need to ___ calling the ticket office, since the website already shows every available seat.",
+        "translation": "不必特地打給售票處，網站上已列出所有空位。",
+        "reason": "bother doing 表示特地費心去做。"
+      }
+    }
+  },
+  "on foot:main": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The bakery is around the corner, so we left the bikes at home and went there ___.",
+        "translation": "麵包店就在轉角，我們把腳踏車留在家，用走的過去。",
+        "reason": "left the bikes at home 提示沒有騎車，而是走短短一段路。"
+      },
+      "cloze": {
+        "sentence": "The gate was too narrow for our bicycles, so we locked them outside and went in ___.",
+        "translation": "大門太窄，自行車過不去，我們把車鎖在外面再步行進去。",
+        "reason": "把自行車留在外面後，on foot 表示剩下的路用走的。"
+      }
+    }
   }
 };
 export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w);
