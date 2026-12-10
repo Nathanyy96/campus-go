@@ -3762,11 +3762,18 @@ export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.k
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
+const firstSensesByWord = new Map();
+for (const word of words) {
+  const senses = firstSensesByWord.get(word.word);
+  if (!senses) firstSensesByWord.set(word.word, [word]);
+  else if (senses.length === 1) senses.push(word);
+}
+
 // 字義題把同一拼字的另一義項放進選項；克漏字仍須四個不同拼字。
 export function choicesFor(w, mode, context=w) {
   const options = [[w.word,w.zh],...(context.other??w.other)];
   if(mode==='meaning' && w.id){
-    const sibling=words.find(other=>other.word===w.word && senseKey(other)!==senseKey(w));
+    const sibling=firstSensesByWord.get(w.word)?.find(other=>senseKey(other)!==senseKey(w));
     if(sibling && !options.some(o=>o[1]===sibling.zh)) options[3]=[options[3][0],sibling.zh];
   }
   return options;
