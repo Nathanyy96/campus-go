@@ -2446,7 +2446,7 @@ const legacyWords = [
 {"level":7,"word":"explicitly","pos":"副詞","zh":"明確地","sentence":"The policy ___ states the exact deadline rather than leaving it to inference.","translation":"政策明確寫出確切期限，沒有讓人自行推斷。","reason":"把訊息直接清楚寫出。","other":[["implicitly","含蓄地"],["vaguely","語意模糊地"],["indirectly","間接地"]]},
 {"level":8,"word":"aquarium","pos":"名詞","zh":"水族館","sentence":"At the ___, visitors watched jellyfish and sharks in large tanks.","translation":"遊客在水族館的大型水槽中觀賞水母和鯊魚。","reason":"集中展示水生動物的場所。","other":[["planetarium","天文館"],["aviary","鳥園"],["terrarium","陸生動物飼養箱"]]},
 {"level":8,"word":"artistically","pos":"副詞","zh":"富藝術美感地","sentence":"The shop window was arranged ___ to create a balanced composition of colors and shapes.","translation":"櫥窗布置富有藝術美感，色彩與形狀的構圖平衡。","reason":"安排著重美感和構圖。","other":[["randomly","隨機地"],["hastily","匆忙地"],["carelessly","粗心地"]]},
-{"level":8,"word":"bearded","pos":"形容詞","zh":"蓄鬍的","sentence":"The portrait depicts a ___ man with thick facial hair covering his chin.","translation":"畫像畫的是一名蓄鬍男子，濃密的鬍子蓋住下巴。","reason":"下巴覆有鬍鬚。","other":[["clean-shaven","剃得乾淨的"],["bald","禿頭的"],["bareheaded","沒戴帽子的"]]},
+{"level":8,"word":"bearded","pos":"形容詞","zh":"有鬍子的","sentence":"The portrait depicts a ___ man with thick facial hair covering his chin.","translation":"畫像裡的男子留著濃密的鬍子，遮住了下巴。","reason":"bearded 指「有鬍子的」。句子用遮住下巴的鬍子描述畫像裡的男子。","other":[["clean-shaven","刮乾淨鬍子的"],["bald","禿頭的"],["bareheaded","沒戴帽子的"]],"optionFeedback":[["clean-shaven","刮乾淨鬍子的","指把鬍子刮乾淨，與男子留著鬍子相反。"],["bald","禿頭的","形容頭頂沒有或幾乎沒有頭髮，題目說的是下巴的鬍子。"],["bareheaded","沒戴帽子的","指沒戴帽子，與男子有沒有鬍子無關。"]],"studyExamples":[["A bearded man opened the door.","一個有鬍子的男人開了門。"],["In the old family photo, a bearded man holds a baby wrapped in a striped blanket.","老家庭照裡，一個有鬍子的男人抱著裹在條紋毯子裡的嬰兒。"]],"pattern":"a bearded man / a bearded face","register":"一般用語"},
 {"level":8,"word":"billiards","pos":"名詞","zh":"撞球","sentence":"They played ___, using long cues to strike balls on a cloth-covered table.","translation":"他們打撞球，用長球桿擊打鋪布桌上的球。","reason":"球桿加鋪布球桌。","other":[["darts","飛鏢"],["bowling","保齡球"],["badminton","羽毛球"]]},
 {"level":8,"word":"bribe","pos":"動詞","zh":"賄賂","sentence":"The contractor tried to ___ the inspector with cash in exchange for overlooking violations.","translation":"承包商試圖以現金賄賂檢查員，換取對方不追究違規。","reason":"出錢企圖換取不正當通融。","other":[["audit","稽核"],["warn","警告"],["reimburse","報銷"]]},
 {"level":8,"word":"buffoon","pos":"名詞","zh":"出洋相的人","sentence":"The critic called him a ___ after he repeatedly made ridiculous jokes at a solemn ceremony.","translation":"他在莊嚴典禮上屢次開荒唐玩笑，評論者把他形容成出洋相的人。","reason":"行為荒唐而成為笑柄。","other":[["diplomat","外交官"],["mentor","導師"],["witness","目擊者"]]},
@@ -3774,7 +3774,7 @@ export function choicesFor(w, mode, context=w) {
   const options = [[w.word,w.zh],...(context.other??w.other)];
   if(mode==='meaning' && w.id){
     const sibling=firstSensesByWord.get(w.word)?.find(other=>senseKey(other)!==senseKey(w));
-    if(sibling && !options.some(o=>o[1]===sibling.zh)) options[3]=[options[3][0],sibling.zh];
+    if(sibling && !options.some(o=>o[1]===sibling.zh)) options[3]=[sibling.word,sibling.zh];
   }
   return options;
 }
