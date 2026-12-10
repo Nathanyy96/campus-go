@@ -355849,6 +355849,606 @@ export const editorialRows = [
       }
     },
     "pairId": "wear-off-gradually-lose-effect-20261208-2200"
+  },
+  {
+    "id": "pet food:food-made-for-pets",
+    "word": "pet food",
+    "pos": "phr.",
+    "zh": "寵物食品；寵物飼料",
+    "level": 2,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "buy pet food；通常不可數",
+    "studyExamples": [
+      [
+        "We need more pet food.",
+        "我們需要再買些寵物飼料。"
+      ],
+      [
+        "The corner shop started selling pet food after several neighbors asked where they could buy it on Sundays.",
+        "有幾位鄰居詢問週日哪裡買得到寵物飼料後，轉角的商店開始販售。"
+      ]
+    ],
+    "sentence": "The store sells ___ made especially for cats and dogs, not groceries for people.",
+    "translation": "這家店賣的是專為貓狗製作的寵物食品，不是人吃的食材。",
+    "reason": "產品是專為寵物吃的食物，不是用品。",
+    "other": [
+      [
+        "pet bedding",
+        "寵物寢具"
+      ],
+      [
+        "bird cages",
+        "鳥籠"
+      ],
+      [
+        "cooking oil",
+        "食用油"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We ran out of ___, so I bought another bag of dry food for the cats.",
+        "translation": "寵物飼料吃完了，所以我又買了一袋貓用乾飼料。",
+        "reason": "後半句提到貓用乾飼料，表示吃完的是寵物食品。"
+      },
+      "cloze": {
+        "sentence": "The store sells ___ made especially for cats and dogs, not groceries for people.",
+        "translation": "這家店賣的是專為貓狗製作的寵物食品，不是人吃的食材。",
+        "reason": "產品是專為寵物吃的食物，不是用品。"
+      }
+    },
+    "pairId": "pet-food-food-made-for-pets-20261210-0230"
+  },
+  {
+    "id": "play catch:throw-and-catch-a-ball-as-a-game",
+    "word": "play catch",
+    "pos": "phr.",
+    "zh": "玩傳接球",
+    "level": 2,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "play catch with + 人",
+    "studyExamples": [
+      [
+        "Let’s play catch today.",
+        "我們今天來玩傳接球吧。"
+      ],
+      [
+        "The siblings went to the quiet end of the field to play catch while the older players practiced near the goal.",
+        "那對手足到球場較安靜的一端玩傳接球，年紀較大的球員則在球門附近練習。"
+      ]
+    ],
+    "sentence": "Take a ball outside and ___ with Rosa: throw it to her, then catch it when she throws it back.",
+    "translation": "帶一顆球到外面和蘿莎玩傳接球：把球丟給她，她丟回來時再接住。",
+    "reason": "兩人拋接同一顆球，重點不是踢球或往球門進攻。",
+    "other": [
+      [
+        "play tag",
+        "玩鬼抓人"
+      ],
+      [
+        "play hide-and-seek",
+        "玩捉迷藏"
+      ],
+      [
+        "go for a run",
+        "出去跑步"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I taught my cousin to ___ by throwing the ball gently back and forth with her.",
+        "translation": "我和表妹輕輕地來回丟球，教她玩傳接球。",
+        "reason": "兩人拋接同一顆球，重點不是踢球或往球門進攻。"
+      },
+      "cloze": {
+        "sentence": "Take a ball outside and ___ with Rosa: throw it to her, then catch it when she throws it back.",
+        "translation": "帶一顆球到外面和蘿莎玩傳接球：把球丟給她，她丟回來時再接住。",
+        "reason": "兩人拋接同一顆球，重點不是踢球或往球門進攻。"
+      }
+    },
+    "pairId": "play-catch-throw-and-catch-a-ball-as-a-game-20261210-0230"
+  },
+  {
+    "id": "picnic blanket:blanket-spread-on-ground-for-picnic",
+    "word": "picnic blanket",
+    "pos": "phr.",
+    "zh": "野餐墊；野餐毯",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "spread out a picnic blanket",
+    "studyExamples": [
+      [
+        "Bring a picnic blanket.",
+        "帶一張野餐墊。"
+      ],
+      [
+        "We spread a picnic blanket beneath the oak tree and moved it twice as the patch of shade shifted.",
+        "我們把野餐墊鋪在橡樹下；樹蔭移動時，我們跟著換了兩次位置。"
+      ]
+    ],
+    "sentence": "At the picnic site, we unfolded a waterproof ___ designed for four people to sit on while eating outdoors.",
+    "translation": "到了野餐地點，我們攤開一張防水野餐墊，可供四個人在戶外坐著吃飯。",
+    "reason": "在戶外吃飯前鋪在地上讓大家坐，是野餐墊的用途。",
+    "other": [
+      [
+        "rain jacket",
+        "雨衣"
+      ],
+      [
+        "sleeping bag",
+        "睡袋"
+      ],
+      [
+        "window curtain",
+        "窗簾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ground was damp, so we sat on a ___ before opening the lunch bags.",
+        "translation": "地面是濕的，所以我們先坐在野餐墊上，再打開午餐袋。",
+        "reason": "在戶外吃飯前鋪在地上讓大家坐，是野餐墊的用途。"
+      },
+      "cloze": {
+        "sentence": "At the picnic site, we unfolded a waterproof ___ designed for four people to sit on while eating outdoors.",
+        "translation": "到了野餐地點，我們攤開一張防水野餐墊，可供四個人在戶外坐著吃飯。",
+        "reason": "在戶外吃飯前鋪在地上讓大家坐，是野餐墊的用途。"
+      }
+    },
+    "pairId": "picnic-blanket-blanket-spread-on-ground-for-picnic-20261210-0230"
+  },
+  {
+    "id": "on a leash:attached-to-a-lead",
+    "word": "on a leash",
+    "pos": "phr.",
+    "zh": "用牽繩繫著；用牽繩牽住",
+    "level": 3,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "keep a dog on a leash；英式常說 on a lead",
+    "studyExamples": [
+      [
+        "Keep your dog on a leash.",
+        "請用牽繩牽好你的狗。"
+      ],
+      [
+        "Even inside the park, we kept our dog on a leash until we reached the fenced area by the pond.",
+        "即使進了公園，我們也用牽繩牽著狗，直到抵達水池旁的圍籬區。"
+      ]
+    ],
+    "sentence": "Keep your dog ___ on this path: clip the lead to its harness and hold the other end.",
+    "translation": "走這條步道要牽好你的狗：把牽繩扣在胸背帶上，自己握住另一端。",
+    "reason": "繩子一端固定在狗身上，另一端在手中，表示狗有繫牽繩。",
+    "other": [
+      [
+        "off leash",
+        "沒有繫牽繩"
+      ],
+      [
+        "indoors only",
+        "只待在室內"
+      ],
+      [
+        "in a pet carrier",
+        "放在外出籠裡"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I walked Pip ___ so he wouldn't run into the road beside us.",
+        "translation": "我用牽繩牽著皮普散步，免得牠跑到旁邊的馬路。",
+        "reason": "為了防止狗跑上馬路，說話者用牽繩控制牠的行動。"
+      },
+      "cloze": {
+        "sentence": "Keep your dog ___ on this path: clip the lead to its harness and hold the other end.",
+        "translation": "走這條步道要牽好你的狗：把牽繩扣在胸背帶上，自己握住另一端。",
+        "reason": "繩子一端固定在狗身上，另一端在手中，表示狗有繫牽繩。"
+      }
+    },
+    "pairId": "on-a-leash-attached-to-a-lead-20261210-0230"
+  },
+  {
+    "id": "off leash:without-being-attached-to-lead",
+    "word": "off leash",
+    "pos": "phr.",
+    "zh": "沒有繫牽繩；放開牽繩",
+    "level": 3,
+    "kind": "prepositional",
+    "register": "neutral",
+    "pattern": "let a dog run off leash；形容詞可用 off-leash",
+    "studyExamples": [
+      [
+        "Dogs can run off leash here.",
+        "狗狗在這裡可以不繫繩奔跑。"
+      ],
+      [
+        "We only let our dog run off leash inside the fenced section because a road runs along the edge of the park.",
+        "我們只讓狗在有圍籬的區域不繫繩奔跑，因為公園旁邊就是一條馬路。"
+      ]
+    ],
+    "sentence": "When we release the lead from the dog's collar in the fenced area, she can play ___ with the other dogs.",
+    "translation": "在有圍欄的區域，我們把狗狗頸圈上的牽繩解下來，牠就能不用繫繩和其他狗玩。",
+    "reason": "解下牽繩後活動，正是沒有繫牽繩的狀態。",
+    "other": [
+      [
+        "on a leash",
+        "繫著牽繩"
+      ],
+      [
+        "while tied to a post",
+        "被拴在柱子上"
+      ],
+      [
+        "in a cage",
+        "關在籠子裡"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "In the enclosed yard, I unclipped the lead and let our dog run ___.",
+        "translation": "在封閉的院子裡，我解開牽繩，讓狗狗不繫繩跑一跑。",
+        "reason": "解下牽繩後活動，正是沒有繫牽繩的狀態。"
+      },
+      "cloze": {
+        "sentence": "When we release the lead from the dog's collar in the fenced area, she can play ___ with the other dogs.",
+        "translation": "在有圍欄的區域，我們把狗狗頸圈上的牽繩解下來，牠就能不用繫繩和其他狗玩。",
+        "reason": "解下牽繩後活動，正是沒有繫牽繩的狀態。"
+      }
+    },
+    "pairId": "off-leash-without-being-attached-to-lead-20261210-0230"
+  },
+  {
+    "id": "litter box:tray-containing-cat-litter",
+    "word": "litter box",
+    "pos": "phr.",
+    "zh": "貓砂盆",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "clean a litter box；英式也常說 litter tray",
+    "studyExamples": [
+      [
+        "The litter box needs cleaning.",
+        "貓砂盆需要清理了。"
+      ],
+      [
+        "We moved the litter box away from the noisy washing machine so the cat could use it without getting startled.",
+        "我們把貓砂盆搬離吵鬧的洗衣機，好讓貓能安心使用，不會嚇一跳。"
+      ]
+    ],
+    "sentence": "Put fresh cat litter in the ___ so the kitten has a clean place to go to the toilet.",
+    "translation": "在貓砂盆裡放新的貓砂，讓小貓有乾淨的地方上廁所。",
+    "reason": "容器裝貓砂，專供貓咪排泄。",
+    "other": [
+      [
+        "food bowl",
+        "飼料碗"
+      ],
+      [
+        "pet bed",
+        "寵物睡床"
+      ],
+      [
+        "water dish",
+        "飲水碟"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The kitten scratched around in the ___ after using it as a toilet.",
+        "translation": "小貓在貓砂盆上完廁所後，用腳在裡面撥砂。",
+        "reason": "容器裝貓砂，專供貓咪排泄。"
+      },
+      "cloze": {
+        "sentence": "Put fresh cat litter in the ___ so the kitten has a clean place to go to the toilet.",
+        "translation": "在貓砂盆裡放新的貓砂，讓小貓有乾淨的地方上廁所。",
+        "reason": "容器裝貓砂，專供貓咪排泄。"
+      }
+    },
+    "pairId": "litter-box-tray-containing-cat-litter-20261210-0230"
+  },
+  {
+    "id": "dog park:park-section-intended-for-dogs",
+    "word": "dog park",
+    "pos": "phr.",
+    "zh": "狗公園；可供犬隻活動的公園或專區",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "take a dog to the dog park",
+    "studyExamples": [
+      [
+        "The dog park opens at seven.",
+        "狗公園七點開放。"
+      ],
+      [
+        "Near the entrance to the dog park, volunteers set out water bowls and put up a map of the walking route.",
+        "志工在狗公園入口附近擺了水碗，還張貼了散步路線圖。"
+      ]
+    ],
+    "sentence": "The city set aside a fenced play area where owners can bring dogs to run and meet other dogs. It's the ___.",
+    "translation": "市政府留出一塊有圍欄的活動區，飼主可以帶狗狗去跑、和其他狗互動。那裡就是狗公園。",
+    "reason": "指定提供犬隻運動和交流的場所。",
+    "other": [
+      [
+        "public pool",
+        "公共游泳池"
+      ],
+      [
+        "children's playground",
+        "兒童遊樂場"
+      ],
+      [
+        "vegetable market",
+        "菜市場"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Our puppy met three other dogs at the ___ this morning.",
+        "translation": "今天早上我們的小狗在狗公園遇見另外三隻狗。",
+        "reason": "指定提供犬隻運動和交流的場所。"
+      },
+      "cloze": {
+        "sentence": "The city set aside a fenced play area where owners can bring dogs to run and meet other dogs. It's the ___.",
+        "translation": "市政府留出一塊有圍欄的活動區，飼主可以帶狗狗去跑、和其他狗互動。那裡就是狗公園。",
+        "reason": "指定提供犬隻運動和交流的場所。"
+      }
+    },
+    "pairId": "dog-park-park-section-intended-for-dogs-20261210-0230"
+  },
+  {
+    "id": "pet carrier:portable-container-for-transporting-pet",
+    "word": "pet carrier",
+    "pos": "phr.",
+    "zh": "寵物外出籠；寵物運輸箱",
+    "level": 3,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "put the cat in a pet carrier",
+    "studyExamples": [
+      [
+        "The pet carrier is by the door.",
+        "寵物外出籠在門邊。"
+      ],
+      [
+        "We left the pet carrier open with a familiar towel inside so our cat could explore it before the trip.",
+        "出門前，我們把外出籠打開，放進一條貓咪熟悉的毛巾，讓牠先去探索。"
+      ]
+    ],
+    "sentence": "We need a ___ to take the cat on the train; a small ventilated crate with a secure door will let us carry her safely.",
+    "translation": "我們需要一個寵物外出籠來帶貓搭火車；有通風孔和牢固門扣的小箱子，能讓牠安全出門。",
+    "reason": "可攜帶且透氣、安全關住寵物的箱子是外出籠。",
+    "other": [
+      [
+        "litter box",
+        "貓砂盆"
+      ],
+      [
+        "feeding bowl",
+        "飼料碗"
+      ],
+      [
+        "dog blanket",
+        "狗狗用的毯子"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The rabbit travelled to the clinic in a ___ with a secure door and air holes.",
+        "translation": "兔子坐在有牢固門扣和透氣孔的寵物外出籠裡去診所。",
+        "reason": "可攜帶且透氣、安全關住寵物的箱子是外出籠。"
+      },
+      "cloze": {
+        "sentence": "We need a ___ to take the cat on the train; a small ventilated crate with a secure door will let us carry her safely.",
+        "translation": "我們需要一個寵物外出籠來帶貓搭火車；有通風孔和牢固門扣的小箱子，能讓牠安全出門。",
+        "reason": "可攜帶且透氣、安全關住寵物的箱子是外出籠。"
+      }
+    },
+    "pairId": "pet-carrier-portable-container-for-transporting-pet-20261210-0230"
+  },
+  {
+    "id": "sidewalk chalk:large-chalk-for-drawing-on-pavement",
+    "word": "sidewalk chalk",
+    "pos": "phr.",
+    "zh": "可在人行道上畫畫的粗粉筆",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "draw with sidewalk chalk；北美常用",
+    "studyExamples": [
+      [
+        "I brought some sidewalk chalk.",
+        "我帶了一些畫地用的粉筆。"
+      ],
+      [
+        "The children used sidewalk chalk to draw a winding river across the playground, then added stepping stones and small paper boats.",
+        "孩子們用粗粉筆在遊戲場地面畫出蜿蜒的河流，接著加上踏腳石和小紙船。"
+      ]
+    ],
+    "sentence": "The children drew arrows on the pavement with thick sticks of ___, knowing that the next rain would wash the marks away.",
+    "translation": "孩子們用粗條的地畫粉筆在人行道上畫箭頭，知道下次下雨就會把痕跡沖掉。",
+    "reason": "粗條、可洗掉、用於戶外鋪面，是這種粉筆的特徵。",
+    "other": [
+      [
+        "wax candles",
+        "蠟燭"
+      ],
+      [
+        "permanent markers",
+        "永久性麥克筆"
+      ],
+      [
+        "glue sticks",
+        "口紅膠"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We used ___ to draw big yellow stars on the concrete in front of our house.",
+        "translation": "我們用人行道粉筆在屋前的水泥地上畫了大大的黃色星星。",
+        "reason": "粗條、可洗掉、用於戶外鋪面，是這種粉筆的特徵。"
+      },
+      "cloze": {
+        "sentence": "The children drew arrows on the pavement with thick sticks of ___, knowing that the next rain would wash the marks away.",
+        "translation": "孩子們用粗條的地畫粉筆在人行道上畫箭頭，知道下次下雨就會把痕跡沖掉。",
+        "reason": "粗條、可洗掉、用於戶外鋪面，是這種粉筆的特徵。"
+      }
+    },
+    "pairId": "sidewalk-chalk-large-chalk-for-drawing-on-pavement-20261210-0230"
+  },
+  {
+    "id": "pet sitter:person-who-cares-for-pets-while-owner-away",
+    "word": "pet sitter",
+    "pos": "phr.",
+    "zh": "寵物保姆；飼主不在時代為照顧寵物的人",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "hire a pet sitter",
+    "studyExamples": [
+      [
+        "Our pet sitter came early.",
+        "寵物保姆提早來了。"
+      ],
+      [
+        "Before we left for the weekend, we showed the pet sitter where we kept the extra bowls and the spare lead.",
+        "週末出門前，我們先告訴寵物保姆備用的碗和牽繩放在哪裡。"
+      ]
+    ],
+    "sentence": "While we were on holiday, we paid a professional ___ to come to our house each day to walk the dog and refill its water.",
+    "translation": "我們去度假時，付費請專業的寵物保姆每天到家裡幫忙遛狗和補水。",
+    "reason": "飼主不在期間暫時替他們照顧寵物。",
+    "other": [
+      [
+        "travel agent",
+        "旅行社業務"
+      ],
+      [
+        "gardener",
+        "園丁"
+      ],
+      [
+        "house painter",
+        "油漆工"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "While I'm away for work, a ___ will visit every evening to feed my rabbit.",
+        "translation": "我出差期間，每天晚上會有寵物保姆來餵兔子。",
+        "reason": "飼主不在期間暫時替他們照顧寵物。"
+      },
+      "cloze": {
+        "sentence": "While we were on holiday, we paid a professional ___ to come to our house each day to walk the dog and refill its water.",
+        "translation": "我們去度假時，付費請專業的寵物保姆每天到家裡幫忙遛狗和補水。",
+        "reason": "飼主不在期間暫時替他們照顧寵物。"
+      }
+    },
+    "pairId": "pet-sitter-person-who-cares-for-pets-while-owner-away-20261210-0230"
+  },
+  {
+    "id": "community garden:shared-local-garden",
+    "word": "community garden",
+    "pos": "phr.",
+    "zh": "社區共同經營的菜園或花園",
+    "level": 4,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "join or volunteer at a community garden",
+    "studyExamples": [
+      [
+        "They work in a community garden.",
+        "他們在社區菜園幫忙。"
+      ],
+      [
+        "The community garden opened an extra plot this spring so families on the waiting list could grow vegetables together.",
+        "社區菜園今年春天多開了一塊地，讓等候名額的家庭可以一起種菜。"
+      ]
+    ],
+    "sentence": "Several local families grow food together on the same public plot, taking turns to water their shared ___.",
+    "translation": "附近幾戶家庭在同一片公共土地合作種菜，輪流幫共享的社區菜園澆水。",
+    "reason": "由當地居民共享土地並合作種植，而不是單一家庭獨有。",
+    "other": [
+      [
+        "private lawn",
+        "私人草坪"
+      ],
+      [
+        "commercial car park",
+        "營業用停車場"
+      ],
+      [
+        "indoor sports court",
+        "室內球場"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My neighbors and I planted beans in a ___ on a piece of land we share.",
+        "translation": "我和鄰居在共用的社區菜園裡種豆子。",
+        "reason": "由當地居民共享土地並合作種植，而不是單一家庭獨有。"
+      },
+      "cloze": {
+        "sentence": "Several local families grow food together on the same public plot, taking turns to water their shared ___.",
+        "translation": "附近幾戶家庭在同一片公共土地合作種菜，輪流幫共享的社區菜園澆水。",
+        "reason": "由當地居民共享土地並合作種植，而不是單一家庭獨有。"
+      }
+    },
+    "pairId": "community-garden-shared-local-garden-20261210-0230"
+  },
+  {
+    "id": "clean up after:remove-mess-left-by-person-or-animal",
+    "word": "clean up after",
+    "pos": "phr.",
+    "zh": "替……清理留下的髒亂或排泄物",
+    "level": 4,
+    "kind": "phrasal",
+    "register": "neutral",
+    "pattern": "clean up after + 人或動物",
+    "studyExamples": [
+      [
+        "Please clean up after your dog.",
+        "請清理狗狗留下的排泄物。"
+      ],
+      [
+        "We asked each group to clean up after themselves before the next group arrived for the afternoon craft session.",
+        "我們請每一組在下午手作課的下一組人到場前，把自己留下的髒亂收拾乾淨。"
+      ]
+    ],
+    "sentence": "Please bring a bag so you can ___ your dog if it leaves a mess along the path.",
+    "translation": "請帶一個袋子，狗狗要是在路上弄髒，你就可以替牠清理。",
+    "reason": "用袋子把狗留下的髒污清掉，是替造成髒亂的對象善後。",
+    "other": [
+      [
+        "run ahead of",
+        "跑在……前面"
+      ],
+      [
+        "leave food for",
+        "替……留食物"
+      ],
+      [
+        "keep pace with",
+        "跟上……的速度"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "It takes me five minutes to ___ my little brother when he leaves crumbs all over the floor.",
+        "translation": "弟弟弄得地板到處是碎屑後，我要花五分鐘替他收拾。",
+        "reason": "地上的碎屑是弟弟留下的，說話者花時間替他收拾。"
+      },
+      "cloze": {
+        "sentence": "Please bring a bag so you can ___ your dog if it leaves a mess along the path.",
+        "translation": "請帶一個袋子，狗狗要是在路上弄髒，你就可以替牠清理。",
+        "reason": "用袋子把狗留下的髒污清掉，是替造成髒亂的對象善後。"
+      }
+    },
+    "pairId": "clean-up-after-remove-mess-left-by-person-or-animal-20261210-0230"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});
