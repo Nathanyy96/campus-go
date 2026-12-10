@@ -3760,6 +3760,736 @@ const overlay = w => {
 };
 // 正式站逐筆複審：只覆蓋已驗證的欄位，不改既有義項 ID、題序或本機存檔。
 const reviewedCorrections = {
+  "analysis": {
+    "pattern": "analysis of + topic",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "This analysis compares repairs over six winters.",
+        "這份分析比較了六個冬天的維修情形。"
+      ],
+      [
+        "Our analysis of the survey separated the replies by age and compared the patterns.",
+        "我們分析問卷時，按年齡分組，再比較回答的趨勢。"
+      ]
+    ]
+  },
+  "apparently": {
+    "pattern": "apparently + 子句／形容詞",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Apparently the printer is unplugged, though I haven't checked the cord yet.",
+        "看來印表機沒插電，不過我還沒去檢查電線。"
+      ],
+      [
+        "The shop is apparently closed: its lights are off, but there is no sign to confirm it.",
+        "這家店看來沒營業：燈都關了，但沒有告示可以證實。"
+      ]
+    ]
+  },
+  "application": {
+    "pattern": "application for + 申請項目",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Her application lists two people who can recommend her.",
+        "她的申請資料上列了兩位可以推薦她的人。"
+      ],
+      [
+        "Your scholarship application must include a transcript and a short statement.",
+        "你的獎學金申請須附成績單及一篇簡短陳述。"
+      ]
+    ]
+  },
+  "approximately": {
+    "pattern": "approximately + 數字",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The shelf is approximately one meter long.",
+        "這塊層板大約一公尺長。"
+      ],
+      [
+        "We counted approximately 200 visitors; the exact total is not known.",
+        "我們估計約有兩百位訪客，確切總人數未知。"
+      ]
+    ]
+  },
+  "arrangement": {
+    "pattern": "make an arrangement to + 動詞",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "We made an arrangement to use the studio on alternate Fridays.",
+        "我們安排隔週星期五使用工作室。"
+      ],
+      [
+        "Our new childcare arrangement has my sister picking up the children on Mondays and me on Fridays.",
+        "我們新安排的接送方式是週一由我姊姊接孩子，週五由我接。"
+      ]
+    ]
+  },
+  "assess": {
+    "pattern": "assess + needs / damage",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The volunteers will assess where extra lighting is needed.",
+        "志工會評估哪些地方需要多裝照明。"
+      ],
+      [
+        "Before approving the renovation, an engineer will assess the damage to the support beams.",
+        "核准整修之前，工程師會評估支撐梁的損壞程度。"
+      ]
+    ]
+  },
+  "assumption": {
+    "pattern": "assumption that + 子句",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The plan makes an assumption about how many seats will be needed.",
+        "這項計畫先假定大概要準備多少座位。"
+      ],
+      [
+        "Our estimate rests on the assumption that the rent will not increase next year.",
+        "我們的估算以「明年房租不會漲」這項假設為前提。"
+      ]
+    ]
+  },
+  "abroad": {
+    "pattern": "study / work abroad",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Yuri worked abroad for a summer.",
+        "尤里有一年暑假在國外工作。"
+      ],
+      [
+        "Lina is studying abroad this semester, attending classes on campus in a country she had never visited before.",
+        "莉娜這學期在國外讀書，在一個從未去過的國家實地到校上課。"
+      ]
+    ]
+  },
+  "access": {
+    "pattern": "have access to + 資源或地點",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Members have access to a repair guide online.",
+        "會員可以在線上查閱維修指南。"
+      ],
+      [
+        "Only employees with a security badge have access to the records room.",
+        "只有持識別證的員工才有權進入檔案室。"
+      ]
+    ]
+  },
+  "caution": {
+    "pattern": "use / exercise caution",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "They handled the old photographs with caution.",
+        "他們小心拿取這些舊照片。"
+      ],
+      [
+        "Use extreme caution when stepping onto the loading dock because the surface is icy.",
+        "踏上裝卸平台時務必非常小心，因為地面結了冰。"
+      ]
+    ]
+  },
+  "certificate": {
+    "pattern": "a certificate of completion",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "I saved a digital copy of my swimming certificate.",
+        "我把游泳證書另存了一份電子檔。"
+      ],
+      [
+        "Each participant received a printed certificate as proof of completing the first-aid course.",
+        "每位學員都收到了紙本證書，證明已完成急救課程。"
+      ]
+    ]
+  },
+  "certify": {
+    "pattern": "certify that + 子句",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The record must certify that the applicant completed the course.",
+        "這份紀錄必須正式證明申請人修完了課程。"
+      ],
+      [
+        "After reviewing the results, the inspector can certify that the equipment meets the required standards.",
+        "稽查員審閱結果後，可以正式證明設備符合標準。"
+      ]
+    ]
+  },
+  "checkout": {
+    "pattern": "at the checkout",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The checkout was busy, so we paid at a self-service kiosk.",
+        "結帳區人很多，我們就到自助機付款。"
+      ],
+      [
+        "I took the groceries to the checkout, where a cashier scanned them and took payment.",
+        "我把雜貨拿到結帳處，由收銀員掃描商品並收款。"
+      ]
+    ]
+  },
+  "clerk": {
+    "pattern": "a court / library clerk",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "A clerk at the library desk helped me renew my card.",
+        "圖書館櫃檯的辦事員幫我辦理借書證續期。"
+      ],
+      [
+        "A court clerk stamped the papers and entered the case number in the official register.",
+        "法院辦事員在文件上蓋章，並把案件編號登記進正式紀錄。"
+      ]
+    ]
+  },
+  "credibility": {
+    "pattern": "gain / lose credibility",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The witness lost credibility after changing her account twice.",
+        "那位證人兩度改口後，可信度就降低了。"
+      ],
+      [
+        "Publishing a transparent correction helped the journal regain credibility after its error.",
+        "公開發布更正，幫助期刊在犯錯後重新取得可信度。"
+      ]
+    ],
+    "other": [
+      [
+        "circulation",
+        "發行量"
+      ],
+      [
+        "funding",
+        "資金"
+      ],
+      [
+        "speed",
+        "速度"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The newspaper lost ___ when readers discovered that several quotes had been invented.",
+        "translation": "讀者發現幾段引言是捏造的，報紙因而失去可信度。",
+        "reason": "捏造引言使讀者不再相信報導。",
+        "optionFeedback": [
+          [
+            "circulation",
+            "發行量",
+            "沒有交代報紙印了或賣了多少份，題目談的是可信度。"
+          ],
+          [
+            "funding",
+            "資金",
+            "沒有談金錢或資助是否被撤回。"
+          ],
+          [
+            "speed",
+            "速度",
+            "捏造引言影響的是信任，不是報導變慢。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "An independent team confirmed her measurements, giving her claim greater ___ with other researchers.",
+        "translation": "獨立團隊證實她的測量結果，讓其他研究人員更相信她的說法。",
+        "reason": "其他團隊能確認數值，讓說法更值得相信。",
+        "optionFeedback": [
+          [
+            "circulation",
+            "發行量",
+            "說法本身不是用出版份數來衡量。"
+          ],
+          [
+            "funding",
+            "資金",
+            "測量結果經確認並不代表得到新資金。"
+          ],
+          [
+            "speed",
+            "速度",
+            "題目沒有比較測量或發布的速度。"
+          ]
+        ]
+      }
+    }
+  },
+  "critique": {
+    "pattern": "a critique of + 作品或提案",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Our teacher gave a detailed critique of the poster's layout.",
+        "老師仔細評析了海報的版面。"
+      ],
+      [
+        "The reviewer wrote a critique of the study, discussing its strengths and explaining flaws in its methods.",
+        "審查者撰寫研究評析，討論優點並說明方法的缺陷。"
+      ]
+    ]
+  },
+  "cue": {
+    "pattern": "a cue to + 動詞",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The drummer took Mina's nod as his cue to start.",
+        "鼓手看到米娜點頭，就知道可以開始了。"
+      ],
+      [
+        "The brief chime was the performers’ cue to walk on stage.",
+        "短促的鐘聲是表演者上台的信號。"
+      ]
+    ]
+  },
+  "curriculum": {
+    "pattern": "the science / vocational curriculum",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The welding curriculum includes safety and basic tool maintenance.",
+        "焊接課程包括安全操作和基本的工具保養。"
+      ],
+      [
+        "The committee revised the science curriculum to add astronomy in grade eight and ecology in grade nine.",
+        "委員會修訂科學課程規劃，把天文學加入八年級、生態學加入九年級。"
+      ]
+    ]
+  },
+  "contextual": {
+    "pattern": "contextual clues / meaning",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The translator chose the term after considering its contextual meaning.",
+        "譯者先根據上下文理解那個詞的意思，再決定怎麼翻。"
+      ],
+      [
+        "Readers use contextual clues from the words surrounding an unfamiliar term to infer its meaning.",
+        "讀者利用生詞周圍的文字作為語境線索，推敲它的意思。"
+      ]
+    ],
+    "other": [
+      [
+        "visual",
+        "視覺的"
+      ],
+      [
+        "acoustic",
+        "聲學的"
+      ],
+      [
+        "numerical",
+        "數值的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The next two sentences explained the unfamiliar term, giving readers ___ clues rather than help from images or highlighted letters.",
+        "translation": "接下來兩句解釋了那個生詞，給讀者的是上下文線索，不是圖片或特別標出的字母。",
+        "reason": "線索來自前後文的意思。",
+        "optionFeedback": [
+          [
+            "visual",
+            "視覺的",
+            "沒有靠圖片或醒目的字體，而是靠句子意思。"
+          ],
+          [
+            "acoustic",
+            "聲學的",
+            "沒有聽到聲音；線索是文字。"
+          ],
+          [
+            "numerical",
+            "數值的",
+            "沒有提供統計數字，重點是句意。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "To work out the meaning of the word from its surrounding text alone, use ___ clues.",
+        "translation": "若只靠周圍的文字推敲那個字的意思，就用上下文線索。",
+        "reason": "限定只從 surrounding text 推論，和其他提示來源區分。",
+        "optionFeedback": [
+          [
+            "visual",
+            "視覺的",
+            "題目限定要用文句意思，而不是圖像。"
+          ],
+          [
+            "acoustic",
+            "聲學的",
+            "題目只給周圍的文字，不考聲音。"
+          ],
+          [
+            "numerical",
+            "數值的",
+            "題目沒有數據提示，靠的是前後文字。"
+          ]
+        ]
+      }
+    }
+  },
+  "conceivable": {
+    "pattern": "it's conceivable that + 子句",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "It's conceivable that the package was delivered to the wrong entrance.",
+        "包裹有可能被送到別的入口。"
+      ],
+      [
+        "A missed delivery is conceivable if the address is wrong, but it is by no means inevitable.",
+        "地址錯了就有可能漏送，但並非一定會發生。"
+      ]
+    ],
+    "other": [
+      [
+        "impossible",
+        "不可能的"
+      ],
+      [
+        "inevitable",
+        "不可避免的"
+      ],
+      [
+        "guaranteed",
+        "必然的；有保證的"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A second delay is ___ after this morning's outage, although the organizers have not announced one.",
+        "translation": "早上出了故障，有可能再延誤一次，不過主辦人還沒宣布會延誤。",
+        "reason": "故障讓再次延誤可想像，不表示主辦單位已確認。",
+        "optionFeedback": [
+          [
+            "impossible",
+            "不可能的",
+            "故障提供可能延誤的理由，不能直接排除。"
+          ],
+          [
+            "inevitable",
+            "不可避免的",
+            "沒有證據說第二次延誤已不能避免。"
+          ],
+          [
+            "guaranteed",
+            "必然的；有保證的",
+            "尚未宣布，題目沒有保證會有第二次延誤。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We may be able to open on time; a late start is ___, but it is neither certain nor expected.",
+        "translation": "我們也許能準時開門；晚一點開始有可能，但也不一定會發生，大家目前也不預期會晚。",
+        "reason": "既不是確定會晚，也不能排除，conceivable 表有可能。",
+        "optionFeedback": [
+          [
+            "impossible",
+            "不可能的",
+            "題目不是說絕對不會晚。"
+          ],
+          [
+            "inevitable",
+            "不可避免的",
+            "題目明說也許能準時，晚開始並非一定。"
+          ],
+          [
+            "guaranteed",
+            "必然的；有保證的",
+            "neither certain nor expected 與必定發生不符。"
+          ]
+        ]
+      }
+    }
+  },
+  "convoluted": {
+    "pattern": "a convoluted route / process",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "She drew a map to explain the convoluted route through the old building.",
+        "路線在舊大樓裡繞來繞去，她只好畫張圖說明。"
+      ],
+      [
+        "The instructions were so convoluted that even the experienced team could not follow their many twists and exceptions.",
+        "說明錯綜複雜，連經驗豐富的團隊也搞不懂眾多轉折和例外。"
+      ]
+    ]
+  },
+  "acoustically": {
+    "pattern": "acoustically separate / treated",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The upstairs room is acoustically separate from the workshop below.",
+        "樓上的房間和底下工作坊之間做了隔音。"
+      ],
+      [
+        "The hall works well acoustically: a softly spoken voice carries clearly to the back row.",
+        "這座大廳的音響效果很好，小聲說話也能清楚傳到最後一排。"
+      ]
+    ]
+  },
+  "cascade": {
+    "pattern": "a cascade of + 連續事件",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "The missing part set off a cascade of scheduling changes.",
+        "缺了那個零件，後續時程也跟著一項項變動。"
+      ],
+      [
+        "One late train triggered a cascade of delays as each missed connection affected the next.",
+        "一班列車晚點引發連鎖延誤，每一次錯過轉乘都影響下一段行程。"
+      ]
+    ]
+  },
+  "coax": {
+    "pattern": "coax A into + V-ing",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Ana coaxed the reluctant child into trying a new game.",
+        "安娜耐心地哄那個原本不想玩的孩子試試新遊戲。"
+      ],
+      [
+        "She tried to coax the timid dog out from under the porch by speaking gently and offering treats.",
+        "她試著用柔和的語氣與零食，慢慢把膽小的狗從門廊底下哄出來。"
+      ]
+    ]
+  },
+  "accessibility": {
+    "pattern": "improve accessibility for + 使用者",
+    "register": "一般用語",
+    "studyExamples": [
+      [
+        "Text captions improved the video's accessibility for people who couldn't hear the speaker.",
+        "加上字幕後，聽不見講者的人也能理解影片內容。"
+      ],
+      [
+        "The new lift improved accessibility for wheelchair users who could not reach the second floor before.",
+        "新電梯改善了無障礙通行，原本到不了二樓的輪椅使用者現在能上去。"
+      ]
+    ]
+  },
+  "sit down:take-a-seat": {
+    "other": [
+      [
+        "stand up",
+        "站起來"
+      ],
+      [
+        "walk away",
+        "走開"
+      ],
+      [
+        "switch seats",
+        "換座位"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "You're welcome to ___; the chair next to the window is free.",
+        "translation": "你可以坐下，窗邊那張椅子是空的。",
+        "reason": "主人請對方用那張空椅子坐下。",
+        "optionFeedback": [
+          [
+            "stand up",
+            "站起來",
+            "旁邊有空椅子，是讓你坐，不是叫你站起。"
+          ],
+          [
+            "walk away",
+            "走開",
+            "主人是在提供座位，不是請你離開。"
+          ],
+          [
+            "switch seats",
+            "換座位",
+            "題目沒說對方已經坐在別處。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "As soon as the train starts moving, please ___ instead of standing in the aisle.",
+        "translation": "火車開始行駛時，請坐下，不要站在走道上。",
+        "reason": "instead of standing 直接把坐下與站在走道上對照。",
+        "optionFeedback": [
+          [
+            "stand up",
+            "站起來",
+            "這裡明說不要站著。"
+          ],
+          [
+            "walk away",
+            "走開",
+            "離開座位不是題目要求的安全動作。"
+          ],
+          [
+            "switch seats",
+            "換座位",
+            "指示是從站姿坐下，不是在不同座位間換位。"
+          ]
+        ]
+      }
+    }
+  },
+  "reply to:give-a-response-to-a-message": {
+    "other": [
+      [
+        "delete",
+        "刪除"
+      ],
+      [
+        "ignore",
+        "不理會"
+      ],
+      [
+        "forward",
+        "轉寄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Please ___ her email by answering the question about the workshop times.",
+        "translation": "請回覆她的電子郵件，回答工作坊時間的問題。",
+        "reason": "answering the question 說明需要回覆原寄件人。",
+        "optionFeedback": [
+          [
+            "delete",
+            "刪除",
+            "刪除會拿掉電子郵件，並不回覆發問的人。"
+          ],
+          [
+            "ignore",
+            "不理會",
+            "不理會跟回答問題相反。"
+          ],
+          [
+            "forward",
+            "轉寄",
+            "把原信轉給別人，並沒有回答寄件人。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "They asked for confirmation in a text; I'll ___ it and say how many chairs we need.",
+        "translation": "對方傳簡訊請我們確認；我會回覆，告訴他們需要幾張椅子。",
+        "reason": "確認要求要直接回覆，而不只是處理掉訊息。",
+        "optionFeedback": [
+          [
+            "delete",
+            "刪除",
+            "刪掉簡訊就無法向對方確認椅子數量。"
+          ],
+          [
+            "ignore",
+            "不理會",
+            "略過訊息不會讓對方知道需要的數量。"
+          ],
+          [
+            "forward",
+            "轉寄",
+            "問題是回覆椅子數，不是把訊息轉傳。"
+          ]
+        ]
+      }
+    }
+  },
+  "more or less:approximately": {
+    "other": [
+      [
+        "exactly",
+        "恰好"
+      ],
+      [
+        "nowhere near",
+        "遠遠不到；相差很遠"
+      ],
+      [
+        "far from",
+        "遠非；遠不到"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I drew the two lines by eye; although they differ by only a millimeter, they are not exactly equal, just ___ the same length.",
+        "translation": "這兩條線是我目測畫的，雖然只差一毫米，但並不完全等長，只是差不多長。",
+        "reason": "not exactly equal 明確表示大致相同，而不是精準相等。",
+        "optionFeedback": [
+          [
+            "exactly",
+            "恰好",
+            "原句已否定精準相等。"
+          ],
+          [
+            "nowhere near",
+            "遠遠不到；相差很遠",
+            "by eye 的描述配合句意是在說接近，不是差很多。"
+          ],
+          [
+            "far from",
+            "遠非；遠不到",
+            "題目說兩條線目測接近，不是長度落差很大。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The guide hadn't timed the walk, but thought forty minutes was a reasonable estimate and told us it would take ___ that long.",
+        "translation": "導覽員沒計時，但覺得四十分鐘是合理的估計，就跟我們說大約會走那麼久。",
+        "reason": "guessed 表示時間只是估算。",
+        "optionFeedback": [
+          [
+            "exactly",
+            "恰好",
+            "沒有計時，不能確定恰好四十分鐘。"
+          ],
+          [
+            "nowhere near",
+            "遠遠不到；相差很遠",
+            "這裡四十分鐘是粗估值，沒有說實際時間相差很遠。"
+          ],
+          [
+            "far from",
+            "遠非；遠不到",
+            "四十分鐘是估計的中心值，沒有說實際耗時離它很遠。"
+          ]
+        ]
+      }
+    }
+  },
+  "keep:maintain-a-state": {
+    "quiz": {
+      "meaning": {
+        "sentence": "That roof will ___ the seats dry.",
+        "translation": "那個屋頂可以讓座位保持乾燥。",
+        "reason": "the seats dry 說明屋頂擋雨，讓座位保持乾燥。這裡不是叫人把門關上。"
+      },
+      "cloze": {
+        "sentence": "Please ___ the gate shut while the dogs are in the yard so they can't run into the road.",
+        "translation": "狗在院子裡時，請讓門保持關閉，免得牠們跑到路上。",
+        "reason": "keep the gate shut 指保持門關著，避免狗跑到路上。"
+      }
+    }
+  },
   "accord": {
     "pattern": "sign / reach an accord",
     "register": "一般用語",
