@@ -9867,7 +9867,1410 @@ const reviewedCorrections = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w);
+const focusedLiveReview2015 = {
+  "basement": {
+    "studyExamples": [
+      [
+        "The archive is in the basement, one floor below street level.",
+        "檔案室在地下室，比街道低一層。"
+      ],
+      [
+        "The basement stayed cool through the afternoon, even when the rooms upstairs grew warm.",
+        "下午樓上都熱起來了，地下室還是很涼。"
+      ]
+    ],
+    "pattern": "in the basement；a basement window",
+    "register": "日常／一般"
+  },
+  "consciousness": {
+    "studyExamples": [
+      [
+        "One character regains consciousness and realizes that everyone else has left the theater.",
+        "故事裡一個角色恢復意識後，才發現其他人都離開劇院了。"
+      ],
+      [
+        "He briefly lost consciousness after the fall and did not respond until he woke up.",
+        "他跌倒後短暫失去意識，醒來前沒有反應。"
+      ]
+    ],
+    "pattern": "lose／regain consciousness",
+    "register": "日常／一般"
+  },
+  "decay": {
+    "studyExamples": [
+      [
+        "The conservator kept the wooden frame dry to slow decay around the joints.",
+        "文物修復人員讓木框保持乾燥，減緩接合處的腐朽。"
+      ],
+      [
+        "The fallen branch showed signs of decay, with soft wood crumbling at the touch.",
+        "掉落的枝條已有腐朽跡象，木材很軟，一碰就碎。"
+      ]
+    ],
+    "pattern": "signs of decay；slow decay",
+    "register": "日常／一般"
+  },
+  "colloquium": {
+    "studyExamples": [
+      [
+        "Our department invited two linguists to a colloquium on how children learn new words.",
+        "我們系上邀請兩位語言學家參加學術研討會，討論兒童如何學會新詞。"
+      ],
+      [
+        "At the weekly university colloquium, a guest scholar presents current research and then leads a discussion.",
+        "在大學每週舉行的學術研討會上，來訪學者發表近期研究，再帶領討論。"
+      ]
+    ],
+    "pattern": "a colloquium on + 主題",
+    "register": "正式／專業語境"
+  },
+  "concurrence": {
+    "studyExamples": [
+      [
+        "We sought the principal's concurrence before moving the after-school program to another building.",
+        "把課後活動搬到另一棟大樓前，我們先取得校長的同意。"
+      ],
+      [
+        "The proposal needed the concurrence of both committees; one committee’s approval was not enough.",
+        "這項提案需要兩個委員會都同意，只有一個點頭還不夠。"
+      ]
+    ],
+    "pattern": "seek／obtain the concurrence of + 人或組織",
+    "register": "正式／專業語境"
+  },
+  "amount": {
+    "studyExamples": [
+      [
+        "Use a smaller amount of water if you want the sauce to be thicker.",
+        "想讓醬汁更濃稠，就用少一點水。"
+      ],
+      [
+        "I wrote down the amount of fabric each curtain needed before going to the shop.",
+        "去店裡之前，我先記下每面窗簾需要多少布。"
+      ]
+    ],
+    "pattern": "the amount of + 不可數名詞；a small amount of",
+    "register": "日常／一般"
+  },
+  "architecture": {
+    "studyExamples": [
+      [
+        "The neighborhood's architecture is known for its deep porches and narrow windows.",
+        "這一帶的建築風格以深門廊和窄窗聞名。"
+      ],
+      [
+        "The old station’s architecture features stone arches, columns, and a high vaulted roof.",
+        "舊車站的建築設計以石拱、柱子與高聳的拱形屋頂為特色。"
+      ]
+    ],
+    "pattern": "the architecture of + 建築／地區；traditional architecture",
+    "register": "日常／一般"
+  },
+  "association": {
+    "studyExamples": [
+      [
+        "The market association created a shared calendar so vendors could plan around one another's events.",
+        "市集協會建立了共用行事曆，讓各攤商安排活動時能互相配合。"
+      ],
+      [
+        "The tenants formed an association with elected officers to represent them in negotiations with the landlord.",
+        "租客成立協會，選出幹部代表他們與房東協商。"
+      ]
+    ],
+    "pattern": "form／join an association；a tenants’ association",
+    "register": "日常／一般"
+  },
+  "checkup": {
+    "studyExamples": [
+      [
+        "Even without symptoms, I schedule a yearly checkup to review my general health.",
+        "即使沒有症狀，我仍會安排年度健康檢查，看看整體健康狀況。"
+      ],
+      [
+        "In the novel, Leo's father mentions a routine checkup while they wait for the bus.",
+        "小說裡，里奧和爸爸在等公車時，爸爸提到了例行健康檢查。"
+      ]
+    ],
+    "pattern": "get／schedule a checkup；a routine checkup",
+    "register": "日常／一般"
+  },
+  "coordination": {
+    "studyExamples": [
+      [
+        "The transfer required close coordination between the archive and the transport team, who had to work to one schedule.",
+        "這次移轉需要檔案館與運輸團隊密切協調，雙方必須按照同一張時程表工作。"
+      ],
+      [
+        "Putting on a school play takes coordination between the sound crew, the actors, and the people moving the scenery.",
+        "辦一場學校戲劇演出，需要音控人員、演員和搬布景的人互相配合。"
+      ]
+    ],
+    "pattern": "coordination between A and B；close coordination",
+    "register": "日常／一般"
+  },
+  "bribery": {
+    "studyExamples": [
+      [
+        "The investigation found bribery: officials had accepted secret payments to award contracts.",
+        "調查發現賄賂：官員收了秘密款項，作為核發合約的交換。"
+      ],
+      [
+        "The company’s training video explains why offering an inspector a gift in exchange for approval is bribery.",
+        "公司的訓練影片解釋，為了換取核准而送禮給查驗人員，就是行賄。"
+      ]
+    ],
+    "pattern": "an investigation into bribery；accuse someone of bribery",
+    "register": "正式／專業語境"
+  },
+  "commensurately": {
+    "studyExamples": [
+      [
+        "When the workshop added a third class, the budget for materials increased commensurately.",
+        "工作坊加開第三堂課後，材料預算也相應提高。"
+      ],
+      [
+        "As shipping costs doubled, the company’s delivery surcharge increased commensurately, from five to ten dollars.",
+        "運費加倍時，公司的配送附加費也按相同比例從五元增至十元。"
+      ]
+    ],
+    "pattern": "increase／decrease commensurately",
+    "register": "正式／專業語境"
+  },
+  "confection": {
+    "studyExamples": [
+      [
+        "The bakery’s new confection combines spun sugar, candied almonds, and chocolate in one bite.",
+        "烘焙店新出的甜點把糖絲、糖衣杏仁和巧克力做成一口大小。"
+      ],
+      [
+        "Each little confection had a caramel center and a thin shell of dark chocolate.",
+        "每顆小甜點都有焦糖內餡，外層裹著薄薄的黑巧克力。"
+      ]
+    ],
+    "pattern": "a chocolate confection；an elaborate confection",
+    "register": "正式／專業語境"
+  },
+  "anxious": {
+    "studyExamples": [
+      [
+        "I felt anxious while waiting for the result and could not concentrate on anything else.",
+        "等結果時我很焦慮，無法專心做任何其他事。"
+      ],
+      [
+        "My sister was anxious about her first day at the new school, even though she'd already met her teacher.",
+        "我妹妹雖然已經見過老師，對到新學校上課的第一天還是很緊張。"
+      ]
+    ],
+    "pattern": "feel anxious about + 名詞／動名詞",
+    "register": "日常／一般"
+  },
+  "argue": {
+    "studyExamples": [
+      [
+        "In their essay, the students argue that a later start would help pupils get more sleep.",
+        "學生在文章中主張，晚一點上課能幫助學生多睡一點。"
+      ],
+      [
+        "In a letter to the council, the librarian argues that the reading room should stay open later on Fridays.",
+        "圖書館員寫信給市議會，主張閱覽室星期五應該晚一點關門。"
+      ]
+    ],
+    "pattern": "argue that + 子句；此義是提出主張",
+    "register": "日常／一般"
+  },
+  "amaze": {
+    "studyExamples": [
+      [
+        "Their teamwork never fails to amaze me.",
+        "他們的默契總讓我驚嘆。"
+      ],
+      [
+        "The tiny crane can lift a full-sized car, a feat that never fails to amaze visitors.",
+        "那臺小吊車能吊起一輛全尺寸汽車，總讓訪客驚嘆不已。"
+      ]
+    ],
+    "pattern": "amaze someone；never fail to amaze",
+    "register": "日常／一般"
+  },
+  "cleanliness": {
+    "studyExamples": [
+      [
+        "We check the cleanliness of each table.",
+        "我們會檢查每張桌子是不是乾淨。"
+      ],
+      [
+        "The report praised the kitchen’s cleanliness: counters were spotless and no food scraps were visible.",
+        "報告稱讚廚房很整潔：檯面一塵不染，也看不見食物殘渣。"
+      ]
+    ],
+    "pattern": "check the cleanliness of + 地方／物品",
+    "register": "日常／一般"
+  },
+  "cortex": {
+    "studyExamples": [
+      [
+        "This scan shows the cerebral cortex.",
+        "這張掃描影像顯示了大腦皮質。"
+      ],
+      [
+        "The outer layer of the cerebrum is called the cerebral cortex.",
+        "大腦最外面的一層稱為大腦皮質。"
+      ]
+    ],
+    "pattern": "the cerebral cortex；the outer cortex",
+    "register": "正式／專業語境"
+  },
+  "ceaselessly": {
+    "studyExamples": [
+      [
+        "The rain fell ceaselessly until dawn.",
+        "雨一直下個不停，直到天亮。"
+      ],
+      [
+        "The fountain ran ceaselessly day and night, never stopping once during our visit.",
+        "噴泉日夜不停地運作，我們造訪期間一次也沒停過。"
+      ]
+    ],
+    "pattern": "rain／work ceaselessly",
+    "register": "日常／一般"
+  },
+  "compellingly": {
+    "studyExamples": [
+      [
+        "She spoke compellingly about why the school should keep its library open during lunch.",
+        "她很有說服力地說明，為什麼學校圖書館應該在午餐時段繼續開放。"
+      ],
+      [
+        "The essay argued compellingly for preserving the archive, combining strong evidence with a clear explanation of its value.",
+        "文章用有力證據並清楚說明檔案的價值，為保存檔案提出有說服力的論證。"
+      ]
+    ],
+    "pattern": "speak／argue compellingly",
+    "register": "正式／專業語境"
+  },
+  "connote": {
+    "studyExamples": [
+      [
+        "The label can connote luxury.",
+        "這個標籤可能讓人聯想到奢華。"
+      ],
+      [
+        "In this advertisement, the word “vintage” is meant to connote craftsmanship and nostalgia rather than mere age.",
+        "這則廣告用 vintage 來喚起工藝與懷舊的聯想，不只是說年代久遠。"
+      ]
+    ],
+    "pattern": "connote + 感受或聯想",
+    "register": "正式／專業語境"
+  },
+  "apart": {
+    "studyExamples": [
+      [
+        "The buildings are ten meters apart.",
+        "這兩棟建築相隔十公尺。"
+      ],
+      [
+        "Set the two chairs a meter apart so people can walk between them.",
+        "把兩張椅子相隔一公尺，讓人可以從中間走過。"
+      ]
+    ],
+    "pattern": "be／stand + 距離 + apart",
+    "register": "日常／一般"
+  },
+  "arrival": {
+    "studyExamples": [
+      [
+        "Her early arrival surprised us.",
+        "她提早到了，讓我們很意外。"
+      ],
+      [
+        "Please text me to confirm your arrival once you get to the hotel.",
+        "你到了飯店後請傳簡訊確認已抵達。"
+      ]
+    ],
+    "pattern": "on arrival；someone’s early／late arrival",
+    "register": "日常／一般"
+  },
+  "equivocal": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The two groups performed almost identically, so the findings remained ___ about whether the new teaching method helped.",
+        "translation": "兩組的表現幾乎相同，因此研究結果仍無法明確判定新教法有沒有幫助。",
+        "reason": "兩組相近、無法判定是否有效，結果就是不明確的。",
+        "optionFeedback": [
+          [
+            "unambiguous",
+            "明確不含糊的",
+            "兩組結果相近，不能直接判定教法有效或無效。"
+          ],
+          [
+            "definitive",
+            "具有定論的",
+            "研究結果還沒到能下定論的程度。"
+          ],
+          [
+            "decisive",
+            "具決定性的",
+            "資料不能決定哪個解釋才對。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "unambiguous",
+            "明確不含糊的"
+          ],
+          [
+            "definitive",
+            "具有定論的"
+          ],
+          [
+            "decisive",
+            "具決定性的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The panel received conflicting evidence and found the test results ___; there was no clear sign that either tool worked better.",
+        "translation": "小組看到互相矛盾的證據，認為試驗結果並不明確，看不出哪個工具比較好用。",
+        "reason": "證據相互矛盾，無法分辨哪個有效，這是 equivocal。",
+        "optionFeedback": [
+          [
+            "unambiguous",
+            "明確不含糊的",
+            "題幹明說沒有明確跡象。"
+          ],
+          [
+            "definitive",
+            "具有定論的",
+            "證據相互矛盾，不能得出定論。"
+          ],
+          [
+            "decisive",
+            "具決定性的",
+            "目前結果不足以選出較好的工具。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "unambiguous",
+            "明確不含糊的"
+          ],
+          [
+            "definitive",
+            "具有定論的"
+          ],
+          [
+            "decisive",
+            "具決定性的"
+          ]
+        ]
+      }
+    }
+  },
+  "preclude:prevent": {
+    "quiz": {
+      "meaning": {
+        "sentence": "A scheduling conflict will ___ her from attending both sessions, even though she would like to go to each one.",
+        "translation": "兩場活動時間衝突，即使她都想去，也沒辦法都出席。",
+        "reason": "是時間衝突使她沒辦法同時參加，不是她不想去。",
+        "optionFeedback": [
+          [
+            "enable",
+            "讓……成為可能",
+            "時間衝突讓她無法都出席，不是增加可能性。"
+          ],
+          [
+            "convince",
+            "說服",
+            "句子說的是行程限制，不是說服她改變想法。"
+          ],
+          [
+            "remind",
+            "提醒",
+            "這項限制阻止了出席，並不只是提醒有活動。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "enable",
+            "讓……成為可能"
+          ],
+          [
+            "convince",
+            "說服"
+          ],
+          [
+            "remind",
+            "提醒"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Having only one borrowed van would ___ us from running both routes at the same time.",
+        "translation": "只借到一輛廂型車，會讓我們無法同時跑兩條路線。",
+        "reason": "一輛車無法同時走兩條路，這項限制讓安排無法成行。",
+        "optionFeedback": [
+          [
+            "enable",
+            "讓……成為可能",
+            "車輛太少，這項限制使安排做不到。"
+          ],
+          [
+            "convince",
+            "說服",
+            "車輛數量不足並未讓誰改變觀點。"
+          ],
+          [
+            "remind",
+            "提醒",
+            "這裡缺的是第二輛車，不是忘了排程。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "enable",
+            "讓……成為可能"
+          ],
+          [
+            "convince",
+            "說服"
+          ],
+          [
+            "remind",
+            "提醒"
+          ]
+        ]
+      }
+    },
+    "examples": [
+      {
+        "sentence": "The narrow entrance will ___ the use of vehicles wider than two meters.",
+        "translation": "入口狹窄，寬度超過兩公尺的車輛無法使用。",
+        "reason": "物理限制使某種做法不可行。",
+        "quiz": {
+          "meaning": {
+            "sentence": "The low arch will ___ the use of tall trucks: they physically cannot fit through.",
+            "translation": "拱門太低，車身高的卡車根本無法通過，因此不能用這些車。",
+            "reason": "實體高度使某種做法不可能。",
+            "optionFeedback": [
+              [
+                "enable",
+                "讓……成為可能",
+                "低拱門阻礙卡車，不會讓卡車通過。"
+              ],
+              [
+                "convince",
+                "說服",
+                "沒有要說服的人，問題是高度不夠。"
+              ],
+              [
+                "remind",
+                "提醒",
+                "題幹說的不是提醒，而是卡車確實進不去。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "enable",
+                "讓……成為可能"
+              ],
+              [
+                "convince",
+                "說服"
+              ],
+              [
+                "remind",
+                "提醒"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "A shortage of chairs will ___ the use of the hall for a seated dinner that night.",
+            "translation": "因為椅子不夠，當晚無法在那座禮堂辦讓大家入座的餐會。",
+            "reason": "椅子不夠讓該用途無法成行。",
+            "optionFeedback": [
+              [
+                "enable",
+                "讓……成為可能",
+                "椅子不夠使這項安排無法實行。"
+              ],
+              [
+                "convince",
+                "說服",
+                "場地用途受物資限制，不是說服誰。"
+              ],
+              [
+                "remind",
+                "提醒",
+                "不是提醒，而是缺椅子所以辦不了。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "enable",
+                "讓……成為可能"
+              ],
+              [
+                "convince",
+                "說服"
+              ],
+              [
+                "remind",
+                "提醒"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "preclude:rule-out": {
+    "quiz": {
+      "meaning": {
+        "sentence": "A dated plan from 1905 shows the building was already in use, which should ___ the theory that construction began in 1910.",
+        "translation": "一份標記一九〇五年的圖面顯示建物當時已在使用，這應能排除它是一九一〇年才動工的說法。",
+        "reason": "比假設動工時間更早就已使用，讓那個時間點不可能。",
+        "optionFeedback": [
+          [
+            "confirm",
+            "確認",
+            "一九〇五年已在使用，與一九一〇年才動工相反。"
+          ],
+          [
+            "support",
+            "支持",
+            "紀錄內容讓這項理論站不住腳，不會支持它。"
+          ],
+          [
+            "repeat",
+            "重述",
+            "圖面提供反證，不是在重述理論。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "confirm",
+            "確認"
+          ],
+          [
+            "support",
+            "支持"
+          ],
+          [
+            "repeat",
+            "重述"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The logs show that the door was continuously locked that night; that would ___ the possibility that visitors entered through it.",
+        "translation": "紀錄顯示那扇門當晚始終上鎖，因此可以排除訪客從那扇門進入的可能。",
+        "reason": "門始終沒開，排除了由此進入的途徑。",
+        "optionFeedback": [
+          [
+            "confirm",
+            "確認",
+            "一直上鎖不能證明有人從這裡進入。"
+          ],
+          [
+            "support",
+            "支持",
+            "門沒打開反而不支持這種進入路線。"
+          ],
+          [
+            "repeat",
+            "重述",
+            "紀錄提供判斷依據，不是在轉述猜測。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "confirm",
+            "確認"
+          ],
+          [
+            "support",
+            "支持"
+          ],
+          [
+            "repeat",
+            "重述"
+          ]
+        ]
+      }
+    },
+    "examples": [
+      {
+        "sentence": "A photograph of the building taken in 1902 would ___ the claim that it was first built in 1910.",
+        "translation": "如果有一張攝於 1902 年的建築照片，就能排除這棟建築是在 1910 年才興建的說法。",
+        "reason": "照片若證明建築早在 1902 年就存在，就能排除 1910 年才興建的說法。",
+        "quiz": {
+          "meaning": {
+            "sentence": "An authentic 1902 photograph of the finished building would ___ the claim that it was first built in 1910.",
+            "translation": "一張確定拍攝於一九〇二年、顯示建物已完工的照片，能排除一九一〇年才開始興建的說法。",
+            "reason": "既然更早就看得到完成品，一九一〇年才興建的主張便不可能。",
+            "optionFeedback": [
+              [
+                "confirm",
+                "確認",
+                "照片的時間與主張抵觸。"
+              ],
+              [
+                "support",
+                "支持",
+                "這是反證，不會支持較晚才興建的主張。"
+              ],
+              [
+                "repeat",
+                "重述",
+                "照片並未重複那句話，而是提出反證。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "confirm",
+                "確認"
+              ],
+              [
+                "support",
+                "支持"
+              ],
+              [
+                "repeat",
+                "重述"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "Finding that birds of the same kind were seen in two parks at the same time would ___ the idea that there was only one of them.",
+            "translation": "若同時在兩座公園發現這種鳥，就能排除只有一隻的想法。",
+            "reason": "同時間在兩個地方看到不同個體，不能只有一隻。",
+            "optionFeedback": [
+              [
+                "confirm",
+                "確認",
+                "同時在兩處出現反而說明不只有一隻。"
+              ],
+              [
+                "support",
+                "支持",
+                "這個發現是反證，不是支持原先推測。"
+              ],
+              [
+                "repeat",
+                "重述",
+                "觀察到新資料，不是在重講原來的推測。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "confirm",
+                "確認"
+              ],
+              [
+                "support",
+                "支持"
+              ],
+              [
+                "repeat",
+                "重述"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "grant:allow": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Rather than refusing the student's request, the dean agreed to ___ an extension and set a later deadline.",
+        "translation": "院長沒有拒絕學生的請求，而是准許延期並另訂較晚的截止日。",
+        "reason": "給予延長期限的許可。",
+        "optionFeedback": [
+          [
+            "withhold",
+            "不予給予",
+            "院長實際准予延期，沒有扣住許可。"
+          ],
+          [
+            "revoke",
+            "撤銷",
+            "這是允許新延期，不是在取消已給的期限。"
+          ],
+          [
+            "deny",
+            "拒絕",
+            "句子明說沒有拒絕。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "withhold",
+            "不予給予"
+          ],
+          [
+            "revoke",
+            "撤銷"
+          ],
+          [
+            "deny",
+            "拒絕"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "After approving the request, the school will ___ a two-day extension so the group can submit on Monday.",
+        "translation": "核准申請後，學校會准許延期兩天，讓小組能在星期一繳交。",
+        "reason": "同意把期限往後延，是准許而不是拒絕。",
+        "optionFeedback": [
+          [
+            "withhold",
+            "不予給予",
+            "學校已核准請求，會把額外天數給學生。"
+          ],
+          [
+            "revoke",
+            "撤銷",
+            "題目沒有取消原先權利，而是核准新的期限。"
+          ],
+          [
+            "deny",
+            "拒絕",
+            "同意星期一繳交代表沒有拒絕。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "withhold",
+            "不予給予"
+          ],
+          [
+            "revoke",
+            "撤銷"
+          ],
+          [
+            "deny",
+            "拒絕"
+          ]
+        ]
+      }
+    },
+    "examples": [
+      {
+        "sentence": "Only the library director may ___ access to the locked archive.",
+        "translation": "只有圖書館館長可以授予進入上鎖檔案室的權限。",
+        "reason": "grant access 表示授予使用或進入權限。",
+        "quiz": {
+          "meaning": {
+            "sentence": "The director approved our application and agreed to ___ us access to the archive.",
+            "translation": "館長核准了我們的申請，同意讓我們進入檔案室。",
+            "reason": "核准使用或進入的權限，就是 grant access。",
+            "optionFeedback": [
+              [
+                "withhold",
+                "不予給予",
+                "既然已核准，就不是不給進入權限。"
+              ],
+              [
+                "revoke",
+                "撤銷",
+                "原本要申請的是新權限，不是被收回的舊權限。"
+              ],
+              [
+                "deny",
+                "拒絕",
+                "館長答應開放，與拒絕相反。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "withhold",
+                "不予給予"
+              ],
+              [
+                "revoke",
+                "撤銷"
+              ],
+              [
+                "deny",
+                "拒絕"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "Only the director can ___ permission to enter the archive; she can officially approve the application.",
+            "translation": "只有館長能准許進入檔案室，她有權正式核准申請。",
+            "reason": "題幹要求「核准」而非其他行政處分。",
+            "optionFeedback": [
+              [
+                "withhold",
+                "不予給予",
+                "留著不發許可與核准不相符。"
+              ],
+              [
+                "revoke",
+                "撤銷",
+                "撤銷是原有權限收回，題目說正式核准。"
+              ],
+              [
+                "deny",
+                "拒絕",
+                "拒絕不會給予進入權限。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "withhold",
+                "不予給予"
+              ],
+              [
+                "revoke",
+                "撤銷"
+              ],
+              [
+                "deny",
+                "拒絕"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "charge:bill": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The hotel added a twenty-dollar parking fee to the bill; it did ___ our card for the parking.",
+        "translation": "飯店把二十美元停車費加到帳單上，停車費確實刷了我們的卡。",
+        "reason": "加到帳單並刷卡，表示向顧客收費。",
+        "optionFeedback": [
+          [
+            "credit",
+            "退還記入帳戶",
+            "帳單增加，不是把錢退回帳戶。"
+          ],
+          [
+            "refund",
+            "退款",
+            "不是退還原付款，而是新收這筆錢。"
+          ],
+          [
+            "waive",
+            "免除",
+            "收了二十美元，表示沒有免收。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "credit",
+            "退還記入帳戶"
+          ],
+          [
+            "refund",
+            "退款"
+          ],
+          [
+            "waive",
+            "免除"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The guest saw a new parking fee on her card statement because the hotel did ___ the card overnight.",
+        "translation": "飯店在夜間刷了房客的卡，她的信用卡帳單上因此多了一筆停車費。",
+        "reason": "新增的卡片費用是收取款項，不是回補。",
+        "optionFeedback": [
+          [
+            "credit",
+            "退還記入帳戶",
+            "新增費用，並非一筆退款入帳。"
+          ],
+          [
+            "refund",
+            "退款",
+            "房客沒有拿回費用。"
+          ],
+          [
+            "waive",
+            "免除",
+            "免收的話就不會有這筆新費用。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "credit",
+            "退還記入帳戶"
+          ],
+          [
+            "refund",
+            "退款"
+          ],
+          [
+            "waive",
+            "免除"
+          ]
+        ]
+      }
+    },
+    "examples": [
+      {
+        "sentence": "This airline does not ___ passengers for the first checked bag.",
+        "translation": "這家航空公司不對旅客的第一件託運行李收費。",
+        "reason": "此處是在說行李收費政策。",
+        "quiz": {
+          "meaning": {
+            "sentence": "The first checked bag costs nothing, but the airline will ___ twenty dollars for a second one.",
+            "translation": "第一件托運行李免費，航空公司第二件要收二十美元。",
+            "reason": "第二件須付費，所以航空公司會收這筆錢。",
+            "optionFeedback": [
+              [
+                "credit",
+                "退還記入帳戶",
+                "第二件須付錢，不是返還款項。"
+              ],
+              [
+                "refund",
+                "退款",
+                "是增加費用，不是退還以前付的費用。"
+              ],
+              [
+                "waive",
+                "免除",
+                "只有第一件免費，並未免收第二件的費用。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "credit",
+                "退還記入帳戶"
+              ],
+              [
+                "refund",
+                "退款"
+              ],
+              [
+                "waive",
+                "免除"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "When she added another checked bag, the airline had to ___ her the posted fee.",
+            "translation": "她加托運一件行李後，航空公司就依公告向她收取那筆費用。",
+            "reason": "charge someone a fee 就是向某人收費。",
+            "optionFeedback": [
+              [
+                "credit",
+                "退還記入帳戶",
+                "航空公司收額外費用，不是退錢。"
+              ],
+              [
+                "refund",
+                "退款",
+                "沒有已收費用要退回。"
+              ],
+              [
+                "waive",
+                "免除",
+                "題意是按標示收費，不是取消費用。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "credit",
+                "退還記入帳戶"
+              ],
+              [
+                "refund",
+                "退款"
+              ],
+              [
+                "waive",
+                "免除"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "account:explain": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The unusual readings only started after the sensor broke, which may ___ for the change.",
+        "translation": "異常讀數是在感測器壞掉後才出現的，這或許能解釋變化。",
+        "reason": "account for 在這裡是說明現象的成因。",
+        "optionFeedback": [
+          [
+            "register",
+            "登記",
+            "題目要說明變化成因，不是把數字登記起來。"
+          ],
+          [
+            "shop",
+            "購物",
+            "感測器故障與購物語境無關。"
+          ],
+          [
+            "qualify",
+            "符合資格",
+            "不是某人達成申請條件，而是現象需要解釋。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "register",
+            "登記"
+          ],
+          [
+            "shop",
+            "購物"
+          ],
+          [
+            "qualify",
+            "符合資格"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Two stations began sampling at different times; this difference might ___ for the gap between their results.",
+        "translation": "兩站開始採樣的時間不同，這或許能解釋結果之間的落差。",
+        "reason": "時間不同可能是結果落差的來源。",
+        "optionFeedback": [
+          [
+            "register",
+            "登記",
+            "只是登記資料不會說明落差怎麼來。"
+          ],
+          [
+            "shop",
+            "購物",
+            "並沒有要購買任何東西。"
+          ],
+          [
+            "qualify",
+            "符合資格",
+            "採樣時間不涉及資格條件。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "register",
+            "登記"
+          ],
+          [
+            "shop",
+            "購物"
+          ],
+          [
+            "qualify",
+            "符合資格"
+          ]
+        ]
+      }
+    },
+    "examples": [
+      {
+        "sentence": "The model cannot ___ for the sharp drop observed in winter.",
+        "translation": "這個模型無法解釋冬天觀察到的急遽下降。",
+        "reason": "模型是否能說明現象，是 account for 的解釋義。",
+        "quiz": {
+          "meaning": {
+            "sentence": "The model cannot ___ for the sharp drop; its predicted line stays flat all winter.",
+            "translation": "模型無法解釋為何急遽下降；預測曲線整個冬天都沒有變。",
+            "reason": "預測平坦，無法用模型解釋實際下降。",
+            "optionFeedback": [
+              [
+                "register",
+                "登記",
+                "問題是模型解釋不了，不是少登記資料。"
+              ],
+              [
+                "shop",
+                "購物",
+                "此處是數據模型，不是選購商品。"
+              ],
+              [
+                "qualify",
+                "符合資格",
+                "題幹不是在審核任何人的資格。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "register",
+                "登記"
+              ],
+              [
+                "shop",
+                "購物"
+              ],
+              [
+                "qualify",
+                "符合資格"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "No one could ___ for the sudden jump until they discovered a duplicate row in the table.",
+            "translation": "直到發現表裡有一筆重複資料，大家才知道數字為什麼突然跳高。",
+            "reason": "找出重複資料後，能說明數字變動的原因。",
+            "optionFeedback": [
+              [
+                "register",
+                "登記",
+                "不是把跳高的現象記下，而是追查原因。"
+              ],
+              [
+                "shop",
+                "購物",
+                "討論的是數字變化，並無交易。"
+              ],
+              [
+                "qualify",
+                "符合資格",
+                "沒有資格門檻要達到。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "register",
+                "登記"
+              ],
+              [
+                "shop",
+                "購物"
+              ],
+              [
+                "qualify",
+                "符合資格"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "cheaply:at-low-cost": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We bought the secondhand chairs ___ and spent only a few dollars each.",
+        "translation": "我們用很低的價格買到這些二手椅，一張只花幾塊錢。",
+        "reason": "線索指花費不高，而不是做得快或慢。"
+      },
+      "cloze": {
+        "sentence": "By borrowing tools and reusing wood, the crew built the display ___ and paid only two dollars for screws.",
+        "translation": "工作人員借工具、重用木料，做展示架只花了兩美元買螺絲。",
+        "reason": "確實付了一點錢，但總成本很低。",
+        "optionFeedback": [
+          [
+            "at great expense",
+            "花了大筆費用",
+            "花兩美元不屬大筆開支。"
+          ],
+          [
+            "at twice the usual cost",
+            "花了平常兩倍的錢",
+            "沒有變貴，反而靠借工具和重用材料省錢。"
+          ],
+          [
+            "without paying anything",
+            "完全沒付錢",
+            "兩美元就是實際支出，並不是零元。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "at great expense",
+            "花了大筆費用"
+          ],
+          [
+            "at twice the usual cost",
+            "花了平常兩倍的錢"
+          ],
+          [
+            "without paying anything",
+            "完全沒付錢"
+          ]
+        ]
+      }
+    }
+  },
+  "takeout:prepared-food-bought-to-eat-elsewhere": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The restaurant does not have tables, so every order is ___.",
+        "translation": "這家店沒有餐桌，所有餐點都是外帶。",
+        "reason": "餐點由店家準備，但買的人帶到別處吃。"
+      },
+      "cloze": {
+        "sentence": "With the stove still boxed up, we bought ___ at the counter and ate the cooked meals as soon as we got home.",
+        "translation": "瓦斯爐還沒拆箱，我們在櫃檯買了外帶餐點，一到家就吃。",
+        "reason": "店家已煮好餐點，帶回家即可吃，與食材包不同。",
+        "optionFeedback": [
+          [
+            "dine-in service",
+            "內用服務",
+            "人沒有留在店裡吃。"
+          ],
+          [
+            "ingredients",
+            "食材",
+            "買的是煮好的餐點，不是待料理材料。"
+          ],
+          [
+            "meal kit",
+            "料理材料包",
+            "一到家就能吃，無須再拿材料做菜。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "dine-in service",
+            "內用服務"
+          ],
+          [
+            "ingredients",
+            "食材"
+          ],
+          [
+            "meal kit",
+            "料理材料包"
+          ]
+        ]
+      }
+    }
+  },
+  "one more time:once-again": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The guide had already read out the date once, so she repeated it ___ immediately for those who missed it.",
+        "translation": "導覽員已念過日期一次，大家沒聽到，她就立刻又說了一次。",
+        "reason": "第一次已經說過，這是再說一遍。",
+        "optionFeedback": [
+          [
+            "for the first time",
+            "第一次",
+            "前面已念過一次。"
+          ],
+          [
+            "never again",
+            "再也不要",
+            "她真的重說了，與不再做相反。"
+          ],
+          [
+            "much later",
+            "晚很多時候",
+            "immediately 交代她當下重說，沒有等很久。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "for the first time",
+            "第一次"
+          ],
+          [
+            "never again",
+            "再也不要"
+          ],
+          [
+            "much later",
+            "晚很多時候"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "I didn't hear the final word. Please say it ___.",
+        "translation": "我沒聽到最後一個字，請再說一次。",
+        "reason": "在先前已做過後再做一次。"
+      }
+    }
+  },
+  "render:cause": {
+    "examples": [
+      {
+        "sentence": "A failed inspection may ___ the permit invalid even if its printed date has not expired.",
+        "translation": "檢查不合格可能讓許可證失效，即使印在證上的日期還沒到。",
+        "reason": "render the permit invalid 指使許可證失效。",
+        "quiz": {
+          "meaning": {
+            "sentence": "A broken circuit can ___ the emergency light useless even when its battery is full.",
+            "translation": "就算電池有電，斷掉的電路也能讓緊急照明燈失去作用。",
+            "reason": "電路故障造成燈具不能用，是 render A useless 的結果句。",
+            "optionFeedback": [
+              [
+                "announce",
+                "宣布",
+                "電路故障不會做出宣布，只會造成後果。"
+              ],
+              [
+                "describe",
+                "描述",
+                "故障不是在描述燈，而是讓燈不能用。"
+              ],
+              [
+                "repair",
+                "修理",
+                "斷路不會修好燈，反而讓它無法運作。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "announce",
+                "宣布"
+              ],
+              [
+                "describe",
+                "描述"
+              ],
+              [
+                "repair",
+                "修理"
+              ]
+            ]
+          },
+          "cloze": {
+            "sentence": "A spilled drink can ___ the keyboard unusable by leaving its keys stuck together.",
+            "translation": "打翻的飲料會讓鍵盤按鍵黏住，導致整組鍵盤無法使用。",
+            "reason": "render + 受詞 + 形容詞表示使它變成那個狀態。",
+            "optionFeedback": [
+              [
+                "announce",
+                "宣布",
+                "飲料不會宣布鍵盤故障。"
+              ],
+              [
+                "describe",
+                "描述",
+                "是飲料造成鍵盤不能用，不是用語言描述它。"
+              ],
+              [
+                "repair",
+                "修理",
+                "飲料弄壞鍵盤，不會把鍵盤修好。"
+              ]
+            ],
+            "reviewedOptions": [
+              [
+                "announce",
+                "宣布"
+              ],
+              [
+                "describe",
+                "描述"
+              ],
+              [
+                "repair",
+                "修理"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
@@ -9881,6 +11284,8 @@ for (const word of words) {
 
 // 字義題把同一拼字的另一義項放進選項；克漏字仍須四個不同拼字。
 export function choicesFor(w, mode, context=w) {
+  const reviewed = context.quiz?.[mode]?.reviewedOptions;
+  if (reviewed) return [[w.word,w.zh],...reviewed];
   const options = [[w.word,w.zh],...(context.other??w.other)];
   if(mode==='meaning' && w.id && !w.authoredChoices){
     const sibling=firstSensesByWord.get(w.word)?.find(other=>senseKey(other)!==senseKey(w));
