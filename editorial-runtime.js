@@ -358399,6 +358399,2406 @@ export const editorialRows = [
       }
     },
     "pairId": "raise-a-hand-signal-by-lifting-one-hand-20261210-0230"
+  },
+  {
+    "id": "read silently:read-without-speaking",
+    "word": "read silently",
+    "pos": "phr.",
+    "zh": "默讀",
+    "level": 2,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "read silently to oneself",
+    "studyExamples": [
+      [
+        "Please read silently for now.",
+        "現在請先默讀。"
+      ],
+      [
+        "When everyone began to read silently, the only sounds in the classroom were pages turning and pencils moving.",
+        "大家開始默讀後，教室裡只聽得到翻頁和寫字聲。"
+      ]
+    ],
+    "sentence": "To avoid waking her sister, May chose to ___ rather than say the words in the book out loud.",
+    "translation": "為了不吵醒妹妹，梅選擇默讀，不把書上的字念出聲。",
+    "reason": "閱讀時沒有發出聲音。",
+    "other": [
+      [
+        "read aloud",
+        "朗讀"
+      ],
+      [
+        "recite loudly",
+        "大聲背誦"
+      ],
+      [
+        "sing the words",
+        "把文字唱出來"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Please ___ while the other groups are working.",
+        "translation": "其他組在工作時，請默讀。",
+        "reason": "閱讀時沒有發出聲音。"
+      },
+      "cloze": {
+        "sentence": "To avoid waking her sister, May chose to ___ rather than say the words in the book out loud.",
+        "translation": "為了不吵醒妹妹，梅選擇默讀，不把書上的字念出聲。",
+        "reason": "閱讀時沒有發出聲音。"
+      }
+    },
+    "pairId": "read-silently-read-without-speaking-20261210-0230"
+  },
+  {
+    "id": "class schedule:timetable-of-classes",
+    "word": "class schedule",
+    "pos": "phr.",
+    "zh": "課表；課程時間表",
+    "level": 2,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "check the class schedule",
+    "studyExamples": [
+      [
+        "Check the class schedule first.",
+        "先查看課表。"
+      ],
+      [
+        "The class schedule shows that the art lesson has moved to Friday afternoon for this week only.",
+        "課表顯示，美術課只有這一週改到星期五下午。"
+      ]
+    ],
+    "sentence": "To find out whether biology came before or after lunch on Tuesdays, Omar checked his ___.",
+    "translation": "要知道星期二生物課是在午餐前還是之後，奧馬爾查了課表。",
+    "reason": "安排哪門課在什麼時間上的是課表。",
+    "other": [
+      [
+        "exam score",
+        "考試分數"
+      ],
+      [
+        "library card",
+        "圖書館借閱證"
+      ],
+      [
+        "menu",
+        "菜單"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My ___ says that art starts at ten.",
+        "translation": "我的課表寫著美術課十點開始。",
+        "reason": "安排哪門課在什麼時間上的是課表。"
+      },
+      "cloze": {
+        "sentence": "To find out whether biology came before or after lunch on Tuesdays, Omar checked his ___.",
+        "translation": "要知道星期二生物課是在午餐前還是之後，奧馬爾查了課表。",
+        "reason": "安排哪門課在什麼時間上的是課表。"
+      }
+    },
+    "pairId": "class-schedule-timetable-of-classes-20261210-0230"
+  },
+  {
+    "id": "work in pairs:do-an-activity-in-groups-of-two",
+    "word": "work in pairs",
+    "pos": "phr.",
+    "zh": "兩人一組活動",
+    "level": 3,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "work in pairs on + 任務",
+    "studyExamples": [
+      [
+        "Please work in pairs today.",
+        "今天請兩人一組進行。"
+      ],
+      [
+        "When students work in pairs on the speaking exercise, each learner has more time to practice answering questions.",
+        "學生兩人一組做口說練習時，每個人都能有更多時間練習回答問題。"
+      ]
+    ],
+    "sentence": "The teacher told the six students to ___, forming three teams of two for the speaking task.",
+    "translation": "老師請六名學生兩人一組，分成三組完成口說活動。",
+    "reason": "每一組正好有兩人。",
+    "other": [
+      [
+        "work alone",
+        "獨立作業"
+      ],
+      [
+        "form one large group",
+        "只組成一個大組"
+      ],
+      [
+        "make two groups of three",
+        "分成兩組，每組三人"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Please ___ and interview the person beside you.",
+        "translation": "請兩人一組，訪問坐在旁邊的人。",
+        "reason": "每一組正好有兩人。"
+      },
+      "cloze": {
+        "sentence": "The teacher told the six students to ___, forming three teams of two for the speaking task.",
+        "translation": "老師請六名學生兩人一組，分成三組完成口說活動。",
+        "reason": "每一組正好有兩人。"
+      }
+    },
+    "pairId": "work-in-pairs-do-an-activity-in-groups-of-two-20261210-0230"
+  },
+  {
+    "id": "be absent from:not-be-present-for",
+    "word": "be absent from",
+    "pos": "phr.",
+    "zh": "未出席；缺席……",
+    "level": 3,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "be absent from class",
+    "studyExamples": [
+      [
+        "I may be absent from class.",
+        "我可能會缺課。"
+      ],
+      [
+        "If you expect to be absent from the field trip on Tuesday, tell your teacher by the end of Monday.",
+        "如果你預計星期二無法參加校外參訪，請在星期一結束前通知老師。"
+      ]
+    ],
+    "sentence": "Students who must ___ the lab on Friday should email the instructor to arrange a make-up session.",
+    "translation": "星期五不得不缺席實驗課的學生應寄信給老師安排補課。",
+    "reason": "原時間不能到場，須另安排補課。",
+    "other": [
+      [
+        "arrive early for",
+        "提早抵達"
+      ],
+      [
+        "participate in",
+        "參與"
+      ],
+      [
+        "be present for",
+        "出席"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I will ___ class tomorrow because I have an appointment.",
+        "translation": "我明天有預約，所以會缺課。",
+        "reason": "原時間不能到場，須另安排補課。"
+      },
+      "cloze": {
+        "sentence": "Students who must ___ the lab on Friday should email the instructor to arrange a make-up session.",
+        "translation": "星期五不得不缺席實驗課的學生應寄信給老師安排補課。",
+        "reason": "原時間不能到場，須另安排補課。"
+      }
+    },
+    "pairId": "be-absent-from-not-be-present-for-20261210-0230"
+  },
+  {
+    "id": "answer sheet:sheet-for-recording-answers",
+    "word": "answer sheet",
+    "pos": "phr.",
+    "zh": "答案紙；作答卷",
+    "level": 3,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "mark the answer sheet",
+    "studyExamples": [
+      [
+        "Put your name on the answer sheet.",
+        "請在答案紙上寫名字。"
+      ],
+      [
+        "The supervisor asked us to check our student numbers on the answer sheet before collecting the exam papers.",
+        "監試人員收考卷前，請我們核對答案紙上的學號。"
+      ]
+    ],
+    "sentence": "The instructions said to mark A, B, C, or D on the ___ without writing in the question booklet.",
+    "translation": "指示要求在答案紙上標記 A、B、C 或 D，不要寫在題本上。",
+    "reason": "作答應記在專門記錄選項的紙上。",
+    "other": [
+      [
+        "library notice",
+        "圖書館公告"
+      ],
+      [
+        "seat map",
+        "座位圖"
+      ],
+      [
+        "blank envelope",
+        "空信封"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The invigilator gave us a separate ___ for recording our responses and asked us to write our names at the top.",
+        "translation": "監試人員發給我們一張另外記錄作答的答案紙，並請我們在上方寫上姓名。",
+        "reason": "作答應記在專門記錄選項的紙上。"
+      },
+      "cloze": {
+        "sentence": "The instructions said to mark A, B, C, or D on the ___ without writing in the question booklet.",
+        "translation": "指示要求在答案紙上標記 A、B、C 或 D，不要寫在題本上。",
+        "reason": "作答應記在專門記錄選項的紙上。"
+      }
+    },
+    "pairId": "answer-sheet-sheet-for-recording-answers-20261210-0230"
+  },
+  {
+    "id": "join in:start-participating",
+    "word": "join in",
+    "pos": "phr.",
+    "zh": "加入；參與活動",
+    "level": 4,
+    "kind": "phrasal",
+    "register": "neutral",
+    "pattern": "join in with + 人或活動",
+    "studyExamples": [
+      [
+        "Would you like to join in?",
+        "你想一起參加嗎？"
+      ],
+      [
+        "When the group started a practice discussion about the school garden, several quiet students decided to join in.",
+        "小組開始練習討論校園花園時，好幾位平時安靜的學生也決定加入。"
+      ]
+    ],
+    "sentence": "After watching the first round, Carlos finally decided to ___ and took his turn with the others.",
+    "translation": "卡洛斯看完第一輪後，終於決定加入，和大家輪流玩。",
+    "reason": "原本只是旁觀，後來實際參與。",
+    "other": [
+      [
+        "stay on the sidelines",
+        "繼續旁觀"
+      ],
+      [
+        "withdraw immediately",
+        "立即退出"
+      ],
+      [
+        "refuse to participate",
+        "拒絕參與"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We are playing a word game; you can ___ if you like.",
+        "translation": "我們在玩文字遊戲，你想玩也可以加入。",
+        "reason": "原本只是旁觀，後來實際參與。"
+      },
+      "cloze": {
+        "sentence": "After watching the first round, Carlos finally decided to ___ and took his turn with the others.",
+        "translation": "卡洛斯看完第一輪後，終於決定加入，和大家輪流玩。",
+        "reason": "原本只是旁觀，後來實際參與。"
+      }
+    },
+    "pairId": "join-in-start-participating-20261210-0230"
+  },
+  {
+    "id": "school counselor:adviser-for-student-support",
+    "word": "school counselor",
+    "pos": "phr.",
+    "zh": "學校輔導老師；校園輔導人員",
+    "level": 4,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "talk to a school counselor",
+    "studyExamples": [
+      [
+        "I asked the school counselor.",
+        "我問了學校輔導老師。"
+      ],
+      [
+        "Our school counselor helped us make a realistic plan for keeping up with homework during the long tournament.",
+        "學校輔導老師幫我們訂出可行的計畫，在漫長的賽事期間也能跟上作業進度。"
+      ]
+    ],
+    "sentence": "After several weeks of feeling overwhelmed, Jade met the ___ to talk about her worries and plan how to get support at school.",
+    "translation": "潔德感到不堪負荷好幾週後，找學校輔導老師談心中的擔憂，並規劃怎麼在校內獲得幫助。",
+    "reason": "負責協助學生處理困難與獲得支持的人。",
+    "other": [
+      [
+        "ticket clerk",
+        "售票員"
+      ],
+      [
+        "bus mechanic",
+        "公車修理員"
+      ],
+      [
+        "restaurant manager",
+        "餐廳經理"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Nora asked the ___ for help choosing classes and managing school stress.",
+        "translation": "諾拉找學校輔導老師幫忙選課，也學著處理課業壓力。",
+        "reason": "負責協助學生處理困難與獲得支持的人。"
+      },
+      "cloze": {
+        "sentence": "After several weeks of feeling overwhelmed, Jade met the ___ to talk about her worries and plan how to get support at school.",
+        "translation": "潔德感到不堪負荷好幾週後，找學校輔導老師談心中的擔憂，並規劃怎麼在校內獲得幫助。",
+        "reason": "負責協助學生處理困難與獲得支持的人。"
+      }
+    },
+    "pairId": "school-counselor-adviser-for-student-support-20261210-0230"
+  },
+  {
+    "id": "school assembly:organized-gathering-of-students",
+    "word": "school assembly",
+    "pos": "phr.",
+    "zh": "學校集會",
+    "level": 4,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "attend a school assembly",
+    "studyExamples": [
+      [
+        "We have a school assembly today.",
+        "我們今天要參加學校集會。"
+      ],
+      [
+        "At the school assembly on Friday, student volunteers explained how they would collect books for the community center.",
+        "星期五的學校集會上，學生志工說明他們會如何替社區中心募集書籍。"
+      ]
+    ],
+    "sentence": "All the classes walked to the auditorium for a ___, where the head teacher made announcements to the whole school.",
+    "translation": "各班都走到禮堂參加學校集會，由校長向全校宣布事項。",
+    "reason": "全校學生集合聆聽校方宣布事項。",
+    "other": [
+      [
+        "private tutoring session",
+        "個別輔導課"
+      ],
+      [
+        "one-person interview",
+        "一對一面談"
+      ],
+      [
+        "small family meeting",
+        "小型家庭會議"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The principal spoke to every grade at the ___ in the gym.",
+        "translation": "校長在體育館的學校集會上向各年級學生致詞。",
+        "reason": "全校學生集合聆聽校方宣布事項。"
+      },
+      "cloze": {
+        "sentence": "All the classes walked to the auditorium for a ___, where the head teacher made announcements to the whole school.",
+        "translation": "各班都走到禮堂參加學校集會，由校長向全校宣布事項。",
+        "reason": "全校學生集合聆聽校方宣布事項。"
+      }
+    },
+    "pairId": "school-assembly-organized-gathering-of-students-20261210-0230"
+  },
+  {
+    "id": "opening paragraph:first-paragraph-of-text",
+    "word": "opening paragraph",
+    "pos": "phr.",
+    "zh": "開頭段；文章第一段",
+    "level": 4,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "revise the opening paragraph",
+    "studyExamples": [
+      [
+        "The opening paragraph sounds clear.",
+        "開頭段讀起來很清楚。"
+      ],
+      [
+        "In the opening paragraph, the writer describes the empty swimming pool before explaining why the town closed it.",
+        "作者在開頭段先描寫空蕩蕩的游泳池，再說明小鎮為何關閉它。"
+      ]
+    ],
+    "sentence": "The editor revised the ___ so readers would encounter the main idea before they reached the supporting details.",
+    "translation": "編輯修改了文章開頭段，讓讀者先讀到主旨，再看到支持主旨的細節。",
+    "reason": "要改的是讀者最先讀到的正文段落。",
+    "other": [
+      [
+        "closing paragraph",
+        "結尾段落"
+      ],
+      [
+        "footnote",
+        "註腳"
+      ],
+      [
+        "final appendix",
+        "末尾的附錄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ introduces the character before the later paragraphs describe her journey.",
+        "translation": "開頭段先介紹角色，後面的段落才描述她的旅程。",
+        "reason": "要改的是讀者最先讀到的正文段落。"
+      },
+      "cloze": {
+        "sentence": "The editor revised the ___ so readers would encounter the main idea before they reached the supporting details.",
+        "translation": "編輯修改了文章開頭段，讓讀者先讀到主旨，再看到支持主旨的細節。",
+        "reason": "要改的是讀者最先讀到的正文段落。"
+      }
+    },
+    "pairId": "opening-paragraph-first-paragraph-of-text-20261210-0230"
+  },
+  {
+    "id": "hand in homework:submit-assigned-work",
+    "word": "hand in homework",
+    "pos": "phr.",
+    "zh": "交作業",
+    "level": 4,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "hand in homework by + 時間",
+    "studyExamples": [
+      [
+        "Please hand in homework before lunch.",
+        "請在午餐前交作業。"
+      ],
+      [
+        "If students cannot hand in homework through the portal, they may send the file to the teacher by email.",
+        "如果學生無法透過平台交作業，可以用電子郵件把檔案寄給老師。"
+      ]
+    ],
+    "sentence": "Students could ___ by placing their completed worksheets on the teacher's desk before the bell rang.",
+    "translation": "學生可以在鐘響前把寫完的練習單放到老師桌上，以繳交作業。",
+    "reason": "把完成的指定練習提交給老師。",
+    "other": [
+      [
+        "keep assignments private",
+        "把作業留在自己手上"
+      ],
+      [
+        "delete finished work",
+        "刪除完成的作業"
+      ],
+      [
+        "leave all exercises unsubmitted",
+        "完全不提交練習"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We have to ___ by Friday afternoon.",
+        "translation": "我們星期五下午前要交作業。",
+        "reason": "把完成的指定練習提交給老師。"
+      },
+      "cloze": {
+        "sentence": "Students could ___ by placing their completed worksheets on the teacher's desk before the bell rang.",
+        "translation": "學生可以在鐘響前把寫完的練習單放到老師桌上，以繳交作業。",
+        "reason": "把完成的指定練習提交給老師。"
+      }
+    },
+    "pairId": "hand-in-homework-submit-assigned-work-20261210-0230"
+  },
+  {
+    "id": "ask for clarification:request-clearer-explanation",
+    "word": "ask for clarification",
+    "pos": "phr.",
+    "zh": "請求說明；要求澄清",
+    "level": 5,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "ask for clarification about + 問題",
+    "studyExamples": [
+      [
+        "Feel free to ask for clarification.",
+        "有不清楚的地方請儘管問。"
+      ],
+      [
+        "Instead of guessing what the diagram meant, the students decided to ask for clarification before starting the experiment.",
+        "學生沒有自行猜測圖解的意思，而是決定在實驗開始前請老師說明。"
+      ]
+    ],
+    "sentence": "Unsure which date the notice referred to, we decided to ___ rather than guess what the organizer meant.",
+    "translation": "我們不確定通知指的是哪一天，因此決定請主辦人澄清，不自己猜。",
+    "reason": "目的在取得更清楚的說明。",
+    "other": [
+      [
+        "make an unsupported guess",
+        "作無根據的猜測"
+      ],
+      [
+        "ignore the unclear wording",
+        "不理會含糊的文字"
+      ],
+      [
+        "pretend to understand",
+        "假裝已懂"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "If the directions are unclear, you can ___ before starting.",
+        "translation": "如果說明不清楚，開始前可以要求再解釋。",
+        "reason": "目的在取得更清楚的說明。"
+      },
+      "cloze": {
+        "sentence": "Unsure which date the notice referred to, we decided to ___ rather than guess what the organizer meant.",
+        "translation": "我們不確定通知指的是哪一天，因此決定請主辦人澄清，不自己猜。",
+        "reason": "目的在取得更清楚的說明。"
+      }
+    },
+    "pairId": "ask-for-clarification-request-clearer-explanation-20261210-0230"
+  },
+  {
+    "id": "roll call:reading-out-names-to-check-attendance",
+    "word": "roll call",
+    "pos": "phr.",
+    "zh": "點名",
+    "level": 5,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "take roll call；answer at roll call",
+    "studyExamples": [
+      [
+        "The teacher started roll call.",
+        "老師開始點名。"
+      ],
+      [
+        "During roll call, the instructor noticed that two students had signed into the wrong classroom on the attendance app.",
+        "點名時，老師發現有兩名學生在出席紀錄應用程式上簽到了錯的教室。"
+      ]
+    ],
+    "sentence": "Before boarding the bus, each member said “here” when called during the ___.",
+    "translation": "搭公車之前，大家在點名時聽到自己的名字就喊「到」。",
+    "reason": "叫名字並根據回應確認出席。",
+    "other": [
+      [
+        "fire drill",
+        "消防演習"
+      ],
+      [
+        "writing exercise",
+        "寫作練習"
+      ],
+      [
+        "silent reading period",
+        "默讀時間"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The scout leader began ___ by reading out each camper's name.",
+        "translation": "童軍隊長逐一念出營員的名字，開始點名。",
+        "reason": "叫名字並根據回應確認出席。"
+      },
+      "cloze": {
+        "sentence": "Before boarding the bus, each member said “here” when called during the ___.",
+        "translation": "搭公車之前，大家在點名時聽到自己的名字就喊「到」。",
+        "reason": "叫名字並根據回應確認出席。"
+      }
+    },
+    "pairId": "roll-call-reading-out-names-to-check-attendance-20261210-0230"
+  },
+  {
+    "id": "school transcript:official-school-grade-record",
+    "word": "school transcript",
+    "pos": "phr.",
+    "zh": "在校成績單；正式修課成績紀錄",
+    "level": 5,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "request a school transcript",
+    "studyExamples": [
+      [
+        "I requested my school transcript.",
+        "我申請了在校成績單。"
+      ],
+      [
+        "The school transcript shows which courses Mina completed before she transferred and which credits she earned that year.",
+        "這份在校成績單列出米娜轉學前修完的課程，以及她當年取得的學分。"
+      ]
+    ],
+    "sentence": "For the scholarship, Hana asked the registrar for an official ___ listing every course she had taken and the grade earned in each.",
+    "translation": "為了申請獎學金，哈娜向註冊組申請正式成績單，上面列出她修過的所有課程及各科成績。",
+    "reason": "正式文件記錄修課與給分。",
+    "other": [
+      [
+        "library receipt",
+        "圖書館收據"
+      ],
+      [
+        "classroom map",
+        "教室地圖"
+      ],
+      [
+        "list of extracurricular clubs",
+        "社團名單"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The college needs a ___ showing my courses and grades.",
+        "translation": "大學需要一份正式在校成績單，上面有我修過的課和成績。",
+        "reason": "正式文件記錄修課與給分。"
+      },
+      "cloze": {
+        "sentence": "For the scholarship, Hana asked the registrar for an official ___ listing every course she had taken and the grade earned in each.",
+        "translation": "為了申請獎學金，哈娜向註冊組申請正式成績單，上面列出她修過的所有課程及各科成績。",
+        "reason": "正式文件記錄修課與給分。"
+      }
+    },
+    "pairId": "school-transcript-official-school-grade-record-20261210-0230"
+  },
+  {
+    "id": "exam timetable:schedule-of-exam-dates-and-times",
+    "word": "exam timetable",
+    "pos": "phr.",
+    "zh": "考試時間表",
+    "level": 5,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "check the exam timetable",
+    "studyExamples": [
+      [
+        "The exam timetable changed yesterday.",
+        "考試時間表昨天有變更。"
+      ],
+      [
+        "Check the revised exam timetable for the location of the chemistry test, since the original room is unavailable.",
+        "原教室不能使用，請查看更新後的考試時間表，確認化學考試的地點。"
+      ]
+    ],
+    "sentence": "Before arranging a ride, I checked the ___ to find the date and starting time of each final exam.",
+    "translation": "安排接送前，我查了考試時間表，確認每科期末考的日期和開始時間。",
+    "reason": "查的是各科考試日期與時段。",
+    "other": [
+      [
+        "grading rubric",
+        "評分規準"
+      ],
+      [
+        "lunch menu",
+        "午餐菜單"
+      ],
+      [
+        "transcript",
+        "成績單"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ shows that my math test is on Wednesday at nine.",
+        "translation": "考試時間表顯示，我的數學考試在星期三九點。",
+        "reason": "查的是各科考試日期與時段。"
+      },
+      "cloze": {
+        "sentence": "Before arranging a ride, I checked the ___ to find the date and starting time of each final exam.",
+        "translation": "安排接送前，我查了考試時間表，確認每科期末考的日期和開始時間。",
+        "reason": "查的是各科考試日期與時段。"
+      }
+    },
+    "pairId": "exam-timetable-schedule-of-exam-dates-and-times-20261210-0230"
+  },
+  {
+    "id": "support a claim:give-evidence-for-an-assertion",
+    "word": "support a claim",
+    "pos": "phr.",
+    "zh": "用證據支持主張",
+    "level": 5,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "support a claim with + 證據",
+    "studyExamples": [
+      [
+        "Use figures to support a claim.",
+        "用數字支持主張。"
+      ],
+      [
+        "To support a claim about school attendance, use counts from the entire term rather than one unusually busy week.",
+        "要支持有關出席情況的主張，請用整學期的統計，不要只選特別忙的一週。"
+      ]
+    ],
+    "sentence": "To ___ about reduced traffic, Mia cited counts taken both before and after the road changed.",
+    "translation": "為了支持車流減少的主張，米雅引用了道路改造前後的車流量統計。",
+    "reason": "引用道路改造前後的車流數據，能為主張提供證據。",
+    "other": [
+      [
+        "make an unsupported guess",
+        "作無根據的猜測"
+      ],
+      [
+        "ignore the available evidence",
+        "無視現有證據"
+      ],
+      [
+        "withdraw the argument",
+        "撤回論點"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "You can ___ with a fact from a reliable book.",
+        "translation": "你可以用可靠書籍中的事實支持主張。",
+        "reason": "提出實際資料來證明主張有依據。"
+      },
+      "cloze": {
+        "sentence": "To ___ about reduced traffic, Mia cited counts taken both before and after the road changed.",
+        "translation": "為了支持車流減少的主張，米雅引用了道路改造前後的車流量統計。",
+        "reason": "引用道路改造前後的車流數據，能為主張提供證據。"
+      }
+    },
+    "pairId": "support-a-claim-give-evidence-for-an-assertion-20261210-0230"
+  },
+  {
+    "id": "transfer credit:academic-credit-recognized-from-another-school",
+    "word": "transfer credit",
+    "pos": "phr.",
+    "zh": "轉入學分；可抵免的外校學分",
+    "level": 6,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "receive transfer credit for + 課程",
+    "studyExamples": [
+      [
+        "The university granted transfer credit.",
+        "大學認列了轉入學分。"
+      ],
+      [
+        "To receive transfer credit for the community college course, applicants had to show that the laboratory topics matched the university’s requirements.",
+        "申請者要抵免社區學院課程的學分，必須證明實驗課內容符合大學的要求。"
+      ]
+    ],
+    "sentence": "After Mina changed colleges, the new school granted ___ for her chemistry class and counted it toward her degree.",
+    "translation": "米娜轉學後，新學校承認她原先修過的化學課學分，並把它計入新學位的學分。",
+    "reason": "已在另一所學校取得的學分獲新校承認。",
+    "other": [
+      [
+        "a parking permit",
+        "停車證"
+      ],
+      [
+        "a future enrollment fee",
+        "日後的註冊費"
+      ],
+      [
+        "a recommendation letter",
+        "推薦信"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I received ___ for a course I passed at another university.",
+        "translation": "我在另一所大學修過一門課並及格，因此獲得學分抵免。",
+        "reason": "已在另一所學校取得的學分獲新校承認。"
+      },
+      "cloze": {
+        "sentence": "After Mina changed colleges, the new school granted ___ for her chemistry class and counted it toward her degree.",
+        "translation": "米娜轉學後，新學校承認她原先修過的化學課學分，並把它計入新學位的學分。",
+        "reason": "已在另一所學校取得的學分獲新校承認。"
+      }
+    },
+    "pairId": "transfer-credit-academic-credit-recognized-from-another-school-20261210-0230"
+  },
+  {
+    "id": "seating chart:diagram-showing-assigned-seats",
+    "word": "seating chart",
+    "pos": "phr.",
+    "zh": "座位表",
+    "level": 6,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "consult the seating chart",
+    "studyExamples": [
+      [
+        "I checked the seating chart.",
+        "我查看了座位表。"
+      ],
+      [
+        "The revised seating chart puts students who need a power outlet beside the wall rather than in the middle row.",
+        "新版座位表把需要插座的學生安排在牆邊，而不是中間那一排。"
+      ]
+    ],
+    "sentence": "The theater used a ___ showing each row and assigned seat number so staff knew exactly where to direct every guest.",
+    "translation": "劇場使用座位表標示每排與已分配的座號，讓工作人員知道該帶每位來賓坐哪。",
+    "reason": "圖表用來找分配到的座位。",
+    "other": [
+      [
+        "performance timetable",
+        "演出時間表"
+      ],
+      [
+        "staff phone list",
+        "員工電話表"
+      ],
+      [
+        "ticket price table",
+        "票價表"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Check the ___ to see where your name is listed in the classroom.",
+        "translation": "查看座位表，找出教室裡你的名字排在哪裡。",
+        "reason": "圖表用來找分配到的座位。"
+      },
+      "cloze": {
+        "sentence": "The theater used a ___ showing each row and assigned seat number so staff knew exactly where to direct every guest.",
+        "translation": "劇場使用座位表標示每排與已分配的座號，讓工作人員知道該帶每位來賓坐哪。",
+        "reason": "圖表用來找分配到的座位。"
+      }
+    },
+    "pairId": "seating-chart-diagram-showing-assigned-seats-20261210-0230"
+  },
+  {
+    "id": "margin of error:estimated-possible-sampling-error",
+    "word": "margin of error",
+    "pos": "phr.",
+    "zh": "抽樣誤差範圍",
+    "level": 6,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "report a margin of error",
+    "studyExamples": [
+      [
+        "The survey reports a margin of error.",
+        "這項調查公布了抽樣誤差範圍。"
+      ],
+      [
+        "The difference between the two poll results was smaller than the reported margin of error, so the researcher did not call either option clearly more popular.",
+        "兩個民調結果的差距比所公布的抽樣誤差範圍還小，因此研究員沒有說哪個選項明顯更受歡迎。"
+      ]
+    ],
+    "sentence": "Because the researchers surveyed a sample instead of every resident, they reported a ___ to show the estimated amount of sampling uncertainty.",
+    "translation": "研究人員只訪問樣本而不是每位居民，因此提供抽樣誤差範圍，說明抽樣帶來的不確定程度。",
+    "reason": "要表達抽樣結果可能和母體數值有多大差距。",
+    "other": [
+      [
+        "response rate",
+        "回覆率"
+      ],
+      [
+        "sample count",
+        "樣本數"
+      ],
+      [
+        "final publication date",
+        "最終發表日期"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The poll gave a result of 52% with a ___ of three percentage points.",
+        "translation": "民調結果是百分之五十二，抽樣誤差範圍為三個百分點。",
+        "reason": "三個百分點用來表示抽樣估計的不確定程度。"
+      },
+      "cloze": {
+        "sentence": "Because the researchers surveyed a sample instead of every resident, they reported a ___ to show the estimated amount of sampling uncertainty.",
+        "translation": "研究人員只訪問樣本而不是每位居民，因此提供抽樣誤差範圍，說明抽樣帶來的不確定程度。",
+        "reason": "要表達抽樣結果可能和母體數值有多大差距。"
+      }
+    },
+    "pairId": "margin-of-error-estimated-possible-sampling-error-20261210-0230"
+  },
+  {
+    "id": "articulate a position:state-a-stance-clearly",
+    "word": "articulate a position",
+    "pos": "phr.",
+    "zh": "清楚闡明立場",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "articulate a position on + 議題",
+    "studyExamples": [
+      [
+        "The panel asked her to articulate a position.",
+        "小組請她清楚說明立場。"
+      ],
+      [
+        "Rather than simply agreeing with the proposal, the students had to articulate a position on when the library should close and explain their reasons.",
+        "學生不能只是表示同意提案，還必須清楚說明他們對圖書館閉館時間的立場和理由。"
+      ]
+    ],
+    "sentence": "The chair asked Noor to ___ clearly: what did she support about the policy, and why?",
+    "translation": "主席請努爾清楚闡明立場：她支持政策的哪些部分？理由是什麼？",
+    "reason": "明確說出支持什麼、為何支持。",
+    "other": [
+      [
+        "withhold her view",
+        "保留自己的看法"
+      ],
+      [
+        "avoid stating an opinion",
+        "避免表態"
+      ],
+      [
+        "change to another topic",
+        "換話題"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "At the meeting, each student had a minute to ___ before the group debated the proposal.",
+        "translation": "開會時，每位學生有一分鐘闡明自己的立場，然後全組才就提案進行辯論。",
+        "reason": "明確說出支持什麼、為何支持。"
+      },
+      "cloze": {
+        "sentence": "The chair asked Noor to ___ clearly: what did she support about the policy, and why?",
+        "translation": "主席請努爾清楚闡明立場：她支持政策的哪些部分？理由是什麼？",
+        "reason": "明確說出支持什麼、為何支持。"
+      }
+    },
+    "pairId": "articulate-a-position-state-a-stance-clearly-20261210-0230"
+  },
+  {
+    "id": "address a counterargument:respond-to-an-opposing-argument",
+    "word": "address a counterargument",
+    "pos": "phr.",
+    "zh": "回應反方論點",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "address a counterargument in + 文章",
+    "studyExamples": [
+      [
+        "We should address a counterargument.",
+        "我們應該回應一個反方論點。"
+      ],
+      [
+        "The essay would be stronger if it took time to address a counterargument about cost before restating the recommendation.",
+        "如果這篇文章先回應關於費用的反方論點，再重申建議，就會更有說服力。"
+      ]
+    ],
+    "sentence": "Instead of leaving the main objection unanswered, Lin chose to ___ and explain why the objection did not apply to this town.",
+    "translation": "林沒有略過最主要的異議，而是回應反方論點，說明那項異議為什麼不適用於這個小鎮。",
+    "reason": "清楚接住反方的異議並作出回應。",
+    "other": [
+      [
+        "hide all objections",
+        "隱藏所有異議"
+      ],
+      [
+        "repeat only her opening claim",
+        "只重複開頭的主張"
+      ],
+      [
+        "refuse to discuss the opposing view",
+        "拒絕討論反方意見"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Your essay gets stronger when you ___ instead of ignoring it.",
+        "translation": "回應反方論點而非忽略它，會讓作文更有說服力。",
+        "reason": "清楚接住反方的異議並作出回應。"
+      },
+      "cloze": {
+        "sentence": "Instead of leaving the main objection unanswered, Lin chose to ___ and explain why the objection did not apply to this town.",
+        "translation": "林沒有略過最主要的異議，而是回應反方論點，說明那項異議為什麼不適用於這個小鎮。",
+        "reason": "清楚接住反方的異議並作出回應。"
+      }
+    },
+    "pairId": "address-a-counterargument-respond-to-an-opposing-argument-20261210-0230"
+  },
+  {
+    "id": "supporting evidence:information-that-backs-a-claim",
+    "word": "supporting evidence",
+    "pos": "phr.",
+    "zh": "佐證；支持論點的證據",
+    "level": 6,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "provide supporting evidence",
+    "studyExamples": [
+      [
+        "Please provide supporting evidence.",
+        "請提供佐證。"
+      ],
+      [
+        "The student added three dated photographs as supporting evidence for the claim that the playground had flooded more than once.",
+        "學生加入三張附日期的照片，作為遊樂場不只淹過一次水的佐證。"
+      ]
+    ],
+    "sentence": "The inspector's report included photos and test results as ___ for the conclusion that the work had been completed correctly.",
+    "translation": "檢查員的報告用照片和測試結果作佐證，支持工程已正確完成的結論。",
+    "reason": "資料可以支撐提出的結論。",
+    "other": [
+      [
+        "unrelated anecdotes",
+        "無關的逸聞"
+      ],
+      [
+        "contradictory findings",
+        "互相矛盾的結果"
+      ],
+      [
+        "decoration for the report",
+        "報告的裝飾"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The writer added ___ from three studies to back her argument.",
+        "translation": "作者加進三項研究的佐證，以支持自己的論點。",
+        "reason": "資料可以支撐提出的結論。"
+      },
+      "cloze": {
+        "sentence": "The inspector's report included photos and test results as ___ for the conclusion that the work had been completed correctly.",
+        "translation": "檢查員的報告用照片和測試結果作佐證，支持工程已正確完成的結論。",
+        "reason": "資料可以支撐提出的結論。"
+      }
+    },
+    "pairId": "supporting-evidence-information-that-backs-a-claim-20261210-0230"
+  },
+  {
+    "id": "reading comprehension:ability-to-understand-written-text",
+    "word": "reading comprehension",
+    "pos": "phr.",
+    "zh": "閱讀理解；理解書面文章的能力",
+    "level": 6,
+    "kind": "collocation",
+    "register": "neutral",
+    "pattern": "test reading comprehension",
+    "studyExamples": [
+      [
+        "The test checks reading comprehension.",
+        "這項測驗評量閱讀理解。"
+      ],
+      [
+        "The class practiced reading comprehension by explaining what the author implied without directly saying it in the final paragraph.",
+        "全班練習閱讀理解，試著解釋作者在最後一段用暗示而非明說傳達的意思。"
+      ]
+    ],
+    "sentence": "The test focused on ___, asking students to infer a writer's purpose after silently reading a short article.",
+    "translation": "測驗著重閱讀理解，要學生默讀短文後推論作者的目的。",
+    "reason": "評量的是看懂及推論書面文字的能力。",
+    "other": [
+      [
+        "speaking fluency",
+        "口語流暢度"
+      ],
+      [
+        "handwriting neatness",
+        "書寫工整度"
+      ],
+      [
+        "pronunciation accuracy",
+        "發音準確度"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The school checks ___ by asking what each passage means.",
+        "translation": "學校詢問各段文章的含意，以檢查閱讀理解。",
+        "reason": "評量的是看懂及推論書面文字的能力。"
+      },
+      "cloze": {
+        "sentence": "The test focused on ___, asking students to infer a writer's purpose after silently reading a short article.",
+        "translation": "測驗著重閱讀理解，要學生默讀短文後推論作者的目的。",
+        "reason": "評量的是看懂及推論書面文字的能力。"
+      }
+    },
+    "pairId": "reading-comprehension-ability-to-understand-written-text-20261210-0230"
+  },
+  {
+    "id": "graduation requirements:conditions-to-qualify-for-graduation",
+    "word": "graduation requirements",
+    "pos": "phr.",
+    "zh": "畢業要求；取得畢業資格的條件",
+    "level": 6,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "meet graduation requirements",
+    "studyExamples": [
+      [
+        "Check the graduation requirements now.",
+        "現在就確認畢業要求。"
+      ],
+      [
+        "The counselor reviewed the graduation requirements with Mia to see whether her latest science lab counted toward the diploma.",
+        "輔導老師和米雅一起查閱畢業要求，確認她剛修完的自然科實驗課是否能計入畢業資格。"
+      ]
+    ],
+    "sentence": "The adviser explained the ___, including the minimum credits and final project that students needed to earn a diploma.",
+    "translation": "輔導老師說明畢業要求，包括拿到文憑前所需的最低學分及期末專案。",
+    "reason": "這些條件必須達成才能畢業。",
+    "other": [
+      [
+        "campus dining options",
+        "校內用餐選項"
+      ],
+      [
+        "bookstore opening hours",
+        "書店營業時間"
+      ],
+      [
+        "orientation activities",
+        "新生說明會活動"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The new handbook lists the ___ for students entering the program next fall.",
+        "translation": "新版手冊列出明年秋季入學學生適用的畢業要求。",
+        "reason": "這些條件必須達成才能畢業。"
+      },
+      "cloze": {
+        "sentence": "The adviser explained the ___, including the minimum credits and final project that students needed to earn a diploma.",
+        "translation": "輔導老師說明畢業要求，包括拿到文憑前所需的最低學分及期末專案。",
+        "reason": "這些條件必須達成才能畢業。"
+      }
+    },
+    "pairId": "graduation-requirements-conditions-to-qualify-for-graduation-20261210-0230"
+  },
+  {
+    "id": "blind grading:marking-without-seeing-student-identity",
+    "word": "blind grading",
+    "pos": "phr.",
+    "zh": "匿名評分；評閱時不知學生身分",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "use blind grading",
+    "studyExamples": [
+      [
+        "The course uses blind grading.",
+        "這門課採用匿名評分。"
+      ],
+      [
+        "For blind grading, each written answer carried a random code instead of the student’s name or usual seat number.",
+        "為了匿名評分，每份書面答案只標隨機代碼，不寫學生姓名或平常座號。"
+      ]
+    ],
+    "sentence": "The instructors switched to ___ after learning that seeing a student name could influence how an essay was marked.",
+    "translation": "了解到看到學生姓名可能影響作文評分後，教師改採匿名評分。",
+    "reason": "評閱時隱藏受評者身分。",
+    "other": [
+      [
+        "self-grading",
+        "自行評分"
+      ],
+      [
+        "grading by attendance",
+        "依出席狀況評分"
+      ],
+      [
+        "public grading with visible names",
+        "顯示姓名的公開評分"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The department uses ___ so the marker cannot see students' names.",
+        "translation": "系上採匿名評分，讓閱卷者看不到學生姓名。",
+        "reason": "評閱時隱藏受評者身分。"
+      },
+      "cloze": {
+        "sentence": "The instructors switched to ___ after learning that seeing a student name could influence how an essay was marked.",
+        "translation": "了解到看到學生姓名可能影響作文評分後，教師改採匿名評分。",
+        "reason": "評閱時隱藏受評者身分。"
+      }
+    },
+    "pairId": "blind-grading-marking-without-seeing-student-identity-20261210-0230"
+  },
+  {
+    "id": "exam accommodation:adjustment-allowing-access-to-test",
+    "word": "exam accommodation",
+    "pos": "phr.",
+    "zh": "考試調整措施；協助應考者公平應試的安排",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "request an exam accommodation",
+    "studyExamples": [
+      [
+        "She requested an exam accommodation.",
+        "她申請了考試調整措施。"
+      ],
+      [
+        "The coordinator arranged an exam accommodation that let the student use an accessible desk in a quieter room.",
+        "協調人安排考試調整措施，讓該名學生可以在較安靜的教室使用無障礙書桌。"
+      ]
+    ],
+    "sentence": "The student used a screen reader to take the same test as everyone else under the ___ approved by the disability support office.",
+    "translation": "依照身心障礙支援單位核准的考試調整措施，學生使用螢幕閱讀器參加與其他人相同的測驗。",
+    "reason": "改變的是應試的可近性，並不是學習標準或結果。",
+    "other": [
+      [
+        "automatic exam exemption",
+        "自動免考"
+      ],
+      [
+        "award for top scores",
+        "高分獎項"
+      ],
+      [
+        "replacement course credit",
+        "替代課程學分"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Nia requested a quiet room for the test and received the ___ she needed.",
+        "translation": "妮雅申請在安靜的教室應試，並獲得所需的考試調整措施。",
+        "reason": "改變的是應試的可近性，並不是學習標準或結果。"
+      },
+      "cloze": {
+        "sentence": "The student used a screen reader to take the same test as everyone else under the ___ approved by the disability support office.",
+        "translation": "依照身心障礙支援單位核准的考試調整措施，學生使用螢幕閱讀器參加與其他人相同的測驗。",
+        "reason": "改變的是應試的可近性，並不是學習標準或結果。"
+      }
+    },
+    "pairId": "exam-accommodation-adjustment-allowing-access-to-test-20261210-0230"
+  },
+  {
+    "id": "academic integrity:honesty-in-study-and-research",
+    "word": "academic integrity",
+    "pos": "phr.",
+    "zh": "學術誠信",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "uphold academic integrity",
+    "studyExamples": [
+      [
+        "The policy protects academic integrity.",
+        "這項規定維護學術誠信。"
+      ],
+      [
+        "The instructor explained that academic integrity includes reporting mistakes in your own data instead of hiding them from your lab partner.",
+        "老師說明，學術誠信也包括主動告知搭檔自己的資料有錯，而不是把錯誤藏起來。"
+      ]
+    ],
+    "sentence": "The research program emphasized ___ by teaching students to cite authors honestly and never invent data.",
+    "translation": "研究課程教學生如實引用作者的內容、絕不能捏造資料，以此強調學術誠信。",
+    "reason": "在學習與研究中誠實，並如實標明來源。",
+    "other": [
+      [
+        "class scheduling",
+        "班級排課"
+      ],
+      [
+        "publicity strategy",
+        "宣傳策略"
+      ],
+      [
+        "competition scoring",
+        "競賽計分"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Copying another person's essay violates ___.",
+        "translation": "抄別人的作文違反學術誠信。",
+        "reason": "在學習與研究中誠實，並如實標明來源。"
+      },
+      "cloze": {
+        "sentence": "The research program emphasized ___ by teaching students to cite authors honestly and never invent data.",
+        "translation": "研究課程教學生如實引用作者的內容、絕不能捏造資料，以此強調學術誠信。",
+        "reason": "在學習與研究中誠實，並如實標明來源。"
+      }
+    },
+    "pairId": "academic-integrity-honesty-in-study-and-research-20261210-0230"
+  },
+  {
+    "id": "degree audit:review-of-completed-degree-requirements",
+    "word": "degree audit",
+    "pos": "phr.",
+    "zh": "畢業資格進度審查；檢查已完成的學位要求",
+    "level": 8,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "run a degree audit",
+    "studyExamples": [
+      [
+        "We ran a degree audit.",
+        "我們做了學位要求進度審查。"
+      ],
+      [
+        "The adviser used a degree audit to identify the two remaining courses before the student could finish the program.",
+        "顧問透過學位要求進度審查，查出學生完成學程前還有哪兩門課要修。"
+      ]
+    ],
+    "sentence": "The student portal produced a ___ that matched completed courses against every requirement for the degree and flagged two missing courses.",
+    "translation": "學生平台產生學位進度審查結果，把已修課程與每項學位要求對照，並標出兩門未修的課。",
+    "reason": "對照修課紀錄和畢業條件，找出缺項。",
+    "other": [
+      [
+        "financial audit",
+        "財務審計"
+      ],
+      [
+        "classroom seating plan",
+        "教室座位配置圖"
+      ],
+      [
+        "dorm assignment",
+        "宿舍分配"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I ran a ___ in the student portal to check whether my new major would require any extra classes.",
+        "translation": "我在學生系統裡查核學位進度，確認換主修後是否需要多修幾門課。",
+        "reason": "對照修課紀錄和畢業條件，找出缺項。"
+      },
+      "cloze": {
+        "sentence": "The student portal produced a ___ that matched completed courses against every requirement for the degree and flagged two missing courses.",
+        "translation": "學生平台產生學位進度審查結果，把已修課程與每項學位要求對照，並標出兩門未修的課。",
+        "reason": "對照修課紀錄和畢業條件，找出缺項。"
+      }
+    },
+    "pairId": "degree-audit-review-of-completed-degree-requirements-20261210-0230"
+  },
+  {
+    "id": "provisional enrollment:registration-pending-final-verification",
+    "word": "provisional enrollment",
+    "pos": "phr.",
+    "zh": "暫准註冊；待補件或審核的入學登記",
+    "level": 8,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "allow provisional enrollment",
+    "studyExamples": [
+      [
+        "The school allowed provisional enrollment.",
+        "學校同意暫准註冊。"
+      ],
+      [
+        "The coordinator allowed provisional enrollment while the student waited for a translated copy of her previous school record.",
+        "學生等候前一所學校紀錄的翻譯本時，協調人先准許她暫時註冊。"
+      ]
+    ],
+    "sentence": "Because an original certificate was missing, the school offered ___ on the condition that the student provide the document before final registration was confirmed.",
+    "translation": "由於缺少證書正本，學校准予暫准註冊，但要等學生補交文件，才會確認正式註冊。",
+    "reason": "先有條件地接受註冊，仍待補件確認。",
+    "other": [
+      [
+        "unconditional final enrollment",
+        "無條件正式註冊"
+      ],
+      [
+        "permanent withdrawal",
+        "永久退學"
+      ],
+      [
+        "automatic graduation",
+        "自動取得畢業資格"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The college allowed ___ while my final report card was still in the mail.",
+        "translation": "我的期末成績單還在郵寄途中，學院先准我暫時註冊。",
+        "reason": "先有條件地接受註冊，仍待補件確認。"
+      },
+      "cloze": {
+        "sentence": "Because an original certificate was missing, the school offered ___ on the condition that the student provide the document before final registration was confirmed.",
+        "translation": "由於缺少證書正本，學校准予暫准註冊，但要等學生補交文件，才會確認正式註冊。",
+        "reason": "先有條件地接受註冊，仍待補件確認。"
+      }
+    },
+    "pairId": "provisional-enrollment-registration-pending-final-verification-20261210-0230"
+  },
+  {
+    "id": "demonstrate mastery:show-strong-command-of-skill",
+    "word": "demonstrate mastery",
+    "pos": "phr.",
+    "zh": "展現熟練程度；證明已掌握技能",
+    "level": 7,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "demonstrate mastery of + 技能",
+    "studyExamples": [
+      [
+        "Students must demonstrate mastery.",
+        "學生必須證明自己已經熟練掌握。"
+      ],
+      [
+        "Learners can demonstrate mastery of the repair technique by completing one full task without any hints from the instructor.",
+        "學習者只要不靠老師提示，完整做完一項工作，就能展現對該維修技巧的掌握。"
+      ]
+    ],
+    "sentence": "To ___, participants had to apply the skill independently in an unfamiliar setting.",
+    "translation": "為展現熟練程度，參與者必須在陌生的情境中獨立運用這項技能。",
+    "reason": "能獨立處理新情形，顯示真正熟練。",
+    "other": [
+      [
+        "hide their knowledge",
+        "隱藏知道的內容"
+      ],
+      [
+        "avoid using any part",
+        "完全避免運用"
+      ],
+      [
+        "show complete ignorance",
+        "表現出一無所知"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Students can ___ by solving a new problem without help.",
+        "translation": "學生能自己解新問題，就可以展現對教材的掌握。",
+        "reason": "能獨立處理新情形，顯示真正熟練。"
+      },
+      "cloze": {
+        "sentence": "To ___, participants had to apply the skill independently in an unfamiliar setting.",
+        "translation": "為展現熟練程度，參與者必須在陌生的情境中獨立運用這項技能。",
+        "reason": "能獨立處理新情形，顯示真正熟練。"
+      }
+    },
+    "pairId": "demonstrate-mastery-show-strong-command-of-skill-20261210-0230"
+  },
+  {
+    "id": "interrater agreement:degree-to-which-assessors-agree",
+    "word": "interrater agreement",
+    "pos": "phr.",
+    "zh": "評分者間一致性；不同評分者給分相符的程度",
+    "level": 9,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "measure interrater agreement",
+    "studyExamples": [
+      [
+        "We measured interrater agreement.",
+        "我們測量評分者間的一致性。"
+      ],
+      [
+        "The exam board checked interrater agreement by asking two independent readers to score the same set of sample answers.",
+        "考試委員會請兩名評閱者各自為同一組範例答案評分，以檢查評分者間的一致程度。"
+      ]
+    ],
+    "sentence": "The study reported high ___ because both clinicians assigned nearly identical ratings to the same cases.",
+    "translation": "研究報告表示評分者間一致性很高，因為兩名臨床人員對相同案例的評等幾乎相同。",
+    "reason": "不同評分者對相同個案的判斷有多接近。",
+    "other": [
+      [
+        "patient satisfaction",
+        "病人滿意度"
+      ],
+      [
+        "test length",
+        "測驗長度"
+      ],
+      [
+        "number of diagnoses",
+        "診斷數量"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The project measured ___ by comparing scores from two independent markers.",
+        "translation": "專案比較兩名獨立評分者的分數，以測量評分者間一致性。",
+        "reason": "不同評分者對相同個案的判斷有多接近。"
+      },
+      "cloze": {
+        "sentence": "The study reported high ___ because both clinicians assigned nearly identical ratings to the same cases.",
+        "translation": "研究報告表示評分者間一致性很高，因為兩名臨床人員對相同案例的評等幾乎相同。",
+        "reason": "不同評分者對相同個案的判斷有多接近。"
+      }
+    },
+    "pairId": "interrater-agreement-degree-to-which-assessors-agree-20261210-0230"
+  },
+  {
+    "id": "content validity:how-well-test-covers-target-content",
+    "word": "content validity",
+    "pos": "phr.",
+    "zh": "內容效度；測驗涵蓋欲評量內容的程度",
+    "level": 9,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "evaluate content validity",
+    "studyExamples": [
+      [
+        "The reviewers questioned content validity.",
+        "審查者對內容效度提出疑問。"
+      ],
+      [
+        "To improve content validity, the test designers added questions on every major unit instead of focusing mostly on vocabulary recall.",
+        "為提高內容效度，命題者為每個主要單元都加了題目，不再只集中測驗單字記憶。"
+      ]
+    ],
+    "sentence": "A course test that assesses only grammar and skips vocabulary and listening has weak ___ if all three areas were meant to be measured.",
+    "translation": "如果課程測驗原本要評量文法、單字和聽力，只考文法而略掉另兩項，內容效度就不足。",
+    "reason": "關鍵是測驗內容是否代表全部預定的評量範圍。",
+    "other": [
+      [
+        "printing quality",
+        "印刷品質"
+      ],
+      [
+        "ease of scoring",
+        "評分便利度"
+      ],
+      [
+        "student attendance",
+        "學生出席率"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The teachers evaluated ___ by checking whether the test covered every intended topic.",
+        "translation": "老師檢查測驗能否涵蓋所有預定主題，以評估內容效度。",
+        "reason": "關鍵是測驗內容是否代表全部預定的評量範圍。"
+      },
+      "cloze": {
+        "sentence": "A course test that assesses only grammar and skips vocabulary and listening has weak ___ if all three areas were meant to be measured.",
+        "translation": "如果課程測驗原本要評量文法、單字和聽力，只考文法而略掉另兩項，內容效度就不足。",
+        "reason": "關鍵是測驗內容是否代表全部預定的評量範圍。"
+      }
+    },
+    "pairId": "content-validity-how-well-test-covers-target-content-20261210-0230"
+  },
+  {
+    "id": "synthesize findings:combine-results-into-coherent-account",
+    "word": "synthesize findings",
+    "pos": "phr.",
+    "zh": "綜整研究結果",
+    "level": 8,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "synthesize findings from + 資料來源",
+    "studyExamples": [
+      [
+        "The report should synthesize findings.",
+        "這份報告應綜整研究結果。"
+      ],
+      [
+        "The authors had to synthesize findings from four classrooms to explain why the same lesson worked well with only some groups.",
+        "作者必須綜整四間教室的研究結果，說明為什麼同一堂課只對部分組別效果好。"
+      ]
+    ],
+    "sentence": "Rather than list each result separately, the writers tried to ___ and explain the pattern they found across all three studies.",
+    "translation": "作者試著綜整研究結果，說明三項研究共同呈現的規律。",
+    "reason": "把多個來源的結果整合，而非各自列出。",
+    "other": [
+      [
+        "ignore all results",
+        "忽略全部結果"
+      ],
+      [
+        "repeat a single result",
+        "重複一項結果"
+      ],
+      [
+        "keep data entirely separate",
+        "讓各組資料完全分開"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The team met to ___ from the interviews and survey.",
+        "translation": "小組開會綜整訪談和問卷的結果。",
+        "reason": "把多個來源的結果整合，而非各自列出。"
+      },
+      "cloze": {
+        "sentence": "Rather than list each result separately, the writers tried to ___ and explain the pattern they found across all three studies.",
+        "translation": "作者試著綜整研究結果，說明三項研究共同呈現的規律。",
+        "reason": "把多個來源的結果整合，而非各自列出。"
+      }
+    },
+    "pairId": "synthesize-findings-combine-results-into-coherent-account-20261210-0230"
+  },
+  {
+    "id": "qualify a claim:limit-a-statement-to-what-evidence-supports",
+    "word": "qualify a claim",
+    "pos": "phr.",
+    "zh": "對主張加上限制；限定論述範圍",
+    "level": 9,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "qualify a claim by + V-ing",
+    "studyExamples": [
+      [
+        "You may need to qualify a claim.",
+        "你可能需要限定主張的範圍。"
+      ],
+      [
+        "To qualify a claim about the whole school, the writers noted that they had interviewed only final-year students.",
+        "為限定對整所學校作出的主張，作者註明他們只訪談過應屆畢業生。"
+      ]
+    ],
+    "sentence": "Because the sample included only two cities, the researchers chose to ___ rather than draw a nationwide conclusion.",
+    "translation": "由於樣本只涵蓋兩座城市，研究人員決定限定主張的適用範圍，避免下全國性的結論。",
+    "reason": "依證據涵蓋的範圍縮小論述。",
+    "other": [
+      [
+        "extend the conclusion nationwide",
+        "把結論擴大到全國"
+      ],
+      [
+        "remove every limitation",
+        "刪除所有限制"
+      ],
+      [
+        "state an unconditional rule",
+        "聲稱一項無條件的規則"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The editor asked the writer to ___ instead of claiming it applied to everyone.",
+        "translation": "編輯請作者對主張加上限制，不要聲稱適用於所有人。",
+        "reason": "依證據涵蓋的範圍縮小論述。"
+      },
+      "cloze": {
+        "sentence": "Because the sample included only two cities, the researchers chose to ___ rather than draw a nationwide conclusion.",
+        "translation": "由於樣本只涵蓋兩座城市，研究人員決定限定主張的適用範圍，避免下全國性的結論。",
+        "reason": "依證據涵蓋的範圍縮小論述。"
+      }
+    },
+    "pairId": "qualify-a-claim-limit-a-statement-to-what-evidence-supports-20261210-0230"
+  },
+  {
+    "id": "operational definition:specified-procedure-for-identifying-or-measuring-concept",
+    "word": "operational definition",
+    "pos": "phr.",
+    "zh": "操作性定義；依具體觀測或量測方式界定概念",
+    "level": 9,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "provide an operational definition of + 概念",
+    "studyExamples": [
+      [
+        "They provided an operational definition.",
+        "他們提供了操作性定義。"
+      ],
+      [
+        "The researchers used an operational definition of participation that counted questions and comments but did not count silent note-taking.",
+        "研究人員為參與訂出操作性定義：只計提問與發言，不把默默做筆記算進去。"
+      ]
+    ],
+    "sentence": "Before comparing groups, the researchers wrote an ___ of participation: it meant attending at least six sessions and completing a recorded task.",
+    "translation": "比較各組之前，研究者先寫下參與的操作性定義：至少出席六次且完成一項有紀錄的任務。",
+    "reason": "用可觀察、可測量的條件界定抽象概念。",
+    "other": [
+      [
+        "impression without criteria",
+        "沒有標準的印象"
+      ],
+      [
+        "unrelated prediction",
+        "無關的預測"
+      ],
+      [
+        "informal nickname",
+        "非正式暱稱"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The study used an ___ of reading speed as words correctly read per minute.",
+        "translation": "研究把閱讀速度的操作性定義訂為每分鐘正確讀出的字數。",
+        "reason": "用可觀察、可測量的條件界定抽象概念。"
+      },
+      "cloze": {
+        "sentence": "Before comparing groups, the researchers wrote an ___ of participation: it meant attending at least six sessions and completing a recorded task.",
+        "translation": "比較各組之前，研究者先寫下參與的操作性定義：至少出席六次且完成一項有紀錄的任務。",
+        "reason": "用可觀察、可測量的條件界定抽象概念。"
+      }
+    },
+    "pairId": "operational-definition-specified-procedure-for-identifying-or-measuring-concept-20261210-0230"
+  },
+  {
+    "id": "converging evidence:separate-findings-that-support-same-conclusion",
+    "word": "converging evidence",
+    "pos": "phr.",
+    "zh": "多項相互印證的證據",
+    "level": 9,
+    "kind": "collocation",
+    "register": "formal",
+    "pattern": "draw a conclusion from converging evidence",
+    "studyExamples": [
+      [
+        "The conclusion rests on converging evidence.",
+        "這個結論奠基於相互印證的證據。"
+      ],
+      [
+        "The students found converging evidence from interviews, library records, and photographs that the reading room had opened earlier than the plaque suggested.",
+        "學生從訪談、圖書館紀錄與照片找到相互印證的證據，顯示閱覽室開放時間比紀念牌寫的更早。"
+      ]
+    ],
+    "sentence": "The fire's start time was supported by ___: footage, eyewitness reports, and the alarm log independently indicated the same minute.",
+    "translation": "火災開始的時間有多項相互印證的證據支持：影像、目擊者陳述和警報紀錄各自都指向同一分鐘。",
+    "reason": "各來源彼此獨立，但都支持同一個結論。",
+    "other": [
+      [
+        "conflicting accounts",
+        "互相衝突的說法"
+      ],
+      [
+        "one unverified rumor",
+        "一條未核實的傳言"
+      ],
+      [
+        "unrelated observations",
+        "不相關的觀察"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The report cited ___ from interviews, surveys, and records that pointed to the same cause.",
+        "translation": "報告引用訪談、問卷與紀錄的相互印證證據，都指向同一原因。",
+        "reason": "各來源彼此獨立，但都支持同一個結論。"
+      },
+      "cloze": {
+        "sentence": "The fire's start time was supported by ___: footage, eyewitness reports, and the alarm log independently indicated the same minute.",
+        "translation": "火災開始的時間有多項相互印證的證據支持：影像、目擊者陳述和警報紀錄各自都指向同一分鐘。",
+        "reason": "各來源彼此獨立，但都支持同一個結論。"
+      }
+    },
+    "pairId": "converging-evidence-separate-findings-that-support-same-conclusion-20261210-0230"
+  },
+  {
+    "id": "admission ticket:ticket-allowing-entry",
+    "word": "admission ticket",
+    "pos": "phr.",
+    "zh": "入場券；門票",
+    "level": 3,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "show an admission ticket at the entrance",
+    "studyExamples": [
+      [
+        "Keep your admission ticket handy.",
+        "把門票放在手邊。"
+      ],
+      [
+        "The attendant stamped our admission ticket so we could leave the glasshouse for lunch and come back afterward.",
+        "工作人員在門票上蓋章，讓我們可以離開玻璃溫室去吃午餐，吃完再回來。"
+      ]
+    ],
+    "sentence": "Before we joined the event, the attendant scanned the ___ we had received after paying.",
+    "translation": "進場前，工作人員掃描了我們付費後拿到的入場券。",
+    "reason": "這張票讓持票者通過入口。",
+    "other": [
+      [
+        "cloakroom token",
+        "寄放衣物的號碼牌"
+      ],
+      [
+        "shopping receipt",
+        "購物收據"
+      ],
+      [
+        "departure notice",
+        "出發通知"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Show your ___ at the museum door to come inside.",
+        "translation": "在博物館門口出示入場券才能進入。",
+        "reason": "這張票讓持票者通過入口。"
+      },
+      "cloze": {
+        "sentence": "Before we joined the event, the attendant scanned the ___ we had received after paying.",
+        "translation": "進場前，工作人員掃描了我們付費後拿到的入場券。",
+        "reason": "這張票讓持票者通過入口。"
+      }
+    },
+    "pairId": "admission-ticket-ticket-allowing-entry-20261210-0230"
+  },
+  {
+    "id": "coat check:place-to-leave-coats-temporarily",
+    "word": "coat check",
+    "pos": "phr.",
+    "zh": "衣物寄放處；衣帽寄放處（美式）",
+    "level": 5,
+    "kind": "compound",
+    "register": "American English",
+    "pattern": "leave a jacket at the coat check",
+    "studyExamples": [
+      [
+        "The coat check closes at ten.",
+        "衣帽寄放處十點關閉。"
+      ],
+      [
+        "At the theater, we showed the numbered tag at the coat check and got our raincoats back before the crowd arrived.",
+        "在劇院，我們把號碼牌交給衣帽寄放處，在人潮湧來前就取回了雨衣。"
+      ]
+    ],
+    "sentence": "At the ___, a staff member hung up my coat and gave me a token to retrieve it later.",
+    "translation": "在衣帽寄放處，工作人員把我的外套掛起來，再給我一個號碼牌以便稍後領回。",
+    "reason": "可以暫存外套，離開時憑牌取回。",
+    "other": [
+      [
+        "ticket office",
+        "售票處"
+      ],
+      [
+        "restroom",
+        "洗手間"
+      ],
+      [
+        "gift shop",
+        "禮品店"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I left my jacket at the ___ before going into the theater.",
+        "translation": "進劇場以前，我先把外套寄放在衣帽寄放處。",
+        "reason": "可以暫存外套，離開時憑牌取回。"
+      },
+      "cloze": {
+        "sentence": "At the ___, a staff member hung up my coat and gave me a token to retrieve it later.",
+        "translation": "在衣帽寄放處，工作人員把我的外套掛起來，再給我一個號碼牌以便稍後領回。",
+        "reason": "可以暫存外套，離開時憑牌取回。"
+      }
+    },
+    "pairId": "coat-check-place-to-leave-coats-temporarily-20261210-0230"
+  },
+  {
+    "id": "audio guide:recorded-guide-for-visitors",
+    "word": "audio guide",
+    "pos": "phr.",
+    "zh": "語音導覽",
+    "level": 4,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "listen to an audio guide at a museum",
+    "studyExamples": [
+      [
+        "I used the audio guide.",
+        "我用了語音導覽。"
+      ],
+      [
+        "The audio guide explained why the fifth painting had two dates on its label, so I listened to that part twice.",
+        "語音導覽解釋了第五幅畫的標籤為什麼有兩個日期，所以我把那一段聽了兩次。"
+      ]
+    ],
+    "sentence": "Cam used the ___ to hear a recorded description of each room and paused it whenever he wanted to look more closely.",
+    "translation": "卡姆使用語音導覽聆聽每間展室的預錄解說，想仔細看時就暫停播放。",
+    "reason": "內容是可聽取並暫停的預錄解說。",
+    "other": [
+      [
+        "printed map",
+        "紙本地圖"
+      ],
+      [
+        "wall label",
+        "牆上的展品標籤"
+      ],
+      [
+        "live talk",
+        "現場講解"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Visitors can borrow the ___ at the museum entrance to hear explanations of each exhibit through headphones.",
+        "translation": "參觀者可以在博物館入口借用語音導覽設備，戴上耳機聆聽各項展品的解說。",
+        "reason": "內容是可聽取並暫停的預錄解說。"
+      },
+      "cloze": {
+        "sentence": "Cam used the ___ to hear a recorded description of each room and paused it whenever he wanted to look more closely.",
+        "translation": "卡姆使用語音導覽聆聽每間展室的預錄解說，想仔細看時就暫停播放。",
+        "reason": "內容是可聽取並暫停的預錄解說。"
+      }
+    },
+    "pairId": "audio-guide-recorded-guide-for-visitors-20261210-0230"
+  },
+  {
+    "id": "gift shop:shop-selling-souvenirs",
+    "word": "gift shop",
+    "pos": "phr.",
+    "zh": "禮品店；紀念品店",
+    "level": 2,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "buy a postcard at the gift shop",
+    "studyExamples": [
+      [
+        "The gift shop sells postcards.",
+        "紀念品店有賣明信片。"
+      ],
+      [
+        "Ravi found a postcard of the old clock tower at the gift shop and mailed it to his grandfather that afternoon.",
+        "拉維在紀念品店找到一張舊鐘樓的明信片，當天下午就寄給了祖父。"
+      ]
+    ],
+    "sentence": "At the ___ near the exit, visitors could buy mugs and postcards decorated with pictures from the exhibition.",
+    "translation": "靠近出口的禮品店販售印有展覽圖案的馬克杯和明信片。",
+    "reason": "這家店販售展覽相關紀念品。",
+    "other": [
+      [
+        "coat check",
+        "衣帽寄放處"
+      ],
+      [
+        "information desk",
+        "服務臺"
+      ],
+      [
+        "ticket checkpoint",
+        "驗票處"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We stopped at the ___ to buy a model of the steam engine we had seen in the exhibition.",
+        "translation": "我們去了一趟紀念品店，買下展覽中看到的蒸汽火車模型。",
+        "reason": "這家店販售展覽相關紀念品。"
+      },
+      "cloze": {
+        "sentence": "At the ___ near the exit, visitors could buy mugs and postcards decorated with pictures from the exhibition.",
+        "translation": "靠近出口的禮品店販售印有展覽圖案的馬克杯和明信片。",
+        "reason": "這家店販售展覽相關紀念品。"
+      }
+    },
+    "pairId": "gift-shop-shop-selling-souvenirs-20261210-0230"
+  },
+  {
+    "id": "floor plan:diagram-of-a-levels-layout",
+    "word": "floor plan",
+    "pos": "phr.",
+    "zh": "平面圖；樓層配置圖",
+    "level": 5,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "read the floor plan to find a room",
+    "studyExamples": [
+      [
+        "The floor plan shows four rooms.",
+        "平面圖上有四間房。"
+      ],
+      [
+        "A floor plan near the lift shows a quieter route to the reading room that avoids the crowded center of the building.",
+        "電梯旁的樓層平面圖上有一條較安靜的路可以通往閱覽室，避開建築中央擁擠的區域。"
+      ]
+    ],
+    "sentence": "The emergency exit was hard to find, so we checked the ___ to see how the corridors connected.",
+    "translation": "緊急出口不太好找，我們便查看樓層平面圖，確認走廊怎麼相連。",
+    "reason": "圖上標出同一樓層的空間配置。",
+    "other": [
+      [
+        "events calendar",
+        "活動行事曆"
+      ],
+      [
+        "book catalogue",
+        "書籍目錄"
+      ],
+      [
+        "staff directory",
+        "員工名錄"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ shows that the stairs are beside Gallery Two.",
+        "translation": "樓層平面圖顯示樓梯在第二展間旁。",
+        "reason": "圖上標出同一樓層的空間配置。"
+      },
+      "cloze": {
+        "sentence": "The emergency exit was hard to find, so we checked the ___ to see how the corridors connected.",
+        "translation": "緊急出口不太好找，我們便查看樓層平面圖，確認走廊怎麼相連。",
+        "reason": "圖上標出同一樓層的空間配置。"
+      }
+    },
+    "pairId": "floor-plan-diagram-of-a-levels-layout-20261210-0230"
+  },
+  {
+    "id": "guided tour:visit-led-by-someone-explaining-a-place",
+    "word": "guided tour",
+    "pos": "phr.",
+    "zh": "有導覽員帶領的參觀；導覽行程",
+    "level": 4,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "join a guided tour of a building",
+    "studyExamples": [
+      [
+        "Our guided tour ends at noon.",
+        "我們的導覽行程中午結束。"
+      ],
+      [
+        "During a guided tour of the mill, a former worker explained why each floor held a different set of machines.",
+        "參加磨坊導覽時，一位前員工解釋了為什麼每一層樓擺的機器都不一樣。"
+      ]
+    ],
+    "sentence": "Rather than walk around alone, the students signed up for a ___ whose expert leader explained each room's original use.",
+    "translation": "學生沒有自行參觀，而是報名有導覽員帶領的行程，由專業解說員介紹每個房間原本的用途。",
+    "reason": "有人陪同並沿途解說。",
+    "other": [
+      [
+        "self-guided visit",
+        "自行參觀"
+      ],
+      [
+        "silent free walk",
+        "安靜自由參觀"
+      ],
+      [
+        "visit without any leader",
+        "完全沒有人帶領的參觀"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We joined a ___ so someone could explain the old castle to us.",
+        "translation": "我們參加有導覽員帶領的行程，聽人介紹這座古堡。",
+        "reason": "有人陪同並沿途解說。"
+      },
+      "cloze": {
+        "sentence": "Rather than walk around alone, the students signed up for a ___ whose expert leader explained each room's original use.",
+        "translation": "學生沒有自行參觀，而是報名有導覽員帶領的行程，由專業解說員介紹每個房間原本的用途。",
+        "reason": "有人陪同並沿途解說。"
+      }
+    },
+    "pairId": "guided-tour-visit-led-by-someone-explaining-a-place-20261210-0230"
+  },
+  {
+    "id": "permanent collection:objects-held-long-term-by-a-museum",
+    "word": "permanent collection",
+    "pos": "phr.",
+    "zh": "館方長期持有的典藏；常設館藏",
+    "level": 7,
+    "kind": "compound",
+    "register": "neutral",
+    "pattern": "add a work to the permanent collection",
+    "studyExamples": [
+      [
+        "The bowl joined the permanent collection.",
+        "那只碗被納入常設館藏。"
+      ],
+      [
+        "After years of borrowing the weaving samples for temporary shows, the museum accepted them as part of its permanent collection.",
+        "博物館多年來都借用這些織品樣本舉辦短期展覽，後來把它們收為長期典藏。"
+      ]
+    ],
+    "sentence": "Unlike the traveling exhibits, the clock remained the museum's property for decades as part of its ___.",
+    "translation": "不像巡迴展品，那座鐘幾十年來都屬於博物館，是館方長期持有的典藏之一。",
+    "reason": "展品由博物館長期持有，不是短期外借。",
+    "other": [
+      [
+        "temporary loan collection",
+        "臨時借展組合"
+      ],
+      [
+        "monthly rental stock",
+        "按月租來的物品"
+      ],
+      [
+        "single-day exhibition",
+        "單日展覽"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The painting belongs to the museum's ___, not to a temporary loan show.",
+        "translation": "那幅畫屬於博物館的常設館藏，而不是臨時借來展出的。",
+        "reason": "展品由博物館長期持有，不是短期外借。"
+      },
+      "cloze": {
+        "sentence": "Unlike the traveling exhibits, the clock remained the museum's property for decades as part of its ___.",
+        "translation": "不像巡迴展品，那座鐘幾十年來都屬於博物館，是館方長期持有的典藏之一。",
+        "reason": "展品由博物館長期持有，不是短期外借。"
+      }
+    },
+    "pairId": "permanent-collection-objects-held-long-term-by-a-museum-20261210-0230"
+  },
+  {
+    "id": "acquisition record:document-recording-how-an-object-was-acquired",
+    "word": "acquisition record",
+    "pos": "phr.",
+    "zh": "入藏紀錄；取得物件的登錄資料",
+    "level": 8,
+    "kind": "compound",
+    "register": "formal",
+    "pattern": "consult the acquisition record for a donated piece",
+    "studyExamples": [
+      [
+        "The acquisition record lists the donor.",
+        "入藏紀錄列有捐贈者。"
+      ],
+      [
+        "The acquisition record helped the curator identify which two silver spoons came from the same donation rather than from a later purchase.",
+        "策展人靠入藏紀錄確認，哪兩支銀匙來自同一筆捐贈，而非日後購得。"
+      ]
+    ],
+    "sentence": "To see whether the sculpture had been bought or donated and on what date, the registrar consulted its ___.",
+    "translation": "登錄人員為確認雕塑是買來的、還是受贈的，以及入藏日期，查閱了入藏紀錄。",
+    "reason": "文件記載館方取得物件的方式與日期。",
+    "other": [
+      [
+        "restoration invoice",
+        "修復帳單"
+      ],
+      [
+        "condition report",
+        "品況報告"
+      ],
+      [
+        "visitor guide",
+        "訪客指南"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ says the local family donated the vase in 1972.",
+        "translation": "入藏紀錄寫明這件花瓶是當地一個家庭在一九七二年捐贈的。",
+        "reason": "文件記載館方取得物件的方式與日期。"
+      },
+      "cloze": {
+        "sentence": "To see whether the sculpture had been bought or donated and on what date, the registrar consulted its ___.",
+        "translation": "登錄人員為確認雕塑是買來的、還是受贈的，以及入藏日期，查閱了入藏紀錄。",
+        "reason": "文件記載館方取得物件的方式與日期。"
+      }
+    },
+    "pairId": "acquisition-record-document-recording-how-an-object-was-acquired-20261210-0230"
+  },
+  {
+    "id": "condition report:written-description-of-an-objects-physical-state",
+    "word": "condition report",
+    "pos": "phr.",
+    "zh": "品況報告；記錄物件物理狀況的文件",
+    "level": 7,
+    "kind": "compound",
+    "register": "formal",
+    "pattern": "complete a condition report before shipping",
+    "studyExamples": [
+      [
+        "The condition report notes two cracks.",
+        "品況報告記載了兩道裂縫。"
+      ],
+      [
+        "Before packing the violin, the conservator wrote a condition report that distinguished the old scratches from a fresh dent near the bridge.",
+        "在打包小提琴之前，文物修復人員寫了一份品況報告，區分原有刮痕和琴橋附近新出現的凹痕。"
+      ]
+    ],
+    "sentence": "Before lending the vase, the museum wrote a ___ detailing its crack and chipped rim so any new damage could be identified later.",
+    "translation": "借出花瓶前，博物館寫了品況報告，詳細記錄已有的裂痕及瓶口缺角，日後便能辨識新損傷。",
+    "reason": "文件描述物件目前的物理狀況。",
+    "other": [
+      [
+        "admission ticket",
+        "入場券"
+      ],
+      [
+        "ownership history",
+        "持有沿革"
+      ],
+      [
+        "advertising leaflet",
+        "廣告傳單"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The courier reviewed the ___ to see whether the frame had any old scratches.",
+        "translation": "運送人員查閱品況報告，確認畫框是否已有刮痕。",
+        "reason": "文件描述物件目前的物理狀況。"
+      },
+      "cloze": {
+        "sentence": "Before lending the vase, the museum wrote a ___ detailing its crack and chipped rim so any new damage could be identified later.",
+        "translation": "借出花瓶前，博物館寫了品況報告，詳細記錄已有的裂痕及瓶口缺角，日後便能辨識新損傷。",
+        "reason": "文件描述物件目前的物理狀況。"
+      }
+    },
+    "pairId": "condition-report-written-description-of-an-objects-physical-state-20261210-0230"
+  },
+  {
+    "id": "accession number:unique-index-number-assigned-to-a-collection-item",
+    "word": "accession number",
+    "pos": "phr.",
+    "zh": "入藏編號；館藏登錄號",
+    "level": 9,
+    "kind": "compound",
+    "register": "formal",
+    "pattern": "match an accession number to a catalogue entry",
+    "studyExamples": [
+      [
+        "This tile has an accession number.",
+        "這塊磁磚有一個入藏編號。"
+      ],
+      [
+        "When two labels came loose during storage, the accession number on the back of each plate allowed the staff to restore the matching records.",
+        "入庫期間有兩張標籤脫落，館員靠每個盤子背面的入藏編號找回對應紀錄。"
+      ]
+    ],
+    "sentence": "Two similar bowls had different records, so the curator checked the unique ___ assigned to each one when it entered the collection.",
+    "translation": "兩只相似的碗各有自己的登錄紀錄，因此策展人確認了每只碗入藏時獲配的識別編號。",
+    "reason": "館方給每件物品的唯一識別號。",
+    "other": [
+      [
+        "sale price",
+        "售價"
+      ],
+      [
+        "opening hour",
+        "開放時間"
+      ],
+      [
+        "room capacity",
+        "房間容納人數"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Match the ___ on the label with the unique code in the catalogue.",
+        "translation": "把標籤上的入藏編號和目錄裡的唯一代碼核對。",
+        "reason": "館方給每件物品的唯一識別號。"
+      },
+      "cloze": {
+        "sentence": "Two similar bowls had different records, so the curator checked the unique ___ assigned to each one when it entered the collection.",
+        "translation": "兩只相似的碗各有自己的登錄紀錄，因此策展人確認了每只碗入藏時獲配的識別編號。",
+        "reason": "館方給每件物品的唯一識別號。"
+      }
+    },
+    "pairId": "accession-number-unique-index-number-assigned-to-a-collection-item-20261210-0230"
+  },
+  {
+    "id": "provenance research:investigation-of-an-objects-ownership-history",
+    "word": "provenance research",
+    "pos": "phr.",
+    "zh": "來源沿革研究；追查物件歷年持有者",
+    "level": 9,
+    "kind": "compound",
+    "register": "formal",
+    "pattern": "conduct provenance research on a painting",
+    "studyExamples": [
+      [
+        "Provenance research identified the first buyer.",
+        "來源沿革研究查出了第一位買家。"
+      ],
+      [
+        "Before accepting the ceramic horse, the museum conducted provenance research to trace its ownership through three families and a gallery.",
+        "接受陶馬前，博物館做了來源沿革研究，追查它在三個家族和一間藝廊之間流轉的紀錄。"
+      ]
+    ],
+    "sentence": "By examining old auction catalogues and family records, the curator carried out ___ to trace the sculpture's owners across a century.",
+    "translation": "策展人查看舊拍賣目錄和家族紀錄，進行來源沿革研究，追查這座雕塑一百年來的歷任所有人。",
+    "reason": "查的是物件曾屬於哪些人，以及持有的歷史。",
+    "other": [
+      [
+        "surface cleaning",
+        "表面清潔"
+      ],
+      [
+        "visitor analysis",
+        "訪客分析"
+      ],
+      [
+        "paint-color matching",
+        "顏料配色比對"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The gallery began ___ to identify who had owned the painting before it was sold.",
+        "translation": "藝廊開始做來源沿革研究，確認畫作出售以前曾由誰持有。",
+        "reason": "查的是物件曾屬於哪些人，以及持有的歷史。"
+      },
+      "cloze": {
+        "sentence": "By examining old auction catalogues and family records, the curator carried out ___ to trace the sculpture's owners across a century.",
+        "translation": "策展人查看舊拍賣目錄和家族紀錄，進行來源沿革研究，追查這座雕塑一百年來的歷任所有人。",
+        "reason": "查的是物件曾屬於哪些人，以及持有的歷史。"
+      }
+    },
+    "pairId": "provenance-research-investigation-of-an-objects-ownership-history-20261210-0230"
+  },
+  {
+    "id": "lift:fog-or-mist-disperse",
+    "word": "lift",
+    "pos": "v.",
+    "zh": "（霧、薄霧等）消散；散開",
+    "level": 6,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "the fog may lift around noon",
+    "studyExamples": [
+      [
+        "The mist may lift soon.",
+        "薄霧可能很快就會消散。"
+      ],
+      [
+        "We sat on the harbor wall waiting for the fog to lift enough for us to see the ferry approaching.",
+        "我們坐在港邊的石牆上，等霧散到看得見渡輪靠近。"
+      ]
+    ],
+    "sentence": "At sunrise, the mist began to ___, and gradually we could see the far shore again.",
+    "translation": "日出時薄霧開始散開，我們漸漸又看得到對岸。",
+    "reason": "遮住視線的霧逐漸消散。",
+    "other": [
+      [
+        "thicken",
+        "變濃"
+      ],
+      [
+        "grow denser",
+        "變得更濃"
+      ],
+      [
+        "spread across the valley",
+        "擴散到整座山谷"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "If the fog starts to ___ before we reach the lookout, we should be able to see the valley below.",
+        "translation": "如果我們到觀景台之前霧開始散去，應該就能看見下方的山谷。",
+        "reason": "遮住視線的霧逐漸消散。"
+      },
+      "cloze": {
+        "sentence": "At sunrise, the mist began to ___, and gradually we could see the far shore again.",
+        "translation": "日出時薄霧開始散開，我們漸漸又看得到對岸。",
+        "reason": "遮住視線的霧逐漸消散。"
+      }
+    },
+    "pairId": "lift-fog-or-mist-disperse-20261210-0230"
+  },
+  {
+    "id": "clear:sky-or-weather-become-sunny",
+    "word": "clear",
+    "pos": "v.",
+    "zh": "（天空）轉晴；雲散開",
+    "level": 4,
+    "kind": "word",
+    "register": "neutral",
+    "pattern": "the sky begins to clear after rain",
+    "studyExamples": [
+      [
+        "The skies should clear later.",
+        "天空晚一點應該會轉晴。"
+      ],
+      [
+        "We waited for the sky to clear before moving the telescope out to the field behind the school.",
+        "我們等天空轉晴，才把望遠鏡搬到學校後面的空地。"
+      ]
+    ],
+    "sentence": "As the sky began to ___, the gray clouds broke apart and bright sunshine reached the playground.",
+    "translation": "天空開始放晴時，灰雲一朵朵散開，明亮的陽光照進遊樂場。",
+    "reason": "雲層散開，陽光重新出現。",
+    "other": [
+      [
+        "become more overcast",
+        "變得更陰"
+      ],
+      [
+        "grow darker with clouds",
+        "因雲層而變得更暗"
+      ],
+      [
+        "fill with storm clouds",
+        "布滿暴風雨雲"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The sky should ___ by evening, giving us a chance to spot the first stars of the night.",
+        "translation": "傍晚天空應該會轉晴，我們就有機會看到夜裡最早出現的幾顆星星。",
+        "reason": "雲層散開，陽光重新出現。"
+      },
+      "cloze": {
+        "sentence": "As the sky began to ___, the gray clouds broke apart and bright sunshine reached the playground.",
+        "translation": "天空開始放晴時，灰雲一朵朵散開，明亮的陽光照進遊樂場。",
+        "reason": "雲層散開，陽光重新出現。"
+      }
+    },
+    "pairId": "clear-sky-or-weather-become-sunny-20261210-0230"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});
