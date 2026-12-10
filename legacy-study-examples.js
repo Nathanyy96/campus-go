@@ -1055,6 +1055,246 @@ export const legacyStudyExamples = {
       "Our guide had to ad-lib a response when a visitor asked about an unmarked painting.",
       "有訪客問起一幅沒有標示的畫時，導覽員只好即興回答。"
     ]
+  },
+  "diversify": {
+    "pattern": "diversify + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The farmer planted beans alongside wheat to diversify the crops grown on the farm.",
+      "農夫除了種小麥，也種了豆類，讓農場種植的作物更多樣。"
+    ]
+  },
+  "assure": {
+    "pattern": "assure + 人 + that + 子句",
+    "register": "一般用語",
+    "example": [
+      "I can assure you that your files are safe, even though the screen has gone blank.",
+      "雖然螢幕一片空白，我可以向你保證，你的檔案是安全的。"
+    ]
+  },
+  "attain": {
+    "pattern": "attain a level of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The cheese must attain a certain level of firmness before it can be sliced neatly.",
+      "這種起司必須達到一定硬度，才能切得整齊。"
+    ]
+  },
+  "broaden": {
+    "pattern": "broaden + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Adding evening classes would broaden the range of courses available to people who work during the day.",
+      "增加晚間課程，能讓白天工作的人有更多課可選。"
+    ]
+  },
+  "circulate": {
+    "pattern": "circulate + 文件 + to + 對象",
+    "register": "一般用語",
+    "example": [
+      "Could you circulate the revised agenda to everyone attending the meeting?",
+      "你可以把修訂後的議程傳給每位與會者嗎？"
+    ]
+  },
+  "compel": {
+    "pattern": "compel + 人 + to + 原形動詞",
+    "register": "一般用語",
+    "example": [
+      "A sudden rise in rent may compel some shops to move to the edge of town.",
+      "租金突然上漲，可能迫使一些店家搬到市區邊緣。"
+    ]
+  },
+  "overdue": {
+    "pattern": "an overdue + 名詞",
+    "register": "一般用語",
+    "example": [
+      "I found an overdue library book under my bed while looking for a missing shoe.",
+      "我在找一隻不見的鞋時，在床底下發現一本逾期未還的圖書館藏書。"
+    ]
+  },
+  "abide": {
+    "pattern": "abide by + 規則或決定",
+    "register": "一般用語",
+    "example": [
+      "Both teams agreed to abide by the referee's decision, even if they disagreed with it.",
+      "兩隊都同意遵守裁判的判決，即使他們不認同。"
+    ]
+  },
+  "acceptance": {
+    "pattern": "written acceptance of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The supplier asked for written acceptance of the revised quote before ordering the materials.",
+      "供應商要求先以書面同意修訂後的報價，再訂購材料。"
+    ]
+  },
+  "accessible": {
+    "pattern": "accessible to + 人",
+    "register": "一般用語",
+    "example": [
+      "The lecture videos are accessible to deaf students because each one has captions.",
+      "每部講課影片都有字幕，所以聽障學生也能使用。"
+    ]
+  },
+  "accountant": {
+    "pattern": "consult an accountant",
+    "register": "一般用語",
+    "example": [
+      "We consulted an accountant before deciding how to record the grant in our books.",
+      "決定如何把補助款記入帳冊之前，我們先諮詢了會計師。"
+    ]
+  },
+  "activate": {
+    "pattern": "activate + 裝置或功能",
+    "register": "一般用語",
+    "example": [
+      "Press and hold the side button for three seconds to activate the emergency light.",
+      "按住側邊按鈕三秒鐘，就能啟用緊急照明。"
+    ]
+  },
+  "compelling": {
+    "pattern": "a compelling reason to + 原形動詞",
+    "register": "一般用語",
+    "example": [
+      "The sharp drop in energy use gave the school a compelling reason to keep the new lighting system.",
+      "耗電量大幅下降，讓學校有充分理由保留新的照明系統。"
+    ]
+  },
+  "absorption": {
+    "pattern": "absorption of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The researchers studied how the acidity of the soil affects the absorption of minerals by plant roots.",
+      "研究人員探討土壤酸度如何影響植物根部吸收礦物質。"
+    ]
+  },
+  "acceleration": {
+    "pattern": "measure acceleration",
+    "register": "一般用語",
+    "example": [
+      "The sensor records the elevator's acceleration as it starts moving upward.",
+      "電梯開始向上移動時，感測器會記錄它的加速度。"
+    ]
+  },
+  "accuracy": {
+    "pattern": "the accuracy of + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Cloud cover reduced the accuracy of the satellite estimates, so the team compared them with readings taken on the ground.",
+      "雲層降低了衛星估測的準確度，因此團隊把估測結果與地面測量值比較。"
+    ]
+  },
+  "acute": {
+    "pattern": "acute + 症狀",
+    "register": "一般用語",
+    "example": [
+      "The nurse asked when the acute pain began and whether anything had made it worse.",
+      "護理師詢問急性疼痛何時開始，以及有沒有什麼因素讓疼痛加劇。"
+    ]
+  },
+  "adaptation": {
+    "pattern": "an adaptation that + 子句",
+    "register": "一般用語",
+    "example": [
+      "The waxy coating is an adaptation that helps the leaves retain water during long dry spells.",
+      "這層蠟質是一種適應性特徵，能幫助葉片在長時間乾旱時留住水分。"
+    ]
+  },
+  "nuance": {
+    "pattern": "a nuance in + 名詞",
+    "register": "一般用語",
+    "example": [
+      "The actor noticed a nuance in the apology: the character regretted the argument but still believed she was right.",
+      "演員注意到那句道歉有個微妙之處：角色後悔發生爭執，卻仍認為自己是對的。"
+    ]
+  },
+  "abound": {
+    "pattern": "abound in + 地點",
+    "register": "一般用語",
+    "example": [
+      "Small crabs abound in the tidal pools, where they hide beneath flat stones when the water recedes.",
+      "潮池裡有大量小螃蟹，退潮時牠們會躲在扁平的石頭底下。"
+    ]
+  },
+  "acoustic": {
+    "pattern": "acoustic properties / acoustic panels",
+    "register": "一般用語",
+    "example": [
+      "The studio installed acoustic panels to reduce echoes during voice recordings.",
+      "錄音室裝了吸音板，以減少錄製人聲時的回音。"
+    ]
+  },
+  "adjoin": {
+    "pattern": "adjoin + 地點",
+    "register": "一般用語",
+    "example": [
+      "A small courtyard adjoins the kitchen, so the staff can take breaks outside without crossing the dining room.",
+      "廚房旁緊鄰一座小庭院，員工不必穿過用餐區，就能到戶外休息。"
+    ]
+  },
+  "adversary": {
+    "pattern": "an adversary in + 活動",
+    "register": "一般用語",
+    "example": [
+      "The two lawyers had faced each other in court before, so each knew how to prepare for a skilled adversary.",
+      "兩位律師以前曾在法庭交鋒，因此各自都知道該如何準備，應付一位有經驗的對手。"
+    ]
+  },
+  "alienate": {
+    "pattern": "risk alienating + 人",
+    "register": "一般用語",
+    "example": [
+      "By announcing the change without discussion, the organizers risked alienating the volunteers they relied on.",
+      "主辦方未經討論便宣布變動，可能讓他們仰賴的志工離心。"
+    ]
+  },
+  "anomaly": {
+    "pattern": "an anomaly in + 資料",
+    "register": "一般用語",
+    "example": [
+      "The appearance of a tropical bird in a snowy field was an anomaly worth investigating.",
+      "一隻熱帶鳥出現在積雪的田野上，是個值得調查的異常現象。"
+    ]
+  },
+  "aberration": {
+    "pattern": "an aberration in + 範圍",
+    "register": "一般用語",
+    "example": [
+      "The brief dip in traffic appears to be an aberration in a year of steady growth.",
+      "在全年穩定成長的情況下，流量短暫下滑似乎只是一次異常。"
+    ]
+  },
+  "abhor": {
+    "pattern": "abhor + 名詞或動名詞",
+    "register": "一般用語",
+    "example": [
+      "I abhor having to waste perfectly good food just because the package is dented.",
+      "只因包裝凹了就不得不丟掉完全沒問題的食物，這種浪費我很厭惡。"
+    ]
+  },
+  "abolish": {
+    "pattern": "abolish + 制度或規定",
+    "register": "一般用語",
+    "example": [
+      "The city voted to abolish late fees for library books, hoping more borrowers would return them.",
+      "市議會表決取消圖書館逾期罰款，希望有更多借閱者願意把書還回來。"
+    ]
+  },
+  "accountability": {
+    "pattern": "accountability for + 行為",
+    "register": "一般用語",
+    "example": [
+      "Publishing the vote records strengthens accountability for decisions about public funds.",
+      "公開投票紀錄，有助於明確公共資金決策的責任。"
+    ]
+  },
+  "accrue": {
+    "pattern": "interest / fees accrue",
+    "register": "一般用語",
+    "example": [
+      "Interest will continue to accrue while you wait for the claim to be resolved.",
+      "在你等待申請案處理完畢時，利息仍會繼續累積。"
+    ]
   }
 };
 
