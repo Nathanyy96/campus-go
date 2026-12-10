@@ -356449,6 +356449,906 @@ export const editorialRows = [
       }
     },
     "pairId": "clean-up-after-remove-mess-left-by-person-or-animal-20261210-0230"
+  },
+  {
+    "id": "day pass:ticket-valid-for-one-day",
+    "word": "day pass",
+    "pos": "phr.",
+    "zh": "一日通行證；單日券",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "buy a day pass for + 場所",
+    "studyExamples": [
+      [
+        "A day pass costs five dollars.",
+        "一張單日券要五美元。"
+      ],
+      [
+        "I bought a day pass for the rink because I wanted to try both the morning skating session and the evening one.",
+        "我想體驗早晚兩個滑冰時段，所以買了一張溜冰場單日券。"
+      ]
+    ],
+    "sentence": "Buy a ___ if you want unlimited access today but do not plan to return tomorrow.",
+    "translation": "你如果只想今天不限次數進場，明天不打算再來，買一日通行證就好。",
+    "reason": "只需要今天不限次數進場，所以選有效一天的票。不限進場次數是這個情境的條件，並非所有單日券的通則。",
+    "other": [
+      [
+        "season ticket",
+        "季票"
+      ],
+      [
+        "weekly pass",
+        "週票"
+      ],
+      [
+        "single-entry evening ticket",
+        "單次進場的晚間票"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The museum's ___ covered both exhibits and expired that evening.",
+        "translation": "博物館的一日券可以看兩場展覽，到當晚就失效。",
+        "reason": "這張票到當晚失效，線索是使用期限只有一天。"
+      },
+      "cloze": {
+        "sentence": "Buy a ___ if you want unlimited access today but do not plan to return tomorrow.",
+        "translation": "你如果只想今天不限次數進場，明天不打算再來，買一日通行證就好。",
+        "reason": "只需要今天不限次數進場，所以選有效一天的票。不限進場次數是這個情境的條件，並非所有單日券的通則。"
+      }
+    },
+    "pairId": "day-pass-ticket-valid-for-one-day-20261210-0230"
+  },
+  {
+    "id": "drop-in session:activity-open-without-full-course-registration",
+    "word": "drop-in session",
+    "pos": "phr.",
+    "zh": "可單次參加的活動時段；通常毋須先報名整期",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "offer a drop-in session",
+    "studyExamples": [
+      [
+        "We joined a drop-in session.",
+        "我們參加了一個可單次報名的活動。"
+      ],
+      [
+        "The youth club runs a drop-in session on Fridays so teenagers can try table tennis without signing up for a whole term.",
+        "青少年俱樂部週五有單次活動時段，讓青少年不用報名整期就能試打桌球。"
+      ]
+    ],
+    "sentence": "The art center lets visitors walk in and try printmaking without advance booking or enrolling in a course. Ask about the next ___.",
+    "translation": "這間藝術中心讓訪客不用預約，也不用報名整期課程，就能直接來體驗版畫。可以問問下一場隨到隨參加的活動。",
+    "reason": "可以單場加入體驗，不要求先報名一整段課程。",
+    "other": [
+      [
+        "full-term course",
+        "整期課程"
+      ],
+      [
+        "members-only league",
+        "只限會員的聯賽"
+      ],
+      [
+        "mandatory training series",
+        "必須全部參加的系列訓練"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I tried pottery at a ___ instead of signing up for six weekly lessons.",
+        "translation": "我去了一場可以單次參加的陶藝活動，沒有報名六週的課程。",
+        "reason": "可以單場加入體驗，不要求先報名一整段課程。"
+      },
+      "cloze": {
+        "sentence": "The art center lets visitors walk in and try printmaking without advance booking or enrolling in a course. Ask about the next ___.",
+        "translation": "這間藝術中心讓訪客不用預約，也不用報名整期課程，就能直接來體驗版畫。可以問問下一場隨到隨參加的活動。",
+        "reason": "可以單場加入體驗，不要求先報名一整段課程。"
+      }
+    },
+    "pairId": "drop-in-session-activity-open-without-full-course-registration-20261210-0230"
+  },
+  {
+    "id": "pick-up game:informal-game-with-players-assembled-on-spot",
+    "word": "pick-up game",
+    "pos": "phr.",
+    "zh": "臨時揪團的球賽；非正式比賽",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "join a pick-up game；也寫 pickup game，北美常用",
+    "studyExamples": [
+      [
+        "We joined a pick-up game.",
+        "我們加入了一場臨時揪的球賽。"
+      ],
+      [
+        "Half a dozen people stayed after the lesson to start a pick-up game with anyone else who happened to be at the court.",
+        "下課後有六個人留下來，和當時也在球場上的人臨時湊成一場比賽。"
+      ]
+    ],
+    "sentence": "There were no fixed teams or schedule; whoever showed up at the park made two teams and played a ___.",
+    "translation": "沒有固定隊伍，也沒有賽程；到公園的人現場分成兩隊，臨時打了一場球。",
+    "reason": "隊伍由現場剛到的人臨時組成，因此是非正式球賽。",
+    "other": [
+      [
+        "league final",
+        "聯賽決賽"
+      ],
+      [
+        "scheduled tournament",
+        "預先排定的錦標賽"
+      ],
+      [
+        "coached practice drill",
+        "教練指導的訓練"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A few people at the court asked me to join a ___ because they needed another player.",
+        "translation": "球場有幾個人臨時缺一名球員，就問我要不要加入他們現場揪的球賽。",
+        "reason": "球場上的人臨時找人加入，說明這是一場現場湊人的比賽。"
+      },
+      "cloze": {
+        "sentence": "There were no fixed teams or schedule; whoever showed up at the park made two teams and played a ___.",
+        "translation": "沒有固定隊伍，也沒有賽程；到公園的人現場分成兩隊，臨時打了一場球。",
+        "reason": "隊伍由現場剛到的人臨時組成，因此是非正式球賽。"
+      }
+    },
+    "pairId": "pick-up-game-informal-game-with-players-assembled-on-spot-20261210-0230"
+  },
+  {
+    "id": "neighborhood watch:resident-group-monitoring-local-safety",
+    "word": "neighborhood watch",
+    "pos": "phr.",
+    "zh": "社區守望；居民共同留意社區安全的組織",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "join a neighborhood watch；英式 neighbourhood watch",
+    "studyExamples": [
+      [
+        "Our neighborhood watch meets monthly.",
+        "我們的社區守望小組每月開會。"
+      ],
+      [
+        "The neighborhood watch invited a local librarian to explain how older residents could get help recognizing common phone scams.",
+        "社區守望小組邀請當地圖書館員分享，年長居民可到哪裡尋求辨識常見電話詐騙的協助。"
+      ]
+    ],
+    "sentence": "The volunteers in our ___ are neighbors who share local safety updates and report concerns, not police officers on patrol.",
+    "translation": "我們的社區守望志工都是鄰居，會分享附近的安全動態和通報疑慮，不是巡邏警員。",
+    "reason": "由居民自組並協力留意社區安全，而非政府執法人員。",
+    "other": [
+      [
+        "fire brigade",
+        "消防隊"
+      ],
+      [
+        "water authority",
+        "水務機關"
+      ],
+      [
+        "school orchestra",
+        "校園管弦樂團"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Residents started a ___ to look out for local safety concerns and share information with their neighbors.",
+        "translation": "居民成立社區守望組織，留意附近的安全問題並互通訊息。",
+        "reason": "由居民自組並協力留意社區安全，而非政府執法人員。"
+      },
+      "cloze": {
+        "sentence": "The volunteers in our ___ are neighbors who share local safety updates and report concerns, not police officers on patrol.",
+        "translation": "我們的社區守望志工都是鄰居，會分享附近的安全動態和通報疑慮，不是巡邏警員。",
+        "reason": "由居民自組並協力留意社區安全，而非政府執法人員。"
+      }
+    },
+    "pairId": "neighborhood-watch-resident-group-monitoring-local-safety-20261210-0230"
+  },
+  {
+    "id": "foster a pet:care-for-an-animal-temporarily-until-placement",
+    "word": "foster a pet",
+    "pos": "phr.",
+    "zh": "暫時中途照護寵物；提供臨時寄養",
+    "level": 5,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "offer or apply to foster a pet",
+    "studyExamples": [
+      [
+        "Would you foster a pet?",
+        "你願意擔任寵物中途之家嗎？"
+      ],
+      [
+        "After learning how the shelter matches animals to quiet households, Noor offered to foster a pet until a permanent family could be found.",
+        "了解收容所如何為動物媒合安靜的住家後，努爾自告奮勇提供暫時照護，直到找到能長期收養的家庭。"
+      ]
+    ],
+    "sentence": "If you can provide a home only until the shelter finds a permanent owner, you can ___ rather than adopt one.",
+    "translation": "如果你只能照顧動物到收容所找到正式飼主為止，可以做中途寄養，不必正式認養。",
+    "reason": "照顧僅持續到正式安置，正是暫時寄養。",
+    "other": [
+      [
+        "adopt a pet permanently",
+        "永久認養寵物"
+      ],
+      [
+        "buy a new pet",
+        "買一隻新寵物"
+      ],
+      [
+        "train a guide dog for work",
+        "為任務訓練導盲犬"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "My sister offered to ___ for a few weeks after the shelter ran out of space.",
+        "translation": "收容所空間不足時，姊姊自願暫時照護一隻寵物幾週。",
+        "reason": "收容所缺乏空間，姊姊只承諾照顧幾週，因此是暫時寄養。"
+      },
+      "cloze": {
+        "sentence": "If you can provide a home only until the shelter finds a permanent owner, you can ___ rather than adopt one.",
+        "translation": "如果你只能照顧動物到收容所找到正式飼主為止，可以做中途寄養，不必正式認養。",
+        "reason": "照顧僅持續到正式安置，正是暫時寄養。"
+      }
+    },
+    "pairId": "foster-a-pet-care-for-an-animal-temporarily-until-placement-20261210-0230"
+  },
+  {
+    "id": "recall training:training-an-animal-to-return-on-command",
+    "word": "recall training",
+    "pos": "phr.",
+    "zh": "召回訓練；訓練動物聽到指令就回到身邊",
+    "level": 6,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "practice recall training with a dog",
+    "studyExamples": [
+      [
+        "We started recall training indoors.",
+        "我們先在室內做召回訓練。"
+      ],
+      [
+        "The class moved its recall training to a quiet field after the dogs had learned to come back reliably in the smaller room.",
+        "狗狗在小教室裡已能穩定依指令回來後，課程就移到安靜的草地進行召回訓練。"
+      ]
+    ],
+    "sentence": "We want the puppy to run back to us as soon as we give the command, so today's class is about ___.",
+    "translation": "我們希望一發指令，小狗就跑回身旁，因此今天的課是召回訓練。",
+    "reason": "行為目標明確是聽見提示立刻回到人身邊。",
+    "other": [
+      [
+        "leash walking",
+        "牽繩散步訓練"
+      ],
+      [
+        "crate training",
+        "適應籠內訓練"
+      ],
+      [
+        "fetch practice",
+        "拾回物品練習"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "During ___ we rewarded the dog for coming to us whenever it heard a whistle.",
+        "translation": "做召回訓練時，只要狗聽見口哨就跑回來，我們就給牠獎勵。",
+        "reason": "行為目標明確是聽見提示立刻回到人身邊。"
+      },
+      "cloze": {
+        "sentence": "We want the puppy to run back to us as soon as we give the command, so today's class is about ___.",
+        "translation": "我們希望一發指令，小狗就跑回身旁，因此今天的課是召回訓練。",
+        "reason": "行為目標明確是聽見提示立刻回到人身邊。"
+      }
+    },
+    "pairId": "recall-training-training-an-animal-to-return-on-command-20261210-0230"
+  },
+  {
+    "id": "scent work:activity-teaching-dogs-to-find-target-odors",
+    "word": "scent work",
+    "pos": "phr.",
+    "zh": "嗅聞訓練或競技；讓狗依氣味找出指定目標",
+    "level": 6,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "practice scent work",
+    "studyExamples": [
+      [
+        "Her dog enjoys scent work.",
+        "她的狗喜歡做嗅聞訓練。"
+      ],
+      [
+        "For the first scent work exercise, the instructor placed three clean boxes in a row and hid the target odor in only one.",
+        "第一次嗅聞訓練時，教練把三個乾淨盒子排成一列，只在其中一個放入要找的氣味。"
+      ]
+    ],
+    "sentence": "In ___, the dog follows its nose to locate a hidden target odor and signals when it has found the source.",
+    "translation": "進行嗅聞訓練時，狗會靠鼻子找到藏起來的指定氣味，找到來源後給出提示。",
+    "reason": "狗要靠嗅覺找出氣味來源，找到後向人示意。",
+    "other": [
+      [
+        "recall training",
+        "召回訓練"
+      ],
+      [
+        "jump practice",
+        "跳躍練習"
+      ],
+      [
+        "leash walking",
+        "牽繩行走訓練"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We put a little clove scent under a cone for the dog to find during ___.",
+        "translation": "嗅聞訓練時，我們把帶有一點丁香氣味的東西藏在交通錐下，讓狗找。",
+        "reason": "把丁香氣味藏在交通錐下讓狗找，重點是辨識並追蹤指定氣味。"
+      },
+      "cloze": {
+        "sentence": "In ___, the dog follows its nose to locate a hidden target odor and signals when it has found the source.",
+        "translation": "進行嗅聞訓練時，狗會靠鼻子找到藏起來的指定氣味，找到來源後給出提示。",
+        "reason": "狗要靠嗅覺找出氣味來源，找到後向人示意。"
+      }
+    },
+    "pairId": "scent-work-activity-teaching-dogs-to-find-target-odors-20261210-0230"
+  },
+  {
+    "id": "food puzzle:toy-that-releases-food-through-animal-action",
+    "word": "food puzzle",
+    "pos": "phr.",
+    "zh": "藏食益智玩具；動物操作後才吃得到食物",
+    "level": 6,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "put dry food in a food puzzle",
+    "studyExamples": [
+      [
+        "The puppy solved the food puzzle.",
+        "幼犬破解了藏食玩具。"
+      ],
+      [
+        "I put part of the dog’s dinner into a food puzzle so she could nudge the sliding pieces aside and find the food herself.",
+        "我把一部分狗狗晚餐放進藏食益智玩具，讓牠自己用鼻子推開滑塊找食物。"
+      ]
+    ],
+    "sentence": "This ___ only releases the treat after the dog uses its nose to open the little lid.",
+    "translation": "這個藏食益智玩具要等狗用鼻子頂開小蓋子，零食才會出來。",
+    "reason": "食物藏在物件裡，動物必須先操作才能取食。",
+    "other": [
+      [
+        "open food bowl",
+        "敞開的飼料碗"
+      ],
+      [
+        "water dispenser",
+        "飲水器"
+      ],
+      [
+        "empty chew toy",
+        "沒有裝食物的咬咬玩具"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The cat had to roll a ___ around the floor to make pieces of kibble fall out.",
+        "translation": "貓得在地板上滾動藏食益智玩具，乾飼料才會一顆顆掉出來。",
+        "reason": "食物藏在物件裡，動物必須先操作才能取食。"
+      },
+      "cloze": {
+        "sentence": "This ___ only releases the treat after the dog uses its nose to open the little lid.",
+        "translation": "這個藏食益智玩具要等狗用鼻子頂開小蓋子，零食才會出來。",
+        "reason": "食物藏在物件裡，動物必須先操作才能取食。"
+      }
+    },
+    "pairId": "food-puzzle-toy-that-releases-food-through-animal-action-20261210-0230"
+  },
+  {
+    "id": "adoption fee:charge-for-adopting-an-animal",
+    "word": "adoption fee",
+    "pos": "phr.",
+    "zh": "認養費；收養動物時收取的費用",
+    "level": 6,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "pay or waive an adoption fee",
+    "studyExamples": [
+      [
+        "The adoption fee was waived.",
+        "認養費免收了。"
+      ],
+      [
+        "The shelter listed what was included in the adoption fee so people could compare it with the amount in the old brochure.",
+        "收容所列出認養費包含的項目，讓大家能和舊手冊上的費用比較。"
+      ]
+    ],
+    "sentence": "When you officially adopt an animal from this shelter, the one-time charge you pay the shelter is the ___.",
+    "translation": "從這間收容所正式認養動物時，付給收容所的一次性費用就是認養費。",
+    "reason": "費用因正式認養而收取，不是日常照護或寄宿費。",
+    "other": [
+      [
+        "boarding fee",
+        "寄宿費"
+      ],
+      [
+        "shipping charge",
+        "運送費"
+      ],
+      [
+        "licence renewal fee",
+        "執照續期費"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "We paid the shelter the ___ on the day we agreed to take the kitten home permanently.",
+        "translation": "我們決定把小貓帶回家長期照顧的那天，向收容所付了認養費。",
+        "reason": "費用因正式認養而收取，不是日常照護或寄宿費。"
+      },
+      "cloze": {
+        "sentence": "When you officially adopt an animal from this shelter, the one-time charge you pay the shelter is the ___.",
+        "translation": "從這間收容所正式認養動物時，付給收容所的一次性費用就是認養費。",
+        "reason": "費用因正式認養而收取，不是日常照護或寄宿費。"
+      }
+    },
+    "pairId": "adoption-fee-charge-for-adopting-an-animal-20261210-0230"
+  },
+  {
+    "id": "rolling admission:acceptance-of-applications-throughout-a-period",
+    "word": "rolling admission",
+    "pos": "phr.",
+    "zh": "滾動式收件審查；在開放期內陸續受理和審核",
+    "level": 7,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "offer rolling admission to a program",
+    "studyExamples": [
+      [
+        "The program uses rolling admission.",
+        "這項計畫採滾動式收件審查。"
+      ],
+      [
+        "The recreation program switched to rolling admission so new applicants could be considered whenever a place opened rather than waiting for the next term.",
+        "休閒活動計畫改採滾動式收件審查，只要有空缺就能審查新申請，不用等到下一期。"
+      ]
+    ],
+    "sentence": "The school considers applications every week as they come in, rather than waiting to review them all after one final deadline. It uses ___.",
+    "translation": "學校每週隨申請件送達便進行審查，不等最終截止日過後才一起看。這是滾動式收件審查。",
+    "reason": "在開放期間持續受理和審核，而非截止後統一評估。",
+    "other": [
+      [
+        "one fixed review date",
+        "單一固定審查日"
+      ],
+      [
+        "automatic rejection",
+        "自動拒絕"
+      ],
+      [
+        "admission by lottery only",
+        "只靠抽籤錄取"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The seminar uses ___, so decisions are made as forms arrive throughout the application period.",
+        "translation": "這個研討課採滾動式收件審查，開放申請期間會隨表件送達陸續做決定。",
+        "reason": "在開放期間持續受理和審核，而非截止後統一評估。"
+      },
+      "cloze": {
+        "sentence": "The school considers applications every week as they come in, rather than waiting to review them all after one final deadline. It uses ___.",
+        "translation": "學校每週隨申請件送達便進行審查，不等最終截止日過後才一起看。這是滾動式收件審查。",
+        "reason": "在開放期間持續受理和審核，而非截止後統一評估。"
+      }
+    },
+    "pairId": "rolling-admission-acceptance-of-applications-throughout-a-period-20261210-0230"
+  },
+  {
+    "id": "sliding scale:amount-that-varies-according-to-income-or-other-factor",
+    "word": "sliding scale",
+    "pos": "phr.",
+    "zh": "浮動計費標準；依收入等條件分級收費",
+    "level": 7,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "charge fees on a sliding scale",
+    "studyExamples": [
+      [
+        "Fees are set on a sliding scale.",
+        "費用採分級收費。"
+      ],
+      [
+        "The recreation center used a sliding scale so residents with lower incomes could join the weekend art classes at a reduced fee.",
+        "休閒中心依收入分級收費，讓收入較低的居民能以優惠價格參加週末美術課。"
+      ]
+    ],
+    "sentence": "These class fees are on a ___: the less you earn, the less you pay, rather than everyone paying one price.",
+    "translation": "這些課程採浮動計費，收入越少付得越少，不是每個人都付同一價。",
+    "reason": "費用依收入而變動，和固定同價不同。",
+    "other": [
+      [
+        "flat rate",
+        "統一費率"
+      ],
+      [
+        "fixed monthly charge",
+        "固定月費"
+      ],
+      [
+        "single price for everyone",
+        "所有人的費用相同"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The legal aid organisation uses a ___, so I pay less than a client with a higher income.",
+        "translation": "這家法律扶助組織採浮動計費標準，所以我付得比收入較高的客戶少。",
+        "reason": "費用依收入而變動，和固定同價不同。"
+      },
+      "cloze": {
+        "sentence": "These class fees are on a ___: the less you earn, the less you pay, rather than everyone paying one price.",
+        "translation": "這些課程採浮動計費，收入越少付得越少，不是每個人都付同一價。",
+        "reason": "費用依收入而變動，和固定同價不同。"
+      }
+    },
+    "pairId": "sliding-scale-amount-that-varies-according-to-income-or-other-factor-20261210-0230"
+  },
+  {
+    "id": "right of way:right-to-pass-first-or-through-an-area",
+    "word": "right of way",
+    "pos": "phr.",
+    "zh": "優先通行權；路權",
+    "level": 7,
+    "kind": "fixed",
+    "register": "neutral",
+    "pattern": "yield the right of way to pedestrians",
+    "studyExamples": [
+      [
+        "Cyclists give walkers the right of way.",
+        "自行車騎士讓行人優先通行。"
+      ],
+      [
+        "The shared trail’s signs give pedestrians the right of way even where the paved track becomes wide enough for two bicycles to pass.",
+        "共用步道的標示規定，即使鋪面寬到可以讓兩輛自行車交會，仍應以行人優先。"
+      ]
+    ],
+    "sentence": "At the rowing club, boats returning to the dock have the ___; those waiting to leave must let them approach first.",
+    "translation": "在划船俱樂部，返回碼頭的船有優先通行權，等著出發的船須讓它們先靠近。",
+    "reason": "返航的船可以先靠近碼頭，離港的船要等候。",
+    "other": [
+      [
+        "parking permit",
+        "停車許可"
+      ],
+      [
+        "right to lock the dock",
+        "鎖上碼頭的權利"
+      ],
+      [
+        "speed limit",
+        "速限"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A sign at the narrow entrance gives pedestrians the ___, so cyclists have to wait for people to walk through first.",
+        "translation": "狹窄入口的標示規定行人有優先通行權，所以騎自行車的人得等行人先通過。",
+        "reason": "行人可以先通過入口，自行車須禮讓。"
+      },
+      "cloze": {
+        "sentence": "At the rowing club, boats returning to the dock have the ___; those waiting to leave must let them approach first.",
+        "translation": "在划船俱樂部，返回碼頭的船有優先通行權，等著出發的船須讓它們先靠近。",
+        "reason": "返航的船可以先靠近碼頭，離港的船要等候。"
+      }
+    },
+    "pairId": "right-of-way-right-to-pass-first-or-through-an-area-20261210-0230"
+  },
+  {
+    "id": "public consultation:formal-process-of-seeking-public-views",
+    "word": "public consultation",
+    "pos": "phr.",
+    "zh": "公眾諮詢；以正式程序徵詢民意",
+    "level": 7,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "hold a public consultation on + 提案",
+    "studyExamples": [
+      [
+        "The council held a public consultation.",
+        "議會進行了公眾諮詢。"
+      ],
+      [
+        "Before altering the layout of the skate park, the council held a public consultation and asked young riders to comment on the draft plan.",
+        "議會更改滑板公園配置前先徵詢民意，並請年輕使用者針對草案提出意見。"
+      ]
+    ],
+    "sentence": "Before choosing a new bus route, the council ran a ___, with an open hearing and a formal online channel for residents' comments.",
+    "translation": "議會在選定新公車路線前舉辦公眾諮詢，包括公開聽證會和供居民正式留言的線上管道。",
+    "reason": "用正式程序在決策前收集民眾意見。",
+    "other": [
+      [
+        "private staff meeting",
+        "員工私下會議"
+      ],
+      [
+        "construction contract",
+        "工程合約"
+      ],
+      [
+        "final budget vote",
+        "最終預算表決"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The town held a ___ on the library plan and invited all residents to comment in writing.",
+        "translation": "鎮上為圖書館計畫舉行公眾諮詢，邀請全體居民來書面表示意見。",
+        "reason": "用正式程序在決策前收集民眾意見。"
+      },
+      "cloze": {
+        "sentence": "Before choosing a new bus route, the council ran a ___, with an open hearing and a formal online channel for residents' comments.",
+        "translation": "議會在選定新公車路線前舉辦公眾諮詢，包括公開聽證會和供居民正式留言的線上管道。",
+        "reason": "用正式程序在決策前收集民眾意見。"
+      }
+    },
+    "pairId": "public-consultation-formal-process-of-seeking-public-views-20261210-0230"
+  },
+  {
+    "id": "noise abatement:measures-to-reduce-noise",
+    "word": "noise abatement",
+    "pos": "phr.",
+    "zh": "噪音防制；採取措施降低噪音",
+    "level": 8,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "introduce noise abatement measures",
+    "studyExamples": [
+      [
+        "The park adopted noise abatement measures.",
+        "公園採取了噪音防制措施。"
+      ],
+      [
+        "The outdoor theater’s noise abatement plan included pointing the speakers away from the nearby houses and ending amplified performances before ten.",
+        "露天劇場的噪音防制計畫包括將喇叭轉離附近住家，並在十點前結束使用擴音設備的演出。"
+      ]
+    ],
+    "sentence": "To reduce traffic noise reaching nearby classrooms, the city installed sound barriers as a ___ measure.",
+    "translation": "市府設置隔音牆作為噪音防制措施，減少傳進附近教室的交通噪音。",
+    "reason": "隔音牆的目的是降低噪音，而不是改變交通容量或燈光。",
+    "other": [
+      [
+        "traffic expansion",
+        "交通擴充"
+      ],
+      [
+        "flood prevention",
+        "防洪"
+      ],
+      [
+        "lighting upgrade",
+        "照明升級"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The venue revised its ___ program after nearby residents complained about the volume of evening shows.",
+        "translation": "附近居民抱怨晚間演出太吵後，場館修訂了噪音防制方案。",
+        "reason": "場館收到音量太大的投訴後修訂的是降低噪音的方案。"
+      },
+      "cloze": {
+        "sentence": "To reduce traffic noise reaching nearby classrooms, the city installed sound barriers as a ___ measure.",
+        "translation": "市府設置隔音牆作為噪音防制措施，減少傳進附近教室的交通噪音。",
+        "reason": "隔音牆的目的是降低噪音，而不是改變交通容量或燈光。"
+      }
+    },
+    "pairId": "noise-abatement-measures-to-reduce-noise-20261210-0230"
+  },
+  {
+    "id": "universal access:ability-for-all-people-to-use-place-or-service",
+    "word": "universal access",
+    "pos": "phr.",
+    "zh": "普遍可及；讓不同需求的人都能使用",
+    "level": 8,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "improve universal access to + 設施或服務",
+    "studyExamples": [
+      [
+        "The redesign supports universal access.",
+        "新設計有助於讓所有人都能使用。"
+      ],
+      [
+        "To improve universal access, the park added smooth paths, clear signs, and seats that people could reach without climbing stairs.",
+        "為讓不同需求的人都能使用，公園增設平順步道、清楚標示，以及不必爬樓梯即可抵達的座椅。"
+      ]
+    ],
+    "sentence": "Step-free entry, clear signs and hearing support help provide ___ to the theatre, so visitors with different needs can use it.",
+    "translation": "無階梯入口、清楚的標示和聽覺輔助設施，能讓需求各異的訪客都能使用這座劇院。",
+    "reason": "各種改善都讓不同需求的民眾能使用同一場所。",
+    "other": [
+      [
+        "reserved entry for staff",
+        "員工專用入口"
+      ],
+      [
+        "restricted membership",
+        "受限的會員資格"
+      ],
+      [
+        "premium seating",
+        "高價座位"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The new site improved ___ by letting people use the service with a screen reader or keyboard.",
+        "translation": "新版網站支援螢幕閱讀器和鍵盤操作，讓不同需求的人都更能使用服務。",
+        "reason": "讀屏軟體與鍵盤操作改善網站的使用條件，讓不同需求的使用者都能使用服務。"
+      },
+      "cloze": {
+        "sentence": "Step-free entry, clear signs and hearing support help provide ___ to the theatre, so visitors with different needs can use it.",
+        "translation": "無階梯入口、清楚的標示和聽覺輔助設施，能讓需求各異的訪客都能使用這座劇院。",
+        "reason": "各種改善都讓不同需求的民眾能使用同一場所。"
+      }
+    },
+    "pairId": "universal-access-ability-for-all-people-to-use-place-or-service-20261210-0230"
+  },
+  {
+    "id": "canine enrichment:activities-that-promote-dogs-mental-and-physical-engagement",
+    "word": "canine enrichment",
+    "pos": "phr.",
+    "zh": "犬隻豐富化；以活動增加狗狗身心刺激",
+    "level": 8,
+    "kind": "fixed",
+    "register": "technical",
+    "pattern": "provide canine enrichment；在照護語境用 enrichment",
+    "studyExamples": [
+      [
+        "The shelter added canine enrichment sessions.",
+        "收容所增設了犬隻豐富化活動。"
+      ],
+      [
+        "The volunteers designed a canine enrichment program that gave each dog chances to sniff different objects and explore at its own pace.",
+        "志工設計了一套犬隻豐富化活動，讓每隻狗都有機會嗅聞不同物品，並按自己的步調探索。"
+      ]
+    ],
+    "sentence": "The shelter calls activities like trying new smells, finding hidden toys and solving treat puzzles ___.",
+    "translation": "收容所把接觸新氣味、找玩具和解藏食難題等活動稱作犬隻豐富化。",
+    "reason": "活動兼顧狗的探索、思考與動作，提供身心刺激。",
+    "other": [
+      [
+        "kennel sanitation",
+        "犬舍清潔"
+      ],
+      [
+        "routine vaccination",
+        "例行疫苗接種"
+      ],
+      [
+        "quiet confinement",
+        "安靜地限制活動"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Our dog spent the morning sniffing new materials and working out how to reach toys in a ___ session.",
+        "translation": "我們的狗早上參加犬隻豐富化活動，透過嗅聞新材質並想辦法拿到玩具來動腦。",
+        "reason": "活動兼顧狗的探索、思考與動作，提供身心刺激。"
+      },
+      "cloze": {
+        "sentence": "The shelter calls activities like trying new smells, finding hidden toys and solving treat puzzles ___.",
+        "translation": "收容所把接觸新氣味、找玩具和解藏食難題等活動稱作犬隻豐富化。",
+        "reason": "活動兼顧狗的探索、思考與動作，提供身心刺激。"
+      }
+    },
+    "pairId": "canine-enrichment-activities-that-promote-dogs-mental-and-physical-engagement-20261210-0230"
+  },
+  {
+    "id": "community stewardship:shared-community-responsibility-for-long-term-care",
+    "word": "community stewardship",
+    "pos": "phr.",
+    "zh": "社區共同守護與管理；由居民長期維護公共資源",
+    "level": 8,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "support community stewardship of + 場所或資源",
+    "studyExamples": [
+      [
+        "The project relies on community stewardship.",
+        "這項計畫仰賴社區共同維護。"
+      ],
+      [
+        "Instead of hiring an outside team to make every decision, the library encouraged community stewardship of the garden through a committee of local residents.",
+        "圖書館沒有聘外部團隊替大家作主，而是透過居民委員會，鼓勵社區共同照管這座花園。"
+      ]
+    ],
+    "sentence": "Local residents share responsibility for looking after the orchard year after year, making this an example of ___.",
+    "translation": "當地居民年復一年共同承擔照顧果園的責任，這就是社區共同守護。",
+    "reason": "當地居民共享照護和管理公共資源的長期責任。",
+    "other": [
+      [
+        "short-term publicity",
+        "短期宣傳"
+      ],
+      [
+        "private ownership by one household",
+        "單一家庭私人持有"
+      ],
+      [
+        "one-day fundraising",
+        "單日募款"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The riverbank project depends on ___, with neighbors jointly deciding how to care for it over many years.",
+        "translation": "這項河岸計畫仰賴社區共同守護，鄰居一起決定如何長期維護河岸。",
+        "reason": "當地居民共享照護和管理公共資源的長期責任。"
+      },
+      "cloze": {
+        "sentence": "Local residents share responsibility for looking after the orchard year after year, making this an example of ___.",
+        "translation": "當地居民年復一年共同承擔照顧果園的責任，這就是社區共同守護。",
+        "reason": "當地居民共享照護和管理公共資源的長期責任。"
+      }
+    },
+    "pairId": "community-stewardship-shared-community-responsibility-for-long-term-care-20261210-0230"
+  },
+  {
+    "id": "conflict de-escalation:reducing-intensity-of-a-dispute",
+    "word": "conflict de-escalation",
+    "pos": "phr.",
+    "zh": "緩和衝突；降低爭執或對立程度",
+    "level": 9,
+    "kind": "fixed",
+    "register": "formal",
+    "pattern": "training in conflict de-escalation",
+    "studyExamples": [
+      [
+        "The staff practiced conflict de-escalation.",
+        "工作人員練習如何緩和衝突。"
+      ],
+      [
+        "A session on conflict de-escalation helped the recreation staff practice calmly separating two groups that were arguing over a court reservation.",
+        "衝突降溫課程讓休閒中心員工練習如何冷靜地把兩組因場地預約而起爭執的人分開。"
+      ]
+    ],
+    "sentence": "The mediator's goal was ___: she helped both sides lower their voices and move from accusations toward calmer discussion.",
+    "translation": "調解員想緩和衝突，因此協助雙方放低音量，從互相指責轉向冷靜討論。",
+    "reason": "降低雙方言詞激烈程度，焦點是讓衝突降溫。",
+    "other": [
+      [
+        "conflict escalation",
+        "使衝突升高"
+      ],
+      [
+        "public criticism",
+        "公開批評"
+      ],
+      [
+        "suspension of all discussion",
+        "暫停所有對談"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The volunteers practiced ___ so they could help tense conversations become calmer.",
+        "translation": "志工練習如何緩和衝突，好幫人把緊張的對話降溫。",
+        "reason": "降低雙方言詞激烈程度，焦點是讓衝突降溫。"
+      },
+      "cloze": {
+        "sentence": "The mediator's goal was ___: she helped both sides lower their voices and move from accusations toward calmer discussion.",
+        "translation": "調解員想緩和衝突，因此協助雙方放低音量，從互相指責轉向冷靜討論。",
+        "reason": "降低雙方言詞激烈程度，焦點是讓衝突降溫。"
+      }
+    },
+    "pairId": "conflict-de-escalation-reducing-intensity-of-a-dispute-20261210-0230"
   }
 ];
 export const editorialMetadata = Object.assign(Object.create(null), {});

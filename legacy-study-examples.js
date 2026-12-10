@@ -1295,6 +1295,166 @@ export const legacyStudyExamples = {
       "Interest will continue to accrue while you wait for the claim to be resolved.",
       "在你等待申請案處理完畢時，利息仍會繼續累積。"
     ]
+  },
+  "convey": {
+    "pattern": "convey + 訊息或感受",
+    "register": "一般用語",
+    "example": [
+      "The photo conveys the excitement of the crowd more clearly than the caption does.",
+      "這張照片比圖說更能傳達群眾的興奮之情。"
+    ]
+  },
+  "counter": {
+    "pattern": "counter an argument",
+    "register": "一般用語",
+    "example": [
+      "She countered the argument for closing the branch by pointing out its rising visitor numbers.",
+      "她指出分館的到訪人數正在上升，以反駁主張關閉分館的論點。"
+    ]
+  },
+  "dedicate": {
+    "pattern": "dedicate + 時間或資源 + to + 名詞／動名詞",
+    "register": "一般用語",
+    "example": [
+      "The library will dedicate part of its budget to replacing worn children's books.",
+      "圖書館將撥出部分預算，更換磨損的童書。"
+    ]
+  },
+  "diminish": {
+    "pattern": "diminish over time",
+    "register": "一般用語",
+    "example": [
+      "The smell of fresh paint slowly diminished after we opened the windows.",
+      "我們打開窗戶後，油漆味逐漸變淡。"
+    ]
+  },
+  "adapter": {
+    "pattern": "a power adapter",
+    "register": "一般用語",
+    "example": [
+      "I packed a power adapter because the outlets at the hotel were a different shape.",
+      "我帶了電源轉接器，因為旅館的插座形狀不同。"
+    ]
+  },
+  "adjacent": {
+    "pattern": "adjacent to + 地點",
+    "register": "一般用語",
+    "example": [
+      "The clinic is in the building adjacent to the post office, so it is easy to find.",
+      "診所在郵局隔壁的大樓裡，所以很好找。"
+    ]
+  },
+  "administrative": {
+    "pattern": "administrative work",
+    "register": "一般用語",
+    "example": [
+      "Moving the records online reduced the amount of administrative work for the volunteers.",
+      "把紀錄移到線上後，志工要處理的行政工作減少了。"
+    ]
+  },
+  "advisable": {
+    "pattern": "it is advisable to + 原形動詞",
+    "register": "一般用語",
+    "example": [
+      "It is advisable to keep a copy of the receipt until the warranty ends.",
+      "把收據副本留到保固期結束是明智的做法。"
+    ]
+  },
+  "adolescent": {
+    "pattern": "an adolescent",
+    "register": "一般用語",
+    "example": [
+      "As an adolescent, Maya spent most of her free time learning to play the drums.",
+      "瑪雅在青少年時期，大部分空閒時間都用來學打鼓。"
+    ]
+  },
+  "algebra": {
+    "pattern": "use algebra to + 原形動詞",
+    "register": "一般用語",
+    "example": [
+      "The pupils used algebra to work out how many tables were needed for the school fair.",
+      "學生用代數算出校園園遊會需要多少張桌子。"
+    ]
+  },
+  "algorithm": {
+    "pattern": "design an algorithm",
+    "register": "一般用語",
+    "example": [
+      "The team designed an algorithm to find a route that avoided streets closed for repairs.",
+      "團隊設計了一套演算法，找出能避開施工封路路段的路線。"
+    ]
+  },
+  "altitude": {
+    "pattern": "at a high altitude",
+    "register": "一般用語",
+    "example": [
+      "Water boils at a lower temperature at a high altitude, so some foods take longer to cook.",
+      "在海拔較高的地方，水在較低的溫度就會沸騰，因此有些食物需要煮更久。"
+    ]
+  },
+  "allegation": {
+    "pattern": "an allegation of + 行為",
+    "register": "一般用語",
+    "example": [
+      "The committee received an allegation of favoritism and decided to review the selection process.",
+      "委員會接到一項偏袒的指控，決定重新檢視遴選流程。"
+    ]
+  },
+  "alleviate": {
+    "pattern": "alleviate pressure on + 對象",
+    "register": "一般用語",
+    "example": [
+      "Opening a second ticket window helped alleviate pressure on the staff during the evening rush.",
+      "開設第二個售票窗口，有助於減輕晚間尖峰時段工作人員的壓力。"
+    ]
+  },
+  "altruism": {
+    "pattern": "an act of altruism",
+    "register": "一般用語",
+    "example": [
+      "For Ben, checking on a neighbor during a power outage was a simple act of altruism.",
+      "對班來說，停電時去看看鄰居是否平安，只是一件簡單的助人善舉。"
+    ]
+  },
+  "amid": {
+    "pattern": "amid + 名詞",
+    "register": "一般用語",
+    "example": [
+      "Amid the confusion at the station, one employee calmly directed everyone to the correct platform.",
+      "車站一片混亂時，一名員工冷靜地引導大家前往正確月台。"
+    ]
+  },
+  "adept": {
+    "pattern": "adept at + 名詞／動名詞",
+    "register": "一般用語",
+    "example": [
+      "Rina is adept at explaining complicated rules in a way that new players can follow.",
+      "莉娜很擅長把複雜規則講得連新手都聽得懂。"
+    ]
+  },
+  "adulterate": {
+    "pattern": "adulterate A with B",
+    "register": "一般用語",
+    "example": [
+      "The investigation found that a producer had adulterated the honey with cheap sugar syrup.",
+      "調查發現，有生產商在蜂蜜中摻入廉價糖漿。"
+    ]
+  },
+  "affectation": {
+    "pattern": "a deliberate affectation",
+    "register": "一般用語",
+    "example": [
+      "Her habit of speaking in elaborate phrases seemed like an affectation rather than her usual way of talking.",
+      "她刻意使用華麗措辭的習慣，給人矯揉造作的感覺，和她平常的說話方式不同。"
+    ]
+  },
+  "aghast": {
+    "pattern": "aghast at + 名詞",
+    "register": "一般用語",
+    "example": [
+      "We were aghast at the damage the storm had done to the community theater.",
+      "看到暴風雨把社區劇場破壞得那麼嚴重，我們大感震驚。"
+    ]
   }
 };
 
