@@ -11270,7 +11270,1691 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview2215 = {
+  "cap:soft-hat-with-brim": {
+    "quiz": {
+      "meaning": {
+        "sentence": "He lifted the ___ by its curved peak and took it off his head as he came indoors.",
+        "translation": "他一進室內，就捏著彎曲的帽舌，把鴨舌帽從頭上摘下來。",
+        "reason": "帽舌和戴在頭上是帽子的線索。",
+        "reviewedOptions": [
+          [
+            "gloves",
+            "手套"
+          ],
+          [
+            "scarf",
+            "圍巾"
+          ],
+          [
+            "cap",
+            "上限；限額"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "gloves",
+            "手套",
+            "戴在手上，沒有帽舌。"
+          ],
+          [
+            "scarf",
+            "圍巾",
+            "圍在頸部，不會有彎曲帽舌。"
+          ],
+          [
+            "cap",
+            "上限；限額",
+            "數字上限不能戴在頭上再摘下。"
+          ]
+        ]
+      }
+    }
+  },
+  "bowl:deep-round-dish": {
+    "studyExamples": [
+      [
+        "Put the cherries in a bowl.",
+        "把櫻桃放進碗裡。"
+      ],
+      [
+        "Use a large bowl so there is enough space to mix the leaves and dressing without spilling them.",
+        "用大一點的碗，才有空間把生菜和醬汁拌在一起，不會灑出來。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "I wanted a deep, round ___ for whisking a dozen eggs together, not a narrow glass or a flat plate.",
+        "translation": "我想找個又深又圓的碗拌一打雞蛋，不要用窄玻璃杯或平盤。",
+        "reason": "又深又圓且能盛放食物，在這裡指容器「碗」，非計量單位。",
+        "reviewedOptions": [
+          [
+            "glass",
+            "玻璃杯"
+          ],
+          [
+            "plate",
+            "盤子"
+          ],
+          [
+            "bowl",
+            "一碗的量；一碗"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "glass",
+            "玻璃杯",
+            "杯子的典型用途是盛飲料，此處要的是又寬又深的拌蛋容器。"
+          ],
+          [
+            "plate",
+            "盤子",
+            "題目排除扁平的盤。"
+          ],
+          [
+            "bowl",
+            "一碗的量；一碗",
+            "此處回應的是要拿哪種容器，不是食物數量。"
+          ]
+        ]
+      }
+    }
+  },
+  "your turn:next-in-order": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The dentist has finished with Max. I'm just here to wait; it’s ___ to go into the room.",
+        "translation": "牙醫看完麥斯了。我只是來陪你等，現在輪到你進診間。",
+        "reason": "說話的人只等候、由聽話者進診間，所以是你的順序。",
+        "reviewedOptions": [
+          [
+            "my turn",
+            "輪到我"
+          ],
+          [
+            "too late",
+            "太晚了"
+          ],
+          [
+            "not allowed",
+            "不可以"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "my turn",
+            "輪到我",
+            "說話的人明說自己只等候，不是他要進去。"
+          ],
+          [
+            "too late",
+            "太晚了",
+            "前一人已看完，沒有失去看診機會的線索。"
+          ],
+          [
+            "not allowed",
+            "不可以",
+            "前一人結束，題幹沒有禁止入內。"
+          ]
+        ]
+      }
+    }
+  },
+  "finish:surface-treatment": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The bench's wood has a smooth ___ all across its surface from the last coat of clear varnish.",
+        "translation": "長凳的木頭最後上了一層透明漆，所以整個表面都很平滑。",
+        "reason": "最後一道塗料留下整體表面效果，這裡稱 finish。",
+        "reviewedOptions": [
+          [
+            "handle",
+            "把手"
+          ],
+          [
+            "crack",
+            "裂縫"
+          ],
+          [
+            "leg",
+            "支腳"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "handle",
+            "把手",
+            "把手是局部零件，題目講整個木頭表面的效果。"
+          ],
+          [
+            "crack",
+            "裂縫",
+            "裂縫不是透明漆形成的平滑表面。"
+          ],
+          [
+            "leg",
+            "支腳",
+            "椅腳是承托零件，不是表面處理。"
+          ]
+        ]
+      }
+    }
+  },
+  "sit up:raise-the-upper-body": {
+    "quiz": {
+      "meaning": {
+        "sentence": "You're lying flat now. Can you ___ so I can slide a pillow behind your back?",
+        "translation": "你現在是平躺的。可以坐起來，讓我把枕頭塞到你背後嗎？",
+        "reason": "原先躺平，接著把上半身抬成坐姿。",
+        "reviewedOptions": [
+          [
+            "lie flat",
+            "平躺"
+          ],
+          [
+            "recline",
+            "向後靠"
+          ],
+          [
+            "sit up",
+            "熬夜不睡；留著等"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lie flat",
+            "平躺",
+            "對方已經躺平，現在要他起身。"
+          ],
+          [
+            "recline",
+            "向後靠",
+            "題目要從平躺抬起上半身，而不是往下靠。"
+          ],
+          [
+            "sit up",
+            "熬夜不睡；留著等",
+            "這裡談的是姿勢，不是晚上不睡。"
+          ]
+        ]
+      }
+    }
+  },
+  "plane:aircraft": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The pilot landed our ___ on the island just before the storm reached the runway.",
+        "translation": "暴風雨掃到跑道前，機師才剛把我們搭的飛機降落在島上。",
+        "reason": "機師將交通工具降落在跑道上，指飛機。",
+        "reviewedOptions": [
+          [
+            "train",
+            "火車"
+          ],
+          [
+            "ferry",
+            "渡輪"
+          ],
+          [
+            "plane",
+            "平面"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "train",
+            "火車",
+            "火車在鐵軌行駛，不由機師降落在跑道。"
+          ],
+          [
+            "ferry",
+            "渡輪",
+            "渡輪靠岸，不在跑道降落。"
+          ],
+          [
+            "plane",
+            "平面",
+            "此處是可載人飛行的交通工具，不是幾何平面。"
+          ]
+        ]
+      }
+    }
+  },
+  "go out:light-stop-burning-or-shining": {
+    "quiz": {
+      "meaning": {
+        "sentence": "During the storm, the streetlights were all shining, then started to ___ one by one until the road was dark.",
+        "translation": "暴風雨中，原本亮著的路燈開始一盞接一盞熄滅，最後路面全暗了。",
+        "reason": "燈本來亮，後來路面全暗，所以是熄滅。",
+        "reviewedOptions": [
+          [
+            "light up",
+            "亮起"
+          ],
+          [
+            "flare up",
+            "火勢突然增強"
+          ],
+          [
+            "go out",
+            "出門活動；出去玩或用餐"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "light up",
+            "亮起",
+            "路面逐漸變暗，與燈亮起相反。"
+          ],
+          [
+            "flare up",
+            "火勢突然增強",
+            "題目講的是路燈熄滅，沒有火勢增強。"
+          ],
+          [
+            "go out",
+            "出門活動；出去玩或用餐",
+            "主詞是路燈，不能出門活動。"
+          ]
+        ]
+      }
+    }
+  },
+  "break into:enter-a-locked-place-by-force": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The thief tried to ___ the locked van, hoping to get inside without permission.",
+        "translation": "小偷試圖闖進上鎖的廂型車，想在未獲允許的情況下進去。",
+        "reason": "get inside without permission 是判斷非法闖入的線索。",
+        "reviewedOptions": [
+          [
+            "walk past",
+            "走過"
+          ],
+          [
+            "secure",
+            "保護好"
+          ],
+          [
+            "break into",
+            "突然開始做某動作；突然露出某表情"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "walk past",
+            "走過",
+            "走過車旁沒有進到車內。"
+          ],
+          [
+            "secure",
+            "保護好",
+            "題目要非法進去，不是保護或加固。"
+          ],
+          [
+            "break into",
+            "突然開始做某動作；突然露出某表情",
+            "後接上鎖車輛，不是在說開始唱歌或笑。"
+          ]
+        ]
+      }
+    }
+  },
+  "next in line:next-to-be-served": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The clerk has just finished helping the last person ahead of me. Two more customers are behind me, so I'm ___.",
+        "translation": "店員剛服務完排在我前面的最後一個人，我後面還有兩位客人，所以下一個輪到我。",
+        "reason": "前面唯一一位已辦完，下一個就是我。",
+        "reviewedOptions": [
+          [
+            "at the very end of the queue",
+            "排在隊伍最後"
+          ],
+          [
+            "already finished at the counter",
+            "已經辦完"
+          ],
+          [
+            "several places from the front",
+            "離最前面還有好幾個位置"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "at the very end of the queue",
+            "排在隊伍最後",
+            "題意要說接下來輪到誰，不是隊伍尾端。"
+          ],
+          [
+            "already finished at the counter",
+            "已經辦完",
+            "辦完的是前一個人，還沒輪到我完成。"
+          ],
+          [
+            "several places from the front",
+            "離最前面還有好幾個位置",
+            "原先唯一在前面的人已完成，所以前方沒別人。"
+          ]
+        ]
+      }
+    }
+  },
+  "prop": {
+    "studyExamples": [
+      [
+        "The folded paper fan is a stage prop.",
+        "那把摺紙扇是舞台道具。"
+      ],
+      [
+        "The flowers were not part of the set; each actor carried a paper bouquet as a stage prop.",
+        "這些花不是布景的一部分；每個演員各拿一束紙花當作舞臺道具。"
+      ]
+    ],
+    "pattern": "use + 物品 + as a stage prop",
+    "register": "一般用語",
+    "quiz": {
+      "meaning": {
+        "sentence": "The flowers were not part of the set; each actor carried a paper bouquet as a stage ___.",
+        "translation": "這些花不是布景；演員每人拿一束紙花當舞台道具。",
+        "reason": "演員在台上手持的表演物品是道具。",
+        "reviewedOptions": [
+          [
+            "costume",
+            "服裝"
+          ],
+          [
+            "script",
+            "劇本"
+          ],
+          [
+            "cue",
+            "出場提示"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "costume",
+            "服裝",
+            "花束拿在手中，不是穿在身上的衣物。"
+          ],
+          [
+            "script",
+            "劇本",
+            "紙花不是記載台詞或動作的劇本。"
+          ],
+          [
+            "cue",
+            "出場提示",
+            "道具不等於提示何時出場的信號。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "To make the empty suitcase look heavy, the actor lifted it slowly even though it was just a stage ___.",
+        "translation": "為了讓空行李箱看起來很重，演員故意慢慢提起它，其實它只是舞台道具。",
+        "reason": "演員在演出中使用的物品稱為道具。",
+        "reviewedOptions": [
+          [
+            "costume",
+            "服裝"
+          ],
+          [
+            "script",
+            "劇本"
+          ],
+          [
+            "cue",
+            "出場提示"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "costume",
+            "服裝",
+            "行李箱是演員手持的物件，不是表演服。"
+          ],
+          [
+            "script",
+            "劇本",
+            "行李箱不是台詞或場景的文字。"
+          ],
+          [
+            "cue",
+            "出場提示",
+            "提起的物件不等於提示演員行動的訊號。"
+          ]
+        ]
+      }
+    }
+  },
+  "alarm": {
+    "quiz": {
+      "cloze": {
+        "sentence": "A kitchen timer can sound an ___ to tell you the time you set has run out.",
+        "translation": "廚房計時器可發出警示聲，通知設定時間到了。",
+        "reason": "這裡指提醒時間到的警報聲，並非鎖或畫面。",
+        "reviewedOptions": [
+          [
+            "lock",
+            "鎖"
+          ],
+          [
+            "display",
+            "顯示器"
+          ],
+          [
+            "hinge",
+            "鉸鏈"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lock",
+            "鎖",
+            "鎖用來固定門，不能說計時器發出一把鎖。"
+          ],
+          [
+            "display",
+            "顯示器",
+            "顯示器讓人看見時間，不是題目要的聲音。"
+          ],
+          [
+            "hinge",
+            "鉸鏈",
+            "鉸鏈讓門轉動，與計時提醒無關。"
+          ]
+        ]
+      }
+    }
+  },
+  "ahead": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The hikers could see the next trail marker a little way ___, beyond the large rock they were approaching.",
+        "translation": "健行者看到下一個步道路標就在前面不遠、那塊正在靠近的大石頭後方。",
+        "reason": "一行人正朝大石頭與標誌走去，標誌在前方。",
+        "reviewedOptions": [
+          [
+            "upstairs",
+            "在樓上"
+          ],
+          [
+            "overhead",
+            "在頭頂"
+          ],
+          [
+            "elsewhere",
+            "在別處"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "upstairs",
+            "在樓上",
+            "步道上沒有樓層或樓梯的線索。"
+          ],
+          [
+            "overhead",
+            "在頭頂",
+            "路標在石頭後面的路線上，不在頭頂。"
+          ],
+          [
+            "elsewhere",
+            "在別處",
+            "下一個路標就在前方的路線上，不是其他地方。"
+          ]
+        ]
+      }
+    }
+  },
+  "active": {
+    "quiz": {
+      "cloze": {
+        "sentence": "Kai is an ___ member of the clean-up group and helps organize a new event every month.",
+        "translation": "凱積極參與清潔小組，每個月也幫忙辦一場新活動。",
+        "reason": "穩定參與並主動協辦，表示積極參與。",
+        "reviewedOptions": [
+          [
+            "absent",
+            "缺席的"
+          ],
+          [
+            "uninterested",
+            "沒興趣的"
+          ],
+          [
+            "inactive",
+            "不活躍的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "absent",
+            "缺席的",
+            "凱實際參與籌辦，不是缺席。"
+          ],
+          [
+            "uninterested",
+            "沒興趣的",
+            "每月主動參與不符合沒有興趣的描述。"
+          ],
+          [
+            "inactive",
+            "不活躍的",
+            "定期組織活動，不能說是不活躍。"
+          ]
+        ]
+      }
+    }
+  },
+  "actual": {
+    "quiz": {
+      "cloze": {
+        "sentence": "We estimated an hour for the trip, but the ___ travel time we recorded after arriving was forty minutes.",
+        "translation": "我們原估路程要一小時，但抵達後記下的實際時間是四十分鐘。",
+        "reason": "四十分鐘是抵達後記錄的實際數值。",
+        "reviewedOptions": [
+          [
+            "estimated",
+            "估計的"
+          ],
+          [
+            "advertised",
+            "廣告標示的"
+          ],
+          [
+            "ideal",
+            "理想的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "estimated",
+            "估計的",
+            "事先估的是一小時。"
+          ],
+          [
+            "advertised",
+            "廣告標示的",
+            "四十分鐘來自這次實測，而非對外宣傳。"
+          ],
+          [
+            "ideal",
+            "理想的",
+            "實際花了多久，不一定等於理想時間。"
+          ]
+        ]
+      }
+    }
+  },
+  "approve": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The library cannot confirm our workshop until its director agrees to ___ the application.",
+        "translation": "圖書館館長沒同意核准以前，我們的工作坊就還不能確定。",
+        "reason": "一定要正式同意申請，活動才能確認。",
+        "reviewedOptions": [
+          [
+            "reject",
+            "拒絕"
+          ],
+          [
+            "withdraw",
+            "撤回"
+          ],
+          [
+            "cancel",
+            "取消"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reject",
+            "拒絕",
+            "拒絕申請不會使工作坊獲得同意。"
+          ],
+          [
+            "withdraw",
+            "撤回",
+            "撤回是收回申請，與等館長批准相反。"
+          ],
+          [
+            "cancel",
+            "取消",
+            "取消不是同意辦理活動。"
+          ]
+        ]
+      }
+    }
+  },
+  "briefly": {
+    "studyExamples": [
+      [
+        "The screen flashed briefly.",
+        "螢幕閃了一下。"
+      ],
+      [
+        "She paused briefly, then continued reading without a long break.",
+        "她短暫停頓，沒有休息太久就繼續閱讀。"
+      ]
+    ],
+    "pattern": "pause briefly",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "Mina looked at the clock ___, for less than a second, and turned back to the stage.",
+        "translation": "米娜瞄了一眼時鐘，不到一秒就轉回去看舞台。",
+        "reason": "不到一秒，顯示持續時間很短。",
+        "reviewedOptions": [
+          [
+            "permanently",
+            "永久地"
+          ],
+          [
+            "endlessly",
+            "無止盡地"
+          ],
+          [
+            "at length",
+            "很久地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "permanently",
+            "永久地",
+            "她立即轉回去，不是一直盯著看。"
+          ],
+          [
+            "endlessly",
+            "無止盡地",
+            "只有不到一秒，不是沒有結束。"
+          ],
+          [
+            "at length",
+            "很久地",
+            "不到一秒，和看很久相反。"
+          ]
+        ]
+      }
+    }
+  },
+  "crop": {
+    "studyExamples": [
+      [
+        "Beans were their first spring crop.",
+        "豆類是他們春季第一批收成的作物。"
+      ],
+      [
+        "The farm's main crop is corn, which grows on most of its land.",
+        "這座農場主要的作物是玉米，占了大部分的耕地。"
+      ]
+    ],
+    "pattern": "plant／harvest a crop",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "For the farm's next ___, the growers will plant beans instead of the wheat they harvested last season.",
+        "translation": "這座農場下一季打算種豆類，取代上一季收成的小麥。",
+        "reason": "農場規劃種豆子，談的是下一批作物。",
+        "reviewedOptions": [
+          [
+            "tool",
+            "工具"
+          ],
+          [
+            "fence",
+            "圍籬"
+          ],
+          [
+            "tractor",
+            "曳引機"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "tool",
+            "工具",
+            "豆類與小麥是種來收成的，不是工具。"
+          ],
+          [
+            "fence",
+            "圍籬",
+            "這裡計畫種植植物，不是在蓋圍籬。"
+          ],
+          [
+            "tractor",
+            "曳引機",
+            "題幹說要種豆子，曳引機不是要種的植物。"
+          ]
+        ]
+      }
+    }
+  },
+  "domestic": {
+    "studyExamples": [
+      [
+        "The parcel was sent by domestic mail.",
+        "那件包裹用國內郵件寄出。"
+      ],
+      [
+        "This terminal handles only domestic flights, all of which depart and land within the same country.",
+        "這座航廈只處理國內航班，所有航班都在同一個國家內起降。"
+      ]
+    ],
+    "pattern": "domestic flights／mail",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "The store offers ___ shipping to any address in this country but sends nothing abroad.",
+        "translation": "這家店可寄送到國內任何地址，但不寄國外。",
+        "reason": "配送限在同一國家境內。",
+        "reviewedOptions": [
+          [
+            "international",
+            "國際的"
+          ],
+          [
+            "intercontinental",
+            "跨洲的"
+          ],
+          [
+            "overseas",
+            "海外的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "international",
+            "國際的",
+            "店家沒有跨國寄送。"
+          ],
+          [
+            "intercontinental",
+            "跨洲的",
+            "境內寄送不以跨洲為服務內容。"
+          ],
+          [
+            "overseas",
+            "海外的",
+            "店家明說不寄送到國外。"
+          ]
+        ]
+      }
+    }
+  },
+  "consider": {
+    "studyExamples": [
+      [
+        "Please consider both dates.",
+        "請把兩個日期都列入考量。"
+      ],
+      [
+        "Before choosing a route, we should consider the cost and the travel time of each option.",
+        "選路線前，我們應考慮每個選項的費用與交通時間。"
+      ]
+    ],
+    "pattern": "consider + 名詞／動名詞",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "Before choosing a date, ___ whether the room is free and how many people can attend.",
+        "translation": "排日期前，請考慮場地有沒有空，以及多少人能出席。",
+        "reason": "兩項條件都要納入決定。",
+        "reviewedOptions": [
+          [
+            "ignore",
+            "忽略"
+          ],
+          [
+            "hide",
+            "隱藏"
+          ],
+          [
+            "invent",
+            "捏造"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "ignore",
+            "忽略",
+            "排日期時需要納入這些資訊，不能忽略。"
+          ],
+          [
+            "hide",
+            "隱藏",
+            "不是要把時間或人數資料藏起來。"
+          ],
+          [
+            "invent",
+            "捏造",
+            "應依現有資訊作決定，不是憑空編造。"
+          ]
+        ]
+      }
+    }
+  },
+  "continue": {
+    "studyExamples": [
+      [
+        "We can continue after lunch.",
+        "我們可以吃完午餐再繼續。"
+      ],
+      [
+        "The musicians will continue playing after the short break, starting where they left off.",
+        "短暫休息後，樂手會從剛才停下的地方繼續演奏。"
+      ]
+    ],
+    "pattern": "continue + 動名詞／不定詞",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "The paving crew stopped during the rain and will ___ laying stones when the path is dry.",
+        "translation": "鋪路工班下雨時停工，等小路乾了才繼續鋪石。",
+        "reason": "停工前已在做，路乾後接著完成。",
+        "reviewedOptions": [
+          [
+            "stop",
+            "停止"
+          ],
+          [
+            "avoid",
+            "避免"
+          ],
+          [
+            "quit",
+            "放棄"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "stop",
+            "停止",
+            "下雨時已經停了，路乾後要接著做。"
+          ],
+          [
+            "avoid",
+            "避免",
+            "工班沒有打算避開鋪石工作。"
+          ],
+          [
+            "quit",
+            "放棄",
+            "暫停不等於放棄，天晴後仍會鋪。"
+          ]
+        ]
+      }
+    }
+  },
+  "folder": {
+    "studyExamples": [
+      [
+        "I made a folder for invoices.",
+        "我建了一個資料夾放發票。"
+      ],
+      [
+        "Save the three files in the same folder so we can find them together.",
+        "把三個檔案存進同一個資料夾，方便一起找到。"
+      ]
+    ],
+    "pattern": "save + 檔案 + in a folder",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "I created a separate ___ named School Photos and dragged the image files into it.",
+        "translation": "我另外建立一個叫「學校照片」的資料夾，再把影像檔拖進去。",
+        "reason": "能包含多個檔案的是資料夾。",
+        "reviewedOptions": [
+          [
+            "filename",
+            "檔名"
+          ],
+          [
+            "password",
+            "密碼"
+          ],
+          [
+            "keyboard",
+            "鍵盤"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "filename",
+            "檔名",
+            "檔名是單一檔案的名稱，不是用來裝檔案的地方。"
+          ],
+          [
+            "password",
+            "密碼",
+            "密碼用於驗證，不可收納照片。"
+          ],
+          [
+            "keyboard",
+            "鍵盤",
+            "鍵盤是輸入裝置，不是電腦的檔案容器。"
+          ]
+        ]
+      }
+    }
+  },
+  "painter": {
+    "studyExamples": [
+      [
+        "We hired a painter for the kitchen.",
+        "我們請了油漆工來刷廚房。"
+      ],
+      [
+        "The painter applied a second coat of paint to the hallway walls.",
+        "油漆工在走廊牆壁刷上第二層漆。"
+      ]
+    ],
+    "pattern": "hire a painter",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "The ___ covered the floor before brushing a fresh coat onto the doorframe.",
+        "translation": "油漆工先把地板蓋好，才在門框上刷一層新漆。",
+        "reason": "刷門框並保護地板，是油漆工在這裡做的工作。",
+        "reviewedOptions": [
+          [
+            "plumber",
+            "水管工"
+          ],
+          [
+            "locksmith",
+            "鎖匠"
+          ],
+          [
+            "roofer",
+            "屋頂施工人員"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "plumber",
+            "水管工",
+            "題目沒有裝修水管的作業。"
+          ],
+          [
+            "locksmith",
+            "鎖匠",
+            "題目要刷門框，不是處理鎖和鑰匙。"
+          ],
+          [
+            "roofer",
+            "屋頂施工人員",
+            "工作位置在門框，並不是屋頂。"
+          ]
+        ]
+      }
+    }
+  },
+  "reluctant": {
+    "studyExamples": [
+      [
+        "Mai was reluctant to complain.",
+        "小梅不太想抱怨。"
+      ],
+      [
+        "He was reluctant to sign until he understood the extra charges.",
+        "在弄清楚額外費用前，他不太願意簽字。"
+      ]
+    ],
+    "pattern": "be reluctant to + 動詞",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "Although the coach invited her several times, Mira kept hesitating and was ___ to join the team.",
+        "translation": "教練邀了米拉好幾次，她還是猶豫，不太願意加入那支隊伍。",
+        "reason": "反覆猶豫表示不情願，而非外在允許或要求。",
+        "reviewedOptions": [
+          [
+            "eager",
+            "迫不及待的"
+          ],
+          [
+            "authorized",
+            "獲授權的"
+          ],
+          [
+            "required",
+            "被要求的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "eager",
+            "迫不及待的",
+            "她一再猶豫，不急著答應。"
+          ],
+          [
+            "authorized",
+            "獲授權的",
+            "教練邀請之外，句子沒有提到授權這個程序。"
+          ],
+          [
+            "required",
+            "被要求的",
+            "受到邀請不等於必須加入。"
+          ]
+        ]
+      }
+    }
+  },
+  "invaluable": {
+    "studyExamples": [
+      [
+        "Your advice was invaluable.",
+        "你的建議幫了我大忙。"
+      ],
+      [
+        "Her notes were invaluable during the audit; without them we could not have traced the missing payments.",
+        "她的筆記在稽核時極有幫助；沒有這些筆記，我們就追查不到漏記的款項。"
+      ]
+    ],
+    "pattern": "invaluable advice／help",
+    "register": "書面／正式",
+    "quiz": {
+      "cloze": {
+        "sentence": "The guide's notes were ___ when the power went out: without them, we could not have found the safe route back.",
+        "translation": "停電後嚮導的筆記幫了大忙，沒有這些筆記，我們就找不到安全回程。",
+        "reason": "題幹說少了筆記就無法完成，表示實用價值極高。",
+        "reviewedOptions": [
+          [
+            "worthless",
+            "毫無價值的"
+          ],
+          [
+            "irrelevant",
+            "無關的"
+          ],
+          [
+            "dispensable",
+            "可有可無的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "worthless",
+            "毫無價值的",
+            "筆記有直接、重要的用途，並非沒價值。"
+          ],
+          [
+            "irrelevant",
+            "無關的",
+            "筆記直接幫助大家找路。"
+          ],
+          [
+            "dispensable",
+            "可有可無的",
+            "沒有筆記就找不到路，所以不是可以省去的。"
+          ]
+        ]
+      }
+    }
+  },
+  "fin": {
+    "studyExamples": [
+      [
+        "One fin stuck out of the water.",
+        "有一隻魚鰭露出水面。"
+      ],
+      [
+        "The fish used its tail fin to propel itself forward.",
+        "魚用尾鰭推動身體向前。"
+      ]
+    ],
+    "pattern": "a tail fin；a dorsal fin",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "The fish changed direction by tilting the ___ on one side of its body.",
+        "translation": "這條魚把身體一側的鰭傾斜，就改變了前進方向。",
+        "reason": "能改變水流方向、幫魚轉向的是鰭。",
+        "reviewedOptions": [
+          [
+            "scale",
+            "魚鱗"
+          ],
+          [
+            "gill",
+            "魚鰓"
+          ],
+          [
+            "skin",
+            "皮膚"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "scale",
+            "魚鱗",
+            "魚鱗覆蓋皮膚，不是偏轉水流的鰭。"
+          ],
+          [
+            "gill",
+            "魚鰓",
+            "魚鰓主要用來呼吸。"
+          ],
+          [
+            "skin",
+            "皮膚",
+            "皮膚包覆身體，不是專門用來轉向的附肢。"
+          ]
+        ]
+      }
+    }
+  },
+  "superior": {
+    "studyExamples": [
+      [
+        "This lamp gives superior light.",
+        "這盞燈的照明效果更好。"
+      ],
+      [
+        "In every side-by-side test, the new filter delivered superior performance and removed more particles.",
+        "每次並排測試中，新濾網的表現都更優異，能移除更多顆粒。"
+      ]
+    ],
+    "pattern": "superior performance；superior to + 比較對象",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "In the test, the second lamp gave a brighter, more even beam than every other model and showed ___ performance.",
+        "translation": "測試中，第二盞燈比所有其他型號都更亮、更均勻，表現更勝一籌。",
+        "reason": "與所有其他型號相比更好，是 superior 的比較含意。",
+        "reviewedOptions": [
+          [
+            "inferior",
+            "較差的"
+          ],
+          [
+            "identical",
+            "相同的"
+          ],
+          [
+            "unusable",
+            "無法使用的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "inferior",
+            "較差的",
+            "第二盞比其他燈的光更亮、更均勻，不是更差。"
+          ],
+          [
+            "identical",
+            "相同的",
+            "測試已指出亮度和均勻度有差別。"
+          ],
+          [
+            "unusable",
+            "無法使用的",
+            "結果是表現更好，不是無法使用。"
+          ]
+        ]
+      }
+    }
+  },
+  "rehabilitation": {
+    "studyExamples": [
+      [
+        "She started rehabilitation last week.",
+        "她上週開始復健。"
+      ],
+      [
+        "After her knee surgery, she began rehabilitation to rebuild strength and learn to walk comfortably again.",
+        "膝蓋手術後，她開始復健，重新增強肌力並恢復舒適走路的能力。"
+      ]
+    ],
+    "pattern": "begin rehabilitation",
+    "register": "書面／正式",
+    "quiz": {
+      "cloze": {
+        "sentence": "Months after the injury, Lena was still doing ___ to regain the strength and movement she had lost.",
+        "translation": "受傷幾個月後，莉娜仍在做復健，想找回原本的力量和活動能力。",
+        "reason": "為恢復受傷前功能而做的長期過程是復健。",
+        "reviewedOptions": [
+          [
+            "screening",
+            "篩檢"
+          ],
+          [
+            "diagnosis",
+            "診斷"
+          ],
+          [
+            "vaccination",
+            "接種疫苗"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "screening",
+            "篩檢",
+            "篩檢用於找出特定狀況，不是練回能力。"
+          ],
+          [
+            "diagnosis",
+            "診斷",
+            "診斷是確認問題，而非一個恢復功能的訓練過程。"
+          ],
+          [
+            "vaccination",
+            "接種疫苗",
+            "疫苗是不同用途，不是恢復受傷部位的功能。"
+          ]
+        ]
+      }
+    }
+  },
+  "obtain": {
+    "studyExamples": [
+      [
+        "Our class obtained a copy of the map.",
+        "我們班取得了一份地圖。"
+      ],
+      [
+        "Before entering the archive, visitors must obtain permission by filling out a request form.",
+        "進入檔案館前，訪客必須填寫申請表取得許可。"
+      ]
+    ],
+    "pattern": "obtain permission／a copy",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "Visitors without a map can ___ one at the desk by showing their admission ticket.",
+        "translation": "沒拿到地圖的訪客可以出示門票，到服務台領取一張。",
+        "reason": "憑證拿到原先沒有的東西，就是取得。",
+        "reviewedOptions": [
+          [
+            "revoke",
+            "撤銷"
+          ],
+          [
+            "refuse",
+            "拒絕"
+          ],
+          [
+            "ignore",
+            "忽視"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "revoke",
+            "撤銷",
+            "地圖是要拿到的物品，不是可以撤銷的權利。"
+          ],
+          [
+            "refuse",
+            "拒絕",
+            "訪客可以依程序領取，而非拒收。"
+          ],
+          [
+            "ignore",
+            "忽視",
+            "拿門票換取地圖不是把地圖忽略。"
+          ]
+        ]
+      }
+    }
+  },
+  "misplace": {
+    "studyExamples": [
+      [
+        "Don't misplace the locker key.",
+        "別把置物櫃的鑰匙放錯地方。"
+      ],
+      [
+        "I often misplace my keys and find them later in an unexpected drawer.",
+        "我常把鑰匙放錯地方，後來才在沒想到的抽屜裡找到。"
+      ]
+    ],
+    "pattern": "misplace keys／documents",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "If you ___ a form, check the wrong folders before printing another copy.",
+        "translation": "如果把表格放錯地方，先找找其他資料夾，再決定要不要重印。",
+        "reason": "東西被放到原本不該放的地方，可能還找得回來。",
+        "reviewedOptions": [
+          [
+            "duplicate",
+            "複製"
+          ],
+          [
+            "polish",
+            "擦亮"
+          ],
+          [
+            "return",
+            "歸還"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "duplicate",
+            "複製",
+            "已複製反而多一份，不表示放錯位置。"
+          ],
+          [
+            "polish",
+            "擦亮",
+            "表格不是要擦亮的東西，題目在找放錯的正本。"
+          ],
+          [
+            "return",
+            "歸還",
+            "歸還是交回，不表示這份表格被收錯位置。"
+          ]
+        ]
+      }
+    }
+  },
+  "staccato": {
+    "studyExamples": [
+      [
+        "The flute begins staccato.",
+        "長笛以斷奏開頭。"
+      ],
+      [
+        "Play the notes staccato, keeping each one short and clearly separated.",
+        "請用斷奏彈這些音，每個音都要短促且彼此分明。"
+      ]
+    ],
+    "pattern": "play staccato",
+    "register": "音樂",
+    "zh": "以斷奏方式；短促且彼此分開地",
+    "quiz": {
+      "cloze": {
+        "sentence": "The pianist played the last four notes ___, leaving a tiny gap between the short sounds.",
+        "translation": "鋼琴家用斷奏彈最後四個音，每個短音間都留一點空隙。",
+        "reason": "指每音短促、彼此分開，不描述整體音量。",
+        "reviewedOptions": [
+          [
+            "legato",
+            "以連奏方式"
+          ],
+          [
+            "fortissimo",
+            "極強地"
+          ],
+          [
+            "pianissimo",
+            "極弱地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "legato",
+            "以連奏方式",
+            "連奏會把音接起來，和題中的小空隙相反。"
+          ],
+          [
+            "fortissimo",
+            "極強地",
+            "很大聲是力度，沒有說音是否斷開。"
+          ],
+          [
+            "pianissimo",
+            "極弱地",
+            "很小聲也是力度，不能替代斷奏指示。"
+          ]
+        ]
+      }
+    }
+  },
+  "unexceptional": {
+    "studyExamples": [
+      [
+        "It was an unexceptional film.",
+        "那是一部沒有特色的片。"
+      ],
+      [
+        "The meal was adequate but unexceptional, with nothing memorable about it.",
+        "這頓飯還可以，但平凡無奇，沒有令人印象深刻之處。"
+      ]
+    ],
+    "pattern": "an unexceptional meal／film",
+    "register": "一般用語",
+    "quiz": {
+      "cloze": {
+        "sentence": "The exhibition was competently arranged but ___, with no work that anyone remembered afterward.",
+        "translation": "展覽安排妥當但沒什麼特色，看完大家也沒有記住哪件作品。",
+        "reason": "作品都沒留下深刻印象，表示整體並不突出。",
+        "reviewedOptions": [
+          [
+            "remarkable",
+            "非凡的"
+          ],
+          [
+            "innovative",
+            "有創新的"
+          ],
+          [
+            "lavish",
+            "奢華的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "remarkable",
+            "非凡的",
+            "題目說沒有作品令人難忘，而非特別出眾。"
+          ],
+          [
+            "innovative",
+            "有創新的",
+            "沒有展示出足以讓人注意的新做法。"
+          ],
+          [
+            "lavish",
+            "奢華的",
+            "重點是普通、不突出，句中沒有奢華規模的證據。"
+          ]
+        ]
+      }
+    }
+  },
+  "plume": {
+    "studyExamples": [
+      [
+        "A plume of steam escaped from the kettle.",
+        "水壺冒出一股蒸氣。"
+      ],
+      [
+        "A tall plume of smoke rose from the chimney and curled above the roof.",
+        "一道高高的羽狀煙柱從煙囪升起，在屋頂上方彎曲。"
+      ]
+    ],
+    "pattern": "a plume of smoke／steam",
+    "register": "一般用語",
+    "zh": "一股柱狀的煙霧或蒸氣",
+    "quiz": {
+      "cloze": {
+        "sentence": "A white ___ of steam rose above the outdoor pool and spread in the cold air.",
+        "translation": "一道白色蒸氣柱從戶外泳池升起，在冷空氣中散開。",
+        "reason": "此處指向上升並散開的柱狀煙霧或蒸氣。",
+        "reviewedOptions": [
+          [
+            "puddle",
+            "水窪"
+          ],
+          [
+            "solid block",
+            "實心塊"
+          ],
+          [
+            "shadow",
+            "影子"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "puddle",
+            "水窪",
+            "水窪是地面的積水，不是升空的蒸氣。"
+          ],
+          [
+            "solid block",
+            "實心塊",
+            "蒸氣不是固定形狀的固體。"
+          ],
+          [
+            "shadow",
+            "影子",
+            "影子本身不會像蒸氣柱升起散開。"
+          ]
+        ]
+      }
+    }
+  },
+  "summarily": {
+    "studyExamples": [
+      [
+        "The request was dismissed summarily.",
+        "這項請求未經一般程序就被駁回。"
+      ],
+      [
+        "The board summarily dismissed the complaint without reading the evidence or holding the usual hearing.",
+        "委員會未看證據也未依慣例開聽證會，便逕行駁回申訴。"
+      ]
+    ],
+    "pattern": "summarily dismiss／reject",
+    "register": "書面／正式",
+    "zh": "逕行地；不經通常程序便處理",
+    "quiz": {
+      "cloze": {
+        "sentence": "The chair ___ rejected the proposal without the discussion normally required by the rules.",
+        "translation": "主席沒經規則所要求的討論，就逕行否決提案。",
+        "reason": "核心是未走平時所需的程序便立即處理。",
+        "reviewedOptions": [
+          [
+            "thoroughly",
+            "徹底地"
+          ],
+          [
+            "methodically",
+            "有條理地"
+          ],
+          [
+            "after deliberation",
+            "仔細討論後"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "thoroughly",
+            "徹底地",
+            "沒有先進行規定的討論，不能表達依正常程序詳查。"
+          ],
+          [
+            "methodically",
+            "有條理地",
+            "題幹重點是跳過規定的討論，不是安排是否有條理。"
+          ],
+          [
+            "after deliberation",
+            "仔細討論後",
+            "題中明示沒有進行討論。"
+          ]
+        ]
+      }
+    }
+  },
+  "egalitarian": {
+    "studyExamples": [
+      [
+        "The assembly favored an egalitarian approach.",
+        "那場集會支持平等參與的做法。"
+      ],
+      [
+        "Their club follows an egalitarian rule: every member has one vote, regardless of wealth or seniority.",
+        "社團遵循平等原則，不論財富或資歷，每位成員都有一票。"
+      ]
+    ],
+    "pattern": "an egalitarian approach",
+    "register": "書面／正式",
+    "quiz": {
+      "cloze": {
+        "sentence": "The group took an ___ approach: newcomers and longtime members had equal say when projects were selected.",
+        "translation": "小組採平等做法：挑選專案時，新成員和資深成員有同等發言權。",
+        "reason": "地位或年資不同仍有一樣的決定權。",
+        "reviewedOptions": [
+          [
+            "elitist",
+            "菁英主義的"
+          ],
+          [
+            "hierarchical",
+            "階層分明的"
+          ],
+          [
+            "exclusionary",
+            "排他的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "elitist",
+            "菁英主義的",
+            "沒有把決定權集中給少數菁英。"
+          ],
+          [
+            "hierarchical",
+            "階層分明的",
+            "新進與資深成員並未因層級不同而有不同權力。"
+          ],
+          [
+            "exclusionary",
+            "排他的",
+            "沒有把新進成員排除在決定之外。"
+          ]
+        ]
+      }
+    }
+  },
+  "fatality": {
+    "studyExamples": [
+      [
+        "No fatality was reported after the accident.",
+        "事故後沒有通報死亡。"
+      ],
+      [
+        "The rescue report recorded one fatality and three injuries; all other passengers survived unharmed.",
+        "救援報告記載一人死亡、三人受傷；其餘乘客均安然生還。"
+      ]
+    ],
+    "pattern": "report a fatality",
+    "register": "書面／正式"
+  },
+  "temperament": {
+    "studyExamples": [
+      [
+        "The dog has a gentle temperament.",
+        "這隻狗的性情溫和。"
+      ],
+      [
+        "The guide's calm temperament helped her reassure nervous visitors even when the schedule suddenly changed.",
+        "即使時程突然改變，導覽員沉穩的性情也能讓緊張的訪客安心。"
+      ]
+    ],
+    "pattern": "a calm／gentle temperament",
+    "register": "一般用語"
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w=>{
+  const p=focusedLiveReview2215[senseKey(w)];
+  if(!p)return w;
+  const {quiz,...rest}=p;
+  return {...w,...rest,...(quiz?{quiz:{...w.quiz,...quiz}}:{})};
+});
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
