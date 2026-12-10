@@ -196,7 +196,7 @@ export const legacyStudyExamples = {
     "pattern": "finish + 工作",
     "register": "一般用語",
     "example": [
-      "I'll finish the dishes before I leave for work.",
+      "I'll finish washing the dishes before I leave for work.",
       "我會在出門上班前把碗洗完。"
     ]
   },
@@ -1734,6 +1734,126 @@ export const legacyStudyExamples = {
     "example": [
       "After years in abject poverty, the family finally moved into a home with clean water and a working stove.",
       "陷於極度貧困多年後，這家人終於搬進有乾淨用水和可用爐具的住所。"
+    ]
+  },
+  "abstract": {
+    "pattern": "an abstract concept",
+    "register": "一般用語",
+    "example": [
+      "Trust is an abstract concept.",
+      "信任是一個抽象概念。"
+    ]
+  },
+  "accompany": {
+    "pattern": "accompany + 人 + to + 地點",
+    "register": "一般用語；比 go with 正式",
+    "example": [
+      "I'll accompany you to the interview.",
+      "我會陪你去面試。"
+    ]
+  },
+  "accomplish": {
+    "pattern": "accomplish a goal / a task",
+    "register": "一般用語",
+    "example": [
+      "We accomplished our main goal.",
+      "我們達成了主要目標。"
+    ]
+  },
+  "accessory": {
+    "pattern": "an accessory for + 主商品",
+    "register": "一般用語",
+    "example": [
+      "That case is a useful accessory.",
+      "那個保護套是很實用的配件。"
+    ]
+  },
+  "administrator": {
+    "pattern": "a system / school administrator",
+    "register": "一般用語",
+    "example": [
+      "Ask the administrator to reset your access.",
+      "請管理員重設你的存取權限。"
+    ]
+  },
+  "admission": {
+    "pattern": "free admission / admission to + 場館",
+    "register": "一般用語",
+    "example": [
+      "Admission is free on Fridays.",
+      "星期五免費入場。"
+    ]
+  },
+  "accumulation": {
+    "pattern": "an accumulation of + 事物",
+    "register": "一般用語；偏書面",
+    "example": [
+      "Dust accumulation can block the vents.",
+      "灰塵積多了會堵住通風口。"
+    ]
+  },
+  "adaptive": {
+    "pattern": "an adaptive system / adaptive settings",
+    "register": "一般用語；技術文件常見",
+    "example": [
+      "This adaptive filter learns from background noise.",
+      "這個自適應濾波器會依背景噪音調整。"
+    ]
+  },
+  "adverse": {
+    "pattern": "adverse effects / adverse conditions",
+    "register": "偏正式",
+    "example": [
+      "The boat stayed in port because of adverse weather.",
+      "因為天氣狀況不佳，船留在港內。"
+    ]
+  },
+  "accustomed": {
+    "pattern": "be / get accustomed to + 名詞或動名詞",
+    "register": "一般用語；偏書面",
+    "example": [
+      "I'm accustomed to the morning traffic.",
+      "我已經習慣早上的車流了。"
+    ]
+  },
+  "aesthetic": {
+    "pattern": "aesthetic choices / for aesthetic reasons",
+    "register": "一般用語；設計與評論常見",
+    "example": [
+      "We changed the layout for aesthetic reasons.",
+      "我們出於美感考量改了版面。"
+    ]
+  },
+  "align": {
+    "pattern": "align A with B",
+    "register": "一般用語",
+    "example": [
+      "Align the mark with the center line.",
+      "把記號對準中心線。"
+    ]
+  },
+  "adorn": {
+    "pattern": "adorn A with B / A be adorned with B",
+    "register": "書面用語",
+    "example": [
+      "Hand-painted tiles adorn the fireplace.",
+      "手繪磁磚裝飾著壁爐。"
+    ]
+  },
+  "agile": {
+    "pattern": "an agile athlete / stay agile",
+    "register": "一般用語",
+    "example": [
+      "Agile cats can turn quickly in midair.",
+      "動作敏捷的貓可以在半空中迅速轉身。"
+    ]
+  },
+  "annex": {
+    "pattern": "annex a region / territory",
+    "register": "歷史及政治用語",
+    "example": [
+      "The empire sought to annex the valley.",
+      "帝國企圖吞併那片山谷。"
     ]
   }
 };
