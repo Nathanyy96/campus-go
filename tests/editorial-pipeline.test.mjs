@@ -128,3 +128,21 @@ test('大型同欄位詞庫減少重複欄名，重建物件和備用欄位不�
     assert.deepEqual((await import(data(s))).editorialRows,JSON.parse(JSON.stringify(mixed)));
   }
 });
+
+
+test('大型題庫只儲存一次完全相同的克漏字欄位，匯入保持原物件',async()=>{
+  const rows=Array.from({length:120},(_,i)=>{
+    const cloze={sentence:'Sentence for '+i+' with a gap ___ and no duplicated output.',
+      translation:'含一個空白的原創題目 '+i+'，譯文與頂層欄位一模一樣。',reason:'解題原因 '+i};
+    return {id:'sense:'+i,...cloze,quiz:{meaning:{...cloze,sentence:'Different ___ prompt '+i},cloze},optional:null};
+  });
+  const render=rows=>renderEditorialRuntime({rows,metadata:{},pending:[]});
+  const load=code=>import('data:text/javascript;base64,'+Buffer.from(code).toString('base64'));
+  const optimized=render(rows),wide=JSON.stringify(rows);
+  assert.match(optimized,/const clozeKeys/);
+  assert.ok(Buffer.byteLength(optimized)<Buffer.byteLength(wide)*0.92);
+  assert.deepEqual((await load(optimized)).editorialRows,rows);
+  const mismatch=[...rows.slice(0,119),{...rows.at(-1),reason:'另有用途的頂層解析'}];
+  assert.doesNotMatch(render(mismatch),/const clozeKeys/);
+  assert.deepEqual((await load(render(mismatch))).editorialRows,mismatch);
+});
