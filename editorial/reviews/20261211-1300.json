@@ -1,0 +1,3194 @@
+{
+  "status": "independently reviewed, isolated, not deployed",
+  "base": "a971b5d8a6a35e175a1b6a4f08c6ffb723289e81",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T13:00:00Z",
+  "summary": {
+    "reviewed": 262,
+    "questions": 524,
+    "reviewedQuestions": 524,
+    "counts": {
+      "approved": 169,
+      "corrected": 93
+    },
+    "pendingQuestionsInSubsequentFrozenBatches": 1696,
+    "checkContextsBefore": 54720,
+    "exactOr8TokenOverlap": 0
+  },
+  "batchCounts": {
+    "pool": {
+      "approved": 71,
+      "corrected": 24
+    },
+    "bread": {
+      "corrected": 28,
+      "approved": 51
+    },
+    "glass": {
+      "approved": 47,
+      "corrected": 41
+    }
+  },
+  "approvedProvenance": {
+    "original": 262,
+    "EnglishCue": 0,
+    "BSL": 0
+  },
+  "references": {
+    "pool": {
+      "rules": "https://www.worldaquatics.com/rules/competition-regulations",
+      "safety": "https://www.cdc.gov/drowning/prevention/summer-swim-safety.html"
+    },
+    "bread": {
+      "terminology": "https://www.kingarthurbaking.com/learn/guides/sourdough/glossary"
+    },
+    "glass": {
+      "prescription terminology": "https://aao.org/eye-health/glasses-contacts/how-to-read-eyeglasses-prescription",
+      "prism": "https://www.aao.org/eye-health/treatments/what-is-prism-correction-in-eyeglasses"
+    }
+  },
+  "rows": [
+    {
+      "senseId": "swim cap:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "泳帽收長髮、泳鏡不包髮；隊上紅帽與另一情境可分辨。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim goggles:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "泳鏡鏡片會起霧；中文改「起霧後，梅就看不清」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "nose clip:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鼻翼夾住／U 形線索成立，鼻夾非耳塞或鏡帶。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim trunks:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "彈性腰和長度單獨也可能是一般短褲，字義補明示下水。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "one-piece swimsuit:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "連體與比基尼對照；torso 的翻譯不用說包住整個身體。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "rash guard:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "防磨衣是水上用貼身上衣，粗糙板與磨腋下語境正確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool noodle:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "泡棉長條可彎，示例目前表明有人監督，非救生器具。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "kickboard:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "浮板在手前、踢腿訓練，絕非夾腿浮具；改「專心練踢腿」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pull buoy:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "浮具夾腿練划手，翻譯補出夾腿浮球，其他置於不同部位。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "flotation belt:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "腰間浮具和扣環能判斷；例句是教練核對，不表示可救生。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "water wings:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "橘色成對的「兩個水翼」英文數量用法不自然，改成一對並保留非救生告示。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swimming lesson:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "上課練吐氣／一對一安排，非比賽及置物櫃租借；譯「臉浸在水裡」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim instructor:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "看學員動作並指導，明確職務。保留中文。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lifeguard chair:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "高架座位讓救生員看兩端，和跳水板的用途不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "shallow end:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "腰深／肩在水面，較淺的一端；兩場景有差。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "deep end:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩端三和一公尺及觸底與否兩線索成立，非獨立戲水池。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "wading pool:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "蓄淺水可走，區別地面噴柱未蓄池；可接受。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "splash pad:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "無蓄水和地面噴柱區別戲水淺池；將「等」改「等孩子」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool deck:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "走道乾處與池緣長椅路段是池面外鋪面，非泳道。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool ladder:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "扶手可離水和不鏽鋼梯級，譯文自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "diving board:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "能彎曲彈起而非固定跳台；原語境可接受。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "diving well:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "高台專用深區與教學淺水相斥；不提供深度安全規則。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lane rope:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有浮體分泳道；分隔繩／水道繩用語皆自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "locker key:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有編號開櫃、歸還櫃檯，與代幣票證功能不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "locker room:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兼具置物、更衣，和票務池邊不同；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim team:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "加入代表學校比賽的隊伍，和上單堂課不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim meet:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "一場多泳式賽事，出賽項目時間表合義；把「泳池短程賽」改「短程游泳賽」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swimming lane:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩條浮繩劃定使用空間，與池畔和更衣室不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lap swim:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "允許持續游趟的開放時段；「不受打擾」僅為敘事期望。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "leisure swim:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "不以游趟為主、可陪家人戲水；詞義合用。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "false start:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "發令前起步可判搶跳，但不必一律停賽；改字義敘述不宣稱裁判停賽。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "heat sheet:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "組次、道次、預先安排使 heat sheet 有別於成績表。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "seed time:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "報名時提供舊成績供排組，非已完賽成績；明確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "split time:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "分段可以按長度或多個距離，語境為第三趟，不是最終時間。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pace clock:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "訓練時鐘看紅針出發；時鐘與離牆姿勢分開。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "stroke rate:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "頻率固定時間、完整划水週期，比 stroke count 清楚。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "stroke count:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "固定距離下總次數，不一定是每分鐘；譯文同原意。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "taper:precompetition-recovery-phase",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "賽前減量保留強度區段，與完全停訓不同；「短時間維持比賽配速」較順。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "individual medley:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "個混單一選手蝶仰蛙自由順序查核；「交棒」可用於接力交接。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "medley relay:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "混合接力四泳式順序切合；非單人包辦，保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "backstroke:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "朝天花板及交替划手符合仰式；兩例各有場景。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "breaststroke:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同步蛙踢有滑行；不教競賽規則。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "butterfly:swimming-stroke",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同步回臂海豚踢對比三種其他泳式；「從水面上回到前方」採自然用法。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "freestyle:swimming-event",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "自由式不等於專指捷泳；共存兩詞頭，第二例改自然賽會敘事情境。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "front crawl:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "自由式項目與捷泳動作分開，仰式不面朝下。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dolphin kick:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙腿同步＋波浪明確，與蛙腳和交替踢不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "flutter kick:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "一上一下輪流，非雙腳同步；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "flip turn:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "前滾翻後雙腳踩牆；與開放式轉向的動作不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "open turn:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "開放轉身非一律只可一手，分清敘事是一手、蝶蛙規則不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "two-hand touch:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "兩手同時觸壁；克漏翻譯補原選項指向。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "touchpad:electronic-swim-timing-board",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "電子觸板記時間，不是顯示板或手動碼錶；保留不同既有義。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "backstroke flags:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "仰式看上方旗提示距池壁，不必說明特定公尺數。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "streamline position:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "窄長體位與團身相反，「伸長收窄」宜「把身體伸直、收緊」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "push off the wall:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙腳借牆推進，非單手碰壁；不改一般敘事。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim a lap:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩題各自交代 lap 計算方式，不強稱一去一回唯一定義。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lap counter:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同個設備可計圈或游趟，例句跨度合適。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "warm-up lane:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "賽前易游熱身處，與看台無關；統一中文泳道稱呼。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "cool-down swim:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "主訓練後降強度收操，非跑步暖身或計時競速。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "interval training:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "工作與恢復段交錯，跑／騎的題目不重複泳訓例句。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "send-off time:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "由出發到出發，不從到達才開始；例句合。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool skimmer:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "固定水線浮物裝置與撈網義可同詞說明，非池底排水。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "backwash:reverse-water-flow-through-filter",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "meaning",
+        "other"
+      ],
+      "reason": "兩道題原本要求名詞，但詞條標動詞；改成用原動詞的試句及動詞選項。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "recirculation:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "處理後導回原循環，非蒸發與排水；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "chloramine:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "化合物類與單一一氯胺正確；字義題句法改自然為生成類別。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "free chlorine:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "未形成結合氯才是游離；保留學術讀值語境，不談配方。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "combined chlorine:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "結合成氯胺與游離分欄；總量不是兩者之一。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "chlorination:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "加氯處理非除氯或充氣，解析「中文指」移除。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "water turnover:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "累計一池體積不保證每滴水循環；保留這項重要限制。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "deck drain:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "池畔鋪面排水與池內攔浮物不同；中文自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lane etiquette:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "尊重同道者的習慣，不把個別泳池規定當所有泳池通用。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "circle swim:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "共用時去回走不同側；通知內容定位是這家泳池規定。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "split the lane:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "選手來回固定自己半邊，確實不同於方向分流。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "admission wristband:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "付費者手腕佩帶入場憑證，和置物櫃鑰匙功能不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool pass:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "月票／預付場次是入場憑證；同義中文可統一「入場證」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool rules:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "場所張貼禁止與要求，不是時刻或價格。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "non-slip surface:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "濕面材質提高抓地力；不把 non-slip 當絕對防滑保證。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "poolside shower:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "獨立池畔淋浴設備；移除翻譯重複「走幾步到池邊」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "get your feet wet:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "先小規模體驗而不是放棄，與 test the waters 分看「獲初步經驗／測反應」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "make a splash:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一鳴驚人而非保持低調；影展例句和字義題情境偏近，換短題情境。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "test the waters:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩題焦點都是測反應，不只是了解如何做；和 get your feet wet 區分。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "out of your depth:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "案件與資料庫均只測語言能力超出，不提供報稅或修復指示。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "tread water:maintain-position-while-floating",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "字義是原地踩水，不向任一池壁移動；與抽象停滯區別。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "headcount:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "數現場人數與點名確認是兩種行為，譯文統一「清點人數」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "swim buddy:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "游泳夥伴不是救生員；例句保留有受訓人員監督。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "shower stall:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有私人淋浴、排水、簾子，和廁所隔間不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "family changing room:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "照顧陪同更衣與私人空間，詞條不假定各地制度。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pool closure:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "修理期間封閉而後重開，不是延長時間或新池啟用。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "make-up lesson:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "替代錯過課程，不是「加考」；錯因改貼合分級測驗等選項。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "entry fee:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同一用語觀眾入場與選手報名依情境；題幹分開。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "spectator area:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "觀賽區與場地水道、熱身區分開；可接受。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "wall clock:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "掛牆顯示時刻，非運動碼表與游趟計數器。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "competition pool:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "正式競賽設備與戲水區不同；翻譯簡化「進入通往」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "running dive:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "助跑再起跳入水、非立定；保留影片和比賽語境，不作安全建議。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "relay exchange:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "前後棒時點，不是個別棒速，符合交接。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "in-water start:main",
+      "entrySnapshot": "e3e9f5de2b5a0f3e2676967938143649211e2b3f",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "reviewSlice": "pool-0700",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已在水裡扶牆就位、非跳台出發；例句仰式可核。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bakery counter:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "櫃檯查收點餐與收款兩情境，補出「麵包店」可避免過寬。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bread knife:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "鋸齒切硬皮，其他工具不合；例句刀刃平滑的刀略拗。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "loaf:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "loaf 不必未切才是完整單位，詞義放寬，題目保留整條未切線索。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "day-old bread:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "前一天烤／昨天販售折扣，題譯是隔夜不是變質。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "butter the toast:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "先抹奶油再加果醬，照情境，工具用抹刀更口語。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "thick-cut toast:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與薄片比較及三公分食譜使厚度明確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dinner roll:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "小圓餐包放佐餐，用品／沙拉都不是；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "sandwich bread:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "均勻切片作便當，繁中避免「三明治用的麵包」重複。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bread basket:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "餐包傳遞與舖襯的小籃，區別其他餐桌物品。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "paper bread bag:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "紙製袋裝麵包而非硬盒；兩例場所不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "slice a loaf:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "切一條成多片，切不是撕或只切半；語句自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "one slice each:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "人數等同片數配一人一片；不是人人取全部。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "crusty bread:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "外皮裂響／firm exterior，將題目中文寫成咬得到的酥脆感。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "soft crust:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "柔軟可彎與不愛脆兩線索；硬外皮選項反向。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "可塑生麵團而非糖漿或成品，克漏的中文原譯反覆「麵團」可精簡。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "knead by hand:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "手反覆揉與不用機器相對，保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "shape the loaf:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "烘烤前把生麵整理成長條；現有用法 shape loaf before baking 合理。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "loaf pan:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "長方高深烤盤與平盤區別；脈絡確定。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "cooling rack:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "用網架散熱底面，與實心砧板不同；fresh air 宜普通「空氣」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bakery window:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "店外可見、展示麵包或蛋糕，非烤箱窗。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "breadcrumbs:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "燕麥亦可作裹料，字義原題有歧義；補是磨碎的麵包並保留產物差異。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "slice the crusts off:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "要留餡而切掉褐色邊，與切半或加料不同；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dough scraper:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "能刮起又分切麵團，非攪拌鉤或篩。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dough hook:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "攪拌機勾形配件用於揉麵，過厚麵團中文更自然「較紮實」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "punch down the dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "meaning"
+      ],
+      "reason": "已發麵團輕按排部分氣體；去除敲碗的奇怪線索及補克漏翻譯。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "work in the butter:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "分次揉入，原短句過於指令式但符合字義；長例「不會剩下一大塊一大塊」較口語。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "cover the bowl loosely:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鬆布蓋、不密封；保留相對封緊的線索。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "work surface:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "可置物作業的平面，不限廚房；「做活」改成備料或操作。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "set a kitchen timer:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "先設定倒數提醒，字義加入計時用途而非單靠接電話。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "flatten the dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "麵團壓薄／扁圓，中文用「雙手手掌」或「用手掌」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bake in small batches:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "八個一批相較四十個一次，清楚區別分批。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "check for doneness:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "外觀上色不等於內熟，僅保留用語，不提供食品最低溫度。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bread flour:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "高蛋白小麥粉做酵母麵包，bread flour 不等於任何國家規格，翻譯保留台灣通稱。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "whole-wheat flour:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "全粒磨粉含胚芽麩皮，白粉與澱粉區分正確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "a pinch of yeast:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "手指捏一撮與大匙及其他原料，有清晰量詞教學。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bake until golden:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "表面金黃是食譜的外觀指示，不宣稱僅憑上色保證熟透。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "prick the dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "用叉尖戳小洞而非切長口，語意清楚。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "brush with egg wash:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "題幹原本 soft brush 重複動詞且缺受詞；改從用途情境切入，保留不加粉／沾蛋。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "egg wash:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "刷在未烤表面的蛋液，不是奶油霜／糖漿；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "sourdough starter:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "酸種酵頭可持續餵養；繁中「活菌種」可「發酵菌種」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "active dry yeast:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "活性乾與即發是不同標示；字義題需明確給活性乾標示以區分即發。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "instant yeast:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "即發和活性乾不理應只用溶解語境辨；兩題重點放明確標記。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "enriched dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "含蛋奶油脂的麵團與 lean dough 對比；改字義繁中去掉「是富含配料的麵團」尾巴重複。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lean dough:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "少油糖是一般，四成分為這份食譜，非要求所有 lean dough 只有四樣。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "gluten development:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "蛋白網絡建立看延展性，但不把能拉薄等同已充分發酵。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "divide into equal portions:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "等份可按重量，譯文用「分成等份」，不重複平均。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "stretch and fold:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "拉起摺回不切，辨別伸展折疊與切分；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "brush off the excess flour:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "多餘乾粉用刷子去除，不是再撒；烤盤浮粉不是唯一烘焙做法。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "seam side down:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "接縫朝下是布料也能用的同義方位；曾作既有用語的清查，若同義則暫緩。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "crumb:interior-structure-of-bread",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "crumb 內部整體結構，與碎屑不同；合用雙語，但修「外皮裡面」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "oven spring:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "入爐剛開始快速膨脹，不是鬆弛、整形或出爐；例句自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "open crumb:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "孔洞開而可見；「孔洞鬆開」改「較疏鬆且有明顯孔洞」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "tight crumb:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "孔洞細密與明顯大孔對照，緊密不必暗指濕重。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "proofing basket:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "最後發酵支撐整形麵團，不用來烘烤；banneton 列別稱。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "baker's percentage:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "麵粉總重一百為分母，不是全部總重；定義無誤。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "fold in the inclusions:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "inclusions 是果仁等配料，摺進去而非成品灑上；兩個題幹明確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "proof:let-dough-rise-before-baking",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "proof 是發酵動詞，原夾一個名詞干擾項換成可放入同一語法位置的動詞。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bulk fermentation:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "整批未分割的發酵，與 final proof 分開；克漏繁中不用「整批第一次主要發起」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "final proof:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "整形後入爐前最後發酵，不是中間休息；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "overproofed:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "超過理想發酵，不預設所有外觀皆相同；譯文自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "underproofed:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "太早進爐／未漲夠，不暗示從切面可單獨診斷。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "windowpane test:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "透光且不破是觀察延展性，不是烤箱校正；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "dough hydration:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "水重除以粉重符合 bake percentage 練習，和環境濕度不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "boule:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "boule 圓形，中文「圓得像球」可以更自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "batard:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "batard 短胖橢圓，bâtard 另列拼法；新詞頭不與 boule 合併。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lame:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "刀片入爐前劃生麵，和 lame 既有形容詞不同，別用詞義互混。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bench rest:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "預整形和最後整形之間暫置，不是成形後 proof。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "preshape:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "粗整還要再做最後外形，兩題明確；例句保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "autolyse:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "混粉水靜置，典型不先加鹽酸種，避免套用廣義別家用法。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "preferment:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "另發一部份再加整批，區別表面裝飾；例句「香氣」可改「有香味」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "poolish:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "等重粉水與少量酵母的常見波蘭種用法；非湯種或偏硬麵種。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "biga:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "義式麵種常見偏硬但並非固定；克漏翻譯應顯示中文詞義。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "levain:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "一次分養與留母種的語境清楚，不主張各地術語界線完全相同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "couche:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "發酵布擋側移，濕粉狀態不臆測；因主角是布而非麵團，保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "tangzhong:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "加熱粉液成糊後放涼，和預發酵麵種切分；不規定具體溫度。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "split a roll open:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "餐包沿一側剖而不必切斷，是撐開夾餡的用法。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "a heel of bread:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "最外端切片非掉屑；「麵包頭尾那片」比「端片」口語。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "take the cake:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "被比其他案例更誇張，諷刺語域明確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "half-baked:main",
+      "entrySnapshot": "0e1e50f0e048e5148d519a5f4961e61106edc3ba",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "reviewSlice": "bread-0730",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "欠時程與預算的草率想法，是比喻義而非烤不熟。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "glasses case:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "硬殼收起折好的眼鏡、能扣緊；兩題不是布或固定帶。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens cloth:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "超細纖維布擦鏡片；改「放到我眼鏡下面」為拿給我這個更自然用途。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "glasses strap:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "布帶接兩邊鏡腳，奔跑與划船的情境都合理；「頭後方」簡化。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "glasses chain:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "金屬鍊環讓眼鏡垂掛，與布質固定帶語義不重複。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "nose pad:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "直接貼鼻側的墊片和支架不同，優化「戳到鼻側」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "eyeglass frame:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "框裂兩片都掉落線索奇怪；改同一位置裂開導致左片脫落。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "plastic frames:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "醋酸纖維塑膠是材質示例，換掉一道裂縫「露出材質」因果不自然句。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "metal frames:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鈦與不鏽鋼按材質都是金屬，與造型非同一概念。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "wire frames:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "薄金屬線比一般金屬框更具形狀特徵，並不是無框。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "rimless glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "直接穿孔固定鏡腳和鼻橋、無環繞邊框；不暗示每款都同一接法。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "reading glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "閱讀與看遠對照，中文「手臂長度內」改「伸手可及」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "safety glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "護目用途及耐衝擊實例，不建議任一眼鏡就能防護。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "sports glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "運動中戴得穩固定帶，與處方度數無關；「隊袋」改運動袋。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "clip-on sunglasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "clip-on 是夾在原眼鏡上遮陽，中文「防曬鏡片」可誤認自動阻 UV，改遮陽。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "flip-up lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鏡片靠鉸鏈上掀及下翻；克漏提「前一句」屬跨題錯因，修正。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "tinted lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "灰色的有色鏡片語詞重複，改「帶固定灰色的鏡片」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "clear lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不改眼妝原色，colourless 指顏色不是能辨識度，保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "prescription glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "處方眼鏡左右各依資料，與所謂現成 costume rack 分明。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "nonprescription glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "現成未依個人處方，可含沒有度數或等度數閱讀鏡，不等於必然平光。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "look over your glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "抬眼從眼鏡上緣而非經鏡片，動作匹配。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "slide down your nose:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "眼鏡從鼻樑到鼻尖而非霧或框裂；改醫材因果語氣為當事例。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "push your glasses up:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "用手指把眼鏡推上，沒拿下也不是只擦拭。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "try on frames:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "在購買之前戴上比較鏡框，和訂購替換鏡片不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "wipe the lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "折布擦掉兩面的指痕；翻譯不要讓「兩側鏡片」被理解成左右眼才是兩面。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "smudge the lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "油印可擦去與永久刮痕，兩題明顯。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "scratch the lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「鬆散的鑰匙」不口語，改成和沒收好的鑰匙放同口袋。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "loose hinge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鬆的是鏡腳折合部位，非鏡腳彎或鏡片；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "spare pair:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "備用的一副，眼鏡之外也可手套／鞋；通用詞條。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "frame bridge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "跨在鼻樑連左右前框，不是柔軟鼻墊。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "half-rim glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "一部份有硬框、底下可用固定線，與無框全框不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "full-rim glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "連續一整圈含底緣，詞義與前兩種不重疊。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "adjust the nose pads:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調接觸鼻子的小墊片，與向耳朵伸的鏡腳不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "tighten the hinge screw:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "螺絲快脫落與螺絲起子說明鎖緊，不是拆掉或調別處。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "spectacle lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "spectacle lens 是正式常見合成詞，例為單片，非鼻墊或鉸鏈。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "demo lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有標誌的展示鏡片被拆除，不按顧客度數；兩題均吻合。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens edge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "外圍缺角比中央光學點，例與簡圖都自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens thickness:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "前後表面距離即厚度，與正面一樣寬的對照足夠。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens cleaning spray:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "按壓瓶和清指紋明示噴霧；液態噴霧中文可簡化。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bridge width:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鼻橋寬不是左右鏡片總寬；作一般商店標示解讀，不當醫療量測。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "temple length:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "每側鉸鏈到尾端沿腳量；「最長的數字」改「數值最大」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "take your glasses off:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "臉上眼鏡移到架或手上，正確是摘掉。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "put your glasses on:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "原本沒戴要放臉上，與取下或不用摘推上對比；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "glasses fog up:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "潮濕與小水珠起霧，因目標含 glasses 前面加 your 語法可通。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "wipe away a smudge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "擦掉可清的指印；玻璃門及鏡面不只眼鏡，維持通用。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "temple tip:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鏡腳末尾或軟套都是用法；兩題特指軟尾套，保留精確詞義。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens width:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "單片水平尺寸而鼻橋不變，標記清楚。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "spring hinge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "會往外張再回彈屬眼鏡義，和一般門彈簧鉸鏈用法比較，看是否同義入口。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "gradient tint:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "連續淺深過渡，焦糖色描述具體；兩題非全部同色。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "mirror coating:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "外側鏡面強反射與抗反射相反；語境正確。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "scratch-resistant coating:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "scratch-resistant 不等於 scratchproof，兩題都保留此限制。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "anti-reflective coating:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "減少表面反射，不是把所有眩光消除；範例表面選定。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "polarized lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "旋轉偏光材料眩光改變，不是單純深色；不把偏光等同 UV 阻隔。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "photochromic lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "會隨光變色而不是固定染料，室內回復速度未泛化。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "progressive lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "遠中近度數連續、無清楚分界，與雙／三焦線型分開。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bifocal lenses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "遠近兩區有分段；避免每種雙焦都同距離規格。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "trifocal lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "近中遠三段，問中段電腦只是範例。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "single-vision lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "全片一組配鏡設計的度數，非沒有散光；保留。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "high-index lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "比較是在相同度數與設計條件，可薄非一定薄；器材說明非醫療。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "aspheric lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "至少一面不是單一球面，並未把兩面皆非球當定義。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "bifocal segment:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "小近用區是分區，不是整片；double-focus 改為標準 bifocal。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pupillary distance:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙眼中心間距，和各眼到中線、鼻橋宽與頂點距離區隔。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "optical center:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "單焦教學例明確稜鏡值為零；避免擴大所有多焦或含稜鏡配置。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens blank:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "尚未磨邊合框的圓片，不必假定已有所有面加工。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens edger:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "磨掉外緣以配合輪廓，不是描框或驗度；描述設備不教操作。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "edge polish:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "只改邊緣亮度和質感非整圈輪廓，與倒角不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "eyewire:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "金屬框圈環繞且固定，和不直接圍鏡片的端片分明。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "endpiece:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "連接前框與鉸鏈的結構部位，可以不裝飾，克漏改描述承力銜接而非「裝飾片」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "nose pad arm:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "支架連框與鼻墊，少數中文構詞「鼻墊支架」也可；保留支臂。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "keyhole bridge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "鑰匙孔形上圓下窄，缺口不是在鏡片本體；「兩片」改「兩側」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "double bridge:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "兩道橫桿連左右框這是聯繫關係，不是兩者彼此相接。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens groove:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "半框固定線埋入邊緣凹槽，並非任何鏡片上的凹位；兩題自然。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "fitting height:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "戴上才量垂直定位，並非單一標準近用高度，兩題有上下方向。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "hydrophobic coating:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "水珠易聚，而非抗水絕對保證；實驗描述成立。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "oleophobic coating:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "手油附著減少，不以疏油一詞保證不留指紋；中文「上膜」改「鍍膜」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "prism lens:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "教學演示稜鏡使光偏轉；成品鏡片可以同時有屈光力，不應一概宣稱不改焦。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "prism base:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [],
+      "reason": "尖端對側寬而厚，非用於所有處方的實際方向測量。繁中補台灣慣用「底向」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lens decentration:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "光學中心相對幾何中心的偏移；「外側」與方向及數值符合。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "vertex distance:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鏡片後頂點到角膜前端，和瞳距等分開；中文「最近點」保守精確化。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "pantoscopic tilt:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "側視鏡面相對垂直，與水平包覆角區分。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "lensmeter:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "驗度儀驗鏡片非眼睛視力，中文「驗量」改「量測」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "monocular pupillary distance:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "單眼中心量到中線，與雙眼水平間距分開；詞義雙重「的」修順。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "optical power:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "屈光度為屈光力單位；物理例不能對戴用者下建議。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "face-form angle:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "俯視面形包覆斜角與前傾側視不同。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "through the lens of:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "比喻從可及性或移民分析，accessibility 改「無障礙使用」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "rose-colored glasses:main",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "理想化而忽略缺點；玫瑰色不查眼鏡光學；「防窺屏幕」改防窺螢幕。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "come into focus:become-sharp-or-visible",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "比喻以外裸實際格線對焦清楚，修「逐漸對焦」成「慢慢變清楚」。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "come into focus:become-clear-to-understand",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "透過證據越來越能理解，不是畫面視覺變清。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    },
+    {
+      "senseId": "temple:side-arm-of-eyeglasses",
+      "entrySnapshot": "cbec9ac27becb213888ef36aca3b4e9c9af21966",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "reviewSlice": "glass-0800",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "鏡腳整根而非耳後的腳套；保留既有神殿與太陽穴。",
+      "naturalLanguageCheck": "逐義檢查雙語例句、繁中語序、兩道題目和選項；必要修訂見欄位。"
+    }
+  ],
+  "carryForward": "Next untouched starting Q0830 cash/coins and Q0900 laundry; no product QA outside the scheduled time.",
+  "limitations": "Similarity checks only against the two accessible frozen runtime corpora and this intake, not a global plagiarism guarantee. Terminology checks only, not individual professional advice. No supplemental rows submitted in the three frozen packs.",
+  "pending": [
+    {
+      "batch": "20261211-0830",
+      "questionSnapshot": "ab89ab3c9c4077ad0d18c5002008b0ecad2c841f",
+      "senses": 92,
+      "questions": 184,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0900",
+      "questionSnapshot": "74767f28a8a76b8792ee3b9bd03b9614d3e3ee54",
+      "senses": 96,
+      "questions": 192,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0930",
+      "questionSnapshot": "91c294eabe56506198d5ca11cd9c76d92c21607d",
+      "senses": 98,
+      "questions": 196,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1000",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "senses": 100,
+      "questions": 200,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1030",
+      "questionSnapshot": "5a4276755e28d60e5cbd4b601fed7223a218e366",
+      "senses": 95,
+      "questions": 190,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1100",
+      "questionSnapshot": "e604c29b8f1f8ab5e72f5ce15bcb65885668aacf",
+      "senses": 94,
+      "questions": 188,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1130",
+      "questionSnapshot": "f2de3b94821d5bc9776731fc78cdb2277ef43159",
+      "senses": 94,
+      "questions": 188,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1200",
+      "questionSnapshot": "768ef85f4be3f731a6ff4d00a33138b003a90906",
+      "senses": 100,
+      "questions": 200,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1230",
+      "questionSnapshot": "d7e65af5d5d3b4877bf54a6743d1147e1a40ab86",
+      "senses": 79,
+      "questions": 158,
+      "status": "pending"
+    }
+  ]
+}

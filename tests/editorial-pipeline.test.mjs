@@ -146,3 +146,19 @@ test('大型題庫只儲存一次完全相同的克漏字欄位，匯入保持�
   assert.doesNotMatch(render(mismatch),/const clozeKeys/);
   assert.deepEqual((await load(render(mismatch))).editorialRows,mismatch);
 });
+
+test('13:00 editorial audit preserves the action, technique and hardware distinctions', async () => {
+  const wb=await import('../word-bank.js');
+  const index=new Map(wb.words.map(w=>[wb.senseKey(w),w]));
+  const back=index.get('backwash:reverse-water-flow-through-filter');
+  assert.ok(back);assert.match(back.quiz.cloze.sentence,/___ the filter/);
+  assert.match(back.quiz.cloze.reason,/相反/);
+  assert.equal(wb.choicesFor(back,'cloze')[0][0],'backwash');
+  const crumbs=index.get('breadcrumbs:main');
+  assert.match(crumbs.quiz.meaning.sentence,/crushing several slices of dry bread/);
+  const flip=index.get('flip-up lenses:main');
+  assert.doesNotMatch(flip.quiz.cloze.reason,/前一句/);
+  assert.match(flip.quiz.cloze.reason,/鉸鏈/);
+  const calc=index.get('stroke rate:main');
+  assert.equal(wb.choicesFor(calc,'cloze')[0][1],calc.zh);
+});
