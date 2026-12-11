@@ -11270,7 +11270,821 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview1615 = {
+  "era": {
+    "studyExamples": [
+      [
+        "That era ended abruptly.",
+        "那個時代突然結束了。"
+      ],
+      [
+        "The museum traces the era before electric lighting, when homes relied on candles and oil lamps.",
+        "博物館追溯電燈出現之前、人們靠蠟燭和油燈照明的時代。"
+      ]
+    ],
+    "pattern": "during an era；the era of + 名詞",
+    "register": "一般用語"
+  },
+  "error": {
+    "studyExamples": [
+      [
+        "I noticed an error on the map.",
+        "我發現地圖上有一處錯誤。"
+      ],
+      [
+        "The report listed 205 participants instead of 250 because of a typing error.",
+        "報告因打字錯誤，把二百五十位參與者寫成二百零五位。"
+      ]
+    ],
+    "pattern": "make / correct an error",
+    "register": "一般用語"
+  },
+  "exceed": {
+    "studyExamples": [
+      [
+        "Don't exceed the room's capacity.",
+        "人數不要超過這個房間的容納上限。"
+      ],
+      [
+        "The bag must not exceed 20 kilograms, or the airline will charge an extra fee.",
+        "行李不得超過二十公斤，否則航空公司會加收費用。"
+      ]
+    ],
+    "pattern": "exceed a limit / budget",
+    "register": "一般用語"
+  },
+  "exclude": {
+    "studyExamples": [
+      [
+        "Exclude empty cells from the count.",
+        "不要把空白儲存格算進去。"
+      ],
+      [
+        "The survey will exclude incomplete responses so that only fully answered forms are counted.",
+        "調查將排除未填完的回覆，只計入所有問題都答完的表單。"
+      ]
+    ],
+    "pattern": "exclude A from B",
+    "register": "一般用語"
+  },
+  "executive": {
+    "studyExamples": [
+      [
+        "A senior executive approved the plan.",
+        "一位高階主管核准了這項計畫。"
+      ],
+      [
+        "As the senior executive responsible for finance, she reported directly to the company's CEO and ran a department of forty people.",
+        "她是負責財務的高階主管，直接向公司執行長報告，並管理一個四十人的部門。"
+      ]
+    ],
+    "pattern": "a senior executive；an executive at + 公司",
+    "register": "一般用語"
+  },
+  "expand": {
+    "studyExamples": [
+      [
+        "The clinic expanded its weekend service.",
+        "那間診所擴大了週末的服務。"
+      ],
+      [
+        "The library plans to expand its reading area by opening two additional rooms.",
+        "圖書館計畫再開放兩個房間，以擴大閱讀區。"
+      ]
+    ],
+    "pattern": "expand a service / an area",
+    "register": "一般用語"
+  },
+  "expenditure": {
+    "studyExamples": [
+      [
+        "The town reduced its expenditure on lighting.",
+        "鎮上減少了照明支出。"
+      ],
+      [
+        "The detailed budget shows that expenditure on building repairs totaled $60,000 last year.",
+        "詳細預算顯示，去年的建物修繕支出共六萬美元。"
+      ]
+    ],
+    "pattern": "expenditure on + 項目；reduce expenditure",
+    "register": "一般用語"
+  },
+  "outlook": {
+    "studyExamples": [
+      [
+        "The outlook for spring hiring remained uncertain.",
+        "春季招募的前景仍不明朗。"
+      ],
+      [
+        "The annual report says the economic outlook is improving, projecting rising demand next year.",
+        "年報說經濟前景正在改善，預估明年的需求會增加。"
+      ]
+    ],
+    "pattern": "outlook for + 項目；a bright outlook",
+    "register": "一般用語"
+  },
+  "outstanding": {
+    "studyExamples": [
+      [
+        "Two invoices are still outstanding.",
+        "還有兩張發票沒付清。"
+      ],
+      [
+        "Please pay the outstanding balance of $42 shown on the invoice, since that amount is still owed.",
+        "請支付發票所列尚未付清的四十二美元餘額。"
+      ]
+    ],
+    "pattern": "an outstanding bill / balance",
+    "register": "一般用語"
+  },
+  "pamphlet": {
+    "studyExamples": [
+      [
+        "We handed out pamphlets about the walking route.",
+        "我們發了介紹散步路線的小冊子。"
+      ],
+      [
+        "At the welcome desk, a short printed pamphlet explains the museum's main exhibits and hours.",
+        "在服務臺，一份簡短的印刷小冊子介紹博物館主要展覽與開放時間。"
+      ]
+    ],
+    "pattern": "hand out / pick up a pamphlet",
+    "register": "一般用語"
+  },
+  "portfolio": {
+    "studyExamples": [
+      [
+        "Her portfolio includes three ceramic designs.",
+        "她的作品集裡有三件陶藝設計。"
+      ],
+      [
+        "The applicant brought a portfolio of design work containing drawings, mockups and finished posters.",
+        "申請者帶來設計作品集，裡面有草圖、模型和完成的海報。"
+      ]
+    ],
+    "pattern": "a portfolio of work；submit a portfolio",
+    "register": "一般用語"
+  },
+  "postage": {
+    "studyExamples": [
+      [
+        "I'll cover the postage for the samples.",
+        "這些樣品的郵資由我負擔。"
+      ],
+      [
+        "Before mailing the parcel, check whether the stamps cover the full postage charged by the postal service.",
+        "寄包裹前，請確認郵票的面額足以支付郵局收取的全額郵資。"
+      ]
+    ],
+    "pattern": "pay for / cover the postage",
+    "register": "一般用語"
+  },
+  "promptly": {
+    "studyExamples": [
+      [
+        "The clerk corrected the receipt promptly.",
+        "店員很快就把收據改好了。"
+      ],
+      [
+        "Please reply promptly, ideally within an hour, so we can confirm the booking before the deadline.",
+        "請儘速回覆，最好在一小時內，好讓我們趕在期限前確認訂位。"
+      ]
+    ],
+    "pattern": "reply / act promptly",
+    "register": "一般用語"
+  },
+  "radius": {
+    "studyExamples": [
+      [
+        "The circle's radius is seven centimeters.",
+        "這個圓的半徑是七公分。"
+      ],
+      [
+        "The engineer measured the circle's radius from its center to a point on its outer edge.",
+        "工程師從圓心量到圓周上的一點，得出這個圓的半徑。"
+      ]
+    ],
+    "pattern": "measure the radius；the radius of a circle",
+    "register": "一般用語"
+  },
+  "rational": {
+    "studyExamples": [
+      [
+        "They looked for a rational explanation.",
+        "他們試著找一個合理的解釋。"
+      ],
+      [
+        "Rather than making a choice out of fear, she made a rational decision based on costs and evidence.",
+        "她沒有因恐懼就下決定，而是根據成本與證據做出理性的選擇。"
+      ]
+    ],
+    "pattern": "a rational decision；a rational explanation",
+    "register": "一般用語"
+  },
+  "residue": {
+    "studyExamples": [
+      [
+        "The tape left a sticky residue.",
+        "膠帶留下一層黏黏的殘膠。"
+      ],
+      [
+        "After the water evaporated, a white residue of salt remained at the bottom of the dish.",
+        "水蒸發後，皿底留下一層白色的鹽殘留物。"
+      ]
+    ],
+    "pattern": "leave a residue；a sticky residue",
+    "register": "一般用語"
+  },
+  "rotation": {
+    "studyExamples": [
+      [
+        "Mark the disc after one full rotation.",
+        "圓盤轉完一整圈後，在上面做個記號。"
+      ],
+      [
+        "The demonstration shows how the Earth's rotation around its own axis produces day and night.",
+        "示範說明地球繞自身軸線自轉，如何造成白天與黑夜。"
+      ]
+    ],
+    "pattern": "rotation about an axis；one complete rotation",
+    "register": "一般用語"
+  },
+  "scatter": {
+    "studyExamples": [
+      [
+        "The child scattered petals across the steps.",
+        "小朋友把花瓣撒在台階上。"
+      ],
+      [
+        "A gust of wind can scatter loose papers across the courtyard in seconds.",
+        "一陣風幾秒內就能把散放的紙吹得滿庭院都是。"
+      ]
+    ],
+    "pattern": "scatter A across / over B",
+    "register": "一般用語"
+  },
+  "selective": {
+    "studyExamples": [
+      [
+        "The editor is selective about which photos to use.",
+        "編輯會仔細挑選要用哪些照片。"
+      ],
+      [
+        "The process is highly selective, removing only the blue dye and leaving the other colors unchanged.",
+        "這個流程具有高度選擇性，只去除藍色染料，其他顏色保持不變。"
+      ]
+    ],
+    "pattern": "be selective about + 事項",
+    "register": "一般用語"
+  },
+  "soluble": {
+    "studyExamples": [
+      [
+        "Sugar is soluble in water.",
+        "糖可溶於水。"
+      ],
+      [
+        "The powder is soluble in water: after stirring, it dissolves completely without any grains left.",
+        "這種粉末可溶於水，攪拌後會完全溶解，不留任何顆粒。"
+      ]
+    ],
+    "pattern": "soluble in + 溶劑",
+    "register": "一般用語"
+  },
+  "tantamount": {
+    "studyExamples": [
+      [
+        "Missing that final payment is tantamount to forfeiting the reservation under the venue's rules.",
+        "依場館規定，沒付最後一筆款項就等於放棄預約。"
+      ],
+      [
+        "Turning off the only booking channel is tantamount to closing the business to new customers.",
+        "關掉唯一預訂管道，實質上等於不再接待新顧客。"
+      ]
+    ],
+    "pattern": "be tantamount to + 名詞或動名詞",
+    "register": "一般用語"
+  },
+  "telltale": {
+    "studyExamples": [
+      [
+        "A telltale trail of flour ran to the pantry.",
+        "一條麵粉痕跡一路通到食品櫃，洩露了有人去過那裡。"
+      ],
+      [
+        "The wall had the telltale brown ring of a water leak, even though the pipe itself was hidden.",
+        "雖然水管藏在牆後，牆上那圈褐色痕跡顯然露出漏水的跡象。"
+      ]
+    ],
+    "pattern": "a telltale sign / mark",
+    "register": "一般用語"
+  },
+  "pay back:return-borrowed-money": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Can you ___ the money your cousin lent you?",
+        "translation": "你能把表親借給你的錢還給他嗎？",
+        "reason": "lent you 表示之前借款，現在要歸還。",
+        "optionFeedback": [
+          [
+            "borrow again",
+            "再借一次",
+            "再借一次會增添欠款，不是還錢。"
+          ],
+          [
+            "keep",
+            "留下",
+            "把錢留下就沒有把借款交還。"
+          ],
+          [
+            "pay back",
+            "報復；讓某人為先前的行為吃苦頭",
+            "這裡談的是還錢，不是報復對方的行為。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "borrow again",
+            "再借一次"
+          ],
+          [
+            "keep",
+            "留下"
+          ],
+          [
+            "pay back",
+            "報復；讓某人為先前的行為吃苦頭"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Once I get my wages, I will ___ the fifty dollars your sister advanced me.",
+        "translation": "我領到薪水後，就會把你姊姊先墊給我的五十美元還給她。",
+        "reason": "lent 與 advanced 表示先前借來，現在要還。"
+      }
+    }
+  },
+  "break in:enter-by-force": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Just after closing, the alarm sounded when somebody tried to force the locked door and ___.",
+        "translation": "店剛打烊，有人試圖撬開上鎖的門闖入，警報就響了。",
+        "reason": "上鎖的門被強行打開，表示未經允許闖入。",
+        "optionFeedback": [
+          [
+            "check in",
+            "辦理報到",
+            "check in 是報到，題幹並沒有正常入口或報到程序。"
+          ],
+          [
+            "knock politely",
+            "客氣敲門",
+            "上鎖的門被強行打開，不是客氣敲門。"
+          ],
+          [
+            "break in",
+            "打斷談話；插話",
+            "句中沒有人在談話，警報響起不是有人插話。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "check in",
+            "辦理報到"
+          ],
+          [
+            "knock politely",
+            "客氣敲門"
+          ],
+          [
+            "break in",
+            "打斷談話；插話"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Even though the shop was closed and locked, someone still tried to ___ after midnight.",
+        "translation": "店已關門上鎖，午夜後仍有人試圖闖入。",
+        "reason": "關門上鎖後未獲准的闖入是 break in。"
+      }
+    }
+  },
+  "off balance:physically-unsteady": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She stepped on a loose stone and was thrown ___.",
+        "translation": "她踩到一顆鬆動的石頭，一下子站不穩。",
+        "reason": "鬆動的石頭讓她的身體失去平衡。",
+        "optionFeedback": [
+          [
+            "back on duty",
+            "恢復值勤",
+            "這是踩石頭站不穩，與恢復值勤無關。"
+          ],
+          [
+            "out of sight",
+            "不在視線內",
+            "句子沒有說她離開了別人的視線。"
+          ],
+          [
+            "off balance",
+            "措手不及；失去從容",
+            "這裡是身體站不穩，不是心理上的措手不及。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "back on duty",
+            "恢復值勤"
+          ],
+          [
+            "out of sight",
+            "不在視線內"
+          ],
+          [
+            "off balance",
+            "措手不及；失去從容"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The shifting load knocked him ___, so he grabbed the handrail before falling.",
+        "translation": "搬的東西突然滑動，害他差點跌倒，只好抓住扶手穩住身體。",
+        "reason": "重物滑動後得抓扶手，顯示身體失去平衡。",
+        "optionFeedback": [
+          [
+            "back on duty",
+            "恢復值勤",
+            "扶手是用來穩住身體，不是讓他回到工作崗位。"
+          ],
+          [
+            "out of sight",
+            "不在視線內",
+            "他仍在扶手旁，句中沒有說他離開視線。"
+          ],
+          [
+            "into focus",
+            "進入清晰焦點",
+            "這不是影像對焦，而是身體站不穩。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "back on duty",
+            "恢復值勤"
+          ],
+          [
+            "out of sight",
+            "不在視線內"
+          ],
+          [
+            "into focus",
+            "進入清晰焦點"
+          ]
+        ]
+      }
+    }
+  },
+  "catch sight of:suddenly-see-someone-or-something": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Keep watching the garden gate and you may ___ the hedgehog that visits at dusk.",
+        "translation": "留意花園的門，你或許會瞥見傍晚來訪的刺蝟。",
+        "reason": "在傍晚短暫看見從門邊經過的刺蝟，指瞥見。",
+        "optionFeedback": [
+          [
+            "lose sight of",
+            "看不見",
+            "lose sight 是原先看得到後來看不到，題目說可能剛好看見。"
+          ],
+          [
+            "keep track of",
+            "持續掌握",
+            "持續追蹤和只看見一眼不同。"
+          ],
+          [
+            "make room for",
+            "騰出空間給",
+            "沒有要挪動物品或留空間給刺蝟。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "lose sight of",
+            "看不見"
+          ],
+          [
+            "keep track of",
+            "持續掌握"
+          ],
+          [
+            "make room for",
+            "騰出空間給"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Through a brief gap in the fog, we managed to ___ a ship before it disappeared again.",
+        "translation": "霧氣短暫散開時，我們瞥見一艘船，隨後它又消失了。",
+        "reason": "先從霧隙短暫看見船，才再度看不見。",
+        "optionFeedback": [
+          [
+            "lose sight of",
+            "看不見",
+            "船後來才消失，空格問的是霧散時看見的那一下。"
+          ],
+          [
+            "keep track of",
+            "持續掌握",
+            "只有一下子能看見船，並非持續掌握它的位置。"
+          ],
+          [
+            "make room for",
+            "騰出空間給",
+            "霧散讓人看見，不是騰出停船空間。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "lose sight of",
+            "看不見"
+          ],
+          [
+            "keep track of",
+            "持續掌握"
+          ],
+          [
+            "make room for",
+            "騰出空間給"
+          ]
+        ]
+      }
+    }
+  },
+  "patent": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The inventor obtained a U.S. ___ for the valve, letting her stop others from making or selling it in the country for a limited time.",
+        "translation": "發明者為閥門取得美國專利，可在有限期間禁止他人在美國製造或出售這項發明。",
+        "reason": "美國專利授予在有效期間排除他人實施發明的權利，不是保證本人能製造或銷售。",
+        "optionFeedback": [
+          [
+            "passport",
+            "護照",
+            "護照是旅行證件，和閥門發明的排他權利無關。"
+          ],
+          [
+            "trademark",
+            "商標",
+            "商標辨識商品或服務來源，不保護閥門發明本身。"
+          ],
+          [
+            "payslip",
+            "薪資單",
+            "薪資單列出薪資，不授予任何發明權利。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "passport",
+            "護照"
+          ],
+          [
+            "trademark",
+            "商標"
+          ],
+          [
+            "payslip",
+            "薪資單"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The engineer sought a U.S. ___ to stop competitors from making copies of her new hinge design without permission.",
+        "translation": "工程師申請美國專利，希望阻止競爭對手未經許可製造她設計的新鉸鏈。",
+        "reason": "為發明尋求排他保護，指申請專利。",
+        "optionFeedback": [
+          [
+            "passport",
+            "護照",
+            "護照不能用來阻止競爭對手複製鉸鏈。"
+          ],
+          [
+            "trademark",
+            "商標",
+            "商標保護識別來源的標誌，題目問的是鉸鏈發明。"
+          ],
+          [
+            "payslip",
+            "薪資單",
+            "薪資單只記載薪酬，不能保護設計。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "passport",
+            "護照"
+          ],
+          [
+            "trademark",
+            "商標"
+          ],
+          [
+            "payslip",
+            "薪資單"
+          ]
+        ]
+      }
+    },
+    "sentence": "The inventor obtained a U.S. ___ for the valve, letting her stop others from making or selling it in the country for a limited time.",
+    "translation": "發明者為閥門取得美國專利，可在有限期間禁止他人在美國製造或出售這項發明。",
+    "reason": "美國專利授予在有效期間排除他人實施發明的權利，不是保證本人能製造或銷售。",
+    "studyExamples": [
+      [
+        "A patent can protect a new invention.",
+        "專利可以保護一項新發明。"
+      ],
+      [
+        "The inventor obtained a U.S. patent for the valve, letting her stop others from making or selling it in the country for a limited time.",
+        "發明者為閥門取得美國專利，可在有限期間禁止他人在美國製造或出售這項發明。"
+      ]
+    ],
+    "pattern": "apply for / be granted a patent",
+    "register": "一般用語"
+  },
+  "palatable": {
+    "quiz": {
+      "cloze": {
+        "sentence": "After rejecting a flat fee, most members accepted the revised proposal once the discounts made it more ___.",
+        "translation": "拒絕固定費率後，多數會員在折扣讓新方案更能接受時，同意了修訂案。",
+        "reason": "從拒絕到接受，表示提案變得較能接受。",
+        "optionFeedback": [
+          [
+            "objectionable",
+            "令人反感的",
+            "會員後來同意提案，沒有說它變得更令人反感。"
+          ],
+          [
+            "unwelcome",
+            "不受歡迎的",
+            "accept the revised proposal 表示會員接受修訂案，不是更不受歡迎。"
+          ],
+          [
+            "intolerable",
+            "無法忍受的",
+            "會員已同意修訂案，不能說它變得更難以忍受。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "objectionable",
+            "令人反感的"
+          ],
+          [
+            "unwelcome",
+            "不受歡迎的"
+          ],
+          [
+            "intolerable",
+            "無法忍受的"
+          ]
+        ]
+      }
+    }
+  },
+  "substantiate": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The author supplied signed delivery records to ___ her claim that the goods had arrived on the agreed date, and the records backed her up.",
+        "translation": "作者提出簽收紀錄來佐證貨物如期抵達的主張，紀錄也支持她的說法。",
+        "reason": "拿出吻合主張的原始記錄，就是以證據佐證。",
+        "optionFeedback": [
+          [
+            "withdraw",
+            "撤回",
+            "她補資料支持主張，沒有撤回。"
+          ],
+          [
+            "conceal",
+            "隱藏",
+            "她提交了記錄，不是隱瞞主張或證據。"
+          ],
+          [
+            "refute",
+            "駁倒",
+            "記錄支持她的說法，不是駁倒。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "withdraw",
+            "撤回"
+          ],
+          [
+            "conceal",
+            "隱藏"
+          ],
+          [
+            "refute",
+            "駁倒"
+          ]
+        ]
+      }
+    }
+  },
+  "punctual": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The crew was scheduled to arrive at 6:30, and it was ___, walking in exactly on the half hour.",
+        "translation": "工作人員約好六點半抵達，也的確準時在六點半進來。",
+        "reason": "約好的時間和實際到達時間一致，表示準時。",
+        "optionFeedback": [
+          [
+            "tardy",
+            "遲到的",
+            "沒有遲到，到場時間剛好符合約定。"
+          ],
+          [
+            "overdue",
+            "逾期的",
+            "到場時間沒有超過約定時刻。"
+          ],
+          [
+            "unreliable",
+            "不可靠的",
+            "這次人員依約準時，題幹沒有提供不可靠的證據。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "tardy",
+            "遲到的"
+          ],
+          [
+            "overdue",
+            "逾期的"
+          ],
+          [
+            "unreliable",
+            "不可靠的"
+          ]
+        ]
+      },
+      "meaning": {
+        "sentence": "The courier was always ___: she arrived right at the nine o'clock time we had agreed on.",
+        "translation": "快遞員一向很準時，總是在約好的九點整抵達。",
+        "reason": "在約好的九點到，才算準時。",
+        "optionFeedback": [
+          [
+            "tardy",
+            "遲到的",
+            "她沒有在預定時間之後才到，所以不是遲到。"
+          ],
+          [
+            "overdue",
+            "逾期的",
+            "貨件沒有逾期；這裡描述的是送件人守時。"
+          ],
+          [
+            "unreliable",
+            "不可靠的",
+            "她總是依約抵達，並非不可靠。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "tardy",
+            "遲到的"
+          ],
+          [
+            "overdue",
+            "逾期的"
+          ],
+          [
+            "unreliable",
+            "不可靠的"
+          ]
+        ]
+      }
+    },
+    "sentence": "The courier was always ___: she arrived right at the nine o'clock time we had agreed on.",
+    "translation": "快遞員一向很準時，總是在約好的九點整抵達。",
+    "reason": "在約好的九點到，才算準時。",
+    "studyExamples": [
+      [
+        "She's punctual for every class.",
+        "她每堂課都準時。"
+      ],
+      [
+        "The courier was always punctual: she arrived right at the nine o'clock time we had agreed on.",
+        "快遞員一向很準時，總是在約好的九點整抵達。"
+      ]
+    ],
+    "pattern": "be punctual for + 活動",
+    "register": "一般用語"
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1615,senseKey(w)) ? {...w,...focusedLiveReview1615[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
