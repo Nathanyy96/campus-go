@@ -1,0 +1,1052 @@
+{
+  "base": "0f5844e57dd407a926da269bd495733adb39a4e6",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "status": "partial-through-Q1000",
+  "references": [
+    {
+      "scope": "窗扇、上懸窗、橫窗、排水孔、壓條和窗格；僅查定義與構造",
+      "url": "https://www.andersenwindows.com/support/window-door-glossary"
+    },
+    {
+      "scope": "門扇、蓋縫條、鎖具退距；僅查定義與構造",
+      "url": "https://steeldoor.org/glossary/"
+    },
+    {
+      "scope": "副門扇與雙扇門閉合順序；僅查定義",
+      "url": "https://idighardware.com/2021/01/qq-door-coordinators/"
+    }
+  ],
+  "inputs": {
+    "entrySha": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+    "questionSha": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+    "entrySha256": "65fbd75bf9fc4294da78f7a159a7a900dd4f26b66b79a9c3f973cc55ae5a1561",
+    "questionSha256": "c7b7541810b906fc58ab3a14b55ed29c4fda3e99b3c1d520a4f15aa5c1eadf9f"
+  },
+  "summary": {
+    "reviewedSenses": 100,
+    "reviewedQuestions": 200,
+    "acceptedSenses": 98,
+    "acceptedQuestions": 196,
+    "counts": {
+      "approved": 36,
+      "corrected": 62,
+      "held": 2
+    },
+    "originalSelections": 100,
+    "notReviewed": [
+      "Q1030",
+      "Q1100"
+    ],
+    "followUp": [
+      "door chime:device",
+      "knob:control",
+      "kick plate:group with approved phrase"
+    ]
+  },
+  "rows": [
+    {
+      "senseId": "window frame:main",
+      "word": "window frame",
+      "row": 1,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "窗框固定玻璃；重新上漆與貼保護膠帶區隔。",
+      "holds": []
+    },
+    {
+      "senseId": "door sign:main",
+      "word": "door sign",
+      "row": 2,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "門上告示可寫文字，排除把手、紗窗及衣鉤；換書例應避免讀成房號門牌。",
+      "holds": []
+    },
+    {
+      "senseId": "knock on the door:main",
+      "word": "knock on the door",
+      "row": 3,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "三次指節敲門且無門鈴；手肘及門外提醒語境成立。",
+      "holds": []
+    },
+    {
+      "senseId": "let the door slam:main",
+      "word": "let the door slam",
+      "row": 4,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "loud bang 與安靜扣上門閂形成對照；口語譯成「砰一聲」。",
+      "holds": []
+    },
+    {
+      "senseId": "close the door behind you:main",
+      "word": "close the door behind you",
+      "row": 5,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "進後與離後都適用；保暖與隔絕走廊聲分開。",
+      "holds": []
+    },
+    {
+      "senseId": "pull the door shut:main",
+      "word": "pull the door shut",
+      "row": 6,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "把門拉上而非打開；toward her 重複、attribution無涉。",
+      "holds": []
+    },
+    {
+      "senseId": "push the door open:main",
+      "word": "push the door open",
+      "row": 7,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "推開與拉關相反；方向介詞非唯一動作依據但選項不混。",
+      "holds": []
+    },
+    {
+      "senseId": "walk past the entrance:main",
+      "word": "walk past the entrance",
+      "row": 8,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "不從入口進去；詞組不必然表示沒有注意到或走過頭。",
+      "holds": []
+    },
+    {
+      "senseId": "step over the threshold:main",
+      "word": "step over the threshold",
+      "row": 9,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "抬腳跨門檻，非穿樑或繞建築；兩個例句包含單純動作和避免灑茶。",
+      "holds": []
+    },
+    {
+      "senseId": "look out the window:main",
+      "word": "look out the window",
+      "row": 10,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "客車與室內皆能往窗外看；美式省 of 可保留，補英式常見用法。",
+      "holds": []
+    },
+    {
+      "senseId": "tap on the glass:main",
+      "word": "tap on the glass",
+      "row": 11,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "指尖敲擊與指甲造成可聽到的聲音；書桌不是聽者。",
+      "holds": []
+    },
+    {
+      "senseId": "roll down the window:main",
+      "word": "roll down the window",
+      "row": 12,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "兩題均由窗口降下收進車門；原長例對噪音的因果語氣過度。",
+      "holds": []
+    },
+    {
+      "senseId": "roll up the window:main",
+      "word": "roll up the window",
+      "row": 13,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "車窗往上關嚴，不是升到底；雨天、洗車不同情境。",
+      "holds": []
+    },
+    {
+      "senseId": "put up a sign:main",
+      "word": "put up a sign",
+      "row": 14,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "貼掛可讀告示，不是拆、關燈或按鈴；泳道用語自然。",
+      "holds": []
+    },
+    {
+      "senseId": "sign for a parcel:main",
+      "word": "sign for a parcel",
+      "row": 15,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "簽名確認收件，英式 parcel；遞來的是可簽名的電子裝置。",
+      "holds": []
+    },
+    {
+      "senseId": "peer through the keyhole:main",
+      "word": "peer through the keyhole",
+      "row": 16,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "鑰匙孔與門底、門上告示區別；從孔內瞥見餐桌語序調整。",
+      "holds": []
+    },
+    {
+      "senseId": "side entrance:main",
+      "word": "side entrance",
+      "row": 17,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "緊鄰側牆不能和前後門混；門從北牆側進來。",
+      "holds": []
+    },
+    {
+      "senseId": "back entrance:main",
+      "word": "back entrance",
+      "row": 18,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "從後面入內且不是側門；原中文「後方的後門」重複。",
+      "holds": []
+    },
+    {
+      "senseId": "double doors:main",
+      "word": "double doors",
+      "row": 19,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "同一寬門口的雙門扇可一同開，未必同一瞬間。",
+      "holds": []
+    },
+    {
+      "senseId": "sliding door:main",
+      "word": "sliding door",
+      "row": 20,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "沿軌道橫滑，不是捲門或旋轉門；中文修掉「沿鉸鏈」直譯。",
+      "holds": []
+    },
+    {
+      "senseId": "screen door:main",
+      "word": "screen door",
+      "row": 21,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "網眼擋蟲又通風；精簡實心門中文。",
+      "holds": []
+    },
+    {
+      "senseId": "frosted glass:main",
+      "word": "frosted glass",
+      "row": 22,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "現用霧面為材料表面，而不是貼膜；常用中文避免「永久霧面」。",
+      "holds": []
+    },
+    {
+      "senseId": "privacy film:main",
+      "word": "privacy film",
+      "row": 23,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "可撕的膜而非玻璃或窗簾；透明窗恢復視線的線索成立。",
+      "holds": []
+    },
+    {
+      "senseId": "window screen:main",
+      "word": "window screen",
+      "row": 24,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "玻璃窗開時網眼仍擋蟲；清洗與破洞的例子不同。",
+      "holds": []
+    },
+    {
+      "senseId": "door closer:main",
+      "word": "door closer",
+      "row": 25,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "關門器非卡門的楔形門擋；油壓只限於題目情境。",
+      "holds": []
+    },
+    {
+      "senseId": "door wedge:main",
+      "word": "door wedge",
+      "row": 26,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "斜塊塞門底固定門，與讓門關緊相反；譯文保留止滑機制。",
+      "holds": []
+    },
+    {
+      "senseId": "kick plate:main",
+      "word": "kick plate",
+      "row": 27,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "held",
+      "note": "較早不可變核准庫已有 a removable kick plate，同類物件加修飾詞；保留該 ID，先不新增。",
+      "holds": [
+        "與已核准 a removable kick plate:main 語義高度重疊；先保留舊 ID，等同卡／別名修補。"
+      ]
+    },
+    {
+      "senseId": "hinge pin:main",
+      "word": "hinge pin",
+      "row": 28,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "共用銷軸及交錯套環可和閉門器區分；補足「鉸鏈」指涉。",
+      "holds": []
+    },
+    {
+      "senseId": "spring hinge:spring-closing-hinge-for-door",
+      "word": "spring hinge",
+      "row": 29,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "held",
+      "note": "眼鏡彈簧鉸鏈已有義項，門用回彈確實不同；新義使舊眼鏡題最後一項被錯套新義，暫緩，修好後應同卡保留兩義。",
+      "holds": [
+        "門用義與已核准眼鏡義確實不同，但現有引擎把新義中文錯套到舊題「nose pad arm」；等顯示修復後保留兩義同卡。"
+      ]
+    },
+    {
+      "senseId": "key fob:main",
+      "word": "key fob",
+      "row": 30,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "門禁電子扣；車用遙控和裝飾鑰匙扣不混入此義。",
+      "holds": []
+    },
+    {
+      "senseId": "keypad lock:main",
+      "word": "keypad lock",
+      "row": 31,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "用數字鍵輸入密碼；不同於鑰匙或手機，臺灣常說「按鍵式密碼鎖」。",
+      "holds": []
+    },
+    {
+      "senseId": "master key:main",
+      "word": "master key",
+      "row": 32,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "一把開指定整組鎖，並非每扇門都能開。",
+      "holds": []
+    },
+    {
+      "senseId": "door jamb:main",
+      "word": "door jamb",
+      "row": 33,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "詞義限定側框，cloze 說明不要涵蓋 head jamb；與門檻不同。",
+      "holds": []
+    },
+    {
+      "senseId": "worm one's way through:main",
+      "word": "worm one's way through",
+      "row": 34,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "兩例都寫小狗鑽縫，換成人類和不同場景；保留 someone 的字典形式。",
+      "holds": []
+    },
+    {
+      "senseId": "show someone the door:main",
+      "word": "show someone the door",
+      "row": 35,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "語境是請或趕人離開，不是帶看房門；可更直接描述。",
+      "holds": []
+    },
+    {
+      "senseId": "through the back door:outside-normal-channels",
+      "word": "through the back door",
+      "row": 36,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "未走公開表決的程序；不要把語意扁平為違法。",
+      "holds": []
+    },
+    {
+      "senseId": "latch the gate:main",
+      "word": "latch the gate",
+      "row": 37,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "扣門閂並非上鎖；補「把門鎖打開」的口吻。",
+      "holds": []
+    },
+    {
+      "senseId": "bolt the door:main",
+      "word": "bolt the door",
+      "row": 38,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "用插閂固定門，門框扣孔而非鑰匙；譯文「固定門」可改「把門閂好」。",
+      "holds": []
+    },
+    {
+      "senseId": "fit a new lock:main",
+      "word": "fit a new lock",
+      "row": 39,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "裝上新鎖而不是配鑰匙；原題把換鑰匙說成先發生，刪不必要前情。",
+      "holds": []
+    },
+    {
+      "senseId": "hang a door:main",
+      "word": "hang a door",
+      "row": 40,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "用鉸鏈裝上門扇；「沿鉸鏈」調為「開關順不順」。",
+      "holds": []
+    },
+    {
+      "senseId": "revolving door:frequent-turnover-of-people",
+      "word": "revolving door",
+      "row": 41,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "職位反覆換人，不單指人潮多；修正最後題的中文。",
+      "holds": []
+    },
+    {
+      "senseId": "the door is always open:main",
+      "word": "the door is always open",
+      "row": 42,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "固定句型 door is always open 允許提問或聯絡，不等於能直接走進辦公室。",
+      "holds": []
+    },
+    {
+      "senseId": "fog up the glass:main",
+      "word": "fog up the glass",
+      "row": 43,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "表面小凝結點，不是永久霧面；主詞勿用 room 代指蒸氣，中文順口。",
+      "holds": []
+    },
+    {
+      "senseId": "window sash:main",
+      "word": "window sash",
+      "row": 44,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "sash 指帶玻璃的窗扇/窗扇框，不能誤教為僅有外框；調題內用語。",
+      "holds": []
+    },
+    {
+      "senseId": "sash lock:main",
+      "word": "sash lock",
+      "row": 45,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "兩扇窗相接處的小鎖，與配重繩、排水孔不同。",
+      "holds": []
+    },
+    {
+      "senseId": "sash cord:main",
+      "word": "sash cord",
+      "row": 46,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "連接窗扇與配重的繩索；不是繩子單獨撐住窗扇。",
+      "holds": []
+    },
+    {
+      "senseId": "sash weight:main",
+      "word": "sash weight",
+      "row": 47,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "重塊配平可動窗扇；配重而非窗玻璃和滑輪。",
+      "holds": []
+    },
+    {
+      "senseId": "jamb liner:main",
+      "word": "jamb liner",
+      "row": 48,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "側邊滑動襯條而非結構; 避免把裂掉的硬襯條說成 torn 布料。",
+      "holds": []
+    },
+    {
+      "senseId": "head jamb:main",
+      "word": "head jamb",
+      "row": 49,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "檢查頂部橫料，和底框或側立條區分。",
+      "holds": []
+    },
+    {
+      "senseId": "muntin:main",
+      "word": "muntin",
+      "row": 50,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "同一窗扇內格條，不同於相鄰窗單元的框柱。",
+      "holds": []
+    },
+    {
+      "senseId": "transom window:main",
+      "word": "transom window",
+      "row": 51,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "門上方橫窗，不是旁窗；長例原本同一束陽光明顯比照到近處晚，換自然語境。",
+      "holds": []
+    },
+    {
+      "senseId": "sidelight:main",
+      "word": "sidelight",
+      "row": 52,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "門側狹長窗，不是門上橫窗或天窗；門關著仍看得到可成立。",
+      "holds": []
+    },
+    {
+      "senseId": "awning window:main",
+      "word": "awning window",
+      "row": 53,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "上鉸鏈、下緣向外；短例補全窗名，室內開法不混。",
+      "holds": []
+    },
+    {
+      "senseId": "hopper window:main",
+      "word": "hopper window",
+      "row": 54,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "底鉸鏈、上緣向內；避開「從頂部」可能誤讀成轉軸的譯法。",
+      "holds": []
+    },
+    {
+      "senseId": "double-hung window:main",
+      "word": "double-hung window",
+      "row": 55,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "上下可分別升降，不是單一可動下扇。",
+      "holds": []
+    },
+    {
+      "senseId": "single-hung window:main",
+      "word": "single-hung window",
+      "row": 56,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "上扇固定且下扇可滑；不是整窗固定。",
+      "holds": []
+    },
+    {
+      "senseId": "picture window:main",
+      "word": "picture window",
+      "row": 57,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "大型不開啟的看景窗；原題 across from 說相對於風景位置，改成 facing。",
+      "holds": []
+    },
+    {
+      "senseId": "clerestory window:main",
+      "word": "clerestory window",
+      "row": 58,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "側牆靠近頂部，不是天窗；把採光和可展示牆面同時講清楚。",
+      "holds": []
+    },
+    {
+      "senseId": "weep hole:main",
+      "word": "weep hole",
+      "row": 59,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "有意設置來排水；不是窗框意外裂洞。",
+      "holds": []
+    },
+    {
+      "senseId": "glazing bead:main",
+      "word": "glazing bead",
+      "row": 60,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "玻璃邊固定壓條，不是軟油灰或窗框；避免暗示所有產品拆壓條就落下。",
+      "holds": []
+    },
+    {
+      "senseId": "glazing putty:main",
+      "word": "glazing putty",
+      "row": 61,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "刮刀壓的油灰，不是可卡入的成型壓條；中文舊玻璃「碰到」木框不自然。",
+      "holds": []
+    },
+    {
+      "senseId": "weatherstrip:main",
+      "word": "weatherstrip",
+      "row": 62,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "門窗縫密封條不是鉸鏈、把手；EN 主動 compression 與中文被壓緊對齊。",
+      "holds": []
+    },
+    {
+      "senseId": "brush seal:main",
+      "word": "brush seal",
+      "row": 63,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "刷毛沿滑門邊貼住，不是墊片或硬壓條；中文去三次「門片」。",
+      "holds": []
+    },
+    {
+      "senseId": "strike plate:main",
+      "word": "strike plate",
+      "row": 64,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "扣板收門閂，不等同鞋踢的護板；注意英文 hit 未明說撞到邊。",
+      "holds": []
+    },
+    {
+      "senseId": "flush bolt:main",
+      "word": "flush bolt",
+      "row": 65,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "縮回時齊平的嵌入式插銷；鎖在改為固定在，避免誤指上鎖。",
+      "holds": []
+    },
+    {
+      "senseId": "astragal:main",
+      "word": "astragal",
+      "row": 66,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "只教雙扇門蓋中縫這一常見用途，不宣稱術語限於雙扇門。",
+      "holds": []
+    },
+    {
+      "senseId": "inactive leaf:main",
+      "word": "inactive leaf",
+      "row": 67,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "非主要通行的副門扇，平常關著，需要寬度可打開。",
+      "holds": []
+    },
+    {
+      "senseId": "meeting stile:main",
+      "word": "meeting stile",
+      "row": 68,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "垂直邊料不是橫料，兩扇一起關的描述不一定是雙開門。",
+      "holds": []
+    },
+    {
+      "senseId": "continuous hinge:main",
+      "word": "continuous hinge",
+      "row": 69,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "單一整條較長鉸鏈，對比多處零散，詞義可補「連續式」。",
+      "holds": []
+    },
+    {
+      "senseId": "concealed hinge:main",
+      "word": "concealed hinge",
+      "row": 70,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "短例原句沒有可辨別的上下文且拗口；改成櫃門完工，保留閉合時看不到鉸鏈。",
+      "holds": []
+    },
+    {
+      "senseId": "butt hinge:main",
+      "word": "butt hinge",
+      "row": 71,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "兩片平葉相接，通常嵌在門與門框的相鄰側，不混杯型與氣壓桿。",
+      "holds": []
+    },
+    {
+      "senseId": "hinge mortise:main",
+      "word": "hinge mortise",
+      "row": 72,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "木工的淺凹槽讓葉板齊平；臺灣中文用「下刀」，而非對門動刀。",
+      "holds": []
+    },
+    {
+      "senseId": "door handing:main",
+      "word": "door handing",
+      "row": 73,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "鉸鏈邊與內外開合配置，非門尺寸；長寬在門板應譯「高和寬」。",
+      "holds": []
+    },
+    {
+      "senseId": "awning operator:main",
+      "word": "awning operator",
+      "row": 74,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "有搖柄卻不帶動窗扇；齒輪是裝置一部分，譯成連動裝置。",
+      "holds": []
+    },
+    {
+      "senseId": "insulating glass unit:main",
+      "word": "insulating glass unit",
+      "row": 75,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "多片、間隔、周邊密封；外側兩句區分擦拭與安裝狀況。",
+      "holds": []
+    },
+    {
+      "senseId": "thermal break:main",
+      "word": "thermal break",
+      "row": 76,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "材料阻斷直接熱傳，不只是一般隔熱；臺灣技術用「鋁擠型材」，語序重寫。",
+      "holds": []
+    },
+    {
+      "senseId": "backset:main",
+      "word": "backset",
+      "row": 77,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "量門邊到鎖孔／把手軸心；技術義限定鎖具。",
+      "holds": []
+    },
+    {
+      "senseId": "door coordinator:main",
+      "word": "door coordinator",
+      "row": 78,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "副門扇並非 stationary，不然不能關；正確使用 inactive。",
+      "holds": []
+    },
+    {
+      "senseId": "doorstep:main",
+      "word": "doorstep",
+      "row": 79,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "doorstep 可指門外台階或緊鄰門外；已有 on the doorstep 的片語不吃掉此名詞。",
+      "holds": []
+    },
+    {
+      "senseId": "windowsill:main",
+      "word": "windowsill",
+      "row": 80,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "窗台是窗底凸面，與外門階、餐桌分開。",
+      "holds": []
+    },
+    {
+      "senseId": "door knocker:main",
+      "word": "door knocker",
+      "row": 81,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "原文 lift against plate 不自然，應 lift and strike；底板不是門鈴。",
+      "holds": []
+    },
+    {
+      "senseId": "windowpane:main",
+      "word": "windowpane",
+      "row": 82,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "窗玻璃可只換一片；雪花的 dark windowpane 可是映襯，不等於深色玻璃。",
+      "holds": []
+    },
+    {
+      "senseId": "padlock:main",
+      "word": "padlock",
+      "row": 83,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "掛鎖可整把卸下；曲梁是金屬鎖環，不宜作彎梁。",
+      "holds": []
+    },
+    {
+      "senseId": "peephole:main",
+      "word": "peephole",
+      "row": 84,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "門內用來看訪客的小孔/透鏡，不是鑰匙孔；中文「貓眼」有解釋。",
+      "holds": []
+    },
+    {
+      "senseId": "skylight:main",
+      "word": "skylight",
+      "row": 85,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "從屋頂引光，不是門旁或側牆；中午光斑和走廊採光區分。",
+      "holds": []
+    },
+    {
+      "senseId": "cat flap:main",
+      "word": "cat flap",
+      "row": 86,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "英式 cat flap；貓用才能靠本身頂開、與投信口、鎖和門上的窺視孔有別。",
+      "holds": []
+    },
+    {
+      "senseId": "entryway:main",
+      "word": "entryway",
+      "row": 87,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "玄關的屋內入口處，不是門外門廊；英文 install 未說裝什麼不翻出來。",
+      "holds": []
+    },
+    {
+      "senseId": "intercom:main",
+      "word": "intercom",
+      "row": 88,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "雙向對講不是只有門鈴；用普通的無對講門鈴作對比。",
+      "holds": []
+    },
+    {
+      "senseId": "locksmith:main",
+      "word": "locksmith",
+      "row": 89,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "修鎖配鑰匙，非水電、花店或裁縫。",
+      "holds": []
+    },
+    {
+      "senseId": "sliding window:main",
+      "word": "sliding window",
+      "row": 90,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "窗扇沿軌道左右移動；「橫拉窗」與下懸內開對比成立。",
+      "holds": []
+    },
+    {
+      "senseId": "let yourself in:main",
+      "word": "let yourself in",
+      "row": 91,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "有允許並且不需人來開門；兩題分別為主人不在與無需等主人。",
+      "holds": []
+    },
+    {
+      "senseId": "lock yourself out:main",
+      "word": "lock yourself out",
+      "row": 92,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "鑰匙留屋內，疏忽進不去；春簧鎖語境同義非額外技術。",
+      "holds": []
+    },
+    {
+      "senseId": "storm door:main",
+      "word": "storm door",
+      "row": 93,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "北美第二道門以擋風雨，主門後方；「正式的大門」改為裡面那道大門。",
+      "holds": []
+    },
+    {
+      "senseId": "patio door:main",
+      "word": "patio door",
+      "row": 94,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "通戶外露台，移動椅子的句子避免連用兩個露台。",
+      "holds": []
+    },
+    {
+      "senseId": "close the blinds:main",
+      "word": "close the blinds",
+      "row": 95,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "轉葉片關合不是收起百葉簾；補 use 的語氣。",
+      "holds": []
+    },
+    {
+      "senseId": "shut out the noise:main",
+      "word": "shut out the noise",
+      "row": 96,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "隔絕聲音，閱讀和錄音提供兩種用途；不把句子改為消除所有聲音。",
+      "holds": []
+    },
+    {
+      "senseId": "window track:main",
+      "word": "window track",
+      "row": 97,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "窗扇沿狹槽滑，窗軌不是窗簾桿；清除砂粒語序自然。",
+      "holds": []
+    },
+    {
+      "senseId": "pocket door:main",
+      "word": "pocket door",
+      "row": 98,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "approved",
+      "note": "牆內有可收門扇的空腔，非外掛式拉門；不是「緊湊」的直譯。",
+      "holds": []
+    },
+    {
+      "senseId": "door chime:main",
+      "word": "door chime",
+      "row": 99,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "兩題只練提示音，先限定這個義；裝置義另補兩例和練習。",
+      "holds": []
+    },
+    {
+      "senseId": "knob:main",
+      "word": "knob",
+      "row": 100,
+      "entrySnapshot": "39852ae7fcb0ae7716fee3ee2731e232bfcb3ed0",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "action": "corrected",
+      "note": "此義限定拉門／抽屜的圓把手，旋鈕調節義以獨立義項保留待辦。",
+      "holds": []
+    }
+  ]
+}
