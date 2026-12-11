@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===16025&&groups.size===13266&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===16120&&groups.size===13361&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 32338 questions render and grade both incorrect and correct selections',()=>{
+test('all 32528 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +119,7 @@ test('all 32338 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,32338);
+  assert.equal(n,32528);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -813,5 +813,23 @@ test('07:00 UTC first review slice adds 100 complete stable pairs and leaves thr
       const options=choicesFor(w,m,c);
       for(const i of [0,1])assert.equal(new Set(options.map(o=>o[i])).size,4,q.senseId+' '+m);
     }
+  }
+});
+test('09:00 UTC aquatic review keeps one near duplicate out and fixes creature-specific feedback',async()=>{
+  const read=async part=>JSON.parse(await readFile(new URL('./editorial/'+part,import.meta.url),'utf8'));
+  const es=await read('entries/qa-approved-20261211-0900.json'),qs=await read('questions/qa-approved-20261211-0900.json'),r=await read('reviews/20261211-0900.json');
+  assert.deepEqual([es.length,qs.length,r.rows.length,r.summary.questions,r.pending.reduce((n,x)=>n+x.senses,0)],[95,95,96,190,192]);
+  assert.equal(r.rows.find(x=>x.senseId==='wash up on the beach:main').status,'held');
+  const byId=new Map(words.map(w=>[senseKey(w),w]));
+  assert.ok(!byId.has('wash up on the beach:main'));
+  assert.ok(byId.has('wash up:be-carried-ashore-by-water'));
+  assert.match(byId.get('chromatophore:main').zh,/色素囊及周邊肌肉/);
+  assert.match(qs.find(x=>x.senseId==='surface for air:main').meaning.reason,/用鼻子呼吸/);
+  assert.match(qs.find(x=>x.senseId==='surface for air:main').cloze.reason,/呼吸孔/);
+  assert.deepEqual(es.map(e=>e.id),qs.map(q=>q.senseId));
+  for(const q of qs){
+    const w=byId.get(q.senseId), c=contexts(w).find(v=>v.quiz?.meaning?.sentence===q.meaning.sentence);
+    assert.ok(c);assert.equal(w.studyExamples.length,2);
+    for(const mode of ['meaning','cloze'])for(const i of [0,1])assert.equal(new Set(choicesFor(w,mode,c).map(a=>a[i])).size,4);
   }
 });

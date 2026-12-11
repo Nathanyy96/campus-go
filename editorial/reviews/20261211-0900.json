@@ -1,0 +1,1329 @@
+{
+  "status": "partial",
+  "base": "3b849da1b2ea3f8159ff5449752d5ae751f18734",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T09:00:00Z",
+  "summary": {
+    "reviewed": 96,
+    "questions": 190,
+    "reviewedQuestions": 192,
+    "counts": {
+      "corrected": 88,
+      "approved": 7,
+      "held": 1
+    }
+  },
+  "rows": [
+    {
+      "senseId": "fish tank:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "fish tank：答對方向清晰；字義解說不要借用另一題才出現的過濾器，說孔雀魚與水槽即可。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "tank lid:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "tank lid：字義題是螺從縫爬出去，解說改「蓋在缸口，縫隙讓螺爬出」；克漏防塵才保留防塵。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "fish food:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "fish food：字義題未說薄片，改「這是給孔雀魚吃的飼料」；食物／鹽／肥料分開。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "feed the fish:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "feed the fish：字義是 flakes，不是顆粒；分兩題寫專屬錯因，修正粒與片的對應。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "goldfish bowl:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "goldfish bowl：淘汰字義陶藝師做玻璃球的混亂場景；改在玻璃容器展看見繫著舊飼養標籤。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "touch pool:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "touch pool：自然譯「在導覽員陪同下用兩根手指摸海星」；避免把所有館都能碰的種類／力度當常規，只用個別場館許可。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea turtle:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "sea turtle：NOAA 海龜辨識表顯示革龜與多種硬甲海龜不同。",
+      "correctnessNote": "海龜不是全都硬甲；以個體的外觀定位。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea snake:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "sea snake：海生蛇形、無腳、槳狀尾和海鱔辨別。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "seahorse:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "seahorse：字義題只有鉤尾與草，解說不應補入沒寫的馬形頭；克漏可用馬形頭與鉤尾。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "jellyfish:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "jellyfish：語境沒有觸手先不寫；cloze 才同時辨傘體和觸手；「傘狀身體慢慢張合」可改「一下一下縮合傘狀身體」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "stingray:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "stingray：meaning 沒有毒刺，補故事物理線索或把解說按場景改；cloze「導覽員稱牠為 stingray」改自然全中文譯「導覽員說那是一隻魟魚」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "manta ray:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "manta ray：NOAA 支持有翼狀胸鰭和嘴旁一對頭鰭。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "electric eel:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "electric eel：亞馬遜淡水、以放電獵食與干擾項可辨。"
+    },
+    {
+      "senseId": "eelgrass:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "eelgrass：NOAA 海草資料精確鎖定海生大葉藻（例 Zostera marina），不要把通俗 eelgrass 蓋到淡水別屬。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "crab shell:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "crab shell：可指原有外殼也可指脫落空殼；題例選去掉「一副」或換「一個空殼」；掰清蟹殼與完整脫殼的「蟹蛻」概念，勿把兩者硬等同。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "turtle shell:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "turtle shell：兩題都是 upper/lower，換一題完整自然語境作明顯不同的練習。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "shark tooth:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "shark tooth：修「兩側利緣各有一排小鋸齒」→「兩邊鋒利的邊緣都帶小鋸齒」；不要把三角形、鋸齒限定為每種鯊魚牙都如此。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "fish scales:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "fish scales：「一道道小小的光點」→「一點點亮光」；區別魚鱗、鰓蓋、尾鰭及骨頭。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "gill cover:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "gill cover：正式類別是硬骨魚可活動的鰓蓋；鱸魚句例足夠，位置可譯「眼睛後方不遠處」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sand dollar:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "sand dollar：改「那個沙錢已經乾了」為「那個沙錢空殼早已乾了」，英文也補 shell/test。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "starfish:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "starfish：把「腕」解釋為手臂狀突出部分，勿寫所有海星只能五條；sea star 作同樣的通用名稱，不另開卡。"
+    },
+    {
+      "senseId": "hermit crab:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "hermit crab：小殼用來保護柔軟腹部；可調「跟其他螃蟹不同」用「這種寄居蟹」避免所有其他類群都沒有類似習性；原四選基本可辨。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "horseshoe crab:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "horseshoe crab：不要把尾巴叫「尾刺」暗示刺人；用「硬長而尖的尾部」。",
+      "correctnessNote": "保留尾部形狀描述，不把尾巴誤作防禦毒刺。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea urchin:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "sea urchin：rock pool 譯「岩礁潮池」；海膽並非全部球形，兩題限定外觀近圓的所見個體。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea cucumber:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "sea cucumber：修「它」為「牠」，原「像蔬菜」太模糊，改「像一條粗短的小瓜」或使用辨識線索；沙中覓食限定所見個體。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea anemone:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "sea anemone：字義沒提小丑魚，解析改岩縫貼著像花；cloze 「刺觸手」改「會螫人的觸手」，別用「固著」譯日常場景。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea otter:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "sea otter：paws 依敲貝類場景譯「前腳（前掌）」；不同語境可保留。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea lion:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "sea lion：口語 bark 可譯「像狗一樣叫」；外翻的外耳、後鰭轉向前方明確對比真海豹。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "harbor seal:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "harbor seal：meaning 未給學名；改「有斑紋且沒有外耳」搭配所列干擾；cloze 才用 Phoca vitulina，翻譯「標的是港海豹」說明英語詞頭，不要說中文是英文。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "seal pup:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "seal pup：pup 不強制尚未斷奶，題例顯然幼鰭足動物，解說寫「幼年海豹；在這題還跟著媽媽喝奶」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "oyster shell:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "oyster shell：字義沒去肉，改以蚵殼粗糙外層、平滑色淺內側解說；克漏才談料理取肉。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "pearl oyster:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "pearl oyster：自然用「一個（殼）」或「一隻（活）」；原「那個在殼內形成珍珠的珍珠貝」改「讓我們看孕育這顆珍珠的珍珠貝」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "school of fish:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "school of fish：魚群協調轉向和其他動物集體名詞的區別清楚。"
+    },
+    {
+      "senseId": "wash up on the beach:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與已審 wash up:be-carried-ashore-by-water 為同義帶地點例，不另開同義詞條；保留候選原檔。"
+    },
+    {
+      "senseId": "follow the shoreline:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "follow the shoreline：改「想不到內陸就抵達」為「想沿海邊到下一個水灣，不往內陸繞」；走與划艇都合理。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "pick up shells:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "pick up shells：原字義没說展示用途，不寫進解析。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "change the water:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "change the water：replace rather than pour equivalent, 原翻譯把「把它倒掉……換一下水」併成自然句。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "clean the filter:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "clean the filter：題一未說刮除，修改成「清理堵住濾網的污物，讓機器能過水」，題二明示刮除。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "air pump:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "air pump：「用管子把空氣送進水裡」自然；改「故選」為「所以是」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "water pump:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "water pump：小瀑布循環與井抽水語境相分；台灣抽水機、水泵都常見。"
+    },
+    {
+      "senseId": "filter cartridge:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "filter cartridge：字義只是擰把手取出，未說更換；解說先交代可拆、內有濾材，克漏再談更換；詞義可並列「濾心、濾芯」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "water conditioner:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "water conditioner：字義譯「寵物店有賣魚缸用的水質調整劑，可以先處理要加進去的自來水」，避免層疊形容詞。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "dissolved oxygen:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "dissolved oxygen：把英文 molecular oxygen mixed into each liter 改成 dissolved in，溶於水與混合概念不同；每公升含量只屬題例量測單位，不寫作術語必帶。",
+      "correctnessNote": "用 dissolved 而非 mixed。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "water temperature:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "water temperature：字義「測溫探頭」，勿籠統譯「探針」；克漏用講義案例已量測，避免鼓勵用不適合涉水的普通溫度計。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "saltwater tank:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "saltwater tank：原「調好海水鹽」譯「用海水專用鹽調好海水」，原棲地鹽度因物種與環境而異，這題保留指定外海物種情境。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "freshwater tank:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "freshwater tank：meaning 的金魚語境不必假定牠原棲地只在內陸池塘；根據入缸的是處理過的淡水可直接判斷，cloze 以低含鹽原棲地判斷。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "breeding tank:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "繁殖缸用途是繁殖，不限所有魚都卵生；「故選」改自然句子。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sponge filter:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "整個裝置才叫 sponge filter，海綿是濾材；不寫發泡材料。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "protein skimmer:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "把字義改清理海水缸收集杯的場景，克漏保留泡沫作用，不兩題都近同一句。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "water clarity:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義追蹤可見深度而非已提高；克漏才因泥沉降增加清澈度。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "algal bloom:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "綠色是這一例，藻華不必都綠或有害；中文「一大片深綠色藻團」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "brackish water:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "鹹淡之間，不限只有河口混合；「潮水往河口內側流」較順。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "tide pool:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "潮水退後留水不是浪剛打過就算；改在退潮岩石凹地的例句。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "tidal range:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義明示二水位分別是高潮與低潮；數值計算定義清楚。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "tide table:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "高潮、低潮的預測時間與水位，比「潮時和潮高」自然。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "incoming tide:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「海水往岸上漫」、「逐一淹過石頭」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "outgoing tide:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "強調退潮正在發生，不等於已到低潮。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "slack tide:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "轉流流速很低，不等於高潮或低潮；slack water 可附搭配，不另拆。"
+    },
+    {
+      "senseId": "rip current:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "離岸流是在碎浪帶把水送往外海，別當 undertow，無須加入人體示範。"
+    },
+    {
+      "senseId": "sandbar:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不限定露出水面或橫跨水道；把「長而淺的鬆沙脊」改「由沙堆成的狹長淺脊」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "oyster bed:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "meaning 加活蚵具體線索，譯「一大片活蚵密密長在一起」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "kelp forest:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "改「大型褐藻成片生長，像水中的森林」，避免「大片大型」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "coral reef:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "珊瑚礁兩題原本近同一定義；字義轉成魚利用多代珊瑚留下的硬結構。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "coral bleaching:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「受到高溫影響」比「熱壓力」順，保留白化不等同死亡。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "marine reserve:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "海洋保護區 marine reserve 對照 marine protected area 找同義或上位；保護程度依具體區域，勿說都全面禁捕。",
+      "correctnessNote": "區域保護程度依制度而異，避免當成無條件禁捕。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "marine debris:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "人造廢棄物與天然漂流木分開；log 改「調查紀錄」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "ghost net:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "trapping 用「網住」；未連船不足以判定已遺棄，meaning 增卡在同一位置多年等線索。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "microplastic:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一毫米不足證明塑膠，meaning 增材質檢驗結果，cloze 已有。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "filter feeder:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「靠把水中的微小食物濾出來為生」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "zooplankton:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "meaning 沒動物幼體，不能把幼體當詞義必要條件；cloze 說幼體是其中一類。",
+      "correctnessNote": "浮游動物包括但不限於動物幼體。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "phytoplankton:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不以從不捕食當浮游植物的必要條件，專注題例光合能力。",
+      "correctnessNote": "主測光合作用；不把不能捕食視為必要條件。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "estuarine:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「河水和海水交會，鹽度受河水影響」；「幼魚成長的河口棲地」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "intertidal:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "high/low tide 譯高潮、低潮，而不是正在漲／退的過程。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "subtidal:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「即使在一般低潮時仍在水下」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "benthic:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「採集海床的柱狀沉積物樣本」，底棲不限沿岸。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "pelagic:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "pelagic 著重水柱而非底棲，不限定遠離海岸；避免以懸浮描述會主動游動的動物。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "neritic:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「較淺的淺海測站」改「在大陸棚上方的近岸帶測站」，不等同所有淺水處。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "brine shrimp:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "Artemia 是屬名，句義可用鹽水微小蝦類作飼料；養殖量、條件不需擴張。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "biofouling:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「藻類等生物長在船體上」自然，比「長了不需要的附著生物」好；與生物膜層級不同。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "biofilm:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「微生物分泌的」不使用動物代詞；「薄薄一層」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "bioluminescence:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「藍色微光，是生物發光」，不等同反射。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "chromatophore:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "pattern",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "**頭足類 chromatophore organ 並非單一色素細胞**：改魷魚詞義為「頭足類的顯色構造／色素器官」，註其他動物可指色素細胞；或改兩種非頭足類單細胞語境。",
+      "correctnessNote": "頭足類器官有色素囊與肌肉，以器官而非單細胞描述。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "bycatch:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「以鮪魚為目標的捕撈作業」，非「鮪魚作業」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "catch and release:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "選項 no-fishing access → fishing ban（禁止釣魚），保留形容用法 catch-and-release，不另開卡。",
+      "correctnessNote": "補可釣魚再放回，排除禁釣。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "marine mammal:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "marine mammal「以乳汁哺育幼獸」，勿用幼兒。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "out of the water:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "狗「從水裡爬上乾燥碼頭」；cloze 用 keep the electronic tag ___ rather than letting it dip into the tank，分清動作 vs 狀態。",
+      "correctnessNote": "補 keep A out of the water 的狀態用法。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "murky water:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "murky 是混濁不易看清，非完全不透光；原 meaning 沒泥沙。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "surface for air:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "**海豹無鯨豚的 blowhole**，meaning 的解析改浮起吸氣／露出鼻子，鯨魚題才提呼吸孔。",
+      "correctnessNote": "海豹用鼻呼吸、鯨豚才用呼吸孔，分題解釋。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "off the coast:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "off the coast 不限定很近；「在某地沿岸外的海上；離岸」；target 不帶 of，原 stem 有 of；「船沉在外海」。",
+      "correctnessNote": "離岸外不一定近；保留加 of 地名用法。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "feeding time:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "飼育員「拿飼料來」；「展區公布的餵食時間是下午三點」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "sea foam:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「海浪拍打岸邊時」不是「浪打碎」，泡沫被吹向「沙灘另一頭」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "coastal lagoon:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「一片淺淺的沿海潟湖」；隔離帶可為沙、岩等，不限定沙堤。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "coral polyp:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "珊瑚蟲是個體，珊瑚礁是結構；「一隻柔軟的小動物」。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "dorsal fin:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "背鰭位置區別清楚，照片辨識個體可留。"
+    },
+    {
+      "senseId": "pectoral fin:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「長在鰓後、魚身兩側的一對鰭」，說本例位置，不強制所有物種。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    },
+    {
+      "senseId": "swim bladder:main",
+      "entrySnapshot": "7dde510d668451a44a12a09cb09f41068b83138d",
+      "questionSnapshot": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "reviewSlice": "batch-20261211-0530",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「維持在原本的深度」；許多硬骨魚有魚鰾，不涵蓋所有魚。",
+      "naturalLanguageCheck": "逐題校對繁體中文與英文情境；修改欄位已記錄。"
+    }
+  ],
+  "sourceChecks": {
+    "originalEntries": 96,
+    "originalQuestionPairs": 96,
+    "sourceAgree": 96,
+    "externalImported": 0,
+    "overlapCheck": "exact and cross-sense contiguous eight words against pinned formal, approved, and same accepted slice; not a worldwide originality assurance"
+  },
+  "references": [
+    "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+    "https://www.fisheries.noaa.gov/s3/2026-05/sea-turtle-idplacard_05_2026.pdf",
+    "https://oceanservice.noaa.gov/facts/starfish.html",
+    "https://academic.oup.com/icb/article-abstract/9/2/429/200506",
+    "https://pubmed.ncbi.nlm.nih.gov/8581944/"
+  ],
+  "pending": [
+    {
+      "batch": "0600",
+      "sha": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "senses": 94
+    },
+    {
+      "batch": "0630",
+      "sha": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "senses": 98
+    }
+  ]
+}
