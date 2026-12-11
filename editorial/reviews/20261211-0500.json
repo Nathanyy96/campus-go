@@ -1,0 +1,4299 @@
+{
+  "base": "54e4bdc704be34919ca84b94cf0d3992d7c7992c",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T04:30:00Z",
+  "rows": [
+    {
+      "senseId": "carry a box downstairs:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩語境分開；紙箱向低樓層的線索與樓上、留原處、拆箱都能區別。"
+    },
+    {
+      "senseId": "make space for a desk:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "high mirror 不是「高鏡子」；凹間與 cloze 重複語句需改自然臺灣用語。"
+    },
+    {
+      "senseId": "move the couch aside:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "修理隊靠近插座說成「好碰得到」不自然；cloze 的中譯要明說移的是沙發。"
+    },
+    {
+      "senseId": "let the movers in:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義解析套用外面等候情境，實際題只說去新家前；調整門口線索與中譯。"
+    },
+    {
+      "senseId": "stack boxes against the wall:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "紙箱靠牆疊放而非屋中央，兩題判別清楚；展開／中央堆疊和開箱均不符。"
+    },
+    {
+      "senseId": "take apart a table:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題無緣無故先拆另一張桌子；改搬家場景，英語允許拆的是整桌。"
+    },
+    {
+      "senseId": "put the legs back on:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "裝回與拆除相反；四隻桌腳用「四支」較自然，長例句釐清兩部分。"
+    },
+    {
+      "senseId": "load the van:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "午飯後裝捐贈衣物與空車裝箱兩個情境可區別；cloze 現有冗語，改成自然翻譯。"
+    },
+    {
+      "senseId": "unload the van:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "卸貨方向和裝貨相反；cloze 翻譯把動作和目標重複，整理句子。"
+    },
+    {
+      "senseId": "make two trips:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題不存在椅子，且電梯壞不必然只能分搬；增加車容量的直接線索。"
+    },
+    {
+      "senseId": "go back for the rest:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "留下部分物品、回原處取剩下的可分辨；三干擾無法回去拿餘物。"
+    },
+    {
+      "senseId": "keep the doorway clear:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "保持通道暢通不一定得移走已存在障礙；meaning 原規則要對準勿堵通路。"
+    },
+    {
+      "senseId": "fit through the doorway:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "時序「之前不需要拆」英語不自然；meaning 沒有框寬數字，分開解釋。"
+    },
+    {
+      "senseId": "tip it on its side:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "側放／倒放／立起均能辨別；cloze 中譯「放下它的一側面」太直譯。"
+    },
+    {
+      "senseId": "a moving blanket:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "防撞毯與睡覺的毯子區別；cloze「包住運送中的櫃子」可改運送前包好。"
+    },
+    {
+      "senseId": "an extension cord:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "延長線用於讓電器接到較遠插座；長例句原將喇叭與插座的關係說反。"
+    },
+    {
+      "senseId": "tighten a screw:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "可由鬆動螺絲與 rotate 建立正解；不要暗示用膠帶可鎖緊。"
+    },
+    {
+      "senseId": "line up the holes:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "把兩片孔對準不同於另鑽孔；中譯自然，兩情境可分。"
+    },
+    {
+      "senseId": "hold it steady:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "不要晃動、倒下或拖走都可辨；題理與標螺絲孔位置一致。"
+    },
+    {
+      "senseId": "leave enough room:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題滑板不是開門 arc；改用滑動面板，理由貼到正確語境。"
+    },
+    {
+      "senseId": "a furniture dolly:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "低矮有輪平台與梯子／書櫃可區別；「沿平坦走廊推走」調自然。"
+    },
+    {
+      "senseId": "carry the load evenly:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "兩人的重量指人重而非負重，改成「兩人各自提的重量」。"
+    },
+    {
+      "senseId": "a doorstop wedge:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "楔形門擋、位置和功能吻合；「三角形的塊狀門擋」改「三角形門擋」。"
+    },
+    {
+      "senseId": "strip the screw head:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「滑牙」也可能指螺紋，改強調螺絲頭凹槽被磨圓，避免誤學。"
+    },
+    {
+      "senseId": "a missing fastener:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "missing 描述應有處缺一件，不必是永遠丟失；「器材沒辦法組裝完成」略生硬。"
+    },
+    {
+      "senseId": "flat-pack furniture:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "自組家具是零件平裝運送；正反可辨，例句使用臺灣常用說法。"
+    },
+    {
+      "senseId": "not sit level:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 meaning 沒水平儀；說地面傾斜導致箱櫃放不平。cloze 語境已有量測。"
+    },
+    {
+      "senseId": "leave a gap at the back:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "兩題背後留縫，功能不同（插頭／線路）；原第一題理由提電線穿過，修正。"
+    },
+    {
+      "senseId": "a hex key:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "內六角扳手的形狀與凹槽吻合；短例和 Q 無二解，保留英中對應。"
+    },
+    {
+      "senseId": "phillips-head screw:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：Phillips 是專名，兩題以不自然的「全小寫標籤」迴避拼寫。等顯示可呈現標準大小寫後再出不同語境。"
+    },
+    {
+      "senseId": "an adjustable foot:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "轉動螺紋腳座改高度；英中自然，和固定腿／門鉸鏈差異明確。"
+    },
+    {
+      "senseId": "fit the panels together:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題沒提榫槽，依照定位記號組合板件即可；改對應理由。"
+    },
+    {
+      "senseId": "attach the back panel:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "背板不是正面前蓋；長例句的「沒有人忘了拿工具」改自然。"
+    },
+    {
+      "senseId": "a built-in shelf:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "內建層架與獨立或帶輪家具區別，例句及選項清楚。"
+    },
+    {
+      "senseId": "adjust the hinge alignment:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鉸鏈校正和拆門把無關；「直直關上」可改「和櫃框對齊後關好」。"
+    },
+    {
+      "senseId": "cover the exposed corners:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題未說用泡棉，不應指定材料；「外露尖角」可寫成「包住沒遮住的角」。"
+    },
+    {
+      "senseId": "shear load:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "across the joint 可能被讀成垂直接面；改題幹明說平行，技術用語保持準確。"
+    },
+    {
+      "senseId": "a load-bearing wall:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "承重牆支撐樓板梁，與隔間、屏風、背景板清楚區分，不含施工指導。"
+    },
+    {
+      "senseId": "visible wear and tear:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：已核准 wear and tear 已教同一義，visible 宜列搭配，不另開詞卡。"
+    },
+    {
+      "senseId": "a flush fit:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "flush 核心是表面齊平，不必完全無縫；修正過度解釋和「鬆開縫隙」。"
+    },
+    {
+      "senseId": "lateral bracing:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "側向支撐可由不同構造形成；此模型的斜撐在 cloze，meaning 理由不應硬加斜桿。"
+    },
+    {
+      "senseId": "floor protection board:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "地板防護板用於保護表面，詞性與對照選項無歧義。"
+    },
+    {
+      "senseId": "a hand-tight connection:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "手擰與膠、焊、卡扣可區別；改不自然的裝置「使用接頭」譯文。"
+    },
+    {
+      "senseId": "recessed hardware:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "螺絲頭凹入板面可辨；meaning 採用一個把手不等於包含多種五金，改嵌入式把手場景。"
+    },
+    {
+      "senseId": "reversible assembly:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "可反向的是裝配方向，不泛稱所有結構可反覆拆開；現有櫃門例已清楚。"
+    },
+    {
+      "senseId": "flatness tolerance:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "平坦度公差是兩平行平面限制，修正「高度差」及英文 tolerance 的慣用說法。"
+    },
+    {
+      "senseId": "vertical clearance:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "淨空重點是最小可通行高度，不是走廊寬或牆厚；兩題可分。"
+    },
+    {
+      "senseId": "a temporary shoring frame:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "維修期間承重與永久構件區分；場景限圖示辨詞，無危險實作。"
+    },
+    {
+      "senseId": "edge protection:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "緩衝條護四邊，和拋光、增加重量非同義；英中敘述可用。"
+    },
+    {
+      "senseId": "a damaged bearing surface:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "cloze 是承托面有破損，英文用 a damaged bearing surface 即可；換不相干的油漆刷成與托架相關干擾，修改中文。"
+    },
+    {
+      "senseId": "fastener pull-out:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "受拉拔時固定件完整離開材料；修飾 straight outward force 和「錨件」的臺灣用語。"
+    },
+    {
+      "senseId": "an impact-resistant corner guard:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "抗撞護角與磁扣、標籤、薄膜可辨；換 awkward「落下測試／抗撞角護片」。"
+    },
+    {
+      "senseId": "dimensional check:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "尺寸對照圖面，和色彩或噪音不同；中譯可保留。"
+    },
+    {
+      "senseId": "field-fit the trim:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "木工依安裝現場裁修，不是把工廠件原樣裝上；換 send the wall away 這種不自然錯項。"
+    },
+    {
+      "senseId": "disassemble in reverse order:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "最後裝先拆正確，和原順序／略過相反；中譯用「按組裝順序倒過來」。"
+    },
+    {
+      "senseId": "a non-marring surface:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "non-marring 指不傷或留痕，不必限定軟墊；兩題分別依夾持和支撐語境。"
+    },
+    {
+      "senseId": "maintain design tolerances:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "零件不能自己 maintain design tolerances；改由製作者維持公差，考同片語。"
+    },
+    {
+      "senseId": "an installation sequence:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "裝框架再外蓋對應安裝先後；「寫一份安裝順序」可改成「列出安裝步驟」。"
+    },
+    {
+      "senseId": "cold-flow deformation:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "室溫持續受荷導致漸變，不是熱熔或破裂；長例翻譯自然化。"
+    },
+    {
+      "senseId": "torsional stiffness:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "同扭矩下角變形抵抗性明確；將「扭力」改「扭矩」以吻合物理量。"
+    },
+    {
+      "senseId": "an as-built measurement:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "完工後實測而非照圖施工，例句原帶出沒有施工的誤意；明確「採用實測值」。"
+    },
+    {
+      "senseId": "a point load:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "單一小區域荷重與均布不同；兩個模型語境合宜。"
+    },
+    {
+      "senseId": "differential movement:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "相對位移非整體均勻移動；中文多用「相對位移」，回饋要指出兩部位位移不同。"
+    },
+    {
+      "senseId": "lift from the bottom:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "meaning 是托盤，原理由箱底；用手托底部且改個別解釋。"
+    },
+    {
+      "senseId": "knock on the wrong door:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "房號相近的錯門情境正確，和遺失鑰匙或手機可辨。"
+    },
+    {
+      "senseId": "push against the wall:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：canonical push against the wall 省略受詞，在兩個題幹均像對牆施力，無法自然表達把家具推到牆邊；應併 push 受詞搭配。"
+    },
+    {
+      "senseId": "pick up a piece of furniture:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "市集買好待取與木工作室取成品不同；換第一題專屬解說。"
+    },
+    {
+      "senseId": "lay a rug down:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "地毯靠床避免冷磁磚，不是坐下；修正第一題解說。"
+    },
+    {
+      "senseId": "take up too much room:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題問是否太占地方，還不能確定別的東西放不下；改成提問式理由。"
+    },
+    {
+      "senseId": "check off the boxes:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：check off 已收「打勾標記完成」，此筆是固定受詞的案例，中文「逐箱打勾」還會誤導為紙箱而非複選方格。"
+    },
+    {
+      "senseId": "set a box aside:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：既有 set aside 包含「留出備用／暫放一旁」，此筆只有物件更換，宜作搭配。"
+    },
+    {
+      "senseId": "take the door off its hinges:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義題平放重新上漆，沒提支架；專為此題修正回饋。"
+    },
+    {
+      "senseId": "an inventory checklist:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "盤點清單核對物品，區分收據、平面圖；把「盒子」換更自然的「收納箱」。"
+    },
+    {
+      "senseId": "a move-out inspection:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "退租點交場景清楚，原短例和 Q 用「搬走時的點交」不自然，統一「退租點交」。"
+    },
+    {
+      "senseId": "reserve the service elevator:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "貨梯不是客梯或車位；保留大小線索，長例句「傍晚／late afternoon」修正。"
+    },
+    {
+      "senseId": "a furniture slider:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "滑墊減少滑動阻力，三錯項都不是用於家具腳下的滑墊；語體清楚。"
+    },
+    {
+      "senseId": "an access panel:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "維修孔可開啟到內部，與完全固定部件不同；無語境歧義。"
+    },
+    {
+      "senseId": "a removable kick plate:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "可拆底部與固定板／櫃上層清楚；「碰得到櫃底」改「伸手清櫃底」。"
+    },
+    {
+      "senseId": "pay in installments:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "按三或四期付清，不是今天付款或退款；「全款」改臺灣用語。"
+    },
+    {
+      "senseId": "get along like a house on fire:main",
+      "entrySnapshot": "00e63176c50703efb7ca6209f82f5da8f1d6d9d8",
+      "questionSnapshot": "216a55aaa95ba007108c5512a69b6289e4c75507",
+      "reviewSlice": "batch-20261211-0300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "暫緩：既有 get on like a house on fire 只有 get along / get on 地區變體差異，同義須合併或用法註記。"
+    },
+    {
+      "senseId": "fill a bucket halfway:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "半桶重量與中線水位分開測，補強第一題避免倒空也合理。"
+    },
+    {
+      "senseId": "rainbow:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "雨後光帶線索明確；圖畫題改用畫中的多色弧線解釋。"
+    },
+    {
+      "senseId": "boil:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "及物義項改用及物克漏；大氣泡與持續加熱排除冷卻。"
+    },
+    {
+      "senseId": "carry a refillable bottle:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "標記重複加水，補水站語境可區別密封罐。"
+    },
+    {
+      "senseId": "check for leaks:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "安裝後檢查接頭滴水，兩個語境練習同一片語。"
+    },
+    {
+      "senseId": "check when the bill is due:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "付款截止日與應繳金額區別清楚。"
+    },
+    {
+      "senseId": "collect water in a bucket:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "桶子承接向下滴落的水，排除倒水、擦窗。"
+    },
+    {
+      "senseId": "leave the tap running:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "改掉原題原意敘述，直接描寫忘記關水。"
+    },
+    {
+      "senseId": "read the meter:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "抄錄電表顯示數字，不指重設或換表。"
+    },
+    {
+      "senseId": "rinse the bucket:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "肥皂泡洗淨的線索支持以清水沖洗。"
+    },
+    {
+      "senseId": "water bill:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "上月用水費獨指水費帳單。"
+    },
+    {
+      "senseId": "water jug:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "桌用壺嘴與把手比湯碗等選項更吻合。"
+    },
+    {
+      "senseId": "wipe up a puddle:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "wipe up 不限於已聚成一灘；改用目標搭配解釋。"
+    },
+    {
+      "senseId": "cold water pipe:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [],
+      "reason": "雙例句示範 cold-water，補註無連字號拼法；藍色記號與熱水區別。"
+    },
+    {
+      "senseId": "drink straight from the tap:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "旅館問法和飲用水龍頭場景一致。"
+    },
+    {
+      "senseId": "power bill:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "電費不是帳單變貴；並修訂第一題解釋。"
+    },
+    {
+      "senseId": "public tap:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "公園共用水龍頭區別私人設備。"
+    },
+    {
+      "senseId": "report a broken meter:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "換掉不自然的 order a new bill，補明水表種類。"
+    },
+    {
+      "senseId": "share a water bill:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同一張帳單分攤與各自繳費不同。"
+    },
+    {
+      "senseId": "wait for the water to clear:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "沙下沉後水由混濁變清，文法與語境都吻合。"
+    },
+    {
+      "senseId": "waste of time:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩種未能達成目的的時間投入區別休息或投資。"
+    },
+    {
+      "senseId": "water meter:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "只量住家進水量，排除其他種類的表。"
+    },
+    {
+      "senseId": "water tower:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "高處儲水和重力供水可區別鐘樓等設施。"
+    },
+    {
+      "senseId": "air in the pipes:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "復水後水氣同時噴出，勿把多個氣泡當成定論。"
+    },
+    {
+      "senseId": "drain the tank:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "打開出水口放掉液體與封住容器清楚區隔。"
+    },
+    {
+      "senseId": "draw water from a well:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩例分別呈現一般取水和已有自來水仍打水；繩桶可排除干擾。"
+    },
+    {
+      "senseId": "hose down the patio:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "將 sweep the patio dry 改為自然的乾掃語境。"
+    },
+    {
+      "senseId": "meter reading:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "加入瓦斯表以符合克漏情境，抄讀數與號碼牌不同。"
+    },
+    {
+      "senseId": "rain gauge:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "毫米與露天空間指向降雨深度，非測風向。"
+    },
+    {
+      "senseId": "sprinkler head:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "噴水零件與計時器、閥門區別清楚。"
+    },
+    {
+      "senseId": "summer watering schedule:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "輪班表是例子而非定義；解釋改回澆水的日期安排。"
+    },
+    {
+      "senseId": "washing-up bowl:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "英式洗碗盆與放入水槽的用途吻合，非瀝水架。"
+    },
+    {
+      "senseId": "water heater tank:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "用台灣較自然的「儲水槽」，避免水龍頭本身需要水。"
+    },
+    {
+      "senseId": "water shortage:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "供水不足的語境吻合；改更自然的中文收尾。"
+    },
+    {
+      "senseId": "floodwater:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "消除 from the river 重複，保留越岸洪水線索。"
+    },
+    {
+      "senseId": "flush the pipes:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "修管後沖砂和恢復供水都支持沖洗管線。"
+    },
+    {
+      "senseId": "household water use:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "居家沖澡洗滌的用量與農業及工業用水不同。"
+    },
+    {
+      "senseId": "overflow pipe:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「高處的排水口」比「這條獨立的上方出口」自然。"
+    },
+    {
+      "senseId": "pipeline:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "保留真正輸送介質的語境，區隔長管與鐵路。"
+    },
+    {
+      "senseId": "reservoir level:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "補明水位是相對基準高度，並改善公告用語。"
+    },
+    {
+      "senseId": "restore water service:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "以已修好接頭且先前停水支持恢復供水。"
+    },
+    {
+      "senseId": "service line:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "台灣常用「接戶管」應放在詞義；隔離公共主管與單一場所支管。"
+    },
+    {
+      "senseId": "sprinkler timer:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "週期自動啟動線索明確。"
+    },
+    {
+      "senseId": "standing water:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雨後仍不流動的水窪與降雨、溪流不同。"
+    },
+    {
+      "senseId": "water main:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "共用供水主管和單一用戶接戶管都已區別。"
+    },
+    {
+      "senseId": "water reuse:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "水回收不限定工業流程，說明補及改作其他用途。"
+    },
+    {
+      "senseId": "cry over spilled milk:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "保留美拼和英式變體；紙是否已丟掉不是線索，改成無法挽回的印刷情境。"
+    },
+    {
+      "senseId": "flash flood warning:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "兩個場景分別是手機警報與機關發布，翻譯調整為避開低窪路段。"
+    },
+    {
+      "senseId": "floodgate:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "阻隔洪水的活動閘門與橋梁、浮標區別。"
+    },
+    {
+      "senseId": "heat pump water heater:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正設備所在位置被增譯為已安裝的動作。"
+    },
+    {
+      "senseId": "leak detection:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "感測器是偵測漏水聲，不直接偵測裂縫。"
+    },
+    {
+      "senseId": "low-flow showerhead:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "固定五分鐘而用水量少，能測出低流量的意涵。"
+    },
+    {
+      "senseId": "metered water:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "不把 metered 本身等同付費；兩題用按表計量／計費的語境。"
+    },
+    {
+      "senseId": "rain garden:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "凹下植栽區承接雨水滲入土壤，有別於單純蓄水。"
+    },
+    {
+      "senseId": "reservoir capacity:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "容量與當日水位或用量明確分開。"
+    },
+    {
+      "senseId": "shutoff valve:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "upstream 改譯為供水方向上游，不用含糊的「前方」。"
+    },
+    {
+      "senseId": "soil moisture:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "探針量土裡的水而非土壤酸性，例句不重複。"
+    },
+    {
+      "senseId": "usage tier:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "以計費級距和適用單價取代直譯的「同一段計費」。"
+    },
+    {
+      "senseId": "utility provider:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "電力與供水兩種實際語境符合公用事業服務。"
+    },
+    {
+      "senseId": "water rationing:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "配給上限和不限量、維護明確分開。"
+    },
+    {
+      "senseId": "waterlogged:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "積水不必浮在表面；中文改明土壤吸飽水。"
+    },
+    {
+      "senseId": "boil-water advisory:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "短例句及麵包店長例不同場景，修「前櫃檯」。"
+    },
+    {
+      "senseId": "culvert:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "用「涵洞；涵管」包含不一定為圓管的封閉排水構造。"
+    },
+    {
+      "senseId": "drought-tolerant:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "枯萎不等於枯死，並換掉可能同時成立的不耐霜或需遮蔭選項。"
+    },
+    {
+      "senseId": "floodplain:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "河邊低地在高水時淹沒，義項與山脊等不同。"
+    },
+    {
+      "senseId": "greywater:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "wing 是建築的一側或一翼，非另一棟樓。"
+    },
+    {
+      "senseId": "groundwater table:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "技術用語改用未受壓含水層、飽和帶上界。"
+    },
+    {
+      "senseId": "inflow:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩地的水往內流，與流出量、容積都分開。"
+    },
+    {
+      "senseId": "it never rains but it pours:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "接連壞事的場景具體，三個替代諺語都不合。"
+    },
+    {
+      "senseId": "nonpotable water:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "其他用途也可能不能喝；改用按可飲用性分類的互斥選項。"
+    },
+    {
+      "senseId": "outflow:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "流出去的流速與流量區分，短例改為流量下降。"
+    },
+    {
+      "senseId": "potable:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "去掉未加熱／未過濾等可能同時為真的選項，改上下文可唯一支持。"
+    },
+    {
+      "senseId": "rainfall intensity:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同總量但耗時不同，強度並非雨量大小。"
+    },
+    {
+      "senseId": "seepage:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "緩慢透過細縫而非破管噴水有鑑別性。"
+    },
+    {
+      "senseId": "tiered rates:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "分級費率釋義與用水分段足夠清楚，並整修第一段中文。"
+    },
+    {
+      "senseId": "water-intensive:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "最耗水不蘊含高能耗或人力；改選同維度的干擾項。"
+    },
+    {
+      "senseId": "aquifer:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正 cloze 固定 an 令另兩項不符，並改善含水層用語。"
+    },
+    {
+      "senseId": "aquifer recharge:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "補注與抽取方向相反；自然與工程促進場景有區隔。"
+    },
+    {
+      "senseId": "backflow:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原管線是設計流向，不是物理只能朝一邊，修中文。"
+    },
+    {
+      "senseId": "channel erosion:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "河床下切與河岸侵蝕呈現不同位置的同類過程。"
+    },
+    {
+      "senseId": "flood stage:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "用洪水警戒水位和可能淹水區別流量。"
+    },
+    {
+      "senseId": "headwaters:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "源頭支流與河口對照清楚，修末選項的中文。"
+    },
+    {
+      "senseId": "infiltration rate:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "a fast rate 改為 a high rate；選項匹配空格冠詞。"
+    },
+    {
+      "senseId": "intermittent stream:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "季節流量特徵能區分常流，修 an/a 線索。"
+    },
+    {
+      "senseId": "permeable pavement:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與已核准 porous pavement:water-pass-through-paving 同為讓雨水穿過鋪面進入底層的都市工程義項，題目也未區分產品規格或種類；建議在既有卡註 permeable pavement 近義用語，不另列。"
+    },
+    {
+      "senseId": "sediment load:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "單一水樣不能單獨支持輸砂量；題目改用樣本及流量紀錄。"
+    },
+    {
+      "senseId": "silt trap:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "沉砂和單純閥門／量測裝置區別清楚。"
+    },
+    {
+      "senseId": "spillway:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "溢洪道可作壩體的一部分，改掉定義要求獨立通道。"
+    },
+    {
+      "senseId": "water footprint:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "棉花供應鏈及種植、加工的淡水顯示間接用水。"
+    },
+    {
+      "senseId": "baseflow:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "改中譯 tidal surge，不把潮汐一律說成暴漲。"
+    },
+    {
+      "senseId": "bioswale:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "線性有植栽且導流，比只滲水的花園更精準。"
+    },
+    {
+      "senseId": "detention basin:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "滯洪池不限定必為乾式，針對本例說明。"
+    },
+    {
+      "senseId": "hydrograph:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "橫軸時間與縱軸流量可區別地圖類干擾選項。"
+    },
+    {
+      "senseId": "peak discharge:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修涵管尺寸中文及流量峰值說明。"
+    },
+    {
+      "senseId": "runoff coefficient:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "係數重點是降雨轉為逕流的程度，不是流逝速度。"
+    },
+    {
+      "senseId": "turbidity:main",
+      "entrySnapshot": "716d1328041b3459d57680631d2e7e37159e047d",
+      "questionSnapshot": "536221fa56319e8df202d62abe6e2a7fbe058896",
+      "reviewSlice": "batch-20261211-0330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "儀器直接量散射光而非必須比較；改配合題幹中文。"
+    },
+    {
+      "senseId": "draw a star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "邀請函也可能畫框或寫數字，補星形線索；cousin 未知性別"
+    },
+    {
+      "senseId": "point to the moon:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "圓形天體不一定是月，補月相；cloze 中文須表動作"
+    },
+    {
+      "senseId": "spot a star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "屋頂間也能看雲或路燈，補區分明暗距離"
+    },
+    {
+      "senseId": "cover the lens:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "風大可能幾種動作，補避免砂磨到玻璃"
+    },
+    {
+      "senseId": "face east:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "晨光不能證明座向，只明示朝日出側"
+    },
+    {
+      "senseId": "find a clear view:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "找景觀而非找座位，中文更自然"
+    },
+    {
+      "senseId": "half moon:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "half moon 紙片可以是輪廓；句內改用半圓線索"
+    },
+    {
+      "senseId": "keep the camera still:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "雙手錄影也可以傾斜，首題要指出減晃"
+    },
+    {
+      "senseId": "look through binoculars:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "短題加只能用長距雙筒，cloze 不把儀器直譯生硬"
+    },
+    {
+      "senseId": "night sky:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "星群可包含不成圖案，譯為星星排成的圖形"
+    },
+    {
+      "senseId": "rise in the east:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "月出方位大致東方但情境無法推知，補指南針"
+    },
+    {
+      "senseId": "set in the west:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "晚餐後不必假設天象，給明確地點方向"
+    },
+    {
+      "senseId": "shooting star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "流星方向加夜空光跡；錄影機停不等於相機已完全失去影像"
+    },
+    {
+      "senseId": "stay after sunset:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "night insects 清楚，將 stay after sunset 不必然只短留的語用"
+    },
+    {
+      "senseId": "under a clear sky:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題可以在屋頂下；明指戶外無雲"
+    },
+    {
+      "senseId": "wait for dark:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "等到天黑才數，但光線與專案有關"
+    },
+    {
+      "senseId": "come into view:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "進入眼簾不等於突然冒出，兩組用語自然"
+    },
+    {
+      "senseId": "fit in the frame:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "花瓶旁移可只是美觀，補框線裁到"
+    },
+    {
+      "senseId": "let your eyes adjust:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "暗處適應目的補短題；不是將號碼本身變暗"
+    },
+    {
+      "senseId": "look toward the horizon:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "霧散可看台階等，補海天相接"
+    },
+    {
+      "senseId": "switch to night mode:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "夜間顯示與攝影夜拍需分清"
+    },
+    {
+      "senseId": "tip the camera up:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "用拍不到的高處限定上抬"
+    },
+    {
+      "senseId": "wipe the lens clean:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一滴水的位置須在鏡頭上才排其他操作"
+    },
+    {
+      "senseId": "be hard to make out:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "既有 make out:see-or-hear-with-difficulty 確實已教難以辨認的同一個片語動詞；be hard to 只是形容其難度，放到既有卡當搭配或例句。"
+    },
+    {
+      "senseId": "before first light:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "訓練可在任何時刻，添明確先於曙光"
+    },
+    {
+      "senseId": "bright as day:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "口語常用 as bright as day，但省略句式成立"
+    },
+    {
+      "senseId": "bring into focus:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原英文 there is a face you can 不自然；中文對焦在臉上"
+    },
+    {
+      "senseId": "cloud cover:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "雲量與雲層消散不同，但同一字合理；雨量深度改自然"
+    },
+    {
+      "senseId": "evening star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "避免罕見中譯用法排除常見「昏星」，補情境"
+    },
+    {
+      "senseId": "fade from view:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "fade 從明顯逐步淡去，不保證直接消失"
+    },
+    {
+      "senseId": "moonrise:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "明示從所見地平線出現而不是全程精確東方"
+    },
+    {
+      "senseId": "moonset:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "solar noon 台灣自然，首題加物體落下"
+    },
+    {
+      "senseId": "morning star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "早餐前不足以證實晨星，加金星東方"
+    },
+    {
+      "senseId": "observation deck:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "電梯也可能停售票處或機房，補眺望線索"
+    },
+    {
+      "senseId": "star party:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "天文社也可能辦跳蚤市場，改觀測活動線索"
+    },
+    {
+      "senseId": "stargazing:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "晚上帶椅子不足動物與其他活動，明示看星"
+    },
+    {
+      "senseId": "constellation:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "辨認整組天區，不以星座等同星群"
+    },
+    {
+      "senseId": "focusing ring:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "對焦環轉動使影像清楚，理由去不存在相機接頭"
+    },
+    {
+      "senseId": "have your head in the clouds:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "沒有聽到的原因是做白日夢，不是故意不理"
+    },
+    {
+      "senseId": "lens hood:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "鏡頭蓋也能裂掉鬆脫；補喇叭形和當時用途"
+    },
+    {
+      "senseId": "lunar eclipse:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "鬧鐘同樣可能看月出，補滿月進地影"
+    },
+    {
+      "senseId": "moon phase:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "日期旁也可能標月出時間，補圖形"
+    },
+    {
+      "senseId": "observatory dome:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "dome 的轉動不是把狹縫直接移到正上方，意譯對準"
+    },
+    {
+      "senseId": "planetarium:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "三選其一仍可能有節目，加天幕星象線索"
+    },
+    {
+      "senseId": "solar eclipse:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "學校更一般直播可能是月食，用光影與時間線索"
+    },
+    {
+      "senseId": "star chart:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "星圖校正北方應朝本地真北或依面向方位匹配相應標記"
+    },
+    {
+      "senseId": "stargazer:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "嚮導或氣象員也可報最佳上山時間，補觀星身分"
+    },
+    {
+      "senseId": "starlit:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "空地夜間有月光和燈光可能，補只見星光"
+    },
+    {
+      "senseId": "the sky's the limit:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不是保證個人上限無限；口語「有很大的發展空間」"
+    },
+    {
+      "senseId": "tripod mount:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "鎖的是安裝座的螺絲；固定座螺紋接環"
+    },
+    {
+      "senseId": "waning moon:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一個早上不能直接判斷虧月，補逐日亮面"
+    },
+    {
+      "senseId": "waxing moon:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "連看三晚不夠，添亮面漸大"
+    },
+    {
+      "senseId": "eyepiece:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "換目鏡也可能換物鏡，明示靠眼而非靠樣本"
+    },
+    {
+      "senseId": "field of view:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "visible scene 很清楚，詞條不用重複「畫面角度」"
+    },
+    {
+      "senseId": "focal length:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "非所有薄透鏡實會聚；攝影題標籤也有鏡頭直徑，補光學焦點"
+    },
+    {
+      "senseId": "host star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "exoplanet transit 不宜用專指太陽的凌日，翻行星凌越"
+    },
+    {
+      "senseId": "light pollution:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "新運動場也可能噪音污染，明示夜間燈往天空"
+    },
+    {
+      "senseId": "light-year:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "one astronomical unit 選項語意亦成立無量級線索，添光行一年"
+    },
+    {
+      "senseId": "motion blur:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "輪子模糊可超出景深，補條紋來自轉動"
+    },
+    {
+      "senseId": "partial eclipse:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "博物館可播全食或流星，補遮部分"
+    },
+    {
+      "senseId": "star trail:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "鏡頭光斑也可弧形；補恆星的視運動"
+    },
+    {
+      "senseId": "time-lapse:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "花開影像本身也可能直播或快照，給時間壓縮"
+    },
+    {
+      "senseId": "absorption line:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "吸收暗線而不是發射，meaning 明示光譜上少了波長"
+    },
+    {
+      "senseId": "dark adaptation:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "戲院暗出門未必黑，改明到暗；定義不要簡化為瞳孔"
+    },
+    {
+      "senseId": "emission line:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "畫面臨譜畫區用光譜直譯自然"
+    },
+    {
+      "senseId": "exoplanet:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "an 令大部分干擾先失格；定義可含不繞恆星的廣義詞要另定"
+    },
+    {
+      "senseId": "light curve:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "任何圖都可存，點明持續追蹤亮度"
+    },
+    {
+      "senseId": "open cluster:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "不靠 an 洩露答案；補群聚鬆散"
+    },
+    {
+      "senseId": "overexpose:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "過曝的相機設定條件維持，輕整中文"
+    },
+    {
+      "senseId": "red dwarf:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "選專題也可能選藍巨星等，給質量與主序線索"
+    },
+    {
+      "senseId": "underexpose:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "短題只關閃光也可能曝光過度，補室內暗快門短"
+    },
+    {
+      "senseId": "variable star:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "量天體不直接只量亮度，英文補 monitored 和變化"
+    },
+    {
+      "senseId": "angular separation:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "題可問時間差／直距，改量度給出度數"
+    },
+    {
+      "senseId": "apparent magnitude:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "較暗也可觀測溫度等；指定亮度量表"
+    },
+    {
+      "senseId": "azimuth:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "海平面方向非實際指南針自動提供真北；寫磁北與真北何者"
+    },
+    {
+      "senseId": "blueshift:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "微弱可任何異常，改明短波移"
+    },
+    {
+      "senseId": "brown dwarf:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "meaning 也能挑別種星，補穩定氫融合的反例"
+    },
+    {
+      "senseId": "celestial equator:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "虛線可天球極或地平線，補地球赤道投影"
+    },
+    {
+      "senseId": "celestial pole:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "光弧可指任意角點，「其中一極」可明確"
+    },
+    {
+      "senseId": "conjunction:astronomy-apparent-close-alignment",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "相合也不一定角距接近，主句用赤經或黃經"
+    },
+    {
+      "senseId": "dust lane:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "外圍也可發射譜線／環，加入塵埃擋星光"
+    },
+    {
+      "senseId": "globular cluster:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "濾鏡可看任意，改高密恆星近球"
+    },
+    {
+      "senseId": "nadir:point-directly-below-observer",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "畫在底部仍不限精確正下；添對應腳底的點"
+    },
+    {
+      "senseId": "off-axis:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "distant viewfinder 非實際光軸定義，補偏離中心線角度"
+    },
+    {
+      "senseId": "opposition:planet-opposite-the-sun-in-the-sky",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "保留不同科學義；英文第三干擾與舊義詞面不同、譯義照原；刪 reason 的「等座標」"
+    },
+    {
+      "senseId": "redshift:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "星系亦有其他譜線特徵，添長波而非一定只速度"
+    },
+    {
+      "senseId": "retrograde motion:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "投影逆行往西，台灣周年多作週年；分開「逆行」物理廣義"
+    },
+    {
+      "senseId": "spectrograph:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "光譜儀要記錄光譜，首題添分光必要線索"
+    },
+    {
+      "senseId": "totality:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "播報可任何階段，給 full coverage"
+    },
+    {
+      "senseId": "zenith:point-directly-above-observer",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題可接近任意地方，強調頭頂；仰頭自然"
+    },
+    {
+      "senseId": "absolute magnitude:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "比較星等而非無單位亮度值，基準十秒差距"
+    },
+    {
+      "senseId": "ecliptic:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "描任何線可均成立，補太陽的視路徑"
+    },
+    {
+      "senseId": "libration:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "臺灣亦常用「天秤動」，避免暗示都是視角而忽略物理天平動"
+    },
+    {
+      "senseId": "lunar limb:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "光點從月緣後出現，中文精準"
+    },
+    {
+      "senseId": "occultation:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "an 給唯一答案，移除並限定前景與背景"
+    },
+    {
+      "senseId": "parsec:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不確定度也可光秒，補甚大的尺度單位"
+    },
+    {
+      "senseId": "penumbra:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "說部分入射光被遮，不是半影本身遮"
+    },
+    {
+      "senseId": "right ascension:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "檔案也可存月相，明示時分和赤緯搭對"
+    },
+    {
+      "senseId": "sidereal time:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "clear scale contrast first sentence also solar possibilities, add star positions"
+    },
+    {
+      "senseId": "umbra:main",
+      "entrySnapshot": "70c2c5799f4eaf2071c190ceb16fe9a8a5829c3e",
+      "questionSnapshot": "773f5c7313b9c039133e9f24f78839da12c2625d",
+      "reviewSlice": "batch-20261211-0400",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "影子的邊可半影亦可本影，補全遮"
+    },
+    {
+      "senseId": "a loose thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "外露鬆線的指向正確；長例場景為避免接縫散開，中文「用力拉」多出力道。"
+    },
+    {
+      "senseId": "cut along the line:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "題目和用法均指沿線裁剪；長例原譯誤補了桌面，但原文只寫不用抬起剪刀的下片。"
+    },
+    {
+      "senseId": "cut two identical pieces:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩題都指裁兩片同規格材料；cloze 給形狀尺寸，並非只求顏色搭配。"
+    },
+    {
+      "senseId": "fold the fabric in half:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "對摺與裁成條、只摺一角均清楚區分，兩例都自然。"
+    },
+    {
+      "senseId": "make a practice piece:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "字面清楚，cloze 的 for learning the technique 可改成自然的不定詞結構。"
+    },
+    {
+      "senseId": "run out of thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "用完線與備料或拆線區分清楚；試題場景和長例同類但文字未照用。"
+    },
+    {
+      "senseId": "sew by hand:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "手縫與車縫對立可靠；cloze 不必重複整個定義後硬接 and。"
+    },
+    {
+      "senseId": "size label:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "cloze 的 S/M/L 是關鍵，但 meaning 單有店員查看，補上不能辨別的尺碼線索。"
+    },
+    {
+      "senseId": "tie a knot in the thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "短例及兩題是線尾打結；修正線頭/線尾混用，勿暗示每個縫法都必須先打結。"
+    },
+    {
+      "senseId": "a straight seam:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "直線與彎邊、圓曲、破口可清楚區分；cloze 譯文自然化。"
+    },
+    {
+      "senseId": "care tag:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已核對正式/先前核准的 care label:washing-instructions-label；care tag 同義變體，應合併至舊卡，暫留不發。"
+    },
+    {
+      "senseId": "cut the pattern out:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "紙樣本來就是紙，原 cloze 的 keep paper shapes intact 冗長，調成清楚的沿外輪廓剪取。"
+    },
+    {
+      "senseId": "fabric marker:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 meaning 可以借多種工具，增設在布上畫位置記號；兩例保留。"
+    },
+    {
+      "senseId": "fabric scissors:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "紙剪刀也可以 sharp，補上專用且不得剪紙的辨識場景，與 cloze 保留不同用途。"
+    },
+    {
+      "senseId": "iron out the wrinkles:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "cloze 描述使用熨斗的完整動作，自然改開頭及 warm heat 的表達；用法點明字面義，和 iron out 的引申用法分開。"
+    },
+    {
+      "senseId": "lay flat to dry:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "lay 為及物；原兩題省略直接受詞，重寫成自然前置問句並保留完整表面答案字串。"
+    },
+    {
+      "senseId": "match the stripes:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩個跨縫條紋例子與對齊、錯位明確區分；沒有替代答案。"
+    },
+    {
+      "senseId": "measure around the waist:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "腰圍量測用字清楚；長例「撐住裙子的腰帶布」可縮成裙頭所需布條。"
+    },
+    {
+      "senseId": "measure from the shoulder:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "from 明確標示起點，cloze 清楚排除 neck 或 wrist，語法正確。"
+    },
+    {
+      "senseId": "patch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "補布名詞與既有補洞的動詞片語不是同義項；保留並精準處理 worn elbow 中文。"
+    },
+    {
+      "senseId": "pin the pieces together:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "珠針的暫時固定和永久縫合分開；兩例及 cloze 都正確。"
+    },
+    {
+      "senseId": "repair a zipper:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "既有 get a zipper unstuck 專指弄開卡住的拉鍊；此義保留一般修理，但兩題改用損壞或脫軌，並補一段能修拉鍊而不更換零件的清楚線索。"
+    },
+    {
+      "senseId": "scrap of fabric:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "原例與題都合理；試在碎布和新襯衫上有明確對比，且與布樣區分為剩料。"
+    },
+    {
+      "senseId": "sewing machine needle:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 meaning 只是找零件，補上斷針辨識；cloze「面線」是常用台灣用語。"
+    },
+    {
+      "senseId": "spool of thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "線繞線軸才是 spool of thread；meaning 補出縫到一半掉落的線卷辨識，不只靠會滾猜。"
+    },
+    {
+      "senseId": "turn the cuff up:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "上折袖口和下翻領口清楚；cloze 改去重並避免袖口「最前端」。"
+    },
+    {
+      "senseId": "wash on a gentle cycle:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "用柔洗模式不等於手刷或烘乾；台灣介面「柔洗模式」自然，meaning 顯出衣物柔細且用洗衣機。"
+    },
+    {
+      "senseId": "bring in for alterations:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "改成前置直接受詞，不把 bring in for alterations 兩題都考成不完整標籤；補不同服裝修改情境。"
+    },
+    {
+      "senseId": "knitted fabric:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "線圈勾連明確區分梭織；原 meaning 的 stretchy 也可能是彈性梭織，補針織結構線索。"
+    },
+    {
+      "senseId": "mark the hem:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "標的是下擺位置，不是第一時間剪掉；簡化繞口的粉線文案。"
+    },
+    {
+      "senseId": "pin up a hem:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "固定往上摺的下擺屬暫時，而非永久縫；修正釋義並重寫 cloze 譯句。"
+    },
+    {
+      "senseId": "pincushion:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "線軸也會滾；把 meaning 移到歸還珠針的情境並標出軟墊特徵。"
+    },
+    {
+      "senseId": "replace a zipper pull:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "拉片、滑件和齒都不同，原 cloze 明確，第一題補 actual snapped tab 和外套情境。"
+    },
+    {
+      "senseId": "ribbon trim:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "增加緞帶外觀線索，避免緊口或裡布也可能吸引注意；緞帶裝飾用途正確。"
+    },
+    {
+      "senseId": "roll up your sleeves:get-ready-to-work",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "和正式 literal fold-sleeves-above-wrists 同卡異義，不能誤合併；補出含直譯選項的針對性解說。"
+    },
+    {
+      "senseId": "woven fabric:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "紗線交織結構具體，與針織不同；meaning 不能只靠耐用判斷，補結構。"
+    },
+    {
+      "senseId": "zipper teeth:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "拉鍊齒是兩側互扣的齒，不是拉片；補原 meaning 歧義及「拉鍊滑頭」自然譯名。"
+    },
+    {
+      "senseId": "buttonhole:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "扣眼和扣子、帶環用途不同；用「用線收邊」替代不通用的「車過邊」。"
+    },
+    {
+      "senseId": "fit the lining:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "改「把裡布裝合」為自然的「把裡布裝到合適的位置」，不是裁背帶或裝飾外側。"
+    },
+    {
+      "senseId": "press the seam open:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩側分燙而非同側，例句和試題都吻合；「縫份」是準確術語。"
+    },
+    {
+      "senseId": "thimble:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "手指上的保護帽可區分插針軟墊、線軸和扣蓋，兩題答案明確。"
+    },
+    {
+      "senseId": "backstitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "回針與平針清楚區分；修正一針 backstitch 足以固定整個布標的不精準意思。"
+    },
+    {
+      "senseId": "bind off:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "最後固定針目，不是起針；書面「收針」和長例「領口收得鬆一些」更自然。"
+    },
+    {
+      "senseId": "bobbin case:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "梭殼固定梭芯與底線，不是針板或壓腳；長例「卡底線」可讀。"
+    },
+    {
+      "senseId": "cast on:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "在針上建立初始線圈定義可靠；兩題分別讀尺碼和起針數，皆自然。"
+    },
+    {
+      "senseId": "drop a stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "主動 drop 與線圈滑落的結果可同樣用，應避免 managed to 暗示刻意或成功。"
+    },
+    {
+      "senseId": "gathered waist:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "腰間收攏成褶與袖口或立領無關，「腰部抽褶」中文更自然。"
+    },
+    {
+      "senseId": "knit two together:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "正確：兩針合織成一針而少一針；不是掛線增加，也不是分開織。"
+    },
+    {
+      "senseId": "let out the waist:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "跟 let out a seam 同一原理但明確限定腰圍，可保留用法片語；兩題補足腰太緊、縫份不必成為全衣改鬆。"
+    },
+    {
+      "senseId": "presser foot:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 meaning 擦棉絮可以針、梭殼、開關，補情境辨識；送料方向不必絕對說 forward。"
+    },
+    {
+      "senseId": "running stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "針在上下規律來回形成虛線，與回針、拷克縫區分正確。"
+    },
+    {
+      "senseId": "take in the waist:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "衣服太鬆而收窄腰圍，和原既有放寬縫份方向相反；明確可選。"
+    },
+    {
+      "senseId": "thread tension:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "中文「試縫就順了」不等於試縫接縫效果改善，精確化並補 meaning 張力線索。"
+    },
+    {
+      "senseId": "blanket stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "毛毯縫包覆邊緣符合例句；以常見真實的縫法替代含混 zipper stitch。"
+    },
+    {
+      "senseId": "block a sweater:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "blocking 不限單一濕整方法，主釋義改為整形定型，兩題保留濕整場景。"
+    },
+    {
+      "senseId": "colorfast:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "會不會掉色和防潑水無關；meaning 強化水洗後顏色不掉的語境。"
+    },
+    {
+      "senseId": "fit model:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "meaning 原可請攝影師或採購伸手，補正樣衣活動度；cloze 中文調順。"
+    },
+    {
+      "senseId": "gauge swatch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "和 fabric swatch 的色感試樣不同，專量編織密度；meaning 補要數固定長度針數。"
+    },
+    {
+      "senseId": "grainline:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "grainline 是紙樣上與布紋方向對齊的標示；與 fabric grain 本身區分清楚，原長例可讀。"
+    },
+    {
+      "senseId": "hook-and-eye fastening:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "小鉤進金屬環，與按扣不同；第一題明示金屬鉤和環而非只放在拉鍊上端。"
+    },
+    {
+      "senseId": "plain weave:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正長例譯文加入不存在的老師示範；也把 plain cloth 複雜機械敘述翻準。"
+    },
+    {
+      "senseId": "purl stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「工作線」為直譯，可用「正在編織的毛線」；台灣常稱上針、可註反針。"
+    },
+    {
+      "senseId": "selvage:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "整理後的原生長布邊而非裁切毛邊；保留美式 selvage 正字，英式拼法可做附註不分卡。"
+    },
+    {
+      "senseId": "sleeve cap:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "袖山與袖窿接合，非袖口或領帶；兩題線索清楚。"
+    },
+    {
+      "senseId": "slip stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "長例先翻正再塞填充物才合工序；cloze 定義是可用於封口的藏針縫，不與編織 slip stitch 混用。"
+    },
+    {
+      "senseId": "warp thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "經紗沿布長，梭子穿緯紗；cloze 的前後是此場景方向，首題補上織機拉緊長紗的特徵。"
+    },
+    {
+      "senseId": "weft thread:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "緯紗橫向交織；用 shuttle carries across 不限定只能左往右。"
+    },
+    {
+      "senseId": "yarn over:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "cloze 原文把同一個動作重說一次，改成提到孔眼與附加線圈的定義。"
+    },
+    {
+      "senseId": "catch stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "交叉暗縫呈 X，與表面壓線、平針不同，三譯名清楚。"
+    },
+    {
+      "senseId": "fusible interfacing:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "布用熱黏襯用加熱壓黏，和縫入襯不同；meaning 補有黏膠這一辨識特徵。"
+    },
+    {
+      "senseId": "garter stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已正確限定平面來回編織；不是說環織每輪下針也可得搓板紋。"
+    },
+    {
+      "senseId": "gusset:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "armpit 位置與活動度可區分 gusset 和裙襬 godet，不同義。"
+    },
+    {
+      "senseId": "interlining:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "夾襯在表布與裡布之間；如只有大衣薄，外布或裡布也合理，補雙層之間。"
+    },
+    {
+      "senseId": "inverted pleat:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "倒褶的兩道折線從表面朝中央內收；將 public side 改成普通教材用語 right side。"
+    },
+    {
+      "senseId": "overlock stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "拷克線跡包住布邊；meaning 原措辭其他縫法也可，補上包邊用途及形態。"
+    },
+    {
+      "senseId": "pattern grading:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "保留造型、由版型做多尺寸，與試布和配色不同；中英準確。"
+    },
+    {
+      "senseId": "pile fabric:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "絨面有清楚方向性，meaning 換成由同方向絨毛反光而不同，不是每塊顛倒就必變色。"
+    },
+    {
+      "senseId": "set-in sleeve:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "拉克蘭袖也有袖接縫，第一題不能直接把 distractor 寫進題幹；改用肩部完整袖窿沒有斜縫線索。"
+    },
+    {
+      "senseId": "stockinette stitch:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "限定平面時上下針交替；與平針縫 running stitch 不混用，術語一致。"
+    },
+    {
+      "senseId": "topstitching:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "表面壓線則可見、可裝飾或固定；原 cloze 不應說同時一定兼具兩個用途。"
+    },
+    {
+      "senseId": "twill weave:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "紗線交織位置逐排變動而成斜紋，翻譯避免艱澀「斜稜」。"
+    },
+    {
+      "senseId": "godet:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "作裙襬嵌片增加寬度，與腋下 gusset 不同；修正長例不影響腰身的對應語氣與色彩語法。"
+    },
+    {
+      "senseId": "staystitching:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "先沿單層弧邊車固定線、再組裝定義準確；無需改成裝飾壓線。"
+    },
+    {
+      "senseId": "understitching:main",
+      "entrySnapshot": "41425f9663122204a551e3457ade3e3ad93d9602",
+      "questionSnapshot": "3a7f2e75c075a455c39bfcf93065979ab98582a7",
+      "reviewSlice": "batch-20261211-0430",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "facing 是貼邊不是裡布；兩題第一題先修正英文及譯文，再保留 cloze 的準確構造。"
+    }
+  ],
+  "stats": {
+    "reviewedSenses": 360,
+    "reviewedQuestions": 720,
+    "approvedSenses": 351,
+    "approvedQuestions": 702,
+    "heldSenses": 9,
+    "correctedSenses": 261,
+    "unchangedSenses": 90,
+    "siteSenses": 15925,
+    "siteCards": 13166,
+    "siteQuestions": 32138,
+    "previousQuestions": 31436,
+    "rawCutoffQuestions": 33146,
+    "pendingAtCutoff": 1008,
+    "sourceVerified": {
+      "EnglishCue · CC BY 4.0": 9,
+      "BSL 1.2 · CC BY-SA 4.0": 5
+    },
+    "batches": {
+      "0300": {
+        "approved": 22,
+        "corrected": 52,
+        "held": 6
+      },
+      "0330": {
+        "corrected": 50,
+        "approved": 45,
+        "held": 1
+      },
+      "0400": {
+        "corrected": 99,
+        "held": 1
+      },
+      "0430": {
+        "corrected": 60,
+        "approved": 23,
+        "held": 1
+      }
+    }
+  }
+}
