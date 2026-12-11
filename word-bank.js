@@ -11270,7 +11270,1009 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const recheckedLive202612112015 = {
+  "equal": {
+    "studyExamples": [
+      [
+        "The two sides are equal in length; both measure eight centimeters.",
+        "兩邊長度相等，都是八公分。"
+      ],
+      [
+        "Both groups received equal shares of the money collected at the spring concert.",
+        "兩組從春季音樂會募集的款項中分到一樣多。"
+      ]
+    ]
+  },
+  "equipment": {
+    "studyExamples": [
+      [
+        "The laboratory bought new equipment, including two microscopes and a centrifuge.",
+        "實驗室採購了新設備，包括兩台顯微鏡和一台離心機。"
+      ],
+      [
+        "The rescue team counted its equipment before carrying the last box to the field office.",
+        "救援隊把最後一箱搬去現場辦公室前，先清點了所有裝備。"
+      ]
+    ]
+  },
+  "escape": {
+    "studyExamples": [
+      [
+        "The trapped hikers managed to escape through a narrow opening in the rock.",
+        "受困的健行者設法從岩石的狹窄缺口逃了出去。"
+      ],
+      [
+        "A moth escaped through the gap between the kitchen window and its screen.",
+        "一隻蛾從廚房窗戶和紗窗之間的縫鑽了出去。"
+      ]
+    ]
+  },
+  "especially": {
+    "studyExamples": [
+      [
+        "I enjoy all kinds of fruit, especially fresh mangoes in summer.",
+        "我喜歡各種水果，尤其是夏天的新鮮芒果。"
+      ],
+      [
+        "We like working in the back room, especially when the afternoon deliveries make the front noisy.",
+        "我們喜歡在後面的房間工作，尤其是下午送貨讓前面變得吵鬧時。"
+      ]
+    ]
+  },
+  "essay": {
+    "studyExamples": [
+      [
+        "The assignment is a five-paragraph essay arguing for or against the proposal.",
+        "這份作業是一篇五段式短文，須論述贊成或反對提案的理由。"
+      ],
+      [
+        "Rina wrote a personal essay about the sound of the neighborhood before dawn.",
+        "莉娜寫了一篇個人散文，描述附近天亮前的各種聲音。"
+      ]
+    ]
+  },
+  "essential": {
+    "studyExamples": [
+      [
+        "A valid passport is essential for this trip; without one, you cannot board.",
+        "這趟旅程一定要有有效護照，否則無法登機。"
+      ],
+      [
+        "An accurate floor plan is essential if the volunteers are to place the exhibition tables without blocking the exits.",
+        "志工若要把展覽桌擺好又不擋住出口，就一定要有一張準確的平面圖。"
+      ]
+    ]
+  },
+  "estate": {
+    "studyExamples": [
+      [
+        "After her death, the lawyer distributed her estate to the beneficiaries named in the will.",
+        "她過世後，律師將她的遺產分配給遺囑中列名的受益人。"
+      ],
+      [
+        "The museum received a small painting from the estate of a local collector.",
+        "博物館收到一幅小畫，來自當地一位收藏家的遺產。"
+      ]
+    ]
+  },
+  "recycle": {
+    "studyExamples": [
+      [
+        "The plant will recycle these plastic bottles into material for new containers.",
+        "工廠會回收這些塑膠瓶，將它們做成新容器的材料。"
+      ],
+      [
+        "The workshop recycles fabric scraps by shredding them for use as cushioning in new seat pads.",
+        "工坊把碎布切成細條，回收後用作新坐墊的填料。"
+      ]
+    ]
+  },
+  "redesign": {
+    "studyExamples": [
+      [
+        "The team will redesign the checkout screen from scratch because users could not find the payment button.",
+        "使用者找不到付款按鈕，團隊將從頭重新設計結帳畫面。"
+      ],
+      [
+        "The school redesigned its bus map when the old colors stopped showing where routes shared the same stops.",
+        "原有顏色看不出哪些路線共用停靠站時，學校重新設計了公車路線圖。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "Users can pay but cannot find the button. The team decided to ___ the layout and move the button to the top.",
+        "translation": "使用者可以付款，但找不到按鈕。團隊決定重新設計版面，把按鈕移到最上方。",
+        "reason": "重做版面與按鈕位置是重新設計，原功能可視情況保留或改變。",
+        "optionFeedback": [
+          [
+            "archive",
+            "封存",
+            "封存畫面不會調整按鈕位置。"
+          ],
+          [
+            "duplicate",
+            "複製",
+            "複製會保留原本版面，不能解決找不到按鈕的問題。"
+          ],
+          [
+            "translate",
+            "翻譯",
+            "題目不是換語言，而是改版面。"
+          ]
+        ]
+      }
+    }
+  },
+  "refinery": {
+    "studyExamples": [
+      [
+        "Tankers deliver crude oil to the refinery, where it is processed into fuels.",
+        "油輪將原油運到煉油廠，加工製成燃料。"
+      ],
+      [
+        "The company opened a sugar refinery beside the railway to process raw sugar delivered by train.",
+        "公司在鐵路旁開了一座煉糖廠，用來加工火車運來的粗糖。"
+      ]
+    ]
+  },
+  "refreshment": {
+    "studyExamples": [
+      [
+        "The walkers stopped for refreshment in the form of tea and sandwiches before continuing up the hill.",
+        "健行者停下來享用茶與三明治等茶點，再繼續上坡。"
+      ],
+      [
+        "The volunteers set out light refreshments in the lobby for people waiting to collect their tickets.",
+        "志工在大廳準備了簡單茶點，讓等著領票的人先吃點東西。"
+      ]
+    ]
+  },
+  "rehearsal": {
+    "studyExamples": [
+      [
+        "The cast ran through the whole play at the final rehearsal before opening night.",
+        "首演前，演員在最後一場彩排完整演練整齣戲。"
+      ],
+      [
+        "In rehearsal, the conductor asked the drummers to try a softer entrance at the start of the second piece.",
+        "排練時，指揮請鼓手在第二首曲子的開頭進得輕一些。"
+      ]
+    ]
+  },
+  "relocation": {
+    "studyExamples": [
+      [
+        "The office relocation moved all employees from the downtown building to a site near the airport.",
+        "辦公室搬遷將所有員工從市中心大樓移到機場附近的據點。"
+      ],
+      [
+        "The library's relocation gave it more room for children's programs and quiet study areas.",
+        "圖書館搬家後，有更大的空間辦兒童活動，也能規劃安靜的自習區。"
+      ]
+    ]
+  },
+  "remainder": {
+    "studyExamples": [
+      [
+        "After making a deposit, she paid the remainder of the price on delivery.",
+        "付完訂金後，她在交貨時支付餘款。"
+      ],
+      [
+        "I set aside six apples for the pie and gave the remainder to our neighbor.",
+        "我留了六顆蘋果做派，把剩下的送給鄰居。"
+      ]
+    ]
+  },
+  "virtue": {
+    "studyExamples": [
+      [
+        "The essay describes honesty as a virtue that builds trust between people.",
+        "文章把誠實描述為能夠在人與人之間建立信任的美德。"
+      ],
+      [
+        "The club treats patience as a virtue because new members need time to learn the rules.",
+        "社團把耐心視為美德，因為新成員需要時間學會規則。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "The coach praised fairness as a personal ___, not a rule teammates were forced to follow.",
+        "translation": "教練讚許公平是一種個人美德，而不是隊友被迫遵守的規則。",
+        "reason": "稱讚的是品格，並明確排除義務。",
+        "optionFeedback": [
+          [
+            "vice",
+            "惡習",
+            "教練稱讚公平，不把公平當成惡習。"
+          ],
+          [
+            "flaw",
+            "缺點",
+            "題目說的是值得讚許的特質，而不是缺點。"
+          ],
+          [
+            "duty",
+            "職責",
+            "題目明說不是被要求履行的責任。"
+          ]
+        ]
+      }
+    }
+  },
+  "vitamin": {
+    "studyExamples": [
+      [
+        "The label lists how much of each vitamin, such as A and C, one tablet contains.",
+        "標籤列出每錠含有多少各種維生素，例如 A 和 C。"
+      ],
+      [
+        "At the museum, we compared labels and found that several breakfast cereals listed the same vitamins.",
+        "在博物館裡，我們比較了標籤，發現幾款早餐穀片列出相同的維生素。"
+      ]
+    ]
+  },
+  "vocabulary": {
+    "studyExamples": [
+      [
+        "The glossaries explain the technical vocabulary used throughout the textbook.",
+        "詞彙表解釋整本教科書所用的專業詞彙。"
+      ],
+      [
+        "The class created a wall chart of the vocabulary used in traditional weaving.",
+        "班上把傳統編織會用到的詞彙整理成掛在牆上的表。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "In this glossary, the guide defines the technical ___ as words and phrases used by local weavers, without listing their symbols.",
+        "translation": "指南的詞彙表把當地織工使用的專業詞語列出來加以解釋，並沒有列他們的符號。",
+        "reason": "所解釋的是行業中的用字與片語，不是符號。",
+        "optionFeedback": [
+          [
+            "notation",
+            "符號表示法",
+            "題目特別說沒列符號，針對的是用字。"
+          ],
+          [
+            "layout",
+            "版面",
+            "不是在解釋版面怎麼排列。"
+          ],
+          [
+            "arithmetic",
+            "算術",
+            "所列項目是專業詞語，不是算術運算。"
+          ]
+        ]
+      }
+    }
+  },
+  "volition": {
+    "studyExamples": [
+      [
+        "She withdrew from the study of her own volition rather than under pressure.",
+        "她是出於自己的意志退出研究，而不是受到壓力。"
+      ],
+      [
+        "She returned the lighthouse key of her own volition, without waiting for the curator to ask for it.",
+        "她沒等館方開口，就自己把燈塔鑰匙歸還了。"
+      ]
+    ]
+  },
+  "vowel": {
+    "studyExamples": [
+      [
+        "The first sound in apple is a vowel rather than a consonant.",
+        "apple 的第一個音是母音而不是子音。"
+      ],
+      [
+        "The child could hear both vowels in the name but kept leaving the second one out when writing.",
+        "那個孩子聽得出名字裡兩個母音，但寫的時候老是漏掉第二個。"
+      ]
+    ]
+  },
+  "terrain": {
+    "studyExamples": [
+      [
+        "Hikers slowed down as the terrain became steep and rocky.",
+        "地形變得陡峭又多岩石，健行者放慢了腳步。"
+      ],
+      [
+        "The terrain around the old quarry changed from open grassland to uneven ground dotted with shallow pits.",
+        "舊採石場附近的地形，從開闊草地變成坑坑窪窪的地面。"
+      ]
+    ]
+  },
+  "timid": {
+    "studyExamples": [
+      [
+        "The timid puppy hid behind its owner whenever a stranger approached.",
+        "每當陌生人走近，那隻膽怯的小狗就躲到主人身後。"
+      ],
+      [
+        "A timid child waved from behind the curtain but stepped back again when the visitors turned toward him.",
+        "一個怕生的小孩在布幕後揮手，但來訪的人轉向他時，他又縮了回去。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "The ___ puppy kept retreating at the sound of every new voice, too frightened to approach anybody.",
+        "translation": "這隻膽怯的小狗每聽到新的聲音就往後縮，怕得不敢接近任何人。",
+        "reason": "後退而且怕接近人，說明個性膽怯。",
+        "optionFeedback": [
+          [
+            "bold",
+            "大膽的",
+            "大膽與怕到不敢上前相反。"
+          ],
+          [
+            "confident",
+            "有自信的",
+            "牠怕到縮回去，不是有自信地上前。"
+          ],
+          [
+            "outgoing",
+            "外向的",
+            "牠迴避每一個人，不能說是外向。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "bold",
+            "大膽的"
+          ],
+          [
+            "confident",
+            "有自信的"
+          ],
+          [
+            "outgoing",
+            "外向的"
+          ]
+        ]
+      }
+    }
+  },
+  "stratosphere": {
+    "studyExamples": [
+      [
+        "The balloon rose above the troposphere into the stratosphere, where much of the ozone layer lies.",
+        "氣球越過對流層進入平流層，臭氧層多位於其中。"
+      ],
+      [
+        "A weather exhibit showed the stratosphere as a separate band above the lowest layer of the atmosphere.",
+        "氣象展覽把平流層畫成大氣底層上方獨立的一帶。"
+      ]
+    ]
+  },
+  "tacitly": {
+    "studyExamples": [
+      [
+        "The panel tacitly accepted the chair's proposal by raising no objections, though it never voted.",
+        "小組沒有投票，卻藉由不提出異議默許了主席的提議。"
+      ],
+      [
+        "The team tacitly accepted the revised seating plan by taking the new seats without anyone saying yes.",
+        "團隊沒有人開口同意，但大家都坐到新的位置上，算是默認了調整後的座位表。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "No one said yes or recorded a decision; by quietly moving to the new seats, the team ___ accepted the new arrangement.",
+        "translation": "沒有人開口說同意，也沒有記錄決定；大家默默去坐了新位子，表示接受新的安排。",
+        "reason": "同意表現在行動上，沒明說，也沒正式記錄。",
+        "optionFeedback": [
+          [
+            "explicitly",
+            "明確地",
+            "沒人明說接受；只能從行動判斷。"
+          ],
+          [
+            "verbally",
+            "以口頭方式",
+            "題目排除了口頭答應。"
+          ],
+          [
+            "formally",
+            "正式地",
+            "並沒有正式記錄或宣布決議。"
+          ]
+        ]
+      }
+    }
+  },
+  "everyday": {
+    "studyExamples": [
+      [
+        "The guide uses everyday examples such as cooking dinner and taking the bus.",
+        "指南使用煮晚餐和搭公車等日常例子。"
+      ],
+      [
+        "The exhibit used everyday objects, such as a kettle and a bus card, to explain the idea of good design.",
+        "展覽用水壺、公車卡等日常物品來說明什麼是好設計。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The guide uses ___ examples such as cooking dinner and taking the bus.",
+        "translation": "指南使用煮晚餐和搭公車等日常例子。",
+        "reason": "煮晚餐、搭公車都是平常生活中的活動。",
+        "optionFeedback": [
+          [
+            "rare",
+            "罕見的",
+            "日常活動不是難得遇到的事。"
+          ],
+          [
+            "arcane",
+            "深奧難懂的",
+            "指南舉的是一般生活活動，不是深奧難懂的專門知識。"
+          ],
+          [
+            "specialized",
+            "專門的",
+            "煮飯和搭車不屬於只有專業人士才會做的事。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rare",
+            "罕見的"
+          ],
+          [
+            "arcane",
+            "深奧難懂的"
+          ],
+          [
+            "specialized",
+            "專門的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The author contrasts expert-only tasks with ___ activities like tying shoes and washing a cup.",
+        "translation": "作者把只有專家才會做的工作，和綁鞋帶、洗杯子這類日常活動做比較。",
+        "reason": "綁鞋帶、洗杯子是平日常做的事，與專門工作相對。",
+        "optionFeedback": [
+          [
+            "rare",
+            "罕見的",
+            "這些活動很常見，不稀奇。"
+          ],
+          [
+            "arcane",
+            "深奧難懂的",
+            "洗杯子、綁鞋帶都是簡單的生活動作，並不深奧。"
+          ],
+          [
+            "specialized",
+            "專門的",
+            "句子把這些活動和專業活動分開。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rare",
+            "罕見的"
+          ],
+          [
+            "arcane",
+            "深奧難懂的"
+          ],
+          [
+            "specialized",
+            "專門的"
+          ]
+        ]
+      }
+    }
+  },
+  "transit": {
+    "studyExamples": [
+      [
+        "The seller packed the vase carefully to prevent damage in transit.",
+        "賣家仔細包裝花瓶，避免在運送途中損壞。"
+      ],
+      [
+        "The plant bulbs were already in transit when the shop announced that it was closing early.",
+        "店家宣布提早打烊時，那批球根已經在運送途中。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "A strap snapped on the truck while the vase was still on its way to the buyer. It was damaged in ___.",
+        "translation": "花瓶還在運往買家的路上，卡車裡的一條固定帶突然斷了。花瓶是在運送途中受損的。",
+        "reason": "貨物正在路上，還沒送達。",
+        "optionFeedback": [
+          [
+            "storage",
+            "倉儲",
+            "當時正在卡車上運送，不是收在倉庫。"
+          ],
+          [
+            "production",
+            "生產",
+            "花瓶已完成並出貨，不是在生產過程中。"
+          ],
+          [
+            "display",
+            "展示",
+            "它尚未送達並上架展示。"
+          ]
+        ]
+      }
+    }
+  },
+  "twitch": {
+    "studyExamples": [
+      [
+        "Her eyelid began to twitch involuntarily after a night without sleep.",
+        "熬夜沒睡後，她的眼皮開始不自主地抽動。"
+      ],
+      [
+        "The corner of his mouth began to twitch twice in quick succession as he tried not to laugh.",
+        "他忍住笑時，嘴角很快地抽動了兩下。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "Her eyelid started to ___, making several brief involuntary movements that were visible in the mirror.",
+        "translation": "她的眼皮開始抽動，鏡子裡看得到幾下短促、不自主的跳動。",
+        "reason": "形容突然反覆的小幅肌肉跳動。",
+        "optionFeedback": [
+          [
+            "swell",
+            "腫脹",
+            "腫脹是外觀膨起，不是幾下短促跳動。"
+          ],
+          [
+            "darken",
+            "變暗",
+            "變暗是顏色變化，不是眼皮在動。"
+          ],
+          [
+            "itch",
+            "發癢",
+            "發癢是感覺，題目描述鏡子裡看得到的動作。"
+          ]
+        ]
+      }
+    }
+  },
+  "unconvincing": {
+    "studyExamples": [
+      [
+        "The excuse was unconvincing: its timeline contradicted the security footage.",
+        "那個藉口缺乏說服力：它的時間線與監視器畫面矛盾。"
+      ],
+      [
+        "Her unconvincing account of the broken latch fell apart when we found it securely fastened from inside.",
+        "她對門閂損壞的說法沒什麼說服力；我們發現門閂一直從裡面扣得好好的，說法就站不住腳。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "The witness's explanation was ___; its key claim was contradicted by two separate camera recordings.",
+        "translation": "證人的說法缺乏說服力；其中關鍵的主張被兩段不同的錄影畫面推翻了。",
+        "reason": "兩段獨立錄影都與關鍵說法相反，削弱其可信程度。",
+        "optionFeedback": [
+          [
+            "persuasive",
+            "有說服力的",
+            "與相反證據不符很難說服人。"
+          ],
+          [
+            "well-supported",
+            "有充分證據支持的",
+            "材料顯示說法沒有得到證據支持。"
+          ],
+          [
+            "credible",
+            "可信的",
+            "錄影否定關鍵說法，讓它難以採信。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "persuasive",
+            "有說服力的"
+          ],
+          [
+            "well-supported",
+            "有充分證據支持的"
+          ],
+          [
+            "credible",
+            "可信的"
+          ]
+        ]
+      }
+    }
+  },
+  "exhibit": {
+    "studyExamples": [
+      [
+        "The gallery will exhibit the paintings for one month before returning them to the artist.",
+        "藝廊將展出這些畫作一個月，再還給藝術家。"
+      ],
+      [
+        "The students will exhibit their handmade instruments in the library lobby during the final week of term.",
+        "學生會在學期最後一週，把自己做的樂器擺在圖書館大廳展出。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "The gallery will ___ the borrowed paintings during opening hours so visitors can see them on the walls.",
+        "translation": "藝廊會在開放時間展出借來的畫作，讓參觀者看到牆上的作品。",
+        "reason": "明確是開放給參觀者觀看，不只是藝術品保養。",
+        "optionFeedback": [
+          [
+            "conceal",
+            "隱藏",
+            "藏起來會讓參觀者看不到作品。"
+          ],
+          [
+            "purchase",
+            "購買",
+            "畫作是借來在牆上展出，不是在談買下所有權。"
+          ],
+          [
+            "restore",
+            "修復",
+            "修復是在處理作品狀況；此處說的是觀眾能進來看。"
+          ]
+        ]
+      }
+    }
+  },
+  "exist": {
+    "studyExamples": [
+      [
+        "Fossils show the species once lived here, but no living specimens exist anywhere today.",
+        "化石顯示該物種曾生活於此，但如今任何地方都沒有活體存在。"
+      ],
+      [
+        "Several handwritten copies of the song still exist in small archives on different islands.",
+        "幾個島上的小型檔案室裡，還留著這首歌的幾份手抄本。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "Old field notes show the plant once grew here, but scientists are checking whether any living specimens still ___ at all.",
+        "translation": "舊紀錄顯示這種植物曾在這裡生長，但科學家現在要查的是還有沒有任何活體存在。",
+        "reason": "要確認還有沒有活體，而不是先假定活體存在再看其行為。",
+        "optionFeedback": [
+          [
+            "decay",
+            "腐敗",
+            "腐敗是在描述物質分解，並不是確認是否還有活株。"
+          ],
+          [
+            "breed",
+            "繁殖",
+            "繁殖是在說產生後代，不等於是否還有活株。"
+          ],
+          [
+            "hibernate",
+            "冬眠",
+            "冬眠是某些生物的季節狀態，不是此處問有無活體。"
+          ]
+        ]
+      }
+    }
+  },
+  "existence": {
+    "studyExamples": [
+      [
+        "The newly discovered documents confirmed the existence of a settlement previously known only from legend.",
+        "新發現的文件證實了原先只見於傳說的聚落確實存在。"
+      ],
+      [
+        "The existence of an earlier bus terminal surprised the historian when she found its timetable in a shop ledger.",
+        "歷史學家在商店帳冊裡找到一份舊時刻表，才意外發現以前還有一座公車總站。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "The diary establishes that there really was an early settlement here, but it doesn't say how many people lived there. It confirms the settlement's ___.",
+        "translation": "日記證明這裡以前確實有一個聚落，但沒寫住了幾個人。它證實聚落確實存在。",
+        "reason": "確認聚落不是傳說，不代表量出人口或知道其他細節。",
+        "optionFeedback": [
+          [
+            "budget",
+            "預算",
+            "日記沒有記載聚落的財務計畫。"
+          ],
+          [
+            "building code",
+            "建築規範",
+            "資料只證實有聚落，沒交代建屋規範。"
+          ],
+          [
+            "population count",
+            "人口數",
+            "題目明說沒記有多少人住在那裡。"
+          ]
+        ]
+      }
+    }
+  },
+  "turn your phone off:switch-phone-completely-off": {
+    "quiz": {
+      "meaning": {
+        "sentence": "At the small theatre, a sign says that silent mode is not enough: please ___ before the performers come out.",
+        "translation": "劇場貼出告示：只有靜音還不夠，演員出場前請先把手機關機。",
+        "reason": "告示明說不能只靜音，應把手機完全關機。",
+        "optionFeedback": [
+          [
+            "check your messages",
+            "查看訊息",
+            "查看訊息不會把手機關機。"
+          ],
+          [
+            "turn your phone on",
+            "開手機",
+            "開機和告示要求相反。"
+          ],
+          [
+            "switch to silent",
+            "切換靜音",
+            "告示明確說只開靜音不夠。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Silent mode is not enough inside this recording booth; you must ___.",
+        "translation": "在這間錄音室裡只開靜音不夠，手機一定要關機。",
+        "reason": "關機，不只是取消鈴聲。"
+      }
+    }
+  },
+  "make a difference:produce-a-meaningful-effect": {
+    "quiz": {
+      "meaning": {
+        "sentence": "An extra three minutes would let staff catch the last bus instead of paying for a ride. It could ___.",
+        "translation": "多三分鐘就能讓員工趕上末班公車，不必花錢叫車。這樣確實會有影響。",
+        "reason": "原本得叫車的人改成能搭公車，結果已經改變。",
+        "optionFeedback": [
+          [
+            "change nothing",
+            "毫無改變",
+            "員工回家的方式會改變。"
+          ],
+          [
+            "leave things unchanged",
+            "使事情維持原樣",
+            "趕得上公車，不再和原先情況一樣。"
+          ],
+          [
+            "have no effect",
+            "不起作用",
+            "不用再自費叫車，是確實的影響。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Moving the help desk nearer the entry could ___ to guests who usually struggle to find their way.",
+        "translation": "把服務臺移到入口附近，能讓平常不容易找到路的訪客感受到實際改善。",
+        "reason": "小調整會帶來切身影響。"
+      }
+    }
+  },
+  "make up:become-friendly-after-a-quarrel": {
+    "quiz": {
+      "meaning": {
+        "sentence": "After a week of not speaking, the sisters apologized and became friends again. They finally managed to ___.",
+        "translation": "姊妹一週沒說話後終於彼此道歉，恢復了往來，總算和好了。",
+        "reason": "道歉並恢復友好關係，指和好。",
+        "optionFeedback": [
+          [
+            "start another fight",
+            "再吵一架",
+            "兩人道歉以後恢復往來，不是又吵架。"
+          ],
+          [
+            "keep avoiding each other",
+            "繼續避著彼此",
+            "兩人重新開始來往，不再避開彼此。"
+          ],
+          [
+            "make up",
+            "構成；組成（整體）",
+            "此處在說姊妹恢復關係，不是在說部分組成整體。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "They had avoided each other since their quarrel, but both apologized and agreed to ___.",
+        "translation": "他們爭吵後一直避著彼此，但雙方都道了歉，也同意和好。",
+        "reason": "吵架之後道歉，恢復友好關係。"
+      }
+    }
+  },
+  "make up:invent-a-story-or-excuse": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Did he ___ the story about losing his ticket?",
+        "translation": "他編了那個弄丟票的故事嗎？",
+        "reason": "題目問弄丟票的說法是否是他自己編出來的，不是在問有沒有誤點。",
+        "optionFeedback": [
+          [
+            "verify",
+            "查證",
+            "查證是核實事情，不是編故事。"
+          ],
+          [
+            "confirm",
+            "證實",
+            "證實是確認說法屬實，不是想像出來。"
+          ],
+          [
+            "make up",
+            "構成；組成（整體）",
+            "構成要有多個部分，題目問的是故事是不是他編的。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Rather than admit he had forgotten the appointment, he tried to ___ a story about a train delay that never happened.",
+        "translation": "他不肯承認忘了預約，反而試著捏造一則列車延誤的故事，其實根本沒誤點。",
+        "reason": "明明沒有誤點，卻編出這個藉口。"
+      }
+    }
+  },
+  "meet halfway:meet-at-an-intermediate-location": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Could we ___ between your office and mine so neither of us has far to walk?",
+        "translation": "我們能在你我辦公室之間的中途碰面，這樣誰都不用走太遠嗎？",
+        "reason": "兩人各走部分路程，在兩間辦公室之間碰面。",
+        "optionFeedback": [
+          [
+            "set up camp",
+            "紮營",
+            "這是在約碰面，不是找地方紮營。"
+          ],
+          [
+            "wait at home",
+            "在家等候",
+            "各自都要走一小段，不是在家等。"
+          ],
+          [
+            "meet halfway",
+            "各讓一步；找到折衷",
+            "這裡說的是實際路程，不是各退一步談妥條件。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Instead of making either cyclist ride all the way, they agreed to ___, where they could then ride together.",
+        "translation": "兩位自行車手都不用騎完全程，而是約在半路會合，再一起騎車。",
+        "reason": "各自走部分距離，在中間碰頭。"
+      }
+    }
+  },
+  "meet with:have-a-planned-discussion-with": {
+    "quiz": {
+      "meaning": {
+        "sentence": "You can ___ a librarian to discuss your research topic.",
+        "translation": "你可以和圖書館員面談，討論你的研究主題。",
+        "reason": "與圖書館員面談才能一起討論研究主題。",
+        "optionFeedback": [
+          [
+            "send away",
+            "把某人打發走",
+            "把圖書館員打發走就無法與他討論。"
+          ],
+          [
+            "lose contact with",
+            "與……失去聯絡",
+            "失去聯繫恰好與安排會面相反。"
+          ],
+          [
+            "meet with",
+            "遭遇；得到（某種反應）",
+            "圖書館員是對話對象，不是所遭遇的反應或結果。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We scheduled a private appointment to ___ the architect and go over the final plans together.",
+        "translation": "我們另外約了時間與建築師面談，一起檢視最終圖面。",
+        "reason": "預約是為了會面並共同檢視圖面。"
+      }
+    }
+  },
+  "make out:see-or-hear-with-difficulty": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I couldn't ___ the number in the faded photograph.",
+        "translation": "照片褪色了，我看不清上面的號碼。",
+        "reason": "照片上的號碼因褪色而難以辨認；這題考的是看清，不是聽清。",
+        "optionFeedback": [
+          [
+            "repeat aloud",
+            "大聲複述",
+            "照片本身看不清，並不是要把已知道的數字再念一遍。"
+          ],
+          [
+            "act out",
+            "表演出來",
+            "題目不是演出或表演某件事。"
+          ],
+          [
+            "make out",
+            "把……說成……；把情形講得像……",
+            "不是對照片做出某種描述，你是在努力看清號碼。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The sound was too distorted to ___ the announcer’s words; all we could hear was a murmur.",
+        "translation": "聲音失真得太嚴重，聽不清播報員說了什麼，只聽見含糊的人聲。",
+        "reason": "重點是難以辨識所聽到的話，不是翻譯或重述。"
+      }
+    }
+  },
+  "reach an agreement:arrive-at-a-shared-decision": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The workers and managers hope to ___ on the new shift schedule by Friday.",
+        "translation": "工人和管理人員希望在星期五前就新的輪班時程達成協議。",
+        "reason": "兩方要談妥的是輪班時程，重點是對班表有共識。",
+        "optionFeedback": [
+          [
+            "disagree publicly",
+            "公開表示意見不合",
+            "只公開說意見不合，不代表定好了班表。"
+          ],
+          [
+            "drop the subject",
+            "不再談此事",
+            "不再討論，不能得出雙方同意的班表。"
+          ],
+          [
+            "remain at odds",
+            "繼續意見不合",
+            "仍然意見不合，與達成協議相反。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "After four rounds of negotiations, the two landlords were finally able to ___ on how to split the repair bill.",
+        "translation": "經過四輪談判，兩位房東終於就如何分攤維修費用達成協議。",
+        "reason": "兩方談妥費用分攤方式。"
+      }
+    }
+  },
+  "excess": {
+    "quiz": {
+      "cloze": {
+        "sentence": "If the measuring spoon holds more oil than the recipe calls for, tip off the ___ before mixing.",
+        "translation": "量匙裡的油如果超過食譜用量，拌之前先倒掉多出來的部分。",
+        "reason": "食譜需要量以外的那一部分就是多餘的量。",
+        "optionFeedback": [
+          [
+            "shortage",
+            "短缺",
+            "短缺是比需要的少，題目是比需要的多。"
+          ],
+          [
+            "mixture",
+            "混合物",
+            "量匙只有油，沒有把多種材料混在一起。"
+          ],
+          [
+            "sample",
+            "樣品",
+            "樣品是拿來代表或測試的小份材料，不一定是多出來的量。"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(recheckedLive202612112015,senseKey(w)) ? {...w,...recheckedLive202612112015[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
