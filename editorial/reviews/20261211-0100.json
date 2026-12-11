@@ -1,0 +1,4280 @@
+{
+  "base": "ef6439ee15ff744f891dfa172d60f7d1a5a8fb36",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T00:30:00Z",
+  "rows": [
+    {
+      "senseId": "plant a seed:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「種下一顆種子」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "grow in the shade:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「在陰涼處生長」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "turn the soil:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「翻土」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pick fresh herbs:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "go to seed:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "既有核准 set seed 結籽；本批兩題及短例只考同一生殖結果。若未來重做，可聚焦葉菜抽薹結籽、錯過採收時機的具體使用情境。"
+    },
+    {
+      "senseId": "weed out:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "green thumb:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「很會種花種菜；有園藝天分」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "reap what you sow:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "a late bloomer:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「比較晚展現才能或找到方向的人」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pinch off:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「用指尖掐掉嫩葉等」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pot up:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「移到盆裡；換到較大的盆」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "compost heap:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "break down naturally:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「自然分解」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "well-drained soil:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「排水良好的土壤」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pick a sunny spot:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "plant in rows:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "space the plants apart:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「種植時讓植株之間留出距離」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "poke a hole:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「戳個洞」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "fill a pot with soil:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把土裝進花盆」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "keep the soil moist:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「讓土壤保持濕潤」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "let the soil dry out:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "get enough sunlight:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「曬到足夠的陽光」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "catch rainwater:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「接雨水；收集雨水」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "dig a little deeper:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「再多查一層；再深入探究」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "grow apart:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「逐漸疏遠；慢慢變得沒那麼親近」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "burst into flower:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "root for someone:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "train a vine:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「引導藤蔓沿指定方向生長」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "stake up:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「用支柱固定；用支柱撐住」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "put forth new leaves:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「長出新葉」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "drive a stake into the ground:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把樁打進地裡」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "a bed of flowers:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "sow in succession:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「分批播種；錯開播種時間」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "get to the root of:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「找出根本原因」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "nip something in the bud:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「趁問題剛冒出來就處理；防止惡化」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "bear fruit:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「開始有成果；得到回報」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "take root:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「想法或習慣逐漸扎根、被接受」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "leave room to grow:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「留出成長所需的空間」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "rake up leaves:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把落葉耙成一堆、收起來」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "shake off the dirt:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把沾著的土抖掉」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "tie a loose knot:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把結打鬆一點」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "build a raised bed:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「搭建高於地面的種植畦」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "line a path with stones:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「沿小路兩側排石頭」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pull the roots apart:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把纏在一起的根分開」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "grow back thicker:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "push through the soil:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「從土裡冒出來」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "shelter from the wind:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "leave out overnight:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「放在外面一整晚」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "clear a patch of ground:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「清出一小塊地」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "work compost into the soil:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "top-dress with compost:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "loosen the root ball:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把成團的根和附著的土稍微弄鬆」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "propagate from cuttings:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「用插枝繁殖」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "let the roots establish:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「讓根先長穩；讓植株先扎根」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "grow true from seed:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「種子長成的後代保有親本的品種特徵」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "come up unevenly:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「出苗不整齊；有些先發芽，有些晚」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "soak in slowly:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「慢慢滲入」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "cut flowers for a vase:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「剪花來插瓶」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "give someone the green light:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「同意讓某人開始做；給某人開綠燈」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "tree hugger:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「非常熱衷保護環境的人；口語，常帶揶揄」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "groundbreaking:pioneering-or-innovative",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「有開創性的；具突破性的」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "pick up fallen fruit:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「撿起掉在地上的果實」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "put the tools away:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「用完把工具收好」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "set a pot on a saucer:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把花盆放在底盤上」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "save seeds for next year:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「留種，隔年再種」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "lift the lower branches:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把位置較低的枝條抬高」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "keep a patch wild:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「留一小塊地讓植物自然生長」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "work your way down a row:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "divide the clump:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把叢生植物分成數株」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "lift the bulbs:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。 另修正合併比對發現的重複片段。"
+    },
+    {
+      "senseId": "heel in a plant:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「用土暫埋植株的根，等待正式栽種」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "take a softwood cutting:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「剪取當季尚嫩的枝條來扦插」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "set fruit:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "grow under cover:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「在有遮蔽物的環境下栽種」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "draw nutrients from:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「從某處吸收養分」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "graft onto:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把接穗接到砧木上；將某物嫁接到另一物」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "broadcast the seed:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「撒播種子；把種子均勻撒在一定範圍內」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "overwinter outdoors:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「在戶外越冬」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "line the bottom with mesh:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已核准 line the bottom 的例句與題目教花盆底部鋪網片保土排水，新詞組再測同一用法；建議將 with mesh 放回現有搭配。"
+    },
+    {
+      "senseId": "thrive:grow-vigorously",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「長得很茂盛；生長良好」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "renewable:naturally-replenished",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「可再生的；能自然補充的」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "timber:wood-for-building",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「木材；可用於建築或加工的木料」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "scarce:not-available-in-enough-quantity",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「稀少的；不夠用的」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "offset:counterbalance-a-cost",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「抵銷；彌補一部分不利影響」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "trim:remove-excess-growth",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「修剪；剪去多餘或不整齊的部分」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "safeguard:protect-from-harm-or-loss",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「保護，避免受到傷害或損失」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "sensor:device-that-detects-a-condition",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "climate change:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "global warming:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「全球暖化；地球長期平均氣溫上升」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "date back to:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "come back to life:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「恢復生機；逐漸活絡起來」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "change with the seasons:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「隨著季節變化」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "see the first shoots:main",
+      "entrySnapshot": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+      "questionSnapshot": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+      "reviewSlice": "batch-20261210-2300",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「看到第一批嫩芽」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "fold in half:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "折到兩個短邊相貼；一半空間說法非必然"
+    },
+    {
+      "senseId": "fold along the line:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "定位虛線與剪切清楚；摺頁改折片"
+    },
+    {
+      "senseId": "cut along the dotted line:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "要明示剪線而非只說下方"
+    },
+    {
+      "senseId": "a piece of string:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "可穿洞打結的細繩，不會拿印章或木塊代替"
+    },
+    {
+      "senseId": "glue the pieces together:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "with adhesive 和 glue 重複，改無釘書針條件"
+    },
+    {
+      "senseId": "leave a space between:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "實物舉例用「各張」自然"
+    },
+    {
+      "senseId": "turn the page over:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "翻看背面、不是翻到下一頁"
+    },
+    {
+      "senseId": "draw around the edge:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與 trace the shape 都只教沿既有輪廓描畫，重疊。優先保留較通用的 trace the shape 同卡補 draw around the edge 例句。"
+    },
+    {
+      "senseId": "rub out a pencil mark:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "英式用法正確；地圖不必 only pencil 消歧，翻譯去掉不原文的墨"
+    },
+    {
+      "senseId": "erase the guidelines:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "畫線是暫用定位；pencil 邊界用鉛筆標記而非線的材料"
+    },
+    {
+      "senseId": "line up the edges:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "明示散頁不是分頁"
+    },
+    {
+      "senseId": "roll it into a tube:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "捲成筒與對摺分開；鉛筆必須移出"
+    },
+    {
+      "senseId": "tear off a strip:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "未拿掉切割器鋸齒仍可徒手撕；中文去掉 masking 推斷"
+    },
+    {
+      "senseId": "paint within the lines:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "「在線條裡面」改「不塗出線」"
+    },
+    {
+      "senseId": "bring out the texture:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "側光看見不代表摸到；修正 less flat 的線索"
+    },
+    {
+      "senseId": "leave a rough edge:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "目的句裡裁得俐落與毛邊是對比"
+    },
+    {
+      "senseId": "slip a sheet underneath:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "中文現成用語「墊」；不拿起不等同不能稍微塞入"
+    },
+    {
+      "senseId": "spread a thin layer:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "前後兩題都是薄布面與厚塗對比"
+    },
+    {
+      "senseId": "dab on a little paint:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "臺灣通常說「筆尖沾點顏料點幾下」"
+    },
+    {
+      "senseId": "rub it smooth:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "布未必磨得動粗粒木材，改可磨的材料"
+    },
+    {
+      "senseId": "peel off the backing:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "中文移除黏到自己的直譯"
+    },
+    {
+      "senseId": "leave no bubbles:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "詞義精準為不留而未指定手法"
+    },
+    {
+      "senseId": "hold it up to the light:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "almost invisible 先說 what it 指什麼；中文改迎著光"
+    },
+    {
+      "senseId": "rubber stamp:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "調整印章題原文避免前後不明白印塊是同一物"
+    },
+    {
+      "senseId": "make a clean impression:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "light steady press 避免輕穩直譯"
+    },
+    {
+      "senseId": "press down evenly:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "角落圖案受力區分，左右同壓為自然例"
+    },
+    {
+      "senseId": "overlap slightly:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "不把完全重疊用成互相覆蓋"
+    },
+    {
+      "senseId": "offset the layers:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "以施工者改自然工人，連貫換一路到底"
+    },
+    {
+      "senseId": "score a fold line:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "把詞條的摺字統一，專注壓線並不是切穿"
+    },
+    {
+      "senseId": "bone folder:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "摺紙骨刀／壓線刀；不一定用骨頭製成"
+    },
+    {
+      "senseId": "burnish the fold:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "壓實不是磨去紙纖維"
+    },
+    {
+      "senseId": "fold with the grain:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不能翻成「橫著摺斷纖維的方向」"
+    },
+    {
+      "senseId": "seal the edge:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "檔案人員不是資料檔，grit 指灰砂"
+    },
+    {
+      "senseId": "seal in the color:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "craft worker 改「做招牌的人」而非手作人員"
+    },
+    {
+      "senseId": "soften the outline:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "留泛指畫面輪廓，與羽化邊緣區分"
+    },
+    {
+      "senseId": "build up the color:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "薄層譯作多塗幾層薄薄的顏料"
+    },
+    {
+      "senseId": "a wash of color:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題 pale 重複修自然"
+    },
+    {
+      "senseId": "wet on wet:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "watercolors 指兩種顏料，乾前疊濕讓暈開"
+    },
+    {
+      "senseId": "lift out the color:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "水彩吸走不是再把顏色蓋掉；濕記為微濕"
+    },
+    {
+      "senseId": "mask off an area:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "第二題加工作部位確保不是移除數字邊框"
+    },
+    {
+      "senseId": "peel away the masking tape:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "不教一定等漆完全乾，以免技術誤導"
+    },
+    {
+      "senseId": "a crisp edge:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "對照是銳利邊界與逐漸暈開，修滴落痕"
+    },
+    {
+      "senseId": "feather the edge:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "與 soften outline 相近但有短刷漸變工法；留術語對比"
+    },
+    {
+      "senseId": "blend into the background:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "亮點的錯字修正"
+    },
+    {
+      "senseId": "break up the pattern:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "圖樣統一台灣磁磚說法"
+    },
+    {
+      "senseId": "mirror the design:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "反射而非旋轉，中文以中線為對稱軸"
+    },
+    {
+      "senseId": "shift the focal point:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "焦點不保證由裁左邊轉移，明示照片左門的位置"
+    },
+    {
+      "senseId": "trace the shape:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "描輪廓非畫全場，兩題不同材質成立"
+    },
+    {
+      "senseId": "round off the corners:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "紙可能刮花也可能割到，圓角工具自然"
+    },
+    {
+      "senseId": "place the image off center:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "中文改成具體上下左右而非偏離中央直譯"
+    },
+    {
+      "senseId": "leave the margin blank:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不必先把 margin 譯為空白去重複"
+    },
+    {
+      "senseId": "make a shallow dent:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鉛筆哪個是圓端通常是橡皮擦端；以筆帽自然"
+    },
+    {
+      "senseId": "keep the lid closed:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "close 不用「保持關著」字面搭配"
+    },
+    {
+      "senseId": "thread the ribbon through:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "先穿末端再打蝴蝶結，改兩題情境"
+    },
+    {
+      "senseId": "cut away the excess:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "英文獨立可用；超出邊緣台灣中文自然"
+    },
+    {
+      "senseId": "roll out the clay:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原文 equally thick 不是左右的分類，改處處一樣"
+    },
+    {
+      "senseId": "pinch the edges together:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "陶土以邊緣接合，不直接許諾做法必成"
+    },
+    {
+      "senseId": "shape it by hand:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "without mold 和手指足以排除 leave untouched；調整題幹"
+    },
+    {
+      "senseId": "wick away moisture:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "wicking 有導走非只滯留，中文加由纖維"
+    },
+    {
+      "senseId": "dry to the touch:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "清楚區別表面乾與乾透；不是安全作業指示"
+    },
+    {
+      "senseId": "set it aside to dry:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "旅行工具盒不必叫外出工具盒；用「放著晾乾」"
+    },
+    {
+      "senseId": "a hairline crack:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "細裂縫不是畫線；第一題加真裂紋線索"
+    },
+    {
+      "senseId": "stress marks:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "題目線索是彎曲處而不是痕跡「條件」"
+    },
+    {
+      "senseId": "a test swatch:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "刪掉額外推斷的接單"
+    },
+    {
+      "senseId": "leave an even finish:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "finish 也可視覺均勻非必觸感平整"
+    },
+    {
+      "senseId": "touch up the edges:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "一般原理是小範圍修補非整面刷"
+    },
+    {
+      "senseId": "buff to a shine:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "兩個題目不要都引用黃銅保養文字；改木桌例"
+    },
+    {
+      "senseId": "follow the grain:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "與 fold with the grain 不同木材處理，但同根搭配"
+    },
+    {
+      "senseId": "raise the grain:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "木纖維翹起，去「浮起」直譯"
+    },
+    {
+      "senseId": "turn the mold upside down:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "脫模並非獨靠重力，理由不把鬆模寫成保證"
+    },
+    {
+      "senseId": "ease it out of the mold:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "it 所指是塑成的物件；用「脫模」不堆副詞"
+    },
+    {
+      "senseId": "slip casting:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "注漿成形也可做實體，不限中空"
+    },
+    {
+      "senseId": "bisque firing:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "first time for 不自然，改直接汲用技術詞"
+    },
+    {
+      "senseId": "glaze over the rim:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "直譯開頭成「杯口也上釉」"
+    },
+    {
+      "senseId": "leave the base unglazed:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "底面承放者為窯板，無須「花瓶站立」"
+    },
+    {
+      "senseId": "a kiln shelf:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "出窯後可以取出不是只因留空；補放隔開更清楚"
+    },
+    {
+      "senseId": "show through the top layer:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "透明層透色用「表層」，不是物品剝落"
+    },
+    {
+      "senseId": "think outside the box:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "沒有熟悉工具不等於 unfamiliar solution，改自然"
+    },
+    {
+      "senseId": "paint the town red:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "開幕即離場生硬，改開幕後"
+    },
+    {
+      "senseId": "in shape:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "out of practice 也可指冬泳者沒跑步，不要在閉跑道文案測"
+    },
+    {
+      "senseId": "shrink:become-smaller-or-contract",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "縮小對 cushion 的因果保持；刪減 shrink to a smaller size 的同義"
+    },
+    {
+      "senseId": "template:model-for-copying-shape-or-format",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "紙樣與預設欄位同一通用義；「空白完成草稿」不是自然對照"
+    },
+    {
+      "senseId": "distinctive:easily-recognized-by-its-characteristics",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "可改自然「顯眼好認」，而非店面比門"
+    },
+    {
+      "senseId": "worksheet:sheet-for-classroom-exercises",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "fill in the questions 變成 answer，保留學習單搭配"
+    },
+    {
+      "senseId": "scorecard:form-for-recording-scores",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "可為評分表而非所有成績計分卡；umpire 原文可用主裁判"
+    },
+    {
+      "senseId": "uncover:take-a-cover-off",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "模型本身不能掀，應掀遮布"
+    },
+    {
+      "senseId": "regain:get-something-back",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "自信與受傷後復健兩種恢復，避免醫療延伸"
+    },
+    {
+      "senseId": "unveil:show-publicly-for-the-first-time",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "the first public model 避免首次搭配過度，改揭幕"
+    },
+    {
+      "senseId": "solely:only-or-exclusively",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "大廳未必可上課，hall 在此集會室；legible 文字才清晰"
+    },
+    {
+      "senseId": "medal:award-for-achievement",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "絲帶上的金屬獎牌可簡單譯得自然"
+    },
+    {
+      "senseId": "dressed to kill:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "語意是吸睛打扮而不是盛裝同義；調整末句"
+    },
+    {
+      "senseId": "go all out:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不是無限資源，保留卯足全力的程度"
+    },
+    {
+      "senseId": "a work in progress:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "書稿用「還在修訂」，不是「還在製作」"
+    },
+    {
+      "senseId": "learn by doing:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "原英沒有看長示範；翻譯不要變「沒看完」"
+    },
+    {
+      "senseId": "beauty is in the eye of the beholder:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "proverb 引號避免句點混，例句說美感主觀"
+    },
+    {
+      "senseId": "put your own spin on it:main",
+      "entrySnapshot": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "questionSnapshot": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+      "reviewSlice": "batch-20261210-2330",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "口語使用可附變形搭配，中文精簡"
+    },
+    {
+      "senseId": "make friends:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "best friend:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「最好的朋友；最要好的朋友」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "close friend:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「關係親近、彼此信任的朋友」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "circle of friends:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「一群經常來往的朋友；朋友圈」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "get to know:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「逐漸認識；開始了解」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "get back in touch:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "confide in:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「向信任的人吐露心事」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "strike up:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「主動開始聊天或建立一段關係」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "thick as thieves:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「關係特別要好；總是形影不離」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "have someone's back:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「支持某人；在某人需要時挺他」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "bury the hatchet:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「停止爭執；和解、放下舊怨」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "social circle:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「在人際往來上接觸的一群人；社交圈」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "get on like a house on fire:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「一見面就非常合得來；迅速打成一片」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "a friend in need is a friend indeed:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "come out of your shell:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「漸漸放開自己；不再那麼害羞或封閉」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "give someone space:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「給對方一點時間或空間，不強迫他互動」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "respect someone's boundaries:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「尊重他人可接受的界線」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "set a boundary:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「立下界線；清楚說明自己能接受什麼」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "give a straight answer:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "have an honest conversation:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「坦誠地談一談」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "call me when you get home:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「你到家的時候打給我」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "give me a call:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「打通電話給我」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "want to come along:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「想一起去；願意一起來」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "invite someone over:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「邀請某人到自己家」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "save me a seat:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「幫我留個位子」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "let me know if you can make it:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「能不能來，跟我說一聲」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "show up unannounced:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "it's my treat:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「我請客」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "thank you for having me:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「謝謝你邀請我來、招待我」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "you didn't have to:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「你不用這麼客氣；表示感謝對方額外費心」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "make things right:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「把事情補救好；彌補做錯的事」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "make a sincere apology:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「真誠地道歉」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "read too much into it:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "patch up:repair-relationship-after-disagreement",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「修補關係；吵架後和好」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "a falling-out:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "keep the peace:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「維持和氣；避免爭端升級」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "dote on:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句與兩題驗證「非常疼愛、寵愛」，情境和詞義吻合。"
+    },
+    {
+      "senseId": "flesh and blood:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "fly the nest:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正原題線索或例句翻譯，沿用原義項及來源。"
+    },
+    {
+      "senseId": "family gathering:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "台灣說家族聚會；不確定 cousins 分支"
+    },
+    {
+      "senseId": "family name:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "避免把外部姓名次序當規則，題內明示哪是個人名字"
+    },
+    {
+      "senseId": "extended family:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不定 cousins 指堂表親而非表親；範圍超出同住家庭"
+    },
+    {
+      "senseId": "blended family:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不必雙方都有子女以免定義過窄"
+    },
+    {
+      "senseId": "nuclear family:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "例句代名詞不漏小孩本人，brother 不分長幼"
+    },
+    {
+      "senseId": "online friend:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "old classmate 可能重逢於論壇，補從沒線下認識"
+    },
+    {
+      "senseId": "get into trouble:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "guard「找你麻煩」不應推定惡意，禁入與處分線索一致"
+    },
+    {
+      "senseId": "acquaintance:person-known-but-not-close",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「熟人」可能交情深，主義換成泛泛之交，an 題冠詞暗示調整"
+    },
+    {
+      "senseId": "sympathy:compassion-for-someones-difficulty",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "condolence 不是實際選項仍可譯為慰問，區分 sympathy 不用居高臨下"
+    },
+    {
+      "senseId": "reluctance:unwillingness-to-do-something",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "reluctance 與 eagerness 的詞性平行，改詞組中文"
+    },
+    {
+      "senseId": "unwilling:not-willing-to-do-something",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "尚未 ready 也可合理，改線索成清楚意願拒絕"
+    },
+    {
+      "senseId": "unrelated:not-connected-to-something",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "訂票早非離開原因唯一證據，補確定申訴前便安排；niece 不預設哪種"
+    },
+    {
+      "senseId": "worthy:deserving-attention-or-effort",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "worthy 單獨可用但配 of 較適教，premature 等也可審議"
+    },
+    {
+      "senseId": "diplomatic:tactful-about-disagreement",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "acknowledge concerns 譯看見／承認有顧慮，選項詞性一致"
+    },
+    {
+      "senseId": "suspicion:belief-something-is-not-right",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "noticing identical signatures supports suspicion not proof"
+    },
+    {
+      "senseId": "gossip:talk-about-people-private-affairs",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "listen without commenting about awkward, replace with plausible contrary"
+    },
+    {
+      "senseId": "catch up with:talk-and-exchange-recent-news",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已核對與既有 catch up:exchange-recent-news-socially 同一敘舊義；把 catch up with + 人 收回既有卡作搭配，既有 catch up with 另有後果追上義，不新建重複義項。"
+    },
+    {
+      "senseId": "hold a grudge:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "not to forget incident 也可處理小錯，補肯原諒並停止記恨"
+    },
+    {
+      "senseId": "build mutual trust:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "fastest 無從判斷，改方式之一"
+    },
+    {
+      "senseId": "keep the lines of communication open:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "只 keep in touch 的話是保持聯絡，保留正式溝通管道"
+    },
+    {
+      "senseId": "de-escalate a conflict:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "separating conversations 實際是雙方分開談，緩和之後不保證和平"
+    },
+    {
+      "senseId": "agree to disagree:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "路線的例句重寫自然"
+    },
+    {
+      "senseId": "a parting of ways:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "結束合作/關係而不是逐字的路"
+    },
+    {
+      "senseId": "a clean break:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "與 parting of ways 不同，重點徹底退出舊安排並有乾脆意味"
+    },
+    {
+      "senseId": "step on someone's toes:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "someone's 不指定性別，answer templated allowed as indefinite"
+    },
+    {
+      "senseId": "ruffle some feathers:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "提前協商與反對清楚，英文 planned it 指菜單"
+    },
+    {
+      "senseId": "keep your guard up:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "know more 用「更了解」；broken confidence 指洩密"
+    },
+    {
+      "senseId": "be the bigger person:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "raise the stakes 代表拉高風險或賭注，別直接說嚴重"
+    },
+    {
+      "senseId": "an olive branch:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "win the disagreement 不自然，free invitation 的 free 無需"
+    },
+    {
+      "senseId": "burn bridges:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "狠話讓日後很難合作，不必總是完全不可能"
+    },
+    {
+      "senseId": "get your wires crossed:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題的 send 不必表示雙向誤會，改雙向線索"
+    },
+    {
+      "senseId": "speak out of turn:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「speak out of turn」可指搶發言也可指越權講話；不要只教一定先後"
+    },
+    {
+      "senseId": "a breach of confidence:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不是制式術語「保密信任」，中文落實為辜負信任而洩密"
+    },
+    {
+      "senseId": "call a truce:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "調停人可翻「調解人」；比完全和解更暫時"
+    },
+    {
+      "senseId": "send my regards:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "send my regards 可用作詞條但須搭配變化；錯項同樣合 to"
+    },
+    {
+      "senseId": "step back for a moment:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與既有 step back:pause-to-reconsider 和 take a step back:pause-and-reconsider-a-situation 同一暫停思考義；for a moment 只是時間補語，可補到既有卡。"
+    },
+    {
+      "senseId": "keep it between us:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不是先讓計畫由我們知道的語序"
+    },
+    {
+      "senseId": "see where you're coming from:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "有理解不同意的方面，「哪個方案」不額外推定商務"
+    },
+    {
+      "senseId": "put yourself in someone else's shoes:main",
+      "entrySnapshot": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+      "questionSnapshot": "59217f9c64be927362a8d756c2a9995013cc2bee",
+      "reviewSlice": "batch-20261211-0000",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "泛指 else's 可用，連到依人稱替換、中文不重複 另修正合併比對發現的重複片段。"
+    },
+    {
+      "senseId": "go for a run:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "run a lap:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "fill your water bottle:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "take a quick breather:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "fall off the pace:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；速度降低後，與前面的人拉開距離。"
+    },
+    {
+      "senseId": "walk it off:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。 另修正合併比對發現的重複片段。"
+    },
+    {
+      "senseId": "cool down:do-gentle-activity-after-exercise",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "hold on to the lead:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "pull ahead:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "bring up the rear:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；隊伍最後一位負責跟住整隊，不是在前方領路。"
+    },
+    {
+      "senseId": "a photo finish:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "break the tape:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；跑者到終點時用身體衝開橫在終點的彩帶。"
+    },
+    {
+      "senseId": "a false start:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a running start:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "starting blocks:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "hand off the baton:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；物品要從現在的跑者手中移交給下一棒，不是拋出去或帶到底。"
+    },
+    {
+      "senseId": "drop the baton:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；握不住，讓手上的棒子失控落下。"
+    },
+    {
+      "senseId": "a changeover zone:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "negative split:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "positive split:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze",
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a pace group:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "stretch your legs:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "wait by the finish line:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；等候的位置距離終點線很近，目的是看到選手最後抵達。"
+    },
+    {
+      "senseId": "cheer from the sidelines:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "keep your eyes on the ball:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "pass the ball back:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；球回到原來傳來的位置或身後的隊友。"
+    },
+    {
+      "senseId": "hit the ball over the net:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；球必須從網子上方過到對面。"
+    },
+    {
+      "senseId": "serve underhand:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a net cord:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "pattern"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a baseline rally:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a passing shot:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；球從網前對手身旁越過，而不是從其頭頂飛過。"
+    },
+    {
+      "senseId": "a drop shot:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a cross-court shot:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；球穿向對角的位置，不是沿同一條邊線直進。"
+    },
+    {
+      "senseId": "play down the line:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；球沿邊線的方向直打，而不是穿越球場斜向移動。"
+    },
+    {
+      "senseId": "an unforced error:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a double fault:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；連續兩次發球機會都失誤，不是只錯一發或回球失誤。"
+    },
+    {
+      "senseId": "call a timeout:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；由教練等依規則有權提出的人要求短暫中斷比賽。"
+    },
+    {
+      "senseId": "a narrow win:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a convincing win:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "stoppage time:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "play to the whistle:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "keep the ball in play:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "lose your marker:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；讓原本貼身防守自己的對手跟不上自己。"
+    },
+    {
+      "senseId": "track back:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "hold a high line:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；整條後衛線往前站並守住隊形，不退到球門旁。"
+    },
+    {
+      "senseId": "play out from the back:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；由守門員、後衛等後場球員開始傳球，逐步推動進攻。"
+    },
+    {
+      "senseId": "run down the clock:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；讓實際剩餘時間經過以保住局勢，不是改比賽計時設定。"
+    },
+    {
+      "senseId": "go into extra time:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a penalty shootout:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "make the starting lineup:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；被選進開賽時就會上場的球員名單。"
+    },
+    {
+      "senseId": "sportsmanship:fair-and-respectful-conduct-in-sport",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "outplay:play-better-than-an-opponent",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "disqualify:remove-someone-from-a-competition",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "rivalry:ongoing-competition-between-people-or-teams",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "good sport:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "extreme sport:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "jump for joy:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "training:practice-to-improve-a-skill-or-fitness",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；規律練習是為了提升技能或體能。"
+    },
+    {
+      "senseId": "skiing:sport-of-traveling-over-snow-on-skis",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "substitution:replacing-a-player-in-sport",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；指場上的隊員離場，由另一人代替上場。"
+    },
+    {
+      "senseId": "rally:exchange-of-shots-in-net-sport",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "rebound:basketball-recovery-of-a-missed-shot",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；投籃沒有命中，球彈回而能被搶到。"
+    },
+    {
+      "senseId": "strive:make-a-sustained-effort",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "enforce:make-a-rule-be-obeyed",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "revival:return-to-activity-or-popularity",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；經過低潮、停擺或失去人氣後，又活躍起來。"
+    },
+    {
+      "senseId": "restraint:deliberate-self-control",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "loser:person-or-side-that-loses-a-contest",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；和 winner 對比，指這場比賽輸掉的一方，不是對人的整體否定。"
+    },
+    {
+      "senseId": "supervision:watching-and-guiding-an-activity",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "swimming:activity-or-sport-of-swimming",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "get moving:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；從坐著、等待或沒有行動，轉成起身移動。"
+    },
+    {
+      "senseId": "a seat in the stands:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "leave room for others:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "be ready to play:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "shake hands after the match:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "get changed before practice:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；更換衣服的時間是在練習開始之前。"
+    },
+    {
+      "senseId": "play fair:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "miss your turn:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "make up the numbers:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；主要是補足最低人數，不是為了擔任重要角色。"
+    },
+    {
+      "senseId": "change sides:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；在場地上互換原本使用的兩側。"
+    },
+    {
+      "senseId": "take a practice swing:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "step onto the court:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "return the equipment:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "jump over a puddle:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；用跳躍跨過地面積水，避免直接踩進去。"
+    },
+    {
+      "senseId": "wait for the signal:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "start at the same time:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "核對兩則例句、詞義與填空；兩組同一時間啟動，而不是一先一後。"
+    },
+    {
+      "senseId": "give away a free kick:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "seed a player:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "a bye in the first round:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "find your rhythm:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "run a practice drill:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "post a qualifying time:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "work your way into the team:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "rotate players in and out:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    },
+    {
+      "senseId": "hold your position:main",
+      "entrySnapshot": "bf169a2c566a99d808f1589bd226462cb41825d8",
+      "questionSnapshot": "c4df3e2f443902abc0d874263283708c2e21cae0",
+      "reviewSlice": "batch-20261211-0030",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釐清運動語境、題幹或自然繁中；兩則例句及兩題答案已比對。"
+    }
+  ],
+  "snapshot": "2026-12-11T01:00:00Z",
+  "sourceCommits": {
+    "entries-20261210-2244": "cdde3da9ac9a821828d3a292ee697a9acb4750ca",
+    "questions-20261210-2300": "0d5d4a30704f6d0363e9615c9006893a133ecc97",
+    "entries-20261210-2314": "5329bf07257ada805d0bbf44fce284165c04c76d",
+    "questions-20261210-2330": "08ccee92f7dda2753c216e5bbfa6534d09272498",
+    "entries-20261210-2344": "cd2a2d1a71711da15bd2d5bee34c004536162a97",
+    "questions-20261211-0000": "59217f9c64be927362a8d756c2a9995013cc2bee",
+    "entries-20261211-0014": "bf169a2c566a99d808f1589bd226462cb41825d8",
+    "questions-20261211-0030": "c4df3e2f443902abc0d874263283708c2e21cae0"
+  },
+  "stats": {
+    "decisions": {
+      "approved": 130,
+      "corrected": 226,
+      "held": 5
+    },
+    "levels": {
+      "1": 9,
+      "2": 31,
+      "4": 39,
+      "7": 75,
+      "6": 58,
+      "8": 45,
+      "5": 50,
+      "3": 41,
+      "9": 13
+    },
+    "addedSenses": 356,
+    "addedQuestions": 712,
+    "heldSenses": 5,
+    "siteSenses": 15263,
+    "siteHeads": 12506,
+    "siteQuestions": 30814,
+    "byEntry": {
+      "20261210-2244": 93,
+      "20261210-2314": 96,
+      "20261210-2344": 78,
+      "20261211-0014": 94
+    },
+    "byQuestion": {
+      "20261210-2300": 93,
+      "20261210-2330": 96,
+      "20261211-0000": 78,
+      "20261211-0030": 94
+    },
+    "supplementalChecked": {
+      "EnglishCue · CC BY 4.0": 48,
+      "BSL 1.2 · CC BY-SA 4.0": 33
+    },
+    "supplementalAccepted": {
+      "EnglishCue · CC BY 4.0": 48,
+      "BSL 1.2 · CC BY-SA 4.0": 33
+    }
+  }
+}
