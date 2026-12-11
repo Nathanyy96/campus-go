@@ -1,0 +1,2949 @@
+[
+  {
+    "id": "bike-rental-main-20261211-1600",
+    "senseId": "bike rental:main",
+    "meaning": {
+      "sentence": "The kiosk charges an hourly fee for ___ and asks you to return the bicycle before six.",
+      "translation": "租借亭按小時計收自行車租金，並要求六點前歸還。",
+      "reason": "按時付費並歸還，表示租用而非購買。"
+    },
+    "cloze": {
+      "sentence": "The hostel advertises ___ for guests who want a bicycle for the afternoon but do not want to buy one.",
+      "translation": "旅館為下午想騎車、不想買車的旅客提供自行車出租。",
+      "reason": "只用一段時間且不想買車，選出租服務。"
+    },
+    "other": [
+      [
+        "bike repair",
+        "自行車維修"
+      ],
+      [
+        "bike sales",
+        "自行車銷售"
+      ],
+      [
+        "parking permits",
+        "停車許可"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "helmet-strap-main-20261211-1600",
+    "senseId": "helmet strap:main",
+    "meaning": {
+      "sentence": "The ___ kept his helmet in place under his chin.",
+      "translation": "頭盔固定帶扣在下巴下方，讓頭盔不會移位。",
+      "reason": "下巴下方用來固定頭盔的是固定帶。"
+    },
+    "cloze": {
+      "sentence": "Layla heard the buckle click when she fastened her ___ beneath her chin.",
+      "translation": "蕾拉在下巴下方扣好頭盔固定帶，聽見扣具喀一聲。",
+      "reason": "扣在下巴下方的是頭盔固定帶。"
+    },
+    "other": [
+      [
+        "shoe lace",
+        "鞋帶"
+      ],
+      [
+        "jacket zipper",
+        "外套拉鍊"
+      ],
+      [
+        "bag handle",
+        "包包提把"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "wear-a-helmet-main-20261211-1600",
+    "senseId": "wear a helmet:main",
+    "meaning": {
+      "sentence": "All riders had to ___ throughout the lesson, not just hold it in their hands.",
+      "translation": "所有騎士上課全程都要戴安全帽，不能只是拿在手上。",
+      "reason": "throughout 指整段活動都戴著。"
+    },
+    "cloze": {
+      "sentence": "The sign says to ___ whenever you are riding, with the protective shell on your head.",
+      "translation": "告示寫著，騎車時要戴安全帽，把保護頭部的外殼戴在頭上。",
+      "reason": "重點是把安全帽戴在頭上。"
+    },
+    "other": [
+      [
+        "carry a helmet",
+        "手拿安全帽"
+      ],
+      [
+        "hold a lock",
+        "手握車鎖"
+      ],
+      [
+        "tie a shoe",
+        "綁鞋帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "get-on-a-bike-main-20261211-1600",
+    "senseId": "get on a bike:main",
+    "meaning": {
+      "sentence": "To ___, she swung her leg over the frame and sat on the seat.",
+      "translation": "她跨過車架，坐上自行車座墊。",
+      "reason": "跨過車架再坐上去是上車。"
+    },
+    "cloze": {
+      "sentence": "After the instructor said it was time to start riding, each child had to ___ and get ready to pedal.",
+      "translation": "老師說可以開始騎後，每個孩子都要跨上自行車準備踩踏板。",
+      "reason": "踩踏板前先上車。"
+    },
+    "other": [
+      [
+        "get off a bike",
+        "從自行車下來"
+      ],
+      [
+        "hang up a bike",
+        "掛起自行車"
+      ],
+      [
+        "lock up a bike",
+        "鎖好自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "get-off-a-bike-main-20261211-1600",
+    "senseId": "get off a bike:main",
+    "meaning": {
+      "sentence": "He had to ___ before walking into the station with it.",
+      "translation": "他得先從自行車上下來，再牽車走進車站。",
+      "reason": "騎士先回到地面，才能步行。"
+    },
+    "cloze": {
+      "sentence": "When the practice ride ended, the instructor asked each student to ___ and stand beside it.",
+      "translation": "練習騎乘結束後，教練請每個學生下車，站到自行車旁邊。",
+      "reason": "由騎乘姿勢改成站在車旁，是下車。"
+    },
+    "other": [
+      [
+        "get on a bike",
+        "跨上自行車"
+      ],
+      [
+        "ride a bike",
+        "騎自行車"
+      ],
+      [
+        "rent a bike",
+        "租自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "shared-path-main-20261211-1600",
+    "senseId": "shared path:main",
+    "meaning": {
+      "sentence": "The ___ was open to both people walking and people on bicycles.",
+      "translation": "共用步道開放給行人和騎自行車的人。",
+      "reason": "步行與騎車都能用同一條路。"
+    },
+    "cloze": {
+      "sentence": "One paved route serves walkers and cyclists together, so the park marks it as a ___.",
+      "translation": "這條鋪好的路供行人和騎士一起使用，所以公園把它標為共用步道。",
+      "reason": "together 表示不是單一用途。"
+    },
+    "other": [
+      [
+        "bike-only lane",
+        "限自行車使用的車道"
+      ],
+      [
+        "bus lane",
+        "公車專用道"
+      ],
+      [
+        "walking-only path",
+        "限步行使用的步道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "mountain-bike-main-20261211-1600",
+    "senseId": "mountain bike:main",
+    "meaning": {
+      "sentence": "The ___ had wide, knobby tires for rough trails.",
+      "translation": "這台登山自行車裝了寬大的顆粒胎，適合不平的步道。",
+      "reason": "wide knobby tires 和粗糙路面指登山自行車。"
+    },
+    "cloze": {
+      "sentence": "The shop recommended a ___ for the rocky climb rather than one intended mainly for smooth pavement.",
+      "translation": "店家建議用登山自行車騎上碎石坡，而不是用主要設計給平坦路面的車。",
+      "reason": "rocky climb 排除以平滑路面為主的車種。"
+    },
+    "other": [
+      [
+        "road bike",
+        "公路自行車"
+      ],
+      [
+        "track bike",
+        "場地自行車"
+      ],
+      [
+        "city rental bike",
+        "城市公共自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "road-bike-main-20261211-1600",
+    "senseId": "road bike:main",
+    "meaning": {
+      "sentence": "The rider picked a ___ mainly for fast trips along the paved highway.",
+      "translation": "騎士挑了公路自行車，主要是要在鋪裝公路上快速騎行。",
+      "reason": "主要在鋪裝公路高速騎行。"
+    },
+    "cloze": {
+      "sentence": "Rather than buy a dirt-trail model, Ana chose a lightweight ___ for long rides on paved country roads.",
+      "translation": "安娜沒買土路車款，而是挑了一台輕型公路自行車，準備在鋪裝鄉間道路上長途騎行。",
+      "reason": "paved country roads 是公路自行車的目標路面。"
+    },
+    "other": [
+      [
+        "downhill mountain bike",
+        "下坡登山自行車"
+      ],
+      [
+        "balance bike",
+        "滑步車"
+      ],
+      [
+        "dirt-jump bike",
+        "土坡跳躍自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "folding-bike-main-20261211-1600",
+    "senseId": "folding bike:main",
+    "meaning": {
+      "sentence": "The ___ collapsed into a smaller package that fit by her desk.",
+      "translation": "她把折疊自行車收成更小的一件，能放在辦公桌旁。",
+      "reason": "車體可以折起縮小。"
+    },
+    "cloze": {
+      "sentence": "To carry it in a bag on the train, he chose a ___ whose frame folds in the middle.",
+      "translation": "為了能裝袋帶上火車，他選了一台車架能從中間折起的折疊自行車。",
+      "reason": "frame folds 是辨識車種的關鍵。"
+    },
+    "other": [
+      [
+        "tandem bike",
+        "協力車"
+      ],
+      [
+        "cargo trike",
+        "載貨三輪車"
+      ],
+      [
+        "fixed-frame bike",
+        "固定車架自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "bike-frame-main-20261211-1600",
+    "senseId": "bike frame:main",
+    "meaning": {
+      "sentence": "The ___ joined the parts of the bicycle into one rigid structure.",
+      "translation": "自行車車架把各部件連成一個牢固的骨架。",
+      "reason": "支撐並連接全車部件的是車架。"
+    },
+    "cloze": {
+      "sentence": "The spare wheels were fine, but the main supporting structure had cracked, so he needed a new ___.",
+      "translation": "備用輪組都沒問題，但主要支撐骨架裂了，因此他需要新的自行車車架。",
+      "reason": "main supporting structure 排除其他零件。"
+    },
+    "other": [
+      [
+        "bike bell",
+        "自行車車鈴"
+      ],
+      [
+        "brake cable",
+        "煞車線"
+      ],
+      [
+        "bike chain",
+        "自行車鏈條"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "ring-the-bell-main-20261211-1600",
+    "senseId": "ring the bell:main",
+    "meaning": {
+      "sentence": "A visitor can ___ to let the people inside know someone is at the door.",
+      "translation": "訪客可以按鈴，讓裡面的人知道有人在門口。",
+      "reason": "用鈴聲通知屋內有人來。"
+    },
+    "cloze": {
+      "sentence": "To give one audible chime without speaking, the volunteer had to ___ on the bicycle's handlebar.",
+      "translation": "志工想在不開口的情況下發出一下叮噹聲，就得按車把上的鈴。",
+      "reason": "audible chime 指要讓鈴響。"
+    },
+    "other": [
+      [
+        "turn on the light",
+        "開燈"
+      ],
+      [
+        "adjust the seat",
+        "調座墊"
+      ],
+      [
+        "raise a hand",
+        "舉手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "ride-home-main-20261211-1600",
+    "senseId": "ride home:main",
+    "meaning": {
+      "sentence": "I would rather ___ on my bike than wait for a bus after the class.",
+      "translation": "下課後我寧可騎自行車回家，也不想等公車。",
+      "reason": "on my bike 加上 home 指騎車回家。"
+    },
+    "cloze": {
+      "sentence": "Since my apartment is only two blocks away, I'll ___ on my bicycle instead of bringing it onto the train.",
+      "translation": "我的公寓只隔兩個街口，我會騎車回家，不把自行車帶上火車。",
+      "reason": "目的地是家，交通方式是自行車。"
+    },
+    "other": [
+      [
+        "walk home",
+        "走路回家"
+      ],
+      [
+        "ride to school",
+        "騎車上學"
+      ],
+      [
+        "take a taxi",
+        "搭計程車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "unlock-a-bike-main-20261211-1600",
+    "senseId": "unlock a bike:main",
+    "meaning": {
+      "sentence": "Pia used her key to ___ before pulling it away from the rack.",
+      "translation": "皮雅用鑰匙解開自行車鎖，才把車從停車架拉出來。",
+      "reason": "用鑰匙解除原本的鎖定。"
+    },
+    "cloze": {
+      "sentence": "The app sent a code; enter it to ___ before trying to remove it from the station.",
+      "translation": "App 傳來一組代碼；輸入後就能解鎖仍固定在站上的自行車。",
+      "reason": "仍固定在車柱上，代碼是用來解鎖。"
+    },
+    "other": [
+      [
+        "inflate a bike tire",
+        "替自行車胎打氣"
+      ],
+      [
+        "wash a bike",
+        "洗自行車"
+      ],
+      [
+        "park a bike",
+        "停放自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "ride-to-school-main-20261211-1600",
+    "senseId": "ride to school:main",
+    "meaning": {
+      "sentence": "We ___ on our bikes before the first bell.",
+      "translation": "我們在第一聲上課鐘前騎車到學校。",
+      "reason": "on our bikes 和 first bell 說明交通方式和目的地。"
+    },
+    "cloze": {
+      "sentence": "The siblings got their bicycles out before class so they could ___ together.",
+      "translation": "兄妹倆上課前把自行車牽出來，好一起騎車上學。",
+      "reason": "bicycles 配合 before class。"
+    },
+    "other": [
+      [
+        "ride home",
+        "騎車回家"
+      ],
+      [
+        "drive to work",
+        "開車上班"
+      ],
+      [
+        "walk to school",
+        "走路上學"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "tired-physically-weary-20261211-1600",
+    "senseId": "tired:physically-weary",
+    "meaning": {
+      "sentence": "Hugo was ___ after climbing all those steps and wanted to sit down.",
+      "translation": "雨果爬完那麼多階梯後很累，想坐一下。",
+      "reason": "體力消耗後想休息。"
+    },
+    "cloze": {
+      "sentence": "After carrying boxes upstairs all afternoon, I felt too ___ to carry another one.",
+      "translation": "搬了一下午的箱子上樓，我累得搬不動下一箱了。",
+      "reason": "搬了一下午而沒力氣，不是感到其他情緒。"
+    },
+    "other": [
+      [
+        "curious",
+        "好奇的"
+      ],
+      [
+        "excited",
+        "興奮的"
+      ],
+      [
+        "impatient",
+        "不耐煩的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162",
+      "entrySourceRecord": "2478"
+    }
+  },
+  {
+    "id": "leave-room-main-20261211-1600",
+    "senseId": "leave room:main",
+    "meaning": {
+      "sentence": "Move your coats so we can ___ for two more people on the bench.",
+      "translation": "把外套挪一挪，好讓長椅多留兩個人的位置。",
+      "reason": "挪東西的目的是騰出空間。"
+    },
+    "cloze": {
+      "sentence": "There is one last bag to load, so ___ for it rather than filling every corner of the trunk.",
+      "translation": "還有最後一個袋子要裝，所以先留個位置，不要把後車廂每個角落都塞滿。",
+      "reason": "還要裝東西，不能把空間用完。"
+    },
+    "other": [
+      [
+        "take up space",
+        "占空間"
+      ],
+      [
+        "close the door",
+        "關上門"
+      ],
+      [
+        "empty the bag",
+        "清空袋子"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "ride-in-traffic-main-20261211-1600",
+    "senseId": "ride in traffic:main",
+    "meaning": {
+      "sentence": "Ben learned to ___ once he was comfortable sharing a road with cars.",
+      "translation": "班習慣與汽車共用道路後，學會在有車流的路上騎車。",
+      "reason": "情境是和其他車輛一起使用道路。"
+    },
+    "cloze": {
+      "sentence": "Instead of practicing in an empty lot, the final lesson lets students ___ on a street with moving cars.",
+      "translation": "最後一課不在空地練習，而讓學生在有汽車來往的路上騎車。",
+      "reason": "with moving cars 表示有車流。"
+    },
+    "other": [
+      [
+        "ride on a closed track",
+        "在封閉場地騎車"
+      ],
+      [
+        "walk indoors",
+        "在室內走路"
+      ],
+      [
+        "stand off the road",
+        "站在道路外"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "get-a-flat-main-20261211-1600",
+    "senseId": "get a flat:main",
+    "meaning": {
+      "sentence": "One sharp stone was enough to make Joel ___ on his way to the station.",
+      "translation": "一顆尖石就讓喬爾去車站途中輪胎漏氣。",
+      "reason": "尖石刺到輪胎後失壓。"
+    },
+    "cloze": {
+      "sentence": "Carry the repair kit in case you ___ and need to deal with a tire that no longer holds air.",
+      "translation": "帶著補胎組，以防騎到一半輪胎沒氣，必須處理漏氣的輪胎。",
+      "reason": "no longer holds air 指胎壓不足。"
+    },
+    "other": [
+      [
+        "miss a turn",
+        "錯過轉彎"
+      ],
+      [
+        "lose a key",
+        "弄丟鑰匙"
+      ],
+      [
+        "break a pedal",
+        "弄壞踏板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "keep-your-balance-main-20261211-1600",
+    "senseId": "keep your balance:main",
+    "meaning": {
+      "sentence": "The rails were there to help you ___ without stepping off the beam.",
+      "translation": "護欄是用來幫你保持平衡，不會踩下平衡木。",
+      "reason": "站在窄木上且不要跌下去就是保持平衡。"
+    },
+    "cloze": {
+      "sentence": "The game asks you to ___ on one leg without putting your other foot on the floor.",
+      "translation": "遊戲要你一腳站穩，另一腳不能碰地板。",
+      "reason": "目的是保持穩定站姿。"
+    },
+    "other": [
+      [
+        "lose your balance",
+        "失去平衡"
+      ],
+      [
+        "sit down",
+        "坐下"
+      ],
+      [
+        "switch feet",
+        "換腳"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "lose-your-balance-main-20261211-1600",
+    "senseId": "lose your balance:main",
+    "meaning": {
+      "sentence": "On the moving bus, a sudden stop can make you ___.",
+      "translation": "公車行駛時突然煞車，可能讓你站不穩。",
+      "reason": "突然停止會影響重心。"
+    },
+    "cloze": {
+      "sentence": "If the board tilts unexpectedly, you may ___ and have to grab the rail to keep from falling.",
+      "translation": "木板要是突然傾斜，你可能失去平衡，得抓住欄杆才不會摔倒。",
+      "reason": "得抓欄杆防摔，表示沒站穩。"
+    },
+    "other": [
+      [
+        "keep your balance",
+        "保持平衡"
+      ],
+      [
+        "stand still",
+        "站著不動"
+      ],
+      [
+        "find your seat",
+        "找到座位"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "signal-a-turn-main-20261211-1600",
+    "senseId": "signal a turn:main",
+    "meaning": {
+      "sentence": "The rider used a hand gesture to ___ before changing direction.",
+      "translation": "騎士改變方向前，用手勢示意要轉彎。",
+      "reason": "手勢預告方向將改變。"
+    },
+    "cloze": {
+      "sentence": "Before turning into the driveway, we practiced how to ___ so others knew we were about to change direction.",
+      "translation": "轉進車道前，我們先練習怎麼示意要轉彎，讓別人知道我們即將改變方向。",
+      "reason": "重點在預先告知將轉向。"
+    },
+    "other": [
+      [
+        "check the tires",
+        "檢查輪胎"
+      ],
+      [
+        "stop pedaling",
+        "停止踩踏板"
+      ],
+      [
+        "park a bike",
+        "停好自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "ride-single-file-main-20261211-1600",
+    "senseId": "ride single file:main",
+    "meaning": {
+      "sentence": "To pass between the cones, the cyclists had to ___ with one rider behind the next.",
+      "translation": "為了從交通錐之間通過，騎士們必須一人接一人排成一列。",
+      "reason": "one behind the next 說明前後一列。"
+    },
+    "cloze": {
+      "sentence": "The lane was too narrow for two riders side by side, so the group had to ___.",
+      "translation": "車道太窄，不能讓兩個人並排騎，因此隊伍只能排成一列。",
+      "reason": "not side by side；一個接一個。"
+    },
+    "other": [
+      [
+        "ride side by side",
+        "並排騎車"
+      ],
+      [
+        "spread out across the road",
+        "分散到路面各處"
+      ],
+      [
+        "stop in pairs",
+        "兩人一組停下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "come-to-a-stop-main-20261211-1600",
+    "senseId": "come to a stop:main",
+    "meaning": {
+      "sentence": "With the motor off, the spinning wheel began to ___.",
+      "translation": "馬達關掉後，旋轉中的輪子慢慢停下。",
+      "reason": "速度減到不再移動。"
+    },
+    "cloze": {
+      "sentence": "Wait for the wheels to ___ before taking the bike off the stand.",
+      "translation": "等車輪完全停下，再把自行車從支架上取下。",
+      "reason": "動作要等車輪不再轉。"
+    },
+    "other": [
+      [
+        "pick up speed",
+        "加快速度"
+      ],
+      [
+        "turn faster",
+        "轉得更快"
+      ],
+      [
+        "keep moving",
+        "繼續移動"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "go-for-a-ride-main-20261211-1600",
+    "senseId": "go for a ride:main",
+    "meaning": {
+      "sentence": "I offered to ___ in her new car so she could show me around.",
+      "translation": "我提議坐她的新車兜一圈，讓她帶我看看附近。",
+      "reason": "搭車繞一圈看看。"
+    },
+    "cloze": {
+      "sentence": "With no errands left, we decided to ___ on our bicycles just for fun.",
+      "translation": "沒什麼事要跑了，我們就決定騎自行車出去兜風。",
+      "reason": "just for fun 指休閒兜風，而非辦事。"
+    },
+    "other": [
+      [
+        "take a walk",
+        "出去散步"
+      ],
+      [
+        "wait for a ride",
+        "等人來載"
+      ],
+      [
+        "repair the bikes",
+        "修自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "go-around-a-pothole-main-20261211-1600",
+    "senseId": "go around a pothole:main",
+    "meaning": {
+      "sentence": "The cyclist had to ___ to avoid dropping a wheel into the hole.",
+      "translation": "騎士得繞過路面坑洞，以免車輪陷下去。",
+      "reason": "目標是避開路面凹洞。"
+    },
+    "cloze": {
+      "sentence": "A deep hole was marked in the practice lane; the task was to ___ rather than ride straight through the hole.",
+      "translation": "練習道上標了一個深坑；要繞過去，不是直接騎進去。",
+      "reason": "和直接通過相反，動作是繞開。"
+    },
+    "other": [
+      [
+        "ride through a puddle",
+        "騎過水窪"
+      ],
+      [
+        "stop at a gate",
+        "在門口停下"
+      ],
+      [
+        "climb a curb",
+        "騎上路緣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "commute-by-bike-main-20261211-1600",
+    "senseId": "commute by bike:main",
+    "meaning": {
+      "sentence": "After moving closer to her job, Kim began to ___ every weekday.",
+      "translation": "金搬到離工作地點近一點的地方後，平日開始騎自行車通勤。",
+      "reason": "job 和 every weekday 連結日常通勤。"
+    },
+    "cloze": {
+      "sentence": "Dan's routine trip to the office is five kilometers on a bicycle, so he can say that he chooses to ___.",
+      "translation": "丹每天通常騎五公里自行車到辦公室，所以可以說他選擇騎自行車通勤。",
+      "reason": "例行往返辦公室，方式是自行車。"
+    },
+    "other": [
+      [
+        "drive to work",
+        "開車上班"
+      ],
+      [
+        "ride for fun",
+        "騎車休閒"
+      ],
+      [
+        "work from home",
+        "在家工作"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "walk-a-bike-main-20261211-1600",
+    "senseId": "walk a bike:main",
+    "meaning": {
+      "sentence": "On the crowded sidewalk, the sign told everyone to ___ rather than sit on it and pedal.",
+      "translation": "人行道上人很多，告示請大家牽自行車走，不要坐在車上踩。",
+      "reason": "步行時帶著自行車。"
+    },
+    "cloze": {
+      "sentence": "At the entrance riders must get off and ___ beside them until they reach the parking area.",
+      "translation": "入口處的騎士必須下車，牽著自行車走到停車區。",
+      "reason": "get off 和 beside them 表示人走在車旁。"
+    },
+    "other": [
+      [
+        "carry a bike",
+        "把自行車抬起來搬"
+      ],
+      [
+        "lock a bike",
+        "鎖自行車"
+      ],
+      [
+        "ride a bike",
+        "騎自行車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hooked-on-main-20261211-1600",
+    "senseId": "hooked on:main",
+    "meaning": {
+      "sentence": "She is ___ cycling; she talks about her next ride almost every day.",
+      "translation": "她迷上騎車，幾乎每天都在聊下次要去哪裡騎。",
+      "reason": "每天談，表示特別著迷。"
+    },
+    "cloze": {
+      "sentence": "After trying the puzzle once, Omar was ___ it and spent every lunch break solving another page.",
+      "translation": "歐瑪試了一次這種益智題就迷上了，每個午休都要再解一頁。",
+      "reason": "持續用休息時間玩，表示迷上了。"
+    },
+    "other": [
+      [
+        "bored with",
+        "覺得無聊的"
+      ],
+      [
+        "afraid of",
+        "害怕的"
+      ],
+      [
+        "unaware of",
+        "沒察覺的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162",
+      "entrySourceRecord": "1626"
+    }
+  },
+  {
+    "id": "tighten-make-less-loose-20261211-1600",
+    "senseId": "tighten:make-less-loose",
+    "meaning": {
+      "sentence": "Use the buckle to ___ the loose strap so the bag won't move.",
+      "translation": "用帶扣把鬆掉的帶子拉緊，這樣包包就不會動。",
+      "reason": "把鬆的調到更緊。"
+    },
+    "cloze": {
+      "sentence": "The cabinet handle wobbles because its screw is loose; please ___ the screw to hold it in place.",
+      "translation": "櫃子把手因為螺絲鬆了在搖晃；請把螺絲鎖緊，讓把手固定。",
+      "reason": "loose screw 要鎖緊才能固定。"
+    },
+    "other": [
+      [
+        "loosen",
+        "鬆開"
+      ],
+      [
+        "paint",
+        "上漆"
+      ],
+      [
+        "remove",
+        "拆掉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162",
+      "entrySourceRecord": "1604"
+    }
+  },
+  {
+    "id": "headlight-forward-facing-vehicle-light-20261211-1600",
+    "senseId": "headlight:forward-facing-vehicle-light",
+    "meaning": {
+      "sentence": "The ___ lit the road ahead when the rider entered the dark tunnel.",
+      "translation": "騎士進入暗隧道時，車頭燈照亮了前方的路。",
+      "reason": "車上用來照前面的燈。"
+    },
+    "cloze": {
+      "sentence": "The mechanic tested whether the ___ cast a beam forward after installing a new front lamp.",
+      "translation": "裝上新的前燈之後，師傅測試車頭燈能不能向前投出光束。",
+      "reason": "forward 和 front lamp 排除後燈。"
+    },
+    "other": [
+      [
+        "taillight",
+        "車尾燈"
+      ],
+      [
+        "brake light",
+        "煞車燈"
+      ],
+      [
+        "reflector",
+        "反光片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "get-muddy-main-20261211-1600",
+    "senseId": "get muddy:main",
+    "meaning": {
+      "sentence": "You'll ___ if you walk across that wet field in canvas shoes.",
+      "translation": "穿帆布鞋走過那片濕田，你會沾到泥巴。",
+      "reason": "濕泥會黏到鞋子上。"
+    },
+    "cloze": {
+      "sentence": "The trail was covered in wet soil after the storm, so the riders knew their clothes would ___.",
+      "translation": "暴風雨後步道都是濕土，騎士們知道衣服免不了弄髒沾泥。",
+      "reason": "濕土附在衣服上就是沾泥。"
+    },
+    "other": [
+      [
+        "stay clean",
+        "保持乾淨"
+      ],
+      [
+        "dry out",
+        "變乾"
+      ],
+      [
+        "warm up",
+        "變暖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "rail-trail-main-20261211-1600",
+    "senseId": "rail trail:main",
+    "meaning": {
+      "sentence": "The walkers used a ___ laid out where freight trains once ran.",
+      "translation": "健行的人走在昔日貨運列車行駛的鐵道路線改建的步道上。",
+      "reason": "原本是鐵路線，現在用來走路。"
+    },
+    "cloze": {
+      "sentence": "The town removed the abandoned tracks and converted the old railway into a ___ for cyclists and walkers.",
+      "translation": "鎮上拆除廢棄鐵軌，把舊鐵路改建成供自行車和行人使用的步道。",
+      "reason": "converted the old railway 說明步道的來歷。"
+    },
+    "other": [
+      [
+        "freight rail yard",
+        "貨運列車調車場"
+      ],
+      [
+        "canal towpath",
+        "運河旁的纖道"
+      ],
+      [
+        "bus lane",
+        "公車專用道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "cargo-bike-main-20261211-1600",
+    "senseId": "cargo bike:main",
+    "meaning": {
+      "sentence": "A ___ carried four grocery crates on a long platform in front of the rider.",
+      "translation": "載貨自行車用騎士前方的長平台載了四箱生鮮食品。",
+      "reason": "額外載物空間是主要特徵。"
+    },
+    "cloze": {
+      "sentence": "The florist chose a ___ designed with a big box to deliver plants without using a motor vehicle.",
+      "translation": "花店選了一台附大箱子的載貨自行車，不用汽車也能送盆栽。",
+      "reason": "用途是載貨，且要用自行車。"
+    },
+    "other": [
+      [
+        "racing bike",
+        "競賽自行車"
+      ],
+      [
+        "balance bike",
+        "滑步車"
+      ],
+      [
+        "fixed trainer",
+        "固定式訓練車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "tandem-bike-main-20261211-1600",
+    "senseId": "tandem bike:main",
+    "meaning": {
+      "sentence": "Both people on the ___ had their own pedals and rode one behind the other.",
+      "translation": "協力車上的兩人前後坐，各有一組踏板。",
+      "reason": "兩人前後坐、一起踩踏的設計。"
+    },
+    "cloze": {
+      "sentence": "Instead of taking two separate bikes, the couple chose a ___ with two sets of pedals on one frame.",
+      "translation": "那對伴侶沒選兩台獨立的自行車，而選了一個車架配兩組踏板的協力車。",
+      "reason": "一個車架和兩組踏板組成協力車。"
+    },
+    "other": [
+      [
+        "solo road bike",
+        "單人公路自行車"
+      ],
+      [
+        "folding scooter",
+        "折疊滑板車"
+      ],
+      [
+        "balance bike",
+        "滑步車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "axle-nut-main-20261211-1600",
+    "senseId": "axle nut:main",
+    "meaning": {
+      "sentence": "The mechanic put the ___ back on the threaded end of the wheel axle.",
+      "translation": "師傅把車軸螺帽裝回有螺紋的輪軸末端。",
+      "reason": "鎖在軸端的螺帽。"
+    },
+    "cloze": {
+      "sentence": "In the exploded diagram, the part screwed onto the end of the wheel axle is marked as the ___.",
+      "translation": "在分解圖上，旋到輪軸末端的零件標為車軸螺帽。",
+      "reason": "screwed onto the end of the axle 已指明位置與用途。"
+    },
+    "other": [
+      [
+        "valve cap",
+        "氣嘴蓋"
+      ],
+      [
+        "rim tape",
+        "輪圈帶"
+      ],
+      [
+        "pedal reflector",
+        "踏板反光片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "handlebar-steering-bar-20261211-1600",
+    "senseId": "handlebar:steering-bar",
+    "meaning": {
+      "sentence": "Sara turned the ___ to steer the bicycle gently left.",
+      "translation": "莎拉轉動車把，讓自行車輕輕往左轉。",
+      "reason": "把手是控制方向的零件。"
+    },
+    "cloze": {
+      "sentence": "The front wheel turned right when the rider rotated the ___ using both hands.",
+      "translation": "騎士雙手轉動車把時，前輪就跟著往右轉。",
+      "reason": "雙手轉動並控制方向。"
+    },
+    "other": [
+      [
+        "seatpost",
+        "座管"
+      ],
+      [
+        "chainring",
+        "大齒盤"
+      ],
+      [
+        "wheel hub",
+        "花鼓"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "frame-size-main-20261211-1600",
+    "senseId": "frame size:main",
+    "meaning": {
+      "sentence": "We checked the ___ because the same bicycle model came in versions for riders of different heights.",
+      "translation": "我們確認了車架尺寸，因為同一款自行車有適合不同身高的版本。",
+      "reason": "和騎士身高配合的是車架尺寸。"
+    },
+    "cloze": {
+      "sentence": "The tires on the two bikes are identical; the number that tells us how large the supporting structure is refers to the ___.",
+      "translation": "那兩台自行車的輪胎一樣；顯示支撐骨架大小的數字指的是車架尺寸。",
+      "reason": "問的是車架，不是輪胎或其他數據。"
+    },
+    "other": [
+      [
+        "tire pressure",
+        "胎壓"
+      ],
+      [
+        "wheel diameter",
+        "車輪直徑"
+      ],
+      [
+        "gear ratio",
+        "齒比"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "wheel-hub-bicycle-wheel-center-20261211-1600",
+    "senseId": "wheel hub:bicycle-wheel-center",
+    "meaning": {
+      "sentence": "The spokes met at the ___ in the center of the wheel.",
+      "translation": "輻條接到車輪中央的花鼓。",
+      "reason": "hub 是輻條往內連到的中心部件。"
+    },
+    "cloze": {
+      "sentence": "The center part of the bicycle wheel that supports the axle and anchors the spokes is the ___.",
+      "translation": "自行車輪中央支承輪軸且固定輻條的部件是花鼓。",
+      "reason": "外緣和輪胎不固定輻條的內端。"
+    },
+    "other": [
+      [
+        "valve stem",
+        "氣嘴桿"
+      ],
+      [
+        "wheel rim",
+        "輪圈"
+      ],
+      [
+        "tire tread",
+        "輪胎胎面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "disc-brake-main-20261211-1600",
+    "senseId": "disc brake:main",
+    "meaning": {
+      "sentence": "Inside the ___, the pads squeezed a metal rotor attached near the hub.",
+      "translation": "碟煞的煞車片夾住靠近花鼓的金屬碟盤。",
+      "reason": "碟煞作用於輪心附近的碟盤。"
+    },
+    "cloze": {
+      "sentence": "This bicycle slows when a pair of pads squeeze a separate metal disc, so the system is a ___.",
+      "translation": "這台自行車靠一對煞車片夾住獨立的金屬碟盤來減速，因此用的是碟煞。",
+      "reason": "separate metal disc 不是輪圈。"
+    },
+    "other": [
+      [
+        "rim brake",
+        "框煞"
+      ],
+      [
+        "drum brake",
+        "鼓煞"
+      ],
+      [
+        "coaster brake",
+        "倒踩煞車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "rim-brake-main-20261211-1600",
+    "senseId": "rim brake:main",
+    "meaning": {
+      "sentence": "The ___ pads pressed against the wheel's outer rim to slow it.",
+      "translation": "框煞的煞車片壓在輪圈外側，使車輪減速。",
+      "reason": "煞車片接觸的是輪圈。"
+    },
+    "cloze": {
+      "sentence": "The mechanic identified it as a ___ because the pads contact the side of the wheel rim, not a disc near the axle.",
+      "translation": "師傅認定是框煞，因為煞車片接觸輪圈側面，不是在車軸附近的碟盤。",
+      "reason": "輪圈就是摩擦位置。"
+    },
+    "other": [
+      [
+        "disc brake",
+        "碟煞"
+      ],
+      [
+        "drum brake",
+        "鼓煞"
+      ],
+      [
+        "coaster brake",
+        "倒踩煞車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "valve-cap-main-20261211-1600",
+    "senseId": "valve cap:main",
+    "meaning": {
+      "sentence": "I unscrewed the ___ before I attached the tire pump.",
+      "translation": "我先轉下氣嘴蓋，才把打氣筒接上。",
+      "reason": "要露出氣嘴先卸下小蓋。"
+    },
+    "cloze": {
+      "sentence": "To keep dirt out of the end of the inflation valve, screw on the small ___ after you finish with the pump.",
+      "translation": "打完氣後，旋上小小的氣嘴蓋，讓泥沙不會跑進氣嘴末端。",
+      "reason": "蓋在氣嘴末端防汙。"
+    },
+    "other": [
+      [
+        "axle nut",
+        "車軸螺帽"
+      ],
+      [
+        "stem bolt",
+        "龍頭螺絲"
+      ],
+      [
+        "spoke nipple",
+        "輻條帽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "valve-stem-main-20261211-1600",
+    "senseId": "valve stem:main",
+    "meaning": {
+      "sentence": "The ___ stuck out through the rim where the pump could be attached.",
+      "translation": "氣嘴桿穿過輪圈伸出來，可以接上打氣筒。",
+      "reason": "伸出輪圈、可接打氣筒的部分。"
+    },
+    "cloze": {
+      "sentence": "The tube was sound, but its narrow ___ had snapped where it passed through the rim, so there was nowhere to attach the pump.",
+      "translation": "內胎本體沒破，但細細的氣嘴桿從穿出輪圈的位置斷了，打氣筒沒地方接。",
+      "reason": "所缺部件穿過輪圈並提供充氣入口。"
+    },
+    "other": [
+      [
+        "brake lever",
+        "煞車拉桿"
+      ],
+      [
+        "wheel hub",
+        "花鼓"
+      ],
+      [
+        "pedal axle",
+        "踏板軸"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "inner-tube-main-20261211-1600",
+    "senseId": "inner tube:main",
+    "meaning": {
+      "sentence": "The repairer pulled the deflated ___ out from inside the tire.",
+      "translation": "修車師傅從外胎裡拉出沒氣的內胎。",
+      "reason": "拿出的是外胎裡的充氣部件。"
+    },
+    "cloze": {
+      "sentence": "Air was held in a separate rubber ___ inside this tire, not directly between the rim and outer tire.",
+      "translation": "這條輪胎把空氣存在裡面的獨立橡膠內胎，不是直接存在輪圈和外胎之間。",
+      "reason": "separate rubber 充氣環在外胎內。"
+    },
+    "other": [
+      [
+        "tire lever",
+        "撬胎棒"
+      ],
+      [
+        "wheel rim",
+        "輪圈"
+      ],
+      [
+        "brake cable",
+        "煞車線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "tire-pump-main-20261211-1600",
+    "senseId": "tire pump:main",
+    "meaning": {
+      "sentence": "A ___ was on the wall for anyone who needed to add air to a tire.",
+      "translation": "牆上掛著一支輪胎打氣筒，誰的輪胎需要補氣都能用。",
+      "reason": "用途是把空氣打進輪胎。"
+    },
+    "cloze": {
+      "sentence": "Before heading out, use the ___ to add some air through the valve rather than just measuring the pressure.",
+      "translation": "出門前用打氣筒從氣嘴補點氣，不要只量胎壓。",
+      "reason": "add air 表示需要實際充氣。"
+    },
+    "other": [
+      [
+        "pressure gauge",
+        "胎壓計"
+      ],
+      [
+        "hex key",
+        "內六角扳手"
+      ],
+      [
+        "tire lever",
+        "撬胎棒"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "flat-tire-main-20261211-1600",
+    "senseId": "flat tire:main",
+    "meaning": {
+      "sentence": "The ___ looked squashed against the ground after the air escaped.",
+      "translation": "空氣跑掉後，那個沒氣的輪胎貼著地面壓得扁扁的。",
+      "reason": "失壓後的輪胎顯得扁。"
+    },
+    "cloze": {
+      "sentence": "When we found all the air had leaked out, we set aside the bike with the ___.",
+      "translation": "發現氣都漏光後，我們把輪胎沒氣的那台自行車放到一旁。",
+      "reason": "air had leaked out 指輪胎已沒氣。"
+    },
+    "other": [
+      [
+        "bent handlebar",
+        "彎掉的車把"
+      ],
+      [
+        "loose chain",
+        "鬆掉的鏈條"
+      ],
+      [
+        "stuck pedal",
+        "卡住的踏板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "slow-leak-main-20261211-1600",
+    "senseId": "slow leak:main",
+    "meaning": {
+      "sentence": "A ___ at the hose fitting took all night to empty the tank.",
+      "translation": "水管接頭慢慢滲漏，過了一整晚槽裡才漏光。",
+      "reason": "花很久才逐漸漏出。"
+    },
+    "cloze": {
+      "sentence": "The tire lost only a little air each day for a week, suggesting a ___ rather than a sudden rupture.",
+      "translation": "輪胎一週內每天只少一點氣，比較像慢慢漏氣，不是突然破裂。",
+      "reason": "少量每天漏出是緩慢漏氣。"
+    },
+    "other": [
+      [
+        "sudden rupture",
+        "突然破裂"
+      ],
+      [
+        "blocked valve",
+        "堵住的氣嘴"
+      ],
+      [
+        "pressure spike",
+        "壓力突然升高"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "puncture-small-pierced-hole-20261211-1600",
+    "senseId": "puncture:small-pierced-hole",
+    "meaning": {
+      "sentence": "A thorn caused a tiny ___ in the inflatable ball.",
+      "translation": "一根刺在充氣球上戳出小洞。",
+      "reason": "尖刺造成小穿孔。"
+    },
+    "cloze": {
+      "sentence": "The mechanic showed the sharp nail and the small ___ it had made in the rubber tube.",
+      "translation": "師傅展示那根尖釘，以及它在橡膠內胎上刺出的小洞。",
+      "reason": "尖釘刺入橡膠留下小孔。"
+    },
+    "other": [
+      [
+        "surface stain",
+        "表面汙漬"
+      ],
+      [
+        "loose thread",
+        "鬆脫的線"
+      ],
+      [
+        "paint chip",
+        "掉漆的小片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "skid-slide-after-losing-grip-20261211-1600",
+    "senseId": "skid:slide-after-losing-grip",
+    "meaning": {
+      "sentence": "The truck started to ___ sideways on the icy curve.",
+      "translation": "卡車在結冰的彎道上開始往側邊打滑。",
+      "reason": "輪胎失去抓地力，整台車側滑。"
+    },
+    "cloze": {
+      "sentence": "Wet tiles can make the cart's wheels ___ instead of gripping as it turns.",
+      "translation": "推車轉彎時，潮濕的磁磚會讓輪子打滑，而無法抓住地面。",
+      "reason": "instead of gripping 就是抓不住地面而滑動。"
+    },
+    "other": [
+      [
+        "roll steadily",
+        "穩定滾動"
+      ],
+      [
+        "stick firmly",
+        "牢牢黏住"
+      ],
+      [
+        "slow smoothly",
+        "平穩減速"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hand-signal-main-20261211-1600",
+    "senseId": "hand signal:main",
+    "meaning": {
+      "sentence": "A marshal used a ___ instead of shouting instructions.",
+      "translation": "引導員沒有大喊指示，而用手勢傳達訊息。",
+      "reason": "用手或手臂、不是用聲音。"
+    },
+    "cloze": {
+      "sentence": "The rider raised an arm to communicate a turn, giving a clear ___.",
+      "translation": "騎士舉起手臂表示要轉彎，做出清楚的手勢。",
+      "reason": "raising an arm 是手勢訊號。"
+    },
+    "other": [
+      [
+        "spoken warning",
+        "口頭警告"
+      ],
+      [
+        "whistle blast",
+        "哨聲"
+      ],
+      [
+        "text message",
+        "文字訊息"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "look-over-your-shoulder-main-20261211-1600",
+    "senseId": "look over your shoulder:main",
+    "meaning": {
+      "sentence": "You have to ___ to see anyone approaching from behind when there is no mirror.",
+      "translation": "沒有鏡子時，你得回頭看看，才知道後方有沒有人靠近。",
+      "reason": "方向是身後，需要轉頭。"
+    },
+    "cloze": {
+      "sentence": "To see who had called from directly behind you without turning your whole body, ___.",
+      "translation": "想知道正後方是誰在叫你，又不想整個人轉身，就轉頭往肩膀後方看。",
+      "reason": "用轉頭朝後，而不是移動整個身體。"
+    },
+    "other": [
+      [
+        "look straight ahead",
+        "直視前方"
+      ],
+      [
+        "check your shoes",
+        "看一下你的鞋"
+      ],
+      [
+        "look up at the ceiling",
+        "抬頭看天花板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "passing-distance-main-20261211-1600",
+    "senseId": "passing distance:main",
+    "meaning": {
+      "sentence": "The ___ is the space between a vehicle and the rider it is going past.",
+      "translation": "超越間距指超車的車輛和被超越騎士之間的空間。",
+      "reason": "是在超越的當下量兩者間距。"
+    },
+    "cloze": {
+      "sentence": "The instructor measured how far to the side of the bicycle the car had been while it overtook, recording the ___.",
+      "translation": "教練量汽車超越自行車那一刻，兩者側面隔了多遠，並記下超車間距。",
+      "reason": "how far to the side while overtaking 說明是側向超越間距。"
+    },
+    "other": [
+      [
+        "braking distance",
+        "煞車距離"
+      ],
+      [
+        "travel time",
+        "行程時間"
+      ],
+      [
+        "wheelbase",
+        "軸距"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hill-start-main-20261211-1600",
+    "senseId": "hill start:main",
+    "meaning": {
+      "sentence": "For the ___, Dae had to move off from rest on the sloping lane.",
+      "translation": "練習坡道起步時，大宇得在傾斜的車道上從靜止開始前進。",
+      "reason": "from rest on a slope 指坡道起步。"
+    },
+    "cloze": {
+      "sentence": "The test asked the rider to start again from a complete stop halfway up the steep ramp, demonstrating a ___.",
+      "translation": "測試要求騎士在陡坡中途完全停住，再重新起步，示範的是坡道起步。",
+      "reason": "同時有完全停住、斜坡兩條件。"
+    },
+    "other": [
+      [
+        "rolling start",
+        "動態起步"
+      ],
+      [
+        "downhill coast",
+        "滑下坡"
+      ],
+      [
+        "sudden stop",
+        "突然停住"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "gear-indicator-main-20261211-1600",
+    "senseId": "gear indicator:main",
+    "meaning": {
+      "sentence": "The ___ showed which gear the rider had selected.",
+      "translation": "檔位指示器顯示騎士選在哪一檔。",
+      "reason": "用途是顯示所在檔位。"
+    },
+    "cloze": {
+      "sentence": "Look at the ___ to tell whether the bike is in first or second gear, without actually shifting.",
+      "translation": "看檔位指示器就知道自行車在一檔還是二檔，不必真的換檔。",
+      "reason": "只要讀取檔位，不是操作換檔。"
+    },
+    "other": [
+      [
+        "speed display",
+        "速度顯示器"
+      ],
+      [
+        "battery meter",
+        "電量計"
+      ],
+      [
+        "pressure gauge",
+        "壓力表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "shift-up-main-20261211-1600",
+    "senseId": "shift up:main",
+    "meaning": {
+      "sentence": "When Nina wanted a higher gear, she would ___ using the control by her right hand.",
+      "translation": "妮娜想換較高檔時，就用右手邊的控制器升檔。",
+      "reason": "higher gear 是升檔目標。"
+    },
+    "cloze": {
+      "sentence": "The coach told him to ___ from second to third on the flat stretch.",
+      "translation": "教練請他在平路那段從二檔升到三檔。",
+      "reason": "second 到 third 是往較高檔。"
+    },
+    "other": [
+      [
+        "shift down",
+        "降檔"
+      ],
+      [
+        "brake",
+        "煞車"
+      ],
+      [
+        "coast",
+        "不踩踏板滑行"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "degreaser-main-20261211-1600",
+    "senseId": "degreaser:main",
+    "meaning": {
+      "sentence": "The ___ dissolved old oil on the metal parts.",
+      "translation": "除油劑溶掉金屬零件上的舊油汙。",
+      "reason": "用途是去油。"
+    },
+    "cloze": {
+      "sentence": "To remove sticky grease rather than add fresh lubrication, the shop set out a bottle of ___.",
+      "translation": "為了先去除黏稠油垢，而不是補新潤滑油，店家準備了一瓶除油劑。",
+      "reason": "remove sticky grease 指去除油垢。"
+    },
+    "other": [
+      [
+        "chain lubricant",
+        "鏈條潤滑油"
+      ],
+      [
+        "rust paint",
+        "防鏽漆"
+      ],
+      [
+        "sealing wax",
+        "封蠟"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hex-key-main-20261211-1600",
+    "senseId": "hex key:main",
+    "meaning": {
+      "sentence": "The ___ fit inside a six-sided socket in the bolt head.",
+      "translation": "內六角扳手正好可插入螺栓頭的六角孔。",
+      "reason": "內六角工具要插進六邊凹孔。"
+    },
+    "cloze": {
+      "sentence": "Pick the ___ whose six flat sides match the hollow in this bolt, not a tool that grips the outside.",
+      "translation": "選一支六個平面能對上這個螺栓凹孔的內六角扳手，不是從外側夾住的工具。",
+      "reason": "inside a six-sided hollow 排除外夾。"
+    },
+    "other": [
+      [
+        "open-end wrench",
+        "開口扳手"
+      ],
+      [
+        "flat screwdriver",
+        "一字螺絲起子"
+      ],
+      [
+        "combination pliers",
+        "萬用鉗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "odometer-main-20261211-1600",
+    "senseId": "odometer:main",
+    "meaning": {
+      "sentence": "The ___ counted total distance, not just the length of today's trip.",
+      "translation": "里程表記的是總距離，不只是今天跑了多遠。",
+      "reason": "累計的是總行駛距離。"
+    },
+    "cloze": {
+      "sentence": "For the used bike's total recorded distance from all rides, check the ___ instead of the trip counter you reset each morning.",
+      "translation": "想知道這台二手自行車所有騎乘的累計距離，要查里程表，不是每天早上歸零的單趟計數器。",
+      "reason": "總里程對比可歸零的單趟距離。"
+    },
+    "other": [
+      [
+        "trip timer",
+        "單趟計時器"
+      ],
+      [
+        "speedometer",
+        "時速表"
+      ],
+      [
+        "altimeter",
+        "高度計"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "docking-station-main-20261211-1600",
+    "senseId": "docking station:main",
+    "meaning": {
+      "sentence": "The riders returned their rental bikes to the ___ with open locking slots.",
+      "translation": "騎士把租來的自行車還到有空車柱的租還站。",
+      "reason": "租借車輛以車柱固定、歸還的地點。"
+    },
+    "cloze": {
+      "sentence": "If you need to return a city bike, use the ___ where it can lock into one of the station's empty slots.",
+      "translation": "要還公共自行車，請到租還站，把車鎖入站上的空車柱。",
+      "reason": "可鎖入公共自行車的租還站。"
+    },
+    "other": [
+      [
+        "ticket window",
+        "售票窗"
+      ],
+      [
+        "ordinary rack",
+        "一般自行車停放架"
+      ],
+      [
+        "charging outlet",
+        "充電插座"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "dock-a-bike-return-to-bike-share-dock-20261211-1600",
+    "senseId": "dock a bike:return-to-bike-share-dock",
+    "meaning": {
+      "sentence": "To ___ means to return it to a slot that locks the rental bicycle in place.",
+      "translation": "把公共自行車停入車柱還車，就是把租來的車放進會鎖住它的固定座。",
+      "reason": "動作是插入固定座並還車。"
+    },
+    "cloze": {
+      "sentence": "At the end of the rental, use an empty station slot to ___ and wait for the return confirmation.",
+      "translation": "租借結束時，把公共自行車停進站上的空車柱，等候歸還確認。",
+      "reason": "要完成歸還，需要把車固定在車柱。"
+    },
+    "other": [
+      [
+        "unlock a bike",
+        "解鎖自行車"
+      ],
+      [
+        "repair a bike",
+        "修理自行車"
+      ],
+      [
+        "pump up a tire",
+        "替輪胎打氣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "commuter-bike-main-20261211-1600",
+    "senseId": "commuter bike:main",
+    "meaning": {
+      "sentence": "Her ___ carried a work bag on the daily ride between home and the office.",
+      "translation": "她每天騎通勤自行車往返家裡和公司時都載著工作包。",
+      "reason": "daily ride between home and the office 指通勤用途。"
+    },
+    "cloze": {
+      "sentence": "He wanted a dependable ___ for going to the station every workday, rather than a model for racing.",
+      "translation": "他想要一台可靠的通勤自行車，每個工作日騎去車站，而不是拿來比賽的車款。",
+      "reason": "every workday to the station 說明日常通勤需求。"
+    },
+    "other": [
+      [
+        "track bike",
+        "場地自行車"
+      ],
+      [
+        "balance bike",
+        "滑步車"
+      ],
+      [
+        "fixed trainer",
+        "固定式訓練車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "clipless-pedal-main-20261211-1600",
+    "senseId": "clipless pedal:main",
+    "meaning": {
+      "sentence": "The rider's shoe clicked into a ___ rather than resting freely on top.",
+      "translation": "騎士的鞋扣進卡踏，不是直接放在踏板上。",
+      "reason": "鞋底扣入踏板的機構是重點。"
+    },
+    "cloze": {
+      "sentence": "Although it lacks a toe cage, the ___ attaches directly to a cleat fitted under the cycling shoe.",
+      "translation": "雖然沒有腳套，卡踏仍會直接扣住自行車鞋底的扣片。",
+      "reason": "不用腳套，靠鞋底扣片。"
+    },
+    "other": [
+      [
+        "platform pedal",
+        "平台踏板"
+      ],
+      [
+        "pedal reflector",
+        "踏板反光片"
+      ],
+      [
+        "brake lever",
+        "煞車拉桿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "platform-pedal-main-20261211-1600",
+    "senseId": "platform pedal:main",
+    "meaning": {
+      "sentence": "The broad ___ supported an ordinary sneaker without clipping to its sole.",
+      "translation": "寬大的平台踏板支撐一般運動鞋，卻不會扣住鞋底。",
+      "reason": "不用扣片、鞋底放在平踏面上。"
+    },
+    "cloze": {
+      "sentence": "Instead of special shoes with cleats, Mira used regular shoes on a ___ that had no clipping mechanism.",
+      "translation": "米拉沒有穿帶扣片的專用鞋，而是穿普通鞋踩在沒有扣入機構的平台踏板上。",
+      "reason": "沒有扣入機構，直接踩踏。"
+    },
+    "other": [
+      [
+        "clipless pedal",
+        "卡踏"
+      ],
+      [
+        "toe cage",
+        "腳套"
+      ],
+      [
+        "pedal axle",
+        "踏板軸"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "pedal-stroke-main-20261211-1600",
+    "senseId": "pedal stroke:main",
+    "meaning": {
+      "sentence": "The graph measured how much force the rider used during each ___ of the cranks.",
+      "translation": "圖表量出騎士每次踩踏曲柄時施了多少力。",
+      "reason": "問的是踩踏曲柄的一次動作。"
+    },
+    "cloze": {
+      "sentence": "The video was slowed down to show the rider's foot applying power through a single ___.",
+      "translation": "影片放慢後，可以看見騎士的腳完成一次施力踩踏。",
+      "reason": "foot applying power to the pedal 是踩踏，而非煞車或換檔。"
+    },
+    "other": [
+      [
+        "gear change",
+        "換檔"
+      ],
+      [
+        "brake squeeze",
+        "捏煞車"
+      ],
+      [
+        "hand signal",
+        "手勢訊號"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "step-through-frame-main-20261211-1600",
+    "senseId": "step-through frame:main",
+    "meaning": {
+      "sentence": "The low opening of the ___ let him get on without lifting a leg over a high tube.",
+      "translation": "低跨點車架留有低矮開口，他不用把腿抬過高管就能上車。",
+      "reason": "可從低開口跨上車。"
+    },
+    "cloze": {
+      "sentence": "The rental rider wanted a ___ because it would let her swing her foot through a low opening rather than over a high top tube.",
+      "translation": "租車的騎士想要低跨點車架，因為腳能從較低的開口跨過去，不必翻過高上管。",
+      "reason": "low opening 和不用跨高上管指出這種車架。"
+    },
+    "other": [
+      [
+        "diamond frame",
+        "菱形車架"
+      ],
+      [
+        "tall seatpost",
+        "高座管"
+      ],
+      [
+        "narrow saddle",
+        "窄座墊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "drop-bar-main-20261211-1600",
+    "senseId": "drop bar:main",
+    "meaning": {
+      "sentence": "The ___ curved downward at both ends, offering a lower hand position.",
+      "translation": "彎把的兩端往下彎，可用較低的握姿。",
+      "reason": "末端向下彎是彎把的特徵。"
+    },
+    "cloze": {
+      "sentence": "Choose the ___ if the drawing calls for handlebar ends that curl down and back toward the rider.",
+      "translation": "如果圖面指定車把兩端向下、向騎士方向彎曲，就選彎把。",
+      "reason": "curves down and back 描述彎把形狀。"
+    },
+    "other": [
+      [
+        "flat bar",
+        "平把"
+      ],
+      [
+        "seat rail",
+        "座墊滑軌"
+      ],
+      [
+        "chainstay",
+        "車架下叉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "flat-bar-main-20261211-1600",
+    "senseId": "flat bar:main",
+    "meaning": {
+      "sentence": "The ___ ran almost straight across the bike without deep curls at its ends.",
+      "translation": "平把幾乎筆直地橫在自行車前方，兩端沒有很深的彎曲。",
+      "reason": "橫直而不下彎。"
+    },
+    "cloze": {
+      "sentence": "To keep the grips at one level with no low drops, the designer chose a simple ___.",
+      "translation": "為了讓兩側握把保持同一高度、沒有往下彎的握位，設計師選了簡單的平把。",
+      "reason": "without low drops 排除彎把。"
+    },
+    "other": [
+      [
+        "drop bar",
+        "彎把"
+      ],
+      [
+        "fork crown",
+        "前叉肩蓋"
+      ],
+      [
+        "seatpost",
+        "座管"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "freewheel-threaded-toothed-cluster-20261211-1600",
+    "senseId": "freewheel:threaded-toothed-cluster",
+    "meaning": {
+      "sentence": "This old hub accepts a screw-on ___ that contains the ratchet as part of the rear sprocket unit.",
+      "translation": "這個舊花鼓可裝旋式飛輪，它的棘輪和後齒片本來就是一組。",
+      "reason": "screw-on 且棘輪與齒片整合。"
+    },
+    "cloze": {
+      "sentence": "The ratchet stayed in the sprocket assembly when it was unscrewed from the rear hub, confirming it was a ___.",
+      "translation": "齒片組從後花鼓旋下後，棘輪仍在齒片組內，因此確認是旋式飛輪。",
+      "reason": "棘輪隨旋鎖齒片組離開花鼓。"
+    },
+    "other": [
+      [
+        "cassette",
+        "卡式飛輪齒片組"
+      ],
+      [
+        "crankset",
+        "曲柄大齒盤組"
+      ],
+      [
+        "chain guard",
+        "鏈條護蓋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "sprocket-main-20261211-1600",
+    "senseId": "sprocket:main",
+    "meaning": {
+      "sentence": "Each tooth of the ___ fitted between links of the chain.",
+      "translation": "鏈輪的每個齒都能咬入鏈節之間。",
+      "reason": "齒尖和鏈節咬合。"
+    },
+    "cloze": {
+      "sentence": "The diagram labeled the toothed rear wheel that engages the chain as a ___.",
+      "translation": "示意圖把後方和鏈條咬合的有齒圓輪標為鏈輪。",
+      "reason": "與鏈條咬合的有齒輪。"
+    },
+    "other": [
+      [
+        "brake rotor",
+        "碟煞碟盤"
+      ],
+      [
+        "wheel rim",
+        "輪圈"
+      ],
+      [
+        "pedal spindle",
+        "踏板軸心"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "shifter-bicycle-gear-control-20261211-1600",
+    "senseId": "shifter:bicycle-gear-control",
+    "meaning": {
+      "sentence": "She moved the ___ beside her grip to select a different gear.",
+      "translation": "她操作握把旁的變速把手，換到另一檔。",
+      "reason": "手直接操作的換檔控制器。"
+    },
+    "cloze": {
+      "sentence": "To change gears from the handlebar, the rider pressed the ___ with a thumb instead of touching the brake lever.",
+      "translation": "騎士在車把上用拇指按變速把手換檔，沒有碰煞車拉桿。",
+      "reason": "換檔時用的手控零件。"
+    },
+    "other": [
+      [
+        "bell lever",
+        "車鈴撥桿"
+      ],
+      [
+        "brake lever",
+        "煞車拉桿"
+      ],
+      [
+        "grip tape",
+        "握把帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hydraulic-brake-main-20261211-1600",
+    "senseId": "hydraulic brake:main",
+    "meaning": {
+      "sentence": "The ___ transmitted force through fluid instead of a steel cable.",
+      "translation": "油壓煞車靠液體傳遞力量，不用鋼索。",
+      "reason": "through fluid 區分油壓和線拉式。"
+    },
+    "cloze": {
+      "sentence": "The shop called it a ___ after finding that the lever acted through pressurized fluid in a sealed line.",
+      "translation": "店家發現拉桿透過密閉管路裡的加壓液體傳力，因此認定是油壓煞車。",
+      "reason": "靠管路中的液壓傳力。"
+    },
+    "other": [
+      [
+        "mechanical cable brake",
+        "線拉式煞車"
+      ],
+      [
+        "ratchet hub",
+        "棘輪花鼓"
+      ],
+      [
+        "parking stand",
+        "停車支架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "barrel-adjuster-main-20261211-1600",
+    "senseId": "barrel adjuster:main",
+    "meaning": {
+      "sentence": "The technician turned the threaded ___ so a small amount of cable slack disappeared.",
+      "translation": "技術人員轉動有螺紋的微調鈕，消除鋼索的一點鬆弛。",
+      "reason": "用途是微調鋼索張力。"
+    },
+    "cloze": {
+      "sentence": "To fine-tune the cable tension without undoing its anchor bolt, the mechanic turned the ___ at the end of the housing.",
+      "translation": "為了不鬆開鋼索固定螺絲就微調張力，師傅轉動了線管末端的微調鈕。",
+      "reason": "線管端部、用來微調鋼索。"
+    },
+    "other": [
+      [
+        "valve cap",
+        "氣嘴蓋"
+      ],
+      [
+        "spoke nipple",
+        "輻條帽"
+      ],
+      [
+        "axle nut",
+        "車軸螺帽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "lateral-runout-main-20261211-1600",
+    "senseId": "lateral runout:main",
+    "meaning": {
+      "sentence": "A pointer beside the rim showed the ___ as the wheel moved from side to side.",
+      "translation": "輪圈旁的指針顯示車輪左右擺動的側向偏擺量。",
+      "reason": "量的是左右變化，不是上下變化。"
+    },
+    "cloze": {
+      "sentence": "The report measured side-to-side deviation as the wheel rotated, listing it as ___ rather than variation in the radius.",
+      "translation": "報告把車輪轉動時的左右偏移列為側向偏擺量，而不是半徑變化。",
+      "reason": "side-to-side deviation 是側向偏擺。"
+    },
+    "other": [
+      [
+        "radial runout",
+        "徑向偏擺量"
+      ],
+      [
+        "pedal cadence",
+        "踏頻"
+      ],
+      [
+        "rolling distance",
+        "滾動距離"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "spoke-tension-main-20261211-1600",
+    "senseId": "spoke tension:main",
+    "meaning": {
+      "sentence": "A gauge measured the ___ by checking the pull on the individual spokes.",
+      "translation": "量具測每根輻條受到的拉力，以確認輻條張力。",
+      "reason": "測量輻條的拉力。"
+    },
+    "cloze": {
+      "sentence": "To compare how tightly the spokes were pulled on each side of the wheel, the technician recorded the ___.",
+      "translation": "技術人員為了比較車輪兩側輻條拉得多緊，記下了輻條張力。",
+      "reason": "比較對象是輻條各自承受的拉力。"
+    },
+    "other": [
+      [
+        "tire pressure",
+        "胎壓"
+      ],
+      [
+        "chain wear",
+        "鏈條磨損"
+      ],
+      [
+        "hub diameter",
+        "花鼓直徑"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "tubeless-tire-main-20261211-1600",
+    "senseId": "tubeless tire:main",
+    "meaning": {
+      "sentence": "Instead of having an inner tube, the ___ sealed directly against the rim.",
+      "translation": "無內胎輪胎不裝內胎，而是直接與輪圈密封。",
+      "reason": "氣密空間不需要獨立內胎。"
+    },
+    "cloze": {
+      "sentence": "The cutaway showed the sealed rim and outer casing holding air by themselves, a sign that the wheel used a ___.",
+      "translation": "剖面圖上，密閉的輪圈和外胎本身就存得住氣，表示車輪使用無內胎輪胎。",
+      "reason": "輪圈和外胎直接存氣。"
+    },
+    "other": [
+      [
+        "tubed tire",
+        "有內胎的輪胎"
+      ],
+      [
+        "solid rubber wheel",
+        "實心橡膠輪"
+      ],
+      [
+        "foam insert",
+        "泡棉內襯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "pinch-flat-main-20261211-1600",
+    "senseId": "pinch flat:main",
+    "meaning": {
+      "sentence": "The rider hit a sharp edge and the tube was crushed between the rim and tire, causing a ___.",
+      "translation": "騎士撞到銳邊，內胎被輪圈和外胎夾破。",
+      "reason": "從兩邊夾住的是內胎。"
+    },
+    "cloze": {
+      "sentence": "Two closely spaced cuts in the tube after a hard impact made the mechanic suspect a ___ rather than a hole from a nail.",
+      "translation": "猛烈撞擊後，內胎上有兩道靠得很近的裂口，師傅懷疑是夾破，而不是被釘子刺穿。",
+      "reason": "撞擊加上相鄰裂口符合受擠壓的破損。"
+    },
+    "other": [
+      [
+        "valve leak",
+        "氣嘴漏氣"
+      ],
+      [
+        "nail puncture",
+        "釘子刺孔"
+      ],
+      [
+        "surface scratch",
+        "表面刮痕"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "pedal-cadence-main-20261211-1600",
+    "senseId": "pedal cadence:main",
+    "meaning": {
+      "sentence": "The display reported the rider's ___ as eighty crank revolutions per minute.",
+      "translation": "顯示器顯示騎士的踏頻是曲柄每分鐘轉八十圈。",
+      "reason": "單位是曲柄每分鐘轉數。"
+    },
+    "cloze": {
+      "sentence": "Rather than reading road speed, the coach counted how often the cranks turned in one minute to determine ___.",
+      "translation": "教練沒看車速，而是算曲柄一分鐘轉幾圈來測踏頻。",
+      "reason": "問的是踩踏的轉速，不是行進速度。"
+    },
+    "other": [
+      [
+        "road speed",
+        "車速"
+      ],
+      [
+        "gear ratio",
+        "齒比"
+      ],
+      [
+        "pedal width",
+        "踏板寬度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "standing-start-main-20261211-1600",
+    "senseId": "standing start:main",
+    "meaning": {
+      "sentence": "The stopwatch began at a ___, while every bicycle was still motionless.",
+      "translation": "計時從靜止起步開始，當時所有自行車都還沒動。",
+      "reason": "still motionless 說明從靜止開始。"
+    },
+    "cloze": {
+      "sentence": "For this trial, begin with the wheels fully stopped; the test requires a ___.",
+      "translation": "這輪測試要從車輪完全停住時開始，採靜止起步。",
+      "reason": "fully stopped 與動態起步相反。"
+    },
+    "other": [
+      [
+        "rolling start",
+        "動態起步"
+      ],
+      [
+        "flying lap",
+        "行進中起算的一圈"
+      ],
+      [
+        "coasting finish",
+        "不踩踏板滑過終點"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "rolling-start-main-20261211-1600",
+    "senseId": "rolling start:main",
+    "meaning": {
+      "sentence": "A ___ let the cyclists move before crossing the line where the timing began.",
+      "translation": "動態起步讓騎士先騎起來，過計時線才開始計時。",
+      "reason": "計時開始時已經在動。"
+    },
+    "cloze": {
+      "sentence": "The rules said to build speed before the timer started, so this attempt used a ___ rather than a stationary position.",
+      "translation": "規則要求計時前先加速，因此這次採動態起步，不從靜止開始。",
+      "reason": "build speed before the timer 是關鍵。"
+    },
+    "other": [
+      [
+        "standing start",
+        "靜止起步"
+      ],
+      [
+        "full stop",
+        "完全停止"
+      ],
+      [
+        "braking maneuver",
+        "煞車動作"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "chain-wear-main-20261211-1600",
+    "senseId": "chain wear:main",
+    "meaning": {
+      "sentence": "The gauge showed more ___ on the bicycle that had covered many dusty miles.",
+      "translation": "量具顯示，長期騎過多塵路段的那台自行車鏈條磨損較多。",
+      "reason": "長時間使用累積的鏈條耗損。"
+    },
+    "cloze": {
+      "sentence": "The inspection measured the effect of repeated use on the chain's moving joints and logged the result under ___.",
+      "translation": "檢查量了反覆使用對鏈條活動接點造成的影響，將結果記在「鏈條磨損」項下。",
+      "reason": "是接點因使用而耗損，不是張力。"
+    },
+    "other": [
+      [
+        "chain tension",
+        "鏈條張力"
+      ],
+      [
+        "paint loss",
+        "掉漆"
+      ],
+      [
+        "rim width",
+        "輪圈寬度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "chain-tool-main-20261211-1600",
+    "senseId": "chain tool:main",
+    "meaning": {
+      "sentence": "The ___ pushed out a pin so the mechanic could separate two links.",
+      "translation": "拆鏈器把鏈銷推出來，讓師傅能把兩個鏈節分開。",
+      "reason": "專門推動鏈銷、拆鏈節。"
+    },
+    "cloze": {
+      "sentence": "For the old chain with no reusable joining link, the instructor demonstrated a ___ that pressed the pin out through the link.",
+      "translation": "那條舊鏈條沒有可重複使用的快扣，講師示範用拆鏈器把鏈銷從鏈節推出。",
+      "reason": "pressed the pin out 對應拆鏈器。"
+    },
+    "other": [
+      [
+        "tire lever",
+        "撬胎棒"
+      ],
+      [
+        "chain whip",
+        "鏈條扳手"
+      ],
+      [
+        "torque wrench",
+        "扭力扳手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "chain-whip-main-20261211-1600",
+    "senseId": "chain whip:main",
+    "meaning": {
+      "sentence": "The mechanic wrapped the short chain of the ___ around a rear sprocket to hold it still.",
+      "translation": "師傅把鏈條扳手上的短鏈條繞上後齒片，讓齒片固定不轉。",
+      "reason": "用附帶鏈條咬住齒片以止轉。"
+    },
+    "cloze": {
+      "sentence": "Because the cassette would turn backward during removal, the repairer held it with a ___ that gripped the sprocket teeth.",
+      "translation": "拆卸時卡式飛輪會往後轉，師傅用能咬住齒片的鏈條扳手固定它。",
+      "reason": "需要固定齒片，不是推出鏈銷。"
+    },
+    "other": [
+      [
+        "chain tool",
+        "拆鏈器"
+      ],
+      [
+        "hex key",
+        "內六角扳手"
+      ],
+      [
+        "pressure gauge",
+        "壓力表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "torque-wrench-main-20261211-1600",
+    "senseId": "torque wrench:main",
+    "meaning": {
+      "sentence": "The ___ let her tighten the bolts to a specified turning force.",
+      "translation": "扭力扳手讓她把螺栓鎖到指定扭力。",
+      "reason": "specified turning force 就是指定扭力。"
+    },
+    "cloze": {
+      "sentence": "The test calls for a tool that indicates when a bolt has reached the required torque; select the ___.",
+      "translation": "測試需要能在螺栓鎖到指定扭力時提供提示的工具；請選扭力扳手。",
+      "reason": "重點是回報達到目標扭力。"
+    },
+    "other": [
+      [
+        "pliers",
+        "鉗子"
+      ],
+      [
+        "tire lever",
+        "撬胎棒"
+      ],
+      [
+        "pressure gauge",
+        "壓力表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "torque-specification-main-20261211-1600",
+    "senseId": "torque specification:main",
+    "meaning": {
+      "sentence": "The ___ listed how tightly the bolt should be turned during assembly.",
+      "translation": "扭力規格列出組裝時螺栓應鎖到多少扭力。",
+      "reason": "是對扣件鎖付扭力的規定。"
+    },
+    "cloze": {
+      "sentence": "The manual stated a limit in newton-meters beside the clamp bolt; the note gave its ___.",
+      "translation": "手冊在夾具螺栓旁標了以牛頓米為單位的限制值，那是它的扭力規格。",
+      "reason": "牛頓米用來表示鎖付扭力。"
+    },
+    "other": [
+      [
+        "temperature limit",
+        "溫度上限"
+      ],
+      [
+        "tire pressure",
+        "胎壓"
+      ],
+      [
+        "thread pitch",
+        "螺紋節距"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "bearing-preload-main-20261211-1600",
+    "senseId": "bearing preload:main",
+    "meaning": {
+      "sentence": "The ___ was applied during assembly, before the wheel carried any rider's weight.",
+      "translation": "組裝時就先施加軸承預壓，車輪當時還未承載騎士體重。",
+      "reason": "組件運轉前先加在軸承上的負荷。"
+    },
+    "cloze": {
+      "sentence": "The lab measured the initial force deliberately placed on the bearings before operating loads were applied, calling that force ___.",
+      "translation": "實驗室量測運轉負載加上以前，刻意先施加在軸承上的力，稱為軸承預壓。",
+      "reason": "運作前有意先加的力。"
+    },
+    "other": [
+      [
+        "rider load",
+        "騎士負重"
+      ],
+      [
+        "spoke tension",
+        "輻條張力"
+      ],
+      [
+        "air pressure",
+        "氣壓"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "bearing-cup-main-20261211-1600",
+    "senseId": "bearing cup:main",
+    "meaning": {
+      "sentence": "The ___ formed the hollow metal surface that the balls rolled against.",
+      "translation": "軸承碗形成凹下去的金屬面，滾珠就貼著它滾動。",
+      "reason": "呈杯形並承托滾珠。"
+    },
+    "cloze": {
+      "sentence": "In the old hub, the balls sat against a recessed race known as a ___ rather than inside a sealed cartridge.",
+      "translation": "舊花鼓上的滾珠貼著一個稱為軸承碗的凹形滾道，而不是裝在密封軸承匣裡。",
+      "reason": "凹形滾道的形狀與用途都指向軸承碗。"
+    },
+    "other": [
+      [
+        "spacer ring",
+        "間隔環"
+      ],
+      [
+        "hub shell",
+        "花鼓殼"
+      ],
+      [
+        "valve cap",
+        "氣嘴蓋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "cartridge-bearing-main-20261211-1600",
+    "senseId": "cartridge bearing:main",
+    "meaning": {
+      "sentence": "The shop lifted the ___ out as one piece instead of collecting individual balls.",
+      "translation": "店家一次取出整組匣式軸承，不需要逐顆收滾珠。",
+      "reason": "整體拆裝的軸承組件。"
+    },
+    "cloze": {
+      "sentence": "Because its races and rolling elements formed one replaceable assembly, the hub used a ___.",
+      "translation": "花鼓的滾道和滾動件整合成一個可更換的組件，因此用的是匣式軸承。",
+      "reason": "races 和 rolling elements 整組更換。"
+    },
+    "other": [
+      [
+        "loose ball set",
+        "散裝滾珠組"
+      ],
+      [
+        "hub flange",
+        "花鼓法蘭"
+      ],
+      [
+        "threaded insert",
+        "螺紋嵌件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "threadlocker-main-20261211-1600",
+    "senseId": "threadlocker:main",
+    "meaning": {
+      "sentence": "The label described ___ as a compound that helps stop fasteners from shaking loose.",
+      "translation": "標籤說螺絲固定劑能降低扣件因晃動而鬆脫的機會。",
+      "reason": "用途是防止螺紋扣件鬆脫。"
+    },
+    "cloze": {
+      "sentence": "The specified compound goes on the threads to resist loosening from vibration; it is called ___.",
+      "translation": "說明指定把這種藥劑塗在螺紋上，以防振動造成鬆脫；它叫螺絲固定劑。",
+      "reason": "塗於螺紋，是為了防鬆。"
+    },
+    "other": [
+      [
+        "degreaser",
+        "除油劑"
+      ],
+      [
+        "tire sealant",
+        "輪胎補胎液"
+      ],
+      [
+        "chain lubricant",
+        "鏈條潤滑劑"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "threaded-insert-main-20261211-1600",
+    "senseId": "threaded insert:main",
+    "meaning": {
+      "sentence": "A metal ___ gave the soft plastic cover a strong screw hole.",
+      "translation": "金屬螺紋嵌件讓較軟的塑膠外蓋有一個牢固的螺絲孔。",
+      "reason": "獨立金屬零件提供螺紋。"
+    },
+    "cloze": {
+      "sentence": "The wooden test block needed a part embedded in it that could accept a machine screw, so the technician specified a ___.",
+      "translation": "木質試塊需要嵌入一個可鎖入機械螺絲的零件，因此技術人員指定用螺紋嵌件。",
+      "reason": "嵌入另一種材料並提供螺紋孔。"
+    },
+    "other": [
+      [
+        "plain washer",
+        "平墊圈"
+      ],
+      [
+        "rubber plug",
+        "橡膠塞"
+      ],
+      [
+        "flat spacer",
+        "平面間隔片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "finger-tight-main-20261211-1600",
+    "senseId": "finger-tight:main",
+    "meaning": {
+      "sentence": "He left the nut ___ so a visitor could undo it without a wrench.",
+      "translation": "他只用手指轉緊螺帽，參觀者不用扳手就能拆。",
+      "reason": "只用手指，不再用工具鎖。"
+    },
+    "cloze": {
+      "sentence": "Since the bolt would be taken out again in a minute, the demonstrator turned it snugly by hand and left it ___.",
+      "translation": "螺栓一會兒還要拆，示範者用手指轉到略緊就先停了。",
+      "reason": "範圍是手指可轉緊的程度。"
+    },
+    "other": [
+      [
+        "fully torqued",
+        "已鎖到指定扭力的"
+      ],
+      [
+        "welded shut",
+        "焊死的"
+      ],
+      [
+        "cross-threaded",
+        "鎖歪螺紋的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "wheel-dish-main-20261211-1600",
+    "senseId": "wheel dish:main",
+    "meaning": {
+      "sentence": "The ___ check compared the rim's lateral position with the midpoint between the two hub mounting faces.",
+      "translation": "檢查輪圈對中時，要把輪圈的左右位置和花鼓兩側安裝面之間的中點相比。",
+      "reason": "確認輪圈是否相對於花鼓兩端置中。"
+    },
+    "cloze": {
+      "sentence": "The rim spun straight but sat too far to one side of the hub centerline; the mechanic found that the ___ was off.",
+      "translation": "輪圈轉起來不會歪擺，但相對花鼓中心線偏到一邊，師傅發現輪圈對中不正。",
+      "reason": "即使轉得直，仍可能整個偏在一側，這是對中問題。"
+    },
+    "other": [
+      [
+        "lateral runout",
+        "側向偏擺量"
+      ],
+      [
+        "valve height",
+        "氣嘴高度"
+      ],
+      [
+        "tire tread",
+        "胎面紋路"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "hub-flange-main-20261211-1600",
+    "senseId": "hub flange:main",
+    "meaning": {
+      "sentence": "The spokes were anchored through holes in the ___.",
+      "translation": "輻條從花鼓法蘭的孔穿過並固定。",
+      "reason": "花鼓上的輻條孔所在的側緣。"
+    },
+    "cloze": {
+      "sentence": "The wheel builder found a crack around one spoke hole on the ring at the side of the hub, called the ___.",
+      "translation": "輪組技師在花鼓側邊環形法蘭上的一個輻條孔周圍發現裂痕。",
+      "reason": "側邊環片有輻條孔。"
+    },
+    "other": [
+      [
+        "valve stem",
+        "氣嘴桿"
+      ],
+      [
+        "pedal spindle",
+        "踏板軸心"
+      ],
+      [
+        "brake pad",
+        "煞車片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  },
+  {
+    "id": "cable-routing-main-20261211-1600",
+    "senseId": "cable routing:main",
+    "meaning": {
+      "sentence": "The neat ___ kept the lines close to the frame instead of letting them hang out.",
+      "translation": "整齊的走線讓線材貼近車架，不會垂在外頭。",
+      "reason": "重點是線材經過的路徑。"
+    },
+    "cloze": {
+      "sentence": "The frame drawing showed two possible paths for the control lines and labeled that section ___.",
+      "translation": "車架圖畫出控制線可走的兩條路徑，標題是「走線」。",
+      "reason": "paths for the control lines 就是走線配置。"
+    },
+    "other": [
+      [
+        "bearing preload",
+        "軸承預壓"
+      ],
+      [
+        "gear indexing",
+        "檔位定位"
+      ],
+      [
+        "rim width",
+        "輪圈寬度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3fa20b11955b25db701c2a36c6145ff47454b162"
+    }
+  }
+]
