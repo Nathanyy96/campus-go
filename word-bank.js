@@ -11270,7 +11270,1365 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview2215 = {
+  "expansion": {
+    "studyExamples": [
+      [
+        "The company planned an expansion from two stores to eight.",
+        "公司計畫把門市從兩家擴張到八家。"
+      ],
+      [
+        "The garden's expansion added a shaded path and gave the school room for a row of fruit trees.",
+        "花園擴建後多了一條有遮蔭的小徑，學校也有空間種一排果樹。"
+      ]
+    ]
+  },
+  "expect": {
+    "studyExamples": [
+      [
+        "The tracking page says we can expect the delivery tomorrow.",
+        "物流追蹤頁顯示，我們可預期明天收到貨。"
+      ],
+      [
+        "We expect the hall to be quiet during the morning rehearsal because no other groups booked it.",
+        "我們預期早上排練時大廳會很安靜，因為沒有其他團體預約。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The courier estimated that the parcel would arrive Friday. Without making a request or changing the booking, we can ___ it then.",
+        "translation": "快遞預估包裹星期五送達。我們沒有要求改期或變更預約，只是預期那天會收到。",
+        "reason": "依送件估計推知將發生的事，是「預期」。",
+        "optionFeedback": [
+          [
+            "cancel",
+            "取消",
+            "沒有取消送件，反而仍預期收到。"
+          ],
+          [
+            "return",
+            "退回",
+            "沒有收到後再退貨，而是等貨送到。"
+          ],
+          [
+            "inspect",
+            "檢查",
+            "這裡只依預估推知日期，還沒有檢查包裹。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The carrier estimates a delivery by noon, and it's still booked. We haven't opened, rejected or sent back anything; we simply ___ the parcel then.",
+        "translation": "物流公司預估中午前送到，配送仍照原安排。我們沒拆開、拒收或寄回任何東西，只是預期那個時候會收到包裹。",
+        "reason": "依送件估計推知將發生的事，是「預期」。",
+        "optionFeedback": [
+          [
+            "cancel",
+            "取消",
+            "沒有取消送件，反而仍預期收到。"
+          ],
+          [
+            "return",
+            "退回",
+            "沒有收到後再退貨，而是等貨送到。"
+          ],
+          [
+            "inspect",
+            "檢查",
+            "這裡只依預估推知日期，還沒有檢查包裹。"
+          ]
+        ]
+      }
+    }
+  },
+  "expectation": {
+    "studyExamples": [
+      [
+        "The results exceeded our expectation: we thought only ten people would attend, but fifty came.",
+        "結果超出預期：原以為只有十人參加，實際來了五十人。"
+      ],
+      [
+        "Her main expectation was that the library would reopen before classes began, not that every shelf would be ready.",
+        "她主要是預期圖書館在開學前重開，不是預期每個書架都會準備好。"
+      ]
+    ]
+  },
+  "expense": {
+    "studyExamples": [
+      [
+        "The cost of travel was the largest expense in the project budget.",
+        "交通費是專案預算中最大的一筆費用。"
+      ],
+      [
+        "Replacing one broken window was an expense the club hadn't planned for when it booked the room.",
+        "換掉一扇破窗是社團預約教室時沒預料到的支出。"
+      ]
+    ]
+  },
+  "expensive": {
+    "studyExamples": [
+      [
+        "The original quote was too expensive, so we looked for a cheaper supplier.",
+        "最初的報價太昂貴，我們便找較便宜的供應商。"
+      ],
+      [
+        "The train looked expensive at first, but it was still cheaper than paying to park downtown all day.",
+        "火車票乍看很貴，但還是比在市中心停一整天便宜。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The price was beyond our budget even though the product met our needs. It was too ___.",
+        "translation": "產品符合需求，但價格超出預算，實在太貴了。",
+        "reason": "直接指出價格超出可負擔範圍。",
+        "optionFeedback": [
+          [
+            "affordable",
+            "負擔得起的",
+            "負擔得起和超出預算矛盾。"
+          ],
+          [
+            "accurate",
+            "準確的",
+            "沒有說報價有無算對，只說金額太高。"
+          ],
+          [
+            "detailed",
+            "詳細的",
+            "題目不在談報價的細節多寡。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We needed that size of projector and the quote was correct, but we could not afford it. The model was too ___.",
+        "translation": "我們需要那種尺寸的投影機，報價也沒算錯，但我們負擔不起。這款太貴了。",
+        "reason": "直接指出價格超出可負擔範圍。",
+        "optionFeedback": [
+          [
+            "affordable",
+            "負擔得起的",
+            "負擔得起和超出預算矛盾。"
+          ],
+          [
+            "accurate",
+            "準確的",
+            "沒有說報價有無算對，只說金額太高。"
+          ],
+          [
+            "detailed",
+            "詳細的",
+            "題目不在談報價的細節多寡。"
+          ]
+        ]
+      }
+    }
+  },
+  "experience": {
+    "studyExamples": [
+      [
+        "She has ten years of hands-on experience repairing laboratory instruments.",
+        "她有十年親自維修實驗儀器的經驗。"
+      ],
+      [
+        "I had no experience leading a rehearsal, so I asked another student to show me how to plan one.",
+        "我沒有帶排練的經驗，就請另一位學生示範怎麼安排。"
+      ]
+    ]
+  },
+  "experimental": {
+    "studyExamples": [
+      [
+        "The experimental design is not yet sold; engineers are still testing whether it works.",
+        "實驗性的設計還沒上市，工程師仍在測試它能否運作。"
+      ],
+      [
+        "The orchard kept its experimental irrigation line separate from the system that watered its established trees.",
+        "果園把試驗用的灌溉管線和供水給原有果樹的系統分開。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The wings are part of an ___ prototype that the engineers are testing, not a standard model already in production.",
+        "translation": "這對機翼是試驗用原型的一部分，工程師還在測試，不是已經量產的標準款。",
+        "reason": "正在測試的原型設計是實驗性的。",
+        "optionFeedback": [
+          [
+            "standard",
+            "標準的",
+            "題目明說不是標準量產款。"
+          ],
+          [
+            "proven",
+            "已獲證實的",
+            "功能還在驗證，不是已獲證實。"
+          ],
+          [
+            "obsolete",
+            "已淘汰的",
+            "還在試驗不等於已經遭到淘汰。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "They are still evaluating whether the new irrigation prototype works, and it has never gone into routine use. It is ___.",
+        "translation": "他們還在評估新的灌溉原型能不能運作，從未常態使用。它還在試驗階段。",
+        "reason": "正在測試的原型設計是實驗性的。",
+        "optionFeedback": [
+          [
+            "standard",
+            "標準的",
+            "題目明說不是標準量產款。"
+          ],
+          [
+            "proven",
+            "已獲證實的",
+            "功能還在驗證，不是已獲證實。"
+          ],
+          [
+            "obsolete",
+            "已淘汰的",
+            "還在試驗不等於已經遭到淘汰。"
+          ]
+        ]
+      }
+    }
+  },
+  "residence": {
+    "studyExamples": [
+      [
+        "Enter the address of your current residence, not your workplace.",
+        "請填寫目前住所的地址，而非工作地點。"
+      ],
+      [
+        "He returned to his residence after a year abroad and found that the trees by the front door had grown taller than the roof.",
+        "他出國一年後回到住處，發現門旁的樹已經長得比屋頂還高。"
+      ]
+    ]
+  },
+  "restroom": {
+    "studyExamples": [
+      [
+        "The sign directs visitors to the restroom, where they can wash their hands and use the toilet.",
+        "標示指引訪客前往可洗手和如廁的洗手間。"
+      ],
+      [
+        "A wheelchair-accessible restroom is just past the ticket desk, before you reach the main hall.",
+        "無障礙洗手間就在售票處過去一點，還沒到大廳的地方。"
+      ]
+    ]
+  },
+  "résumé": {
+    "studyExamples": [
+      [
+        "Send a résumé listing your education and work history when you apply.",
+        "申請時請寄送一份列出學歷及工作經歷的履歷。"
+      ],
+      [
+        "Her résumé included a short section on volunteer work because the theater wanted applicants with experience helping visitors.",
+        "她在履歷上簡短列出志工經驗，因為劇場想找有協助訪客經驗的應徵者。"
+      ]
+    ]
+  },
+  "retreat": {
+    "studyExamples": [
+      [
+        "The team held an off-site retreat to reflect on the year and plan the next one.",
+        "團隊舉辦了外出研習活動，回顧今年並規劃明年。"
+      ],
+      [
+        "The committee spent a day at a planning retreat, away from the office phones and its usual weekly meetings.",
+        "委員會離開辦公室電話和例行週會，到別的地方開了一天的規劃會議。"
+      ]
+    ]
+  },
+  "reunion": {
+    "studyExamples": [
+      [
+        "Alumni returned for a class reunion ten years after graduation.",
+        "畢業十年後，校友們回來參加同學會重聚。"
+      ],
+      [
+        "At the family reunion I finally met the cousins whose names had always appeared on our grandmother's holiday cards.",
+        "在家族聚會上，我終於見到那些名字一直出現在奶奶節日卡片上的表親。"
+      ]
+    ]
+  },
+  "reviewer": {
+    "studyExamples": [
+      [
+        "The reviewer evaluated the submitted manuscript and recommended revisions.",
+        "審閱者評估投稿原稿，並建議修訂。"
+      ],
+      [
+        "The first reviewer praised the photographs but asked whether the museum had permission to show them on its website.",
+        "第一位審閱者很欣賞這些照片，但也問博物館是否有權在網站上展示。"
+      ]
+    ]
+  },
+  "rewrite": {
+    "studyExamples": [
+      [
+        "Please rewrite the entire paragraph in plain language, not just fix the spelling.",
+        "請用淺白的語言重寫整段，而不只是修正拼字。"
+      ],
+      [
+        "Mei rewrote the invitation to mention the new entrance after the city closed the road beside the hall.",
+        "市府封閉大廳旁的道路後，梅重寫邀請函，提醒大家改從哪個入口進去。"
+      ]
+    ]
+  },
+  "rug": {
+    "studyExamples": [
+      [
+        "A small woven rug covered part of the wooden floor near the sofa.",
+        "沙發旁的小塊編織地毯蓋住一部分木地板。"
+      ],
+      [
+        "The rug under the kitchen table kept the chair legs from dragging noisily across the tile.",
+        "餐桌下的地毯讓椅腳不會在磁磚上拖出很大的聲響。"
+      ]
+    ],
+    "quiz": {
+      "cloze": {
+        "sentence": "By the door lay a small woven ___ you could roll up as soon as it needed cleaning.",
+        "translation": "門旁鋪了一小塊編織地毯，要清理時隨時能捲起來。",
+        "reason": "鋪在走道地面的可移動地毯是 rug。",
+        "optionFeedback": [
+          [
+            "curtain",
+            "窗簾",
+            "窗簾通常垂掛，不是鋪在門旁地板上行走。"
+          ],
+          [
+            "frame",
+            "框架",
+            "框架是硬質外框，不是能捲起清理的織物。"
+          ],
+          [
+            "cushion",
+            "靠墊",
+            "靠墊是墊在身體旁的軟墊，題目說的是鋪地用的織品。"
+          ]
+        ]
+      }
+    }
+  },
+  "rumor": {
+    "studyExamples": [
+      [
+        "The manager dismissed the story as a rumor that no reliable source had confirmed.",
+        "經理說那個消息只是傳聞，沒有可靠來源證實。"
+      ],
+      [
+        "A rumor about a second concert spread during lunch, but the venue said no additional date had been booked.",
+        "午餐時傳出會加開第二場演唱會，但場地方說還沒訂其他日期。"
+      ]
+    ]
+  },
+  "salon": {
+    "studyExamples": [
+      [
+        "She booked a haircut and a manicure at the same salon.",
+        "她在同一家美容美髮店預約剪髮與修指甲。"
+      ],
+      [
+        "The salon across the street opens on Sundays so that people who work late during the week can book a haircut.",
+        "街對面的美髮店星期日有開，平常加班到很晚的人也能預約剪髮。"
+      ]
+    ]
+  },
+  "seasonal": {
+    "studyExamples": [
+      [
+        "The shop hires seasonal staff only for the busy summer months.",
+        "店家只在忙碌的夏季月份聘用季節性員工。"
+      ],
+      [
+        "The café's strawberry pie is seasonal, so when local berries run out it switches to a different dessert.",
+        "咖啡館的草莓派是季節限定，本地草莓用完後就會改賣別的甜點。"
+      ]
+    ]
+  },
+  "seminar": {
+    "studyExamples": [
+      [
+        "The small graduate seminar centered on weekly discussion of assigned research papers.",
+        "這門小班研究所研討課每週討論指定的研究論文。"
+      ],
+      [
+        "At the seminar, every student brought one question about the novel and took a turn leading the discussion.",
+        "研討課上，每位學生都帶來一個關於小說的問題，輪流帶領討論。"
+      ]
+    ]
+  },
+  "sender": {
+    "studyExamples": [
+      [
+        "The sender wrote her return address on the back of the envelope.",
+        "寄件人在信封背面寫了自己的回郵地址。"
+      ],
+      [
+        "The clerk could not return the envelope because the sender had left the return-address box empty.",
+        "寄件人沒有填回郵地址，櫃檯人員因此沒辦法把信退回去。"
+      ]
+    ]
+  },
+  "shuttle": {
+    "studyExamples": [
+      [
+        "A free shuttle runs back and forth between the terminal and the parking lot every ten minutes.",
+        "免費接駁車每十分鐘往返航廈和停車場。"
+      ],
+      [
+        "During the festival, a shuttle carried visitors between the train station and the grounds instead of letting cars into the narrow lane.",
+        "活動期間有接駁車往返火車站和會場，訪客的車不用開進窄巷。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The airport operates a regular bus mainly to carry passengers back and forth between the terminal and the parking lot. It is a free ___.",
+        "translation": "機場有固定班車，把旅客來回載運於航廈與停車場之間。這是免費接駁車。",
+        "reason": "固定往返兩地載客的班車是接駁車。",
+        "optionFeedback": [
+          [
+            "freighter",
+            "貨輪",
+            "貨輪用來運載海上貨物，不在航廈和停車場間載客。"
+          ],
+          [
+            "limousine",
+            "豪華禮車",
+            "題目說的是固定往返的機場巴士，不是豪華禮車。"
+          ],
+          [
+            "bicycle",
+            "自行車",
+            "旅客搭的是往返兩處的巴士，不是自己騎自行車。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Every ten minutes a small bus goes between the museum and the overflow lot. This dedicated round-trip service is a ___.",
+        "translation": "每十分鐘有一輛小巴在博物館和備用停車場之間往返。這項專程往返的服務是接駁。",
+        "reason": "固定往返兩地載客的班車是接駁車。",
+        "optionFeedback": [
+          [
+            "freighter",
+            "貨輪",
+            "小巴往返博物館及停車場，不是海上貨輪。"
+          ],
+          [
+            "limousine",
+            "豪華禮車",
+            "題目指定的是定期往返的小巴，不是豪華禮車。"
+          ],
+          [
+            "bicycle",
+            "自行車",
+            "這是提供給旅客的班車服務，不是個人的自行車。"
+          ]
+        ]
+      }
+    }
+  },
+  "signature": {
+    "studyExamples": [
+      [
+        "The contract is not valid until your handwritten signature appears on the last page.",
+        "最後一頁沒有你的親筆簽名，合約就無效。"
+      ],
+      [
+        "The museum compared the signature on the note with signed letters to see whether they came from the same artist.",
+        "博物館把紙條上的簽名和幾封有署名的信做比較，想確認是不是同一位藝術家寫的。"
+      ]
+    ]
+  },
+  "statistical": {
+    "studyExamples": [
+      [
+        "The report used statistical methods to estimate uncertainty from the observed sample.",
+        "報告用統計方法，根據觀察樣本估計不確定性。"
+      ],
+      [
+        "The researcher explained why the statistical analysis treated answers from the same household as related.",
+        "研究人員說明了為什麼統計分析把同一戶的答案視為彼此相關。"
+      ]
+    ]
+  },
+  "statistically": {
+    "studyExamples": [
+      [
+        "The difference was not statistically significant at the prespecified 5 percent level.",
+        "按預先指定的 5% 顯著水準衡量，差異沒有達到統計顯著。"
+      ],
+      [
+        "The two schools' average scores were close, and the survey team could not show that the difference was statistically significant.",
+        "兩所學校的平均分數很接近，調查團隊無法證明兩者的差異達到統計顯著。"
+      ]
+    ]
+  },
+  "straightforward": {
+    "studyExamples": [
+      [
+        "The instructions were straightforward: they used plain language and required only two steps.",
+        "說明簡單明瞭，措辭淺白，而且只需兩個步驟。"
+      ],
+      [
+        "The instructions made the battery replacement straightforward, even for someone who had never opened that model before.",
+        "說明寫得很清楚，就算以前沒拆過這款裝置，也能簡單換好電池。"
+      ]
+    ]
+  },
+  "strategic": {
+    "studyExamples": [
+      [
+        "The board made a strategic decision about where the organization should invest over the next decade.",
+        "董事會就機構未來十年的投資方向做出策略性決定。"
+      ],
+      [
+        "Opening a second entrance was a strategic choice intended to spread visitors across the whole site over the next few years.",
+        "開第二個入口是策略上的選擇，目的是讓未來幾年的遊客分散到園區各處。"
+      ]
+    ]
+  },
+  "strictly": {
+    "studyExamples": [
+      [
+        "The access rules were strictly enforced; not one visitor was admitted without a badge.",
+        "出入規定執行得很嚴格，沒有訪客證的人一個都不能入內。"
+      ],
+      [
+        "The hall strictly limits the number of people backstage, even when many performers are waiting to go on.",
+        "即使很多表演者等著上場，大廳仍嚴格限制進入後台的人數。"
+      ]
+    ]
+  },
+  "stripe": {
+    "studyExamples": [
+      [
+        "A narrow red stripe runs along the side of the uniform from shoulder to cuff.",
+        "制服側面有一道細紅條紋，從肩部延伸到袖口。"
+      ],
+      [
+        "A reflective stripe along both sleeves made the cyclist easier to see at the dark end of the road.",
+        "兩側袖子上的反光條紋，讓自行車騎士在光線不足的路段更容易被看見。"
+      ]
+    ]
+  },
+  "subtle": {
+    "studyExamples": [
+      [
+        "The color shift was so subtle that it was visible only when the samples were placed side by side.",
+        "顏色變化細微到只有把樣本並排才看得出來。"
+      ],
+      [
+        "The sauce had a subtle smoky taste that nobody noticed until they tried it next to the plain version.",
+        "醬汁有一點不明顯的煙燻味，大家和原味醬汁放在一起試吃才發現。"
+      ]
+    ]
+  },
+  "subtract": {
+    "studyExamples": [
+      [
+        "To find the net weight, subtract the empty container's weight from the total.",
+        "為求淨重，從總重減去空容器的重量。"
+      ],
+      [
+        "Before dividing the proceeds among the three clubs, subtract what we paid to rent the sound equipment.",
+        "把所得分給三個社團前，先扣掉租音響設備的錢。"
+      ]
+    ]
+  },
+  "sufficiently": {
+    "studyExamples": [
+      [
+        "Wait until the sample is sufficiently cool to handle without heat-resistant gloves.",
+        "等樣本冷卻到足以不用耐熱手套拿取。"
+      ],
+      [
+        "The labels must be sufficiently large for visitors to read them from the edge of the display case.",
+        "標籤的字要夠大，遊客站在展示櫃旁才能看清楚。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "Check that the label is ___ clear to read from the doorway; it must meet that minimum, even in dim light.",
+        "translation": "確認標籤在門口就能看清楚；即使光線昏暗，也得達到這個最低標準。",
+        "reason": "重點是達到能讀清楚的最低門檻。",
+        "optionFeedback": [
+          [
+            "insufficiently",
+            "不夠地",
+            "不夠清楚就不能達到閱讀標準。"
+          ],
+          [
+            "partially",
+            "部分地",
+            "部分清楚不保證能從門口念清楚。"
+          ],
+          [
+            "unexpectedly",
+            "出乎意料地",
+            "條件是要夠清楚，不是清楚得出乎意料。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Increase the type size until the instructions are ___ large for a visitor at the back to read. The size must meet that threshold.",
+        "translation": "把操作說明的字放大到讓後排遊客也讀得清楚。大小必須達到這個門檻。",
+        "reason": "重點是達到能讀清楚的最低門檻。",
+        "optionFeedback": [
+          [
+            "insufficiently",
+            "不夠地",
+            "不夠清楚就不能達到閱讀標準。"
+          ],
+          [
+            "partially",
+            "部分地",
+            "部分清楚不保證能從門口念清楚。"
+          ],
+          [
+            "unexpectedly",
+            "出乎意料地",
+            "條件是要夠清楚，不是清楚得出乎意料。"
+          ]
+        ]
+      }
+    }
+  },
+  "technically": {
+    "studyExamples": [
+      [
+        "A tomato is technically a fruit under the botanical definition, even if cooks treat it as a vegetable.",
+        "嚴格按植物學定義，番茄是水果，即使廚師把它當蔬菜。"
+      ],
+      [
+        "Technically, the hallway is part of the library, even though only staff can enter it without an appointment.",
+        "依場地規定，那條走廊算圖書館的一部分，雖然只有館員不用預約就能進去。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "A tomato is ___ a fruit under the botanical definition even when it is treated as a vegetable in cooking.",
+        "translation": "嚴格照植物學定義，番茄是果實，就算烹調時把它當成蔬菜也一樣。",
+        "reason": "採用精確的植物學定義，而非日常分類。",
+        "optionFeedback": [
+          [
+            "culinarily",
+            "在烹飪上",
+            "題目把烹調的用法拿來對照，不是採用烹調分類。"
+          ],
+          [
+            "colloquially",
+            "在口語中",
+            "並未依口語慣稱，而是依植物學定義。"
+          ],
+          [
+            "presumably",
+            "據推測",
+            "歸類有明確定義，不是暫時猜測。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Under the formal museum rules it is ___ part of the exhibit, even though visitors think it is just a hallway.",
+        "translation": "依博物館正式規定，嚴格來說那是展區的一部分，雖然遊客以為只是走廊。",
+        "reason": "採用精確的植物學定義，而非日常分類。",
+        "optionFeedback": [
+          [
+            "culinarily",
+            "在烹飪上",
+            "題目談展區劃分，不涉及烹調。"
+          ],
+          [
+            "colloquially",
+            "在口語中",
+            "是依正式規定，不是依訪客日常叫法。"
+          ],
+          [
+            "presumably",
+            "據推測",
+            "正式規定給了明確分類，不是推測。"
+          ]
+        ]
+      }
+    }
+  },
+  "familiar": {
+    "studyExamples": [
+      [
+        "After walking the same route for weeks, the street names were familiar rather than strange to her.",
+        "走同一條路好幾週後，她對那些街名已經熟悉，不再感到陌生。"
+      ],
+      [
+        "By the end of the month, the sound of the early delivery truck had become familiar to everyone living above the shop.",
+        "到了月底，住在店樓上的人都聽慣了早班送貨卡車的聲音。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "After she had taken the same route for weeks, she recognized the street names immediately. They looked ___, not new to her.",
+        "translation": "走同一條路幾週後，她一看就認得那些街名。那些名稱對她很熟悉，不是第一次看到。",
+        "reason": "反覆接觸後能立即認出。",
+        "optionFeedback": [
+          [
+            "foreign",
+            "陌生的",
+            "能立即認出，不是陌生。"
+          ],
+          [
+            "misleading",
+            "誤導的",
+            "並未被街名誤導，而是認得。"
+          ],
+          [
+            "illegible",
+            "難以辨讀的",
+            "她看清楚並認出街名，不是字難以辨讀。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Though the sign had never been moved, Jo had read it on so many mornings that its wording now seemed immediately ___.",
+        "translation": "招牌一直沒挪過，喬又好多個早上都讀過，所以一看內容就覺得很熟悉。",
+        "reason": "反覆接觸後能立即認出。",
+        "optionFeedback": [
+          [
+            "foreign",
+            "陌生的",
+            "喬已反覆看過，內容不陌生。"
+          ],
+          [
+            "misleading",
+            "誤導的",
+            "題目說她認得內容，不是被文字誤導。"
+          ],
+          [
+            "illegible",
+            "難以辨讀的",
+            "她能讀出內容，不是看不清。"
+          ]
+        ]
+      }
+    }
+  },
+  "amino": {
+    "studyExamples": [
+      [
+        "Glycine is an amino acid, one of the building blocks of proteins.",
+        "甘胺酸是一種胺基酸，也是蛋白質的組成單位之一。"
+      ],
+      [
+        "The names on the chart show where each amino group appears on the model, not how the molecules are used.",
+        "圖表上的名稱標出模型中各個胺基的位置，不是在說這些分子有什麼用途。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "On the chemistry chart, glycine and alanine appear as ___ acids, the class that supplies many building blocks of proteins.",
+        "translation": "化學圖表把甘胺酸和丙胺酸列為胺基酸；這一類物質有許多是蛋白質的組成單位。",
+        "reason": "glycine 和 alanine 是常見的 amino acids。",
+        "optionFeedback": [
+          [
+            "fatty",
+            "脂肪的",
+            "脂肪酸不是題目所說的蛋白質組成單位。"
+          ],
+          [
+            "mineral",
+            "礦物的",
+            "mineral acids 指無機酸，不是這兩個化合物的分類。"
+          ],
+          [
+            "nucleic",
+            "核的",
+            "核酸是另一類生物分子，不是這兩種酸。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The chemical model combines examples from the category known as ___ acids, including two familiar protein building blocks.",
+        "translation": "這個化學模型放了好幾個胺基酸的例子，包括兩種常見的蛋白質組成單位。",
+        "reason": "glycine 和 alanine 是常見的 amino acids。",
+        "optionFeedback": [
+          [
+            "fatty",
+            "脂肪的",
+            "脂肪酸不是常見的蛋白質組成單位。"
+          ],
+          [
+            "mineral",
+            "礦物的",
+            "無機酸不是圖中說的蛋白質組成單位類別。"
+          ],
+          [
+            "nucleic",
+            "核的",
+            "核酸是一類不同的生物分子，不是胺基酸。"
+          ]
+        ]
+      }
+    }
+  },
+  "applause": {
+    "studyExamples": [
+      [
+        "The audience broke into applause, clapping for nearly a minute.",
+        "觀眾爆出掌聲，拍手近一分鐘。"
+      ],
+      [
+        "The applause continued after the curtain closed, so the actors came back out for one more bow.",
+        "幕落後掌聲還沒停，所以演員再次走出來謝幕。"
+      ]
+    ]
+  },
+  "chemotherapy": {
+    "studyExamples": [
+      [
+        "The patient received chemotherapy, a treatment using anticancer drugs rather than radiation.",
+        "病人接受化學治療，這種治療使用抗癌藥物而非放射線。"
+      ],
+      [
+        "During chemotherapy, the patient kept a calendar to remember which days the clinic had scheduled treatment visits.",
+        "接受化學治療期間，病人用月曆記下門診安排看診的日期。"
+      ]
+    ]
+  },
+  "violet": {
+    "studyExamples": [
+      [
+        "The sample glowed violet, the color between blue and ultraviolet in the spectrum.",
+        "樣本發出紫羅蘭色光，位置在光譜中的藍光與紫外線之間。"
+      ],
+      [
+        "The artist added a narrow violet band between the blue paint and the dark border on the poster.",
+        "藝術家在海報的藍色顏料與深色邊框之間添了一道窄窄的紫羅蘭色條紋。"
+      ]
+    ]
+  },
+  "vindication": {
+    "studyExamples": [
+      [
+        "The independent review provided vindication for the researcher by showing that her original findings were accurate.",
+        "獨立審查顯示原先研究結果正確，為研究人員證明了清白。"
+      ],
+      [
+        "The time-stamped photographs gave Jo a sense of vindication after her account of the flood had been dismissed.",
+        "先前喬說明淹水經過時沒人採信；這些有時戳的照片總算證明她沒有說錯。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The panel had questioned the findings, but its independent review established they were accurate. For the researcher, this was ___.",
+        "translation": "小組原先質疑研究結果，但獨立審查確認結果準確。對這位研究人員來說，她的判斷終於獲得證實。",
+        "reason": "先受質疑，後有獨立證據證明原判斷是對的。",
+        "optionFeedback": [
+          [
+            "condemnation",
+            "譴責",
+            "審查確認結果正確，不是譴責研究人員。"
+          ],
+          [
+            "speculation",
+            "推測",
+            "確認結果有審查證據，不是猜測。"
+          ],
+          [
+            "compensation",
+            "補償",
+            "沒有說支付補償，結果是在證實原判斷。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The author had been criticized, but later evidence independently confirmed her original observation. She saw it as ___.",
+        "translation": "作者先前受到批評，但後來有獨立證據證實原觀察結果。她認為終於獲得平反。",
+        "reason": "先受質疑，後有獨立證據證明原判斷是對的。",
+        "optionFeedback": [
+          [
+            "condemnation",
+            "譴責",
+            "證據支持原觀察，不是譴責作者。"
+          ],
+          [
+            "speculation",
+            "推測",
+            "後來的發現來自獨立證據，不是推測。"
+          ],
+          [
+            "compensation",
+            "補償",
+            "不是賠錢給作者，而是證明原說法有依據。"
+          ]
+        ]
+      }
+    }
+  },
+  "unmediated": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Viewers heard the artist live, with no intermediary and no selection or editing of what she said. They had ___ access to her account.",
+        "translation": "觀眾直接聽藝術家本人現場說明，沒有中間人，也沒有篩選或編輯內容。觀眾直接接觸到她的說法。",
+        "reason": "直接接觸當事人，沒有居間轉述、篩選或編輯。",
+        "optionFeedback": [
+          [
+            "filtered",
+            "經篩選的",
+            "題目明說沒有篩選內容。"
+          ],
+          [
+            "secondhand",
+            "轉述的",
+            "本人現場說明，不是聽人轉述。"
+          ],
+          [
+            "edited",
+            "經編輯的",
+            "內容是現場直接呈現，不經編輯。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The speaker answered questions live, and nothing passed through a spokesperson or an editor. We had ___ access to his answers.",
+        "translation": "講者現場回答問題，不經發言人或編輯，我們直接聽到他的答覆。",
+        "reason": "直接接觸當事人，沒有居間轉述、篩選或編輯。",
+        "optionFeedback": [
+          [
+            "filtered",
+            "經篩選的",
+            "題目明說沒有篩選內容。"
+          ],
+          [
+            "secondhand",
+            "轉述的",
+            "本人現場說明，不是聽人轉述。"
+          ],
+          [
+            "edited",
+            "經編輯的",
+            "內容是現場直接呈現，不經編輯。"
+          ]
+        ]
+      }
+    }
+  },
+  "unsurpassed": {
+    "quiz": {
+      "meaning": {
+        "sentence": "No competitor has exceeded her record, and the league still recognizes it as current and widely celebrated. It remains ___.",
+        "translation": "沒有選手打破她的紀錄，聯盟也仍承認這筆現行紀錄，大家都記得這項成就。她的紀錄至今無人超越。",
+        "reason": "紀錄仍有效，且沒有更好的成績。",
+        "optionFeedback": [
+          [
+            "outdated",
+            "過時的",
+            "紀錄仍是最新有效成績，不是過時。"
+          ],
+          [
+            "overlooked",
+            "被忽略的",
+            "這項成就依然廣受重視，不是被忽略。"
+          ],
+          [
+            "broken",
+            "已被打破的",
+            "明說沒有人超越，不是已被打破。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The club still lists her time as the current record, readers still celebrate it, and no runner has beaten it. The time remains ___.",
+        "translation": "俱樂部仍把她的時間列為現行紀錄，讀者依舊對它津津樂道，也沒有跑者打破過。這項紀錄至今無人超越。",
+        "reason": "紀錄仍有效，且沒有更好的成績。",
+        "optionFeedback": [
+          [
+            "outdated",
+            "過時的",
+            "紀錄仍是最新有效成績，不是過時。"
+          ],
+          [
+            "overlooked",
+            "被忽略的",
+            "這項成就依然廣受重視，不是被忽略。"
+          ],
+          [
+            "broken",
+            "已被打破的",
+            "明說沒有人超越，不是已被打破。"
+          ]
+        ]
+      }
+    }
+  },
+  "explanation": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The engineers offered a clear ___ of how the damaged pump part had caused the failure. They were describing the cause, not defending their actions.",
+        "translation": "工程師清楚說明幫浦零件損壞是怎麼造成故障的。他們在交代原因，不是在替自己的行為辯護。",
+        "reason": "釐清故障的成因，是解釋。",
+        "optionFeedback": [
+          [
+            "forecast",
+            "預測",
+            "故障已發生，不是在預測未來。"
+          ],
+          [
+            "excuse",
+            "藉口",
+            "沒有替任何人辯解，只說明實際成因。"
+          ],
+          [
+            "agenda",
+            "議程",
+            "不是排列會議議題，而是交代為什麼會壞。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Rather than predicting future delays or defending anyone, the technician gave an ___ of why the door had failed to close.",
+        "translation": "技術人員不是在預測後續延誤，也不是替誰辯護，而是說明那扇門為什麼關不起來。",
+        "reason": "釐清故障的成因，是解釋。",
+        "optionFeedback": [
+          [
+            "forecast",
+            "預測",
+            "技術人員說明已發生的故障，並非預測未來。"
+          ],
+          [
+            "excuse",
+            "藉口",
+            "沒有試著替任何人辯護，只交代故障原因。"
+          ],
+          [
+            "agenda",
+            "議程",
+            "說明故障和安排會議議程無關。"
+          ]
+        ]
+      }
+    }
+  },
+  "fairly": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The judges applied the same reasonable rules openly to every candidate without favoring anyone. Each candidate was treated ___.",
+        "translation": "評審對每位候選人公開套用同樣合理的規則，沒有偏袒任何人。每位候選人都獲得公平對待。",
+        "reason": "公開、不偏袒且用同樣標準，是公平地。",
+        "optionFeedback": [
+          [
+            "harshly",
+            "嚴厲地",
+            "題目強調規則合理且不偏袒，不是用嚴厲方式對待。"
+          ],
+          [
+            "secretly",
+            "秘密地",
+            "規則公開套用，並未偷偷處理。"
+          ],
+          [
+            "unequally",
+            "不平等地",
+            "每個人都用相同標準，沒有不平等對待。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The exam supervisor used the same reasonable rule for everyone, explained it in public, and gave no one special treatment. Everyone was treated ___.",
+        "translation": "考場監考對每個人使用相同的合理規則，也公開解釋，沒給任何人特殊待遇。大家都受到公平對待。",
+        "reason": "公開、不偏袒且用同樣標準，是公平地。",
+        "optionFeedback": [
+          [
+            "harshly",
+            "嚴厲地",
+            "題目強調規則合理且不偏袒，不是用嚴厲方式對待。"
+          ],
+          [
+            "secretly",
+            "秘密地",
+            "規則公開套用，並未偷偷處理。"
+          ],
+          [
+            "unequally",
+            "不平等地",
+            "每個人都用相同標準，沒有不平等對待。"
+          ]
+        ]
+      }
+    }
+  },
+  "spacious": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The fully furnished meeting room could seat sixty people with ample room between chairs. It was ___.",
+        "translation": "會議室的家具都已擺好，可容納六十人，椅子之間還留有充足空間，十分寬敞。",
+        "reason": "即使有家具及六十席，椅距還大，表示空間寬敞。",
+        "optionFeedback": [
+          [
+            "cramped",
+            "狹窄的",
+            "椅距充足，不是空間狹窄。"
+          ],
+          [
+            "noisy",
+            "吵鬧的",
+            "題目在談空間大小，沒說是否吵鬧。"
+          ],
+          [
+            "empty",
+            "空無一物的",
+            "已擺好家具，並非空無一物。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Even with its shelves, chairs and dozens of visitors, the hall had plenty of room to walk around. It felt ___.",
+        "translation": "大廳雖然放了書架、椅子，還有好幾十位訪客，仍有很多空間可走動，感覺很寬敞。",
+        "reason": "即使有家具及六十席，椅距還大，表示空間寬敞。",
+        "optionFeedback": [
+          [
+            "cramped",
+            "狹窄的",
+            "有走動的空間，不符合擁擠狹窄。"
+          ],
+          [
+            "noisy",
+            "吵鬧的",
+            "題目給的線索是空間，不是音量。"
+          ],
+          [
+            "empty",
+            "空無一物的",
+            "裡面有書架、椅子和訪客，並非空無一物。"
+          ]
+        ]
+      }
+    }
+  },
+  "withdrawal": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Her statement showed cash taken out of her account at an ATM that morning. The transaction was a ___.",
+        "translation": "對帳單顯示當天早上她透過 ATM 從帳戶取出現金。這筆交易是提款。",
+        "reason": "把帳戶裡的現金取出，是提款。",
+        "optionFeedback": [
+          [
+            "deposit",
+            "存款",
+            "存款是把錢存入帳戶，方向相反。"
+          ],
+          [
+            "rebate",
+            "回饋款",
+            "回饋款是收到的回饋，不是從帳戶領現金。"
+          ],
+          [
+            "fee",
+            "手續費",
+            "手續費是支付的服務費，不等於領出的現金。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The bank entry records taking fifty dollars in cash out of the account. It marks a ___.",
+        "translation": "這筆銀行明細記載從帳戶領出五十元現金，是一筆提款。",
+        "reason": "把帳戶裡的現金取出，是提款。",
+        "optionFeedback": [
+          [
+            "deposit",
+            "存款",
+            "存款是把錢存入帳戶，方向相反。"
+          ],
+          [
+            "rebate",
+            "回饋款",
+            "回饋款是收到的回饋，不是從帳戶領現金。"
+          ],
+          [
+            "fee",
+            "手續費",
+            "手續費是支付的服務費，不等於領出的現金。"
+          ]
+        ]
+      }
+    }
+  },
+  "reach out:extend-the-hand-to-something": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I had to ___ across the windowsill with one hand to grasp the curtain and draw it shut.",
+        "translation": "我得伸一隻手越過窗台，抓住窗簾再把它拉上。",
+        "reason": "伸手跨過窗台去抓窗簾，指實際伸出手。",
+        "optionFeedback": [
+          [
+            "turn away",
+            "轉身離開",
+            "轉身離開無法抓到窗簾。"
+          ],
+          [
+            "step back",
+            "往後退",
+            "後退是遠離窗戶，並未伸手去抓。"
+          ],
+          [
+            "fold my arms",
+            "把手臂交叉抱在胸前",
+            "把手臂交叉抱胸，並不能把手伸到窗台另一側。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "turn away",
+            "轉身離開"
+          ],
+          [
+            "step back",
+            "往後退"
+          ],
+          [
+            "fold my arms",
+            "把手臂交叉抱在胸前"
+          ]
+        ]
+      }
+    }
+  },
+  "leave for:depart-toward": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I will ___ Taipei early on Tuesday, leaving Tainan behind and arriving in Taipei that morning.",
+        "translation": "我星期二一早會從台南出發前往台北，並在當天早上抵達。",
+        "reason": "台北是抵達的目的地。",
+        "optionFeedback": [
+          [
+            "return from",
+            "從……返回",
+            "從台北回來會離開而不是抵達台北。"
+          ],
+          [
+            "stay away from",
+            "避免前往",
+            "題目明說要抵達台北，並沒有避免前往。"
+          ],
+          [
+            "avoid",
+            "避開",
+            "訊息不是避開台北，而是以它作目的地。"
+          ]
+        ]
+      }
+    }
+  },
+  "at the back:at-rear": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I put the extra boxes ___ of the room, against the rear wall farthest from the entrance.",
+        "translation": "我把多的紙箱放在房間後方，靠著離入口最遠的後牆。",
+        "reason": "離入口最遠的後牆在房間後方。",
+        "optionFeedback": [
+          [
+            "at the front",
+            "在前方",
+            "後牆在後面，不是入口前側。"
+          ],
+          [
+            "in the middle",
+            "在中央",
+            "紙箱貼牆而非位在中央。"
+          ],
+          [
+            "at the entrance",
+            "在入口",
+            "題目明說離入口最遠，不是在入口。"
+          ]
+        ]
+      }
+    }
+  },
+  "at the bottom:at-lowest-point": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The coins slipped underneath everything else and were ___ of the bag, touching its base.",
+        "translation": "硬幣滑到其他物品下面，在袋子最底下碰到袋底。",
+        "reason": "below everything and touching the base 指最底部。",
+        "optionFeedback": [
+          [
+            "at the top",
+            "在頂端",
+            "頂端位置和袋底相反。"
+          ],
+          [
+            "in the middle",
+            "在中央",
+            "硬幣不在物品中間，而在全部下方。"
+          ],
+          [
+            "along the upper edge",
+            "沿上緣",
+            "上緣離袋底有距離。"
+          ]
+        ]
+      }
+    }
+  },
+  "more or less:approximately": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The guide hadn't timed the walk, but thought forty minutes was a reasonable estimate and told us it would take ___ that long.",
+        "translation": "導覽員沒有計時，但認為走四十分鐘是合理估計，就說大概要走那麼久。",
+        "reason": "reasonable estimate 表示大約估計，不是精確時間。",
+        "optionFeedback": [
+          [
+            "exactly",
+            "恰好",
+            "沒有計時，只給估計，不能稱恰好四十分鐘。"
+          ],
+          [
+            "nowhere near",
+            "遠遠不到；相差很遠",
+            "導覽員預估接近四十分鐘，不是遠遠不到。"
+          ],
+          [
+            "far from",
+            "遠非；遠不到",
+            "沒有證據表明時間和四十分鐘相差很遠。"
+          ]
+        ]
+      }
+    }
+  },
+  "head to toe:from-head-to-feet": {
+    "quiz": {
+      "meaning": {
+        "sentence": "After the fall in the stream, his hair, shirt and even socks were all dripping. He was soaked from ___.",
+        "translation": "他跌進溪裡後，頭髮、上衣，連襪子都在滴水，從頭到腳都濕透了。",
+        "reason": "從頭髮到襪子都濕，表示遍及全身。",
+        "optionFeedback": [
+          [
+            "the knees down",
+            "膝蓋以下",
+            "膝蓋以下不能涵蓋頭髮和上衣。"
+          ],
+          [
+            "the shoulders up",
+            "肩膀以上",
+            "肩膀以上沒有包括上衣和襪子。"
+          ],
+          [
+            "the ankles down",
+            "腳踝以下",
+            "只有腳踝以下的話，頭髮和上衣不會算進去。"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => {
+  const p=focusedLiveReview2215[senseKey(w)];
+  if(!Object.hasOwn(focusedLiveReview2215,senseKey(w)))return w;
+  return {...w,...p, ...(p.quiz ? {quiz:{...w.quiz,...p.quiz}} : {})};
+});
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
