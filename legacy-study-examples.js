@@ -2098,7 +2098,32 @@ export const legacyStudyExamples = {
   "contradict": {"pattern":"contradict a claim / report","register":"一般及正式","example":["The witness’s account contradicted the official report.","證人的說法與官方報告相矛盾。"]},
   "climactic": {"pattern":"a climactic scene / moment","register":"文學及評論","example":["The climactic scene takes place on the roof during the storm.","高潮場景發生在暴風雨中的屋頂。"]},
   "commendation": {"pattern":"receive a commendation；a commendation for + 行為","register":"正式用語","example":["The firefighter received a commendation for helping the stranded hikers.","那名消防員因協助受困山友而獲表揚。"]},
-  "complementary": {"pattern":"complementary skills / approaches","register":"一般及正式","example":["The two courses offer complementary approaches to the same subject.","這兩門課以相輔相成的方法探討同一個主題。"]}
+  "complementary": {"pattern":"complementary skills / approaches","register":"一般及正式","example":["The two courses offer complementary approaches to the same subject.","這兩門課以相輔相成的方法探討同一個主題。"]},
+  "demand": {"pattern":"demand an answer；demand that + 子句","register":"一般用語","example":["The union can demand a vote.","工會可以要求舉行投票。"]},
+  "ancient": {"pattern":"an ancient city / tradition","register":"一般用語","example":["We saw an ancient map.","我們看到了一張古地圖。"]},
+  "appropriate": {"pattern":"appropriate for + 對象或場合","register":"一般用語","example":["Is that joke appropriate for children?","那個笑話適合講給小孩聽嗎？"]},
+  "arise": {"pattern":"questions / difficulties arise","register":"一般用語","example":["Several questions may arise once the new refund policy goes into effect next month.","新的退款規定下個月生效後，可能會出現一些疑問。"]},
+  "attempt": {"pattern":"an attempt to + 原形動詞","register":"一般用語","example":["At her first attempt, the potter made a lopsided bowl.","那位陶藝師第一次試做時，做出了一個歪歪的碗。"]},
+  "affirmative": {"pattern":"an affirmative answer / response","register":"較正式","example":["The survey counted a nod as an affirmative answer.","這份調查把點頭視為肯定的回答。"]},
+  "bankrupt": {"pattern":"go bankrupt；be declared bankrupt","register":"商業及一般用語","example":["The theater went bankrupt.","那家戲院破產了。"]},
+  "accomplishment": {"pattern":"a personal / major accomplishment","register":"一般用語","example":["Finishing the quilt was a real accomplishment.","能把這條拼布被做完，真的很了不起。"]},
+  "accordingly": {"pattern":"adjust / plan accordingly","register":"一般用語","example":["The winds will pick up after lunch. Plan accordingly.","午餐過後風勢會增強，請依情況安排。"]},
+  "accumulate": {"pattern":"snow / dust accumulates；accumulate points","register":"一般用語","example":["Snow can accumulate on the awning.","遮雨棚上可能會積雪。"]},
+  "autonomy": {"pattern":"give someone autonomy；autonomy over + 事項","register":"一般及正式","example":["The council wants more autonomy over local spending.","地方議會希望對地方支出有更多自主權。"]},
+  "axis": {"pattern":"the horizontal / vertical axis","register":"數學與圖表","example":["Mark zero on each axis.","在每條座標軸上標出零的位置。"]},
+  "abdominal": {"pattern":"abdominal muscles / pain","register":"人體及一般用語","example":["Planks work your abdominal muscles.","棒式可以鍛鍊腹部肌肉。"]},
+  "acidic": {"pattern":"slightly / highly acidic；acidic soil","register":"科學及一般用語","example":["Blueberries grow well in acidic soil.","藍莓在酸性土壤中長得很好。"]},
+  "affirm": {"pattern":"affirm that + 子句","register":"較正式","example":["The tenant will affirm in writing that she received the keys.","房客會以書面確認她已收到鑰匙。"]},
+  "avid": {"pattern":"an avid reader / collector","register":"一般用語","example":["She's an avid birdwatcher.","她很熱衷於賞鳥。"]},
+  "awe": {"pattern":"in awe；be in awe of + 對象","register":"一般用語","example":["He stared at the old mural in awe.","他望著那幅老壁畫，驚嘆不已。"]},
+  "acoustics": {"pattern":"room acoustics；improve the acoustics","register":"聲音及表演","example":["The rugs improved the studio's acoustics.","鋪上地毯後，錄音室的聲音聽起來更清楚了。"]},
+  "advantageous": {"pattern":"advantageous for + 對象；advantageous to + 原形動詞","register":"較正式","example":["A fixed rate may be advantageous for borrowers.","固定利率對借款人來說可能比較有利。"]},
+  "agonize": {"pattern":"agonize over + 事項","register":"一般用語","example":["Don't agonize over the wording.","不用為了怎麼措辭而苦惱。"]},
+  "archetype": {"pattern":"an archetype of + 角色或類型","register":"文學及評論","example":["The lone detective is a familiar archetype in crime fiction.","獨來獨往的偵探是犯罪小說中常見的角色原型。"]},
+  "arduous": {"pattern":"an arduous journey / task","register":"一般及正式","example":["The climb was arduous.","那段攀登很艱辛。"]},
+  "artifice": {"pattern":"rely on artifice；by artifice","register":"較正式","example":["The apologetic tone was pure artifice.","那副道歉的口吻不過是在裝樣子。"]},
+  "assimilate": {"pattern":"assimilate information / ideas","register":"學習及寫作","example":["I need time to assimilate all this information.","我需要一點時間消化這些資訊。"]},
+  "attrition": {"pattern":"staff attrition；reduce staffing through attrition","register":"組織及職場","example":["The clinic lost several nurses through attrition.","那家診所有幾位護理師陸續離職或退休，沒有補人。"]}
 };
 
 // 僅補充詞庫例句，保留原題幹、翻譯、選項及題目數；後續編審資料優先。
