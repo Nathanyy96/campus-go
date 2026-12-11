@@ -1,0 +1,1234 @@
+{
+  "base": "8f594789d1cc252a499f0177a8fd8ae8fe119b09",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T06:30:00Z",
+  "status": "partial",
+  "rows": [
+    {
+      "senseId": "number the pages:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "頁上逐張寫序號與增標題等行為不同；兩個語境皆可教 number 作動詞。"
+    },
+    {
+      "senseId": "turn to the last page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "第二題原本先叫人翻到後面再重複做同一動作；改以答案區位置和保持開書來排除闔書。"
+    },
+    {
+      "senseId": "cover a book with paper:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "把生硬的「用紙幫書包書套」改成「用紙包書皮」，同時理順書封包覆的動作。"
+    },
+    {
+      "senseId": "fold a page corner:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "short 應譯為「不要摺頁角」；長例「把自己的食譜書摺了一個頁角」語序直譯。克漏改用實物線索。"
+    },
+    {
+      "senseId": "pin a notice to the board:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "原字義解說提到未出現的圖釘；補上在布告欄張貼通知的線索，去掉克漏冗尾。"
+    },
+    {
+      "senseId": "put the pages in order:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「紙頁依順序整理好」改日常說法，前後題分別驗發資料和補救打亂的順序。"
+    },
+    {
+      "senseId": "slide a bookmark in:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "插書籤和摺／撕頁角動作不同；第二題直接寫書籤作用，沒有另立 bookmark 同義項。"
+    },
+    {
+      "senseId": "tear along the fold:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "橫越摺痕 vs 沿其方向清楚；改寫字義題避免和例句也先壓平摺痕的場景過近。"
+    },
+    {
+      "senseId": "tear out a page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "把整頁撕下、只翻過去、摺頁角三者分明；不把現成書頁抽出視為不同義。"
+    },
+    {
+      "senseId": "trim the edge:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「修剪平整或改短」中紙邊不說改短；用剪去一小截、不整齊處表示。"
+    },
+    {
+      "senseId": "cut the paper to size:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "裁切到明訂長寬與僅稱重量不同；長例修正相框位置說法。"
+    },
+    {
+      "senseId": "fan out the pages:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "摺頁扇形攤開與整疊對齊相反；移除重述句，處理「把所有頁面夾死」的不自然中文。"
+    },
+    {
+      "senseId": "fold along the dotted line:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "虛線和實線可客觀判別；不用把虛線一律說成圓點線，解說限定本題畫成小點。"
+    },
+    {
+      "senseId": "hold the sheet to the light:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "從背面透光能看紙張細節；譯文用「對著光源」而非「到光前」。"
+    },
+    {
+      "senseId": "hold the sheets in place:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "字義場景拿重物，原解說卻說用夾子；分開兩題各自實際用的器材。"
+    },
+    {
+      "senseId": "ink pad:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "把印台放在日期章旁／讓橡皮章沾墨是兩事，印台不是橡皮擦。"
+    },
+    {
+      "senseId": "keep loose papers together:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "loose 指未裝訂而非已散落；修正詞義，保留夾紙和文件夾兩語境。"
+    },
+    {
+      "senseId": "leave a wider margin:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "素描旁的留白與正文邊距同義但語境不同，並確認「較寬」清楚排除其餘。"
+    },
+    {
+      "senseId": "left-hand page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "左頁對右頁／封底／書脊區別明確；攤開時左右以讀者為準。"
+    },
+    {
+      "senseId": "let the glue set:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原譯擅加「布片」，未指定材質；改件的中性說法。"
+    },
+    {
+      "senseId": "number the copies by hand:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "分辨為每份作品手寫編號，與第 0 筆逐頁編頁碼不同；修 edition number 的中文。"
+    },
+    {
+      "senseId": "print a test sheet:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原譯「正式跑三百份」不像印刷工作常用語；改成「正式印三百份」。"
+    },
+    {
+      "senseId": "rub out the pencil marks:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "register"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "英式 rub out 仍可教，補英式提示；把「永久墨水」改成臺灣常見的「不褪色墨水」。"
+    },
+    {
+      "senseId": "smear the ink:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "墨被蹭開與變乾、線條變銳利區別清楚；修「還沒乾的印章墨」的生硬搭配。"
+    },
+    {
+      "senseId": "stack the sheets face down:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "題例有印刷面與空白背面；面朝下不等同把整疊紙豎起來。"
+    },
+    {
+      "senseId": "title page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "獲獎貼紙多在封面，原字義語境不助辨認書名頁；改跨兩個內頁比較。"
+    },
+    {
+      "senseId": "trace the outline:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "沿現有輪廓描線明確，字義改 pressed flower 以對應實體薄紙。"
+    },
+    {
+      "senseId": "front page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "固定來源第 1784 筆；題例限定報紙頭版，去掉過寬到可指任何書的第一頁的核心義。"
+    },
+    {
+      "senseId": "punch a hole in the paper:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "圓形穿孔供繩穿與折疊、上膠不同；字義與用工具線索可分。"
+    },
+    {
+      "senseId": "bind the pages together:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "長期/永久不是定義必備；改為固定成冊明確對比排序。"
+    },
+    {
+      "senseId": "book spine:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "書脊在裝訂側，跟外切邊的書口相對；書架題有雙重辨識線索。"
+    },
+    {
+      "senseId": "card stock:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "卡紙挺度和吸墨、描圖等用途不同；異拼 cardstock 不另增卡。"
+    },
+    {
+      "senseId": "correct a misprint:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "錯誤印出的數字依核對資料改正，與改價不同；兩語境可辨。"
+    },
+    {
+      "senseId": "glue brush:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原「第一塊」沒有先行詞；改說第一片書封板和另一片，強化殘膠線索。"
+    },
+    {
+      "senseId": "ink smudge:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "暈開墨痕不同於水印及摺痕；改抹花及暈開的在地說法。"
+    },
+    {
+      "senseId": "keep the corners square:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "只說對照對角線不保證四角直角；用直角尺作為清楚且自然的檢查。"
+    },
+    {
+      "senseId": "press the book flat:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "短例原文有 flat 應譯作平壓；改一律自然臺灣語序。"
+    },
+    {
+      "senseId": "waxed paper:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "上蠟紙和蠟紙為同物；塗層阻黏目的與普通方格紙不同。"
+    },
+    {
+      "senseId": "wipe away excess glue:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "hinge 依裝訂語境為接合處，合理；「凸線卡到書架」改自然情境。"
+    },
+    {
+      "senseId": "write in the margin:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "頁旁留白寫字和在行間補字可辨；刪第二次「旁邊頁邊」贅語。"
+    },
+    {
+      "senseId": "an open book:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "固定來源第 173 筆；形容不藏想法，與愛藏心事的情境對立。"
+    },
+    {
+      "senseId": "blotting paper:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "吸墨是按壓吸乾，不是讓墨接觸「鋼筆底下」；改成濕墨，清掉曖昧目標。"
+    },
+    {
+      "senseId": "book board:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "書封板是內層硬板，與柔軟裡紙、書封布不同；兩例查核。"
+    },
+    {
+      "senseId": "bookbinder:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "修補縫線和裝訂散頁皆為裝訂師任務；排字與校對不做相同工作。"
+    },
+    {
+      "senseId": "facing page:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "對頁與紙的反面明確有別；調整「和對頁的說明擺在一起印」語序。"
+    },
+    {
+      "senseId": "letter spacing:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "整體相鄰字距和行距不同；和本批 kerning 有明確整體／字偶區分。"
+    },
+    {
+      "senseId": "loose binding:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "皮不掉、內頁滑動符合裝訂鬆開；把「書封還接著」改自然。"
+    },
+    {
+      "senseId": "printing plate:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "可供連續轉印的圖文印版不等於成品海報或裁刀。"
+    },
+    {
+      "senseId": "reverse the lettering:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "左右鏡像比上下翻轉更精確；去掉「是可讀的正向」的直譯。"
+    },
+    {
+      "senseId": "sew through the fold:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "穿的是中間折線，不是外緣；繁中用「摺」一致。"
+    },
+    {
+      "senseId": "binding margin:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "內緣讓裝訂後看得清楚，和一般外側留白不同；改長例的自然用語。"
+    },
+    {
+      "senseId": "book cloth:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "專用包覆布與寫字紙等的用途不同；兩個例子涵蓋選材及日常運送。"
+    },
+    {
+      "senseId": "endpapers:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "環襯在冊首、冊末；原義「連接封面」應包含封底；其餘選項位置不同。"
+    },
+    {
+      "senseId": "limited print run:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "limit 事先限制此批數量，不承諾永不再版；換掉「印製批次」的不自然用法。"
+    },
+    {
+      "senseId": "proofreader's mark:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "校對符號指修改字樣，非對位或裁線；兩題作用相符。"
+    },
+    {
+      "senseId": "trim size:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "裁完的長寬，不是原紙或厚度；改「報的是同一個」和重量詞。"
+    },
+    {
+      "senseId": "watermarked paper:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "水印在紙內且透光可見，區別表面塗蠟；把「一道淡淡的徽章」改為「淡淡的徽章圖樣」。"
+    },
+    {
+      "senseId": "woodblock print:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "從木刻印版轉印，與石版和數位拼貼明顯不同。"
+    },
+    {
+      "senseId": "book block:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "書芯為內頁整體；修掉僅在未上封前才能如此稱呼的暗示。"
+    },
+    {
+      "senseId": "book signature:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "折紙成帖、再合訂；書帖不等於整本書芯。補說每帖可由一張以上折紙組成。"
+    },
+    {
+      "senseId": "brayer:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "手持滾筒把墨滾上版；墨板本身不會在圖版上滾墨。"
+    },
+    {
+      "senseId": "broadside:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "large flat sheet 改「大張單面公告」詞序，爭議含其他 broadside 義不強塞入單義。"
+    },
+    {
+      "senseId": "colophon:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "press 可指印刷單位或設備；題目明確選印刷工坊，另保留設備例。"
+    },
+    {
+      "senseId": "composing stick:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原克漏說排字尺排完直接放上印刷機，漏掉先移到排版盤、再組版；修正這段及中文。"
+    },
+    {
+      "senseId": "crop mark:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原克漏「小十字」近套準標記；改為印在成品四角外的短線及裁切用途。"
+    },
+    {
+      "senseId": "deckle edge:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "自成形時留不規則紙邊，與裁邊和印刷邊框不同；改「柔和」等不自然措辭。"
+    },
+    {
+      "senseId": "drop cap:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "initial letter 不必然指定大寫；改中文不額外承諾大寫，順英文解說。"
+    },
+    {
+      "senseId": "drypoint:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "drypoint 的版畫成品和技法可同題型分別見到；毛刺譯法一致並強調不是酸蝕。"
+    },
+    {
+      "senseId": "fold against the grain:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "摺線相對紙纖維主方向，不是順著紙紋或沿紙紋裁。"
+    },
+    {
+      "senseId": "folio number:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "下角順序數字，非 ISBN；「下角」改「頁面下方一角」，ISBN 拼寫大小寫修正。"
+    },
+    {
+      "senseId": "full-bleed image:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "滿版是成品碰到四邊，和裁切線外預留的出血不同。"
+    },
+    {
+      "senseId": "galley proof:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "正式分頁之前的連續校樣，已分頁校樣是明確干擾項。"
+    },
+    {
+      "senseId": "gutter:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "gutter 的中縫和 binding margin 裝訂留白有相關但非同指；詞條區分接縫、版面留白。"
+    },
+    {
+      "senseId": "halftone:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "以印刷網點表現明暗，和連續色調原稿正對；把「放大鏡照著」改自然手勢。"
+    },
+    {
+      "senseId": "headband:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "pattern"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "原詞只說布帶且上下通用；區分 headband / tailband 的狹義用法並保留工藝差異，修正裝飾帶位置。"
+    },
+    {
+      "senseId": "intaglio:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "凹處著墨，非凸起印面；原上一題之「凹版畫」屬成品，此處字詞作印刷方式。"
+    },
+    {
+      "senseId": "justified text:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "左右都對齊和只左對齊、只右對齊或置中清楚有別；保留 full lines 的限制。"
+    },
+    {
+      "senseId": "kerning:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "只校某對字而非整體字距，兩例和兩題都符合。"
+    },
+    {
+      "senseId": "leading:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "leading 在印刷指垂直基線距離；排除 kerning，原義正確。"
+    },
+    {
+      "senseId": "letterpress:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "letterpress 是凸版方法的一種，保留與 relief printing 的階層，不用完全同樣的譯名作干擾。"
+    },
+    {
+      "senseId": "linocut:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "linoleum 指材料勿譯成「亞麻油地板材料」；修正成品與刻版動詞的搭配。"
+    },
+    {
+      "senseId": "movable type:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "活字各自可移回重用；整塊雕版與手寫字不是同樣技法。"
+    },
+    {
+      "senseId": "overprinting:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "兩油墨層同位置疊印，與無墨壓凸不同，可分。"
+    },
+    {
+      "senseId": "paper grain direction:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "紙纖維方向，與裁後大小和塗層不同；書背／書脊可互用不改義。"
+    },
+    {
+      "senseId": "perfect binding:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "平裝膠裝與騎馬釘對比；把「沿書脊上膠把內頁固定到……」改順。"
+    },
+    {
+      "senseId": "print bleed:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "印刷出血位在裁切線外，與滿版成品相對；改譯文語序及「印色」的自然性。"
+    },
+    {
+      "senseId": "pulp slurry:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "水中懸浮紙纖維，非乾紙粉或油墨；改「網抄起」的語序。"
+    },
+    {
+      "senseId": "ragged right:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "靠左、右側不對齊；「讓右端自然落差」改「右端不拉齊」。"
+    },
+    {
+      "senseId": "recto:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "recto 指書葉正面，不只屏幕位置；和 verso 對反，同一事物的兩面屬不同詞頭。"
+    },
+    {
+      "senseId": "registration error:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "各印色各自清楚但相對位置偏；修克漏黑版偏移和「報廢紙」自然說法。"
+    },
+    {
+      "senseId": "registration mark:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "套準標記作用是使色版對齊，原理與裁線不同；和第 64 筆分開。"
+    },
+    {
+      "senseId": "relief printing:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "凸版是上位方法，包含木版、油氈及 letterpress，保留獨立概念。"
+    },
+    {
+      "senseId": "running head:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "頂端短標記重複出現，非註腳或單章獨有說明；「一路都有」改自然。"
+    },
+    {
+      "senseId": "saddle stitching:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "針沿摺線釘入、不是膠或螺旋圈；用「釘兩根釘書針」避免像縫針。"
+    },
+    {
+      "senseId": "small caps:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "形狀大寫、字身較小，非統一縮小全文或小寫斜體。"
+    },
+    {
+      "senseId": "spot color:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "特別色用另外調好的單一油墨，不是「一支」；製程色譯法保留技術差異。"
+    },
+    {
+      "senseId": "thread-sewn binding:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "縫完書帖再加外封，與用膠或釘合不同；增縫線線索避免厚頁一因無法判定。"
+    },
+    {
+      "senseId": "type case:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "分格存放活字 vs 裝好行的排字尺；長例改「每顆都看格子標籤」自然說法。"
+    },
+    {
+      "senseId": "type high:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "印面齊平不等於圖稿邊緣切齊；改搭配和題譯。"
+    },
+    {
+      "senseId": "verso:main",
+      "entrySnapshot": "b38da12de9a2fb9fb72123868457657546b2ffa6",
+      "questionSnapshot": "c4632bc7e0ea36a0271bbc8f8a40baa42ad3be71",
+      "reviewSlice": "batch-20261211-0500",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "同書葉的背面，可在克漏以翻面和正面相對來辨認。"
+    }
+  ],
+  "sourceChecks": {
+    "Campus English original": 98,
+    "EnglishCue · CC BY 4.0": 2
+  },
+  "references": [
+    "https://helpx.adobe.com/indesign/desktop/print/page-set-up-and-printer-marks/set-printer-marks.html",
+    "https://www.slam.org/read-watch-listen/glossary-of-printmaking-and-photographic-techniques/",
+    "https://guides.library.utoronto.ca/c.php?g=747378&p=5418809",
+    "https://digitalexhibits.library.dal.ca/exhibits/show/cockerell/glossary",
+    "https://mmop.org.au/glossary/theme-h.htm"
+  ],
+  "summary": {
+    "reviewed": 100,
+    "questions": 200,
+    "counts": {
+      "approved": 35,
+      "corrected": 65
+    }
+  },
+  "pending": [
+    {
+      "batch": "0530",
+      "sha": "27559daa3b76aa79d6f6963723e7cab78f3ec83c",
+      "senses": 96
+    },
+    {
+      "batch": "0600",
+      "sha": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "senses": 94
+    },
+    {
+      "batch": "0630",
+      "sha": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "senses": 98
+    }
+  ]
+}
