@@ -1,0 +1,2450 @@
+{
+  "status": "partial",
+  "base": "46c5dcd2b1c94affc22992658d6d32e6717323a7",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T11:00:00Z",
+  "summary": {
+    "reviewed": 192,
+    "questions": 380,
+    "reviewedQuestions": 384,
+    "counts": {
+      "corrected": 102,
+      "approved": 88,
+      "held": 2
+    },
+    "pendingQuestionsInSubsequentFrozenBatches": 1486
+  },
+  "batchCounts": {
+    "pottery": {
+      "corrected": 52,
+      "approved": 40,
+      "held": 2
+    },
+    "games": {
+      "corrected": 50,
+      "approved": 48
+    }
+  },
+  "approvedProvenance": {
+    "original": 191,
+    "bslVerifiedHeld": 1
+  },
+  "references": {
+    "pottery": {
+      "terminology": "https://ceramicartsnetwork.org/Resources/Glossary"
+    },
+    "games": {
+      "FIDE chess": "https://handbook.fide.com/chapter/e012023"
+    }
+  },
+  "rows": [
+    {
+      "senseId": "clay pot:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "排水孔不只陶盆有；字義加未上釉的燒製陶土線索，烹調另留陶鍋義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "clay brick:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原題新砂漿也可砌混凝土磚；加窯燒紅黏土，不把克漏的證據寫進未改題。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ceramic tile:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "浴室鬆動的地板也可能是塑膠片；加堅硬陶瓷的材質，克漏移除把所有釉面等同完全防水的用語。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ceramic bowl:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "美術課也能用塑膠做碗，改明示作品由窯中燒成；克漏著重端菜的器皿。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ceramic mug:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "捧茶杯取暖不足以排除玻璃杯；加杯身窯燒、帶把手，改克漏避免讀「最後一項」先猜。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pottery studio:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "塑土老師和窯燒工作場所都指陶藝工作室，比縫紉或印刷明確；兩例自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pottery wheel:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "放慢能塑出碗口的是拉坯機，不是窯；把泥土的語境用語維持為陶土。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "throw a pot:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "動作發生在旋轉泥料的轉盤上；英文 throw 不是拋擲，兩語境和選項均可辨。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "slip:liquid-clay-mixture",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "陶漿與打滑、小紙條等是可區辨的真正別義，保留原 ID；用「微濕」取代半濕。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "plaster mold:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "能打開橡膠件的原題沒有明示石膏，加入兩片白色吸水石膏；例句把泥漿和薄陶坯寫清楚。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pinch pot:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "捏一團泥而非盤泥條，線索正確；台灣「手捏小陶罐」比「一只」自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "coil pot:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "stacked in rings 證明盤築，非輪拉；把「蛇形長泥條」簡化「搓成長條的黏土」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "slab building:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "平板裁接做四面，非泥條或注漿；「泥板」一致使用，兩例區別托盤與盒子。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hand-build:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不靠轉盤用手塑形，泥板也算手工，原「全靠雙手」太絕對，可不排除手工具。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wheel-thrown:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "轉盤動作足以排除注漿和雕刻；裝飾紋路不限定輪拉方法唯一產生。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "kiln:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "專燒陶瓷的窯與晾架功能差，例句安全情境僅示範字義，不給爐具操作建議。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "kiln shelf:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "窯中承托四碗的耐熱平板就是窯板；窯門不是橫層板，干擾項唯一。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "kiln wash:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "窯板塗層防止流釉沾住，不是釉料本身；改「犧牲性的」和「裝窯」較口語。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "kiln furniture:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "pottery tools 是範圍較大的答案，在原文也說得通；改窯具的集合名稱與「坯料刮刀」干擾。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "firing:kiln-heating-cycle",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "firing 在兩題是窯燒過程，而不是上色本身；中譯「變了深淺」可留。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "bisque:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 dry hard 不能排除全乾未燒的 greenware；加「已經第一次燒成」區分。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "greenware:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "未進窯即生坯，不按是否乾燥區分；台灣較自然「把生坯放在最上層」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "leather-hard:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "可翻身／可刻線表示半乾可修；標「陶坯半乾」再保留皮革硬度專名。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "bone-dry:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "摸起來乾不能證明乾透；字義補清楚已完全乾，克漏不用「碰一下就不抹開」當唯一物理判斷。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "grog:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "磨碎燒成陶材與高嶺土不同；乾燥收縮效果限定示範配方。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wedge:knead-clay",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "揉土是使質地水分均勻，排氣是目的之一；勿用「排空所有空氣」當必要或保證。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wedging board:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "平板專供揉土，非窯板；原 clean circle 與畫出區域翻譯可寫「圈出一塊乾淨區域」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "glaze:glasslike-pottery-coating",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "陶瓷釉會成玻璃質薄層，cloze 保留實物變化；同字 glaze 可有糖霜等義不混。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "underglaze:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "寫明有色裝飾位於透明釉之下；「故用」不是自然題解，改成該題實際上下層敘述。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "overglaze:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原字義「已燒成表面」可能是未上釉素坯，明寫已燒成的釉面再作畫。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "glaze firing:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "這次燒的是釉，不是先把素坯燒硬；「熔融」正式術語可留，不硬譯 bonded。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "crazing:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "表層細裂網區分針孔；「保護修復人員」可簡作「修復人員」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pinholing:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "釉上細孔，不是裂紋與翹曲；「一片小孔」改「許多細小的孔」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "glossy finish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "亮處反射光點，與霧面分開；「亮面表面」重複，改「亮面」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "matte finish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "不出現強高光的霧面提示清楚；「看起來柔和」搭配自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "unglazed:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "粗糙不足以推斷未上釉，some matte glaze is rough；加明示沒上釉的裸土線索。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "glazed tile:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "燒成表層需明示為釉，原海灣「燒在」略硬；保持有上釉與未上釉的差異。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "porcelain:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "薄處可透光是題中特定瓷器，不等於所有瓷都透光；把「細白瓷」改「白瓷」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "stoneware:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "緻密且通常不透光為本題炻器辨識，原 coarse 不作整類必要條件。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "earthenware:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "未上釉會從底部滲水加對比適用陶器；釋義台灣慣稱陶器，多孔為一般傾向。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "terracotta:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "未上釉的紅橘色土燒成屋瓦對應赤陶，木／金屬／塑膠不能提供陶質線索。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "celadon:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "淡綠釉可能不只青瓷，加入館方分類或東亞玉色陶瓷語境，不將所有青瓷限為單色。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "raku:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "日本樂家與西式樂燒是兩種相關傳統，保留文字區別；不把茶道泛指任何日本陶器。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "kaolin:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "高嶺石原只在克漏才出現；字義題補化驗檢出的成分，不把白粉都說成高嶺土。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "vitrify:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "窯燒致密化本身也可能是燒結，補有內部玻璃相的證據才談玻化。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "sinter:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "顆粒不必完全融化便結合一體，是燒結；近鄰玻化對照合宜。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "burnish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "磨陶而非上釉，石頭和光澤一同限定 burnish；示例描述已有，不擴增操作參數。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "sgraffito:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "刮去泥漿露底色是刮刻；「比對露出的底色」語意不通，改「利用底色形成對比」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "foot ring:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "底部凸出環形支撐與杯緣及把手區別；上題可明示碗底的位置，不把 rim 當錯詞本身。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "trim:remove-excess-clay",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "BSL trim 字頭經驗證，但修坯仍是既有「修掉多餘部分」在陶藝的專門搭配，且原 cut back 接 excess clay 有干擾，先留入搭配待併。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "chipped rim:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義盤緣、克漏杯緣不可共用「杯口」解說；同時把摸一圈缺口改較合理的摸到缺角。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hairline crack:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "髮絲裂紋沒掉碎片，對比清楚；「一條裂縫」宜用「一道」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "clay dust:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "原題 gray dust 也可能是別種粉塵，明說來源為陶土，改為靜態清潔語境，不鼓勵產生粉塵。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "clay body:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "clay body 可指組成坯土或燒成後坯體；兩題分別從基材和配方說明。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "spout:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一滴水也能停在蓋或手柄，word stem 補轉向出水流在壺嘴；分開水壺與茶壺語境。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "teapot lid:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "壺蓋移動造成頂孔茶濺，區分茶壺嘴；「傾斜茶壺」可改「把壺斜過來」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "measuring jug:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "裝到刻度而非裝滿量壺，修譯文；量壺有刻度和嘴的用途。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "mixing bowl:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "打蛋及拌麵糊是攪拌碗用途；選項不會同樣勝任，原兩例不同物料。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "serving dish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "共享的菜端上桌，非烹飪或備料；改掉「用寬盛菜盤把」堆疊。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "dinner plate:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "小盤也可能裝少量主餐；明寫大平盤且每個座位一個。兩例不把尺寸當各國定義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "side plate:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "配菜／麵包另放的小盤，英式 side plate；翻「放在小盤，不放主餐盤」自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "soup bowl:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "個人熱湯在碗裡，和大湯盆或盤不同；「裝了我半個湯碗」改「舀了半碗熱湯」語序。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "salad bowl:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "理論上可用很多碗拌菜，本題干擾均不是碗；兩題用拌與端上桌分出情境。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "butter dish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "玻璃蓋防麵包屑碰到奶油，限定有蓋款，不要求所有奶油碟必備蓋。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "sugar bowl:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "白糖和小匙鎖定糖罐，避免「等同不能裝其他物品」的過度定義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "salt cellar:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鹽盅直接取鹽而非撒；有蓋的也可能是鹽盅，題幹的 open 只指當下狀態。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "gravy boat:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "長壺嘴未必舟形，字義解說依題肉汁／醬汁；舟形放克漏。中文「倒肉汁」較自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "cake stand:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "墊高展示蛋糕，原講甜點也可能是蛋糕架；加入底座及整顆蛋糕線索。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ramekin:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "卡士達裝一人份不足以證明烤盅；改明示原杯直接從烤箱端出，避免所有容器都能烤。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "casserole dish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "原起司尚未進烤箱便開始褐化不需暗示熱烤；改成烤到一半遮住已上色起司。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ovenproof dish:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "耐烤箱不必等於可用直接上火，改一般烘烤情境，保留「確認標示」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "heatproof mat:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "隔熱墊功能避免燙桌；題中非人身急救，原兩種餐具場合可留。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "coaster set:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "成套杯墊不是杯架；語意自然，軟木與石材例句有不同情境。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wash by hand:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "依標籤手洗、手洗可以用水槽但不必用；描述合理不保證所有金邊物件。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "dishwasher-safe:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原只寫 top rack，標籤詞義題增 explicitly approves machine washing；選項都由用途區分。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "microwave-safe:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "微波加熱是標籤指定用途，不能拿冷凍安全替代；譯「剩菜」貼切。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "stack the plates:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "把盤疊在架上對應互疊，不是平放；大型放底方便圖示，不額外規範衛生。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wrap in paper:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "包裝易碎品有紙包，原兩題均命令省略受詞合理；補搭配 wrap + 物 + in paper。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "chip easily:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "碰撞會掉小碎片是容易缺角，不是裂整面；「崩角」可用於陶藝專業語境。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "cool to the touch:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "手摸不燙不等於冷透，第二例不作食品安全規則，改成已冷卻的陶藝展示。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "leave to dry:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "實際用語需留受詞 leave it/them to dry；原兩命令末尾缺受詞，改引述可用短標題形式。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "drying rack:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "倒扣玻璃杯讓水滴下是瀝水架，另一題有通風縫隙；台灣優先用「瀝水架」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "firing schedule:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "階段溫度時間，含是否設置冷卻曲線依機型；不談固定或通用窯燒操作參數。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pyrometric cone:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "測溫錐量熱功不是即時溫度，原「溫度與時間作用」可留但不是計時器。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "sherd:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "考古指器皿陶片，不硬說只有考古能用；句二「在考古發掘表」可寫「發掘紀錄」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "firing crack:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "辨別進窯前未有破裂、燒後才發現，不宜只說看到在窯裡就能確定起始，補已有前後檢查。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hand-painted:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "圖案不同機印也可能，加入親手上彩明證；不用「用手控制畫筆親自」疊字。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "maker's mark:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "壓印資料辨識製作人，不只是價標；同樣縮寫在克漏可辨。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "one of a kind:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "訂不到配套也可能任何產品缺貨，不足證唯一；補製作者只做一件的證據，保留名詞前連字號用法。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "a work of art:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "手塑碗並非雕塑，原字義解說套錯；清楚說展示者把實用品當藝術作品看待。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "get your hands dirty:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "親自幫工而非只規劃，屬比喻，不要求手真的弄髒；保留字面提示。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "a set of dishes:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "一組成套盤碗，dishes 不強制包含刀叉；改 gloss 先說「一組盤碗」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "turn upside down:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "只是既有 upside down 與 turn + 物的常見搭配；另有 turn the mold upside down，先不再另開。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "stay in place:main",
+      "entrySnapshot": "f2288b2ee14dbcd2d7b854f359ae87962a15a370",
+      "questionSnapshot": "21148f4417c38a2b45061c934540dc1b6b72ce0e",
+      "reviewSlice": "pottery-0600",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "蓋子及托盤的固定位置不是翻倒滑動；搭配可留且不等同 always tight。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "card game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "紙牌本身是核心，不要求所有紙牌遊戲輪流出牌；字義用餐前一家人，克漏再談逐張出。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "face card:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義只出現 K，解析不能說「列出三種」；克漏才列 J、Q、K，通則為標準牌。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "playing card:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "紅心七只出現在克漏；字義改魔術師拿出一張來自牌組的牌，解說只引用本題。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "ace:single-spot-playing-card",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原方塊花色也有 K、J、10；須在字義加印 A，不可說原本就有。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "dealer:card-distributor",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "本義發牌者與 dealer 經銷商同形但角色不同，通用中文可先「發牌的人」，莊家依遊戲。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "discard:card-put-aside",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "捨牌名詞跟原「丟棄」動詞是不同詞性，不刪，disposal 改「丟棄行為」使選項清楚。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "shuffle the deck:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "紅牌聚一起指要打亂；發牌與洗牌的時間順序清楚，cloze「洗牌後」避免混寫抽牌。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "cut the deck:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "只知道沒洗牌的人要做什麼，M 還可能數牌或再洗；補兩疊整疊對調。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "deal a hand:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "發給新手一手牌，並不是教她何時再等輪到；cloze「給五張」明示。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "draw a card:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "從牌堆抽恰好一張，或用鈴響定時；兩題動作明確，牌面向下翻成「牌面朝下的牌堆」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "draw pile:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "供抽取的新牌 vs 已用過的牌；重洗限定「我們這種玩法」，不宣稱每款都可重洗。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "discard pile:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "棄牌堆不必每款都能或不能抽，原禁抽只為該遊戲；第二例先看出過的顏色沒矛盾。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "roll the dice:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "走幾格也可由轉輪和卡決定；字義加方塊骰點的線索。詞性和擲骰搭配正確。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "dice tray:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "有軟墊接骰止聲，收納袋非擲骰區；同時說「擲骰子時比較安靜」台灣自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "player token:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "代表玩家位置的棋子是 player token，不把所有 game piece 都當玩家標記。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "game piece:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "棋盤移動的小實體可以替代，撞掉和起點兩題不同，選項不易歧義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "pawn:chess-piece",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原字義沒有直走斜吃，只排兩排；應用兵列與西洋棋身分線索，不借克漏解說。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "rook:chess-piece",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 straight one empty file pawn 也可能往前，補多格且從起點非兵的走法，城堡／車用同義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "castling:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "王車易位在標準西洋棋是特定合法條件下一著，未暗示可跨攻擊格；承接原例。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "checkmate:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "標準規則王被將軍且無解才將死；例二只說移王不成不必然將死，加別的走法都不能化解。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "stalemate:chess-draw-no-legal-move",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "M 皇后走得太近本身不充分，改對手無走法且王未將軍；保留逼和結果。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "turn order:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "「將行動順序寫下」與誰先後可驗，計分/layout 不符；繁中自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "first player:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "必定先行動而非發牌；例題由該遊戲讓先手也負責發牌，避免當通則。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "take an extra turn:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "獎勵牌允許多行動和立即再動清晰，配一輪/回合常用。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "skip a turn:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "原予定行動省略且下一位照輪，不重開；冷凍圖案限該玩法。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "score pad:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "記分本是寫分數的紙本，原「便利記事」也能實作但選項沒有第二種本子。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "high score:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "200 放畫面上方不證明最佳；明示比所有已存分數高，避免 high score 泛化。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "final score:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "終場比分要完整計完分數，和半場／開始指示分開。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "tiebreaker:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "用加題同分分高下，修「一道加問」成「一道加賽題」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "win condition:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "收集花色硬幣可能不是唯一條件，隱含勝利規則，不加限所有遊戲立即獲勝。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "cooperative game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "共同勝負與共享目標是合作遊戲；不要把競爭遊戲所有形態必為單打。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "competitive game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "競爭可以個人或隊伍互相比，原定義和 cloze 特定個人比賽，補 gloss 和解析不泛化。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "solo mode:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "沒第二位參與即單人玩法，團隊與雙人對比可留。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "team game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "團隊遊戲不必都分組對抗，這兩題是分組語境， gloss 可用按組合作或對抗。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "game night:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "晚上相約玩遊戲，不只桌遊也可卡牌等；兩題沒把電影和桌遊混選。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "rulebook:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "正式規則解釋棋子移動，score pad 等用途不同；繁中採「開局準備」較好讀。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "starter deck:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "買來即可用的入門組合，不是拾起棄牌，cloze 可接受。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "standard deck:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "字義未寫 52 張及四花色，加入實際情報；不要把世界上所有標準牌組都等同 52。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "card sleeve:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "牌套也能不透明；兩題的保護用途正確，第一解說不限定透明。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "box insert:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "盒內隔格有防撞用途，和盒蓋、外包裝不同；「直立裝」自然但可簡。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "tuck box:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "tuck-end 盒有插舌，若無明確紙槽也可插進盒口；兩題限定舌片固定方式。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "player mat:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "「免得別人和共用物資混在一起」主詞錯，應是手牌物資不與共用混。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "shared pool:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "大家能拿共用資源，private hand 不合；中文「共用區」適合桌遊口語。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hidden information:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "hidden information 是不能由所有人看到，且牌可只被本人看到；兩題合理。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "perfect information:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "完全資訊是知每次決策點先前的歷史，不等於知道未來；西洋棋例存在歷史如重複局面，更新例句明示可追溯走法。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "information set:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "同一行動者無法區分的節點集合，允許 singleton；解說不能暗示一定多個。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "zero-sum game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "固定獎金若按未調整總支付是固定總和，不必為零；改短例為兩方淨得失對抵並改善題解。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "nonzero-sum:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "「總額不固定」不是非零和必要條件；可能是固定非零常和。改為有些結果得失並不互相抵銷。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "payoff matrix:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "報酬以策略組合對應兩方，不限正獎勵；M 要說表格的 row/column 表示策略。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "dominant strategy:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "明確分嚴格較好與弱優勢至少某處更好、其他不差；M 原只有檢查沒結論，加充分條件。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "backward induction:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逆向推導應保留當前行動者的最佳可得結果，不是任意整體最佳；克漏明寫當前玩家。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "minimax:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "minimax 在雙人零和比較最差結果使自己最好；中文「最不吃虧」作白話，專業「對自己最好的最差結果」補足。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "branching factor:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "分支因子數的是子節點而非深度；兩題語境精準。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "perfect recall:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "完全記憶是記得自己的行動與可知資訊，不是全部公開資訊；第二項 memory loss 只是反義案例。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "action economy:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "用一次行動做兩件事有經濟效率，不要求「速度」更快；原 faster side 可改 more efficient side。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "action point:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "花掉的一點來做動作，和最終勝利分區分；字義保留抽卡為本款遊戲的動作。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "victory point:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "多一點破平手也可能排名點；題幹明寫終局計分，這題沒使用點數做動作。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "tie for first:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原同分十二未說是否最高，M 加其他隊均低於此。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "best of three:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不想只輸一局就輸全場也符合五戰三勝；字義明示最多三局先兩勝。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "draw lots:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "想同一班也可投票或按資歷；補盲抽紙條的線索，不先套另一題的解說。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "heads or tails:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "硬幣兩面不是 odd/even，正反面對應正確；M「擲硬幣」自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "flip a coin:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原同價帳篷用骰子或抽牌也能選；M 補只使用硬幣朝上的面。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "logic puzzle:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "邏輯推理從多條線索，不一定所有謎題必有形式唯一證明；兩例保持指定唯一情況。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "word puzzle:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "用字母拼字和解方程式對比清楚；中文「找出動物名稱」自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "jigsaw puzzle:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "燈塔圖拼合、舊火車站畫面是拼圖片，各情境不同；找字遊戲不靠形狀拼全圖。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "edge piece:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "edge piece 通常可有一條或角件兩條直邊；題幹說一側直不否認另一側直。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "crossword clue:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 large cat 四格不需要解出一個答案，但作解題線索有效；原解說「不是空格」對應 grid 項，可說整張格。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "crossword grid:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "填字格是棋盤狀格線及封格，非線索；「部份封起來」可寫「有黑格與編號」。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "word search:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "倒著找出 PEAR 與字母已預印，明確不是填字；譯文自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "anagram:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "listen/silent、alert/later 都可逐字核對，stressed/desserts 兩個 s 保留。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "acrostic:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "藏頭詩可能用最後或中特定位置，教學是常見首字母型而不是概括所有變體。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "palindrome:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "1221 和 radar 在忽略大小寫後正反一致；日期應說「把 12 月 21 日連寫」清楚。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "deduction game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "推理遊戲根據線索逐步排除，有時有運氣但本題不是擲骰決定答案。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "process of elimination:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "離開早於找到鑰匙的人也可能是失主，原長例推論無效；改為三個位置排除已確定打不開的兩個空箱。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "wild guess:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "沒聽問題所以亂猜，和仔細估計及已核實事實不同。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "lucky break:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "取消的預約可理解為自己的被取消，應是別人取消留下可預約的空位。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "curveball:unexpected-difficulty",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "unexpected problem 是口語比喻，字面曲球另列，不要求一定是嚴重傷害。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "red herring:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "M 自白信和鑰匙無關，卻可能只是無關文件，補讓偵探走錯方向的證據；非所有誤導都刻意。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hidden role:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "只隱藏身分，不是公開積分／隊伍，玩家知道程度依規則而不同。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "bluff:mislead-about-strength",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "聲稱見過沒有的牌是唬人，靈活用字；不延伸到現實詐騙。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "bluffing game:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "說謊是特定桌遊策略，和公開計分可能同時發生；干擾改「不得隱瞞的搶答」更有區別。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "push your luck:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有成果後還想冒險，見好就收正相反；給既有獎品不是賭博指引。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "worker placement:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "有限標記去選擇行動；不同規則可允許同格，不把此例限制當通則。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "deck building:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "遊玩途中添刪牌到循環牌組，和開局前組牌不同；原概念正確。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "set collection:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "成組條件給獎並非每個遊戲只允許套組計分，題目說本規則適用。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "tile placement:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "把新板塊放入版圖，非洗牌；平面 piece 翻板塊比「平板」好。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "area majority:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "各區比較的是最多、未必超過半數，原中文「多數」容易混，解說點出相對最多。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "hex grid:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "六個邊相接，但走法依規則並非所有六角格都可走六邊；長例限定那款遊戲。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "grid reference:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "H2/C7 用行列定位，採字母欄數字列的規則該題明示，非所有地圖都這樣。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "roll and write:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "擲骰後在個人紙上寫結果，名詞片語與形容語 roll-and-write 連字號分開說明。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "draft cards:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "原 M 從每組選一張未提傳牌，不是所有 draft 都需傳；解說指可見選項中選取，克漏特指輪傳。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "in play:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "仍在場上而有規則作用，out of play 與已失效相反；保留兩題。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "out of play:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "移出之後不計資源、不影響動作，leave temporarily 與永久不同；詞義可留暫時。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "endgame:final-phase-of-chess",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "殘局常只剩少數棋子，不是僅看棋子數量判定；保留語域棋局末段，不硬把比喻義放入詞頭釋義。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "opening gambit:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "開局策略作談判比喻最適合，其他最後發言與讓步時點相反；中文自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "rematch:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "舊場次後原對手再比，不是正式法律的重賽要求；「約下週再比一次」口吻自然。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "sudden death:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "平局也可打完整加時，M 補第一個得分立即結束條件。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    },
+    {
+      "senseId": "start over:main",
+      "entrySnapshot": "30865d355b844a91959733c4fc90c0107e4683d5",
+      "questionSnapshot": "4da6b83acfb4b7430503263447b9ce08c583ae05",
+      "reviewSlice": "games-0630",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "回到第一格／第一步才叫重來，不是中途繼續；可保留。",
+      "naturalLanguageCheck": "逐題核對雙語例句、釋義、正解和不合語境的三個選項；必要修訂列於欄位。"
+    }
+  ],
+  "carryForward": "Older Q0700 (swimming) and the Q0730 and later frozen pair packs remain pending. Hold trim as a pottery pattern under existing trim and turn upside down under existing upside down, preserving original IDs.",
+  "limitations": "All 192 selected rows were checked. Originality overlap checks are against frozen accessible corpora, not global legal clearance.",
+  "pending": [
+    {
+      "batch": "20261211-0700",
+      "questionSnapshot": "75ccfd8dd8342a2534ba01f1f6636f12052eb82a",
+      "senses": 95,
+      "questions": 190,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0730",
+      "questionSnapshot": "50dc28776e8c23ed60dd74e9214393d429441b67",
+      "senses": 79,
+      "questions": 158,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0800",
+      "questionSnapshot": "1c5b4683102d26ad95e2de1eef41b09004dd3fdb",
+      "senses": 88,
+      "questions": 176,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0830",
+      "questionSnapshot": "ab89ab3c9c4077ad0d18c5002008b0ecad2c841f",
+      "senses": 92,
+      "questions": 184,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0900",
+      "questionSnapshot": "74767f28a8a76b8792ee3b9bd03b9614d3e3ee54",
+      "senses": 96,
+      "questions": 192,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-0930",
+      "questionSnapshot": "91c294eabe56506198d5ca11cd9c76d92c21607d",
+      "senses": 98,
+      "questions": 196,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1000",
+      "questionSnapshot": "6d0124239ed7a0a0c94cbe53618a8c8bdbbe8e4b",
+      "senses": 100,
+      "questions": 200,
+      "status": "pending"
+    },
+    {
+      "batch": "20261211-1030",
+      "questionSnapshot": "5a4276755e28d60e5cbd4b601fed7223a218e366",
+      "senses": 95,
+      "questions": 190,
+      "status": "pending"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===16120&&groups.size===13361&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===16310&&groups.size===13548&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 32528 questions render and grade both incorrect and correct selections',()=>{
+test('all 32908 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +119,7 @@ test('all 32528 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,32528);
+  assert.equal(n,32908);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -832,4 +832,34 @@ test('09:00 UTC aquatic review keeps one near duplicate out and fixes creature-s
     assert.ok(c);assert.equal(w.studyExamples.length,2);
     for(const mode of ['meaning','cloze'])for(const i of [0,1])assert.equal(new Set(choicesFor(w,mode,c).map(a=>a[i])).size,4);
   }
+});
+
+test('11:00 UTC pottery and games audit preserves separate senses and holds redundant forms',async()=>{
+ const read=async p=>JSON.parse(await readFile(new URL('./editorial/'+p,import.meta.url),'utf8'));
+ const es=await read('entries/qa-approved-20261211-1100.json'),qs=await read('questions/qa-approved-20261211-1100.json'), r=await read('reviews/20261211-1100.json');
+ assert.deepEqual([es.length,qs.length,r.rows.length,r.summary.reviewedQuestions,r.summary.questions],[190,190,192,384,380]);
+ assert.deepEqual(r.summary.counts,{corrected:102,approved:88,held:2});
+ const wById=new Map(words.map(w=>[senseKey(w),w]));
+ for(const id of ['trim:remove-excess-clay','turn upside down:main']){
+  assert.equal(r.rows.find(x=>x.senseId===id).status,'held');
+  assert.equal(wById.has(id),false);
+ }
+ for(const id of ['slip:liquid-clay-mixture','slip:small-piece-of-paper','dealer:card-distributor','dealer','discard:card-put-aside','discard'])assert.ok(wById.has(id),id);
+ assert.match(qs.find(q=>q.senseId==='best of three:main').meaning.sentence,/two wins.*no fourth game/);
+ assert.match(qs.find(q=>q.senseId==='bisque:main').meaning.sentence,/first firing/);
+ assert.match(qs.find(q=>q.senseId==='flip a coin:main').meaning.sentence,/heads.*tails/);
+ assert.match(qs.find(q=>q.senseId==='stalemate:chess-draw-no-legal-move').meaning.sentence,/no legal move.*not put the king in check/);
+ assert.deepEqual(es.map(e=>e.id),qs.map(q=>q.senseId));
+ for(const q of qs){
+  const w=wById.get(q.senseId),context=contexts(w).find(c=>c.quiz?.meaning?.sentence===q.meaning.sentence);
+  assert.ok(context,q.senseId);
+  assert.equal(w.studyExamples.length,2);
+  for(const m of ['meaning','cloze']){
+   const o=choicesFor(w,m,context);
+   assert.equal(o.length,4);
+   assert.equal(new Set(o.map(p=>p[1])).size,4,q.senseId);
+   assert.equal(new Set(o.map(p=>p[0])).size,4,q.senseId);
+   assert.deepEqual(o[0],[w.word,w.zh]);
+  }
+ }
 });
