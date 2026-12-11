@@ -1,0 +1,3780 @@
+{
+  "base": "81d8e9390453f378fa23f72f550266f7f61bd242",
+  "comparisonReleaseRef": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "intakeCutoff": "2026-12-11T02:30:00Z",
+  "rows": [
+    {
+      "senseId": "room for two:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "room with a view:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「可以看風景的房間」。"
+    },
+    {
+      "senseId": "stay the night:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「留宿一晚」。"
+    },
+    {
+      "senseId": "up the stairs:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「沿著樓梯往上」。"
+    },
+    {
+      "senseId": "get any sleep:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「有睡到一點」。"
+    },
+    {
+      "senseId": "call the front desk:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「打電話給櫃檯」。"
+    },
+    {
+      "senseId": "leave a note:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "stay up late:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「熬夜；很晚才睡」。"
+    },
+    {
+      "senseId": "sleep through the night:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「一覺到天亮」。"
+    },
+    {
+      "senseId": "be out for the day:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「出門一整天」。"
+    },
+    {
+      "senseId": "self check-in:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "stay an extra night:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「多住一晚」。"
+    },
+    {
+      "senseId": "share a bathroom:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「共用浴室」。"
+    },
+    {
+      "senseId": "face the street:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「面向街道」。"
+    },
+    {
+      "senseId": "at the end of the hall:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「在走廊盡頭」。"
+    },
+    {
+      "senseId": "fill out a form:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「填表」。"
+    },
+    {
+      "senseId": "check in early:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「提前辦理入住」。"
+    },
+    {
+      "senseId": "no pets allowed:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "hold a room:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "ask for a room change:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「要求換房」。"
+    },
+    {
+      "senseId": "turn down the heat:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「把暖氣調低」。"
+    },
+    {
+      "senseId": "be fully booked:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "be within walking distance:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「走路就到得了」。"
+    },
+    {
+      "senseId": "have a vacancy:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「還有空房」。"
+    },
+    {
+      "senseId": "double occupancy:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「兩人入住」。"
+    },
+    {
+      "senseId": "connecting rooms:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「內有相通門的房間」。"
+    },
+    {
+      "senseId": "twin beds:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "continental breakfast:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「歐陸式簡便早餐」。"
+    },
+    {
+      "senseId": "housekeeping service:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "room-only rate:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「不含餐的房價」。"
+    },
+    {
+      "senseId": "pay at the property:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「到住宿現場再付款」。"
+    },
+    {
+      "senseId": "store luggage:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "loss and damage:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「遺失和損壞」。"
+    },
+    {
+      "senseId": "return the key card:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "complimentary upgrade:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "security deposit:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「保證金」。"
+    },
+    {
+      "senseId": "non-refundable rate:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「不可退款的房價」。"
+    },
+    {
+      "senseId": "under the name of:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "quote a price:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「報價」。"
+    },
+    {
+      "senseId": "sleep three:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「可供三人睡」。"
+    },
+    {
+      "senseId": "charge by the night:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "room allocation:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「客房分配」。"
+    },
+    {
+      "senseId": "minimum-stay requirement:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「最低入住晚數規定」。"
+    },
+    {
+      "senseId": "occupancy limit:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「容納人數上限」。"
+    },
+    {
+      "senseId": "incidental charges:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「額外消費（不包含在基本費用內）」。"
+    },
+    {
+      "senseId": "itemized bill:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「逐項列明的帳單」。"
+    },
+    {
+      "senseId": "stay on the premises:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「留在場地內」。"
+    },
+    {
+      "senseId": "honor a reservation:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "waive the cancellation fee:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「免收取消費」。"
+    },
+    {
+      "senseId": "extend the courtesy hold:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「延長暫時保留的期限」。"
+    },
+    {
+      "senseId": "retain a deposit:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "lapse without confirmation:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「未確認便失效」。"
+    },
+    {
+      "senseId": "reconcile the rooming list:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "breakage deposit:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「器物損壞押金」。"
+    },
+    {
+      "senseId": "relocate guests:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "be liable for damage:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「要對損壞負責」。"
+    },
+    {
+      "senseId": "accrue overnight charges:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "sell through an allotment:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「售完分配的房量」。"
+    },
+    {
+      "senseId": "attrition clause:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "release unclaimed rooms:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「釋出未被訂走的保留房」。"
+    },
+    {
+      "senseId": "rack rate:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「未折扣的公告牌價」。"
+    },
+    {
+      "senseId": "net of applicable taxes:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「已扣除適用的稅款」。"
+    },
+    {
+      "senseId": "revenue per available room:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「每間可供出租客房的平均收入」。"
+    },
+    {
+      "senseId": "close out the folio:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「結清客房帳務」。"
+    },
+    {
+      "senseId": "commissionable rate:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「可計算佣金的房價」。"
+    },
+    {
+      "senseId": "guidebook:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "sightseeing:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "souvenir:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「紀念品」。"
+    },
+    {
+      "senseId": "unpack:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "sunbathe:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "backpacking:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「背包旅行」。"
+    },
+    {
+      "senseId": "jet lag:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「時差造成的不適」。"
+    },
+    {
+      "senseId": "breathtaking:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "touristy:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「滿是遊客、很觀光化的」。"
+    },
+    {
+      "senseId": "wanderlust:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "stopover:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "layover:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "overtourism:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「觀光客過多，讓當地不堪負荷」。"
+    },
+    {
+      "senseId": "unspoiled:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「未受破壞、仍保有原貌的」。"
+    },
+    {
+      "senseId": "immerse yourself:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "culture shock:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「文化衝擊；面對陌生文化時的不適應」。"
+    },
+    {
+      "senseId": "all-inclusive:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「主要費用已包含在內的」。"
+    },
+    {
+      "senseId": "rip-off:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「價格太高、不值得的東西；坑人的收費」。"
+    },
+    {
+      "senseId": "the road less traveled:main",
+      "entrySnapshot": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+      "questionSnapshot": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+      "reviewSlice": "batch-20261211-0100",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「較少人選擇的人生路線或做法」。"
+    },
+    {
+      "senseId": "take in the washing:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "英式 washing 表晾衣；風起時非必須已乾"
+    },
+    {
+      "senseId": "match up socks:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "台灣口語說配成一雙雙，after washing 語序順化"
+    },
+    {
+      "senseId": "turn inside out:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已上線 inside out:inner-side-facing-out 有同一裡外翻轉義；turn + 物品 + inside out 收回既有搭配，不另立卡。"
+    },
+    {
+      "senseId": "air out the sheets:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "日照也可讓人摺衣，添悶味和展開線索"
+    },
+    {
+      "senseId": "spare pillowcase:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "果汁的位置不能排換浴墊/枕頭；補套子單獨沾汙"
+    },
+    {
+      "senseId": "sew on a button:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "扣眼指衣服開口，應為扣子上的小孔"
+    },
+    {
+      "senseId": "take up a hem:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "改短用語及袖子量詞"
+    },
+    {
+      "senseId": "change into warm clothes:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "滑冰衣是否濕冷不一定，補保暖動機"
+    },
+    {
+      "senseId": "a quick wash cycle:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "任何洗程都可能不烘，直接以短時間為依據"
+    },
+    {
+      "senseId": "an extra rinse:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "extra rinse 是多沖水一次；首題補排除加漂白或脫水線索"
+    },
+    {
+      "senseId": "laundry pile:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "lanyard or clean towels broadly possible，添待洗線索"
+    },
+    {
+      "senseId": "clear out a drawer:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已收 clear out:remove-unwanted-contents，可把抽屜移補為既有義項的搭配和例句。"
+    },
+    {
+      "senseId": "a permanent press cycle:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "不同設備的防皺行程可能不同；避免機制過度概括"
+    },
+    {
+      "senseId": "drip dry:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "自己滴水簡化且保持不擰乾的語義"
+    },
+    {
+      "senseId": "cold wash only:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "meaning 只有洗標印字，其他三項皆可能，補洗標符號"
+    },
+    {
+      "senseId": "run in the wash:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "原文沒有水變紅的結論；更貼合把其他衣物染色"
+    },
+    {
+      "senseId": "color catcher:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "柔軟紙與洗衣染色片可能使用不同階段，首題補目的"
+    },
+    {
+      "senseId": "on a gentle cycle:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題補柔和攪動線索，避免同一機器可選多種模式"
+    },
+    {
+      "senseId": "stain stick:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "去漬用品定義清楚，不把整件倒洗劑"
+    },
+    {
+      "senseId": "wash in small batches:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "第一題光水槽一座也可大批，寫空間不足"
+    },
+    {
+      "senseId": "fresh off the line:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "first stem 剛烘好也可，補衣夾"
+    },
+    {
+      "senseId": "separate lights from darks:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題也可照尺寸分，補深淺兩疊"
+    },
+    {
+      "senseId": "moisture sensor:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "烘衣機未必直接量水的質量，改為偵測乾濕狀態"
+    },
+    {
+      "senseId": "steam out wrinkles:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "趕時間也可能縫扣或除毛，添有蒸氣和折痕"
+    },
+    {
+      "senseId": "press cloth:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "一薄層改一塊薄布"
+    },
+    {
+      "senseId": "get a zipper unstuck:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "不卡了譯順，換去除不自然替換扣孔"
+    },
+    {
+      "senseId": "raise the nap:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不用以詞彙題宣稱所有布種都逆向刷"
+    },
+    {
+      "senseId": "wear through at the elbows:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "前臂靠工作臺也會磨袖口，明示手肘接觸點"
+    },
+    {
+      "senseId": "pre-treat a stain:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "other"
+      ],
+      "reason": "要處理污漬，避免任意建議共用機器洗地毯"
+    },
+    {
+      "senseId": "retain its shape:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "硬襯使未使用時不塌、帽子不必假定要治療"
+    },
+    {
+      "senseId": "stretch out of shape:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "中文「細緻針織衣」換日常用詞；兩題材料不同"
+    },
+    {
+      "senseId": "washable lining:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "cloth lining 多種材質但直接洗需洗標，第二題不繞"
+    },
+    {
+      "senseId": "set a stain:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "set 在此使更難洗掉，理由不斷言化學機制"
+    },
+    {
+      "senseId": "satin finish:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "可用「柔光漆面」簡化長中文"
+    },
+    {
+      "senseId": "agitation cycle:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "襪子任何階段都可能卡住；補洗劑水和攪動"
+    },
+    {
+      "senseId": "fabric abrasion:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "減少「摩擦磨損」堆疊且測試行動改順"
+    },
+    {
+      "senseId": "capillary action:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "narrow fibers 改 fibers 之間 narrow spaces"
+    },
+    {
+      "senseId": "residual alkalinity:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "鹼度是酸中和能力，不是只因 pH 偏鹼即能量化；改消耗酸的量測"
+    },
+    {
+      "senseId": "cross-contamination of loads:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "bare fabric 不自然；商用設施用洗衣廠"
+    },
+    {
+      "senseId": "drying chamber:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "乾燥室不必氣密，尤其有強制通風"
+    },
+    {
+      "senseId": "lint trap:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "中文用烘衣機棉絮濾網，非每種可自行拆"
+    },
+    {
+      "senseId": "replaceable filter cartridge:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "dirty 可是外殼/電源線時，補可獨立換的組件"
+    },
+    {
+      "senseId": "loom-state fabric:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "整理加工術語「坯布」可註但不等同每一坯布"
+    },
+    {
+      "senseId": "wet strength:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "相同固定重負對比不一定是強度；加到斷裂"
+    },
+    {
+      "senseId": "dry basis:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "乾重不叫「完全乾燥的重量」可短譯"
+    },
+    {
+      "senseId": "wick moisture away:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "QA0100 已核可 wick away moisture:main，只是同一片語的可分離語序，與此次詞義完全一致。"
+    },
+    {
+      "senseId": "aftercare instructions:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "aftercare 可隨物品／療程，次義非本題；增加這一義的養護含義"
+    },
+    {
+      "senseId": "cut on the bias:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "剪刀與兩組紗斜角是裁切線的方向，不是手持角度"
+    },
+    {
+      "senseId": "rated for continuous operation:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不以教材擴張安全條件之外；保持額定限定"
+    },
+    {
+      "senseId": "bed linen:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "bed linen 不含所有寢具，理由可說床上織品"
+    },
+    {
+      "senseId": "scrub the collar:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "肥皂也可刷袖口；短題添脖子汗漬"
+    },
+    {
+      "senseId": "wash the sweat out:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "帽帶跑步不是「你跑步戴過」直譯"
+    },
+    {
+      "senseId": "linen closet:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "一般家中的專用櫃不一定只收床單"
+    },
+    {
+      "senseId": "unpick a seam:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "wrong sides facing 是反面相對，本身縫法可正確，需依版型需求"
+    },
+    {
+      "senseId": "removable insert:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "固定內壁也可能清洗但是不能取出；限定「可拆」"
+    },
+    {
+      "senseId": "nap direction:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "ran in opposite directions 與 direction 過度重複，複數動詞修正"
+    },
+    {
+      "senseId": "t-shirt:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不一定圓領或短袖，名詞用大寫 T 為常用"
+    },
+    {
+      "senseId": "splash out on:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "昂貴不是只能買或拒絕；加既有抉擇終於購買"
+    },
+    {
+      "senseId": "launder:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "英文 for work colloquial sense launder 正式，去洗過再還冗語"
+    },
+    {
+      "senseId": "textile:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "nonwoven 也可算 textile，不泛稱由編織或針織才是"
+    },
+    {
+      "senseId": "home sweet home:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "改譯睡旅館而非狹小旅館整棟"
+    },
+    {
+      "senseId": "put a shirt on a hanger:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "with no table in the way 不是隔桌看唯一，補展示用衣架"
+    },
+    {
+      "senseId": "empty your pockets:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "開頭的 ask 空格意思明確，劇團多半要求先拿所有物品"
+    },
+    {
+      "senseId": "pick up your dry cleaning:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "乾洗衣物要領回，短題 shop 也可催試穿或送洗"
+    },
+    {
+      "senseId": "wear a hole in:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "鼓手與舞鞋搭配缺脈絡，長例換舞者"
+    },
+    {
+      "senseId": "put on a fresh pair:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "pair 不等於任意一件；襪子題解正確"
+    },
+    {
+      "senseId": "wash inside a pillowcase:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "兩個英文題缺洗滌物件可能誤洗枕頭套本身；cloze 以語境帶出複數"
+    },
+    {
+      "senseId": "come out in the wash:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不應承諾各種莓果漬都普通可洗；題目控制敘事"
+    },
+    {
+      "senseId": "hang on a hook:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "說清楚雨披掛法不是各種表面晾"
+    },
+    {
+      "senseId": "fold along the crease:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "QA0100 已收 fold along the line:main。既有摺痕其實是另一種導引線，同一折法可補作搭配，不建立重複卡。"
+    },
+    {
+      "senseId": "bunch up in the wash:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "用洗衣液殘留口語並非必然會卡"
+    },
+    {
+      "senseId": "run an empty cycle:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "不能推廣各型機皆要空機跑，保持本機指示"
+    },
+    {
+      "senseId": "pour in a capful:main",
+      "entrySnapshot": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+      "questionSnapshot": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+      "reviewSlice": "batch-20261211-0130",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不要示範洗劑一律固定量，題目依說明"
+    },
+    {
+      "senseId": "get on your bike:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；先跨上車，才開始踩踏板；這裡不是下車或牽車走。"
+    },
+    {
+      "senseId": "get off your bike:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "put on a bike helmet:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "push a bike uphill:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "take the bike path:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "put the kickstand down:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "clip on a light:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "pump up a tire:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "let the air out of a tire:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。 另修正合併比對發現的重複片段。"
+    },
+    {
+      "senseId": "check the tire pressure:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "have a flat tire:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze",
+        "other"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "patch an inner tube:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；用補片直接封住內胎的小孔，不是更換整條。"
+    },
+    {
+      "senseId": "keep to the right:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；標線指向靠右通行，不往左側或中間移動。"
+    },
+    {
+      "senseId": "ride in single file:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "walk your bike across:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；人在步行，同時牽著自行車穿越。"
+    },
+    {
+      "senseId": "leave room to pass:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "ride side by side:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "slow down for a bend:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "brake in time:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "ring a bike bell:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "change into a lower gear:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "coast to a stop:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "secure a loose strap:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；把垂下的帶子固定住，不能讓它繼續晃。"
+    },
+    {
+      "senseId": "adjust the saddle height:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；太低的是座墊，所以調整它離地面的高度。"
+    },
+    {
+      "senseId": "skip a gear:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；由一檔直接到三檔，略過中間的二檔。"
+    },
+    {
+      "senseId": "rub against the rim:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a drop in tire pressure:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；同樣的量測單位下，胎壓數字從四十五降到三十二。"
+    },
+    {
+      "senseId": "share the trail:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "secure the front wheel:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "front fork:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "seat clamp:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a puncture repair kit:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "tire lever:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "pressure gauge:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a hand signal:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；用手比方向讓別人知道動向，而不是用聲音或燈。"
+    },
+    {
+      "senseId": "a curb cut:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "register",
+        "pattern",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "yield to oncoming traffic:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "drivetrain wear:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "lateral play:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "true a wheel:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "chain tension:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "bead seating:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "tread pattern:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "be underinflated:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "raised intersection:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a protected bike lane:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "turning clearance:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "conflict point:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；不同動線在同一位置交會，可能互相干擾。"
+    },
+    {
+      "senseId": "swept path:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a low-traffic route:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；避開繁忙幹道，改走車輛較少的路。"
+    },
+    {
+      "senseId": "route legibility:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "last-mile connection:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "latent demand:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "rolling resistance:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；同樣速度滾動時，阻力越大，維持速度所需的力越大。"
+    },
+    {
+      "senseId": "torque ripple:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "radial runout:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "cumulative elevation gain:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "perceived safety:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "design speed:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "put the bike away:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；用完後把車放回固定的存放處。"
+    },
+    {
+      "senseId": "ride to class:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "wheel a bike inside:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "get a ride home:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "ride the whole way:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "saddle bag:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a rear rack:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；安裝在後輪上方，用來固定和載運物品的平台。"
+    },
+    {
+      "senseId": "squeeze the brake lever:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a bicycle repair stand:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；維修架把自行車夾起來，車輪可以離地轉動。"
+    },
+    {
+      "senseId": "bicycle storage locker:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a quick release skewer:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；細桿穿過花鼓，用端部快拆扳桿固定，不用另拿扳手。"
+    },
+    {
+      "senseId": "toe overlap:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "bike fitting session:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "roadside repair station:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a staggered crossing:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a bicycle priority street:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "sight distance:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "dynamic load transfer:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "cycling:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "trailer:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "ride to and from work:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；往公司和回家兩趟都用自行車。"
+    },
+    {
+      "senseId": "a bike share station:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "one-way rental:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "逐筆核對兩則例句及兩題；可以在不同於取車處的地點還車。"
+    },
+    {
+      "senseId": "drop the chain:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "a cushioned grip:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "drop-off point:main",
+      "entrySnapshot": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+      "questionSnapshot": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+      "reviewSlice": "batch-20261211-0200",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "逐筆核對單車語境、兩組例句、字義與克漏；修正術語、情境或臺灣繁中。"
+    },
+    {
+      "senseId": "get the mail:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「去拿信」。"
+    },
+    {
+      "senseId": "open an envelope:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「拆開信封」。"
+    },
+    {
+      "senseId": "put a stamp on a letter:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「在信封上貼郵票」。"
+    },
+    {
+      "senseId": "mail a postcard:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「寄一張明信片」。"
+    },
+    {
+      "senseId": "send a letter back:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "與已核准 return to sender 重複；兩題都考寄錯信件後退給原寄件人，只換一般說法。可把 send the letter back 補進既有義項。"
+    },
+    {
+      "senseId": "wait for the delivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「等送貨到」。"
+    },
+    {
+      "senseId": "seal the envelope:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "a book of stamps:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「一小本郵票」。"
+    },
+    {
+      "senseId": "get a package delivered:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「請人把包裹送到」。"
+    },
+    {
+      "senseId": "pay for shipping:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「付運費」。"
+    },
+    {
+      "senseId": "drop a letter in a mailbox:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "a padded envelope:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「有緩衝內襯的信封」。"
+    },
+    {
+      "senseId": "a forwarding address:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「郵件轉寄的新地址」。"
+    },
+    {
+      "senseId": "leave a package with a neighbor:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已核准 leave with a neighbor 的正是快遞請鄰居代收包裹，兩題及例句同一對象和情境；加明受詞可補作原詞條搭配。"
+    },
+    {
+      "senseId": "pack a box tightly:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「把箱內物品裝緊」。"
+    },
+    {
+      "senseId": "wrap something in bubble wrap:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「用氣泡布包住東西」。"
+    },
+    {
+      "senseId": "a street number:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「門牌號碼」。"
+    },
+    {
+      "senseId": "a delivery time slot:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "pending delivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "make a delivery attempt:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "a missed delivery notice:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "schedule a redelivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「預約重新配送」。"
+    },
+    {
+      "senseId": "collect from a pickup point:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「到指定取貨點領取」。"
+    },
+    {
+      "senseId": "a tracking update:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「物流追蹤狀態更新」。"
+    },
+    {
+      "senseId": "ship in the original box:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「用原箱寄出（也可用於寄回）」。"
+    },
+    {
+      "senseId": "put a hold on the mail:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「暫停投遞郵件」。"
+    },
+    {
+      "senseId": "forward unopened mail:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「把未拆的郵件轉寄出去」。"
+    },
+    {
+      "senseId": "insufficient postage:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "postage-paid envelope:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「郵資已付的信封」。"
+    },
+    {
+      "senseId": "weigh a parcel:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「秤包裹重量」。"
+    },
+    {
+      "senseId": "combine two shipments:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「把兩筆貨合併寄出」。"
+    },
+    {
+      "senseId": "split an order into separate shipments:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "leave in a safe place:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「放在指定的安全地方」。"
+    },
+    {
+      "senseId": "collect on behalf of someone:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「代他人領取」。"
+    },
+    {
+      "senseId": "relabel a parcel:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「替包裹重新貼標」。"
+    },
+    {
+      "senseId": "arrange doorstep collection:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「安排到門口收件」。"
+    },
+    {
+      "senseId": "a signature requirement:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "修正雙語用法或不充分的題目線索，保留原義項、題型及來源。"
+    },
+    {
+      "senseId": "undeliverable as addressed:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "approved",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "雙語例句及兩題已核對；上下文指「無法依信上地址送達」。"
+    },
+    {
+      "senseId": "a prepaid return label:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "held",
+      "entryFields": [],
+      "questionFields": [],
+      "reason": "已收 return label:label-used-to-send-goods-back。prepaid 只補上郵資預付狀態，適合成為同卡搭配，不另立卡。"
+    },
+    {
+      "senseId": "file a claim for a lost parcel:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "配送流程不須先經正式認定才可申請，例句譯通順"
+    },
+    {
+      "senseId": "trace a missing shipment:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "掃描是紀錄上的最後一筆，不等於事後動作發生在該時"
+    },
+    {
+      "senseId": "a misdirected delivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "a misdirected delivery 以誤送貨件較常譯"
+    },
+    {
+      "senseId": "reconcile dispatch records:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "reconcile 除核對含釐清差異，不能直接只說核對"
+    },
+    {
+      "senseId": "subject to a handling fee:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "保留按公告費用的學習情境不當真規則"
+    },
+    {
+      "senseId": "billable weight:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "above scale reading 譯實際秤出的重量"
+    },
+    {
+      "senseId": "exception handling:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning",
+        "cloze"
+      ],
+      "reason": "對物流情境，用「處理異常」而非電腦例外錯誤混同"
+    },
+    {
+      "senseId": "an automated sorting line:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "排序線轉到盤不是按 look/read silently；首題補自動線索 另修正合併比對發現的重複片段。"
+    },
+    {
+      "senseId": "a carrier liability limit:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "明確限定於假設條款、並非一律賠償上限"
+    },
+    {
+      "senseId": "tracking event:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "物流紀錄自然用「一筆」，修單一筆"
+    },
+    {
+      "senseId": "manifest discrepancy:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "讓 manifest 出現在首題前文說 record 是清單"
+    },
+    {
+      "senseId": "interline transfer:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "同承運商轉交不合 interline；不是所有 contracted 方式都同義"
+    },
+    {
+      "senseId": "an address validation failure:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "other"
+      ],
+      "reason": "completed verification 未必成功，錯項改 explicit"
+    },
+    {
+      "senseId": "exceptions queue:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh",
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "queue 不是任意列表，說是等待處理"
+    },
+    {
+      "senseId": "declared value:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "首題可能是寄件人輸入重量或郵資，加價值"
+    },
+    {
+      "senseId": "reverse logistics:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [],
+      "reason": "定義限實物逆向不只重新銷售"
+    },
+    {
+      "senseId": "carbon-neutral shipping:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "「聲稱」和實際可核實屬不同，淨額減抵要以範圍計"
+    },
+    {
+      "senseId": "a restricted delivery window:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [],
+      "reason": "morning rounds 察房不叫「公務通道」"
+    },
+    {
+      "senseId": "write on the back:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "studyExamples"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "borrow a seat 罕見，改分配位子；第一題可寫正面需指定背面"
+    },
+    {
+      "senseId": "take the wrong package:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "my similar-looking box 與別人的包裹相似混亂"
+    },
+    {
+      "senseId": "miss the delivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "面試不代表不能代收，添沒人代收"
+    },
+    {
+      "senseId": "seal with packing tape:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "缺受詞令片語插入後欠自然，給 imperative 位置受詞在缺格外亦可能，將教學形式加代詞並不動錨"
+    },
+    {
+      "senseId": "leave a parcel at reception:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "正式職稱不預設 director 主任，短題明示上樓不便"
+    },
+    {
+      "senseId": "mail before the deadline:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "Friday cutoff 具體郵戳，避免把收件時間混進來"
+    },
+    {
+      "senseId": "send something by courier:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "something 作固定答案在有指定實物時略空泛；特意用通用句型"
+    },
+    {
+      "senseId": "a weekend delivery surcharge:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "meaning"
+      ],
+      "reason": "中文末句保養是加收而非固定所有週末"
+    },
+    {
+      "senseId": "next-day dispatch:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "orders 不是離開賣家，實際貨品出倉"
+    },
+    {
+      "senseId": "next-business-day delivery:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "假設週一非假日，避免定義誤導"
+    },
+    {
+      "senseId": "mark the box fragile:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "pattern"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "fragile 當標示可大寫或引號，理由不能說一定內有玻璃"
+    },
+    {
+      "senseId": "authorize a pickup:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "authorize a pickup 是核准領取，例要加 by someone 才指定代理"
+    },
+    {
+      "senseId": "parcel locker compartment:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "整排與單格用詞自然，PIN 在台灣用取件碼"
+    },
+    {
+      "senseId": "line-haul transport:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "線路按主要據點而非一定所有都超長"
+    },
+    {
+      "senseId": "scan-based handoff:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "不用宣稱掃描必同時識別人員，句內確定接手與時間"
+    },
+    {
+      "senseId": "retain the original packaging:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "同一批包材改原本包材，詞義明確"
+    },
+    {
+      "senseId": "importer:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "importer 不必自己零售但題意沒問題"
+    },
+    {
+      "senseId": "dispatch confirmation:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "通知的主體是貨物，確認不等於法律證明"
+    },
+    {
+      "senseId": "sorting backlog:main",
+      "entrySnapshot": "68cc3771b2412f577adda9a0064e143499567e65",
+      "questionSnapshot": "4815cfd541a5451a0fc7a7dff711c1ca30b18681",
+      "reviewSlice": "batch-20261211-0230",
+      "status": "corrected",
+      "entryFields": [
+        "zh"
+      ],
+      "questionFields": [
+        "cloze"
+      ],
+      "reason": "詞義避免「分揀積壓」直譯，語用清楚"
+    }
+  ],
+  "snapshot": "2026-12-11T03:00:00Z",
+  "sourceCommits": {
+    "entries-20261211-0044": "f27a913670e5eb05dec4c6de30f5d9f01e6fe7f3",
+    "questions-20261211-0100": "f2aabbcf4f616de3292ea4ee8b4ddbcaf4a746a1",
+    "entries-20261211-0114": "21d4616c29ee8f139f36abb5b5f75e89b11e8fb3",
+    "questions-20261211-0130": "9cd6e382e4947f64f31623462fdf60b470733f3c",
+    "entries-20261211-0144": "caac613bf7e60edcdf0531ae2cff788195acf8b9",
+    "questions-20261211-0200": "0b2833c4626ecb6656a8c3dacaaea95132ea17be",
+    "entries-20261211-0214": "68cc3771b2412f577adda9a0064e143499567e65",
+    "questions-20261211-0230": "4815cfd541a5451a0fc7a7dff711c1ca30b18681"
+  },
+  "stats": {
+    "decisions": {
+      "corrected": 210,
+      "approved": 101,
+      "held": 7
+    },
+    "levels": {
+      "2": 19,
+      "3": 34,
+      "4": 48,
+      "5": 56,
+      "6": 49,
+      "7": 42,
+      "8": 38,
+      "9": 32
+    },
+    "addedSenses": 311,
+    "addedQuestions": 622,
+    "heldSenses": 7,
+    "siteSenses": 15574,
+    "siteHeads": 12817,
+    "siteQuestions": 31436,
+    "byEntry": {
+      "20261211-0044": 84,
+      "20261211-0114": 73,
+      "20261211-0144": 85,
+      "20261211-0214": 76
+    },
+    "byQuestion": {
+      "20261211-0100": 84,
+      "20261211-0130": 73,
+      "20261211-0200": 85,
+      "20261211-0230": 76
+    },
+    "supplementalChecked": {
+      "EnglishCue · CC BY 4.0": 24,
+      "BSL 1.2 · CC BY-SA 4.0": 3
+    },
+    "supplementalAccepted": {
+      "EnglishCue · CC BY 4.0": 24,
+      "BSL 1.2 · CC BY-SA 4.0": 3
+    }
+  }
+}
