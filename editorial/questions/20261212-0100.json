@@ -1,0 +1,796 @@
+[
+  {
+    "id": "q20261212-0100-001",
+    "senseId": "trim flush with:main",
+    "provenance": {
+      "entryCommit": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "entryPath": "editorial/entries/20261210-2314.json",
+      "entrySha256": "771f71f15339777467e913bdfd95b9e708bd76149392b98ec2939ef0efa026b0",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "For a clean edge, leave the lining a little long and ___ the backing after the glue dries.",
+      "translation": "要讓邊緣整齊，先留一點較長的內襯，等膠乾後再把它修到與底板齊平。",
+      "reason": "多留的內襯最後要修到和底板邊緣同一條線。"
+    },
+    "cloze": {
+      "sentence": "Let the clear film overhang the plastic card, then ___ the card edge to remove the excess.",
+      "translation": "先讓透明膜伸出塑膠卡片，再把多出的膜修到和卡片邊緣齊平。",
+      "reason": "關鍵是去掉伸出卡片的部分，讓兩個邊緣切齊。"
+    },
+    "other": [
+      [
+        "line up beside",
+        "在旁邊排成一列"
+      ],
+      [
+        "leave a gap at",
+        "在……留空隙"
+      ],
+      [
+        "fold back from",
+        "從……往回折"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-002",
+    "senseId": "be bound to:main",
+    "provenance": {
+      "entryCommit": "5329bf07257ada805d0bbf44fce284165c04c76d",
+      "entryPath": "editorial/entries/20261210-2314.json",
+      "entrySha256": "771f71f15339777467e913bdfd95b9e708bd76149392b98ec2939ef0efa026b0",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Put that warm lunch in an unsealed paper bag and the sauce will ___ leak through.",
+      "translation": "把那份熱午餐放進沒密封的紙袋，醬汁肯定會滲出來。",
+      "reason": "這裡說的是在這種情況下幾乎一定會發生的事。"
+    },
+    "cloze": {
+      "sentence": "Without a sign on the dark path, someone will ___ miss the turn sooner or later.",
+      "translation": "那條昏暗的小路沒有標示，遲早會有人錯過轉彎處。",
+      "reason": "沒有標示，所以說話的人認為遲早有人會錯過轉彎。"
+    },
+    "other": [
+      [
+        "be forbidden to",
+        "被禁止做；不得"
+      ],
+      [
+        "be instructed to",
+        "被指示去做"
+      ],
+      [
+        "be welcome to",
+        "歡迎去做"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-003",
+    "senseId": "apple",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The ___ in my lunch bag had red skin and a little green leaf.",
+      "translation": "我午餐袋裡的蘋果有紅色果皮，還帶著一片小綠葉。",
+      "reason": "這裡指常見的圓形水果，紅色的是果皮。"
+    },
+    "cloze": {
+      "sentence": "The baby tried a slice of ___, a sweet, crisp fruit with red skin and tiny brown seeds.",
+      "translation": "寶寶吃了一片蘋果；這種水果果肉甜脆，有紅皮和棕色小種子。",
+      "reason": "題目講的是可以切片、有紅或綠皮且帶有小棕色種子的蘋果。"
+    },
+    "other": [
+      [
+        "banana",
+        "香蕉"
+      ],
+      [
+        "lemon",
+        "檸檬"
+      ],
+      [
+        "carrot",
+        "紅蘿蔔"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-004",
+    "senseId": "borrow",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Could I ___ your umbrella until the rain stops?",
+      "translation": "我可以先借你的雨傘，等雨停了再還嗎？",
+      "reason": "主詞是暫時取得傘、之後要還傘的人。"
+    },
+    "cloze": {
+      "sentence": "I forgot my calculator. Can I ___ yours for ten minutes and give it right back?",
+      "translation": "我忘了帶計算機，可以借你的用十分鐘，等等馬上還你嗎？",
+      "reason": "對方把物品交給說話的人暫用，動作方向是借入。"
+    },
+    "other": [
+      [
+        "buy",
+        "買下"
+      ],
+      [
+        "lend",
+        "借出"
+      ],
+      [
+        "repair",
+        "修理"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-005",
+    "senseId": "quiet",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The street grew ___ after the last bus pulled away.",
+      "translation": "最後一班公車開走後，街上安靜下來。",
+      "reason": "車走了，街上的聲音少了，這裡描述的是安靜。"
+    },
+    "cloze": {
+      "sentence": "The sign says to be ___ in the hallway because people are taking a hearing test.",
+      "translation": "標示要大家在走廊保持安靜，因為有人在做聽力檢查。",
+      "reason": "聽力檢查需要避免噪音；be quiet 是請人不要出聲。"
+    },
+    "other": [
+      [
+        "noisy",
+        "吵鬧的"
+      ],
+      [
+        "late",
+        "遲到的"
+      ],
+      [
+        "lost",
+        "迷路的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-006",
+    "senseId": "carry",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Can you ___ this tray to the table with both hands?",
+      "translation": "你可以雙手把這個托盤端到桌上嗎？",
+      "reason": "從一處拿著物品到另一處，就是搬運或端著走。"
+    },
+    "cloze": {
+      "sentence": "The paper bag is torn, so please ___ the books in your arms all the way to the car.",
+      "translation": "紙袋破了，請把書抱在手上，一路拿到車子那邊。",
+      "reason": "in your arms 說明怎麼拿，all the way to the car 說明搬去哪。"
+    },
+    "other": [
+      [
+        "drop",
+        "放掉"
+      ],
+      [
+        "count",
+        "數"
+      ],
+      [
+        "cover",
+        "蓋住"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-007",
+    "senseId": "thirsty",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The runners were ___ and lined up for water.",
+      "translation": "跑者都口渴了，排隊等著喝水。",
+      "reason": "有想喝水的感覺就是口渴，不是想吃東西。"
+    },
+    "cloze": {
+      "sentence": "After an hour in the sun with nothing to drink, the children were ___ and asked for water.",
+      "translation": "孩子們在太陽下待了一小時都沒喝東西，口渴得開口要水。",
+      "reason": "很久沒喝東西而想喝水，最直接對應口渴。"
+    },
+    "other": [
+      [
+        "hungry",
+        "餓的"
+      ],
+      [
+        "wet",
+        "濕的"
+      ],
+      [
+        "full",
+        "吃飽的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-008",
+    "senseId": "pencil",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "He used a ___ with a soft graphite tip to shade the drawing.",
+      "translation": "他用軟芯鉛筆替畫作上陰影。",
+      "reason": "石墨筆芯用來畫深淺，是鉛筆的特徵。"
+    },
+    "cloze": {
+      "sentence": "I sharpened my yellow ___ when its graphite tip broke during the test.",
+      "translation": "考試時我的黃色鉛筆斷了筆芯，我拿去削了一下。",
+      "reason": "石墨筆芯而且需要削尖，描述的是鉛筆。"
+    },
+    "other": [
+      [
+        "marker",
+        "麥克筆"
+      ],
+      [
+        "eraser",
+        "橡皮擦"
+      ],
+      [
+        "ruler",
+        "尺"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-009",
+    "senseId": "window",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The ___ over the sink lets in the afternoon sun.",
+      "translation": "水槽上方的窗戶會透進午後陽光。",
+      "reason": "裝在牆上、可以透光的這個開口是窗戶。"
+    },
+    "cloze": {
+      "sentence": "She wiped the glass of the bedroom ___ after rain left spots on the outside.",
+      "translation": "雨在臥室窗戶外側留下水漬，她於是把玻璃擦乾淨。",
+      "reason": "題幹描述看得見雨留下水漬的外側玻璃窗。"
+    },
+    "other": [
+      [
+        "carpet",
+        "地毯"
+      ],
+      [
+        "drawer",
+        "抽屜"
+      ],
+      [
+        "ceiling",
+        "天花板"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-010",
+    "senseId": "hungry",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "By the time class ended, Leo was so ___ that he bought two sandwiches.",
+      "translation": "下課時，里歐餓到買了兩份三明治。",
+      "reason": "買食物解決的是想吃東西的感覺。"
+    },
+    "cloze": {
+      "sentence": "A long delay kept us from eating lunch, so we were ___ by three o'clock.",
+      "translation": "因為耽擱太久沒吃午餐，我們三點時都餓了。",
+      "reason": "沒吃午餐而想吃東西，就是口語的「餓了」。"
+    },
+    "other": [
+      [
+        "thirsty",
+        "口渴的"
+      ],
+      [
+        "awake",
+        "醒著的"
+      ],
+      [
+        "careless",
+        "粗心的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-011",
+    "senseId": "consistent",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Both stores offer ___ service: each order is ready in the same amount of time.",
+      "translation": "這兩家店的服務很穩定，每筆訂單都差不多在同樣的時間內備好。",
+      "reason": "consistent 描述表現穩定、沒有明顯忽好忽壞。"
+    },
+    "cloze": {
+      "sentence": "Her test scores stayed ___ all semester; each result was between 91 and 93.",
+      "translation": "她整學期的考試成績都很穩定，每次都在 91 到 93 分之間。",
+      "reason": "分數落在相近區間，而不是大起大落。"
+    },
+    "other": [
+      [
+        "erratic",
+        "起伏不定的"
+      ],
+      [
+        "secret",
+        "秘密的"
+      ],
+      [
+        "urgent",
+        "緊急的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-012",
+    "senseId": "constraint",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The only ___ on the field trip is that we must return by four.",
+      "translation": "這趟校外教學唯一的限制就是我們得在四點前回來。",
+      "reason": "一定要四點前回來，限制了可安排的行程。"
+    },
+    "cloze": {
+      "sentence": "The doorway's width was a hard ___: nothing wider than 80 centimeters could pass through.",
+      "translation": "門口的寬度是硬性限制：超過 80 公分的東西都過不去。",
+      "reason": "尺寸限制界定哪些物件能通過，因此是 constraint。"
+    },
+    "other": [
+      [
+        "reward",
+        "獎賞"
+      ],
+      [
+        "shortcut",
+        "捷徑"
+      ],
+      [
+        "rumor",
+        "傳言"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-013",
+    "senseId": "invoice",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "I paid the plumber after he corrected the tax on his ___.",
+      "translation": "水電師傅更正請款單上的稅額後，我才付錢。",
+      "reason": "這份文件向客戶請款，會列出服務或商品的費用。"
+    },
+    "cloze": {
+      "sentence": "Accounting needs the supplier's ___, the document that lists what we owe and when payment is due.",
+      "translation": "會計需要供應商的請款單，也就是列出應付金額和付款期限的文件。",
+      "reason": "列應付金額與截止日的是請款單，不是出貨後的運送證明。"
+    },
+    "other": [
+      [
+        "tracking number",
+        "物流查詢編號"
+      ],
+      [
+        "brochure",
+        "簡介手冊"
+      ],
+      [
+        "delivery route",
+        "配送路線"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-014",
+    "senseId": "reimburse",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Did the organizer ___ you for the bus fare you paid?",
+      "translation": "你先付的公車車資，主辦單位有退還給你嗎？",
+      "reason": "先由本人墊付，再由對方把這筆錢還給本人。"
+    },
+    "cloze": {
+      "sentence": "The school will ___ teachers for parking costs once they submit their receipts.",
+      "translation": "老師繳交收據後，學校會核銷並退還他們先付的停車費。",
+      "reason": "提交收據只是證明；reimburse 指把已經墊的款項還給老師。"
+    },
+    "other": [
+      [
+        "charge",
+        "收費"
+      ],
+      [
+        "hire",
+        "聘用"
+      ],
+      [
+        "train",
+        "訓練"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-015",
+    "senseId": "inventory",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "A technician checked the ___ before ordering more filters.",
+      "translation": "技術人員先核對庫存，再追加採購濾網。",
+      "reason": "下單前查的是現有的貨品或用品數量。"
+    },
+    "cloze": {
+      "sentence": "The shop's ___ shows 17 boxes of chalk and no more black markers.",
+      "translation": "商店的庫存紀錄顯示還有 17 盒粉筆，但黑色麥克筆已經賣光。",
+      "reason": "題目列各品項現存數量，正是 inventory 的用途。"
+    },
+    "other": [
+      [
+        "schedule",
+        "時程表"
+      ],
+      [
+        "invoice",
+        "請款單"
+      ],
+      [
+        "forecast",
+        "預測"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-016",
+    "senseId": "overdue",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The rented camera was ___ because it should have been returned on Friday.",
+      "translation": "租來的相機原本星期五就要還，現在已經逾期。",
+      "reason": "約定歸還日已過卻還沒歸還。"
+    },
+    "cloze": {
+      "sentence": "Your six-week permit is ___; it expired three days ago and the renewal has not been filed.",
+      "translation": "你的六週許可已經逾期，三天前到期，還沒送出續期申請。",
+      "reason": "效期已過且尚未辦理續期，對應逾期的狀態。"
+    },
+    "other": [
+      [
+        "valid",
+        "有效的"
+      ],
+      [
+        "optional",
+        "可選的"
+      ],
+      [
+        "new",
+        "新的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-017",
+    "senseId": "authorize",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Only the museum director can ___ access to the locked archive.",
+      "translation": "只有館長能授權進入上鎖的典藏室。",
+      "reason": "此處是讓人取得正式許可，不是強制他們進去。"
+    },
+    "cloze": {
+      "sentence": "No one may start the repairs until the board votes to ___ the contractor to begin.",
+      "translation": "董事會表決正式授權承包商開工以前，誰都不能開始修繕。",
+      "reason": "董事會投票給予許可，authorize someone to do something 指正式授權某人做某事。"
+    },
+    "other": [
+      [
+        "forbid",
+        "禁止"
+      ],
+      [
+        "test",
+        "測試"
+      ],
+      [
+        "replace",
+        "換掉"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-018",
+    "senseId": "mitigate",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Turning the speakers away from the windows helped ___ the noise outside.",
+      "translation": "把喇叭轉到背對窗戶的方向，可以減輕外面的噪音。",
+      "reason": "播音仍持續，只是對外面的干擾變小。"
+    },
+    "cloze": {
+      "sentence": "A temporary cover can ___ light damage by reducing the amount of sun that reaches the fabric.",
+      "translation": "臨時遮罩可以減少照到布料的陽光，降低因光照造成的損傷。",
+      "reason": "減少光照使受損程度下降；並非把光照損害完全消除。"
+    },
+    "other": [
+      [
+        "intensify",
+        "加劇"
+      ],
+      [
+        "measure",
+        "測量"
+      ],
+      [
+        "conceal",
+        "掩蓋"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-019",
+    "senseId": "subsequent",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The first delivery arrived dry, but ___ shipments got wet at the loading bay.",
+      "translation": "第一批貨送到時是乾的，之後幾批卻在卸貨區弄濕了。",
+      "reason": "後幾批在第一批之後，subsequent 表時間順序。"
+    },
+    "cloze": {
+      "sentence": "After the March meeting, two ___ meetings were held in April and May.",
+      "translation": "三月會議結束後，四月和五月又各開了一場會議。",
+      "reason": "兩場會議的日期都在三月那一場之後。"
+    },
+    "other": [
+      [
+        "earlier",
+        "較早的"
+      ],
+      [
+        "identical",
+        "完全相同的"
+      ],
+      [
+        "cancelled",
+        "已取消的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-020",
+    "senseId": "scrutinize",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The panel will ___ the invoices line by line before signing them off.",
+      "translation": "小組會逐筆仔細審查請款單，再簽核放行。",
+      "reason": "line by line 表示十分仔細地查閱，不是掃一眼。"
+    },
+    "cloze": {
+      "sentence": "The editor asked staff to ___ each citation for hidden errors before the report went to print.",
+      "translation": "編輯請同事在報告送印前逐一細查引文，找出不易察覺的錯誤。",
+      "reason": "找出細小的錯誤需要仔細審查每一筆引文。"
+    },
+    "other": [
+      [
+        "publish",
+        "發表"
+      ],
+      [
+        "ignore",
+        "忽略"
+      ],
+      [
+        "invent",
+        "編造"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-021",
+    "senseId": "intractable",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "After months of meetings, the dispute still seemed ___ to both sides.",
+      "translation": "開了好幾個月的會後，雙方仍覺得這場爭議難以解決。",
+      "reason": "多次嘗試仍找不到辦法，問題難以處理。"
+    },
+    "cloze": {
+      "sentence": "The planning team called the problem ___ after ten workable-looking proposals all failed.",
+      "translation": "十個看似可行的提案都失敗後，規劃小組認為這個問題極為棘手。",
+      "reason": "反覆嘗試仍無法解決，intractable 描述這種難以處理的問題。"
+    },
+    "other": [
+      [
+        "trivial",
+        "微不足道的"
+      ],
+      [
+        "solved",
+        "已解決的"
+      ],
+      [
+        "imaginary",
+        "想像中的"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-022",
+    "senseId": "exacerbate",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "Closing the only bridge would ___ traffic delays during rush hour.",
+      "translation": "關掉唯一的橋會讓尖峰時段的塞車更嚴重。",
+      "reason": "本來已有交通延誤，關橋只會使它惡化。"
+    },
+    "cloze": {
+      "sentence": "Trying to dry the cracked paint with a heat gun may ___ the problem by making the cracks spread.",
+      "translation": "試著用熱風槍把有裂紋的漆弄乾，反而可能讓裂紋擴大、使情況更糟。",
+      "reason": "裂紋擴大，表示原有問題變得更嚴重。"
+    },
+    "other": [
+      [
+        "alleviate",
+        "緩解"
+      ],
+      [
+        "document",
+        "記錄"
+      ],
+      [
+        "detect",
+        "察覺"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-023",
+    "senseId": "anomaly",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "The lab repeated its test after finding one ___ in an otherwise steady set of readings.",
+      "translation": "一連串數值原本很穩定，實驗室發現一筆異常值後就重做了測試。",
+      "reason": "其他讀值很穩定，唯一偏離的讀值是異常值。"
+    },
+    "cloze": {
+      "sentence": "Every sensor reported 20 degrees except one that showed 90, so the team investigated the ___.",
+      "translation": "每個感測器都顯示 20 度，只有一個顯示 90 度，團隊於是調查這筆異常數值。",
+      "reason": "90 度明顯偏離其他感測器的讀值。"
+    },
+    "other": [
+      [
+        "average",
+        "平均值"
+      ],
+      [
+        "trend",
+        "趨勢"
+      ],
+      [
+        "baseline",
+        "基準"
+      ]
+    ]
+  },
+  {
+    "id": "q20261212-0100-024",
+    "senseId": "ubiquitous",
+    "provenance": {
+      "legacySnapshot": "a7d4cd36f810e84f985d3720d81b9e36d6df1b91",
+      "legacyPath": "word-bank.js",
+      "examplesAndQuestions": "Campus English original"
+    },
+    "meaning": {
+      "sentence": "QR codes are ___ in the city's cafés; almost every table has one.",
+      "translation": "QR Code 在這座城市的咖啡店隨處可見，幾乎每桌都有。",
+      "reason": "幾乎每個地方都能看到，表示分布非常普遍。"
+    },
+    "cloze": {
+      "sentence": "Once confined to a few offices, key cards became ___ across the campus; even the smallest buildings used them.",
+      "translation": "感應卡以前只在少數辦公室使用，後來全校隨處可見，連最小的建築都裝了門禁。",
+      "reason": "連最小的建築也使用，表示感應卡幾乎遍布校園。"
+    },
+    "other": [
+      [
+        "rare",
+        "罕見的"
+      ],
+      [
+        "obsolete",
+        "淘汰的"
+      ],
+      [
+        "temporary",
+        "暫時的"
+      ]
+    ]
+  }
+]
