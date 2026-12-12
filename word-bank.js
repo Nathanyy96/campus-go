@@ -11270,7 +11270,806 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 13:15 正式站內容複審，沿用原義項、正解與選項。
+const focusedLiveReviewDec12T2015 = {
+  "price tag:label-showing-selling-price": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The coat had a ___ showing that it cost sixty dollars.",
+        "translation": "外套上有張價籤，標著六十美元。",
+        "reason": "外套上的標籤寫著六十美元，標示的是商品售價。",
+        "optionFeedback": [
+          [
+            "washing instruction label",
+            "洗滌說明標籤",
+            "洗滌說明會寫怎麼清洗，這張標籤寫的是售價。"
+          ],
+          [
+            "size marker",
+            "尺寸標籤",
+            "尺寸標籤標的是大小；六十美元是金額，不是尺寸。"
+          ],
+          [
+            "price tag",
+            "（計畫或行動的）代價或費用",
+            "這裡說的是外套上實際看得到的標籤，不是在估算計畫的總費用。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "washing instruction label",
+            "洗滌說明標籤"
+          ],
+          [
+            "size marker",
+            "尺寸標籤"
+          ],
+          [
+            "price tag",
+            "（計畫或行動的）代價或費用"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Before wrapping the gift, Marta cut off the ___ so the recipient would not see how much the scarf cost.",
+        "translation": "瑪塔包裝禮物前剪掉價籤，免得收禮者看到圍巾多少錢。",
+        "reason": "剪掉的是寫明商品售價的吊牌。"
+      }
+    }
+  },
+  "in groups:in-several-teams": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We went into the museum ___, with five children and one adult in each team.",
+        "translation": "我們分組進博物館，每組有五個小孩和一位大人。",
+        "reason": "每隊有五個小孩和一位大人，表示大家分成幾組進館。",
+        "optionFeedback": [
+          [
+            "individually",
+            "個別地",
+            "每隊有六個人一起進館，不是每個人單獨進去。"
+          ],
+          [
+            "in pairs",
+            "兩人一組",
+            "一組五個小孩加一位大人，並非兩人一組。"
+          ],
+          [
+            "as a whole class",
+            "以全班為一組",
+            "句中說每隊各有一位大人，表示分組，不是全班作為一組。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "individually",
+            "個別地"
+          ],
+          [
+            "in pairs",
+            "兩人一組"
+          ],
+          [
+            "as a whole class",
+            "以全班為一組"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The teacher split the class into four teams of five, and asked us to discuss the pictures ___.",
+        "translation": "老師把全班分成四組，每組五人，請我們分組討論圖片。",
+        "reason": "四組各五人，不是個別或兩人一組，也不是全班同做。"
+      }
+    }
+  },
+  "out of the way:not-blocking-a-person-or-place": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Move the chairs ___ before the delivery crew comes through.",
+        "translation": "送貨人員經過前，先把椅子移到不擋路的地方。",
+        "reason": "把椅子移開，讓送貨人員能順利通過。",
+        "optionFeedback": [
+          [
+            "into the doorway",
+            "移進門口",
+            "把椅子移進門口會擋住送貨人員的去路。"
+          ],
+          [
+            "across the walkway",
+            "橫擺在走道上",
+            "椅子橫擺在走道上會占住通行空間，不是讓路。"
+          ],
+          [
+            "out of the way",
+            "已處理妥當；把某件事先做掉",
+            "這裡是實際移動椅子，不是把某件待辦事項先處理完。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "into the doorway",
+            "移進門口"
+          ],
+          [
+            "across the walkway",
+            "橫擺在走道上"
+          ],
+          [
+            "out of the way",
+            "已處理妥當；把某件事先做掉"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The staff rolled the display cart ___ so visitors using wheelchairs could reach the counter without squeezing around it.",
+        "translation": "員工把展示推車推到一旁，讓使用輪椅的訪客不用從推車旁的窄縫擠過去就能到櫃台。",
+        "reason": "員工把推車挪開，空出通往櫃台的路。",
+        "optionFeedback": [
+          [
+            "into the doorway",
+            "移進門口",
+            "把推車推進門口會占住通道，不能達到讓路的目的。"
+          ],
+          [
+            "across the walkway",
+            "橫擺在走道上",
+            "推車橫在走道上，訪客反而更難通過。"
+          ],
+          [
+            "in front of the exit",
+            "放在出口前方",
+            "把車放到出口前仍會擋住出入口，跟句子強調的清出通道相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "into the doorway",
+            "移進門口"
+          ],
+          [
+            "across the walkway",
+            "橫擺在走道上"
+          ],
+          [
+            "in front of the exit",
+            "放在出口前方"
+          ]
+        ]
+      }
+    }
+  },
+  "come to a boil:begin-boiling": {
+    "quiz": {
+      "meaning": {
+        "sentence": "When bubbles rose across the whole surface, I called Mia over to watch the soup ___.",
+        "translation": "整鍋湯開始冒泡時，我叫米亞過來看它煮滾。",
+        "reason": "湯整鍋開始冒泡，表示液體開始沸騰。",
+        "optionFeedback": [
+          [
+            "cool completely",
+            "完全冷卻",
+            "鍋裡的湯開始不停冒泡，不是在等它完全冷卻。"
+          ],
+          [
+            "freeze solid",
+            "結成硬冰",
+            "正在煮的湯開始冒泡，這裡沒有結冰的情境。"
+          ],
+          [
+            "stop bubbling",
+            "停止冒泡",
+            "句子描述湯開始冒泡，而不是氣泡停止。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "cool completely",
+            "完全冷卻"
+          ],
+          [
+            "freeze solid",
+            "結成硬冰"
+          ],
+          [
+            "stop bubbling",
+            "停止冒泡"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Watch for large bubbles across the entire pot; that is when the water will ___.",
+        "translation": "留意整鍋水都冒出大氣泡，那就是水開始沸騰的時候。",
+        "reason": "大氣泡從整鍋水各處升起，表示開始沸騰。"
+      }
+    }
+  },
+  "cover loosely:cover-without-sealing-tightly": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Put the herbs in a bowl and ___ with a damp towel.",
+        "translation": "把香草放進碗裡，再用濕毛巾鬆鬆地蓋住。",
+        "reason": "把濕毛巾輕輕搭在碗口，不必拉緊或把碗封住。",
+        "optionFeedback": [
+          [
+            "seal completely",
+            "完全密封",
+            "只是把濕毛巾搭在碗口，不是把碗完全封起來。"
+          ],
+          [
+            "wrap tightly",
+            "緊緊裹住",
+            "不是把香草整束裹緊，而是把布鬆鬆地蓋在碗上。"
+          ],
+          [
+            "clamp shut",
+            "夾緊封住",
+            "題目用的是濕毛巾輕蓋，沒有用夾子夾緊任何蓋子。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "seal completely",
+            "完全密封"
+          ],
+          [
+            "wrap tightly",
+            "緊緊裹住"
+          ],
+          [
+            "clamp shut",
+            "夾緊封住"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Put the rolls on a wire rack. ___ with a clean cloth rather than seal them in a container, so steam can escape.",
+        "translation": "把麵包放在網架上。用乾淨的布稍微蓋住，不要密封在容器裡，讓水蒸氣能散掉。",
+        "reason": "要留出縫隙讓蒸氣散開，所以不要蓋緊。"
+      }
+    }
+  },
+  "each:every-individual": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The guide handed maps to everyone, one at a time: ___ guest received one.",
+        "translation": "導覽員一個接一個發地圖，每位訪客都拿到一張。",
+        "reason": "everyone 加上 one at a time 表示成員全部拿到，而且是一人一份。",
+        "optionFeedback": [
+          [
+            "no",
+            "沒有任何",
+            "地圖發給了所有訪客，不是沒有任何人拿到。"
+          ],
+          [
+            "neither",
+            "兩者都不",
+            "題目沒限定只有兩名訪客，而且在場的人都有拿到。"
+          ],
+          [
+            "half",
+            "一半的",
+            "導覽員一個接一個發，每位都有，不是只有一半的人拿到。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "no",
+            "沒有任何"
+          ],
+          [
+            "neither",
+            "兩者都不"
+          ],
+          [
+            "half",
+            "一半的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "There was a different photo on ___ page, from the first page right through to the last.",
+        "translation": "從第一頁到最後一頁，每頁都有一張不同的照片。",
+        "reason": "逐一指所有個別成員"
+      }
+    }
+  },
+  "soccer:sport": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My cousin plays ___ on her school team; she scored by kicking the ball into the net from just outside the penalty area.",
+        "translation": "我表妹在校隊踢足球；她從禁區外把球踢進球門，進了一球。",
+        "reason": "從禁區外把球踢進球門，是足球的得分情境。",
+        "optionFeedback": [
+          [
+            "baseball",
+            "棒球",
+            "棒球得分靠擊球和跑壘，不是從禁區外踢球入網。"
+          ],
+          [
+            "basketball",
+            "籃球",
+            "籃球是把球投進籃框；這句寫的是把球踢進球門。"
+          ],
+          [
+            "volleyball",
+            "排球",
+            "排球沒有禁區外踢球射門的得分方式；這裡描述的是足球。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "baseball",
+            "棒球"
+          ],
+          [
+            "basketball",
+            "籃球"
+          ],
+          [
+            "volleyball",
+            "排球"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "In Canada, the game with eleven players a side and goals scored mainly by kicking the ball is usually called ___.",
+        "translation": "在加拿大，這種每隊十一人、主要靠踢球射門得分的運動通常叫 soccer，也就是足球。",
+        "reason": "soccer 是北美對通常也稱為 football 的足球運動用語。"
+      }
+    }
+  },
+  "sofa:couch": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Three of us moved the long, cushioned ___ closer to the television so we could sit side by side.",
+        "translation": "我們把那張有軟墊的長沙發搬近電視，好讓三個人並排坐。",
+        "reason": "有軟墊又能讓三個人並排坐，指的是沙發。",
+        "optionFeedback": [
+          [
+            "stool",
+            "凳子",
+            "題目描述有軟墊、能讓三人並排坐的長座椅，不是凳子。"
+          ],
+          [
+            "armchair",
+            "單人扶手椅",
+            "扶手椅通常坐一人，題目要讓三個人坐在同一張長座椅上。"
+          ],
+          [
+            "desk",
+            "書桌",
+            "書桌提供工作平面，不是能讓三個人並排坐的座椅。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "stool",
+            "凳子"
+          ],
+          [
+            "armchair",
+            "單人扶手椅"
+          ],
+          [
+            "desk",
+            "書桌"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Three of us sat side by side on the big cushioned ___ while the others used separate chairs.",
+        "translation": "我們三人並排坐在大型軟墊沙發上，其他人各坐一張椅子。",
+        "reason": "能供數人並排坐的軟墊家具"
+      }
+    }
+  },
+  "indifference:lack-of-interest": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Not one resident cared whether the proposed merger went ahead; they met the news with ___.",
+        "translation": "沒有一位居民在乎合併案是否會通過，大家對這則消息都漠不關心。",
+        "reason": "不關心結果，沒有興趣",
+        "optionFeedback": [
+          [
+            "enthusiasm",
+            "熱衷",
+            "熱衷表示很感興趣，但居民在這裡根本不在乎合併案的結果。"
+          ],
+          [
+            "commitment",
+            "投入",
+            "投入表示願意花心力；題目沒有說居民想參與，反而明說他們不在乎。"
+          ],
+          [
+            "curiosity",
+            "好奇",
+            "好奇表示想知道更多，和居民不在乎結果的反應不同。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "enthusiasm",
+            "熱衷"
+          ],
+          [
+            "commitment",
+            "投入"
+          ],
+          [
+            "curiosity",
+            "好奇"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "His complete ___ to the competition was obvious: he did not care who won and did not bother to watch.",
+        "translation": "他顯然對比賽毫不在意：既不在乎誰贏，也懶得看。",
+        "reason": "不關心結果，沒有興趣"
+      }
+    }
+  },
+  "till:cash-register": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Several customers waited beside the ___ while the cashier rang up each purchase and made change.",
+        "translation": "收銀員一筆一筆結帳找零，幾位顧客在收銀機旁等候。",
+        "reason": "收銀員在這個設備前替顧客結帳、找零；英式英文常用 till。",
+        "optionFeedback": [
+          [
+            "shelf",
+            "架子",
+            "架子用來陳列商品，但題目描述的是收銀員結帳、找零時使用的設備。"
+          ],
+          [
+            "safe",
+            "保險箱",
+            "保險箱用來存放貴重物品，題目說的是每筆交易都要用到的收銀設備。"
+          ],
+          [
+            "till",
+            "直到……；到……為止",
+            "這裡的 till 指顧客排隊等候的實體設備，不是表示時間持續到何時。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "shelf",
+            "架子"
+          ],
+          [
+            "safe",
+            "保險箱"
+          ],
+          [
+            "till",
+            "直到……；到……為止"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "She put the banknote in the shop's ___ and used the open cash drawer to make change.",
+        "translation": "她把紙鈔放進店裡的收銀機，再從打開的現金抽屜找零。",
+        "reason": "收款及放置找零現金的設備"
+      }
+    }
+  },
+  "spa:wellness-venue": {
+    "quiz": {
+      "meaning": {
+        "sentence": "They spent the last morning at the hotel ___, soaking in the warm pool and getting a massage before checkout.",
+        "translation": "退房前的最後一個早上，他們在旅館的水療中心泡溫水池、做按摩。",
+        "reason": "提供泡澡、按摩等放鬆設施的場所",
+        "optionFeedback": [
+          [
+            "cafeteria",
+            "自助餐廳",
+            "自助餐廳提供餐點，題目中的重點是泡水和按摩。"
+          ],
+          [
+            "laundry",
+            "洗衣房",
+            "洗衣房是處理衣物的地方，不是享受按摩的場所。"
+          ],
+          [
+            "arcade",
+            "遊樂場",
+            "遊樂場提供遊戲設施，和句子提到的泡溫水池、做按摩不同。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "cafeteria",
+            "自助餐廳"
+          ],
+          [
+            "laundry",
+            "洗衣房"
+          ],
+          [
+            "arcade",
+            "遊樂場"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The resort's ___ offers massages, steam rooms and warm baths for guests who want to relax.",
+        "translation": "度假村的水療中心提供按摩、蒸氣室和溫水池，讓旅客放鬆。",
+        "reason": "提供泡澡、按摩等放鬆設施的場所"
+      }
+    }
+  },
+  "toughness:resistance-to-damage": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The material's ___ makes it useful for protective cases that have to withstand repeated impacts without cracking.",
+        "translation": "這種材料的韌性使它適合製成防護盒，能承受反覆撞擊而不破裂。",
+        "reason": "承受外力且不易破裂",
+        "optionFeedback": [
+          [
+            "fragility",
+            "脆弱",
+            "脆弱表示容易破裂；題目描述的材料能承受多次撞擊。"
+          ],
+          [
+            "transparency",
+            "透明度",
+            "透明度描述能不能透光，不能說明為何反覆撞擊仍不裂。"
+          ],
+          [
+            "conductivity",
+            "導電性",
+            "導電性說的是電流能不能通過，不是承受撞擊的能力。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "fragility",
+            "脆弱"
+          ],
+          [
+            "transparency",
+            "透明度"
+          ],
+          [
+            "conductivity",
+            "導電性"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We chose the shell for its ___: it can absorb several hard impacts without cracking.",
+        "translation": "選用這種外殼是看中它的韌性：承受數次重擊也不裂。",
+        "reason": "承受外力且不易破裂"
+      }
+    }
+  },
+  "unconvincingly:without-persuasion": {
+    "quiz": {
+      "meaning": {
+        "sentence": "He ___ denied having seen the broken vase: his story changed twice, and no one believed him.",
+        "translation": "他否認自己看過那只破掉的花瓶，但說法變了兩次，沒人相信他。",
+        "reason": "說法反覆、沒人相信，表示他的否認缺乏說服力。",
+        "optionFeedback": [
+          [
+            "persuasively",
+            "有說服力地",
+            "他的說法改了兩次，沒人被說服，所以不可能是有說服力地。"
+          ],
+          [
+            "convincingly",
+            "令人信服地",
+            "沒有人相信他的說法，和令人信服的結果相反。"
+          ],
+          [
+            "effectively",
+            "有效地",
+            "否認的目的是讓別人相信，但題目明說沒人相信，因此否認並未奏效。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "persuasively",
+            "有說服力地"
+          ],
+          [
+            "convincingly",
+            "令人信服地"
+          ],
+          [
+            "effectively",
+            "有效地"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The delegate argued ___ against the report: none of her reasons persuaded the board.",
+        "translation": "委員對報告提出的反對缺乏說服力：董事會沒被她的任何一項理由說服。",
+        "reason": "未能使聽者信服"
+      }
+    }
+  },
+  "magnanimity:generosity-toward-others": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The winner's ___ was evident when she praised her closest rival.",
+        "translation": "獲勝者稱讚實力最接近自己的對手，展現出寬大的氣度。",
+        "reason": "獲勝後仍願意肯定對手，展現寬容大度，而不是心懷怨恨。",
+        "optionFeedback": [
+          [
+            "resentment",
+            "怨恨",
+            "她肯定實力相近的對手，並未表現出怨恨。"
+          ],
+          [
+            "pettiness",
+            "小心眼",
+            "即使大家在競爭，她獲勝後仍願意稱讚對手，不是斤斤計較。"
+          ],
+          [
+            "vindictiveness",
+            "報復心",
+            "稱讚對手沒有報復或傷害對方的意思。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "resentment",
+            "怨恨"
+          ],
+          [
+            "pettiness",
+            "小心眼"
+          ],
+          [
+            "vindictiveness",
+            "報復心"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Instead of holding a grudge, the mayor showed ___ by forgiving the insult and offering the critic a chance to speak.",
+        "translation": "市長沒有懷恨，反而寬恕侮辱、讓批評者發言，展現寬宏大量。",
+        "reason": "對自己的批評者仍慷慨寬容"
+      }
+    }
+  },
+  "meagre:scant": {
+    "quiz": {
+      "meaning": {
+        "sentence": "With a single handful of rice left to feed four people, they made dinner from their ___ supply.",
+        "translation": "四個人要吃飯卻只剩一小把米，他們就用僅剩的那點米做晚餐。",
+        "reason": "四人只分得到一小把米，重點是存量太少。",
+        "optionFeedback": [
+          [
+            "abundant",
+            "充足的",
+            "一小把米要分給四人，顯然不是米量充足。"
+          ],
+          [
+            "unused",
+            "未用過的",
+            "重點是米不夠四個人吃，不是這些米之前有沒有用過。"
+          ],
+          [
+            "expensive",
+            "昂貴的",
+            "題目交代的是米的分量，沒有提到米的價格。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "abundant",
+            "充足的"
+          ],
+          [
+            "unused",
+            "未用過的"
+          ],
+          [
+            "expensive",
+            "昂貴的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "There were twelve pupils and only one brush: the teacher apologized for the ___ supply of painting equipment.",
+        "translation": "有十二名學生卻只有一支畫筆；老師為畫具短缺致歉。",
+        "reason": "唯一確立的原因是數量不足，不知道畫具價格或是否用過。"
+      }
+    }
+  },
+  "credit:believe-a-report": {
+    "quiz": {
+      "meaning": {
+        "sentence": "After the receipt confirmed the date she gave, the committee had good reason to ___ her account rather than reject it.",
+        "translation": "收據證實了她提供的日期，委員會因此有理由採信她的說法，而不是不予採信。",
+        "reason": "收據提供佐證，因此委員會有理由相信她的說法是真的。",
+        "optionFeedback": [
+          [
+            "doubt",
+            "懷疑",
+            "收據證實了她提供的日期，這裡強調的是有理由相信，不是懷疑。"
+          ],
+          [
+            "dismiss",
+            "不採信",
+            "rather than reject it 直接說明委員會不是要不採信她的說法。"
+          ],
+          [
+            "credit",
+            "功勞；讚譽",
+            "這裡是相信一段說法，不是在稱讚她或把功勞歸給她。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "doubt",
+            "懷疑"
+          ],
+          [
+            "dismiss",
+            "不採信"
+          ],
+          [
+            "credit",
+            "功勞；讚譽"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The judge was prepared to ___ the witness's account because two videos supported it.",
+        "translation": "法官願意採信證人的陳述，因為有兩段影片支持。",
+        "reason": "有證據支持而採信陳述，符合 credit 的「相信」義。"
+      }
+    }
+  },
+  "sanction:give-official-permission": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The national federation voted to ___ the championship, giving the organizers formal permission to hold it.",
+        "translation": "全國體育總會表決批准這場錦標賽，正式准許主辦單位舉辦。",
+        "reason": "後半句明說主辦單位取得正式許可，這裡的 sanction 是批准。",
+        "optionFeedback": [
+          [
+            "ban",
+            "禁止",
+            "表決結果是准許舉辦，不是禁止賽事。"
+          ],
+          [
+            "block",
+            "阻止",
+            "總會讓主辦單位可以辦賽，不是在阻止賽事舉行。"
+          ],
+          [
+            "sanction",
+            "制裁；處分",
+            "這裡是核准主辦單位辦賽，並沒有對任何一方施加處分。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "ban",
+            "禁止"
+          ],
+          [
+            "block",
+            "阻止"
+          ],
+          [
+            "sanction",
+            "制裁；處分"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The authorities agreed to ___ the event by granting formal permission for its use of the park.",
+        "translation": "主管機關同意正式批准活動在公園舉行。",
+        "reason": "granting formal permission 表明是批准，不是制裁。"
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReviewDec12T2015,senseKey(w)) ? {...w,...focusedLiveReviewDec12T2015[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
