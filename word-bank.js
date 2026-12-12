@@ -11270,7 +11270,550 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview1015 = {
+  "keep off the grass:stay-off-the-grass": {
+    "quiz": {
+      "meaning": {
+        "sentence": "To protect the new lawn, visitors must stay on the path and not step onto the turf. Please ___ for another week.",
+        "translation": "為了保護新草皮，遊客必須留在步道上，不得踏進草坪。請再維持一個星期，不要踩草地。",
+        "reason": "告示要求不要踏上草坪，並未叫遊客照料草地。",
+        "reviewedOptions": [
+          [
+            "cross the lawn",
+            "走過草坪"
+          ],
+          [
+            "water the lawn",
+            "幫草地澆水"
+          ],
+          [
+            "pick the flowers",
+            "摘花"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "cross the lawn",
+            "走過草坪",
+            "穿越草坪必須踏進去，違反告示。"
+          ],
+          [
+            "water the lawn",
+            "幫草地澆水",
+            "題目要求留在步道上，沒有要求幫草地澆水。"
+          ],
+          [
+            "pick the flowers",
+            "摘花",
+            "摘花並不是告示的要求；告示說的是不要踏入草坪。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The sign says nobody may step onto the lawn. It reads “___.”",
+        "translation": "告示說不得踏進草坪，上面寫著「請勿踩踏草地」。",
+        "reason": "留在草地以外，不要踩上去。"
+      }
+    }
+  },
+  "in the dark:without-light": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The basement lights were off, and we could barely see the stairs ___.",
+        "translation": "地下室的燈都沒亮，我們在黑暗中幾乎看不清樓梯。",
+        "reason": "地下室沒開燈，這裡描述的是實際光線不足。",
+        "reviewedOptions": [
+          [
+            "in broad daylight",
+            "在大白天"
+          ],
+          [
+            "in full light",
+            "在明亮光線下"
+          ],
+          [
+            "in the dark",
+            "不知情；被蒙在鼓裡"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "in broad daylight",
+            "在大白天",
+            "地下室沒開燈，沒有大白天的足夠光線。"
+          ],
+          [
+            "in full light",
+            "在明亮光線下",
+            "光線充足便不符合題幹所說的燈沒開。"
+          ],
+          [
+            "in the dark",
+            "不知情；被蒙在鼓裡",
+            "「不知情」是比喻義；這裡真的因太暗而看不清楚。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Both lamps went out, so I had to find the switch ___ by feeling along the wall.",
+        "translation": "兩盞燈都滅了，我只好在黑暗中沿著牆摸找開關。",
+        "reason": "電燈全滅，只能靠觸覺摸索。"
+      }
+    }
+  },
+  "on both sides:on-each-of-two-sides": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Write your name ___ of the card so it can be read whichever way up the card is.",
+        "translation": "在卡片兩面都寫上名字，無論哪一面朝上都能看見。",
+        "reason": "卡片兩面都要寫，而不是只寫一面。"
+      },
+      "cloze": {
+        "sentence": "The town put one sign on the left shoulder and another on the right, so there were signs ___ of the road.",
+        "translation": "鎮上在道路左側的路肩設了一面告示牌，在右側也設了一面，所以道路兩側都有告示牌。",
+        "reason": "左右路肩各有一面告示牌，表示道路兩側都設了。",
+        "reviewedOptions": [
+          [
+            "on one side only",
+            "只在單側"
+          ],
+          [
+            "in the middle",
+            "在中央"
+          ],
+          [
+            "on neither side",
+            "兩側都不"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "on one side only",
+            "只在單側",
+            "左右各一面，不是只在其中一側。"
+          ],
+          [
+            "in the middle",
+            "在中央",
+            "告示牌在路肩，不在車道中央。"
+          ],
+          [
+            "on neither side",
+            "兩側都不",
+            "兩側都有，不能說兩側都沒有。"
+          ]
+        ]
+      }
+    }
+  },
+  "fortunately": {
+    "quiz": {
+      "cloze": {
+        "sentence": "Our flight was canceled, but ___ the airline rebooked us immediately and we reached the ceremony on time.",
+        "translation": "我們原來的班機取消了，幸好航空公司立刻幫我們改了班機，最後準時趕上典禮。",
+        "reason": "班機雖然取消，卻順利改票並準時到場，是有利的轉機。",
+        "reviewedOptions": [
+          [
+            "sadly",
+            "可惜地"
+          ],
+          [
+            "rarely",
+            "很少"
+          ],
+          [
+            "supposedly",
+            "據稱"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "sadly",
+            "可惜地",
+            "準時趕上典禮是好結果，不是令人遺憾的事。"
+          ],
+          [
+            "rarely",
+            "很少",
+            "這是一次事件，不在說某事很少發生。"
+          ],
+          [
+            "supposedly",
+            "據稱",
+            "改票和抵達都已發生，不只是轉述未經確認的消息。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "Our flight was canceled, but fortunately there was another departure the same afternoon.",
+        "我們的航班取消了，但幸好當天下午還有一班。"
+      ],
+      [
+        "Fortunately, the spare key worked.",
+        "幸好備用鑰匙打得開。"
+      ]
+    ]
+  },
+  "nonetheless": {
+    "quiz": {
+      "cloze": {
+        "sentence": "We expected the steep trail to slow us down so much that we would miss lunch; ___, we arrived well before noon.",
+        "translation": "我們本以為陡峭的山徑會拖慢腳步，害我們錯過午餐；儘管如此，我們還是遠在中午前就到了。",
+        "reason": "後面的提早抵達和前一句預期會晚到相反，因此需要讓步語氣。",
+        "reviewedOptions": [
+          [
+            "therefore",
+            "因此"
+          ],
+          [
+            "similarly",
+            "同樣地"
+          ],
+          [
+            "consequently",
+            "結果"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "therefore",
+            "因此",
+            "提早抵達不是陡路拖慢腳步所導致的結果。"
+          ],
+          [
+            "similarly",
+            "同樣地",
+            "後面的結果與前面的預期相反，不是同類的情況。"
+          ],
+          [
+            "consequently",
+            "結果",
+            "題目沒把提早抵達寫成陡坡的後果，而是出乎意料。"
+          ]
+        ]
+      }
+    }
+  },
+  "null": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The commission declared the agreement ___ and void, meaning it had no legal effect.",
+        "translation": "委員會宣告協議完全無效，也就是它沒有法律效力。",
+        "reason": "null and void 是固定用語，指完全無效。題目沒有說協議是因為沒簽字而失效。",
+        "reviewedOptions": [
+          [
+            "legal",
+            "合法的"
+          ],
+          [
+            "binding",
+            "具約束力的"
+          ],
+          [
+            "valid",
+            "有效的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "legal",
+            "合法的",
+            "合法是符合規定，這裡說的是協議沒有法律效力。"
+          ],
+          [
+            "binding",
+            "具約束力的",
+            "具約束力與宣告協議無效相反。"
+          ],
+          [
+            "valid",
+            "有效的",
+            "有效直接和題目所說的沒有法律效力矛盾。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The panel said the old permit no longer had legal effect. Its ruling declared the permit ___.",
+        "translation": "審查小組說舊許可證已不具法律效力，裁定它無效。",
+        "reason": "明說許可已沒有法律效力，指出的是無效。",
+        "reviewedOptions": [
+          [
+            "legal",
+            "合法的"
+          ],
+          [
+            "binding",
+            "具約束力的"
+          ],
+          [
+            "valid",
+            "有效的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "legal",
+            "合法的",
+            "legal 指合法，不表示已被宣告無效。"
+          ],
+          [
+            "binding",
+            "具約束力的",
+            "binding 表仍具約束力，與裁定相反。"
+          ],
+          [
+            "valid",
+            "有效的",
+            "valid 指仍有效，與 no longer had legal effect 相反。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The commission declared the agreement null and void, meaning it had no legal effect.",
+        "委員會宣告協議完全無效，也就是它沒有法律效力。"
+      ],
+      [
+        "The judge ruled that the clause was null.",
+        "法官裁定該條款無效。"
+      ]
+    ]
+  },
+  "mutually": {
+    "quiz": {
+      "cloze": {
+        "sentence": "One company gained storage and the other gained delivery support. Which word shows that the two sides benefited from each other? The deal was ___ beneficial.",
+        "translation": "一家公司得到倉儲空間，另一家獲得配送支援。哪個字表示雙方都從彼此獲益？這份協議對雙方都有利。",
+        "reason": "mutually 說明彼此都受益，不在描述是否保密或是否出於意外。",
+        "reviewedOptions": [
+          [
+            "unilaterally",
+            "單方面地"
+          ],
+          [
+            "secretly",
+            "秘密地"
+          ],
+          [
+            "accidentally",
+            "意外地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "unilaterally",
+            "單方面地",
+            "unilaterally 表單方面，題目明說是雙方。"
+          ],
+          [
+            "secretly",
+            "秘密地",
+            "是否保密不表示哪一方受益。"
+          ],
+          [
+            "accidentally",
+            "意外地",
+            "是否出於意外與兩邊都受益無關。"
+          ]
+        ]
+      }
+    }
+  },
+  "coat": {
+    "quiz": {
+      "cloze": {
+        "sentence": "There is enough paint in the tray for one final thin layer. The table just needs another ___ of paint.",
+        "translation": "漆盤裡的漆夠再薄薄塗上最後一層。這張桌子只需要再上一層漆。",
+        "reason": "coat of paint 指物件表面塗的一層漆，和容器或樣本不同。",
+        "reviewedOptions": [
+          [
+            "bucket",
+            "桶"
+          ],
+          [
+            "sample",
+            "樣本"
+          ],
+          [
+            "label",
+            "標籤"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "bucket",
+            "桶",
+            "桶是裝漆用的容器，題目說的是漆盤裡的漆夠塗一層。"
+          ],
+          [
+            "sample",
+            "樣本",
+            "這次要把漆塗在桌面，不是提供一份樣品。"
+          ],
+          [
+            "label",
+            "標籤",
+            "標籤用來標示內容，不是桌面上的塗層。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The table needs one more coat of paint to hide the bare wood.",
+        "桌子需要再上一層漆，才能蓋住裸露的木材。"
+      ],
+      [
+        "Let the first coat dry.",
+        "先讓第一層漆乾透。"
+      ]
+    ]
+  },
+  "inefficient": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The replacement pump moves the same amount of water on half the electricity. In terms of energy use, the old pump is ___.",
+        "translation": "新的幫浦只用一半的電就能抽同樣多的水。就耗電量來說，舊幫浦的效率低。",
+        "reason": "完成相同工作需要更多電力，表示能源效率較低。",
+        "reviewedOptions": [
+          [
+            "economical",
+            "節省的"
+          ],
+          [
+            "optimal",
+            "最佳的"
+          ],
+          [
+            "portable",
+            "便攜的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "economical",
+            "節省的",
+            "這裡比較耗電，舊幫浦比新幫浦費電，不是較省電。"
+          ],
+          [
+            "optimal",
+            "最佳的",
+            "同樣的出水量卻更耗電，不能說是最有效率的選擇。"
+          ],
+          [
+            "portable",
+            "便攜的",
+            "是否可攜和抽同樣多的水要用多少電無關。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The old pump is inefficient; it uses twice as much electricity to move the same amount of water.",
+        "舊幫浦效率低，抽同樣多的水卻耗費兩倍電力。"
+      ],
+      [
+        "Making the same trip twice is inefficient.",
+        "同一趟路跑兩次沒有效率。"
+      ]
+    ]
+  },
+  "numerical": {
+    "quiz": {
+      "cloze": {
+        "sentence": "Classify these data by their values, not by how the results are presented. The counts and percentages are ___ data.",
+        "translation": "依資料的數值來分類，不要看呈現方式。這些筆數和百分比屬於數值資料。",
+        "reason": "筆數和百分比都是數值；這裡不是問使用哪種圖表。",
+        "reviewedOptions": [
+          [
+            "anecdotal",
+            "軼事性的"
+          ],
+          [
+            "visual",
+            "視覺的"
+          ],
+          [
+            "verbal",
+            "言語的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "anecdotal",
+            "軼事性的",
+            "數據是計數和百分比，不是個人經歷。"
+          ],
+          [
+            "visual",
+            "視覺的",
+            "是否畫成圖是呈現方式，題目問資料值的種類。"
+          ],
+          [
+            "verbal",
+            "言語的",
+            "筆數和百分比用數字表示，而非語言敘述。"
+          ]
+        ]
+      }
+    }
+  },
+  "oblige": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The supplier has no choice under the contract: the terms ___ it to replace defective goods free of charge.",
+        "translation": "供應商按合約沒有選擇，條款要求它免費更換有瑕疵的商品。",
+        "reason": "合約把更換定為必須履行的義務，不是由供應商自行決定。",
+        "reviewedOptions": [
+          [
+            "permit",
+            "允許"
+          ],
+          [
+            "encourage",
+            "鼓勵"
+          ],
+          [
+            "advise",
+            "建議"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "permit",
+            "允許",
+            "允許是可以做，但不一定要做。"
+          ],
+          [
+            "encourage",
+            "鼓勵",
+            "鼓勵某個行動不等於有強制義務。"
+          ],
+          [
+            "advise",
+            "建議",
+            "建議可以不接受，與題幹的沒有選擇相反。"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The contract will oblige the supplier to replace defective items at no cost.",
+        "合約將要求供應商免費更換瑕疵品。"
+      ],
+      [
+        "The rules oblige both teams to report any substitutions.",
+        "規則要求兩隊回報所有換人。"
+      ]
+    ]
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1015,senseKey(w)) ? {...w,...focusedLiveReview1015[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
