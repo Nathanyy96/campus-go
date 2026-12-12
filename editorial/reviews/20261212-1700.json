@@ -1,0 +1,2004 @@
+[
+  {
+    "qid": "mail-out-send-something-by-post-20261212-1500",
+    "senseId": "mail out:send-something-by-post",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "語意為寄出，去掉 by regular post 的重複。"
+  },
+  {
+    "qid": "self-addressed-envelope-envelope-with-own-return-address-20261212-1500",
+    "senseId": "self-addressed envelope:envelope-with-own-return-address",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "回郵信封應寫收件地址，非郵政用語 return address。"
+  },
+  {
+    "qid": "mail-forwarding-redirecting-mail-to-new-address-20261212-1500",
+    "senseId": "mail forwarding:redirecting-mail-to-new-address",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "轉寄應從寄到舊址的郵件轉至新址；「被忘記」不自然。"
+  },
+  {
+    "qid": "hold-mail-temporarily-keep-mail-undelivered-20261212-1500",
+    "senseId": "hold mail:temporarily-keep-mail-undelivered",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "sort mail 也可能先發生，明說暫不投遞。"
+  },
+  {
+    "qid": "proof-of-posting-evidence-item-was-mailed-20261212-1500",
+    "senseId": "proof of posting:evidence-item-was-mailed",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "交寄與送達的時間差已清楚；英式搭配。"
+  },
+  {
+    "qid": "shipping-label-parcel-dispatch-identification-tag-20261212-1500",
+    "senseId": "shipping label:parcel-dispatch-identification-tag",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "面單非台灣常用；印有收件地址才獨一。"
+  },
+  {
+    "qid": "flat-rate-shipping-delivery-at-fixed-price-20261212-1500",
+    "senseId": "flat-rate shipping:delivery-at-fixed-price",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "固定運費和隔夜送達可並存，改同計價維度。"
+  },
+  {
+    "qid": "drop-off-location-place-to-leave-outgoing-parcels-20261212-1500",
+    "senseId": "drop-off location:place-to-leave-outgoing-parcels",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "以由承運人後續收取的交寄點作場景，兩題都有受理寄件線索。"
+  },
+  {
+    "qid": "missed-delivery-unsuccessful-delivery-attempt-20261212-1500",
+    "senseId": "missed delivery:unsuccessful-delivery-attempt",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "「未能送達」應清楚是嘗試交件未成功。"
+  },
+  {
+    "qid": "lost-in-the-mail-not-arrived-postally-lost-20261212-1500",
+    "senseId": "lost in the mail:not-arrived-postally-lost",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "生日卡寄出一個月並不代表沒收到，補未送達。"
+  },
+  {
+    "qid": "go-astray-fail-to-reach-intended-destination-20261212-1500",
+    "senseId": "go astray:fail-to-reach-intended-destination",
+    "batch": "1500",
+    "status": "held",
+    "reason": "郵件遺失義與本包 lost in the mail 過近；宜併為用法比較，另開非郵件義須有獨立語境。"
+  },
+  {
+    "qid": "tracking-number-identifier-used-to-track-shipment-20261212-1500",
+    "senseId": "tracking number:identifier-used-to-track-shipment",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "號碼可查狀態，但非及時位置保證；譯文避免過度。"
+  },
+  {
+    "qid": "drop-someone-a-line-send-a-brief-message-20261212-1500",
+    "senseId": "drop someone a line:send-a-brief-message",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "drop someone a line 在直接聯絡語境清楚；短例中文改「有空傳個訊息給我」。"
+  },
+  {
+    "qid": "put-pen-to-paper-begin-writing-20261212-1500",
+    "senseId": "put pen to paper:begin-writing",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義解析誤用另一題的規劃多年／第一頁。"
+  },
+  {
+    "qid": "letter-of-introduction-note-introducing-someone-20261212-1500",
+    "senseId": "letter of introduction:note-introducing-someone",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "寫給工作室的人仍可能是道歉信；補引介受詞。"
+  },
+  {
+    "qid": "letter-of-complaint-written-expression-of-dissatisfaction-20261212-1500",
+    "senseId": "letter of complaint:written-expression-of-dissatisfaction",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "房客噪音及零售缺件兩場景切合。"
+  },
+  {
+    "qid": "form-letter-standardized-letter-for-repeated-use-20261212-1500",
+    "senseId": "form letter:standardized-letter-for-repeated-use",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "制式信函只換個別資訊的第二題清楚，首題補文字相同。"
+  },
+  {
+    "qid": "open-letter-publicly-addressed-letter-20261212-1500",
+    "senseId": "open letter:publicly-addressed-letter",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "an 暴露正解，改成不受冠詞提示的結構。"
+  },
+  {
+    "qid": "hear-back-receive-reply-20261212-1500",
+    "senseId": "hear back:receive-reply",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "展廳回覆宜用「藝廊回覆」，其餘搭配清楚。"
+  },
+  {
+    "qid": "radio-silence-complete-lack-of-contact-20261212-1500",
+    "senseId": "radio silence:complete-lack-of-contact",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "沒電話也沒電郵具體清楚；長例中文順語序。"
+  },
+  {
+    "qid": "a-place-of-your-own-home-you-control-or-have-to-yourself-20261212-1500",
+    "senseId": "a place of your own:home-you-control-or-have-to-yourself",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "無須房屋所有權；「自己的一個住處」不自然。"
+  },
+  {
+    "qid": "home-away-from-home-place-as-comfortable-as-home-20261212-1500",
+    "senseId": "home away from home:place-as-comfortable-as-home",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義題 teenagers，解析卻說 she；調整指涉，補像家感。"
+  },
+  {
+    "qid": "open-house-property-viewing-open-to-public-20261212-1500",
+    "senseId": "open house:property-viewing-open-to-public",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "an 排除 3 錯項；改以介詞過渡。"
+  },
+  {
+    "qid": "starter-home-relatively-affordable-first-home-20261212-1500",
+    "senseId": "starter home:relatively-affordable-first-home",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "cloze who 位置容易像修飾 home，改寫。"
+  },
+  {
+    "qid": "galley-kitchen-narrow-kitchen-with-parallel-work-areas-20261212-1500",
+    "senseId": "galley kitchen:narrow-kitchen-with-parallel-work-areas",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "淺顯的廚房格局剛好排除，二則新例保留。"
+  },
+  {
+    "qid": "en-suite-connected-directly-to-bedroom-20261212-1500",
+    "senseId": "en suite:connected-directly-to-bedroom",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "an 以音素排除 communal；建議無冠詞位置且補清楚與臥室相通。"
+  },
+  {
+    "qid": "box-room-very-small-room-used-for-storage-or-bedroom-20261212-1500",
+    "senseId": "box room:very-small-room-used-for-storage-or-bedroom",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "英式小房語境兩題足以辨義。"
+  },
+  {
+    "qid": "storm-window-extra-outer-window-for-weather-protection-20261212-1500",
+    "senseId": "storm window:extra-outer-window-for-weather-protection",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "防風窗也可能加裝內側；本義標原窗外側即可但別說必然。"
+  },
+  {
+    "qid": "shared-wall-wall-between-adjacent-units-20261212-1500",
+    "senseId": "shared wall:wall-between-adjacent-units",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "extra insulation 可是隔熱或隔音；補內容意在隔音。"
+  },
+  {
+    "qid": "rental-application-request-to-be-considered-as-tenant-20261212-1500",
+    "senseId": "rental application:request-to-be-considered-as-tenant",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "提交申請與簽訂租約清楚區別。"
+  },
+  {
+    "qid": "month-to-month-continuing-one-month-at-a-time-20261212-1500",
+    "senseId": "month-to-month:continuing-one-month-at-a-time",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "並非每份租約都主動 renew，例句可保留合約逐月延續。"
+  },
+  {
+    "qid": "down-for-a-nap-settled-in-order-to-nap-20261212-1500",
+    "senseId": "down for a nap:settled-in-order-to-nap",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "首題過於開放，加入 sleepy；長例「小小孩」改幼兒。"
+  },
+  {
+    "qid": "potty-training-teaching-young-child-to-use-toilet-20261212-1500",
+    "senseId": "potty training:teaching-young-child-to-use-toilet",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "尿布到馬桶可唯一辨識；中文簡潔。"
+  },
+  {
+    "qid": "throw-a-tantrum-react-with-angry-outburst-20261212-1500",
+    "senseId": "throw a tantrum:react-with-angry-outburst",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "踢地板或尖叫表達爆發；修正 pattern 用占位「子句」。"
+  },
+  {
+    "qid": "get-your-own-way-make-others-accept-your-wishes-20261212-1500",
+    "senseId": "get your own way:make-others-accept-your-wishes",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "否定句可能合理接其他動作，補「不可能一直讓別人聽自己的」。"
+  },
+  {
+    "qid": "a-tough-act-to-follow-hard-example-to-match-20261212-1500",
+    "senseId": "a tough act to follow:hard-example-to-match",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "前任表現難被超越，並非他很難追趕；中英例合義。"
+  },
+  {
+    "qid": "a-juggling-act-difficult-balance-among-duties-20261212-1500",
+    "senseId": "a juggling act:difficult-balance-among-duties",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "「趕三個截止期限」修「趕在三個截止日前完成工作」。"
+  },
+  {
+    "qid": "lead-by-example-show-conduct-through-own-actions-20261212-1500",
+    "senseId": "lead by example:show-conduct-through-own-actions",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "用具體行為示範，兩題中譯可小修。"
+  },
+  {
+    "qid": "come-down-hard-on-punish-or-criticize-severely-20261212-1500",
+    "senseId": "come down hard on:punish-or-criticize-severely",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "同一規則不可再犯應譯「故意再違反同一條規定」。"
+  },
+  {
+    "qid": "rein-in-bring-under-control-20261212-1500",
+    "senseId": "rein in:bring-under-control",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "備註 rein 不是 reign 有用，補譯自然度。"
+  },
+  {
+    "qid": "pull-a-face-make-expression-of-dislike-20261212-1500",
+    "senseId": "pull a face:make-expression-of-dislike",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "苦湯場景可改本來以為湯會甜；cloze 「做嫌棄的表情」改「露出嫌棄的表情」。"
+  },
+  {
+    "qid": "long-face-sad-or-disappointed-look-20261212-1500",
+    "senseId": "long face:sad-or-disappointed-look",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "「看他愁眉苦臉，還沒開口便知他失望」可順。"
+  },
+  {
+    "qid": "tug-at-the-heartstrings-evoke-tender-emotion-20261212-1500",
+    "senseId": "tug at the heartstrings:evoke-tender-emotion",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "heartstrings 常接人稱所有格，兩例固定形式清楚。"
+  },
+  {
+    "qid": "on-the-hook-for-responsible-for-a-cost-or-task-20261212-1500",
+    "senseId": "on the hook for:responsible-for-a-cost-or-task",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "負責修理費與免除責任不同；首題屬場景中的假設，不是租約規則說明。"
+  },
+  {
+    "qid": "lay-down-the-law-set-firm-rules-authoritatively-20261212-1500",
+    "senseId": "lay down the law:set-firm-rules-authoritatively",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "短例不只把規矩說清楚，還需要求遵守。"
+  },
+  {
+    "qid": "take-it-as-read-assume-without-discussing-20261212-1500",
+    "senseId": "take it as read:assume-without-discussing",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "否定情境不能僅靠假設，解析清楚；三錯項並非都自然接 that，調整。"
+  },
+  {
+    "qid": "courtesy-call-contact-made-out-of-politeness-20261212-1500",
+    "senseId": "courtesy call:contact-made-out-of-politeness",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "當面拜訪的解析誤用第二題告知，改針對致意。"
+  },
+  {
+    "qid": "care-of-mail-via-person-at-address-20261212-1500",
+    "senseId": "care of:mail-via-person-at-address",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "縮寫 c/o 本例可辨，代收者不一定是親友。"
+  },
+  {
+    "qid": "dead-letter-office-service-for-undeliverable-mail-20261212-1500",
+    "senseId": "dead letter office:service-for-undeliverable-mail",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "處理無法投遞也無法退回件的部門，翻譯和情境一致。"
+  },
+  {
+    "qid": "hear-on-the-grapevine-hear-unofficially-through-others-20261212-1500",
+    "senseId": "hear on the grapevine:hear-unofficially-through-others",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "可核對小道消息不一定錯，cloze 增補非正式來源。"
+  },
+  {
+    "qid": "not-written-in-stone-open-to-change-20261212-1500",
+    "senseId": "not written in stone:open-to-change",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "允許提案不代表已定案永不可修回，補明可討論後改正。"
+  },
+  {
+    "qid": "set-down-in-writing-record-formally-in-writing-20261212-1500",
+    "senseId": "set down in writing:record-formally-in-writing",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義的時程解析提到第二題人名和表格，應調整。"
+  },
+  {
+    "qid": "ask-after-ask-for-news-of-someones-wellbeing-20261212-1500",
+    "senseId": "ask after:ask-for-news-of-someones-wellbeing",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "ask after ≠ 問候轉達；翻譯應明說詢問其近況。"
+  },
+  {
+    "qid": "bend-someone-s-ear-talk-at-length-to-someone-20261212-1500",
+    "senseId": "bend someone's ear:talk-at-length-to-someone",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "「ear」為固定所有格，需要語境指對象；長例沒有抱怨語氣不得增譯。"
+  },
+  {
+    "qid": "make-yourself-heard-succeed-in-being-heard-or-noticed-20261212-1500",
+    "senseId": "make yourself heard:succeed-in-being-heard-or-noticed",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "第一題解析錯引第二題提高音量；停頓是給發言空間。"
+  },
+  {
+    "qid": "a-likely-story-ironic-expression-of-disbelief-20261212-1500",
+    "senseId": "a likely story:ironic-expression-of-disbelief",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "第一題是姊姊不是室友，且補明眼神表示不相信。"
+  },
+  {
+    "qid": "be-hard-pressed-find-it-very-difficult-to-do-something-20261212-1500",
+    "senseId": "be hard pressed:find-it-very-difficult-to-do-something",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "第一題解析錯引展館樓梯，且硬要選項保留後置 to。"
+  },
+  {
+    "qid": "acknowledge-receipt-confirm-receiving-item-20261212-1500",
+    "senseId": "acknowledge receipt:confirm-receiving-item",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "接收確認宜由真正收到的人作，不是一人必能代表全組；替代選項能插入。"
+  },
+  {
+    "qid": "put-on-notice-officially-warn-or-inform-20261212-1500",
+    "senseId": "put on notice:officially-warn-or-inform",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "第一題解析錯引第二題關門時間。"
+  },
+  {
+    "qid": "reply-in-kind-respond-in-the-same-manner-20261212-1500",
+    "senseId": "reply in kind:respond-in-the-same-manner",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義解析把圖畫誤寫明信片。"
+  },
+  {
+    "qid": "send-under-separate-cover-mail-item-separately-20261212-1500",
+    "senseId": "send under separate cover:mail-item-separately",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "「send under separate cover any …」即使重受詞後置可見仍十分不自然，改被動句保留片語。"
+  },
+  {
+    "qid": "enclosed-herewith-included-with-this-formal-letter-20261212-1500",
+    "senseId": "enclosed herewith:included-with-this-formal-letter",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "倒裝可見正式書信；譯文「蓋章照片」改「加蓋印章的照片」。"
+  },
+  {
+    "qid": "take-receipt-of-formally-accept-delivery-of-20261212-1500",
+    "senseId": "take receipt of:formally-accept-delivery-of",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義點收的物件是肖像，不是箱子；改比對特定題。"
+  },
+  {
+    "qid": "postmarked-by-bearing-postal-date-by-deadline-20261212-1500",
+    "senseId": "postmarked by:bearing-postal-date-by-deadline",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "arrive safely 不必強調安全，應指合格；郵戳規則明確是假設。"
+  },
+  {
+    "qid": "time-is-of-the-essence-quick-action-critical-20261212-1500",
+    "senseId": "time is of the essence:quick-action-critical",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義解析錯引第二題末班船；cloze 時態可改直引司機原話。"
+  },
+  {
+    "qid": "hold-someone-to-make-someone-honor-an-agreement-20261212-1500",
+    "senseId": "hold someone to:make-someone-honor-an-agreement",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "I'll hold you to that 不只是記得，應譯會要求做到。"
+  },
+  {
+    "qid": "await-further-instructions-wait-for-next-directions-20261212-1500",
+    "senseId": "await further instructions:wait-for-next-directions",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "收到後續指令才行動，兩題均清楚。"
+  },
+  {
+    "qid": "put-up-a-united-front-show-agreement-in-public-20261212-1500",
+    "senseId": "put up a united front:show-agreement-in-public",
+    "batch": "1500",
+    "status": "approved_as_is",
+    "reason": "對外一致不必實際分歧；兩例皆是私下分歧情境，解析可限定。"
+  },
+  {
+    "qid": "patch-things-up-repair-relationship-after-disagreement-20261212-1500",
+    "senseId": "patch things up:repair-relationship-after-disagreement",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義解析誤加「兩人都道歉」，在第二題才有。"
+  },
+  {
+    "qid": "rub-shoulders-mix-socially-with-other-people-20261212-1500",
+    "senseId": "rub shoulders:mix-socially-with-other-people",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "字義解析誤寫學生，場景是社區清掃。"
+  },
+  {
+    "qid": "mind-your-own-business-stop-interfering-in-others-affairs-20261212-1500",
+    "senseId": "mind your own business:stop-interfering-in-others-affairs",
+    "batch": "1500",
+    "status": "approved_amended",
+    "reason": "所有格要隨主語改變，pattern 簡潔化。"
+  },
+  {
+    "qid": "open-audition-audition-accepting-general-applicants-20261212-1530",
+    "senseId": "open audition:audition-accepting-general-applicants",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "固定 an 排除兩選項，改成 the；符合條件者都可試鏡。"
+  },
+  {
+    "qid": "casting-call-notice-seeking-performers-20261212-1530",
+    "senseId": "casting call:notice-seeking-performers",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "演員公告而非演出評論，選角色和形式精準。"
+  },
+  {
+    "qid": "cold-read-perform-unseen-script-20261212-1530",
+    "senseId": "cold read:perform-unseen-script",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "未見文本即席讀稿，兩題不同人物和場合。"
+  },
+  {
+    "qid": "screen-test-filmed-performance-for-casting-20261212-1530",
+    "senseId": "screen test:filmed-performance-for-casting",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "演員在鏡頭前試演強於一般試妝，明示用於選角。"
+  },
+  {
+    "qid": "chemistry-read-joint-audition-assessing-performer-rapport-20261212-1530",
+    "senseId": "chemistry read:joint-audition-assessing-performer-rapport",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "測雙人默契的選角語境有別於單人試鏡。"
+  },
+  {
+    "qid": "demo-reel-short-collection-of-performance-clips-20261212-1530",
+    "senseId": "demo reel:short-collection-of-performance-clips",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "精選不同作品段落，改台灣常見「作品精華影片」。"
+  },
+  {
+    "qid": "take-direction-respond-to-directing-instructions-20261212-1530",
+    "senseId": "take direction:respond-to-directing-instructions",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "第一題並無聲量或停頓，應解釋接受指導後調整。"
+  },
+  {
+    "qid": "table-read-cast-reading-script-together-20261212-1530",
+    "senseId": "table read:cast-reading-script-together",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "字義題沒說圍桌，可能是公開演出；加團隊圍桌。"
+  },
+  {
+    "qid": "stage-presence-ability-to-command-live-attention-20261212-1530",
+    "senseId": "stage presence:ability-to-command-live-attention",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "offstage 句應更明示從舞台被觀看，不說目光「溫暖」給了魅力。"
+  },
+  {
+    "qid": "stage-directions-written-script-instructions-for-performance-20261212-1530",
+    "senseId": "stage directions:written-script-instructions-for-performance",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "方括號中提示走位和動作，非要唱或讀出的文本。"
+  },
+  {
+    "qid": "bit-part-small-acting-role-20261212-1530",
+    "senseId": "bit part:small-acting-role",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "出現很短或只有一句話，兩題對照清楚。"
+  },
+  {
+    "qid": "stage-right-right-as-seen-by-performer-20261212-1530",
+    "senseId": "stage right:right-as-seen-by-performer",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "包包放左側也可向中間走，補演員方向。"
+  },
+  {
+    "qid": "line-reading-way-an-actor-delivers-words-20261212-1530",
+    "senseId": "line reading:way-an-actor-delivers-words",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "字義題是平靜語氣而非語速；理由不要借用另一題。"
+  },
+  {
+    "qid": "pick-up-shot-additional-shot-filmed-later-20261212-1530",
+    "senseId": "pick-up shot:additional-shot-filmed-later",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "screen continuity 例句的空椅子不直接交代離開身分，改人已離席的線索。"
+  },
+  {
+    "qid": "rough-cut-early-unfinished-film-edit-20261212-1530",
+    "senseId": "rough cut:early-unfinished-film-edit",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "rough 和 final 在是否定案上區隔清楚。"
+  },
+  {
+    "qid": "final-cut-finished-edit-of-film-20261212-1530",
+    "senseId": "final cut:finished-edit-of-film",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "送影展也可寄粗剪，補定剪已正式核准。"
+  },
+  {
+    "qid": "advance-screening-showing-before-general-release-20261212-1530",
+    "senseId": "advance screening:showing-before-general-release",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "非開幕後的派對或已上片，固定 an 讓選項文法洩題。"
+  },
+  {
+    "qid": "wide-release-film-opening-in-many-theaters-20261212-1530",
+    "senseId": "wide release:film-opening-in-many-theaters",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "數百影院與全國廣放，非正式規模數字門檻。"
+  },
+  {
+    "qid": "limited-release-small-scale-theatrical-distribution-20261212-1530",
+    "senseId": "limited release:small-scale-theatrical-distribution",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "少數場館對比全國上映，兩題清楚。"
+  },
+  {
+    "qid": "second-run-cinema-theater-showing-films-after-initial-run-20261212-1530",
+    "senseId": "second-run cinema:theater-showing-films-after-initial-run",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "只缺首映週還能看首輪；補首輪結束才去。"
+  },
+  {
+    "qid": "box-office-draw-performer-or-film-that-attracts-payers-20261212-1530",
+    "senseId": "box-office draw:performer-or-film-that-attracts-payers",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "台灣常用「有票房號召力」，不稱來源是字義全貌。"
+  },
+  {
+    "qid": "on-location-filmed-at-real-place-not-studio-20261212-1530",
+    "senseId": "on location:filmed-at-real-place-not-studio",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "實景與棚內搭景區隔清楚。"
+  },
+  {
+    "qid": "establishing-shot-wide-shot-introducing-setting-20261212-1530",
+    "senseId": "establishing shot:wide-shot-introducing-setting",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "an + 兩項不通，改用 the；場地定位不等於反應。"
+  },
+  {
+    "qid": "reaction-shot-shot-showing-response-to-event-20261212-1530",
+    "senseId": "reaction shot:shot-showing-response-to-event",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "人物表情接在得知新訊息後，非商品特寫。"
+  },
+  {
+    "qid": "insert-shot-close-shot-of-detail-within-larger-scene-20261212-1530",
+    "senseId": "insert shot:close-shot-of-detail-within-larger-scene",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "細節特寫是插入，不以變焦為必要；改 the 平行選項。"
+  },
+  {
+    "qid": "over-the-shoulder-shot-view-framed-from-behind-persons-shoulder-20261212-1530",
+    "senseId": "over-the-shoulder shot:view-framed-from-behind-persons-shoulder",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "overhead view 與過肩角度不同，用四項平行冠詞。"
+  },
+  {
+    "qid": "shot-list-list-of-camera-shots-planned-20261212-1530",
+    "senseId": "shot list:list-of-camera-shots-planned",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "按機位安排和拍完勾除，題意明白，譯勾選完成。"
+  },
+  {
+    "qid": "on-the-cutting-room-floor-omitted-from-finished-edit-20261212-1530",
+    "senseId": "on the cutting room floor:omitted-from-finished-edit",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "用 ended up on the cutting room floor 比 leaves 自然。"
+  },
+  {
+    "qid": "in-the-can-completed-and-recorded-20261212-1530",
+    "senseId": "in the can:completed-and-recorded",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "in the can 也可指已錄製完成還未剪，釋義勿誤為全案收工。"
+  },
+  {
+    "qid": "from-a-different-angle-from-another-perspective-20261212-1530",
+    "senseId": "from a different angle:from-another-perspective",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "從觀點重新分析可同時安靜，明示題目問觀點。"
+  },
+  {
+    "qid": "steal-the-scene-draw-attention-away-from-other-performers-20261212-1530",
+    "senseId": "steal the scene:draw-attention-away-from-other-performers",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "搶戲與戲分少不必然綁定，題幹指出觀眾聚焦。"
+  },
+  {
+    "qid": "blooper-reel-collection-of-recorded-mistakes-20261212-1530",
+    "senseId": "blooper reel:collection-of-recorded-mistakes",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "撞椅子笑不必是拍錯，補導演失誤和連續花絮。"
+  },
+  {
+    "qid": "cut-to-black-switch-suddenly-to-black-screen-20261212-1530",
+    "senseId": "cut to black:switch-suddenly-to-black-screen",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "瞬間切黑與漸黑的速度線索都清楚。"
+  },
+  {
+    "qid": "fade-to-black-gradually-darken-picture-to-black-20261212-1530",
+    "senseId": "fade to black:gradually-darken-picture-to-black",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "三秒漸暗可直接同 cut 作反義，兩題充分。"
+  },
+  {
+    "qid": "jump-cut-abrupt-cut-that-skips-time-within-shot-20261212-1530",
+    "senseId": "jump cut:abrupt-cut-that-skips-time-within-shot",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "畫面不變但跳時間是本例，不限定同一場景才可跳接。"
+  },
+  {
+    "qid": "diegetic-sound-sound-that-exists-within-story-world-20261212-1530",
+    "senseId": "diegetic sound:sound-that-exists-within-story-world",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "畫外配樂與角色世界鈴聲對照，說明角色可聽不必真的聽到。"
+  },
+  {
+    "qid": "visual-shorthand-image-that-quickly-conveys-broader-idea-20261212-1530",
+    "senseId": "visual shorthand:image-that-quickly-conveys-broader-idea",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "「視覺簡寫」可改意象暗示，比字面翻譯自然。"
+  },
+  {
+    "qid": "sight-gag-joke-that-works-through-what-is-seen-20261212-1530",
+    "senseId": "sight gag:joke-that-works-through-what-is-seen",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "沒有對白仍可換裝，明問笑點類型。"
+  },
+  {
+    "qid": "running-gag-joke-repeated-several-times-in-work-20261212-1530",
+    "senseId": "running gag:joke-repeated-several-times-in-work",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "反覆尋找圍裙合理；「姍姍來遲」不是原句重心。"
+  },
+  {
+    "qid": "deus-ex-machina-implausible-sudden-solution-in-story-20261212-1530",
+    "senseId": "deus ex machina:implausible-sudden-solution-in-story",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "未鋪陳之人物/裝置解困清楚，不是先藏提示。"
+  },
+  {
+    "qid": "visual-motif-recurring-image-with-thematic-role-20261212-1530",
+    "senseId": "visual motif:recurring-image-with-thematic-role",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "空椅紅線反覆呼應主題，兩種象徵語境。"
+  },
+  {
+    "qid": "dress-circle-balcony-tier-in-theater-20261212-1530",
+    "senseId": "dress circle:balcony-tier-in-theater",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "英式第一層樓座較清楚，注意歷史劇場命名可異。"
+  },
+  {
+    "qid": "prompt-book-production-copy-with-stage-cues-20261212-1530",
+    "senseId": "prompt book:production-copy-with-stage-cues",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "職員和燈光提示與劇本同在一冊，符合專書用途。"
+  },
+  {
+    "qid": "house-manager-person-in-charge-of-audience-area-20261212-1530",
+    "senseId": "house manager:person-in-charge-of-audience-area",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "arranged a new row 會誤成搬出整排，改找可用無障礙座位。"
+  },
+  {
+    "qid": "comp-ticket-complimentary-admission-ticket-20261212-1530",
+    "senseId": "comp ticket:complimentary-admission-ticket",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "受邀免費入場不等於退款，完全可判。"
+  },
+  {
+    "qid": "rush-ticket-last-minute-discount-ticket-20261212-1530",
+    "senseId": "rush ticket:last-minute-discount-ticket",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "rush ticket 售價與發售方式依劇院，理由不做普遍保證。"
+  },
+  {
+    "qid": "stage-a-comeback-return-to-success-or-popularity-20261212-1530",
+    "senseId": "stage a comeback:return-to-success-or-popularity",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "歌手想重返排行與老秀重開，代名詞 its 不適合人。"
+  },
+  {
+    "qid": "make-believe-pretend-or-imagine-as-real-20261212-1530",
+    "senseId": "make believe:pretend-or-imagine-as-real",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "兩例都用假想遊戲和現實反差，與 prove 不同。"
+  },
+  {
+    "qid": "don-t-quit-your-day-job-joking-criticism-of-ability-20261212-1530",
+    "senseId": "don't quit your day job:joking-criticism-of-ability",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "臺詞題有意開玩笑，標可帶嘲諷不宜用陌生人。"
+  },
+  {
+    "qid": "pull-focus-draw-attention-away-from-main-subject-20261212-1530",
+    "senseId": "pull focus:draw-attention-away-from-main-subject",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "電影技術 pull focus 另有轉移鏡頭焦點；此測搶注意力。"
+  },
+  {
+    "qid": "make-an-entrance-arrive-in-attention-getting-way-20261212-1530",
+    "senseId": "make an entrance:arrive-in-attention-getting-way",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "披風和掌聲題用了燈光、開門理由，須分開。"
+  },
+  {
+    "qid": "read-like-give-impression-when-read-20261212-1530",
+    "senseId": "read like:give-impression-when-read",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "文字像便條和私人信件，合理。"
+  },
+  {
+    "qid": "wait-in-the-wings-ready-out-of-sight-20261212-1530",
+    "senseId": "wait in the wings:ready-out-of-sight",
+    "batch": "1530",
+    "status": "held",
+    "reason": "與已有 wait/waiting in the wings 及 in the wings 構成同一幕後待命義。此題包只覆蓋原義；先以既存片語補搭配再送審。"
+  },
+  {
+    "qid": "take-the-stage-go-onstage-to-perform-20261212-1530",
+    "senseId": "take the stage:go-onstage-to-perform",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "舞者不是市長上台致詞，分開解釋。"
+  },
+  {
+    "qid": "get-top-billing-receive-most-prominent-credit-20261212-1530",
+    "senseId": "get top billing:receive-most-prominent-credit",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "open for Tessa 無法當泰莎本人，改可與兩題主語搭配。"
+  },
+  {
+    "qid": "waiting-list-list-of-people-waiting-for-spots-20261212-1530",
+    "senseId": "waiting list:list-of-people-waiting-for-spots",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "候補名單與出席表區隔明確；課室/菜圃例不同。"
+  },
+  {
+    "qid": "bring-the-curtain-down-on-end-an-event-or-period-20261212-1530",
+    "senseId": "bring the curtain down on:end-an-event-or-period",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "圓桌座談不是最後放映；理由換活動類型。"
+  },
+  {
+    "qid": "on-with-the-show-resume-or-begin-activity-20261212-1530",
+    "senseId": "on with the show:resume-or-begin-activity",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "恢復後繼續節目，避免譯只能繼續不能開場。"
+  },
+  {
+    "qid": "like-watching-paint-dry-extremely-boring-to-observe-20261212-1530",
+    "senseId": "like watching paint dry:extremely-boring-to-observe",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "要說數字重複或節奏不變，三個干擾反向。"
+  },
+  {
+    "qid": "the-plot-thickens-situation-becomes-more-complicated-or-intriguing-20261212-1530",
+    "senseId": "the plot thickens:situation-becomes-more-complicated-or-intriguing",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "固定 does it 只對部分其他主詞，改同位句型。"
+  },
+  {
+    "qid": "sneak-peek-brief-preview-before-full-release-20261212-1530",
+    "senseId": "sneak peek:brief-preview-before-full-release",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "展場一間及遊戲三十秒都限定公開前一小部分。"
+  },
+  {
+    "qid": "catch-the-end-watch-or-hear-final-part-20261212-1530",
+    "senseId": "catch the end:watch-or-hear-final-part",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "插入 of 後部分選項文法不成，改帶受詞的結尾。"
+  },
+  {
+    "qid": "bottle-episode-episode-with-restricted-setting-and-cast-20261212-1530",
+    "senseId": "bottle episode:episode-with-restricted-setting-and-cast",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "典型常單一地點但不限定一個布景；補少量場景都可能。"
+  },
+  {
+    "qid": "book-in-advance-reserve-before-event-20261212-1530",
+    "senseId": "book in advance:reserve-before-event",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "提前保留名額和等到場才登記對照。"
+  },
+  {
+    "qid": "obstructed-view-seat-view-partly-blocked-20261212-1530",
+    "senseId": "obstructed view:seat-view-partly-blocked",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "布幕不是柱子；且 an 排除兩項，改 the／無冠詞形式。"
+  },
+  {
+    "qid": "double-bill-two-performances-on-one-program-20261212-1530",
+    "senseId": "double bill:two-performances-on-one-program",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "兩個完整節目可不只電影；本題是電影。"
+  },
+  {
+    "qid": "spoiler-alert-warning-before-revealing-story-detail-20261212-1530",
+    "senseId": "spoiler alert:warning-before-revealing-story-detail",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "提前警示和直接摘要不同，兩題充分。"
+  },
+  {
+    "qid": "keep-you-guessing-make-outcome-hard-to-predict-20261212-1530",
+    "senseId": "keep you guessing:make-outcome-hard-to-predict",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "競賽脈絡不是讀者解線索，獨立說明勝負懸而未決。"
+  },
+  {
+    "qid": "slow-burn-story-developing-effect-gradually-20261212-1530",
+    "senseId": "slow burn:story-developing-effect-gradually",
+    "batch": "1530",
+    "status": "approved_as_is",
+    "reason": "故事慢熱可有其他類型版本，問張力建立速度。"
+  },
+  {
+    "qid": "scene-stealer-performer-who-attracts-special-attention-20261212-1530",
+    "senseId": "scene stealer:performer-who-attracts-special-attention",
+    "batch": "1530",
+    "status": "approved_amended",
+    "reason": "少出場不代表沒台詞；修理由；與 steal the scene 名動詞不同但需比較教學。"
+  },
+  {
+    "qid": "mesh-laundry-bag-mesh-bag-for-machine-washing-20261212-1600",
+    "senseId": "mesh laundry bag:mesh-bag-for-machine-washing",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "網孔透水且能包住薄圍巾；三個選項不是可透水的衣物保護袋。"
+  },
+  {
+    "qid": "front-loading-washer-washer-with-front-door-20261212-1600",
+    "senseId": "front-loading washer:washer-with-front-door",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "前門與上蓋對照明確；兩個情境分別在辨識滾筒與處理櫥櫃高度。"
+  },
+  {
+    "qid": "top-loading-washer-washer-with-top-lid-20261212-1600",
+    "senseId": "top-loading washer:washer-with-top-lid",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "上方投入及可上掀頂蓋定位同一裝置；調順長題。"
+  },
+  {
+    "qid": "set-in-stain-stain-that-has-set-in-fabric-20261212-1600",
+    "senseId": "set-in stain:stain-that-has-set-in-fabric",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "油漬與乾掉的番茄醬分開測；補回主題的洗過兩次以及頑固汙漬。"
+  },
+  {
+    "qid": "hem-allowance-fabric-reserved-for-folding-a-hem-20261212-1600",
+    "senseId": "hem allowance:fabric-reserved-for-folding-a-hem",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "量的是最終裙長下方的折邊餘布，不是袖窿、貼邊或鈕扣距離。"
+  },
+  {
+    "qid": "dress-form-body-shaped-stand-for-garment-fitting-20261212-1600",
+    "senseId": "dress form:body-shaped-stand-for-garment-fitting",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "上衣別在人台和顧客不在時試調裙襬成為兩種試身線索；簡化過直譯的說法。"
+  },
+  {
+    "qid": "muslin-mock-up-trial-garment-made-in-muslin-20261212-1600",
+    "senseId": "muslin mock-up:trial-garment-made-in-muslin",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "以未染整棉布測試尺寸；不等於紙樣或正式絲質成衣。"
+  },
+  {
+    "qid": "ease-allowance-extra-room-for-movement-20261212-1600",
+    "senseId": "ease allowance:extra-room-for-movement",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "兩題都指出衣物比身體多留的可動空間，不是縮水量；自然化量身對話。"
+  },
+  {
+    "qid": "notch-the-seam-cut-notches-to-reduce-bulk-20261212-1600",
+    "senseId": "notch the seam:cut-notches-to-reduce-bulk",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "剪的是外凸曲線的縫份；補明外凸，避免把凹弧剪牙口也教成相同做法。"
+  },
+  {
+    "qid": "walking-foot-presser-foot-that-feeds-upper-layer-20261212-1600",
+    "senseId": "walking foot:presser-foot-that-feeds-upper-layer",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "上下層同步送布是壓布腳的工作；改掉不自然的針插及試用說法。"
+  },
+  {
+    "qid": "pattern-notches-marks-for-matching-pattern-pieces-20261212-1600",
+    "senseId": "pattern notches:marks-for-matching-pattern-pieces",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "對位缺口不是裝飾或價格記號；明確說接合的是袖片與衣身。"
+  },
+  {
+    "qid": "raglan-sleeve-sleeve-with-diagonal-neckline-seam-20261212-1600",
+    "senseId": "raglan sleeve:sleeve-with-diagonal-neckline-seam",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "接縫從領口斜到腋下，兩題沒有與其他部位混淆。"
+  },
+  {
+    "qid": "dropped-shoulder-shoulder-seam-beyond-shoulder-point-20261212-1600",
+    "senseId": "dropped shoulder:shoulder-seam-beyond-shoulder-point",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "落肩以肩線位置低於自然肩端來辨識，首例與長例一致。"
+  },
+  {
+    "qid": "welt-pocket-pocket-with-narrow-trim-at-opening-20261212-1600",
+    "senseId": "welt pocket:pocket-with-narrow-trim-at-opening",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "切口由窄布收邊與外貼口袋區隔；例句中兩條嵌線屬同一類構造。"
+  },
+  {
+    "qid": "indelible-mark-permanent-physical-mark-20261212-1600",
+    "senseId": "indelible mark:permanent-physical-mark",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "物理痕跡強調擦洗也不能去掉；非一時難清。"
+  },
+  {
+    "qid": "moth-hole-hole-made-by-clothes-moths-20261212-1600",
+    "senseId": "moth hole:hole-made-by-clothes-moths",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "蟲蛀與勾破清楚區別；保留補洞避免脫線案例。"
+  },
+  {
+    "qid": "chalk-mark-mark-made-with-chalk-20261212-1600",
+    "senseId": "chalk mark:mark-made-with-chalk",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "粉筆可抹除，需讓第一題本身也指出材質而不只靠譯文。"
+  },
+  {
+    "qid": "closet-rod-main-20261212-1600",
+    "senseId": "closet rod:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "衣架會沿衣櫃橫桿移動；三個近似件皆不合，清理壁鉤用字。"
+  },
+  {
+    "qid": "trouser-clip-main-20261212-1600",
+    "senseId": "trouser clip:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "用品固定騎車時的褲腳，與衣架褲夾非同義；重寫一題避免兩題都只講鏈條。"
+  },
+  {
+    "qid": "slipper-socks-main-20261212-1600",
+    "senseId": "slipper socks:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "厚暖居家襪與額外止滑底分開描述；不能把所有止滑襪叫 slipper socks。"
+  },
+  {
+    "qid": "travel-iron-main-20261212-1600",
+    "senseId": "travel iron:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "放進行李且能燙平衣物，酒店兩題情境不同；修短文譯序。"
+  },
+  {
+    "qid": "belt-loop-main-20261212-1600",
+    "senseId": "belt loop:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "破損及實際如何穿帶是兩種線索；術語褲耳後有白話解釋。"
+  },
+  {
+    "qid": "button-loop-main-20261212-1600",
+    "senseId": "button loop:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "小圈套住鈕扣的結構清楚；同護領與袖口情境，釋義與例句相符。"
+  },
+  {
+    "qid": "wire-hanger-main-20261212-1600",
+    "senseId": "wire hanger:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "首題金屬線結構充分；第二題譯文不應把衣架叫作金屬肩部。"
+  },
+  {
+    "qid": "money-belt-main-20261212-1600",
+    "senseId": "money belt:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "窄小腰帶藏在衣服下面，與外戴 fanny pack 的學習對比保留。"
+  },
+  {
+    "qid": "compression-sack-main-20261212-1600",
+    "senseId": "compression sack:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "外部束帶能將寢具壓小；洗衣籃不能壓縮寢具。"
+  },
+  {
+    "qid": "strap-keeper-main-20261212-1600",
+    "senseId": "strap keeper:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "收束帶尾的固定環有別於改變背帶長度的扣具；三個備選不擔負這個功能。"
+  },
+  {
+    "qid": "zip-top-bag-main-20261212-1600",
+    "senseId": "zip-top bag:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "按合雙軌袋口，與實際在內放食物或螺絲兩情境相符。"
+  },
+  {
+    "qid": "fanny-pack-main-20261212-1600",
+    "senseId": "fanny pack:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "美國用語顯示在釋義，腰間外戴與 money belt 不同。"
+  },
+  {
+    "qid": "card-slot-main-20261212-1600",
+    "senseId": "card slot:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "皮夾與筆記本兩種容器的薄卡片槽；選項無其他合理答案。"
+  },
+  {
+    "qid": "key-hook-main-20261212-1600",
+    "senseId": "key hook:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "固定掛鑰匙的專用鉤，生活例句同義而位置不同。"
+  },
+  {
+    "qid": "zip-pouch-main-20261212-1600",
+    "senseId": "zip pouch:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "以拉鍊袋防止物品掉出；補齊原譯文內 case 的語境指涉。"
+  },
+  {
+    "qid": "sunglasses-case-main-20261212-1600",
+    "senseId": "sunglasses case:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "單純說封入鞋盒也成立；著重有弧度的專用硬盒與內襯。"
+  },
+  {
+    "qid": "neck-cord-main-20261212-1600",
+    "senseId": "neck cord:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "吊繩可掛證件或哨子；手腕或鞋帶不符頸部吊掛。"
+  },
+  {
+    "qid": "trolley-sleeve-main-20261212-1600",
+    "senseId": "trolley sleeve:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "行李箱拉桿套不是小物槽或肩墊；首短例把機能說清楚。"
+  },
+  {
+    "qid": "luggage-strap-main-20261212-1600",
+    "senseId": "luggage strap:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "包住箱身的外部束帶跟拉鍊拉片或掛鎖不同。"
+  },
+  {
+    "qid": "bag-organizer-main-20261212-1600",
+    "senseId": "bag organizer:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "獨立可取出的多格內袋與牽引／防雨部位區分清楚。"
+  },
+  {
+    "qid": "safety-buckle-main-20261212-1600",
+    "senseId": "safety buckle:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "額外撥開防誤開鎖片，避免把兩指側壓視為額外鎖。"
+  },
+  {
+    "qid": "side-release-buckle-main-20261212-1600",
+    "senseId": "side-release buckle:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "兩側卡榫與磁扣呈現不同扣合原理；搭配改成捏壓兩側。"
+  },
+  {
+    "qid": "ladder-lock-main-20261212-1600",
+    "senseId": "ladder lock:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "多根橫桿構成接近梯形的調節扣；避免把泛稱 strap adjuster 併成同一件。"
+  },
+  {
+    "qid": "strap-adjuster-main-20261212-1600",
+    "senseId": "strap adjuster:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "調節總長跟整理尾端不同；保留業界通稱，未標成只有梯扣才能做到。"
+  },
+  {
+    "qid": "swivel-clip-main-20261212-1600",
+    "senseId": "swivel clip:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "扣夾本身旋轉，並不要求織帶或皮帶環一起扭動。"
+  },
+  {
+    "qid": "binding-tape-main-20261212-1600",
+    "senseId": "binding tape:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "包埋布邊與刷皮革邊油手法不同；避免說布帶必然是梭織。"
+  },
+  {
+    "qid": "edge-paint-main-20261212-1600",
+    "senseId": "edge paint:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "對皮件切邊塗覆，不應選布帶或車線；更新工法動詞譯法。"
+  },
+  {
+    "qid": "collar-stay-main-20261212-1600",
+    "senseId": "collar stay:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "領角內可拆薄片，釋義及例句和袖扣、領花不混。"
+  },
+  {
+    "qid": "pants-clip-main-20261212-1600",
+    "senseId": "pants clip:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "固定在衣架的褲夾有搭配線索，與防鏈條的褲管夾不同；滑下的是褲頭一側。"
+  },
+  {
+    "qid": "skirt-hanger-main-20261212-1600",
+    "senseId": "skirt hanger:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "裙頭夾住後吊掛；台灣量詞夾子用「個」。"
+  },
+  {
+    "qid": "hanger-strap-main-20261212-1600",
+    "senseId": "hanger strap:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "掛衣小帶可露出或鈎到衣架，衣肩內縫置的線索明確。"
+  },
+  {
+    "qid": "mesh-pocket-main-20261212-1600",
+    "senseId": "mesh pocket:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "透氣網孔與密封袋不同；不把 solid 直譯成實心塑膠袋。"
+  },
+  {
+    "qid": "zippered-compartment-main-20261212-1600",
+    "senseId": "zippered compartment:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "可拉上防止硬幣四散，開放夾層與分隔片不是拉鍊隔層。"
+  },
+  {
+    "qid": "garment-brush-main-20261212-1600",
+    "senseId": "garment brush:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "衣物刷用於除絮、除塵；牙刷與畫筆不是對應工具。"
+  },
+  {
+    "qid": "clothes-valet-main-20261212-1600",
+    "senseId": "clothes valet:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "可同時暫放成套服裝和配件；直譯「掛架把衣物掛在一處」調順。"
+  },
+  {
+    "qid": "magnetic-clasp-main-20261212-1600",
+    "senseId": "magnetic clasp:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "兩端靠近相吸定位磁力；中文魔鬼氈是生活通稱。"
+  },
+  {
+    "qid": "basket-liner-main-20261212-1600",
+    "senseId": "basket liner:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "可拆洗的內襯接住果汁或麵包屑，與提把、墊子、砧板不同。"
+  },
+  {
+    "qid": "zip-tie-main-20261212-1600",
+    "senseId": "zip tie:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "有齒帶身穿過鎖口並朝同一方向收緊，與可拆長尾夾不同。"
+  },
+  {
+    "qid": "saddle-stitch-main-20261212-1600",
+    "senseId": "saddle stitch:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "馬鞍縫是兩針從相反方向穿過同孔；技法與單條接縫稱法可並存。"
+  },
+  {
+    "qid": "blindstitch-foot-main-20261212-1600",
+    "senseId": "blindstitch foot:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "暗縫壓布腳的導片與從正面看不清針腳是必要辨識線索。"
+  },
+  {
+    "qid": "gusseted-pocket-main-20261212-1600",
+    "senseId": "gusseted pocket:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "以側邊額外布片撐出厚度，明確不同於平貼式口袋。"
+  },
+  {
+    "qid": "buckle-tongue-main-20261212-1600",
+    "senseId": "buckle tongue:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "有孔皮帶的扣針會轉動並穿孔，與扣框／帶環不同。"
+  },
+  {
+    "qid": "garment-steamer-mitt-main-20261212-1600",
+    "senseId": "garment steamer mitt:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "耐熱手套的用途可教；敘述改成布料背面托住，避免暗示徒手接觸蒸氣。"
+  },
+  {
+    "qid": "shirt-stay-main-20261212-1600",
+    "senseId": "shirt stay:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "襯衫固定帶固定下襬；領撐片、袖箍和口袋蓋不能維持紮衣。"
+  },
+  {
+    "qid": "zipper-garage-main-20261212-1600",
+    "senseId": "zipper garage:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "說明拉頭停在拉鍊終點，不用中文「拉到底」誤解成往下拉。"
+  },
+  {
+    "qid": "waistband-extender-main-20261212-1600",
+    "senseId": "waistband extender:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "褲頭扣件在鈕扣及扣眼間增加空間，不必縫改尺寸。"
+  },
+  {
+    "qid": "tongue-loop-main-20261212-1600",
+    "senseId": "tongue loop:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "同一個小環用於固定鞋舌，和鞋跟提環區別；調整兩題情境相似度。"
+  },
+  {
+    "qid": "zipper-shield-protective-flap-behind-a-zipper-20261212-1600",
+    "senseId": "zipper shield:protective-flap-behind-a-zipper",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "沿著齒列的內擋片不是只蓋住拉鍊終點的護套；調順皮膚部位譯文。"
+  },
+  {
+    "qid": "sit-flush-against-main-20261212-1600",
+    "senseId": "sit flush against:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "緊貼且無間隙，兩題區分瓷磚面與櫥櫃框架；語法合適。"
+  },
+  {
+    "qid": "cut-to-the-marked-line-main-20261212-1600",
+    "senseId": "cut to the marked line:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "cut to 指裁切到定位線，並不限沿線一種做法；這裡限縮為修邊截到界線，不把泛用英譯成固定同義沿線剪。"
+  },
+  {
+    "qid": "dry-fit-the-pieces-main-20261212-1600",
+    "senseId": "dry-fit the pieces:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "dry-fit 本身指不上膠試拼，移除 cloze 緊接重複的 without adhesive first。"
+  },
+  {
+    "qid": "even-finish-main-20261212-1600",
+    "senseId": "even finish:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "均勻是塗層一致而非材料種類；沒有暗斑與同等光澤兩線索。"
+  },
+  {
+    "qid": "snug-fit-main-20261212-1600",
+    "senseId": "snug fit:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "fitting 不是零件在盒中黏住；鬆緊自然用語，並區隔外觀與密合度。"
+  },
+  {
+    "qid": "peel-back-the-backing-main-20261212-1600",
+    "senseId": "peel back the backing:main",
+    "batch": "1600",
+    "status": "approved_as_is",
+    "reason": "只部分掀開、仍覆住剩餘黏面，與整張撕掉明確不同。"
+  },
+  {
+    "qid": "score-the-fold-line-main-20261212-1600",
+    "senseId": "score the fold line:main",
+    "batch": "1600",
+    "status": "approved_amended",
+    "reason": "score 表面留下淺痕而非切斷；調整中文目標和不需擔憂紙卡自動斷兩半。"
+  },
+  {
+    "qid": "call-for-volunteers-public-request-for-volunteer-help-20261212-1630",
+    "senseId": "call for volunteers:public-request-for-volunteer-help",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "招募人手與無酬服務都能排除一般公告；詞頭按可數名詞處理。"
+  },
+  {
+    "qid": "sign-up-sheet-sheet-for-adding-name-to-list-20261212-1630",
+    "senseId": "sign-up sheet:sheet-for-adding-name-to-list",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "填資料預留名額與導覽前登記都指報名表。"
+  },
+  {
+    "qid": "on-the-roster-listed-for-a-role-or-shift-20261212-1630",
+    "senseId": "on the roster:listed-for-a-role-or-shift",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "改否定句解說並收緊人員名單線索。"
+  },
+  {
+    "qid": "litter-pick-organized-litter-cleanup-activity-20261212-1630",
+    "senseId": "litter pick:organized-litter-cleanup-activity",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "標出英式用法，保留河岸與節慶後兩個明確清理場合。"
+  },
+  {
+    "qid": "community-service-hours-logged-hours-of-service-20261212-1630",
+    "senseId": "community service hours:logged-hours-of-service",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "區分無酬服務時數和工時；譯文去除原文未明說的實際時數。"
+  },
+  {
+    "qid": "pro-bono-professional-work-without-payment-20261212-1630",
+    "senseId": "pro bono:professional-work-without-payment",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "專業服務不收費；設計與顧問兩種職業，不與打折混同。"
+  },
+  {
+    "qid": "in-kind-donation-donation-of-goods-or-services-20261212-1630",
+    "senseId": "in-kind donation:donation-of-goods-or-services",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "物品和印刷服務都不是現金；調整限定詞，避免靠 a/an 解題。"
+  },
+  {
+    "qid": "donation-drive-organized-collection-of-donations-20261212-1630",
+    "senseId": "donation drive:organized-collection-of-donations",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "罐頭與外套兩種募捐情境；修順長例與罐頭譯文。"
+  },
+  {
+    "qid": "matching-gift-donation-that-matches-another-donation-20261212-1630",
+    "senseId": "matching gift:donation-that-matches-another-donation",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "區分相應加捐和折扣；移除虛構旁白並修順譯文。"
+  },
+  {
+    "qid": "town-hall-meeting-public-meeting-for-community-discussion-20261212-1630",
+    "senseId": "town hall meeting:public-meeting-for-community-discussion",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "市長與議會提供地方公共討論線索；居民較符合語境。"
+  },
+  {
+    "qid": "put-it-to-a-vote-resolve-question-by-voting-20261212-1630",
+    "senseId": "put it to a vote:resolve-question-by-voting",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "舉手計票與多數決都鎖定表決，延後和不決定不合。"
+  },
+  {
+    "qid": "call-to-order-officially-start-a-meeting-20261212-1630",
+    "senseId": "call to order:officially-start-a-meeting",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "例句示動詞框架，題目卻考同形名詞；補列兩型並修干擾項的正式搭配。"
+  },
+  {
+    "qid": "on-the-agenda-scheduled-for-discussion-20261212-1630",
+    "senseId": "on the agenda:scheduled-for-discussion",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "補足維修有排定討論的線索，調整否定句干擾項。"
+  },
+  {
+    "qid": "recording-secretary-person-who-records-meeting-minutes-20261212-1630",
+    "senseId": "recording secretary:person-who-records-meeting-minutes",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "記錄決議與核對正式紀錄鎖定職責，不等於受邀講者。"
+  },
+  {
+    "qid": "minutes-of-the-meeting-official-record-of-meeting-20261212-1630",
+    "senseId": "minutes of the meeting:official-record-of-meeting",
+    "batch": "1630",
+    "status": "held",
+    "reason": "QA1500 已有 meeting minutes:official-written-record-of-meeting-proceedings；minutes of the meeting 是同義展開，不新增獨立卡。"
+  },
+  {
+    "qid": "advisory-board-group-appointed-to-give-advice-20261212-1630",
+    "senseId": "advisory board:group-appointed-to-give-advice",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "著重提供建議而非核准；移除靠冠詞排除干擾項的線索。"
+  },
+  {
+    "qid": "working-group-team-assigned-specific-project-20261212-1630",
+    "senseId": "working group:team-assigned-specific-project",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "臨時就特定任務分組，有別於常設諮詢委員會。"
+  },
+  {
+    "qid": "community-liaison-person-connecting-organization-and-community-20261212-1630",
+    "senseId": "community liaison:person-connecting-organization-and-community",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "確認住戶與工程團隊雙向溝通，土測和帳務不符合。"
+  },
+  {
+    "qid": "community-outreach-actively-contacting-and-supporting-community-20261212-1630",
+    "senseId": "community outreach:actively-contacting-and-supporting-community",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "主動走進社區是關鍵；短例避免生硬直譯。"
+  },
+  {
+    "qid": "tool-library-shared-service-lending-tools-20261212-1630",
+    "senseId": "tool library:shared-service-lending-tools",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "借梯和借鑽並歸還，區別於五金行購物。"
+  },
+  {
+    "qid": "shared-amenities-facilities-used-in-common-20261212-1630",
+    "senseId": "shared amenities:facilities-used-in-common",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "洗衣間、露臺、泳池皆供多戶使用；不是私人物品。"
+  },
+  {
+    "qid": "community-buy-in-support-and-acceptance-from-local-people-20261212-1630",
+    "senseId": "community buy-in:support-and-acceptance-from-local-people",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "讓居民參與並認同，非保險、建材或資金；修正重複的 from 結構。"
+  },
+  {
+    "qid": "utility-bill-bill-for-basic-household-services-20261212-1630",
+    "senseId": "utility bill:bill-for-basic-household-services",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "水瓦斯合併計費及用電明細都屬公用事業帳單。"
+  },
+  {
+    "qid": "billing-cycle-regular-period-covered-by-bill-20261212-1630",
+    "senseId": "billing cycle:regular-period-covered-by-bill",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "時間週期與付款方式、編號、地址不同，兩題均可區分。"
+  },
+  {
+    "qid": "billing-address-address-associated-with-an-account-or-bill-20261212-1630",
+    "senseId": "billing address:address-associated-with-an-account-or-bill",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "保留與收件地址區別，修自然的住址中文。"
+  },
+  {
+    "qid": "paperless-billing-sending-bills-electronically-20261212-1630",
+    "senseId": "paperless billing:sending-bills-electronically",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "明確比較紙本與電子出帳，與收現或檢表不同。"
+  },
+  {
+    "qid": "past-due-unpaid-after-deadline-20261212-1630",
+    "senseId": "past due:unpaid-after-deadline",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "截止日已過且尚未付款，排除已付及未出帳。"
+  },
+  {
+    "qid": "amount-due-total-that-must-be-paid-20261212-1630",
+    "senseId": "amount due:total-that-must-be-paid",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "金額加減與付款欄名都能識別當期應繳總額。"
+  },
+  {
+    "qid": "carry-a-balance-leave-part-of-amount-unpaid-20261212-1630",
+    "senseId": "carry a balance:leave-part-of-amount-unpaid",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "突出未清餘額跨期，修順不自然的帳戶動作譯法。"
+  },
+  {
+    "qid": "account-credit-positive-amount-offsetting-future-charge-20261212-1630",
+    "senseId": "account credit:positive-amount-offsetting-future-charge",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "多繳款抵下期，非費用；四個選項均能接 an。"
+  },
+  {
+    "qid": "late-fee-charge-for-payment-after-deadline-20261212-1630",
+    "senseId": "late fee:charge-for-payment-after-deadline",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "只在付款逾期時加收；清除題幹虛構旁白並改善冠詞提示。"
+  },
+  {
+    "qid": "usage-charge-fee-based-on-amount-consumed-20261212-1630",
+    "senseId": "usage charge:fee-based-on-amount-consumed",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "按實際用量計收而不是基本費；換成常見計量表說法。"
+  },
+  {
+    "qid": "tiered-pricing-prices-divided-into-levels-20261212-1630",
+    "senseId": "tiered pricing:prices-divided-into-levels",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "不同用量級距採不同單價；不等於統一費率。"
+  },
+  {
+    "qid": "estimated-bill-bill-based-on-estimated-use-20261212-1630",
+    "senseId": "estimated bill:bill-based-on-estimated-use",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "無當期讀數轉以過去用量估算；修抄表措辭及冠詞提示。"
+  },
+  {
+    "qid": "payment-arrangement-agreed-plan-for-paying-owed-money-20261212-1630",
+    "senseId": "payment arrangement:agreed-plan-for-paying-owed-money",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "聚焦商妥改期，避免與同包分期付款方案教學重疊。"
+  },
+  {
+    "qid": "installment-plan-arrangement-to-pay-in-separate-parts-20261212-1630",
+    "senseId": "installment plan:arrangement-to-pay-in-separate-parts",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "把款項按月拆分和一般付款改期不同，移除冠詞捷徑。"
+  },
+  {
+    "qid": "power-outage-temporary-loss-of-electricity-20261212-1630",
+    "senseId": "power outage:temporary-loss-of-electricity",
+    "batch": "1630",
+    "status": "held",
+    "reason": "QA1500 和正式站已有 power cut:temporary-loss-of-electricity，並明列 power outage 為美式同義形式；不複增，後續可在原卡加雙版本練習。"
+  },
+  {
+    "qid": "planned-outage-announced-intentional-service-interruption-20261212-1630",
+    "senseId": "planned outage:announced-intentional-service-interruption",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "重點是預先安排而非一定事先公告；區分計畫性停電與輪流停電。"
+  },
+  {
+    "qid": "rolling-blackout-temporary-blackouts-rotated-among-areas-20261212-1630",
+    "senseId": "rolling blackout:temporary-blackouts-rotated-among-areas",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "輪流供電中斷有清楚各區依次線索；移除虛構旁白。"
+  },
+  {
+    "qid": "power-surge-brief-sudden-rise-in-electrical-voltage-20261212-1630",
+    "senseId": "power surge:brief-sudden-rise-in-electrical-voltage",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "短暫跳升不等於停電；使用電壓監測儀和自然的監測表述。"
+  },
+  {
+    "qid": "intermittent-service-service-stopping-and-starting-repeatedly-20261212-1630",
+    "senseId": "intermittent service:service-stopping-and-starting-repeatedly",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "改為具體會像服務中斷的連線例子；保留反覆短暫恢復的訊號線索。"
+  },
+  {
+    "qid": "back-in-service-operating-again-after-interruption-20261212-1630",
+    "senseId": "back in service:operating-again-after-interruption",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "從修好售票機到車站恢復停靠，非單純開關狀態。"
+  },
+  {
+    "qid": "service-area-region-covered-by-a-provider-20261212-1630",
+    "senseId": "service area:region-covered-by-a-provider",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "範圍是地理區域，修順業者無法提供服務的譯文。"
+  },
+  {
+    "qid": "service-window-specified-period-for-service-or-maintenance-20261212-1630",
+    "senseId": "service window:specified-period-for-service-or-maintenance",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "時段不是確切時間；改善到府通知的中文。"
+  },
+  {
+    "qid": "meter-box-enclosure-housing-utility-meter-20261212-1630",
+    "senseId": "meter box:enclosure-housing-utility-meter",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "說清楚是電表箱而非表盤；中文區分地圖標示與實際安裝。"
+  },
+  {
+    "qid": "callout-fee-charge-for-service-worker-visit-20261212-1630",
+    "senseId": "callout fee:charge-for-service-worker-visit",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "到場費不含零件與工資；標示英式拼用及常見美式對應。"
+  },
+  {
+    "qid": "public-notice-announcement-for-general-public-20261212-1630",
+    "senseId": "public notice:announcement-for-general-public",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "廣場和公布新路名都是對不特定民眾的公告。"
+  },
+  {
+    "qid": "public-advisory-official-information-or-guidance-to-public-20261212-1630",
+    "senseId": "public advisory:official-information-or-guidance-to-public",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "建議改行程或留在步道，明確與通用公告及緊急警報區隔。"
+  },
+  {
+    "qid": "emergency-alert-urgent-message-about-immediate-risk-20261212-1630",
+    "senseId": "emergency alert:urgent-message-about-immediate-risk",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "警報與週報、活動通知、一般天氣摘要不同；補清楚迫切危險。"
+  },
+  {
+    "qid": "public-information-officer-official-responsible-for-public-communications-20261212-1630",
+    "senseId": "public information officer:official-responsible-for-public-communications",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "市府聯絡記者是職責；限定詞及中文職稱更自然。"
+  },
+  {
+    "qid": "put-the-bins-out-place-waste-bins-for-collection-20261212-1630",
+    "senseId": "put the bins out:place-waste-bins-for-collection",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "保留常見英式生活用語，註明美式常用說法；清運前拿出去不是洗桶。"
+  },
+  {
+    "qid": "at-the-curb-beside-the-edge-of-the-street-20261212-1630",
+    "senseId": "at the curb:beside-the-edge-of-the-street",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "以台灣自然中文說路邊靠人行道；保留英式拼法。"
+  },
+  {
+    "qid": "bulky-waste-large-unwanted-items-20261212-1630",
+    "senseId": "bulky waste:large-unwanted-items",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "衣櫃、床架、沙發椅因體積歸這一類，並非包材或餐廚垃圾。"
+  },
+  {
+    "qid": "bottle-bank-public-container-for-glass-recycling-20261212-1630",
+    "senseId": "bottle bank:public-container-for-glass-recycling",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "英式用語已註；玻璃限定投口和其他回收容器可區分。"
+  },
+  {
+    "qid": "recycling-stream-category-of-materials-for-recycling-20261212-1630",
+    "senseId": "recycling stream:category-of-materials-for-recycling",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "用「回收類別」或「回收處理管道」代替生硬的回收物流。"
+  },
+  {
+    "qid": "take-back-scheme-program-for-returning-used-products-20261212-1630",
+    "senseId": "take-back scheme:program-for-returning-used-products",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "商家收回用過的產品或包材；不重複把免消費當所有計畫的必然規則。"
+  },
+  {
+    "qid": "deposit-return-scheme-refund-program-for-empty-containers-20261212-1630",
+    "senseId": "deposit return scheme:refund-program-for-empty-containers",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "擴充押金退回的題幹線索；不是一般折扣。"
+  },
+  {
+    "qid": "transfer-station-waste-consolidation-site-20261212-1630",
+    "senseId": "transfer station:waste-consolidation-site",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "廢棄物義在此為集中換車再送，修正「改裝」誤導。"
+  },
+  {
+    "qid": "waste-diversion-keeping-material-out-of-disposal-20261212-1630",
+    "senseId": "waste diversion:keeping-material-out-of-disposal",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "垃圾不進最終處置場的分流，和清掃撿拾不同。"
+  },
+  {
+    "qid": "mixed-waste-different-discarded-materials-collected-together-20261212-1630",
+    "senseId": "mixed waste:different-discarded-materials-collected-together",
+    "batch": "1630",
+    "status": "approved_as_is",
+    "reason": "同一容器混了材質，判為未分類的混合廢棄物。"
+  },
+  {
+    "qid": "no-questions-asked-without-demanding-explanation-20261212-1630",
+    "senseId": "no questions asked:without-demanding-explanation",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "改用自然慣用的逗點附語；換圖書證者稱館員，工具站譯名一致。"
+  },
+  {
+    "qid": "as-good-as-new-in-condition-like-new-20261212-1630",
+    "senseId": "as good as new:in-condition-like-new",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "將干擾項改成各題都不合理，攝影器材和鋼琴各有修復線索。"
+  },
+  {
+    "qid": "give-a-second-life-make-useful-again-20261212-1630",
+    "senseId": "give a second life:make-useful-again",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "更正第一題把架子錯解為球網。"
+  },
+  {
+    "qid": "make-do-and-mend-reuse-repair-instead-of-buying-20261212-1630",
+    "senseId": "make do and mend:reuse-repair-instead-of-buying",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "保留修舊不買新用法；標註英式常見標語。"
+  },
+  {
+    "qid": "free-to-a-good-home-available-free-to-suitable-new-owner-20261212-1630",
+    "senseId": "free to a good home:available-free-to-suitable-new-owner",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "贈物而非拍賣、借用及保留；修正登記和合適的生硬譯法。"
+  },
+  {
+    "qid": "put-to-good-use-use-something-usefully-20261212-1630",
+    "senseId": "put to good use:use-something-usefully",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "短例換主詞避免捐了工具又要求捐者在場使用；分題解說。"
+  },
+  {
+    "qid": "a-new-lease-of-life-renewed-usefulness-or-energy-20261212-1630",
+    "senseId": "a new lease of life:renewed-usefulness-or-energy",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "改第一題錯引用校舍，標明英美介系詞不同並排除同時可能發生的干擾項。"
+  },
+  {
+    "qid": "right-to-repair-ability-to-repair-owned-products-20261212-1630",
+    "senseId": "right to repair:ability-to-repair-owned-products",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "重點是已購產品可自己修或委託，不限於屋主，修正名詞。"
+  },
+  {
+    "qid": "repair-cafe-community-event-offering-repair-help-20261212-1630",
+    "senseId": "repair cafe:community-event-offering-repair-help",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "用戶帶物來、志工協助修理，中文用維修聚會並標示重音字元。"
+  },
+  {
+    "qid": "a-sense-of-ownership-feeling-of-responsibility-for-something-20261212-1630",
+    "senseId": "a sense of ownership:feeling-of-responsibility-for-something",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "學生和住戶的解說分開，指出參與決策後的維護責任。"
+  },
+  {
+    "qid": "end-up-in-landfill-be-disposed-of-at-waste-site-20261212-1630",
+    "senseId": "end up in landfill:be-disposed-of-at-waste-site",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "保留英式無冠詞並標示美式；兩題理由分開且排除非掩埋合理去向。"
+  },
+  {
+    "qid": "out-with-the-old-remove-old-things-or-practices-20261212-1630",
+    "senseId": "out with the old:remove-old-things-or-practices",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "舊燈與舊壁紙分開解說，短例加上合適直接引語標點。"
+  },
+  {
+    "qid": "on-the-scrap-heap-discarded-or-treated-as-useless-20261212-1630",
+    "senseId": "on the scrap heap:discarded-or-treated-as-useless",
+    "batch": "1630",
+    "status": "approved_amended",
+    "reason": "實物淘汰和提案報廢分開解說，「永久擱置」改為徹底放棄。"
+  }
+]
