@@ -11270,7 +11270,325 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 歷史內容複審：只修正有歧義或線索不足的題目。
+const focusedLiveReview1415 = {
+  "a glass of tap water:glass-of-water-from-tap": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The waiter brought ___ straight from the kitchen faucet instead of a bottle.",
+        "translation": "服務生直接用廚房水龍頭接了一杯自來水過來，沒有拿瓶裝水。",
+        "reason": "水是直接從水龍頭接的，而不是瓶裝水。"
+      },
+      "cloze": {
+        "sentence": "Please skip the fridge and the kettle. Could I have ___ filled straight from that kitchen faucet?",
+        "translation": "先不用拿冰箱的飲料，也不用煮水。可以直接從廚房那個水龍頭接一杯自來水給我嗎？",
+        "reason": "指定從廚房水龍頭直接接水，並排除冰箱裡的飲料和用熱水泡的茶。",
+        "reviewedOptions": [
+          [
+            "a bottle of mineral water",
+            "一瓶礦泉水"
+          ],
+          [
+            "a can of cola",
+            "一罐可樂"
+          ],
+          [
+            "a cup of tea",
+            "一杯茶"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "a bottle of mineral water",
+            "一瓶礦泉水",
+            "瓶裝礦泉水不是直接從廚房水龍頭接的。"
+          ],
+          [
+            "a can of cola",
+            "一罐可樂",
+            "可樂不是從廚房水龍頭接出的飲用水。"
+          ],
+          [
+            "a cup of tea",
+            "一杯茶",
+            "茶還需沖泡，題目直接要求從水龍頭接水。"
+          ]
+        ]
+      }
+    }
+  },
+  "criticize": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The reviewer used three specific examples to ___ the book's confusing ending.",
+        "translation": "評論者用三個具體例子批評這本書令人困惑的結局。",
+        "reason": "指出結局令人困惑是提出負面評價。"
+      },
+      "cloze": {
+        "sentence": "The reviewer explained three ways the ending contradicted the earlier chapters in order to ___ the decision to end the story there.",
+        "translation": "評論者指出結局和前面章節有三處矛盾，藉此批評故事收在這裡的決定。",
+        "reason": "指出結局的不合理之處，目的是給予負面評價。",
+        "reviewedOptions": [
+          [
+            "praise",
+            "讚揚"
+          ],
+          [
+            "translate",
+            "翻譯"
+          ],
+          [
+            "omit",
+            "省略"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "praise",
+            "讚揚",
+            "指出前後互相矛盾是在做負面評價，不是在讚揚。"
+          ],
+          [
+            "translate",
+            "翻譯",
+            "評論者沒有轉換語言，而是指出故事安排的問題。"
+          ],
+          [
+            "omit",
+            "省略",
+            "評論者明確談到結局，並未略過它。"
+          ]
+        ]
+      }
+    }
+  },
+  "opt": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Applicants can ___ to receive their results by email rather than by post.",
+        "translation": "申請人可以選擇用電子郵件而非郵寄收取結果。",
+        "reason": "在電郵和紙本郵寄之間做選擇；常見搭配為 opt to。"
+      },
+      "cloze": {
+        "sentence": "People who prefer email can check a box and ___ to receive their results electronically instead of by regular mail.",
+        "translation": "想用電子郵件的人可以勾選方框，選擇以電子方式收取結果，而不是等紙本郵寄。",
+        "reason": "opt to 表示主動選擇做某件事，勾選方框是在選擇收件方式。",
+        "reviewedOptions": [
+          [
+            "refuse",
+            "拒絕"
+          ],
+          [
+            "forget",
+            "忘記"
+          ],
+          [
+            "pretend",
+            "假裝"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "refuse",
+            "拒絕",
+            "勾選電子郵件是同意這種寄送方式，不是拒收結果。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "題目說的是做選擇，不是忘記如何收取結果。"
+          ],
+          [
+            "pretend",
+            "假裝",
+            "勾選是真正改變寄送方式，不是裝作有收取。"
+          ]
+        ]
+      }
+    }
+  },
+  "simulation": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Before the new bus routes opened, planners used a computer ___ to estimate travel times.",
+        "translation": "新公車路線啟用前，規劃人員用電腦模擬來估算車程。",
+        "reason": "尚未開通，因此先以電腦仿照實際運行。"
+      },
+      "cloze": {
+        "sentence": "In a computer ___, animated buses moved through a model city and obeyed its traffic lights. Planners used the model to test a route that did not exist yet.",
+        "translation": "在電腦模擬中，動畫公車在模型城市裡依紅綠燈號行駛。規劃人員用這個模型測試尚未開通的路線。",
+        "reason": "程式重現尚未開通的公車路線和行駛過程，不只是把資料列成表格。",
+        "reviewedOptions": [
+          [
+            "spreadsheet",
+            "試算表"
+          ],
+          [
+            "receipt",
+            "收據"
+          ],
+          [
+            "recording",
+            "錄音"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "spreadsheet",
+            "試算表",
+            "試算表用來整理和計算欄位資料；這裡指整個會重現運作的電腦模型。"
+          ],
+          [
+            "receipt",
+            "收據",
+            "收據是交易證明，不會重現公車的行駛情況。"
+          ],
+          [
+            "recording",
+            "錄音",
+            "錄音不會模擬一條尚不存在的路線。"
+          ]
+        ]
+      }
+    }
+  },
+  "outdoor": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The café closed its ___ seating when heavy rain began to fall.",
+        "translation": "下起大雨時，咖啡館關閉了戶外座位區。",
+        "reason": "會直接受到降雨影響的是戶外座位。"
+      },
+      "cloze": {
+        "sentence": "The menu divides tables by location only: indoor tables inside the café and ___ tables in the open courtyard.",
+        "translation": "菜單只依位置把桌位分成兩類：咖啡館內的室內桌位，以及露天庭院的戶外桌位。",
+        "reason": "題幹限定按室內或室外的位置區分，不是按訂位或桌椅種類。",
+        "reviewedOptions": [
+          [
+            "indoor",
+            "室內的"
+          ],
+          [
+            "reserved",
+            "已預訂的"
+          ],
+          [
+            "folding",
+            "折疊式的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "indoor",
+            "室內的",
+            "露天庭院不在室內。"
+          ],
+          [
+            "reserved",
+            "已預訂的",
+            "是否有人訂位不能區分室外和室內。"
+          ],
+          [
+            "folding",
+            "折疊式的",
+            "能不能摺疊是桌椅的構造，不是桌位所在的位置。"
+          ]
+        ]
+      }
+    }
+  },
+  "neutralization": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ of the acidic solution was confirmed when its pH rose to seven after adding a base.",
+        "translation": "加入鹼後，酸性溶液的 pH 升到七，證實中和作用已發生。",
+        "reason": "酸性溶液加入鹼並達到中性，描述的是中和。"
+      },
+      "cloze": {
+        "sentence": "The chemistry animation shows hydrochloric acid and sodium hydroxide reacting to give a salt and water. This acid–base process is called ___.",
+        "translation": "化學動畫顯示鹽酸和氫氧化鈉反應，形成鹽和水。這種酸鹼反應叫作中和作用。",
+        "reason": "這裡依酸與鹼反應、形成鹽和水來判斷；不是把 pH 等於 7 當作所有中和反應的定義。",
+        "reviewedOptions": [
+          [
+            "evaporation",
+            "蒸發"
+          ],
+          [
+            "filtration",
+            "過濾"
+          ],
+          [
+            "condensation",
+            "凝結"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "evaporation",
+            "蒸發",
+            "蒸發是液體變成氣體；題目描述酸與鹼起反應。"
+          ],
+          [
+            "filtration",
+            "過濾",
+            "過濾是把成分分開，這裡則產生了鹽和水。"
+          ],
+          [
+            "condensation",
+            "凝結",
+            "凝結是氣體變成液體，不是題目的酸鹼反應。"
+          ]
+        ]
+      }
+    }
+  },
+  "outpatient": {
+    "quiz": {
+      "meaning": {
+        "sentence": "As an ___, she received treatment at the hospital and went home the same day.",
+        "translation": "她是門診病人，在醫院接受治療後當天便回家。",
+        "reason": "接受治療但不必留院過夜。"
+      },
+      "cloze": {
+        "sentence": "She booked a clinic appointment for treatment and was never admitted to the hospital. She was treated as an ___.",
+        "translation": "她預約了門診接受治療，全程沒有辦理住院，因此她是門診病人。",
+        "reason": "線索是接受治療但沒有住院，不只是同一天離開醫院。",
+        "reviewedOptions": [
+          [
+            "inpatient",
+            "住院病人"
+          ],
+          [
+            "visitor",
+            "訪客"
+          ],
+          [
+            "paramedic",
+            "緊急救護員"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "inpatient",
+            "住院病人",
+            "住院病人會辦理入院，題目明確說沒有住院。"
+          ],
+          [
+            "visitor",
+            "訪客",
+            "她預約來接受治療，不是來探望病人。"
+          ],
+          [
+            "paramedic",
+            "緊急救護員",
+            "緊急救護員是提供救護的人；她是接受治療的人。"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1415,senseKey(w)) ? {...w,...focusedLiveReview1415[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
