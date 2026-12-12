@@ -1,0 +1,794 @@
+[
+  {
+    "id": "q-20261212-0230-fish-tank-lid:main",
+    "senseId": "fish tank lid:main",
+    "meaning": {
+      "sentence": "Mia lifted the ___ to reach the water, then lowered it into place.",
+      "translation": "米雅掀開魚缸蓋，好伸手碰到水，再把蓋子放回原位。",
+      "reason": "掀開再放回魚缸上方，說的是蓋子。"
+    },
+    "cloze": {
+      "sentence": "The cover across the very top of the aquarium cracked. We ordered a new ___ rather than replacing the whole aquarium.",
+      "translation": "魚缸最上方的蓋子裂了。我們訂了新的魚缸蓋，不必整缸換掉。",
+      "reason": "只換魚缸頂部的蓋子，不是底座、側壁或側邊的溫度計。"
+    },
+    "other": [
+      [
+        "tank stand",
+        "魚缸底座"
+      ],
+      [
+        "side panel",
+        "側板"
+      ],
+      [
+        "room thermometer",
+        "室內溫度計"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-clear-tank-water:main",
+    "senseId": "clear tank water:main",
+    "meaning": {
+      "sentence": "From one side of the glass, Ava read a sign on the other side through the ___.",
+      "translation": "艾娃隔著一整缸清澈的水，看清楚了另一側的牌子。",
+      "reason": "能看見另一側的文字，表示水清澈。"
+    },
+    "cloze": {
+      "sentence": "The guide could see every pebble at the bottom through the ___; there was nothing in the water to blur the view.",
+      "translation": "導覽員透過清澈的魚缸水看清了底部每一顆小石頭，水裡沒有東西遮擋視線。",
+      "reason": "看得清楚，不是混濁、泡沫多或有大量沉積物的水。"
+    },
+    "other": [
+      [
+        "cloudy tank water",
+        "混濁的魚缸水"
+      ],
+      [
+        "foamy water",
+        "起泡的水"
+      ],
+      [
+        "muddy water",
+        "泥濘混濁的水"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-swim-to-the-surface:main",
+    "senseId": "swim to the surface:main",
+    "meaning": {
+      "sentence": "We watched the fish ___ to reach an insect on top of the water.",
+      "translation": "我們看著那條魚游到水面，去吃浮在上面的昆蟲。",
+      "reason": "昆蟲在水最上面，魚得游到水面才碰得到。"
+    },
+    "cloze": {
+      "sentence": "The turtle was low in the pool when it needed air. We saw it ___ and lift its nose into the air.",
+      "translation": "烏龜原本在池子底下，需要換氣時，我們看見牠游到水面，把鼻子露出水面。",
+      "reason": "從深處游向空氣交界，不是沉底、貼岸或停在水下。"
+    },
+    "other": [
+      [
+        "sink to the bottom",
+        "沉到水底"
+      ],
+      [
+        "swim along the bank",
+        "沿岸游"
+      ],
+      [
+        "stay underwater",
+        "待在水下"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-hide-under-a-rock:main",
+    "senseId": "hide under a rock:main",
+    "meaning": {
+      "sentence": "When the bird flew over, the lizard ran off to ___ where the bird could not see it.",
+      "translation": "鳥飛過時，蜥蜴跑去躲在石頭下面，讓鳥看不到牠。",
+      "reason": "要藏的是在石頭底下，不是停在裸露處。"
+    },
+    "cloze": {
+      "sentence": "The beetle vanished from view when a bird landed nearby. It went to ___ by squeezing beneath a flat stone.",
+      "translation": "鳥落在附近時，甲蟲一下就不見了。牠鑽到一塊扁石底下躲了起來。",
+      "reason": "beneath a stone 是位置線索，排除其他開放位置。"
+    },
+    "other": [
+      [
+        "sit on the rock",
+        "坐在石頭上"
+      ],
+      [
+        "cross the path",
+        "穿過小路"
+      ],
+      [
+        "climb a branch",
+        "爬上樹枝"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-a-small-fishing-net:main",
+    "senseId": "a small fishing net:main",
+    "meaning": {
+      "sentence": "The staff member used ___ with a short handle to lift a fish from a shallow bucket.",
+      "translation": "工作人員用一把短柄的小撈網，把魚從淺桶裡撈起來。",
+      "reason": "短柄加撈魚的功能描述小漁網。"
+    },
+    "cloze": {
+      "sentence": "Carry ___ on the short walk to the pond. It must let water drain through its mesh but be light enough to use with one hand.",
+      "translation": "去池塘的路不遠，帶一把小漁網。網眼要能讓水流出去，還要輕到可以單手操作。",
+      "reason": "同時有網眼、能瀝水又小而輕，其他物件不符。"
+    },
+    "other": [
+      [
+        "a heavy anchor",
+        "一支沉重的錨"
+      ],
+      [
+        "a sealed jar",
+        "一個密封罐"
+      ],
+      [
+        "a solid tray",
+        "一個實心托盤"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-aquarium-thermometer:main",
+    "senseId": "aquarium thermometer:main",
+    "meaning": {
+      "sentence": "The keeper read the temperature of the water on an ___.",
+      "translation": "飼育員用魚缸溫度計查看水溫。",
+      "reason": "測的是水溫，所以是固定於魚缸的溫度計。"
+    },
+    "cloze": {
+      "sentence": "We were not testing the room or the water level. The only number we needed was how warm the water was, so we checked the ___.",
+      "translation": "我們不是要測室溫或水位，只想知道水有多暖，因此查看了魚缸溫度計。",
+      "reason": "how warm the water 排除水量、照明、濾水等功能。"
+    },
+    "other": [
+      [
+        "water level gauge",
+        "水位計"
+      ],
+      [
+        "tank light",
+        "魚缸燈"
+      ],
+      [
+        "filter cartridge",
+        "濾芯"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-partial-water-change:main",
+    "senseId": "partial water change:main",
+    "meaning": {
+      "sentence": "We did a ___, taking out a few liters and leaving the rest in the aquarium.",
+      "translation": "我們只換了一部分的水，抽出幾公升，其他的留在缸裡。",
+      "reason": "只清除並換掉少量，並非將整缸排空。"
+    },
+    "cloze": {
+      "sentence": "The lesson called for keeping most of the original water and replacing only one fifth with fresh water. That counts as a ___.",
+      "translation": "課堂要求保留大部分原來的水，只用新水替換五分之一。這算是局部換水。",
+      "reason": "只換五分之一，排除整缸換水、單純補蒸發水量及洗缸壁。"
+    },
+    "other": [
+      [
+        "full water change",
+        "整缸換水"
+      ],
+      [
+        "water top-up",
+        "加水補足"
+      ],
+      [
+        "glass cleaning",
+        "清洗玻璃"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-aquarium-gravel:main",
+    "senseId": "aquarium gravel:main",
+    "meaning": {
+      "sentence": "Small rounded stones formed a layer of ___ at the bottom of the display tank.",
+      "translation": "展示魚缸底部鋪著一層圓滑的小礫石。",
+      "reason": "小石頭成層鋪底，就是魚缸底礫石。"
+    },
+    "cloze": {
+      "sentence": "The model called for pea-sized, loose stones under the ornaments, not fine sand or a single slab. Put the ___ on the floor of the tank.",
+      "translation": "這個模型要在擺飾下鋪豌豆大小的散石，不用細沙，也不用整片厚板。把小礫石鋪在缸底。",
+      "reason": "豌豆大小的多顆石頭與細沙、板材、濾棉不同。"
+    },
+    "other": [
+      [
+        "fine sand",
+        "細沙"
+      ],
+      [
+        "stone slab",
+        "石板"
+      ],
+      [
+        "filter sponge",
+        "過濾海綿"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-free-floating-plants:main",
+    "senseId": "free-floating plants:main",
+    "meaning": {
+      "sentence": "The ___ moved with the current because they were not rooted in the gravel.",
+      "translation": "這些自由漂浮的水生植物會隨水流移動，因為沒有在底礫扎根。",
+      "reason": "隨水流移動且無底部根系，符合漂浮植物。"
+    },
+    "cloze": {
+      "sentence": "For the display, use living ___ that stay at the surface without being attached to either the rocks or the tank bottom.",
+      "translation": "展示要用活的漂浮水草，浮在水面，不固定在石頭或缸底上。",
+      "reason": "活植物浮在水面且沒有固定，排除沉底、有根和人工擺飾。"
+    },
+    "other": [
+      [
+        "rooted pond plants",
+        "有根的池塘植物"
+      ],
+      [
+        "submerged ornaments",
+        "水下擺飾"
+      ],
+      [
+        "plastic leaves",
+        "塑膠葉片"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-tank-divider:main",
+    "senseId": "tank divider:main",
+    "meaning": {
+      "sentence": "A clear ___ split the aquarium into two sections without hiding either half.",
+      "translation": "一片透明的魚缸隔板把缸內分成兩個區域，而兩邊都看得見。",
+      "reason": "split into two sections 描述隔板的功能。"
+    },
+    "cloze": {
+      "sentence": "Both sides must share the same aquarium but stay physically apart. Slide the ___ vertically into the middle slot.",
+      "translation": "兩邊必須共用同一個魚缸，但實際上要隔開。請把魚缸隔板直立插進中間的槽。",
+      "reason": "要直立插入中間分隔，並非蓋上、墊底或照明。"
+    },
+    "other": [
+      [
+        "tank lid",
+        "魚缸蓋"
+      ],
+      [
+        "bottom mat",
+        "底墊"
+      ],
+      [
+        "light strip",
+        "燈條"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-schooling-fish:main",
+    "senseId": "schooling fish:main",
+    "meaning": {
+      "sentence": "The ___ moved across the reef in a compact group, matching each other's speed and direction.",
+      "translation": "那群習慣結伴的魚游過礁石時靠得很緊，速度和方向一致。",
+      "reason": "集體協調游動是 schooling 的核心。"
+    },
+    "cloze": {
+      "sentence": "These fish rarely travel alone. In open water they form tight, coordinated groups, which is why the guide calls them ___.",
+      "translation": "這種魚很少單獨行動。在開闊水域會緊密、協調地一起游，所以導覽員稱牠們為群游魚。",
+      "reason": "成套線索是游動模式，而不是覓食深度、活躍時段或獨游行為。"
+    },
+    "other": [
+      [
+        "solitary fish",
+        "獨游魚"
+      ],
+      [
+        "bottom feeders",
+        "底棲覓食魚"
+      ],
+      [
+        "nocturnal fish",
+        "夜間活躍的魚"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-nitrifying-bacteria:main",
+    "senseId": "nitrifying bacteria:main",
+    "meaning": {
+      "sentence": "The worksheet identified ___ as microbes that help convert ammonia to nitrate in water.",
+      "translation": "講義中說，硝化細菌是在水中協助把氨轉成硝酸鹽的微生物。",
+      "reason": "以進行硝化反應的作用區分。"
+    },
+    "cloze": {
+      "sentence": "Ammonia becomes nitrite and then nitrate in this diagram. The key credits ___ with carrying out the two steps.",
+      "translation": "圖中，氨先變成亞硝酸鹽，再變成硝酸鹽。圖例說這兩步由硝化細菌完成。",
+      "reason": "氨到亞硝酸鹽再到硝酸鹽，是硝化，而非其他循環。"
+    },
+    "other": [
+      [
+        "denitrifying bacteria",
+        "反硝化細菌"
+      ],
+      [
+        "nitrogen-fixing bacteria",
+        "固氮細菌"
+      ],
+      [
+        "lactic acid bacteria",
+        "乳酸菌"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-quarantine-tank:main",
+    "senseId": "quarantine tank:main",
+    "meaning": {
+      "sentence": "The staff used a ___ to keep the new fish separate while they watched for signs of illness.",
+      "translation": "工作人員把新來的魚放進隔離缸，單獨觀察有沒有生病的跡象。",
+      "reason": "隔離與觀察新魚符合隔離缸的用途。"
+    },
+    "cloze": {
+      "sentence": "For this temporary observation period, the new arrival must be kept away from the other fish. Put it in the ___, not in any display or breeding space.",
+      "translation": "這段短期觀察期間，新來的魚不能和其他魚待在一起。把牠放在隔離缸，不是展示或繁殖的空間。",
+      "reason": "題幹明說暫時分開觀察，而非繁殖、展示或備水。"
+    },
+    "other": [
+      [
+        "display pool",
+        "展示池"
+      ],
+      [
+        "breeding tank",
+        "繁殖缸"
+      ],
+      [
+        "water storage barrel",
+        "儲水桶"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-ceramic-filter-media:main",
+    "senseId": "ceramic filter media:main",
+    "meaning": {
+      "sentence": "The filter held little porous clay rings sold as ___.",
+      "translation": "過濾器裡裝著市售的多孔陶瓷小環，也就是陶瓷濾材。",
+      "reason": "陶製的多孔環是陶瓷材質濾材。"
+    },
+    "cloze": {
+      "sentence": "This filter compartment takes solid porous pieces made from fired clay, not soft sponge or loose carbon. Add the ___.",
+      "translation": "這個過濾室要放燒製陶土做的多孔固體，不要放軟海綿或散裝活性碳。請放入陶瓷濾材。",
+      "reason": "材質和結構都已指定，只有陶瓷濾材正確。"
+    },
+    "other": [
+      [
+        "filter sponge",
+        "過濾海綿"
+      ],
+      [
+        "activated carbon",
+        "活性碳"
+      ],
+      [
+        "cotton padding",
+        "棉質墊材"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-dissolved-oxygen-level:main",
+    "senseId": "dissolved oxygen level:main",
+    "meaning": {
+      "sentence": "The graph showed the ___ in milligrams of oxygen per liter of water.",
+      "translation": "圖表的水中溶氧量以每公升水含多少毫克的氧表示。",
+      "reason": "明示量的是水中的氧氣濃度。"
+    },
+    "cloze": {
+      "sentence": "Record how much oxygen is dissolved in each liter of the sample, not the temperature or the salt content. Enter the number under ___.",
+      "translation": "記下每公升樣本溶了多少氧，不是溫度或鹽含量。請把數字填在水中溶氧量一欄。",
+      "reason": "只量水中溶解的氧，不是一般含鹽量、溫度或酸鹼度。"
+    },
+    "other": [
+      [
+        "water temperature",
+        "水溫"
+      ],
+      [
+        "salt concentration",
+        "鹽的濃度"
+      ],
+      [
+        "water pH",
+        "水的酸鹼值"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-surface-agitation:main",
+    "senseId": "surface agitation:main",
+    "meaning": {
+      "sentence": "The waterfall caused visible ___ where it struck the top of the pool, sending ripples out from the impact point.",
+      "translation": "小瀑布打在池面上，造成看得見的水面擾動，漣漪從落水點往外散開。",
+      "reason": "描述水面表層擾動與波紋，而不是池底情況。"
+    },
+    "cloze": {
+      "sentence": "The bottom of the tank looked still, but the returning water kept making ripples right at the top. Those waves are evidence of ___.",
+      "translation": "魚缸底部看起來平靜，但回流水不斷在最上層激起小波紋。這些波紋顯示有水面擾動。",
+      "reason": "波動只在最上層，並非底部水流、水位下降或玻璃變形。"
+    },
+    "other": [
+      [
+        "bottom current",
+        "底層水流"
+      ],
+      [
+        "water loss",
+        "水量流失"
+      ],
+      [
+        "glass distortion",
+        "玻璃變形"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-carbonate-hardness:main",
+    "senseId": "carbonate hardness:main",
+    "meaning": {
+      "sentence": "The chart listed ___ in a column marked KH, beside a separate column for general hardness.",
+      "translation": "表格把碳酸鹽硬度列在標有 KH 的欄位，旁邊另有一欄是總硬度。",
+      "reason": "KH 在這張水族表標示碳酸鹽硬度，不是 GH。"
+    },
+    "cloze": {
+      "sentence": "The worksheet prints KH next to the blank for this reading; it is not the GH or pH entry. Write the result for ___ in that blank.",
+      "translation": "這項讀值的空格旁印著 KH，不是 GH 或 pH 欄。把碳酸鹽硬度的結果填在這裡。",
+      "reason": "KH 標籤固定指向此讀值，別與一般硬度及 pH 混淆。"
+    },
+    "other": [
+      [
+        "general hardness",
+        "總硬度"
+      ],
+      [
+        "water acidity",
+        "水的酸性"
+      ],
+      [
+        "water temperature",
+        "水溫"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-a-scoop-of-fish-food:main",
+    "senseId": "a scoop of fish food:main",
+    "meaning": {
+      "sentence": "Dad showed me ___ in the little spoon before he fed the fish.",
+      "translation": "爸爸餵魚前先給我看小勺子裡的一勺魚飼料。",
+      "reason": "勺子與餵魚描述一小勺魚食。"
+    },
+    "cloze": {
+      "sentence": "The cup contained only dry pellets meant for the fish, measured once with a small feeding spoon. It held ___.",
+      "translation": "杯子裡只有魚吃的乾飼料，用小餵食匙量了一勺。裡面是一小勺魚飼料。",
+      "reason": "量具與顆粒飼料同時符合，不是液體、碎石或魚網。"
+    },
+    "other": [
+      [
+        "a cup of water",
+        "一杯水"
+      ],
+      [
+        "a pinch of gravel",
+        "一小撮礫石"
+      ],
+      [
+        "a small fishing net",
+        "一把小撈網"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-cover-the-tank:main",
+    "senseId": "cover the tank:main",
+    "meaning": {
+      "sentence": "The caretaker asked me to ___ by putting a solid lid across the top.",
+      "translation": "管理員要我把一塊硬蓋放在魚缸上方，把魚缸蓋起來。",
+      "reason": "把蓋子放上是把缸蓋起來，而非在缸裡做事。"
+    },
+    "cloze": {
+      "sentence": "The water and decorations are already in place. Your only task is to put the lid back on and completely ___.",
+      "translation": "水和擺飾都放好了。你只要把蓋子蓋回去，把魚缸完整蓋好。",
+      "reason": "任務只需用蓋子遮住頂部，無關加水、擦玻璃或清空。"
+    },
+    "other": [
+      [
+        "fill the tank",
+        "把魚缸裝滿"
+      ],
+      [
+        "wipe the glass",
+        "擦玻璃"
+      ],
+      [
+        "empty the tank",
+        "清空魚缸"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-tiny-air-bubbles:main",
+    "senseId": "tiny air bubbles:main",
+    "meaning": {
+      "sentence": "A trail of ___ rose from the tube and burst at the water's surface.",
+      "translation": "一串細小的氣泡從管子往上冒，在水面破掉。",
+      "reason": "上浮並在水面破裂的空氣小泡，排除固體。"
+    },
+    "cloze": {
+      "sentence": "Look closely: the little clear spheres are pockets of air that grow as they rise and disappear at the top. Those are ___.",
+      "translation": "仔細看：這些透明小圓球是一小團團空氣，邊上浮邊變大，到水面就消失了。那就是細小的氣泡。",
+      "reason": "構成物是空氣，排除魚卵、碎石或固體碎屑。"
+    },
+    "other": [
+      [
+        "fish eggs",
+        "魚卵"
+      ],
+      [
+        "loose gravel",
+        "散落的小礫石"
+      ],
+      [
+        "bits of leaf",
+        "葉子碎屑"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-water-test-strip:main",
+    "senseId": "water test strip:main",
+    "meaning": {
+      "sentence": "The ___ had small squares that changed color after being dipped into the sample.",
+      "translation": "水質試紙上有幾個小方格，浸入樣水後會變色。",
+      "reason": "可接觸水樣並以色塊反應顏色，是水質試紙。"
+    },
+    "cloze": {
+      "sentence": "A paper strip with chemical pads gives us a color reading about the water. The item in the packet is a ___.",
+      "translation": "那張帶藥劑色塊的紙條能用顏色表示水質。包裝裡那件就是水質試紙。",
+      "reason": "指定帶試劑的條狀紙及顏色讀值，不是電子儀器、空瓶或濾棉。"
+    },
+    "other": [
+      [
+        "digital thermometer",
+        "數位溫度計"
+      ],
+      [
+        "sample bottle",
+        "採樣瓶"
+      ],
+      [
+        "filter pad",
+        "濾棉片"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-replace-the-filter-pad:main",
+    "senseId": "replace the filter pad:main",
+    "meaning": {
+      "sentence": "The instruction to ___ meant putting in a fresh piece of filter material, not just rinsing the old one.",
+      "translation": "指示要求更換濾棉片，也就是裝一片新的，不是只沖洗舊的。",
+      "reason": "inserting a new pad 指換濾棉片。"
+    },
+    "cloze": {
+      "sentence": "The old pad has been discarded. The instruction now is to ___ by sliding a fresh one into the same holder.",
+      "translation": "舊濾棉片已丟掉。現在要把一片新的滑進同一個架子，更換濾棉片。",
+      "reason": "要把新片裝入原位置，並非清洗玻璃、沖洗舊片或更換整台設備。"
+    },
+    "other": [
+      [
+        "clean the glass",
+        "清洗玻璃"
+      ],
+      [
+        "rinse the old pad",
+        "沖洗舊濾棉"
+      ],
+      [
+        "replace the whole filter",
+        "更換整台過濾器"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-hang-on-back-filter:main",
+    "senseId": "hang-on-back filter:main",
+    "meaning": {
+      "sentence": "The ___ hung from the back rim of the aquarium, with most of its case outside the glass.",
+      "translation": "外掛式過濾器掛在缸背上緣，外殼大部分都在玻璃外面。",
+      "reason": "固定在魚缸背緣且主體外掛，符合構造。"
+    },
+    "cloze": {
+      "sentence": "Choose the filter that clips over the tank's rear edge, not one that sits on the floor or under the stand. We need a ___.",
+      "translation": "選掛扣在魚缸背側邊緣的過濾器，不要放在缸底或櫃子下面的那種。我們要外掛式過濾器。",
+      "reason": "背緣外掛不同於缸底海綿、櫃下圓桶或底砂下過濾。"
+    },
+    "other": [
+      [
+        "sponge filter",
+        "海綿過濾器"
+      ],
+      [
+        "canister filter",
+        "圓桶過濾器"
+      ],
+      [
+        "undergravel filter",
+        "底砂過濾器"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  },
+  {
+    "id": "q-20261212-0230-filter-intake-guard:main",
+    "senseId": "filter intake guard:main",
+    "meaning": {
+      "sentence": "The ___ covered the hole where water entered the filter, stopping large bits of debris.",
+      "translation": "過濾器進水口護罩蓋住水流進過濾器的孔，擋住較大的碎屑。",
+      "reason": "water entered 指進水，護罩蓋孔而非改出水方向。"
+    },
+    "cloze": {
+      "sentence": "The small protective grate must snap over the opening that draws water in, not over the outlet. Fit the ___.",
+      "translation": "那塊小護網要扣在吸水進來的開口，不是出水口。請裝好過濾器進水口護罩。",
+      "reason": "只符合入口的防護格柵；出口零件、電源和水槽蓋不適用。"
+    },
+    "other": [
+      [
+        "outlet nozzle",
+        "出水噴嘴"
+      ],
+      [
+        "power cord",
+        "電源線"
+      ],
+      [
+        "tank cover",
+        "魚缸上蓋"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "18316a49eabf6388b17bb0261e31cd1a54a2fb6c",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T02:30:00Z"
+    }
+  }
+]
