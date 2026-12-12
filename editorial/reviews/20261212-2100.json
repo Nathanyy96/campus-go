@@ -1,0 +1,1878 @@
+[
+  {
+    "qid": "shift-leader-main-20261212-1900",
+    "senseId": "shift leader:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "收銀行動與代班調度都指到帶領當班人員，不是所有權。"
+  },
+  {
+    "qid": "work-a-double-main-20261212-1900",
+    "senseId": "work a double:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "接下一整班而且不是只補個零頭。"
+  },
+  {
+    "qid": "closing-duties-main-20261212-1900",
+    "senseId": "closing duties:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "打烊清潔、關鐵門及鎖門有別於開店檢查。"
+  },
+  {
+    "qid": "opening-checklist-main-20261212-1900",
+    "senseId": "opening checklist:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "看的是開門前的必做事項表，不是刷卡單。"
+  },
+  {
+    "qid": "till-count-main-20261212-1900",
+    "senseId": "till count:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "逐枚逐張清點、再與報表比對，兩題直接指到實際現金盤點。"
+  },
+  {
+    "qid": "cash-drawer-shortage-main-20261212-1900",
+    "senseId": "cash drawer shortage:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "帳實差額方向明確，與溢收對照有效。"
+  },
+  {
+    "qid": "blind-count-main-20261212-1900",
+    "senseId": "blind count:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "先點實物才看預期數字，跟預測區分。"
+  },
+  {
+    "qid": "paid-break-main-20261212-1900",
+    "senseId": "paid break:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "休息仍計薪，與無薪休息形成有效對照。"
+  },
+  {
+    "qid": "break-rotation-main-20261212-1900",
+    "senseId": "break rotation:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "兩人對調代表輪流休息制度，可獨立於錯開休息時段表述。"
+  },
+  {
+    "qid": "cover-the-counter-main-20261212-1900",
+    "senseId": "cover the counter:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "接手留守服務櫃檯，不是打烊；第一題原干擾項仍可在搬箱時做。"
+  },
+  {
+    "qid": "float-between-departments-main-20261212-1900",
+    "senseId": "float between departments:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "跨部門按需求支援，非固定崗位。"
+  },
+  {
+    "qid": "relief-worker-main-20261212-1900",
+    "senseId": "relief worker:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "正職暫離與復工前接手均符合代班身分。"
+  },
+  {
+    "qid": "schedule-change-notice-main-20261212-1900",
+    "senseId": "schedule change notice:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "通知列新舊上班時間，與費用或庫存無關。"
+  },
+  {
+    "qid": "unfilled-shift-main-20261212-1900",
+    "senseId": "unfilled shift:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "只有現有空缺尚未排到人，應避免冠詞直接排除近似選項。"
+  },
+  {
+    "qid": "leave-balance-main-20261212-1900",
+    "senseId": "leave balance:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "可用假額是扣除已用後的剩餘量。"
+  },
+  {
+    "qid": "leave-bank-main-20261212-1900",
+    "senseId": "leave bank:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "共享捐假池不同個人剩餘時數；原題 shared 不宜重複疊詞。"
+  },
+  {
+    "qid": "leave-accrual-main-20261212-1900",
+    "senseId": "leave accrual:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "應區分每期新增的休假時數與累計剩餘。"
+  },
+  {
+    "qid": "rostered-day-off-main-20261212-1900",
+    "senseId": "rostered day off:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "排班本身安排無班，並非送出請假申請。"
+  },
+  {
+    "qid": "annualized-hours-main-20261212-1900",
+    "senseId": "annualized hours:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "全年同一總額但各週不同；原冠詞給出拼字線索。"
+  },
+  {
+    "qid": "time-rounding-main-20261212-1900",
+    "senseId": "time rounding:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "四捨五入可向上向下，不把捨入誤當作一律減少。"
+  },
+  {
+    "qid": "full-availability-main-20261212-1900",
+    "senseId": "full availability:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "所有表列時段皆可上班，比週末可上班更完整。"
+  },
+  {
+    "qid": "preferred-hours-main-20261212-1900",
+    "senseId": "preferred hours:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "偏好和硬性限制分開；第二題改用正面句，避免比較結構的干擾。"
+  },
+  {
+    "qid": "minimum-shift-length-main-20261212-1900",
+    "senseId": "minimum shift length:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "物件是單班時數下限，不是每週上限。"
+  },
+  {
+    "qid": "cross-coverage-main-20261212-1900",
+    "senseId": "cross-coverage:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "跨組配置是相互支援制度，第二題原文 agreed to 無法接名詞。"
+  },
+  {
+    "qid": "workload-spike-main-20261212-1900",
+    "senseId": "workload spike:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "量的變化而非節奏，刪除 sudden 重複語意。"
+  },
+  {
+    "qid": "surge-staffing-main-20261212-1900",
+    "senseId": "surge staffing:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "為高峰短期補人，不同永久聘用或裁撤。"
+  },
+  {
+    "qid": "staggered-breaks-main-20261212-1900",
+    "senseId": "staggered breaks:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "不同員工在不同時間休息；本詞聚焦時間錯開，break rotation 聚焦輪流休息的制度。"
+  },
+  {
+    "qid": "availability-grid-main-20261212-1900",
+    "senseId": "availability grid:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "表先收集可用時段，不是排班結果。"
+  },
+  {
+    "qid": "labor-forecast-main-20261212-1900",
+    "senseId": "labor forecast:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "答案是需求預測，例句適合作為預算詞目的概念對照。"
+  },
+  {
+    "qid": "labor-budget-main-20261212-1900",
+    "senseId": "labor budget:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "薪資經費和設備經費分開，非估計需求。"
+  },
+  {
+    "qid": "timekeeping-system-main-20261212-1900",
+    "senseId": "timekeeping system:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "兩題分別以輸入和系統加總描述計時；短例精確顯示目標單數。"
+  },
+  {
+    "qid": "missing-punch-main-20261212-1900",
+    "senseId": "missing punch:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "漏一筆上下班打卡，而不是薪資重複。"
+  },
+  {
+    "qid": "timesheet-discrepancy-main-20261212-1900",
+    "senseId": "timesheet discrepancy:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "打卡紀錄和工時表相差時數，兩題一致。"
+  },
+  {
+    "qid": "callout-log-main-20261212-1900",
+    "senseId": "callout log:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "缺勤通報的紀錄本，不是指單一通知；原 called in absent 生硬。"
+  },
+  {
+    "qid": "tardiness-policy-main-20261212-1900",
+    "senseId": "tardiness policy:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "主管如何處理遲到及員工如何通報有別於請假流程。"
+  },
+  {
+    "qid": "return-to-work-meeting-main-20261212-1900",
+    "senseId": "return-to-work meeting:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "原 return-to-work meeting 名詞自然，譯文改用面談。"
+  },
+  {
+    "qid": "light-duties-main-20261212-1900",
+    "senseId": "light duties:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "較輕工作的重點是負擔較低，修改生硬 worked light duties。"
+  },
+  {
+    "qid": "absence-notification-main-20261212-1900",
+    "senseId": "absence notification:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "通知未到班並非通知需要上班的主管；避免冠詞洩題。"
+  },
+  {
+    "qid": "trigger-point-main-20261212-1900",
+    "senseId": "trigger point:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "數量或時數達指定門檻進入檢討，不是平均值。"
+  },
+  {
+    "qid": "buddy-shift-main-20261212-1900",
+    "senseId": "buddy shift:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "跟資深員工同班、邊做邊學，與觀察及獨班區分。"
+  },
+  {
+    "qid": "competency-sign-off-main-20261212-1900",
+    "senseId": "competency sign-off:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "正式確認可獨立作業，用簽核而不是頒發。"
+  },
+  {
+    "qid": "staff-locker-main-20261212-1900",
+    "senseId": "staff locker:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "個人物品上鎖且有編號，不會是公告欄。"
+  },
+  {
+    "qid": "staff-badge-main-20261212-1900",
+    "senseId": "staff badge:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "有照片和員工姓名的識別證，訪客地圖與鑰匙不成立。"
+  },
+  {
+    "qid": "staff-canteen-main-20261212-1900",
+    "senseId": "staff canteen:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "員工用餐與其他房間的用途對照明確。"
+  },
+  {
+    "qid": "staff-noticeboard-main-20261212-1900",
+    "senseId": "staff noticeboard:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "貼公告的員工場域，並非顧客可讀的時刻表。"
+  },
+  {
+    "qid": "staff-only-area-main-20261212-1900",
+    "senseId": "staff-only area:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "只有員工可進區域，英文門牌加引號更清楚。"
+  },
+  {
+    "qid": "spare-uniform-main-20261212-1900",
+    "senseId": "spare uniform:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "另一套工作服是臨時替換，非展示用。"
+  },
+  {
+    "qid": "name-badge-holder-main-20261212-1900",
+    "senseId": "name badge holder:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "原收據套也能保護透明卡片，換同型但不可能套卡的選項。"
+  },
+  {
+    "qid": "new-starter-main-20261212-1900",
+    "senseId": "new starter:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "剛到職而非離職；統一人名與釋義。"
+  },
+  {
+    "qid": "day-one-checklist-main-20261212-1900",
+    "senseId": "day-one checklist:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "到職首日不同年度考核；原兩題未明說首日，靠選項排除，補主線索。"
+  },
+  {
+    "qid": "till-training-main-20261212-1900",
+    "senseId": "till training:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "收銀操作及試用不動真帳，與操作設備以外的培訓區分。"
+  },
+  {
+    "qid": "training-record-main-20261212-1900",
+    "senseId": "training record:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "紀錄證明已接受訓練而非時程安排。"
+  },
+  {
+    "qid": "practice-register-main-20261212-1900",
+    "senseId": "practice register:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "專供模擬的收銀設備，不是操作正式付款終端。"
+  },
+  {
+    "qid": "shift-overlap-main-20261212-1900",
+    "senseId": "shift overlap:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "前後班同時值勤，有半小時交接而非空班。"
+  },
+  {
+    "qid": "opening-cover-main-20261212-1900",
+    "senseId": "opening cover:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "代班對應開店時間；cover 作人力搭配偏英式。"
+  },
+  {
+    "qid": "handover-note-main-20261212-1900",
+    "senseId": "handover note:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "留給下一班的是交班便條，不是逐一事件的口頭交接。"
+  },
+  {
+    "qid": "incident-handover-main-20261212-1900",
+    "senseId": "incident handover:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "交給接班人並包含未完事件進度；改寫克漏字避免單靠 an 排除兩項。"
+  },
+  {
+    "qid": "shift-summary-main-20261212-1900",
+    "senseId": "shift summary:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "一班摘要涵蓋各項工作，非交班單張事故細節。"
+  },
+  {
+    "qid": "close-the-register-main-20261212-1900",
+    "senseId": "close the register:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "關帳結束收銀時段，不等於打烊或關機；約束第一題避免其他操作也能成立。"
+  },
+  {
+    "qid": "till-roll-main-20261212-1900",
+    "senseId": "till roll:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "紙捲換入印表機，收據紙明示後不是墨匣。"
+  },
+  {
+    "qid": "coin-tube-main-20261212-1900",
+    "senseId": "coin tube:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "盛裝同尺寸硬幣，與硬幣紙捲或散放抽屜區分。"
+  },
+  {
+    "qid": "cash-up-sheet-main-20261212-1900",
+    "senseId": "cash-up sheet:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "結帳表包含清點、帳面和實際差額，和 till count 活動本身不同。"
+  },
+  {
+    "qid": "payout-slip-main-20261212-1900",
+    "senseId": "payout slip:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "收銀現金付款的憑證，與存入現金的存款單對照。"
+  },
+  {
+    "qid": "void-receipt-main-20261212-1900",
+    "senseId": "void receipt:main",
+    "batch": "1900",
+    "status": "approved_amended",
+    "reason": "收據為作廢交易留下紀錄，改寫刷入單品被誤當成整筆交易取消。"
+  },
+  {
+    "qid": "queue-marshal-main-20261212-1900",
+    "senseId": "queue marshal:main",
+    "batch": "1900",
+    "status": "approved_as_is",
+    "reason": "引導隊伍並保持動線暢通，非補貨或陳列。"
+  },
+  {
+    "qid": "towel-card-main-20261212-1930",
+    "senseId": "towel card:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "借毛巾的換領卡不同於支付和房卡；第二題「結清」改為登記歸還。"
+  },
+  {
+    "qid": "pool-towel-station-main-20261212-1930",
+    "senseId": "pool towel station:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "泳池毛巾領用點可和旅館大櫃檯區別；減少首題只有從配對字猜。"
+  },
+  {
+    "qid": "guest-laundry-room-main-20261212-1930",
+    "senseId": "guest laundry room:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "自助洗衣與代送洗淨不同；luggage store 改慣常 luggage storage room。"
+  },
+  {
+    "qid": "laundry-token-main-20261212-1930",
+    "senseId": "laundry token:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "兩題均需專用代幣；修正原先把沿庭院走回去譯為穿過。"
+  },
+  {
+    "qid": "lockbox-combination-main-20261212-1930",
+    "senseId": "lockbox combination:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "晚到自行拿鑰匙原句也可以只收房號，補保管盒線索。"
+  },
+  {
+    "qid": "key-return-slot-main-20261212-1930",
+    "senseId": "key return slot:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "鑰匙歸還是金屬匙投入指定口；不等同信箱。"
+  },
+  {
+    "qid": "spare-key-card-main-20261212-1930",
+    "senseId": "spare key card:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "是同房多一張、不只是通行票；詞頭加旅館房卡使用情境。"
+  },
+  {
+    "qid": "front-desk-extension-main-20261212-1930",
+    "senseId": "front desk extension:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "分機號碼與外線、Wi-Fi 密碼不同；首題補撥號用處。"
+  },
+  {
+    "qid": "privacy-latch-main-20261212-1930",
+    "senseId": "privacy latch:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "門從內側鎖扣限定隱私，不把 doorstop 說成相同門鎖。"
+  },
+  {
+    "qid": "connecting-door-main-20261212-1930",
+    "senseId": "connecting door:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "可從房間內直接通過；和相鄰客房位置不同。"
+  },
+  {
+    "qid": "adjoining-room-main-20261212-1930",
+    "senseId": "adjoining room:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "相鄰未必相通，原 an 幾乎送分；改兩題保留隔壁線索。"
+  },
+  {
+    "qid": "away-from-the-elevator-main-20261212-1930",
+    "senseId": "away from the elevator:main",
+    "batch": "1930",
+    "status": "held",
+    "reason": "away from the elevator 是 away from + 地點的透明替換；沒新增介詞用法，保留做住宿情境例句。"
+  },
+  {
+    "qid": "accessible-shower-main-20261212-1930",
+    "senseId": "accessible shower:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "無障礙較廣，不宣稱每種提供的部件都相同，也不借冠詞猜。"
+  },
+  {
+    "qid": "roll-in-shower-main-20261212-1930",
+    "senseId": "roll-in shower:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "輪椅直接進入，和一般便利設備或有凸門檻的淋浴區不同。"
+  },
+  {
+    "qid": "shower-bench-main-20261212-1930",
+    "senseId": "shower bench:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "耐水坐椅不是扶手、浴墊、肥皂盤；長譯可用淋浴椅。"
+  },
+  {
+    "qid": "bedding-set-main-20261212-1930",
+    "senseId": "bedding set:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "寢具成套且配色，排除毛巾、抹布、床架。"
+  },
+  {
+    "qid": "pillow-menu-main-20261212-1930",
+    "senseId": "pillow menu:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "枕頭清單可按高度、硬度、材質選，和早餐選單不同。"
+  },
+  {
+    "qid": "cot-sheet-main-20261212-1930",
+    "senseId": "cot sheet:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "照英式 cot 教嬰兒床；首題補床單是寶寶的小床用，不只說打翻牛奶。"
+  },
+  {
+    "qid": "shared-entrance-main-20261212-1930",
+    "senseId": "shared entrance:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "不同住戶使用同一入口，而非私有陽台／車庫，兩題線索夠。"
+  },
+  {
+    "qid": "guest-parking-pass-main-20261212-1930",
+    "senseId": "guest parking pass:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "訪客的車輛停放許可，中文不把門房說成私人房東。"
+  },
+  {
+    "qid": "guest-registration-book-main-20261212-1930",
+    "senseId": "guest registration book:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "手寫到訪、姓名和門禁記錄，補原簽名題目的辨識線索。"
+  },
+  {
+    "qid": "occupancy-cap-main-20261212-1930",
+    "senseId": "occupancy cap:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "指人數上限、不是天數或金額；兩題明示可住幾人。"
+  },
+  {
+    "qid": "common-room-reservation-main-20261212-1930",
+    "senseId": "common-room reservation:main",
+    "batch": "1930",
+    "status": "held",
+    "reason": "common-room reservation 是可自由以桌、會議室等空間替換 reservation 的一般組合，不當獨立詞條。"
+  },
+  {
+    "qid": "linen-exchange-main-20261212-1930",
+    "senseId": "linen exchange:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "可指流程也可指更換服務點；修正「必須」為依本題安排。"
+  },
+  {
+    "qid": "linen-inventory-main-20261212-1930",
+    "senseId": "linen inventory:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "作業盤點不同於庫存數量本身，範例涵蓋這項清點。"
+  },
+  {
+    "qid": "housekeeping-cart-main-20261212-1930",
+    "senseId": "housekeeping cart:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "裝房務布品、清潔品；輪子和避免來回搬是線索。"
+  },
+  {
+    "qid": "skip-housekeeping-main-20261212-1930",
+    "senseId": "skip housekeeping:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "是今天不必清掃，而不是拒絕所有房務用品；修中譯。"
+  },
+  {
+    "qid": "deep-clean-day-main-20261212-1930",
+    "senseId": "deep-clean day:main",
+    "batch": "1930",
+    "status": "held",
+    "reason": "deep-clean day 只是加任意排定日 day，無獨立穩定義；可歸入 deep clean／deep-cleaning。"
+  },
+  {
+    "qid": "room-turnaround-main-20261212-1930",
+    "senseId": "room turnaround:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "住宿業整備不是客人報到；明示退房後清掃補品的情境。"
+  },
+  {
+    "qid": "room-inspection-form-main-20261212-1930",
+    "senseId": "room inspection form:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "逐項確認房間狀況，燈和煙霧警報的題意清楚。"
+  },
+  {
+    "qid": "minibar-inventory-main-20261212-1930",
+    "senseId": "minibar inventory:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "盤點飲料與零食，中文兼顧盤點活動與庫存記錄。"
+  },
+  {
+    "qid": "complimentary-toiletries-main-20261212-1930",
+    "senseId": "complimentary toiletries:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "免費盥洗用品不是所有 complimentary 物品，維持適用範圍。"
+  },
+  {
+    "qid": "refillable-dispenser-main-20261212-1930",
+    "senseId": "refillable dispenser:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "專指可重複補液的容器，改自然台灣「補充式給皂器」等。"
+  },
+  {
+    "qid": "amenity-tray-main-20261212-1930",
+    "senseId": "amenity tray:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "擺旅館備品的盤；原 an 可露答案，改限定詞與中文「洗手台」。"
+  },
+  {
+    "qid": "vanity-kit-main-20261212-1930",
+    "senseId": "vanity kit:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "卸妝棉與棉棒對照牙刷牙膏組，中文標示「儀容用品組」。"
+  },
+  {
+    "qid": "dental-kit-main-20261212-1930",
+    "senseId": "dental kit:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "是專門口腔備品，第二題補牙膏線索避免 vanity kit 也可能包含牙刷。"
+  },
+  {
+    "qid": "guest-information-folder-main-20261212-1930",
+    "senseId": "guest information folder:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "資料夾收納住宿須知；消防疏散不應將一般停用電梯與大樓緊急疏散等同。"
+  },
+  {
+    "qid": "luggage-alcove-main-20261212-1930",
+    "senseId": "luggage alcove:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "壁龕為牆內向內凹位，台灣譯文以「行李凹位」學得懂為先。"
+  },
+  {
+    "qid": "folding-luggage-rack-main-20261212-1930",
+    "senseId": "folding luggage rack:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "收合與放上支撐帶是不同場景，但都清楚指折疊行李架。"
+  },
+  {
+    "qid": "luggage-cage-main-20261212-1930",
+    "senseId": "luggage cage:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "行李暫存網籠屬實體設備，英文不重複 wire 加題詞的 cage，中文統一。"
+  },
+  {
+    "qid": "baggage-hold-receipt-main-20261212-1930",
+    "senseId": "baggage hold receipt:main",
+    "batch": "1930",
+    "status": "held",
+    "reason": "baggage hold receipt 作旅館憑證不是自然穩定的常用說法；可放在以 luggage claim tag / baggage claim ticket 等慣用詞重置的語境，不硬塞為固定詞。"
+  },
+  {
+    "qid": "night-entrance-main-20261212-1930",
+    "senseId": "night entrance:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "非指緊急逃生口；晚間另開的門，兩個情境合理。"
+  },
+  {
+    "qid": "after-hours-arrival-main-20261212-1930",
+    "senseId": "after-hours arrival:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "抵達在櫃檯關閉後，不必等於已完成報到；修 an 提示及台灣用語。"
+  },
+  {
+    "qid": "door-code-reset-main-20261212-1930",
+    "senseId": "door code reset:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "密碼重設而非鑰匙複製；四個新數字不等於每一位都不同，改「新的四位數」。"
+  },
+  {
+    "qid": "room-folio-main-20261212-1930",
+    "senseId": "room folio:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "房號下收支的客房帳單，非旅客名錄／訂房行事曆。"
+  },
+  {
+    "qid": "incidentals-hold-main-20261212-1930",
+    "senseId": "incidentals hold:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "信用卡暫占額度、非扣款；加旅館雜費線索與取消冠詞捷徑。"
+  },
+  {
+    "qid": "room-charge-posting-main-20261212-1930",
+    "senseId": "room charge posting:main",
+    "batch": "1930",
+    "status": "held",
+    "reason": "room charge posting 原來的英文把操作名當施事者，詞組不宜獨立教；掛房帳應改由 charge it to the room / post the charge to the room 另行審核。"
+  },
+  {
+    "qid": "proof-of-stay-main-20261212-1930",
+    "senseId": "proof of stay:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "證明實際住宿而非已訂房，詳細內容因旅店而異，不誇稱特定格式。"
+  },
+  {
+    "qid": "room-move-main-20261212-1930",
+    "senseId": "room move:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "住宿中途換房，整筆訂房仍繼續，不和搬行李或退房混同。"
+  },
+  {
+    "qid": "courtesy-extension-main-20261212-1930",
+    "senseId": "courtesy extension:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "單語境既有「免費延長」概念，確認用「通融」而非保證免費。"
+  },
+  {
+    "qid": "amenity-fee-waiver-main-20261212-1930",
+    "senseId": "amenity fee waiver:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "設施費減免是費用被免收，非員工升等；改 an 題幹捷徑。"
+  },
+  {
+    "qid": "walk-in-guest-main-20261212-1930",
+    "senseId": "walk-in guest:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "未預訂就來問開房，兩個作用比預約已確認清楚。"
+  },
+  {
+    "qid": "stayover-service-main-20261212-1930",
+    "senseId": "stayover service:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "續住房務改善照舊的同一組客人，不是房間最後退換，翻譯自然。"
+  },
+  {
+    "qid": "do-not-disturb-hanger-main-20261212-1930",
+    "senseId": "do-not-disturb hanger:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "掛牌在門把而不是固定門上房號，措辭可提示常見同義用法。"
+  },
+  {
+    "qid": "room-safe-main-20261212-1930",
+    "senseId": "room safe:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "客房內貴重物品保險箱和床邊抽屜清楚。"
+  },
+  {
+    "qid": "blackout-blind-main-20261212-1930",
+    "senseId": "blackout blind:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "既有遮光窗簾是 curtain，本義清楚保留不同窗具種類 blind。"
+  },
+  {
+    "qid": "overbed-light-main-20261212-1930",
+    "senseId": "overbed light:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "強調固定在床的上方；修難懂的抽拉沙發床翻譯。"
+  },
+  {
+    "qid": "remote-holder-main-20261212-1930",
+    "senseId": "remote holder:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "架或盒專收遙控器、不是充電插座；「換台」常用。"
+  },
+  {
+    "qid": "bedside-switch-main-20261212-1930",
+    "senseId": "bedside switch:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "床邊開關控制燈與插座不同；用「翹板開關」自然。"
+  },
+  {
+    "qid": "bedside-socket-main-20261212-1930",
+    "senseId": "bedside socket:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "床邊供電插座，避免暗示所有圓形；修原長例鬧鐘和手機對象。"
+  },
+  {
+    "qid": "room-status-discrepancy-main-20261212-1930",
+    "senseId": "room status discrepancy:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "兩部門一房狀態不一致，非價格變動／續住，中文勿逐字疊句。"
+  },
+  {
+    "qid": "out-of-order-inventory-main-20261212-1930",
+    "senseId": "out-of-order inventory:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "住客使用中的房間不能列可售；此是停用客房，非通用存貨。"
+  },
+  {
+    "qid": "high-touch-surfaces-main-20261212-1930",
+    "senseId": "high-touch surfaces:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "擦拭常碰處的詞語日常到專業均可，中文將高接觸補清楚。"
+  },
+  {
+    "qid": "dwell-time-main-20261212-1930",
+    "senseId": "dwell time:main",
+    "batch": "1930",
+    "status": "approved_as_is",
+    "reason": "以標籤要求接觸持續時間為詞義，不提供依材料假定時長。"
+  },
+  {
+    "qid": "lost-property-register-main-20261212-1930",
+    "senseId": "lost-property register:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "原英句 in the register 修飾 found 容易讀成手套在登記簿裡；改成記錄地點。"
+  },
+  {
+    "qid": "folio-adjustment-main-20261212-1930",
+    "senseId": "folio adjustment:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "正確更正既有帳務項目，不重新訂房，中文不用「沖回」專語。"
+  },
+  {
+    "qid": "booking-cut-off-main-20261212-1930",
+    "senseId": "booking cut-off:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "訂房的截止時間、可能是團體房的保留期；加 cutoff 拼字。"
+  },
+  {
+    "qid": "master-folio-main-20261212-1930",
+    "senseId": "master folio:main",
+    "batch": "1930",
+    "status": "approved_amended",
+    "reason": "主帳匯總共同費用；與各房個人帳不同，第一題避免英語把付款等同掛帳。"
+  },
+  {
+    "qid": "covered-dish-main-20261212-2000",
+    "senseId": "covered dish:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "美式聚餐中所帶的一道分享餐點，不要求容器一定有蓋。"
+  },
+  {
+    "qid": "bring-a-dish-to-share-main-20261212-2000",
+    "senseId": "bring a dish to share:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "把一道菜帶到現場分食，與個人點餐區別。"
+  },
+  {
+    "qid": "serving-spoon-main-20261212-2000",
+    "senseId": "serving spoon:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "寬匙面分食，非小味匙或夾具。"
+  },
+  {
+    "qid": "serving-tongs-main-20261212-2000",
+    "senseId": "serving tongs:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "兩夾臂抓取，蔬果與麵包分開示例。"
+  },
+  {
+    "qid": "tasting-spoon-main-20261212-2000",
+    "senseId": "tasting spoon:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "少量試味而不是正式分餐。"
+  },
+  {
+    "qid": "hot-dish-carrier-main-20261212-2000",
+    "senseId": "hot dish carrier:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "隔熱提袋搬餐盤，不以維持安全溫度為例。"
+  },
+  {
+    "qid": "collapsible-food-cover-main-20261212-2000",
+    "senseId": "collapsible food cover:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "可開合網罩遮住食物，非容器。"
+  },
+  {
+    "qid": "salad-spinner-main-20261212-2000",
+    "senseId": "salad spinner:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "內籃旋轉去水，蔬菜與醬汁搭配清楚。"
+  },
+  {
+    "qid": "serving-board-main-20261212-2000",
+    "senseId": "serving board:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "餐桌陳列，不限材質必須木製。"
+  },
+  {
+    "qid": "cake-carrier-main-20261212-2000",
+    "senseId": "cake carrier:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "能提走整個蛋糕的盒子，扣具和深蓋線索明確。"
+  },
+  {
+    "qid": "salad-servers-main-20261212-2000",
+    "senseId": "salad servers:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "匙和叉成組，並非兩支分菜匙。"
+  },
+  {
+    "qid": "portion-scoop-main-20261212-2000",
+    "senseId": "portion scoop:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "等份舀取，與試味匙用途不同。"
+  },
+  {
+    "qid": "share-plate-main-20261212-2000",
+    "senseId": "share plate:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "餐點份量共享，另有 shareable plate 常見用法。"
+  },
+  {
+    "qid": "pantry-staple-main-20261212-2000",
+    "senseId": "pantry staple:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "長期備在廚房、可入多道菜。"
+  },
+  {
+    "qid": "date-label-main-20261212-2000",
+    "senseId": "date label:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "記日期非菜名；平行例證合理。"
+  },
+  {
+    "qid": "dish-label-main-20261212-2000",
+    "senseId": "dish label:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "標籤說明菜名／資訊，日期不是主要線索。"
+  },
+  {
+    "qid": "allergen-disclosure-main-20261212-2000",
+    "senseId": "allergen disclosure:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "告知含有哪些過敏原，只教詞義。"
+  },
+  {
+    "qid": "cross-contact-main-20261212-2000",
+    "senseId": "cross-contact:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "過敏原由物品轉移；保留中性示例，不提供防治做法。"
+  },
+  {
+    "qid": "portable-induction-hob-main-20261212-2000",
+    "senseId": "portable induction hob:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "感應電磁加熱及可搬移，英式 hob 注明。"
+  },
+  {
+    "qid": "wok-ring-main-20261212-2000",
+    "senseId": "wok ring:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "環架托住圓底鍋，比一般環形量具更明確。"
+  },
+  {
+    "qid": "pot-holder-main-20261212-2000",
+    "senseId": "pot holder:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "用來隔開熱鍋，不必宣稱某方法安全。"
+  },
+  {
+    "qid": "basting-brush-main-20261212-2000",
+    "senseId": "basting brush:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "刷子可刷醬也可和 pastry brush 交叉使用，不教二者必然異物。"
+  },
+  {
+    "qid": "bench-scraper-main-20261212-2000",
+    "senseId": "bench scraper:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "平面麵團分切或刮起，與碗刮板對照。"
+  },
+  {
+    "qid": "bowl-scraper-main-20261212-2000",
+    "senseId": "bowl scraper:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "軟刮板貼碗壁，與平載刮板不同。"
+  },
+  {
+    "qid": "dough-proofing-box-main-20261212-2000",
+    "senseId": "dough proofing box:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "用於發酵的環境；箱子不會自動讓麵包彼此分開。"
+  },
+  {
+    "qid": "oven-thermometer-main-20261212-2000",
+    "senseId": "oven thermometer:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "烤箱內實測的儀表，與表面轉鈕區別。"
+  },
+  {
+    "qid": "instant-read-thermometer-main-20261212-2000",
+    "senseId": "instant-read thermometer:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "讀得快不等於不需等穩定數值。"
+  },
+  {
+    "qid": "skewer-test-main-20261212-2000",
+    "senseId": "skewer test:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "籤檢查麵糊附著，非所有食品合格的指標。"
+  },
+  {
+    "qid": "rimmed-tray-main-20261212-2000",
+    "senseId": "rimmed tray:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "盤邊攔住液體，走廊例句補足旁邊桌面的脈絡。"
+  },
+  {
+    "qid": "leakproof-container-main-20261212-2000",
+    "senseId": "leakproof container:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "防內裝液體外漏，和阻隔空氣不同。"
+  },
+  {
+    "qid": "stackable-food-tubs-main-20261212-2000",
+    "senseId": "stackable food tubs:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "食物盒本身設計可堆疊，與通用收納箱不同。"
+  },
+  {
+    "qid": "airtight-seal-main-20261212-2000",
+    "senseId": "airtight seal:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "容器封口阻隔空氣，不只擋液體。"
+  },
+  {
+    "qid": "snap-lock-lid-main-20261212-2000",
+    "senseId": "snap-lock lid:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "扣片發出卡聲，與螺紋旋蓋不同。"
+  },
+  {
+    "qid": "nested-bowls-main-20261212-2000",
+    "senseId": "nested bowls:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "nested 已套入，不只是設計可以套入。"
+  },
+  {
+    "qid": "freezer-safe-tray-main-20261212-2000",
+    "senseId": "freezer-safe tray:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "托盤可放冷凍庫，不以衛生結果為例。"
+  },
+  {
+    "qid": "leftover-pickup-main-20261212-2000",
+    "senseId": "leftover pickup:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "聚餐後按安排領走剩食，時間角色一致。"
+  },
+  {
+    "qid": "take-home-container-main-20261212-2000",
+    "senseId": "take-home container:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "外帶盛裝餐點，兩題合理。"
+  },
+  {
+    "qid": "family-style-serving-main-20261212-2000",
+    "senseId": "family-style serving:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "共用盤自取，與各自分盤區隔。"
+  },
+  {
+    "qid": "prep-bowl-main-20261212-2000",
+    "senseId": "prep bowl:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "備妥成分暫盛於小碗，不等於正式餐盤。"
+  },
+  {
+    "qid": "batch-prep-main-20261212-2000",
+    "senseId": "batch prep:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "一次切備多次使用的份量，換成無保存暗示的例。"
+  },
+  {
+    "qid": "make-ahead-dish-main-20261212-2000",
+    "senseId": "make-ahead dish:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "事先準備，與臨時點餐不同。"
+  },
+  {
+    "qid": "prep-timeline-main-20261212-2000",
+    "senseId": "prep timeline:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "備料工作按時間排程，用詞自然。"
+  },
+  {
+    "qid": "cooking-station-main-20261212-2000",
+    "senseId": "cooking station:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "專門料理的工作區，不等於所有工作台都有爐具。"
+  },
+  {
+    "qid": "multifunction-cooker-main-20261212-2000",
+    "senseId": "multifunction cooker:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "同一設備可用多種烹調方式，不限於美式 slow cooker。"
+  },
+  {
+    "qid": "warming-drawer-main-20261212-2000",
+    "senseId": "warming drawer:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "抽拉形式與保溫功能，非餐具抽屜。"
+  },
+  {
+    "qid": "warming-lamp-main-20261212-2000",
+    "senseId": "warming lamp:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "以燈具提供熱，不等於一般照明。"
+  },
+  {
+    "qid": "chafing-dish-main-20261212-2000",
+    "senseId": "chafing dish:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "保溫爐為整套設備，隔水盤是其中零件。"
+  },
+  {
+    "qid": "bain-marie-insert-main-20261212-2000",
+    "senseId": "bain-marie insert:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "指出用在熱水槽上方的內盤，不加入操作建議。"
+  },
+  {
+    "qid": "portion-control-main-20261212-2000",
+    "senseId": "portion control:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "控制出餐份量，不等於健康指示。"
+  },
+  {
+    "qid": "serving-yield-main-20261212-2000",
+    "senseId": "serving yield:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "成品可供份數，短題也須排除備料時間。"
+  },
+  {
+    "qid": "recipe-scaling-main-20261212-2000",
+    "senseId": "recipe scaling:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "食譜用量按份數調整，與單獨倍率不同。"
+  },
+  {
+    "qid": "scaling-factor-main-20261212-2000",
+    "senseId": "scaling factor:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "數值倍率，和食材原數相異。"
+  },
+  {
+    "qid": "batch-record-main-20261212-2000",
+    "senseId": "batch record:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "製作批次的具體紀錄，與員工班表區別。"
+  },
+  {
+    "qid": "production-run-main-20261212-2000",
+    "senseId": "production run:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "指一輪生產過程，不只指成品本身。"
+  },
+  {
+    "qid": "batch-identifier-main-20261212-2000",
+    "senseId": "batch identifier:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "辨識同批製作的代碼，不只是產品類別。"
+  },
+  {
+    "qid": "first-in-first-out-main-20261212-2000",
+    "senseId": "first in first out:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "以先入庫者先使用，固定術語。"
+  },
+  {
+    "qid": "holding-cabinet-main-20261212-2000",
+    "senseId": "holding cabinet:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "保溫櫃暫放成品，不教溫度基準。"
+  },
+  {
+    "qid": "temperature-log-main-20261212-2000",
+    "senseId": "temperature log:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "量測結果與時點成對，與活動時程不同。"
+  },
+  {
+    "qid": "probe-wipe-main-20261212-2000",
+    "senseId": "probe wipe:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "用途是擦拭感測探針，只教詞義。"
+  },
+  {
+    "qid": "color-coded-boards-main-20261212-2000",
+    "senseId": "color-coded boards:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "語境限砧板；色碼可分不同工具用途，非普遍指砧板。"
+  },
+  {
+    "qid": "wash-station-main-20261212-2000",
+    "senseId": "wash station:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "專用清洗區，不是供餐或報到。"
+  },
+  {
+    "qid": "dish-rack-liner-main-20261212-2000",
+    "senseId": "dish rack liner:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "接住瀝水架滴水，與餐盤把手不同。"
+  },
+  {
+    "qid": "dish-return-cart-main-20261212-2000",
+    "senseId": "dish return cart:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "帶輪車收回用過餐具，與送乾淨物品有別。"
+  },
+  {
+    "qid": "oven-rack-position-main-20261212-2000",
+    "senseId": "oven rack position:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "考烤箱層架所在位置，不是計時鈕。"
+  },
+  {
+    "qid": "pie-weights-main-20261212-2000",
+    "senseId": "pie weights:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "空烤時壓住派皮，用詞一致。"
+  },
+  {
+    "qid": "parchment-sling-main-20261212-2000",
+    "senseId": "parchment sling:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "兩側烘焙紙有可提握的延伸，修正 cooled square 指涉。"
+  },
+  {
+    "qid": "par-bake-the-crust-main-20261212-2000",
+    "senseId": "par-bake the crust:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "預烤但不是精確一半，譯作先烤到未全熟。"
+  },
+  {
+    "qid": "bring-to-a-simmer-main-20261212-2000",
+    "senseId": "bring to a simmer:main",
+    "batch": "2000",
+    "status": "approved_amended",
+    "reason": "保留詞頭，搭配欄明列受詞位置；兩題用疑問詞將受詞移到前方，不把詞頭當作不及物動詞。"
+  },
+  {
+    "qid": "bring-your-own-container-main-20261212-2000",
+    "senseId": "bring your own container:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "自備容器為一般交換活動也常用，情境分開。"
+  },
+  {
+    "qid": "serving-line-main-20261212-2000",
+    "senseId": "serving line:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "可指等候隊伍或取餐排列動線。"
+  },
+  {
+    "qid": "crumb-tray-main-20261212-2000",
+    "senseId": "crumb tray:main",
+    "batch": "2000",
+    "status": "approved_as_is",
+    "reason": "托盤加在下方以集中麵包屑，兩題唯一。"
+  },
+  {
+    "qid": "walking-route-main-20261212-2030",
+    "senseId": "walking route:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "waist-leash-main-20261212-2030",
+    "senseId": "waist leash:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "dual-dog-leash-main-20261212-2030",
+    "senseId": "dual dog leash:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "明確區分雙頭牽繩整組與另加連接器。"
+  },
+  {
+    "qid": "lead-coupler-main-20261212-2030",
+    "senseId": "lead coupler:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "traffic-handle-main-20261212-2030",
+    "senseId": "traffic handle:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "front-clip-harness-main-20261212-2030",
+    "senseId": "front-clip harness:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "back-clip-harness-main-20261212-2030",
+    "senseId": "back-clip harness:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "reflective-harness-main-20261212-2030",
+    "senseId": "reflective harness:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "原款式也可能有照到發亮的裝飾；新題強調反射回來的光。"
+  },
+  {
+    "qid": "quick-release-buckle-main-20261212-2030",
+    "senseId": "quick-release buckle:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "clip-on-safety-light-main-20261212-2030",
+    "senseId": "clip-on safety light:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "paw-towel-main-20261212-2030",
+    "senseId": "paw towel:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "waste-bag-dispenser-main-20261212-2030",
+    "senseId": "waste bag dispenser:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "folding-water-bowl-main-20261212-2030",
+    "senseId": "folding water bowl:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "原長例句不自然；改成收納攜帶的真實情境。"
+  },
+  {
+    "qid": "doorway-gate-main-20261212-2030",
+    "senseId": "doorway gate:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "pet-playpen-main-20261212-2030",
+    "senseId": "pet playpen:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "用四片柵欄組出空間排除只擋一道門的隔離柵。"
+  },
+  {
+    "qid": "loose-leash-walking-main-20261212-2030",
+    "senseId": "loose-leash walking:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "recall-cue-main-20261212-2030",
+    "senseId": "recall cue:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "settle-cue-main-20261212-2030",
+    "senseId": "settle cue:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "安定指令不一定需要指定地點，保留墊子作題目情境。"
+  },
+  {
+    "qid": "parallel-walk-main-20261212-2030",
+    "senseId": "parallel walk:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "sniff-break-main-20261212-2030",
+    "senseId": "sniff break:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "adoption-inquiry-main-20261212-2030",
+    "senseId": "adoption inquiry:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "adoption-profile-main-20261212-2030",
+    "senseId": "adoption profile:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "adoption-fee-waiver-main-20261212-2030",
+    "senseId": "adoption fee waiver:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "waiver 在本題是免收，不要教成只減少金額。"
+  },
+  {
+    "qid": "adoption-packet-main-20261212-2030",
+    "senseId": "adoption packet:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "adoption-follow-up-main-20261212-2030",
+    "senseId": "adoption follow-up:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "adoption-return-policy-main-20261212-2030",
+    "senseId": "adoption return policy:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "foster-placement-main-20261212-2030",
+    "senseId": "foster placement:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "foster-handover-main-20261212-2030",
+    "senseId": "foster handover:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "foster-starter-kit-main-20261212-2030",
+    "senseId": "foster starter kit:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "foster-respite-main-20261212-2030",
+    "senseId": "foster respite:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "foster-carer-main-20261212-2030",
+    "senseId": "foster carer:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "double-door-entry-main-20261212-2030",
+    "senseId": "double-door entry:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "enrichment-rotation-main-20261212-2030",
+    "senseId": "enrichment rotation:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "保留術語並補台湾可讀用語和更明確活動。"
+  },
+  {
+    "qid": "lickable-treat-main-20261212-2030",
+    "senseId": "lickable treat:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "litter-catching-mat-main-20261212-2030",
+    "senseId": "litter-catching mat:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "high-sided-litter-box-main-20261212-2030",
+    "senseId": "high-sided litter box:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "covered-litter-box-main-20261212-2030",
+    "senseId": "covered litter box:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "scratching-board-main-20261212-2030",
+    "senseId": "scratching board:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "window-perch-main-20261212-2030",
+    "senseId": "window perch:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "carrier-liner-main-20261212-2030",
+    "senseId": "carrier liner:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "top-loading-carrier-main-20261212-2030",
+    "senseId": "top-loading carrier:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "seat-belt-tether-main-20261212-2030",
+    "senseId": "seat-belt tether:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "產品詞義釐清，不把器材稱為安全保證。"
+  },
+  {
+    "qid": "detangling-comb-main-20261212-2030",
+    "senseId": "detangling comb:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "undercoat-rake-main-20261212-2030",
+    "senseId": "undercoat rake:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "slicker-brush-main-20261212-2030",
+    "senseId": "slicker brush:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "finger-brush-main-20261212-2030",
+    "senseId": "finger brush:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "nail-grinder-main-20261212-2030",
+    "senseId": "nail grinder:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "paw-print-pad-main-20261212-2030",
+    "senseId": "paw print pad:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "grooming-table-loop-main-20261212-2030",
+    "senseId": "grooming table loop:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "補與固定帶功能相符的英文線索。"
+  },
+  {
+    "qid": "feeding-instructions-main-20261212-2030",
+    "senseId": "feeding instructions:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "feeding-chart-main-20261212-2030",
+    "senseId": "feeding chart:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "feeding chart 可指計畫或紀錄，這個義項只練紀錄。"
+  },
+  {
+    "qid": "sitter-handoff-main-20261212-2030",
+    "senseId": "sitter handoff:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "visit-report-main-20261212-2030",
+    "senseId": "visit report:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "drop-in-visit-main-20261212-2030",
+    "senseId": "drop-in visit:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "overnight-sitter-main-20261212-2030",
+    "senseId": "overnight sitter:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "把句法文章與語境一起修好，避免靠 an + 元音猜。"
+  },
+  {
+    "qid": "boarding-drop-off-main-20261212-2030",
+    "senseId": "boarding drop-off:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "校正較晚班次非第一班，並保留實際到店交接的義。"
+  },
+  {
+    "qid": "pickup-authorization-main-20261212-2030",
+    "senseId": "pickup authorization:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "microchip-number-main-20261212-2030",
+    "senseId": "microchip number:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "原題可能列出訂位代碼；新增掃晶片的線索。"
+  },
+  {
+    "qid": "emergency-contact-card-main-20261212-2030",
+    "senseId": "emergency contact card:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "backup-sitter-main-20261212-2030",
+    "senseId": "backup sitter:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "access-instructions-main-20261212-2030",
+    "senseId": "access instructions:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "carrier-latch-main-20261212-2030",
+    "senseId": "carrier latch:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "retractable-lead-lock-main-20261212-2030",
+    "senseId": "retractable lead lock:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  },
+  {
+    "qid": "shedding-season-main-20261212-2030",
+    "senseId": "shedding season:main",
+    "batch": "2030",
+    "status": "approved_amended",
+    "reason": "逐項核對例句、用法與兩題唯一答案；校正繁中或上下文自然度。"
+  }
+]
