@@ -162,3 +162,23 @@ test('13:00 editorial audit preserves the action, technique and hardware distinc
   const calc=index.get('stroke rate:main');
   assert.equal(wb.choicesFor(calc,'cloze')[0][1],calc.zh);
 });
+
+test('固定兩題型簡化欄位，保留物件順序與含自訂回饋的原始結構',async()=>{
+  const rows=Array.from({length:120},(_,i)=>{
+    const c={sentence:'Pick one ___ '+i+'.',translation:'有一個空格。',reason:'辨認正確搭配。'};
+    return {id:'entry:'+i,...c,quiz:{meaning:{...c,sentence:'A separate ___ cue '+i+'.'},cloze:c},nullable:null};
+  });
+  const load=async list=>{
+    const code=renderEditorialRuntime({rows:list,metadata:{},pending:[]});
+    return [code,(await import('data:text/javascript;base64,'+Buffer.from(code).toString('base64'))).editorialRows];
+  };
+  const [code,actual]=await load(rows);
+  assert.match(code,/const quizModes/);
+  assert.deepEqual(actual,rows);
+  assert.deepEqual(Object.keys(actual[0].quiz.meaning),Object.keys(rows[0].quiz.meaning));
+  const extra=structuredClone(rows);
+  extra[0].quiz.meaning.optionFeedback=[['wrong','錯','語境不合']];
+  const [fallback,original]=await load(extra);
+  assert.doesNotMatch(fallback,/const quizModes/);
+  assert.deepEqual(original,extra);
+});
