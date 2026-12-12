@@ -11270,7 +11270,675 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 2026-12-12 02:15 UTC live review; bounded to audited senses.
+const focusedLiveReview0215 = {
+  "forest": {
+    "studyExamples": [
+      [
+        "The hikers entered a dense forest with tall trees on both sides of the trail.",
+        "健行者進入茂密森林，步道兩側都是高大樹木。"
+      ],
+      [
+        "Snow lay in the forest long after it melted in the village.",
+        "村子裡的雪早就融了，森林裡卻還積著雪。"
+      ]
+    ]
+  },
+  "formal": {
+    "studyExamples": [
+      [
+        "A casual chat is not enough; submit a formal written request to the department.",
+        "隨口一問不算數，請向系所提交正式書面申請。"
+      ],
+      [
+        "On the invitation, the hosts asked guests to wear formal clothes for the evening ceremony.",
+        "主人在邀請函上請賓客穿正式服裝出席晚間典禮。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The request must be ___: use the office's official form and post a copy on the public notice board.",
+        "translation": "這份申請必須是正式的：請用辦公室的官方表格，並在公開布告欄貼一份。",
+        "reason": "官方表格和公告都是正式程序。",
+        "optionFeedback": [
+          [
+            "casual",
+            "非正式的",
+            "指定要用官方表格，不是隨意提出。"
+          ],
+          [
+            "verbal",
+            "口頭的",
+            "要填表再張貼，不是口頭轉述。"
+          ],
+          [
+            "secret",
+            "秘密的",
+            "布告欄對外公開，不是保密申請。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "casual",
+            "非正式的"
+          ],
+          [
+            "verbal",
+            "口頭的"
+          ],
+          [
+            "secret",
+            "秘密的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The committee will only accept a ___ submission on its standard form, which anyone may view after filing.",
+        "translation": "委員會只收用標準表格提交的正式申請，送件後任何人都能查閱。",
+        "reason": "指定格式、正式送件和可查閱表示是正式申請。",
+        "optionFeedback": [
+          [
+            "casual",
+            "非正式的",
+            "要求標準表格和送件，不接受隨意表達。"
+          ],
+          [
+            "verbal",
+            "口頭的",
+            "表格須送件留存，不是口頭提出。"
+          ],
+          [
+            "secret",
+            "秘密的",
+            "送件後人人可查閱，沒有保密。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "casual",
+            "非正式的"
+          ],
+          [
+            "verbal",
+            "口頭的"
+          ],
+          [
+            "secret",
+            "秘密的"
+          ]
+        ]
+      }
+    }
+  },
+  "format": {
+    "studyExamples": [
+      [
+        "Save your report in PDF format rather than as a spreadsheet.",
+        "報告請存成 PDF 格式，不要存成試算表。"
+      ],
+      [
+        "The new format puts the figures in a separate column, where they are easier to scan.",
+        "新的格式把數字另列一欄，掃一眼就比較容易找到。"
+      ]
+    ]
+  },
+  "former": {
+    "studyExamples": [
+      [
+        "My former employer is the company I left last year, not the one I work for now.",
+        "我的前雇主是我去年離開的公司，不是我現在任職的公司。"
+      ],
+      [
+        "A former student returned to the workshop to show the class her new pottery.",
+        "一位以前的學生回到工作坊，讓班上的同學看她新做的陶器。"
+      ]
+    ]
+  },
+  "temporarily": {
+    "studyExamples": [
+      [
+        "The lift was temporarily out of service during maintenance and reopened that afternoon.",
+        "電梯維修時暫停使用，當天下午便重新開放。"
+      ],
+      [
+        "An overturned cart temporarily blocked the alley behind the shop.",
+        "一輛翻倒的手推車暫時擋住了店後方的小巷。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The gallery closed ___ for one morning only and reopened as advertised on the sign.",
+        "translation": "展覽館只暫停開放一個上午，後來照公告重新開門。",
+        "reason": "one morning only 與重新開放指出暫時中斷。",
+        "optionFeedback": [
+          [
+            "permanently",
+            "永久地",
+            "照公告重新開放，不是永久關閉。"
+          ],
+          [
+            "repeatedly",
+            "一再地",
+            "只關這一回，不是一再關閉。"
+          ],
+          [
+            "secretly",
+            "秘密地",
+            "門口有公告，不是秘密關閉。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "permanently",
+            "永久地"
+          ],
+          [
+            "repeatedly",
+            "一再地"
+          ],
+          [
+            "secretly",
+            "秘密地"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "A sign said the north entrance was ___ blocked while workers moved a desk; it opened again ten minutes later and stayed open all day.",
+        "translation": "告示寫著，工人搬書桌時北側入口暫時封閉。十分鐘後入口開了，當天沒再關。",
+        "reason": "短暫封閉一次，隨即恢復。",
+        "optionFeedback": [
+          [
+            "permanently",
+            "永久地",
+            "十分鐘後恢復，並未永久封閉。"
+          ],
+          [
+            "repeatedly",
+            "一再地",
+            "當天後來都沒再關，不是一再封閉。"
+          ],
+          [
+            "secretly",
+            "秘密地",
+            "入口有告示，不是秘密封閉。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "permanently",
+            "永久地"
+          ],
+          [
+            "repeatedly",
+            "一再地"
+          ],
+          [
+            "secretly",
+            "秘密地"
+          ]
+        ]
+      }
+    }
+  },
+  "theft": {
+    "studyExamples": [
+      [
+        "Police investigated the theft of a laptop that someone had taken without permission.",
+        "警方調查有人未經同意拿走筆電的竊盜案。"
+      ],
+      [
+        "After the bicycle theft, Jo kept her replacement bike inside the hallway.",
+        "腳踏車遭竊後，喬都把新買的車停在室內走廊。"
+      ]
+    ]
+  },
+  "thoroughly": {
+    "studyExamples": [
+      [
+        "Wash the container thoroughly until no trace of oil remains.",
+        "把容器徹底洗乾淨，直到一點油都不剩。"
+      ],
+      [
+        "Read the agreement thoroughly, including the notes printed under the table.",
+        "協議要仔細讀完，連表格底下的小字說明也要看。"
+      ]
+    ]
+  },
+  "dictionary": {
+    "studyExamples": [
+      [
+        "Look up the word in a dictionary to check its definition and pronunciation.",
+        "用字典查這個字的定義和發音。"
+      ],
+      [
+        "The little dictionary marks the stressed part of each word with a dot.",
+        "那本小字典用圓點標出每個單字的重音位置。"
+      ]
+    ]
+  },
+  "erase": {
+    "studyExamples": [
+      [
+        "Please erase the calculation from the whiteboard before the next class.",
+        "下一堂課前請把白板上的算式擦掉。"
+      ],
+      [
+        "One click can erase all the pencil marks from this drawing layer.",
+        "按一下，就能把這個繪圖圖層上的鉛筆筆跡全部擦掉。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The tutor asked me to ___ the old work from the board so the next class would find it blank.",
+        "translation": "家教要我把黑板上舊的算式擦掉，好讓下一班用空白黑板。",
+        "reason": "目標是把板上的筆跡去掉。",
+        "optionFeedback": [
+          [
+            "underline",
+            "畫底線",
+            "畫底線會多出痕跡，不會讓板面變空。"
+          ],
+          [
+            "copy",
+            "抄寫",
+            "抄寫可以保留內容，卻不會把原筆跡移除。"
+          ],
+          [
+            "highlight",
+            "標示重點",
+            "標重點不會清空板面。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "underline",
+            "畫底線"
+          ],
+          [
+            "copy",
+            "抄寫"
+          ],
+          [
+            "highlight",
+            "標示重點"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Use the rubber at the end of your pencil to ___ that stray mark until the page is clean again.",
+        "translation": "用鉛筆尾端的橡皮擦把那道多餘的痕跡擦掉，讓紙面恢復乾淨。",
+        "reason": "橡皮擦用來去除紙上的痕跡。",
+        "optionFeedback": [
+          [
+            "underline",
+            "畫底線",
+            "劃底線會新增線條，不是移除線條。"
+          ],
+          [
+            "copy",
+            "抄寫",
+            "仿寫這道痕跡不會讓原頁乾淨。"
+          ],
+          [
+            "highlight",
+            "標示重點",
+            "標記原來的線不是擦掉原線。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "underline",
+            "畫底線"
+          ],
+          [
+            "copy",
+            "抄寫"
+          ],
+          [
+            "highlight",
+            "標示重點"
+          ]
+        ]
+      }
+    }
+  },
+  "faculty": {
+    "studyExamples": [
+      [
+        "Students and faculty members attended the university meeting to discuss the curriculum.",
+        "學生和教師都參加大學會議，討論課程。"
+      ],
+      [
+        "The faculty held open office hours during the first week of classes.",
+        "開學第一週，老師們安排了開放的師生晤談時間。"
+      ]
+    ],
+    "zh": "大學全體教師；教研人員",
+    "quiz": {
+      "meaning": {
+        "sentence": "The university's ___ voted on the new course requirements; only members of its teaching staff took part.",
+        "translation": "大學的教師群對新修課規定投票；參加的只有負責教學的教師。",
+        "reason": "語境明說只有 teaching staff，faculty 是大學的教研人員。",
+        "optionFeedback": [
+          [
+            "audience",
+            "觀眾",
+            "觀眾身分不等於大學的教師。"
+          ],
+          [
+            "clientele",
+            "顧客群",
+            "顧客群在此沒有修課規定的投票資格。"
+          ],
+          [
+            "workforce",
+            "全體員工",
+            "員工群通常還包含非教學人員，範圍太廣。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "audience",
+            "觀眾"
+          ],
+          [
+            "clientele",
+            "顧客群"
+          ],
+          [
+            "workforce",
+            "全體員工"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The engineering dean invited the entire ___ to a teaching meeting, specifying that office and maintenance staff were not included.",
+        "translation": "工程學院院長邀請所有教師參加教學會議，並說行政及維護人員不在受邀之列。",
+        "reason": "對象是教研人員，不是全體員工。",
+        "optionFeedback": [
+          [
+            "audience",
+            "觀眾",
+            "會議不是邀請所有旁聽觀眾。"
+          ],
+          [
+            "clientele",
+            "顧客群",
+            "受邀的是教師，不是顧客。"
+          ],
+          [
+            "workforce",
+            "全體員工",
+            "全體員工會包含題幹明確排除的行政和維護人員。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "audience",
+            "觀眾"
+          ],
+          [
+            "clientele",
+            "顧客群"
+          ],
+          [
+            "workforce",
+            "全體員工"
+          ]
+        ]
+      }
+    }
+  },
+  "dynamically": {
+    "studyExamples": [
+      [
+        "The system assigns servers dynamically, adding capacity whenever traffic rises.",
+        "系統即時調整伺服器分配，流量一升高就增加容量。"
+      ],
+      [
+        "The theater changes its ticket prices dynamically as seats are booked.",
+        "劇院會依座位的預訂情況調整票價。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The program adjusts the display ___, changing it automatically each time the window narrows.",
+        "translation": "程式會隨情況調整畫面：每次視窗變窄，就會自動改變顯示方式。",
+        "reason": "顯示配置會依視窗寬度自動重算。",
+        "optionFeedback": [
+          [
+            "statically",
+            "固定不變地",
+            "版面會變動，不是固定。"
+          ],
+          [
+            "permanently",
+            "永久地",
+            "每次視窗變小都調整，不是設定一次就永久不變。"
+          ],
+          [
+            "manually",
+            "手動地",
+            "程式自動調整，不需手動。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "statically",
+            "固定不變地"
+          ],
+          [
+            "permanently",
+            "永久地"
+          ],
+          [
+            "manually",
+            "手動地"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Instead of keeping one fixed list or waiting for a person to edit it, the site ranks articles ___ as fresh reading data comes in.",
+        "translation": "網站不使用固定排行，也不等人手動改；每收到新的閱讀數據，就自動調整文章排名。",
+        "reason": "排名隨新資料變動，並由系統執行。",
+        "optionFeedback": [
+          [
+            "statically",
+            "固定不變地",
+            "清單未固定，會一直更新。"
+          ],
+          [
+            "permanently",
+            "永久地",
+            "沒有指定永久排名。"
+          ],
+          [
+            "manually",
+            "手動地",
+            "不等人編輯，排除手動。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "statically",
+            "固定不變地"
+          ],
+          [
+            "permanently",
+            "永久地"
+          ],
+          [
+            "manually",
+            "手動地"
+          ]
+        ]
+      }
+    }
+  },
+  "digitalize": {
+    "studyExamples": [
+      [
+        "The agency will digitalize the permit process so applications no longer require paper forms or in-person visits.",
+        "機關將把許可申請流程數位化，不再要求紙本表格或臨櫃辦理。"
+      ],
+      [
+        "The club decided to digitalize its equipment loans rather than keep a paper ledger.",
+        "社團決定把器材借用流程數位化，不再用紙本帳冊。"
+      ]
+    ],
+    "quiz": {
+      "meaning": {
+        "sentence": "The same city office will ___ its permit service, moving each step from paper to an online system it runs itself.",
+        "translation": "同一個市府單位要把核發許可的服務數位化，自行把每個紙本步驟改到線上。",
+        "reason": "流程從紙本轉到自行管理的數位系統。",
+        "optionFeedback": [
+          [
+            "outsource",
+            "外包",
+            "原單位仍自行負責，不是把服務外包。"
+          ],
+          [
+            "privatize",
+            "民營化",
+            "市府自己管理，沒有移交民營公司。"
+          ],
+          [
+            "postpone",
+            "延期",
+            "題幹在說改用線上流程，不是延後申請。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "outsource",
+            "外包"
+          ],
+          [
+            "privatize",
+            "民營化"
+          ],
+          [
+            "postpone",
+            "延期"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The library plans to ___ its membership process: the schedule and staff stay the same, but filing and approval both move online.",
+        "translation": "圖書館打算將入會流程數位化：時間表和人員都不變，但送件與核准都改在線上辦理。",
+        "reason": "辦理方式換成數位工具，人員和時間不變。",
+        "optionFeedback": [
+          [
+            "outsource",
+            "外包",
+            "工作人員不變，並未外包。"
+          ],
+          [
+            "privatize",
+            "民營化",
+            "圖書館自己的流程，不是轉給民營業者。"
+          ],
+          [
+            "postpone",
+            "延期",
+            "時間表不變，並沒有延後。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "outsource",
+            "外包"
+          ],
+          [
+            "privatize",
+            "民營化"
+          ],
+          [
+            "postpone",
+            "延期"
+          ]
+        ]
+      }
+    }
+  },
+  "convict": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The jury found the shop owner guilty and voted to ___ him of fraud.",
+        "translation": "陪審團認定店主犯了詐欺罪，表決判定他有罪。",
+        "reason": "find guilty 與 convict of fraud 都指認定犯了詐欺罪。",
+        "optionFeedback": [
+          [
+            "acquit",
+            "宣判無罪",
+            "陪審團認定有罪，不是宣判無罪。"
+          ],
+          [
+            "pardon",
+            "赦免",
+            "陪審團在判斷有沒有犯罪，不是在赦免已定的罪。"
+          ],
+          [
+            "release",
+            "釋放",
+            "題幹說罪名成立，沒有說把人釋放。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "acquit",
+            "宣判無罪"
+          ],
+          [
+            "pardon",
+            "赦免"
+          ],
+          [
+            "release",
+            "釋放"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "At the end of the trial, the court entered a guilty verdict. It had decided to ___ the person charged with theft.",
+        "translation": "審判結束時，法院作出有罪判決，認定被告犯了竊盜罪。",
+        "reason": "guilty verdict 是判定有罪的明確結果。",
+        "optionFeedback": [
+          [
+            "acquit",
+            "宣判無罪",
+            "有罪判決不是宣判無罪。"
+          ],
+          [
+            "pardon",
+            "赦免",
+            "題意在確定罪責，不是在免除刑罰。"
+          ],
+          [
+            "release",
+            "釋放",
+            "宣讀判決不等於釋放被告。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "acquit",
+            "宣判無罪"
+          ],
+          [
+            "pardon",
+            "赦免"
+          ],
+          [
+            "release",
+            "釋放"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview0215,senseKey(w)) ? {...w,...focusedLiveReview0215[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
