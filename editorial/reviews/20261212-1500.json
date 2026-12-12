@@ -1,0 +1,3002 @@
+[
+  {
+    "qid": "title-track-song-named-after-release-20261212-1300",
+    "reason": "同名歌與專輯雙重標示，選項類別不混",
+    "senseId": "title track:song-named-after-release",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "hidden-track-unlisted-recording-20261212-1300",
+    "reason": "未列入清單且確實播放，和已列出的單曲相反",
+    "senseId": "hidden track:unlisted-recording",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "cover-version-new-performance-of-existing-song-20261212-1300",
+    "reason": "他人已錄歌曲重錄，非新創或合約",
+    "senseId": "cover version:new-performance-of-existing-song",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "album-artwork-visual-design-for-album-20261212-1300",
+    "reason": "封面內頁均有圖，與編曲區分",
+    "senseId": "album artwork:visual-design-for-album",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "record-sleeve-outer-cover-for-vinyl-20261212-1300",
+    "reason": "實體唱片保護套，三項物件均無此功能",
+    "senseId": "record sleeve:outer-cover-for-vinyl",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "liner-notes-printed-notes-accompanying-recording-20261212-1300",
+    "reason": "內頁製作資訊與曲目背景，非純曲目或控制",
+    "senseId": "liner notes:printed-notes-accompanying-recording",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "compilation-album-collection-of-previous-or-various-tracks-20261212-1300",
+    "reason": "多團已發行錄音重組，非單首",
+    "senseId": "compilation album:collection-of-previous-or-various-tracks",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "concept-album-album-unified-by-theme-20261212-1300",
+    "reason": "共同故事跨曲目，非隨機曲序",
+    "senseId": "concept album:album-unified-by-theme",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "double-album-release-with-two-discs-20261212-1300",
+    "reason": "同張專輯跨兩張有錄音的唱片",
+    "senseId": "double album:release-with-two-discs",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "live-recording-recording-of-a-live-performance-20261212-1300",
+    "reason": "觀眾與即時演出區隔，題譯需自然",
+    "question": {
+      "cloze": {
+        "translation": "那晚，他們在劇院把面向觀眾的演出全程錄了下來。這是現場演出錄音。"
+      }
+    },
+    "senseId": "live recording:recording-of-a-live-performance",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "studio-recording-recording-made-in-a-studio-20261212-1300",
+    "reason": "錄音師分軌與現場錄音區隔，題譯需自然",
+    "question": {
+      "meaning": {
+        "translation": "這個錄音室版不同於演唱會錄音，裡面聽不到觀眾的聲音，而是把錄音室裡分次錄下的片段剪接在一起。"
+      },
+      "cloze": {
+        "translation": "樂團在設備齊全的錄音室跟錄音師合作，分別錄下不同的聲部，再混音製成錄音室版。"
+      }
+    },
+    "senseId": "studio recording:recording-made-in-a-studio",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "radio-edit-version-prepared-for-radio-20261212-1300",
+    "reason": "電台時間長度剪輯線索排除原版",
+    "senseId": "radio edit:version-prepared-for-radio",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "bonus-track-extra-track-on-release-20261212-1300",
+    "reason": "原版外的新加錄音，周年版語境應變換",
+    "entry": {
+      "studyExamples": [
+        [
+          "There's a bonus track.",
+          "這張專輯有加收一首歌。"
+        ],
+        [
+          "The bonus track is a duet that you can only hear on the vinyl edition.",
+          "加收的曲目是首合唱歌，只有黑膠版聽得到。"
+        ]
+      ]
+    },
+    "senseId": "bonus track:extra-track-on-release",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "demo-version-rough-demonstration-recording-20261212-1300",
+    "reason": "早期試錄非完工，修正錯項誤解",
+    "question": {
+      "other": [
+        [
+          "completed release",
+          "已完成的發行版本"
+        ],
+        [
+          "published interview",
+          "已刊登的訪談"
+        ],
+        [
+          "final concert recording",
+          "最後一場演出的錄音"
+        ]
+      ]
+    },
+    "senseId": "demo version:rough-demonstration-recording",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-cappella-singing-without-instruments-20261212-1300",
+    "reason": "純人聲且無伴奏，三項均有樂器",
+    "senseId": "a cappella:singing-without-instruments",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "instrumental-version-version-without-sung-vocals-20261212-1300",
+    "reason": "純演奏沒有唱詞，非無伴奏人聲",
+    "senseId": "instrumental version:version-without-sung-vocals",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "backing-vocals-supporting-sung-parts-20261212-1300",
+    "reason": "輔助聲部不等於主唱旋律；修正譯文",
+    "question": {
+      "cloze": {
+        "translation": "妮娜唱主要聲部，另外有三個人在後面輕聲襯托。他們唱的是和聲。"
+      }
+    },
+    "senseId": "backing vocals:supporting-sung-parts",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "lead-vocals-main-sung-parts-20261212-1300",
+    "reason": "主要歌聲與音效清楚；製作名單譯詞可統一",
+    "senseId": "lead vocals:main-sung-parts",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "guest-vocals-vocals-by-invited-singer-20261212-1300",
+    "reason": "來賓獻聲並非租用或其他製作；修正不自然用語",
+    "question": {
+      "meaning": {
+        "translation": "樂團邀請另一個團體的歌手，來客串演唱副歌。"
+      },
+      "cloze": {
+        "translation": "兩個團體一起製作這首歌，其中受邀的歌手獻唱了一段主歌，那段就是客席演唱。"
+      }
+    },
+    "senseId": "guest vocals:vocals-by-invited-singer",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "session-musician-hired-musician-for-recording-20261212-1300",
+    "reason": "受聘錄鍵盤或小號並非樂團成員",
+    "senseId": "session musician:hired-musician-for-recording",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "songwriting-credits-formal-attribution-for-songwriting-20261212-1300",
+    "reason": "詞與曲作者署名和行程或器材明確分開",
+    "senseId": "songwriting credits:formal-attribution-for-songwriting",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "side-project-work-outside-main-project-20261212-1300",
+    "reason": "在主要職務或樂團之外另創企劃；題譯需改",
+    "question": {
+      "meaning": {
+        "translation": "艾莉亞白天做設計，工作之外也另外接了一個計畫，替鄰居畫有插圖的地圖。"
+      },
+      "cloze": {
+        "translation": "這群樂手會繼續留在原本的樂團，但另外成立了一個錄音企劃。"
+      }
+    },
+    "senseId": "side project:work-outside-main-project",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "stage-name-name-used-by-performer-20261212-1300",
+    "reason": "演出使用的名稱非本名",
+    "senseId": "stage name:name-used-by-performer",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "festival-lineup-list-of-festival-performers-20261212-1300",
+    "reason": "列演出歌手與樂團非觀眾；修正英文片語 in the lineup 的中文",
+    "question": {
+      "meaning": {
+        "translation": "我們很高興有兩組在地團體列入音樂節的演出陣容。"
+      }
+    },
+    "senseId": "festival lineup:list-of-festival-performers",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "music-video-video-made-for-song-20261212-1300",
+    "reason": "歌曲搭配影片非歌詞冊海報",
+    "senseId": "music video:video-made-for-song",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "drum-kit-set-of-drums-and-cymbals-20261212-1300",
+    "reason": "大鼓小鼓通鼓銅鈸組合唯一",
+    "senseId": "drum kit:set-of-drums-and-cymbals",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "original-soundtrack-music-release-for-film-or-game-20261212-1300",
+    "reason": "正式原聲帶含歌曲與配樂，非劇本",
+    "senseId": "original soundtrack:music-release-for-film-or-game",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "film-score-instrumental-music-composed-for-film-20261212-1300",
+    "reason": "作曲配樂襯氛圍而非口述；修例句譯文",
+    "entry": {
+      "studyExamples": [
+        [
+          "He wrote the film score.",
+          "他寫了這部電影的配樂。"
+        ],
+        [
+          "The film score gets quieter as the car approaches the house, leaving only a few low notes under the dialogue.",
+          "車子接近房子時，電影配樂越來越小聲，只剩幾個低音襯托對白。"
+        ]
+      ]
+    },
+    "senseId": "film score:instrumental-music-composed-for-film",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "gapless-playback-continuous-playback-between-tracks-20261212-1300",
+    "reason": "曲目接續沒有靜默，選項為反向操作",
+    "senseId": "gapless playback:continuous-playback-between-tracks",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "sleep-timer-automatic-stop-after-set-time-20261212-1300",
+    "reason": "定時停止而非重播開關，修統一中文術語",
+    "entry": {
+      "studyExamples": [
+        [
+          "Set the sleep timer.",
+          "設定一下睡眠定時器。"
+        ],
+        [
+          "I set a sleep timer for twenty minutes so the podcast wouldn't keep playing after I fell asleep.",
+          "我把睡眠定時器設成二十分鐘，免得睡著後 Podcast 還一直播。"
+        ]
+      ]
+    },
+    "senseId": "sleep timer:automatic-stop-after-set-time",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "sheet-music-printed-musical-notation-20261212-1300",
+    "reason": "可讀樂譜中的音符與休止符",
+    "senseId": "sheet music:printed-musical-notation",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "sound-check-technical-test-before-show-20261212-1300",
+    "reason": "演出前查收音、喇叭，非謝幕",
+    "senseId": "sound check:technical-test-before-show",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "pop-music-popular-commercial-genre-20261212-1300",
+    "reason": "流行榜與好記副歌排除傳統歌謠",
+    "senseId": "pop music:popular-commercial-genre",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "folk-song-traditional-community-song-20261212-1300",
+    "reason": "社群代代傳唱非廣告或樣帶",
+    "senseId": "folk song:traditional-community-song",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "theme-song-signature-song-for-show-or-event-20261212-1300",
+    "reason": "代表節目的歌，與純器樂主題配樂區分",
+    "senseId": "theme song:signature-song-for-show-or-event",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "nursery-rhyme-traditional-rhyme-for-young-children-20261212-1300",
+    "reason": "兒童押韻節奏與語境吻合",
+    "senseId": "nursery rhyme:traditional-rhyme-for-young-children",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "street-performer-person-performing-in-public-street-20261212-1300",
+    "reason": "廣場對路人表演非後台或驗票",
+    "senseId": "street performer:person-performing-in-public-street",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "home-studio-recording-studio-in-a-home-20261212-1300",
+    "reason": "住宅錄音空間與外租練習區區分，雙題均自然",
+    "senseId": "home studio:recording-studio-in-a-home",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "dance-floor-area-for-dancing-20261212-1300",
+    "reason": "專供跳舞處，賓客離座符合",
+    "senseId": "dance floor:area-for-dancing",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "on-repeat-repeatedly-playing-same-media-20261212-1300",
+    "reason": "同一首重播不是隨機播；慣用暫停寫法",
+    "question": {
+      "other": [
+        [
+          "paused",
+          "已暫停"
+        ],
+        [
+          "in shuffle mode across different songs",
+          "以隨機模式播放不同歌曲"
+        ],
+        [
+          "set to stop after one play",
+          "設定只播一遍後停止"
+        ]
+      ]
+    },
+    "senseId": "on repeat:repeatedly-playing-same-media",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "choir-practice-scheduled-choir-rehearsal-20261212-1300",
+    "reason": "整團定期練習非驗收演出",
+    "senseId": "choir practice:scheduled-choir-rehearsal",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "music-lesson-session-for-learning-music-20261212-1300",
+    "reason": "老師每週教鍵盤對照非演出或修理",
+    "senseId": "music lesson:session-for-learning-music",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "song-title-name-of-song-20261212-1300",
+    "reason": "歌名清楚排除演出者或長度",
+    "senseId": "song title:name-of-song",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "background-noise-main-20261212-1300",
+    "reason": "非主要收音；示例的外部聲與題境一致",
+    "senseId": "background noise:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "theme-music-main-20261212-1300",
+    "reason": "器樂主題配樂不等於主題歌",
+    "senseId": "theme music:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "backup-track-main-20261212-1300",
+    "reason": "主錄失敗可用另一裝置備份",
+    "senseId": "backup track:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "input-gain-main-20261212-1300",
+    "reason": "錄音之前增益不是耳機音量",
+    "senseId": "input gain:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "room-tone-main-20261212-1300",
+    "reason": "環境底聲支撐剪接，非主動講話；調整動詞",
+    "entry": {
+      "studyExamples": [
+        [
+          "Let's capture room tone first.",
+          "我們先錄下這個空間的底聲。"
+        ],
+        [
+          "We should capture room tone before anyone packs up so the editor can fill short gaps without making the room suddenly go silent.",
+          "我們應該趁大家收拾器材前先錄下空間底聲，好讓剪輯師能補上片段間的空隙，不會突然沒聲音。"
+        ]
+      ]
+    },
+    "senseId": "room tone:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "vocal-levels-main-20261212-1300",
+    "reason": "人聲軌相對音量，不是調音、燈光或節奏",
+    "senseId": "vocal levels:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "high-pass-filter-main-20261212-1300",
+    "reason": "切低頻不等於低通或平衡；修正不自然翻譯",
+    "entry": {
+      "studyExamples": [
+        [
+          "Apply a high-pass filter to this track.",
+          "在這條音軌套用高通濾波器。"
+        ],
+        [
+          "The engineer chose to apply a high-pass filter to the speech track to reduce the low rumble from passing trucks.",
+          "錄音師決定在人聲軌套用高通濾波器，減弱卡車開過時的低頻噪音。"
+        ]
+      ]
+    },
+    "senseId": "high-pass filter:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "phase-cancellation-main-20261212-1300",
+    "reason": "混音後音低消失與相位抵消相符",
+    "senseId": "phase cancellation:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "integrated-loudness-main-20261212-1300",
+    "reason": "整段響度非瞬間振幅，統一整合響度",
+    "entry": {
+      "studyExamples": [
+        [
+          "Check the integrated loudness before you export the episode.",
+          "輸出這一集之前，先確認整合響度。"
+        ],
+        [
+          "The producer chose to normalize integrated loudness across all six episodes so listeners would not need to adjust the volume between them.",
+          "製作人決定把六集節目的整合響度調到一致，讓聽眾換集時不用一直調音量。"
+        ]
+      ]
+    },
+    "senseId": "integrated loudness:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "running-order-main-20261212-1300",
+    "reason": "演出前後次序和到場人名不同，兩題一致",
+    "senseId": "running order:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "cue-list-main-20261212-1300",
+    "reason": "線索觸發燈光、上場或聲音；換掉不自然 mirror 練習例",
+    "entry": {
+      "studyExamples": [
+        [
+          "The stage manager updated the cue list.",
+          "舞台監督更新了演出提示清單。"
+        ],
+        [
+          "The cue list tells the lighting operator when to dim the lights during the narrator's last line.",
+          "演出提示清單上寫著，旁白念到最後一句的哪個地方時，燈光師要把燈調暗。"
+        ]
+      ]
+    },
+    "senseId": "cue list:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "keep-your-place-main-20261212-1300",
+    "hold": "判斷為同義變體 keep one's place（應以標準詞頭歸戶）；原題吹長笛時抽手指按譜亦不合實際，先不另建 ID。",
+    "senseId": "keep your place:main",
+    "batch": "1300",
+    "status": "held"
+  },
+  {
+    "qid": "repeat-sign-main-20261212-1300",
+    "reason": "回前段再奏，與調號速度力度區別",
+    "senseId": "repeat sign:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "bar-line-main-20261212-1300",
+    "reason": "分隔小節；跨線仍連持，釋義與兩題一致",
+    "senseId": "bar line:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "key-signature-main-20261212-1300",
+    "reason": "調號功能正確；修正不同 system 並非都換調",
+    "entry": {
+      "studyExamples": [
+        [
+          "Circle the key signature in pencil.",
+          "用鉛筆圈出調號。"
+        ],
+        [
+          "Circle any new key signature in pencil before you practice the piece from start to finish.",
+          "把曲子從頭到尾練一遍之前，先用鉛筆圈出每處更換的調號。"
+        ]
+      ]
+    },
+    "senseId": "key signature:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "suspended-note-main-20261212-1300",
+    "reason": "延留和弦後的音再解決，修正術語用法譯文",
+    "entry": {
+      "studyExamples": [
+        [
+          "Resolve the suspended note downward.",
+          "讓延留音往下行，解決到和弦音。"
+        ],
+        [
+          "The pianist waited to resolve the suspended note until the bass established the new harmony underneath it.",
+          "鋼琴手等下方的低音確立新和聲後，才讓延留音解決。"
+        ]
+      ]
+    },
+    "senseId": "suspended note:main",
+    "batch": "1300",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "parallel-fifths-main-20261212-1300",
+    "reason": "完全五度同向維持而非三度或反向",
+    "senseId": "parallel fifths:main",
+    "batch": "1300",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "pants-trousers-worn-on-legs-20261212-1330",
+    "reason": "下半身雙腿到腳踝對比短褲，釋義不必定義所有衣物",
+    "entry": {
+      "zh": "長褲（美式）；英式常用 trousers"
+    },
+    "senseId": "pants:trousers-worn-on-legs",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "boots-footwear-covering-foot-and-ankle-or-higher-20261212-1330",
+    "hold": "boot 的鞋義已收，複數不另列",
+    "senseId": "boots:footwear-covering-foot-and-ankle-or-higher",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "socks-fabric-foot-coverings-worn-under-footwear-20261212-1330",
+    "hold": "sock 已收襪子義，複數不另列",
+    "senseId": "socks:fabric-foot-coverings-worn-under-footwear",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "accessories-additional-items-worn-or-used-with-main-item-20261212-1330",
+    "hold": "accessory 已收同義，複數不另列",
+    "senseId": "accessories:additional-items-worn-or-used-with-main-item",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "bills-requests-for-payment-of-money-owed-20261212-1330",
+    "hold": "bill 已收帳單義",
+    "senseId": "bills:requests-for-payment-of-money-owed",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "flowers-colorful-parts-of-plants-or-blooms-used-as-gifts-20261212-1330",
+    "hold": "flower 已收植物花朵義",
+    "senseId": "flowers:colorful-parts-of-plants-or-blooms-used-as-gifts",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "hug-put-arms-around-someone-to-show-affection-20261212-1330",
+    "reason": "伸手環住重逢者，與轉身／抱胸區別；例句用具體人物",
+    "entry": {
+      "studyExamples": [
+        [
+          "I wanted to hug my little brother.",
+          "我想抱一下弟弟。"
+        ],
+        [
+          "At the station, the cousins ran toward each other and stopped to hug, making everyone else squeeze past with their bags.",
+          "表親在車站一見面就跑向對方，停下來擁抱，其他人只好提著行李從旁邊擠過去。"
+        ]
+      ]
+    },
+    "senseId": "hug:put-arms-around-someone-to-show-affection",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "get-married-enter-into-marriage-20261212-1330",
+    "reason": "正式成為配偶的固定搭配；與及物 marry 不同",
+    "senseId": "get married:enter-into-marriage",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "give-someone-a-hand-help-someone-with-task-20261212-1330",
+    "hold": "具體人稱不應強迫 someone 原樣進句，暫不新增",
+    "senseId": "give someone a hand:help-someone-with-task",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "pull-someone-s-leg-tease-someone-by-saying-something-untrue-20261212-1330",
+    "hold": "原樣代詞 someone's 及 if they 對應不自然，先待代詞變形題支援",
+    "senseId": "pull someone's leg:tease-someone-by-saying-something-untrue",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "drive-someone-up-the-wall-make-person-extremely-annoyed-20261212-1330",
+    "hold": "原樣 someone 語境沒有受影響者，待同一個典型詞頭進題規則",
+    "senseId": "drive someone up the wall:make-person-extremely-annoyed",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "break-someone-s-heart-cause-deep-romantic-or-emotional-pain-20261212-1330",
+    "hold": "同型不自然：有具體角色卻仍填 someone's",
+    "senseId": "break someone's heart:cause-deep-romantic-or-emotional-pain",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "leave-a-lasting-impression-be-remembered-for-a-long-time-20261212-1330",
+    "reason": "多年後仍記得，錯項均表影響微弱或相反",
+    "senseId": "leave a lasting impression:be-remembered-for-a-long-time",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "step-back-in-time-experience-a-place-as-if-in-the-past-20261212-1330",
+    "reason": "訪古場景是彷彿，不是要求恢復舊制度",
+    "senseId": "step back in time:experience-a-place-as-if-in-the-past",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "stumble-upon-find-unexpectedly-by-chance-20261212-1330",
+    "reason": "不是特地找照片，偶然發現唯一；改 awkward intentionally",
+    "question": {
+      "other": [
+        [
+          "deliberately hide",
+          "刻意藏起"
+        ],
+        [
+          "fail to notice",
+          "沒注意到"
+        ],
+        [
+          "tear up",
+          "撕碎"
+        ]
+      ]
+    },
+    "senseId": "stumble upon:find-unexpectedly-by-chance",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "turn-back-the-clock-return-to-earlier-time-or-ways-figuratively-20261212-1330",
+    "reason": "恢復舊方法與想重來的比喻一致",
+    "senseId": "turn back the clock:return-to-earlier-time-or-ways-figuratively",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "farmers-market-market-selling-producers-goods-directly-20261212-1330",
+    "reason": "農民直接販售，與單一農場小攤不同",
+    "senseId": "farmers market:market-selling-producers-goods-directly",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "farm-stand-small-stall-selling-farm-produce-20261212-1330",
+    "reason": "單一小攤與大型商店分開；避免量詞重複",
+    "entry": {
+      "studyExamples": [
+        [
+          "We stopped at a farm stand.",
+          "我們在農產攤停了下來。"
+        ],
+        [
+          "We passed a farm stand selling yellow tomatoes just before we reached the old railway bridge.",
+          "到舊鐵路橋前，我們經過一個賣黃番茄的農產攤。"
+        ]
+      ]
+    },
+    "senseId": "farm stand:small-stall-selling-farm-produce",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "farm-share-membership-share-of-seasonal-farm-produce-20261212-1330",
+    "reason": "定期領收成非單次買菜",
+    "senseId": "farm share:membership-share-of-seasonal-farm-produce",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "pick-your-own-harvest-produce-yourself-as-a-customer-20261212-1330",
+    "reason": "可自己採；原第二題第三人稱 requires their own，修為第二人稱；另以南瓜採收重寫克漏字，去除與雙語例句重疊的八詞片段。",
+    "question": {
+      "cloze": {
+        "sentence": "Customers who ___ pumpkins must cut them from the vine themselves before taking them to the scale.",
+        "translation": "選擇自行採摘南瓜的顧客，要先親手把南瓜從藤上剪下來，再拿去秤重。",
+        "reason": "顧客自己採收並帶去秤重，而非訂購、收貨或加熱食品。"
+      }
+    },
+    "senseId": "pick your own:harvest-produce-yourself-as-a-customer",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "loose-produce-unpackaged-fruit-and-vegetables-20261212-1330",
+    "reason": "散裝無預包裝，兩題均可按個數購買",
+    "senseId": "loose produce:unpackaged-fruit-and-vegetables",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "unit-price-price-for-standard-unit-of-quantity-20261212-1330",
+    "reason": "以單位計價，非整包與總額；改善短例翻譯",
+    "senseId": "unit price:price-for-standard-unit-of-quantity",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "lean-pickings-very-few-good-options-left-20261212-1330",
+    "reason": "可挑的東西少，修搭配和短例口吻",
+    "entry": {
+      "studyExamples": [
+        [
+          "There were lean pickings by noon.",
+          "到了中午，已經沒什麼東西能挑了。"
+        ],
+        [
+          "By the time we arrived, there were lean pickings at the vegetable stall, with only two kinds of greens left.",
+          "我們到的時候菜攤已經沒多少能挑，只剩兩種青菜。"
+        ]
+      ]
+    },
+    "senseId": "lean pickings:very-few-good-options-left",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "picked-over-left-with-few-desirable-items-after-others-choose-20261212-1330",
+    "reason": "選過而好的已拿走；修第一例預設已被挑過",
+    "entry": {
+      "studyExamples": [
+        [
+          "The display looks picked over.",
+          "架上的好東西看起來都被挑走了。"
+        ],
+        [
+          "The peach basket was picked over after lunch, with mostly bruised or split fruit remaining.",
+          "午餐後桃子籃已被挑得差不多，剩下的大多是碰傷或裂開的果實。"
+        ]
+      ]
+    },
+    "senseId": "picked over:left-with-few-desirable-items-after-others-choose",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-limited-run-small-batch-with-restricted-availability-20261212-1330",
+    "hold": "數量明確及不追加；a 屬題句的語法部分，待統一詞頭",
+    "senseId": "a limited run:small-batch-with-restricted-availability",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "stock-up-on-buy-and-store-extra-supply-20261212-1330",
+    "reason": "事前備足，大量購買與三項減少不同",
+    "senseId": "stock up on:buy-and-store-extra-supply",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "a-grocery-run-short-trip-to-buy-groceries-20261212-1330",
+    "hold": "a 應由題句供給，不另立含冠詞詞頭",
+    "senseId": "a grocery run:short-trip-to-buy-groceries",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "shopping-basket-container-for-carrying-items-while-shopping-20261212-1330",
+    "reason": "手提而非購物車，清楚對比",
+    "senseId": "shopping basket:container-for-carrying-items-while-shopping",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "checkout-counter-counter-for-paying-for-purchases-20261212-1330",
+    "hold": "checkout 已是相同結帳處詞義，待合併",
+    "senseId": "checkout counter:counter-for-paying-for-purchases",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "self-checkout-buyer-operated-payment-terminal-20261212-1330",
+    "reason": "流程非實體機台；修釋義避免自助借書機重複",
+    "entry": {
+      "zh": "自助結帳（方式或區域）；顧客自己掃描、付款"
+    },
+    "senseId": "self-checkout:buyer-operated-payment-terminal",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "on-special-being-offered-at-special-price-20261212-1330",
+    "reason": "同特價中已有 on sale，但為獨立慣用表達；標語域",
+    "entry": {
+      "register": "購物用語，常見於美式及澳洲用法",
+      "studyExamples": [
+        [
+          "The cheese is on special.",
+          "起司在特價。"
+        ],
+        [
+          "The jars of jam were on special this week, so I bought an extra one for my aunt.",
+          "這週的瓶裝果醬在特價，所以我多買一罐給阿姨。"
+        ]
+      ]
+    },
+    "senseId": "on special:being-offered-at-special-price",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "store-brand-product-brand-owned-by-retailer-20261212-1330",
+    "reason": "零售商擁有品牌，而不是單一標籤",
+    "senseId": "store brand:product-brand-owned-by-retailer",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "name-brand-well-known-commercial-brand-20261212-1330",
+    "reason": "以多年廣告和消費者認得的商標界定知名品牌，與賣場自有品牌對比。",
+    "senseId": "name brand:well-known-commercial-brand",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "resealable-package-packaging-that-can-be-closed-again-20261212-1330",
+    "reason": "可壓回去封口，沒有包裝替代項",
+    "senseId": "resealable package:packaging-that-can-be-closed-again",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "best-before-date-date-indicating-expected-best-quality-20261212-1330",
+    "hold": "既有 best before；同食品標示義先歸戶",
+    "senseId": "best-before date:date-indicating-expected-best-quality",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "bottle-deposit-small-amount-paid-and-returned-with-bottle-20261212-1330",
+    "reason": "退瓶後退押金非費用或折扣；改口語語氣",
+    "question": {
+      "meaning": {
+        "translation": "這個攤位會收瓶罐押金，顧客把空玻璃瓶還回來就能領回這筆錢。"
+      }
+    },
+    "senseId": "bottle deposit:small-amount-paid-and-returned-with-bottle",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "surplus-food-food-beyond-current-needs-or-demand-20261212-1330",
+    "reason": "超出用餐需求不是訂單或券",
+    "senseId": "surplus food:food-beyond-current-needs-or-demand",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "mutual-aid-pantry-community-food-shelf-based-on-mutual-support-20261212-1330",
+    "reason": "可自取也可放物資，無交易，非普通餐廳",
+    "senseId": "mutual aid pantry:community-food-shelf-based-on-mutual-support",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "community-fridge-shared-refrigerator-providing-food-to-community-20261212-1330",
+    "reason": "可冷藏的實體共享冰箱，不是乾貨架",
+    "senseId": "community fridge:shared-refrigerator-providing-food-to-community",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "festival-circuit-series-of-festivals-visited-by-organizers-or-participants-20261212-1330",
+    "reason": "走一系列活動；用 on the circuit，避免不自然翻譯",
+    "question": {
+      "cloze": {
+        "translation": "首映後，這部片花了一整年在各地的影展輪流放映。"
+      }
+    },
+    "senseId": "festival circuit:series-of-festivals-visited-by-organizers-or-participants",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "street-fair-outdoor-community-event-with-stalls-on-a-street-20261212-1330",
+    "reason": "封街餐飲表演不等於室內演奏",
+    "senseId": "street fair:outdoor-community-event-with-stalls-on-a-street",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "craft-stall-market-stall-selling-handmade-items-20261212-1330",
+    "reason": "賣自製品非票務或蔬果",
+    "senseId": "craft stall:market-stall-selling-handmade-items",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "juried-craft-fair-craft-market-whose-sellers-are-selected-by-a-panel-20261212-1330",
+    "reason": "作品先由評審選而非開放攤商",
+    "senseId": "juried craft fair:craft-market-whose-sellers-are-selected-by-a-panel",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "parade-route-path-followed-by-a-parade-20261212-1330",
+    "reason": "走的路線非繞道標示；修 will/could",
+    "question": {
+      "cloze": {
+        "sentence": "The marching bands will turn onto Pine Street, so we'll stand where we can see that part of the ___.",
+        "translation": "遊行樂隊會轉進松樹街，所以我們會站在看得到那段遊行路線的地方。"
+      }
+    },
+    "senseId": "parade route:path-followed-by-a-parade",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "heritage-walk-guided-walk-exploring-local-history-20261212-1330",
+    "reason": "步行認識歷史建物非交通運輸",
+    "senseId": "heritage walk:guided-walk-exploring-local-history",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "interpretive-panel-display-explaining-the-history-or-meaning-of-a-place-20261212-1330",
+    "reason": "圖文解釋遺址由來非指標",
+    "senseId": "interpretive panel:display-explaining-the-history-or-meaning-of-a-place",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "historic-fabric-original-materials-and-features-of-a-historic-place-20261212-1330",
+    "reason": "留存材料如樑與石階，釋義需易懂",
+    "entry": {
+      "zh": "歷史原構；歷史建物仍保留的原有材料和構件"
+    },
+    "senseId": "historic fabric:original-materials-and-features-of-a-historic-place",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "listed-building-building-officially-recognized-as-historically-or-architecturally-important-20261212-1330",
+    "hold": "英式法定術語，不能用虛構城鎮自立官方程序解釋成同一制度",
+    "senseId": "listed building:building-officially-recognized-as-historically-or-architecturally-important",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "period-feature-building-detail-characteristic-of-its-original-era-20261212-1330",
+    "reason": "原有細節代表特定歷史風格，非新添",
+    "senseId": "period feature:building-detail-characteristic-of-its-original-era",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "vernacular-architecture-building-tradition-based-on-local-materials-and-customs-20261212-1330",
+    "reason": "原兩題 structural engineering 同樣可以手段解釋屋頂，重寫鎖定在地傳統",
+    "question": {
+      "meaning": {
+        "sentence": "The fishing village's steep roofs and local timber shutters are examples of ___ passed down through generations of builders.",
+        "translation": "漁村陡斜的屋頂和以當地木材做的百葉窗，都是工匠代代傳承的地方傳統建築特色。",
+        "reason": "用當地材料並依循世代傳下的建築方式，指地方傳統建築；不是單一室內設計或工程項目。"
+      },
+      "cloze": {
+        "sentence": "Mei studied ___ by documenting traditional houses that villagers built from local clay without relying on formal architectural plans.",
+        "translation": "美為了研究地方傳統建築，記錄了村民用當地黏土建造、未依循正式設計圖的傳統房屋。",
+        "reason": "題目問村民依地方習慣與材料發展出的建築類型，而非都市規劃、裝潢或結構設計。"
+      }
+    },
+    "senseId": "vernacular architecture:building-tradition-based-on-local-materials-and-customs",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "like-for-like-repair-repair-using-matching-materials-and-methods-20261212-1330",
+    "reason": "相同材料和形狀修補，不是暫補或重新設計",
+    "senseId": "like-for-like repair:repair-using-matching-materials-and-methods",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "archival-sleeve-protective-cover-designed-for-preserving-documents-20261212-1330",
+    "reason": "透明套兼保護文件及維持可見性，非箱子或櫃",
+    "senseId": "archival sleeve:protective-cover-designed-for-preserving-documents",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "handling-copy-duplicate-provided-for-use-instead-of-fragile-original-20261212-1330",
+    "reason": "以副本動手使用使原件不受損，配合原用法",
+    "senseId": "handling copy:duplicate-provided-for-use-instead-of-fragile-original",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "oral-history-interview-recorded-interview-about-a-persons-lived-experiences-20261212-1330",
+    "reason": "記錄親歷與回憶，非辯論或新聞發布",
+    "senseId": "oral history interview:recorded-interview-about-a-persons-lived-experiences",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "firsthand-account-description-from-someone-who-experienced-an-event-20261212-1330",
+    "reason": "知情親歷對比傳聞，修館藏句中文",
+    "entry": {
+      "studyExamples": [
+        [
+          "I found a firsthand account.",
+          "我找到一份第一手敘述。"
+        ],
+        [
+          "The museum added a firsthand account by a former clerk, who remembered carrying packages upstairs during the flood.",
+          "博物館補進一位前店員的第一手敘述。她還記得淹水時曾把包裹搬上樓。"
+        ]
+      ]
+    },
+    "senseId": "firsthand account:description-from-someone-who-experienced-an-event",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "living-memory-period-that-people-still-alive-can-personally-remember-20261212-1330",
+    "reason": "可親身記得而非一般歷史紀載；錯項 recorded history 亦成立，需替換",
+    "question": {
+      "other": [
+        [
+          "the distant prehistoric past",
+          "遙遠的史前時代"
+        ],
+        [
+          "the next decade",
+          "未來十年"
+        ],
+        [
+          "the previous week",
+          "前一週"
+        ]
+      ]
+    },
+    "senseId": "living memory:period-that-people-still-alive-can-personally-remember",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "collective-memory-shared-understanding-of-the-past-held-by-a-community-20261212-1330",
+    "reason": "代代流傳不只是家庭的私人文件，研究意涵正確",
+    "senseId": "collective memory:shared-understanding-of-the-past-held-by-a-community",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "memory-prompt-question-or-object-used-to-evoke-a-recollection-20261212-1330",
+    "reason": "物件喚起記憶，錯項情境不具該功能",
+    "senseId": "memory prompt:question-or-object-used-to-evoke-a-recollection",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "verbatim-transcript-written-record-preserving-exact-spoken-words-20261212-1330",
+    "reason": "逐字原樣不等於摘要，調整例句的摘要邏輯",
+    "entry": {
+      "studyExamples": [
+        [
+          "We made a verbatim transcript.",
+          "我們做了一份逐字稿。"
+        ],
+        [
+          "The verbatim transcript kept every false start and repeated word, rather than smoothing out the speaker's speech.",
+          "逐字稿保留了每一處說到一半重來或重複的字，沒有把說話內容修成流暢的句子。"
+        ]
+      ]
+    },
+    "senseId": "verbatim transcript:written-record-preserving-exact-spoken-words",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "family-lore-stories-or-traditions-passed-down-within-a-family-20261212-1330",
+    "reason": "家族世代說法未必確定，修詞條自然語氣",
+    "entry": {
+      "zh": "家族裡代代流傳的故事",
+      "studyExamples": [
+        [
+          "It's part of our family lore.",
+          "那是我們家族一直流傳的故事之一。"
+        ],
+        [
+          "According to family lore, the missing plate had once been hidden under a stack of clean tea towels.",
+          "照家裡流傳的說法，那個不見的盤子曾被藏在一疊乾淨的茶巾下面。"
+        ]
+      ]
+    },
+    "senseId": "family lore:stories-or-traditions-passed-down-within-a-family",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "tool-marks-physical-traces-left-by-tools-on-a-surface-20261212-1330",
+    "reason": "刀鑿刻出痕，與水痕漆痕區分",
+    "senseId": "tool marks:physical-traces-left-by-tools-on-a-surface",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "tack-stitch-temporary-sewing-stitch-for-holding-material-20261212-1330",
+    "reason": "暫固定再拆，不是正式下襬或扣件",
+    "senseId": "tack stitch:temporary-sewing-stitch-for-holding-material",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "batch-cooking-preparing-many-portions-at-once-for-later-meals-20261212-1330",
+    "reason": "一次大量烹調供後面多日，非單人一份",
+    "senseId": "batch cooking:preparing-many-portions-at-once-for-later-meals",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "bundle-deal-offer-combining-items-at-single-price-20261212-1330",
+    "reason": "商品組合價格優於分購，非額外費用",
+    "senseId": "bundle deal:offer-combining-items-at-single-price",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "just-browsing-looking-at-goods-without-planning-to-buy-yet-20261212-1330",
+    "hold": "已收同功能 just looking:not-buying-yet；題幹與既有「I haven't decided whether to buy anything」跨詞條重合。待同卡記同義說法，不新增重複題。",
+    "senseId": "just browsing:looking-at-goods-without-planning-to-buy-yet",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "pay-what-you-can-pay-whatever-amount-you-can-afford-20261212-1330",
+    "reason": "費用隨自己負擔能力，不是買季票",
+    "senseId": "pay what you can:pay-whatever-amount-you-can-afford",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "a-bargain-hunter-person-who-looks-for-low-prices-20261212-1330",
+    "hold": "a 應由題句供給，不另立含冠詞詞頭",
+    "senseId": "a bargain hunter:person-who-looks-for-low-prices",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "market-stall-temporary-stand-where-goods-are-sold-20261212-1330",
+    "reason": "市集攤位範圍比手作攤更廣，題幹需非只賣手作",
+    "question": {
+      "meaning": {
+        "sentence": "A family ran a ___ in the square, selling imported umbrellas from a folding table.",
+        "translation": "有一家人在廣場的市集擺攤，用摺疊桌販售進口傘。"
+      }
+    },
+    "senseId": "market stall:temporary-stand-where-goods-are-sold",
+    "batch": "1330",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "market-day-regular-day-on-which-market-is-held-20261212-1330",
+    "reason": "固定市集日，非平常活動",
+    "senseId": "market day:regular-day-on-which-market-is-held",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "do-a-roaring-trade-sell-a-lot-or-be-extremely-busy-commercially-20261212-1330",
+    "reason": "排隊及銷路暢旺，英式常見",
+    "senseId": "do a roaring trade:sell-a-lot-or-be-extremely-busy-commercially",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "good-value-for-money-worth-the-price-paid-20261212-1330",
+    "reason": "價格相對所得合理，不一定等於便宜；維持價值用法",
+    "senseId": "good value for money:worth-the-price-paid",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "come-up-short-fail-to-meet-needed-number-or-amount-20261212-1330",
+    "reason": "離既定額度或件數少幾件，非收支打平專用",
+    "senseId": "come up short:fail-to-meet-needed-number-or-amount",
+    "batch": "1330",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "an-eye-for-detail-ability-to-notice-small-important-differences-20261212-1330",
+    "hold": "an 應為題句，先保留無冠詞詞頭審核",
+    "senseId": "an eye for detail:ability-to-notice-small-important-differences",
+    "batch": "1330",
+    "status": "held"
+  },
+  {
+    "qid": "math-school-subject-dealing-with-numbers-and-shapes-20261212-1400",
+    "hold": "math 是 mathematics:main 的同義簡稱，美式用 math、英式常用 maths；納入原卡變體，不另立義項。",
+    "senseId": "math:school-subject-dealing-with-numbers-and-shapes",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "building-structure-with-walls-and-roof-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "The building has a red door.",
+          "這棟建築有一扇紅門。"
+        ],
+        [
+          "Once the shop moved into the empty building by the station, the owners changed the windows but left the original stairs in place.",
+          "店家搬進車站旁的空屋後，換了窗戶，但保留原來的樓梯。"
+        ]
+      ]
+    },
+    "question": {
+      "cloze": {
+        "sentence": "Workers inspected the ___ after finding a leak in the roof above its third-floor offices.",
+        "translation": "工人在三樓辦公室上方發現屋頂漏水後，檢查了這棟建築。",
+        "reason": "有屋頂和好幾層辦公空間的是建築物。"
+      }
+    },
+    "reason": "避免把 building 定義為『五處設施』後再用 one building 循環作線索。",
+    "senseId": "building:structure-with-walls-and-roof",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "tell-someone-off-scold-person-for-bad-behavior-20261212-1400",
+    "hold": "前一輪已有 tell off:reprimand-someone-directly；本批只是顯式加受詞 someone，沒有新義。",
+    "senseId": "tell someone off:scold-person-for-bad-behavior",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "bring-someone-up-raise-child-and-care-for-them-growing-up-20261212-1400",
+    "hold": "已有 bring up:raise-child；bring someone up 只是把可分離片語的受詞顯式寫出，不另立。",
+    "senseId": "bring someone up:raise-child-and-care-for-them-growing-up",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "come-back-to-return-to-topic-after-delay-20261212-1400",
+    "question": {
+      "cloze": {
+        "sentence": "Let's stop discussing the budget for now and ___ it when we have the missing figures. At that point we can resume the discussion without taking a vote.",
+        "translation": "先不談預算，等缺少的數字拿到手再回頭討論。到時可以繼續談，不用投票。",
+        "reason": "重點是暫停後回到同個議題；題目明確排除投票。"
+      }
+    },
+    "reason": "原題 vote on 也說得通；加入恢復討論、不表決的限制。",
+    "senseId": "come back to:return-to-topic-after-delay",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "get-on-with-have-friendly-relationship-with-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "兩位室友都尊重彼此的空間，因此容易相處。"
+      }
+    },
+    "reason": "字義題從室友互動判斷，不借用同學場景。",
+    "senseId": "get on with:have-friendly-relationship-with",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "rely-on-depend-on-someone-or-something-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "因為沒有車，通勤得靠公車，不是在搭渡輪。"
+      }
+    },
+    "reason": "修正字義題沿用另一題島民搭渡輪的解釋。",
+    "senseId": "rely on:depend-on-someone-or-something",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "be-named-after-receive-name-in-honor-or-reference-to-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "禮堂的名字取自帶領合唱團的老師，不是請老師出資或管理。"
+      }
+    },
+    "reason": "字義題用老師命名的線索而非公園姓氏。",
+    "senseId": "be named after:receive-name-in-honor-or-reference-to",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "biased-sample-sample-that-systematically-misrepresents-population-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "只訪問早上通勤的人，不能代表所有時段搭車的乘客。"
+      }
+    },
+    "reason": "兩種抽樣語境的代表母群不同。",
+    "senseId": "biased sample:sample-that-systematically-misrepresents-population",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-learning-curve-process-of-gaining-skill-over-time-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "剛開始獨居，得逐步摸索採買這些新日常。"
+      }
+    },
+    "reason": "字義題不借前台工作的例子。",
+    "senseId": "a learning curve:process-of-gaining-skill-over-time",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "piece-together-reconstruct-whole-from-separated-parts-or-clues-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "只聽到片段，鄰居要把各自聽見的聲音組合，還原事情經過。"
+      }
+    },
+    "reason": "對應隔牆聽見的片段，而非祖父生平。",
+    "senseId": "piece together:reconstruct-whole-from-separated-parts-or-clues",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "in-the-margins-in-blank-space-around-text-on-page-20261212-1400",
+    "hold": "已有 in the margin:in-blank-space-at-page-edge；單複數差異放在同一頁邊義項。",
+    "senseId": "in the margins:in-blank-space-around-text-on-page",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "fill-in-the-blanks-add-missing-information-or-complete-gaps-20261212-1400",
+    "hold": "已有 fill in the blank:complete-missing-word-or-information；單複數和補漏資料相同，應在同卡說明。",
+    "senseId": "fill in the blanks:add-missing-information-or-complete-gaps",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "short-loan-limited-borrowing-duration-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "晚餐前就得歸還，借閱期限很短。"
+      }
+    },
+    "reason": "兩小時只出現在克漏字，不應套用到字義題。",
+    "senseId": "short loan:limited-borrowing-duration",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "reference-only-not-for-borrowing-20261212-1400",
+    "question": {
+      "meaning": {
+        "sentence": "The staff marked the folder ___; you may consult it at the desk, but you cannot borrow it.",
+        "translation": "館員把資料夾標為限館內參考；可以在櫃檯查閱，但不能外借。",
+        "reason": "允許現場查閱，但不允許把文件外借。"
+      }
+    },
+    "reason": "改用能接多個標籤的同一語法位置，避免選項只有正解能接 for。",
+    "senseId": "reference only:not-for-borrowing",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "on-reserve-kept-apart-for-course-use-20261212-1400",
+    "reason": "研討課和夜間班分開使用，兩題都明確是為指定人群保留而非一般借閱。",
+    "senseId": "on reserve:kept-apart-for-course-use",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "book-drop-library-return-slot-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "分館還沒開門，仍能把漫畫投進還書箱。"
+      }
+    },
+    "reason": "字義題是開館前，不能寫成閉館後。",
+    "senseId": "book drop:library-return-slot",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "browsing-copy-copy-available-to-look-through-20261212-1400",
+    "question": {
+      "other": [
+        [
+          "gift receipt",
+          "送禮附用的收據"
+        ],
+        [
+          "return label",
+          "退貨標籤"
+        ],
+        [
+          "sealed sample",
+          "未拆封的樣品"
+        ]
+      ]
+    },
+    "reason": "更自然描述 gift receipt；兩題均為可在店內翻閱的那一冊。",
+    "senseId": "browsing copy:copy-available-to-look-through",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "open-stacks-shelves-browsable-by-visitors-20261212-1400",
+    "reason": "可走到開放書架自行選書是核心線索，檔案室等選項不提供此途徑。",
+    "senseId": "open stacks:shelves-browsable-by-visitors",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "course-pack-set-of-assigned-course-materials-20261212-1400",
+    "reason": "兩題分別是講義匯編與合選書章，均非名冊、成績單或校園地圖。",
+    "senseId": "course pack:set-of-assigned-course-materials",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "assigned-reading-required-reading-for-class-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "老師要我們當天上午討論指定讀物，我就在火車上讀完了。"
+      }
+    },
+    "reason": "讓指定閱讀的語意保留，避免只寫成任何『指定資料』。",
+    "senseId": "assigned reading:required-reading-for-class",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "further-reading-additional-material-on-topic-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "講座結束後，館員推薦了一份關於本地建築的延伸閱讀書單。"
+      }
+    },
+    "reason": "改掉『延伸閱讀本地建築』的直譯。",
+    "senseId": "further reading:additional-material-on-topic",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "required-text-book-specified-for-class-20261212-1400",
+    "reason": "必讀對照推薦或補充讀物，兩個情境均有清楚的義務線索。",
+    "senseId": "required text:book-specified-for-class",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "study-buddy-partner-for-studying-20261212-1400",
+    "reason": "同輩共同複習而非聘請老師，克漏字選項沒有並存答案。",
+    "senseId": "study buddy:partner-for-studying",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "study-break-brief-pause-while-studying-20261212-1400",
+    "entry": {
+      "zh": "讀書時短暫休息；暫停讀書喘口氣"
+    },
+    "question": {
+      "meaning": {
+        "sentence": "I took a walk around the block during a ___ before starting my second hour of exam review.",
+        "translation": "開始第二個小時的考前複習前，我先休息一下，在外面繞街區走了一圈。"
+      }
+    },
+    "reason": "把 between two hours 改為明確的先休息、再繼續讀。",
+    "senseId": "study break:brief-pause-while-studying",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "study-skills-effective-learning-techniques-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "We practiced study skills.",
+          "我們練習了幾種讀書方法。"
+        ],
+        [
+          "The workshop on study skills covered breaking down large assignments and reviewing notes in short, regular sessions.",
+          "這場讀書技巧工作坊教大家把大作業分成小步驟，並固定用一點時間複習筆記。"
+        ]
+      ]
+    },
+    "reason": "搭配及例句採臺灣常用的『把大作業分成小步驟』；兩題分別是做筆記和自我測驗。",
+    "senseId": "study skills:effective-learning-techniques",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "spaced-practice-practice-distributed-over-time-20261212-1400",
+    "reason": "兩題的共通特徵確實是在不同日期反覆練習，涵義區別於默讀、突擊或單次測驗。",
+    "senseId": "spaced practice:practice-distributed-over-time",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "closed-book-test-test-without-reference-materials-20261212-1400",
+    "hold": "已有 closed book:without-access-to-reference-material；closed-book test 是常見搭配，不是新義項。",
+    "senseId": "closed-book test:test-without-reference-materials",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "open-note-test-test-allowing-personal-notes-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "It's an open-note test.",
+          "這場測驗可以看筆記。"
+        ],
+        [
+          "For the open-note test, our teacher let us consult the notes we had written in class, but we still had to keep the textbook closed.",
+          "這次測驗老師讓我們查閱上課抄的筆記，但課本仍不能翻。"
+        ]
+      ]
+    },
+    "question": {
+      "meaning": {
+        "sentence": "For today's ___, the teacher said we could check one handwritten page but had to leave our textbooks closed.",
+        "translation": "今天的測驗可以查閱一張手寫筆記，但老師說不能翻課本。"
+      }
+    },
+    "reason": "移除虛構描述及 an 的選項洩題。",
+    "senseId": "open-note test:test-allowing-personal-notes",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "practice-quiz-informal-assessment-for-preparation-20261212-1400",
+    "entry": {
+      "zh": "練習測驗；用來熟悉題型或檢查學習成果的小測驗",
+      "studyExamples": [
+        [
+          "I took the practice quiz.",
+          "我做了那份練習測驗。"
+        ],
+        [
+          "After the practice quiz showed Mia she was mixing up two terms, she made a card comparing their meanings.",
+          "米婭做完練習測驗，發現自己搞混了兩個詞，就做了一張字卡比較兩者的意思。"
+        ]
+      ]
+    },
+    "question": {
+      "meaning": {
+        "translation": "這份簡短的練習測驗讓我們試做幾道範例題，不會影響成績。"
+      },
+      "cloze": {
+        "translation": "正式考試前，先做做練習測驗，看看自己掌握了哪些題型。"
+      }
+    },
+    "reason": "改為自然繁中的『練習測驗』，保持用途與題目一致。",
+    "senseId": "practice quiz:informal-assessment-for-preparation",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "makeup-assignment-replacement-work-for-missed-work-20261212-1400",
+    "question": {
+      "cloze": {
+        "translation": "老師提供一份補做作業，替代雷伊缺席時沒能完成的學習單。"
+      }
+    },
+    "reason": "補做的替代目的明確；修掉『沒做成』的生硬說法。",
+    "senseId": "makeup assignment:replacement-work-for-missed-work",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "late-penalty-deduction-for-late-work-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "There's a late penalty.",
+          "遲交會扣分。"
+        ],
+        [
+          "The course outline says there is a late penalty of two points for an assignment handed in a day after its deadline.",
+          "課程大綱寫明，作業晚一天交就要扣兩分。"
+        ]
+      ]
+    },
+    "question": {
+      "cloze": {
+        "translation": "我的報告原本有九十分，但星期一該交，星期二才交，因為遲交扣了五分。"
+      }
+    },
+    "reason": "例句去掉『虛構課綱』的說明；清楚交代扣分前後。",
+    "senseId": "late penalty:deduction-for-late-work",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "study-guide-organized-review-material-20261212-1400",
+    "reason": "考前用來勾核複習範圍，不是出席、位置或交易紀錄。",
+    "senseId": "study guide:organized-review-material",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "map-legend-guide-to-map-symbols-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "We checked the map legend.",
+          "我們查看了圖例。"
+        ],
+        [
+          "I thought the pale blue squares marked lakes, but the map legend showed that they stood for public buildings.",
+          "我以為淺藍色方塊代表湖泊，但圖例說那是公共建築。"
+        ]
+      ]
+    },
+    "reason": "例句用圖例實際更正錯讀；兩題的解碼情境不同。",
+    "senseId": "map legend:guide-to-map-symbols",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "inset-map-small-map-within-main-map-20261212-1400",
+    "entry": {
+      "zh": "插入圖；主地圖裡補充位置或放大細節的小地圖"
+    },
+    "question": {
+      "meaning": {
+        "sentence": "The whole region appears on the main map, but a smaller ___ shows the old port at a larger scale.",
+        "translation": "主地圖畫出整個地區；其中較小的插入圖用更大的比例呈現舊港。"
+      },
+      "cloze": {
+        "sentence": "The station exits were too small to see on the city map, so the designer added a separate ___ inside its lower corner to show each exit at street level.",
+        "translation": "市區地圖上的車站出口太小，看不清楚，於是設計者在下方一角放了一張插入圖，放大標出各個出口。"
+      }
+    },
+    "reason": "移掉冠詞線索，分別讓主圖與小圖的比例差、出口細節成為判斷依據。",
+    "senseId": "inset map:small-map-within-main-map",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "contour-line-map-line-of-equal-elevation-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "那條等高線上的每一點，海拔都一樣。"
+      }
+    },
+    "reason": "等高線的高度關係正確；繁中改成常用語序。",
+    "senseId": "contour line:map-line-of-equal-elevation",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "scale-bar-graphic-scale-on-map-20261212-1400",
+    "reason": "圖上長度換算實際距離是比例尺功能，方向箭頭、索引和圖說不能換算。",
+    "senseId": "scale bar:graphic-scale-on-map",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "true-north-direction-of-geographic-north-20261212-1400",
+    "reason": "真北以地理北極為基準，兩題都有足以排除磁北的線索。",
+    "senseId": "true north:direction-of-geographic-north",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "magnetic-north-direction-shown-by-magnetic-compass-20261212-1400",
+    "question": {
+      "meaning": {
+        "sentence": "A magnetic compass needle points toward ___, which can differ from the direction to the geographic pole.",
+        "translation": "磁羅盤的指針指向磁北，方向可能和地理北極不同。"
+      }
+    },
+    "reason": "地圖上方不一定是真北，改採與地理北方向直接對照。",
+    "senseId": "magnetic north:direction-shown-by-magnetic-compass",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "cardinal-direction-one-of-four-main-compass-directions-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "在一般的方位圖上，東是基本方位，東北則不是。"
+      }
+    },
+    "reason": "基本方位就是東、西、南、北；compass rose 可自然譯作方位圖。",
+    "senseId": "cardinal direction:one-of-four-main-compass-directions",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "spot-elevation-height-at-specific-marked-point-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "山頂圓點旁的數字是點高程，標出該點在圖上的高度。"
+      }
+    },
+    "reason": "地圖點高程不是無誤差的『確切』實測，保留標示某處高度的技術語義。",
+    "senseId": "spot elevation:height-at-specific-marked-point",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "map-projection-system-for-representing-curved-earth-flat-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "地圖投影把地球曲面畫到平面上，但有些地方看起來會變形，或與實際大小比例不同。"
+      }
+    },
+    "reason": "區分畫到平面上的變形與地表物理改變；等積投影例子合理。",
+    "senseId": "map projection:system-for-representing-curved-earth-flat",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "cadastral-map-land-parcel-boundary-map-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "地籍圖標出相鄰兩筆土地的分界。"
+      }
+    },
+    "reason": "地籍圖確實著重宗地界線；翻譯去除逐字重複。",
+    "senseId": "cadastral map:land-parcel-boundary-map",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "outline-map-map-showing-basic-boundaries-20261212-1400",
+    "question": {
+      "cloze": {
+        "sentence": "Students placed the capital cities on the ___, which showed country borders but omitted all city labels.",
+        "translation": "學生把各國首都標在輪廓地圖上；圖上有國界，但沒有標任何城市。"
+      }
+    },
+    "reason": "避免兩種題型都由 an 先淘汰所有子音選項。",
+    "senseId": "outline map:map-showing-basic-boundaries",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "relief-map-map-showing-height-and-shape-of-land-20261212-1400",
+    "entry": {
+      "zh": "地形圖；特別以立體或明暗呈現地表起伏的地圖"
+    },
+    "reason": "立體模型與坡度陰影各有獨立情境，保留臺灣也常見的地形圖用語。",
+    "senseId": "relief map:map-showing-height-and-shape-of-land",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "historical-atlas-collection-of-maps-of-the-past-20261212-1400",
+    "reason": "跨時期地圖集與現代交通圖、氣象紀錄不同；敘述無明示歷史錯誤。",
+    "senseId": "historical atlas:collection-of-maps-of-the-past",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "field-notebook-notebook-for-observations-in-the-field-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "走訪沼澤時，我用田野筆記本寫下在哪裡聽見哪些鳥叫。"
+      }
+    },
+    "reason": "澄清 record 在筆記本是文字紀錄，而非錄音。",
+    "senseId": "field notebook:notebook-for-observations-in-the-field",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "field-sketch-drawing-made-from-direct-field-observation-20261212-1400",
+    "entry": {
+      "zh": "現地草圖；人在現場時依眼前景物畫的草圖",
+      "studyExamples": [
+        [
+          "We made a field sketch.",
+          "我們當場畫了一張草圖。"
+        ],
+        [
+          "A rough field sketch of the boundary showed the gap in the brickwork more clearly than our photograph did.",
+          "我們在現場畫的界牆草圖雖然簡單，卻比照片更看得出磚牆的缺口。"
+        ]
+      ]
+    },
+    "question": {
+      "cloze": {
+        "translation": "因為沒辦法拍照，里歐就站在池邊，簡單畫下池塘的輪廓。"
+      }
+    },
+    "reason": "field sketch 不是必然藝術素描，用『現地草圖』更符合調查用途。",
+    "senseId": "field sketch:drawing-made-from-direct-field-observation",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "site-plan-drawing-showing-arrangement-of-site-20261212-1400",
+    "question": {
+      "meaning": {
+        "translation": "基地配置圖標出了規劃中校園的教室、遊樂場和正門位置。"
+      }
+    },
+    "reason": "同一校園基地內位置而非排程或預算，修正繁中逗點。",
+    "senseId": "site plan:drawing-showing-arrangement-of-site",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "survey-marker-fixed-mark-used-by-surveyors-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "山腳的金屬標記是量距離時使用的固定基準點。"
+      }
+    },
+    "reason": "字義題不假設標記位於路面；保留固定位置的技術定義。",
+    "senseId": "survey marker:fixed-mark-used-by-surveyors",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "in-situ-in-original-place-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "研究人員在發現那塊石頭的地方保存它，並未搬去實驗室。"
+      }
+    },
+    "reason": "不誤把 stone 說成另一題的石柱。",
+    "senseId": "in situ:in-original-place",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "trial-trench-small-excavation-to-test-site-20261212-1400",
+    "reason": "小範圍開挖目的是先查土下遺跡與土層，不是排水或貯藏，值得作為考古專門詞。",
+    "senseId": "trial trench:small-excavation-to-test-site",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "surface-find-surface-discovered-object-at-site-20261212-1400",
+    "question": {
+      "cloze": {
+        "translation": "在土壤表面找到的藍色玻璃碎片並非從地下挖出，因此算是地表發現物。"
+      }
+    },
+    "reason": "去掉『躺在土壤表面』的生硬直譯。",
+    "senseId": "surface find:surface-discovered-object-at-site",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "raking-light-light-cast-at-shallow-angle-20261212-1400",
+    "question": {
+      "cloze": {
+        "translation": "為了凸顯隆起的邊緣，又不讓影子直落在物件背後，攝影師讓光以很低的角度掃過物件表面。"
+      }
+    },
+    "reason": "低角度的側向照明與正上方、背光和漫射天光不同，繁中去除疊詞。",
+    "senseId": "raking light:light-cast-at-shallow-angle",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "specimen-label-tag-identifying-a-specimen-20261212-1400",
+    "entry": {
+      "zh": "標本標籤；註明標本身分、採集日期等資料的標籤"
+    },
+    "reason": "避免『標籤是標示的標示』，題目點出物種、編號和採集資訊。",
+    "senseId": "specimen label:tag-identifying-a-specimen",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "beginner-s-luck-success-on-first-attempt-by-chance-20261212-1400",
+    "reason": "尚無經驗卻第一次碰巧成功；兩情境的勝利不是長期訓練結果。",
+    "senseId": "beginner's luck:success-on-first-attempt-by-chance",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "grade-on-a-curve-adjust-grades-relative-to-class-performance-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "Will the instructor grade on a curve?",
+          "老師會依全班成績分布調整分數嗎？"
+        ],
+        [
+          "The instructor chose not to grade on a curve because she wanted every project judged against the same rubric, regardless of how other students performed.",
+          "老師不採相對給分，因為她希望每份專題都按同一套評分規則評量，不看其他同學的表現。"
+        ]
+      ]
+    },
+    "question": {
+      "meaning": {
+        "reason": "整班考得比預期差時，老師可能依全班表現調整分數。"
+      }
+    },
+    "reason": "移除『虛構課堂』標記，保留相對給分與固定標準對比。",
+    "senseId": "grade on a curve:adjust-grades-relative-to-class-performance",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "back-to-basics-return-to-fundamental-principles-or-skills-20261212-1400",
+    "entry": {
+      "zh": "回歸基本；回頭練基本功"
+    },
+    "question": {
+      "other": [
+        [
+          "straight to the final exercise",
+          "直接做最後一項練習"
+        ],
+        [
+          "beyond the introductory exercises",
+          "進入比入門練習更難的階段"
+        ],
+        [
+          "into a review of grading rules",
+          "轉去檢討評分規則"
+        ]
+      ]
+    },
+    "reason": "以回歸基本技巧為主義，可涵蓋運動及學畫，中文不說『回到基本功』。",
+    "senseId": "back to basics:return-to-fundamental-principles-or-skills",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-quick-study-person-who-learns-new-things-quickly-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "她一個下午就學會櫃檯流程，可見上手很快。"
+      },
+      "other": [
+        [
+          "a slow learner",
+          "學得慢的人"
+        ],
+        [
+          "a learner who needed repeated coaching",
+          "需要反覆指導的人"
+        ],
+        [
+          "someone still unfamiliar with the setup",
+          "對操作方式仍不熟悉的人"
+        ]
+      ]
+    },
+    "reason": "late arrival 與上手快能同時成立，換成與學習速度或本次進度直接相反的選項。",
+    "senseId": "a quick study:person-who-learns-new-things-quickly",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "suspension-of-disbelief-temporary-acceptance-of-fictional-premise-20261212-1400",
+    "entry": {
+      "zh": "暫時放下懷疑；明知是虛構，仍先接受作品的設定"
+    },
+    "question": {
+      "cloze": {
+        "translation": "這齣舞台劇得讓觀眾暫時放下懷疑，把台上的兩張椅子看成一艘帆船，戲才演得下去。"
+      }
+    },
+    "reason": "把作品接受設定的讀法寫清楚，改掉『暫擱懷疑』的生硬標籤。",
+    "senseId": "suspension of disbelief:temporary-acceptance-of-fictional-premise",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-grain-of-truth-small-true-element-among-mostly-untrue-claims-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "傳言只有部分屬實：游泳池確實會關，但只關一週。"
+      },
+      "other": [
+        [
+          "a complete fabrication",
+          "全盤捏造的說法"
+        ],
+        [
+          "a precise forecast",
+          "精確的預測"
+        ],
+        [
+          "a deliberate promise",
+          "特意許下的承諾"
+        ]
+      ]
+    },
+    "reason": "字義題不借用另一題河水上漲的線索。",
+    "senseId": "a grain of truth:small-true-element-among-mostly-untrue-claims",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "cast-a-wide-net-search-broadly-to-find-more-possibilities-20261212-1400",
+    "reason": "從單一機構擴大詢問，再從單校改為多區，兩題都有擴大範圍的直接證據。",
+    "senseId": "cast a wide net:search-broadly-to-find-more-possibilities",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "blind-spot-area-or-topic-one-fails-to-notice-or-understand-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "調查只問費用，沒看到另一個重要面向：通勤耗時。"
+      }
+    },
+    "reason": "更正原本把另一題博物館訪客當作本題線索。",
+    "senseId": "blind spot:area-or-topic-one-fails-to-notice-or-understand",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "the-big-picture-overall-situation-rather-than-individual-details-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "看整個夏天而非單一雨天週末，才看得到整體的到訪趨勢。"
+      }
+    },
+    "reason": "這題考整體情況，不是展覽整體目的。",
+    "senseId": "the big picture:overall-situation-rather-than-individual-details",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "between-the-covers-within-a-book-or-its-pages-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "照片收錄於筆記本裡，不在旁邊的散頁資料夾。"
+      },
+      "cloze": {
+        "sentence": "The printed volume includes the oral accounts in its pages. That is where each one appears, ___, rather than in the displays outside the book.",
+        "translation": "每篇口述紀錄都印在這冊書的內頁，不是在書外的展示區。"
+      }
+    },
+    "reason": "移除 ___ of the printed volume 只容一個選項的句法提示；照片題用自己的線索。",
+    "senseId": "between the covers:within-a-book-or-its-pages",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "scratch-the-surface-deal-with-only-small-shallow-part-of-topic-20261212-1400",
+    "entry": {
+      "studyExamples": [
+        [
+          "We barely scratched the surface.",
+          "我們才剛摸到皮毛。"
+        ],
+        [
+          "Ten objects can only scratch the surface of the town's history, which is why the exhibition includes directions to several other collections.",
+          "靠十件物品只能帶大家初步認識小鎮歷史，所以展覽也附上其他幾處館藏的參觀資訊。"
+        ]
+      ]
+    },
+    "question": {
+      "other": [
+        [
+          "cover every aspect",
+          "涵蓋各個面向"
+        ],
+        [
+          "settle the debate",
+          "為這場爭議作定論"
+        ],
+        [
+          "answer every question",
+          "回答所有問題"
+        ]
+      ]
+    },
+    "reason": "用臺灣自然語氣傳達『僅摸到皮毛』，整理選項用詞。",
+    "senseId": "scratch the surface:deal-with-only-small-shallow-part-of-topic",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "point-of-departure-starting-point-for-a-discussion-or-work-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "那張照片是計畫開始時的材料，後來才加入其他來源。"
+      }
+    },
+    "reason": "照片和討論開場是兩個不同語境，不共用題目解析。",
+    "senseId": "point of departure:starting-point-for-a-discussion-or-work",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "the-devil-is-in-the-details-small-details-can-hide-serious-complications-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "裝架子整體看似簡單，但托架對不齊這個小細節使工作卡住。"
+      }
+    },
+    "reason": "字義題是裝層板、克漏字才是照片文字配對。",
+    "senseId": "the devil is in the details:small-details-can-hide-serious-complications",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "draw-a-distinction-clearly-identify-difference-between-things-20261212-1400",
+    "hold": "前一輪已有 draw a distinction between:show-that-two-things-are-different；本批兩題也接 between，應併進同一卡，不另立詞。",
+    "senseId": "draw a distinction:clearly-identify-difference-between-things",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "see-the-light-of-day-become-public-or-finally-be-released-20261212-1400",
+    "question": {
+      "meaning": {
+        "reason": "手稿一直鎖在抽屜裡未公開；大家懷疑它有沒有機會問世。"
+      }
+    },
+    "reason": "不要把克漏字的小出版社搬來解說尚未出版的手稿。",
+    "senseId": "see the light of day:become-public-or-finally-be-released",
+    "batch": "1400",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-labor-of-love-work-done-for-passion-rather-than-reward-20261212-1400",
+    "reason": "兩題具備長期投入且出於個人重視的線索，反襯有給付、義務及短時間小忙。",
+    "senseId": "a labor of love:work-done-for-passion-rather-than-reward",
+    "batch": "1400",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "fly-under-the-radar-avoid-public-notice-or-attention-20261212-1400",
+    "hold": "已有 under the radar:unnoticed-or-not-publicly-detected；fly under the radar 可列常見搭配。本批未提供與『不引人注意』不同的義項。",
+    "senseId": "fly under the radar:avoid-public-notice-or-attention",
+    "batch": "1400",
+    "status": "held"
+  },
+  {
+    "qid": "walking-distance-close-enough-to-walk-20261212-1430",
+    "reason": "旅館 Café 那題沒有六分鐘，替換理由，並明示走路而非開車續航。",
+    "question": {
+      "meaning": {
+        "reason": "三間咖啡店都近到可走路抵達，不需要開車。"
+      }
+    },
+    "senseId": "walking distance:close-enough-to-walk",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "within-easy-reach-easy-to-get-to-20261212-1430",
+    "reason": "走路或公車都容易抵達，屬可達性不等於步行可達。",
+    "senseId": "within easy reach:easy-to-get-to",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "make-good-time-travel-at-a-good-pace-20261212-1430",
+    "reason": "提早到湖邊不排除換車，補路程進展判準。",
+    "question": {
+      "cloze": {
+        "sentence": "The direct bus doesn't stop after the bridge. We should ___ and arrive at ten instead of eleven.",
+        "translation": "直達公車過橋後就不再停站，我們應該能比預期走得快，十點就到，不用等到十一點。"
+      }
+    },
+    "senseId": "make good time:travel-at-a-good-pace",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "clear-your-head-walk-or-rest-to-think-better-20261212-1430",
+    "reason": "冷靜也能打發時間，補專注整理思緒而非消磨時間。",
+    "senseId": "clear your head:walk-or-rest-to-think-better",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "hit-your-stride-settle-into-effective-pace-20261212-1430",
+    "reason": "彈琴不是跑步；把解析分別對應彈奏與配速。",
+    "question": {
+      "meaning": {
+        "reason": "開始彈奏時不順，後來掌握步調、越彈越順，就叫 hit your stride。"
+      }
+    },
+    "senseId": "hit your stride:settle-into-effective-pace",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "fall-into-step-start-walking-in-rhythm-together-20261212-1430",
+    "reason": "舞台跨越也可能散開，明示跟其他舞者步伐一致。",
+    "question": {
+      "meaning": {
+        "sentence": "Match the other dancers' footsteps and try to ___ as you cross the stage.",
+        "translation": "穿過舞台時，試著和其他舞者踩同樣的步伐。",
+        "reason": "腳步開始跟其他舞者一致，就是 fall into step。"
+      }
+    },
+    "senseId": "fall into step:start-walking-in-rhythm-together",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "follow-your-nose-go-straight-ahead-20261212-1430",
+    "reason": "直向沿路延伸兩例正確；別與依本能、循氣味混用。",
+    "senseId": "follow your nose:go-straight-ahead",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "double-back-return-on-same-route-20261212-1430",
+    "reason": "漏入口和沿原路找皮夾清楚，避把折返回去當換路。",
+    "senseId": "double back:return-on-same-route",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "make-a-detour-take-an-indirect-route-20261212-1430",
+    "reason": "路線自己繞道的施事不自然；改人選擇繞行。",
+    "entry": {
+      "studyExamples": [
+        [
+          "We'll make a detour.",
+          "我們會繞道。"
+        ],
+        [
+          "With the footbridge closed, we had to make a detour through the industrial district to get around the canal.",
+          "人行橋封閉，我們只好改經工業區，繞過運河。"
+        ]
+      ]
+    },
+    "senseId": "make a detour:take-an-indirect-route",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "lose-your-bearings-become-disoriented-20261212-1430",
+    "reason": "小旅館題沒有提停車場，理由單獨說走廊太像。",
+    "question": {
+      "meaning": {
+        "reason": "旅館走廊長得一樣，讓人弄不清方位、分辨不出該往哪走。"
+      }
+    },
+    "senseId": "lose your bearings:become-disoriented",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "pedestrian-crossing-marked-walking-crossing-20261212-1430",
+    "reason": "踩上供行人過街的標線正確；情侶譯未必是情侶。",
+    "question": {
+      "meaning": {
+        "translation": "兩個人走上行人穿越道時，駕駛放慢了車速。"
+      }
+    },
+    "senseId": "pedestrian crossing:marked-walking-crossing",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "take-a-spill-fall-off-or-down-20261212-1430",
+    "reason": "濕磁磚題沒單車，用滑倒的理由。",
+    "question": {
+      "meaning": {
+        "reason": "踩到濕磁磚時腳可能打滑，人就容易摔一跤。"
+      }
+    },
+    "senseId": "take a spill:fall-off-or-down",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "break-a-sweat-begin-to-sweat-from-effort-20261212-1430",
+    "reason": "提輕袋不是跳舞，且 their 和 you 不一致。",
+    "question": {
+      "meaning": {
+        "sentence": "It was cool indoors, but carrying heavy boxes up five flights of stairs still made me ___.",
+        "translation": "室內雖然很涼，我扛著重箱子走上五段樓梯，還是開始冒汗了。",
+        "reason": "活動量大到身體開始出汗，表示 break a sweat。"
+      },
+      "other": [
+        [
+          "need a full rest",
+          "需要好好休息"
+        ],
+        [
+          "stop to catch a breath",
+          "停下來喘口氣"
+        ],
+        [
+          "sit down to recover",
+          "坐下來恢復體力"
+        ]
+      ]
+    },
+    "senseId": "break a sweat:begin-to-sweat-from-effort",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "get-your-steps-in-walk-enough-for-a-step-goal-20261212-1430",
+    "reason": "日常多走補步數的兩個運用自然。",
+    "senseId": "get your steps in:walk-enough-for-a-step-goal",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "pedestrian-refuge-safe-island-at-crossing-20261212-1430",
+    "hold": "基準已有 pedestrian refuge island:protected-crossing-midpoint，正同中央島分段等候義；縮稱整併進既有卡。",
+    "senseId": "pedestrian refuge:safe-island-at-crossing",
+    "batch": "1430",
+    "status": "held"
+  },
+  {
+    "qid": "single-file-one-behind-another-20261212-1430",
+    "reason": "一人跟一人且空間狹窄，兩題清楚。",
+    "senseId": "single file:one-behind-another",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "turn-on-your-heel-turn-and-leave-sharply-20261212-1430",
+    "reason": "認出熟人也可能揮手，希望避免見面才迅速轉身。",
+    "question": {
+      "meaning": {
+        "sentence": "When you spot someone you'd rather avoid at the counter, you might ___ and leave before they see you.",
+        "translation": "你在櫃檯看到不想碰面的人時，可能會在對方看到你以前猛然轉身離開。"
+      }
+    },
+    "senseId": "turn on your heel:turn-and-leave-sharply",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "put-a-foot-wrong-make-mistake-20261212-1430",
+    "reason": "舞步理由不是主持人發音；三個克漏干擾在否定下可能成立。",
+    "question": {
+      "meaning": {
+        "reason": "每一個舞步都踩準節拍，表示完全沒有出錯。"
+      },
+      "cloze": {
+        "sentence": "The host never got a name, time, or pronunciation wrong in the live broadcast. In other words, he didn't ___.",
+        "translation": "主持人在直播中沒念錯名字、沒報錯時間，也沒有發音錯誤。換句話說，他沒有出任何差錯。"
+      },
+      "other": [
+        [
+          "prepare carefully",
+          "仔細準備"
+        ],
+        [
+          "get everything right",
+          "每件事都做對"
+        ],
+        [
+          "stay focused throughout",
+          "從頭到尾保持專注"
+        ]
+      ]
+    },
+    "senseId": "put a foot wrong:make-mistake",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "one-foot-in-the-door-get-initial-opportunity-20261212-1430",
+    "reason": "慣用形式保留；「進門」改試做取得第一個機會。",
+    "question": {
+      "meaning": {
+        "translation": "那次為期一天的試做給了他初步機會，也是他第一次向團隊展示自己的能力。"
+      }
+    },
+    "senseId": "one foot in the door:get-initial-opportunity",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "vote-with-your-feet-show-preference-by-leaving-20261212-1430",
+    "reason": "選擇別家店可明示用消費行為表達不滿。",
+    "senseId": "vote with your feet:show-preference-by-leaving",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "walk-a-tightrope-balance-competing-demands-20261212-1430",
+    "reason": "餐廳與戲劇兼顧需求精準。",
+    "senseId": "walk a tightrope:balance-competing-demands",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "no-walk-in-the-park-not-at-all-easy-20261212-1430",
+    "reason": "孩子樂觀仍可輕鬆，補確實需要技巧與體力。",
+    "question": {
+      "meaning": {
+        "sentence": "Teaching ten children to skate was ___: it took all morning just to get everyone standing, though they all stayed cheerful.",
+        "translation": "教十個小朋友溜冰並非易事，光讓所有人站好就花了一個上午，但大家都很開心。"
+      }
+    },
+    "senseId": "no walk in the park:not-at-all-easy",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "a-walk-down-memory-lane-occasion-of-reminiscing-20261212-1430",
+    "reason": "舊信不是錄影，改字義解說。",
+    "question": {
+      "meaning": {
+        "reason": "外婆打開裝著舊信的盒子，勾起過去的回憶。"
+      }
+    },
+    "senseId": "a walk down memory lane:occasion-of-reminiscing",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "walk-on-air-feel-extremely-happy-20261212-1430",
+    "reason": "兩種極快樂情境自然；沒有把真正走路納入釋義。",
+    "senseId": "walk on air:feel-extremely-happy",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "a-spring-in-your-step-bounce-from-happiness-20261212-1430",
+    "reason": "有好消息仍可能淚；明說步伐輕盈與彈性，改干擾說法。",
+    "question": {
+      "meaning": {
+        "sentence": "You came down the hall singing and taking light, bouncy steps, with ___ after hearing the good news.",
+        "translation": "你聽到好消息後唱著歌，腳步輕快地走過走廊。"
+      },
+      "other": [
+        [
+          "a heavy tread",
+          "沉重的腳步"
+        ],
+        [
+          "an unsteady limp",
+          "不穩的一跛一拐"
+        ],
+        [
+          "a slow, dragging gait",
+          "緩慢拖沓的步態"
+        ]
+      ],
+      "cloze": {
+        "sentence": "There's ___ when you head out smiling on the first morning of vacation, with every stride light and bouncy.",
+        "translation": "假期第一天早上，你笑著出門，腳步輕快有彈性。"
+      }
+    },
+    "senseId": "a spring in your step:bounce-from-happiness",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "lead-the-way-show-where-to-go-20261212-1430",
+    "reason": "帶領者先走、其他人跟在後面，兩例清楚。",
+    "senseId": "lead the way:show-where-to-go",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "hike-up-raise-amount-sharply-20261212-1430",
+    "reason": "價格大幅漲與退還減收排除完備。",
+    "senseId": "hike up:raise-amount-sharply",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "get-out-of-breath-start-breathing-hard-20261212-1430",
+    "reason": "搬箱題未提說話困難，另寫呼吸急迫。",
+    "question": {
+      "meaning": {
+        "reason": "搬箱子後一時呼吸急促，要停下來才能恢復正常呼吸。"
+      }
+    },
+    "senseId": "get out of breath:start-breathing-hard",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "work-up-a-sweat-start-sweating-from-effort-20261212-1430",
+    "hold": "本組各題僅考勞動後流汗，與同批 break a sweat 的漸進意涵未形成獨立練習；先以近義搭配整併，勿另算同義覆蓋。",
+    "senseId": "work up a sweat:start-sweating-from-effort",
+    "batch": "1430",
+    "status": "held"
+  },
+  {
+    "qid": "catch-a-second-wind-regain-energy-after-tiring-20261212-1430",
+    "reason": "同句 lose her voice 不適用第二人稱，改人稱通用。",
+    "question": {
+      "other": [
+        [
+          "run out of steam",
+          "耗盡精力"
+        ],
+        [
+          "lose all motivation",
+          "完全失去動力"
+        ],
+        [
+          "stop the activity for the day",
+          "停止當天的活動"
+        ]
+      ]
+    },
+    "senseId": "catch a second wind:regain-energy-after-tiring",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "rest-day-break-from-training-20261212-1430",
+    "reason": "安排全休在運動語境不是比賽日；可與平日休息獨立。",
+    "senseId": "rest day:break-from-training",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "recovery-ride-easy-ride-for-recovery-20261212-1430",
+    "reason": "台灣常說恢復騎或恢復性騎乘；「騎一趟恢復騎乘」贅詞。",
+    "question": {
+      "meaning": {
+        "translation": "昨天的單車訓練很吃力，皮婭今天排了一趟輕鬆的恢復騎，不再做高強度訓練。"
+      },
+      "cloze": {
+        "translation": "衝刺訓練隔天，教練讓車隊慢踩二十分鐘，做一趟恢復騎。"
+      }
+    },
+    "entry": {
+      "zh": "恢復騎；高強度訓練後的低強度騎乘"
+    },
+    "senseId": "recovery ride:easy-ride-for-recovery",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "gravel-bike-bike-for-mixed-road-surfaces-20261212-1430",
+    "reason": "通勤和騎入碎石路而非去走路；核心接觸兩種路面。",
+    "question": {
+      "meaning": {
+        "translation": "我用礫石公路車在鋪面道路上通勤，週末也會騎去探索壓實的碎石步道。"
+      }
+    },
+    "senseId": "gravel bike:bike-for-mixed-road-surfaces",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "drop-handlebars-down-curved-bicycle-bars-20261212-1430",
+    "reason": "下彎把手不同握姿線索自然；與平把對照足夠。",
+    "senseId": "drop handlebars:down-curved-bicycle-bars",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "hill-repeats-repeated-hill-training-20261212-1430",
+    "reason": "每趟間低強度是恢復，翻譯可更自然。",
+    "question": {
+      "meaning": {
+        "translation": "做反覆上坡訓練時，車手多次騎上同一段坡，每趟之間都放慢速度恢復體力。"
+      }
+    },
+    "senseId": "hill repeats:repeated-hill-training",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "flag-down-signal-to-stop-20261212-1430",
+    "reason": "招手使行中的人或車停下，兩題動作鮮明。",
+    "senseId": "flag down:signal-to-stop",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "park-and-ride-transfer-from-car-to-transit-20261212-1430",
+    "reason": "轉乘站點和停車轉乘方式可在同卡說明。",
+    "senseId": "park and ride:transfer-from-car-to-transit",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "volunteer-plant-plant-that-grows-without-being-planted-20261212-1430",
+    "reason": "自行長出來並非苗圃搬移；兩個園藝例可教親本來源。",
+    "senseId": "volunteer plant:plant-that-grows-without-being-planted",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "succession-planting-staggered-sowing-for-continuous-harvest-20261212-1430",
+    "reason": "分批與輪作區別清楚，不說所有植物一定分開成熟。",
+    "senseId": "succession planting:staggered-sowing-for-continuous-harvest",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "companion-planting-growing-different-crops-together-for-benefit-20261212-1430",
+    "reason": "種在一起取得互補並非絕對有益，用目的表述。",
+    "senseId": "companion planting:growing-different-crops-together-for-benefit",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "crop-rotation-changing-crops-in-an-area-over-time-20261212-1430",
+    "reason": "同一田地分期換作物，和鄰種／留種有別。",
+    "senseId": "crop rotation:changing-crops-in-an-area-over-time",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "cover-crop-crop-grown-to-cover-and-protect-soil-20261212-1430",
+    "reason": "覆蓋土壤、防風蝕的例句內容合理。",
+    "senseId": "cover crop:crop-grown-to-cover-and-protect-soil",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "green-manure-crop-incorporated-into-soil-to-improve-it-20261212-1430",
+    "reason": "翻培植物以改土和動物飼料區別清楚。",
+    "senseId": "green manure:crop-incorporated-into-soil-to-improve-it",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "seed-bank-stored-seed-collection-for-future-use-20261212-1430",
+    "reason": "種子庫存可保存稀有種、供日後研究而非花市即買。",
+    "senseId": "seed bank:stored-seed-collection-for-future-use",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "seed-saving-collecting-seeds-to-grow-later-20261212-1430",
+    "reason": "收集可用種後保存，兩題合理。",
+    "senseId": "seed saving:collecting-seeds-to-grow-later",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "true-to-type-retaining-expected-varietal-characteristics-20261212-1430",
+    "reason": "out of season 可同時保持品種特點，改明問性狀比對結果。",
+    "question": {
+      "cloze": {
+        "sentence": "The comparison was about inherited fruit color and shape rather than season, health, or shade. The team checked whether the new plants were ___.",
+        "translation": "這次比的是果實遺傳到的顏色與形狀，而不是季節、植株狀況或遮蔭。團隊要確認這些新植株是否符合原品種特徵。"
+      }
+    },
+    "senseId": "true to type:retaining-expected-varietal-characteristics",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "pocket-park-small-public-urban-park-20261212-1430",
+    "reason": "對外開放且面積小，區別私人院落或交通島。",
+    "senseId": "pocket park:small-public-urban-park",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "green-corridor-connected-strip-of-green-space-20261212-1430",
+    "reason": "連通分散綠地是關鍵，不保證所有動物利用。",
+    "senseId": "green corridor:connected-strip-of-green-space",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "tree-pit-opening-in-pavement-for-a-tree-20261212-1430",
+    "reason": "鋪面預留露土給樹的設計清楚。",
+    "senseId": "tree pit:opening-in-pavement-for-a-tree",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "food-forest-multilayered-edible-garden-20261212-1430",
+    "reason": "莓果灌木誤譯「果樹灌木」，修正。",
+    "question": {
+      "cloze": {
+        "translation": "這個計畫把高大的堅果樹、低矮的莓果灌木和可食用的地被植物搭配成一座食物森林，不是一排排只種同一種作物。"
+      }
+    },
+    "senseId": "food forest:multilayered-edible-garden",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "be-in-the-weeds-be-overwhelmed-by-work-or-details-20261212-1430",
+    "reason": "工作量大、需要人手，不是休息；詞頭可標口語。",
+    "senseId": "be in the weeds:be-overwhelmed-by-work-or-details",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "the-bloom-is-off-the-rose-initial-appeal-has-faded-20261212-1430",
+    "reason": "魅力隨重複出問題消失，採說法自然。",
+    "senseId": "the bloom is off the rose:initial-appeal-has-faded",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "go-to-school-attend-school-20261212-1430",
+    "reason": "上課用 go to school，但另三個目的也可同天；補孩子每日上課行程。",
+    "senseId": "go to school:attend-school",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "go-to-work-go-to-place-of-work-20261212-1430",
+    "reason": "字義題無女性咖啡館，改輪班理由。",
+    "question": {
+      "meaning": {
+        "reason": "兩人的輪班開始時間不同，所以前往工作場所的時間也不同。"
+      }
+    },
+    "senseId": "go to work:go-to-place-of-work",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "get-wet-become-wet-20261212-1430",
+    "reason": "毛巾被雨淋，不是帳棚餅乾；濕毛巾亦可同時冷，修干擾。",
+    "question": {
+      "meaning": {
+        "reason": "毛巾直接淋雨會吸到水，因此會變濕。"
+      },
+      "other": [
+        [
+          "stay completely dry",
+          "保持完全乾燥"
+        ],
+        [
+          "become completely waterproof",
+          "變得完全防水"
+        ],
+        [
+          "avoid all contact with water",
+          "完全不接觸到水"
+        ]
+      ]
+    },
+    "senseId": "get wet:become-wet",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "look-like-seem-from-appearance-20261212-1430",
+    "reason": "山像睡貓是外形，不能用餐巾解釋。",
+    "question": {
+      "meaning": {
+        "reason": "從特定角度看，兩座山的輪廓像睡著的貓，重點是外觀。"
+      }
+    },
+    "senseId": "look like:seem-from-appearance",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "get-a-job-find-and-obtain-employment-20261212-1430",
+    "reason": "畢業與房租不直接證明求職，修說明並去人稱干擾。",
+    "question": {
+      "meaning": {
+        "reason": "麥斯希望找到一份能賺薪水的工作來支付房租。"
+      },
+      "other": [
+        [
+          "take a holiday",
+          "去休假"
+        ],
+        [
+          "stop looking for work",
+          "停止找工作"
+        ],
+        [
+          "live entirely on savings",
+          "完全靠存款生活"
+        ]
+      ]
+    },
+    "senseId": "get a job:find-and-obtain-employment",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "based-on-using-something-as-a-basis-20261212-1430",
+    "reason": "字義題依據收據，不是種子型錄。",
+    "question": {
+      "meaning": {
+        "reason": "收據是估算的依據，而不是記憶中的支出。"
+      }
+    },
+    "senseId": "based on:using-something-as-a-basis",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "the-holiday-season-year-end-holiday-period-20261212-1430",
+    "reason": "年底好定義；冠詞 the 常用搭配需與 canonical head 對照。",
+    "senseId": "the holiday season:year-end-holiday-period",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "get-engaged-agree-to-marry-20261212-1430",
+    "reason": "訂婚不需要戒指，特定情境可用戒指但解析不可普遍化。",
+    "question": {
+      "cloze": {
+        "reason": "兩人正式約定要結婚，就是訂婚；戒指只是此例中的做法。"
+      }
+    },
+    "senseId": "get engaged:agree-to-marry",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "long-distance-relationship-romance-across-a-distance-20261212-1430",
+    "reason": "移居後只能視訊／低頻見面，說明遠距戀愛清楚。",
+    "senseId": "long-distance relationship:romance-across-a-distance",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "performance-enhancing-improving-athletic-performance-20261212-1430",
+    "reason": "抑制食慾的藥也可能提升表現；改為分類題看目的。",
+    "question": {
+      "cloze": {
+        "sentence": "The commentator was classifying the pills by their intended effect on sporting results, not on appetite or the way a device activates. She called them ___.",
+        "translation": "主播依藥丸對運動成績的預期作用來分類，不是按照食慾變化或裝置的啟動方式。她稱這些藥丸是為了提升運動表現。"
+      }
+    },
+    "senseId": "performance-enhancing:improving-athletic-performance",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "have-a-crush-on-feel-romantically-attracted-to-20261212-1430",
+    "reason": "第一題在電梯偶遇而非想被約；各題理由須分。",
+    "question": {
+      "meaning": {
+        "reason": "說話者喜歡那個男生，希望有機會遇見他，表示對他有好感。"
+      }
+    },
+    "senseId": "have a crush on:feel-romantically-attracted-to",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "have-butterflies-in-your-stomach-get-nervous-flutter-20261212-1430",
+    "reason": "面試不是運動比賽；更新例題說明。",
+    "question": {
+      "meaning": {
+        "reason": "輪到自己面試前，因期待和不安而緊張，心裡七上八下。"
+      }
+    },
+    "senseId": "have butterflies in your stomach:get-nervous-flutter",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "learn-from-your-mistakes-improve-through-past-errors-20261212-1430",
+    "reason": "檢視犯錯的原因再改善下一次，題意吻合。",
+    "senseId": "learn from your mistakes:improve-through-past-errors",
+    "batch": "1430",
+    "status": "approved_as_is"
+  },
+  {
+    "qid": "the-apple-of-your-eye-person-you-cherish-most-20261212-1430",
+    "reason": "收到電話而高興不是得到禮物；分開解說。",
+    "question": {
+      "meaning": {
+        "reason": "說到姪女來電就滿臉笑容，表示姪女是格外疼愛的人。"
+      }
+    },
+    "senseId": "the apple of your eye:person-you-cherish-most",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "the-best-thing-since-sliced-bread-something-praised-with-exaggeration-20261212-1430",
+    "reason": "安靜鍵盤和父親機器人是不同題，原因要就各題。",
+    "question": {
+      "meaning": {
+        "reason": "對整天打字的人而言，安靜的鍵盤方便到值得用誇張說法稱讚。"
+      }
+    },
+    "senseId": "the best thing since sliced bread:something-praised-with-exaggeration",
+    "batch": "1430",
+    "status": "approved_revised"
+  },
+  {
+    "qid": "weigh-up-the-pros-and-cons-evaluate-advantages-and-disadvantages-20261212-1430",
+    "reason": "英文「簽下更久的通勤」搭配不順；改簽租約，保留權衡片語。",
+    "entry": {
+      "studyExamples": [
+        [
+          "Let's weigh up the pros and cons.",
+          "我們來權衡一下利弊。"
+        ],
+        [
+          "Before you sign the lease, weigh up the pros and cons of living closer to your family but farther from work.",
+          "簽租約以前，先權衡住得離家人近、但離公司遠的利弊。"
+        ]
+      ]
+    },
+    "senseId": "weigh up the pros and cons:evaluate-advantages-and-disadvantages",
+    "batch": "1430",
+    "status": "approved_revised"
+  }
+]
