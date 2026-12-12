@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "service-disruption-unexpected-interruption-to-transport-20261212-0830",
+    "senseId": "service disruption:unexpected-interruption-to-transport",
+    "meaning": {
+      "sentence": "A fallen tree caused a ___, so no trains ran through the valley that morning.",
+      "translation": "一棵倒下的樹造成交通服務中斷，那天早上沒有火車經過山谷。",
+      "reason": "原本正常的交通服務不能照常運行。"
+    },
+    "cloze": {
+      "sentence": "Buses are skipping stops and two train lines have stopped running. The notice calls this a ___.",
+      "translation": "公車跳過部分站點，兩條鐵路線也停駛。公告稱這是交通服務中斷。",
+      "reason": "原本正常的交通服務不能照常運行。"
+    },
+    "other": [
+      [
+        "normal timetable",
+        "正常時刻表"
+      ],
+      [
+        "ticket refund",
+        "車票退款"
+      ],
+      [
+        "new passenger terminal",
+        "新旅客航廈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "rail-replacement-bus-bus-running-in-place-of-train-20261212-0830",
+    "senseId": "rail replacement bus:bus-running-in-place-of-train",
+    "meaning": {
+      "sentence": "Since the tracks were closed, we reached the next station on a ___.",
+      "translation": "鐵路關閉，我們就搭鐵路接駁巴士到下一站。",
+      "reason": "由巴士暫時代替停駛的鐵路路段。"
+    },
+    "cloze": {
+      "sentence": "No train can use this part of the line today. Follow the rail company's signs to the ___ to continue by road.",
+      "translation": "今天這一段鐵路沒有列車能通行。請沿鐵路公司的指標到接駁巴士站，改走公路繼續行程。",
+      "reason": "由巴士暫時代替停駛的鐵路路段。"
+    },
+    "other": [
+      [
+        "taxi rank",
+        "計程車招呼站"
+      ],
+      [
+        "late-night train",
+        "深夜列車"
+      ],
+      [
+        "regular city tram",
+        "一般市區電車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "temporary-timetable-short-term-replacement-schedule-20261212-0830",
+    "senseId": "temporary timetable:short-term-replacement-schedule",
+    "meaning": {
+      "sentence": "For the week of bridge work, we followed a ___ with fewer evening departures.",
+      "translation": "橋梁施工那一週，我們照著一份減少晚間班次的臨時時刻表搭車。",
+      "reason": "只在特定期間適用，之後會換回原本班次。"
+    },
+    "cloze": {
+      "sentence": "These bus times are in effect only until the festival ends on Sunday. Check the ___.",
+      "translation": "這份公車班次只適用到星期日節慶結束。請看臨時時刻表。",
+      "reason": "只在特定期間適用，之後會換回原本班次。"
+    },
+    "other": [
+      [
+        "permanent route map",
+        "永久路線圖"
+      ],
+      [
+        "fare receipt",
+        "車資收據"
+      ],
+      [
+        "station directory",
+        "車站設施名錄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "scheduled-stop-stop-listed-in-planned-route-20261212-0830",
+    "senseId": "scheduled stop:stop-listed-in-planned-route",
+    "meaning": {
+      "sentence": "I thought the bus could let me off at the market, but it wasn't a ___.",
+      "translation": "我以為公車能讓我在市場下車，但那裡不是預定停靠站。",
+      "reason": "依班表排定會停靠，不是臨時停車。"
+    },
+    "cloze": {
+      "sentence": "A full ten minutes is allowed at the village station, which is listed in advance as a ___.",
+      "translation": "時刻表事先列出列車會在村裡車站停整整十分鐘；這站是預定停靠站。",
+      "reason": "依班表排定會停靠，不是臨時停車。"
+    },
+    "other": [
+      [
+        "emergency halt",
+        "緊急停車"
+      ],
+      [
+        "closed entrance",
+        "封閉入口"
+      ],
+      [
+        "change of driver",
+        "更換司機"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "limited-stop-service-service-skipping-some-usual-stops-20261212-0830",
+    "senseId": "limited-stop service:service-skipping-some-usual-stops",
+    "meaning": {
+      "sentence": "This ___ skips the three smaller villages, so it reaches town faster.",
+      "translation": "這班只停特定站的車會略過三座較小的村莊，所以比較快進城。",
+      "reason": "只停部分指定車站，不是每站都停。"
+    },
+    "cloze": {
+      "sentence": "The bus stops at the hospital and stadium but passes the other regular stops. It is a ___.",
+      "translation": "這班公車會在醫院和體育場停車，但會略過其他一般站點；它是只停特定站的班次。",
+      "reason": "只停部分指定車站，不是每站都停。"
+    },
+    "other": [
+      [
+        "all-stops service",
+        "每站皆停的班次"
+      ],
+      [
+        "door-to-door shuttle",
+        "門對門接駁"
+      ],
+      [
+        "nonstop airport bus",
+        "中途不停的機場巴士"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "terminating-service-train-or-bus-ending-route-at-station-20261212-0830",
+    "senseId": "terminating service:train-or-bus-ending-route-at-station",
+    "meaning": {
+      "sentence": "The board marked ours as a ___ at Forest Station, so we knew we had to change trains there.",
+      "translation": "看板顯示我們搭的是以森林站為終點的班次，所以知道要在那裡換車。",
+      "reason": "terminating 指行程在這一站結束。"
+    },
+    "cloze": {
+      "sentence": "Everyone must leave the train at the next station because the train will go no farther. It is a ___.",
+      "translation": "因為這輛列車不會再繼續往下開，所有人下一站都得下車；它是以該站為終點的班次。",
+      "reason": "terminating 指行程在這一站結束。"
+    },
+    "other": [
+      [
+        "through service",
+        "會繼續直通的班次"
+      ],
+      [
+        "night service",
+        "夜間服務"
+      ],
+      [
+        "express connection",
+        "快車轉乘班次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "through-train-train-continuing-to-destination-without-change-20261212-0830",
+    "senseId": "through train:train-continuing-to-destination-without-change",
+    "meaning": {
+      "sentence": "Dad picked a ___ so he wouldn't have to carry the bags between trains.",
+      "translation": "爸爸選了直達列車，不用提著行李換車。",
+      "reason": "不需要換車，不表示中途完全不停靠。"
+    },
+    "cloze": {
+      "sentence": "We may stop in three towns, but we'll stay on this same train all the way. It's a ___.",
+      "translation": "途中可能會停三座城鎮，但我們一路都搭同一班車；它是直達列車。",
+      "reason": "不需要換車，不表示中途完全不停靠。"
+    },
+    "other": [
+      [
+        "replacement bus",
+        "鐵路替代接駁巴士"
+      ],
+      [
+        "second train after a transfer",
+        "轉乘後的第二班車"
+      ],
+      [
+        "canceled train",
+        "已取消的列車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "tight-connection-transfer-with-little-time-between-services-20261212-0830",
+    "senseId": "tight connection:transfer-with-little-time-between-services",
+    "meaning": {
+      "sentence": "The itinerary leaves just seven minutes to switch buses, which is a ___.",
+      "translation": "這份行程只有七分鐘能換公車，轉乘時間很緊。",
+      "reason": "緊指兩班之間可用的轉乘時間很少。"
+    },
+    "cloze": {
+      "sentence": "There's barely enough time to leave the first train and reach the next one. That's a ___.",
+      "translation": "下第一班火車後，幾乎沒有足夠時間趕去搭下一班；這是銜接時間很短的轉乘。",
+      "reason": "緊指兩班之間可用的轉乘時間很少。"
+    },
+    "other": [
+      [
+        "long layover",
+        "漫長的轉乘等候"
+      ],
+      [
+        "direct ride with no transfer",
+        "不用轉乘的直達行程"
+      ],
+      [
+        "free stopover",
+        "可免費停留的中途站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "onward-journey-rest-of-trip-after-intermediate-stop-20261212-0830",
+    "senseId": "onward journey:rest-of-trip-after-intermediate-stop",
+    "meaning": {
+      "sentence": "After lunch near the station, we resumed our ___ to the coast.",
+      "translation": "我們在車站附近吃完午餐，就繼續往海岸走下一段行程。",
+      "reason": "從中途點再往目的地移動的後續旅程。"
+    },
+    "cloze": {
+      "sentence": "Your first bus arrives here, but your trip is not finished. Check the ferry time for your ___.",
+      "translation": "第一班公車會抵達這裡，但旅程還沒結束。請查下一段行程要搭的渡輪時間。",
+      "reason": "從中途點再往目的地移動的後續旅程。"
+    },
+    "other": [
+      [
+        "outbound ticket cancellation",
+        "取消去程車票"
+      ],
+      [
+        "stay at the station",
+        "留在車站"
+      ],
+      [
+        "final hotel bill",
+        "最後的旅館帳單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "fare-zone-area-used-to-calculate-transport-price-20261212-0830",
+    "senseId": "fare zone:area-used-to-calculate-transport-price",
+    "meaning": {
+      "sentence": "We crossed into another ___ and paid a different amount for the trip.",
+      "translation": "我們跨進另一個票價分區，這趟付的車資也不同。",
+      "reason": "用地理區域計算車資，而不是分出登車座位。"
+    },
+    "cloze": {
+      "sentence": "On this network, surrounding neighborhoods are divided into numbered areas that affect how much you pay. Each area is a ___.",
+      "translation": "這個交通路網把周邊街區劃分為編號區域，會影響要付多少車資；每個區都是票價分區。",
+      "reason": "用地理區域計算車資，而不是分出登車座位。"
+    },
+    "other": [
+      [
+        "baggage area",
+        "行李區"
+      ],
+      [
+        "boarding group",
+        "登機組別"
+      ],
+      [
+        "quiet carriage",
+        "安靜車廂"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "peak-fare-price-charged-at-busy-travel-times-20261212-0830",
+    "senseId": "peak fare:price-charged-at-busy-travel-times",
+    "meaning": {
+      "sentence": "The 8 a.m. ride costs more under this city's ___, so I chose a later train.",
+      "translation": "這座城市早上八點採尖峰票價、比較貴，所以我選晚點的車。",
+      "reason": "適用於最擁擠或最忙的指定時段。"
+    },
+    "cloze": {
+      "sentence": "This route charges extra during the busiest commuter period. The bus company calls it the ___.",
+      "translation": "這條路線在通勤最忙的時段加收車資；公車公司稱之為尖峰票價。",
+      "reason": "適用於最擁擠或最忙的指定時段。"
+    },
+    "other": [
+      [
+        "off-peak fare",
+        "離峰票價"
+      ],
+      [
+        "child fare",
+        "兒童票價"
+      ],
+      [
+        "flat fare all day",
+        "全天固定票價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "off-peak-fare-price-charged-outside-busy-travel-times-20261212-0830",
+    "senseId": "off-peak fare:price-charged-outside-busy-travel-times",
+    "meaning": {
+      "sentence": "Under this rail company's pricing, a late-morning train qualifies for the lower ___.",
+      "translation": "按照這家鐵路公司的定價，接近中午的火車適用較低的離峰票價。",
+      "reason": "是最繁忙時段以外適用的費率。"
+    },
+    "cloze": {
+      "sentence": "This ticket costs less because it's offered outside the busiest travel hours. It uses the ___.",
+      "translation": "這張票比較便宜，因為它只在繁忙時段以外提供；它採離峰票價。",
+      "reason": "是最繁忙時段以外適用的費率。"
+    },
+    "other": [
+      [
+        "peak fare",
+        "尖峰票價"
+      ],
+      [
+        "baggage charge",
+        "行李費"
+      ],
+      [
+        "late cancellation fee",
+        "遲取消費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "seat-reservation-booking-for-specific-seat-20261212-0830",
+    "senseId": "seat reservation:booking-for-specific-seat",
+    "meaning": {
+      "sentence": "Our tickets allowed us to travel, but we still needed a ___ to guarantee two seats together.",
+      "translation": "我們的車票可以搭車，但還得另行劃位，才能保證兩個位置相鄰。",
+      "reason": "指定保留一個座位，而不是只取得入場或上車資格。"
+    },
+    "cloze": {
+      "sentence": "Coach B, row six, seat A is already held in your name. That's your ___.",
+      "translation": "B 車廂第六排 A 座已保留在你名下；這就是你的座位預訂。",
+      "reason": "指定保留一個座位，而不是只取得入場或上車資格。"
+    },
+    "other": [
+      [
+        "platform pass",
+        "月台通行證"
+      ],
+      [
+        "meal order",
+        "餐點訂單"
+      ],
+      [
+        "fare zone",
+        "票價分區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "ticket-validator-machine-checking-or-marking-ticket-20261212-0830",
+    "senseId": "ticket validator:machine-checking-or-marking-ticket",
+    "meaning": {
+      "sentence": "Before boarding, I used the ___ to stamp the date on my paper pass.",
+      "translation": "上車前，我用驗票機在紙本票證上蓋上日期。",
+      "reason": "validator 確認或註記既有票券有效。"
+    },
+    "cloze": {
+      "sentence": "This is the machine where you scan a ticket to check or mark it as valid, not a machine that sells new tickets. It's the ___.",
+      "translation": "這台機器用來掃描車票，檢查或註記車票有效，不是用來賣新票；它是驗票機。",
+      "reason": "validator 確認或註記既有票券有效。"
+    },
+    "other": [
+      [
+        "ticket vending machine",
+        "自動售票機"
+      ],
+      [
+        "luggage scanner",
+        "行李安檢機"
+      ],
+      [
+        "station clock",
+        "站內時鐘"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "tap-in-register-entry-by-touching-card-reader-20261212-0830",
+    "senseId": "tap in:register-entry-by-touching-card-reader",
+    "meaning": {
+      "sentence": "At this station you have to ___ as you go through the entry gate.",
+      "translation": "在這座車站，通過進站閘門時要感應刷卡。",
+      "reason": "in 表示開始進站或開始行程。"
+    },
+    "cloze": {
+      "sentence": "Before you enter the paid area, touch your card to the reader to start the trip in the system. You need to ___.",
+      "translation": "進入付費區之前，把卡片靠一下感應器，讓系統開始記錄這趟行程；這一步是感應進站。",
+      "reason": "in 表示開始進站或開始行程。"
+    },
+    "other": [
+      [
+        "tap out",
+        "感應出站"
+      ],
+      [
+        "leave the station",
+        "離開車站"
+      ],
+      [
+        "ask for a refund",
+        "要求退款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "tap-out-register-exit-by-touching-card-reader-20261212-0830",
+    "senseId": "tap out:register-exit-by-touching-card-reader",
+    "meaning": {
+      "sentence": "The gate will not open to let me leave unless I ___.",
+      "translation": "我得感應刷卡出站，閘門才會打開讓我離開。",
+      "reason": "out 指離開付費區或結束行程。"
+    },
+    "cloze": {
+      "sentence": "At the end of this trip, hold the same card against the exit reader to close the fare record. That's how you ___.",
+      "translation": "這趟搭乘結束時，把同一張卡靠在出口感應器，讓車資紀錄結束；這就是感應出站。",
+      "reason": "out 指離開付費區或結束行程。"
+    },
+    "other": [
+      [
+        "tap in",
+        "感應進站"
+      ],
+      [
+        "buy a new card",
+        "買一張新卡"
+      ],
+      [
+        "leave the card at the counter",
+        "把卡留在櫃檯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "wayfinding-signs-signs-guiding-people-through-place-20261212-0830",
+    "senseId": "wayfinding signs:signs-guiding-people-through-place",
+    "meaning": {
+      "sentence": "The blue ___ led us from the shuttle stop to Terminal Two.",
+      "translation": "藍色導引標誌帶我們從接駁站走到第二航廈。",
+      "reason": "用途是走到指定地點的辨路資訊。"
+    },
+    "cloze": {
+      "sentence": "If you need to find an exit, look for the arrows and destination names posted along the hall. These are ___.",
+      "translation": "如果要找出口，請看走廊沿途的箭頭和地點名稱；這些是導引標誌。",
+      "reason": "用途是走到指定地點的辨路資訊。"
+    },
+    "other": [
+      [
+        "advertising posters",
+        "廣告海報"
+      ],
+      [
+        "fare receipts",
+        "車資收據"
+      ],
+      [
+        "lost property labels",
+        "遺失物標籤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "concourse-level-floor-containing-station-main-public-hall-20261212-0830",
+    "senseId": "concourse level:floor-containing-station-main-public-hall",
+    "meaning": {
+      "sentence": "We went up from the platforms to the ___ to meet our group in the main hall.",
+      "translation": "我們從月台上到車站大廳層，要在大廳跟團員會合。",
+      "reason": "指和各月台相通、有共同大廳的樓層。"
+    },
+    "cloze": {
+      "sentence": "In this station the shared area with ticket windows and several hallway entrances sits one floor above the tracks. That floor is the ___.",
+      "translation": "這座車站有售票窗口和幾條走廊入口的公共區域在軌道上一層；那一層是車站大廳層。",
+      "reason": "指和各月台相通、有共同大廳的樓層。"
+    },
+    "other": [
+      [
+        "platform level",
+        "月台層"
+      ],
+      [
+        "equipment storage area",
+        "器材存放區"
+      ],
+      [
+        "roof terrace",
+        "屋頂露台"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "standby-list-list-of-passengers-waiting-for-available-seats-20261212-0830",
+    "senseId": "standby list:list-of-passengers-waiting-for-available-seats",
+    "meaning": {
+      "sentence": "I couldn't get a confirmed seat, but the agent added my name to the ___.",
+      "translation": "我沒有拿到確認的機位，但地勤把我的名字加進航班候補名單。",
+      "reason": "列出尚未取得機位、等空位的人。"
+    },
+    "cloze": {
+      "sentence": "This list is for passengers who may board only if seats become free, not for people already assigned seats. It's the ___.",
+      "translation": "這份名單上的乘客要等座位空出來才可能登機，不是已分配機位的人；它是航班候補名單。",
+      "reason": "列出尚未取得機位、等空位的人。"
+    },
+    "other": [
+      [
+        "final seating chart",
+        "最終座位表"
+      ],
+      [
+        "meal order list",
+        "餐點訂單名單"
+      ],
+      [
+        "crew roster",
+        "機組員名冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "put-on-standby-assign-to-wait-for-a-possible-seat-20261212-0830",
+    "senseId": "put on standby:assign-to-wait-for-a-possible-seat",
+    "meaning": {
+      "sentence": "Several travelers asked to be ___ when they heard someone might cancel later.",
+      "translation": "幾名旅客聽說之後可能有人取消，就要求列入候補。",
+      "reason": "候補不保證有座位，要等待有空缺。"
+    },
+    "cloze": {
+      "sentence": "You have not been given a seat, but you can be ___ and wait to see if a seat opens up.",
+      "translation": "你還沒分到機位，但可以列入候補，等看看有沒有座位空出來。",
+      "reason": "候補不保證有座位，要等待有空缺。"
+    },
+    "other": [
+      [
+        "confirmed immediately",
+        "立刻確認座位"
+      ],
+      [
+        "assigned two seats",
+        "分配到兩個座位"
+      ],
+      [
+        "removed from all lists",
+        "從所有名單移除"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "gate-change-change-of-the-assigned-boarding-gate-20261212-0830",
+    "senseId": "gate change:change-of-the-assigned-boarding-gate",
+    "meaning": {
+      "sentence": "My ticket said B7, but the display switched to C4, so there must have been a ___.",
+      "translation": "登機證上寫 B7，顯示器卻改成 C4，所以登機門一定改了。",
+      "reason": "改變的是登機地點，不一定改時間或取消班機。"
+    },
+    "cloze": {
+      "sentence": "The plane still leaves at 11, but passengers must board at a different door. The notice announces a ___.",
+      "translation": "飛機仍然十一點起飛，但乘客得從另一個登機門登機；公告說的是登機門更改。",
+      "reason": "改變的是登機地點，不一定改時間或取消班機。"
+    },
+    "other": [
+      [
+        "flight cancellation",
+        "航班取消"
+      ],
+      [
+        "change in arrival time",
+        "抵達時間變更"
+      ],
+      [
+        "meal service update",
+        "餐飲服務更新"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "final-boarding-call-last-announcement-before-boarding-closes-20261212-0830",
+    "senseId": "final boarding call:last-announcement-before-boarding-closes",
+    "meaning": {
+      "sentence": "We paid for our tea quickly when we heard the ___ for flight 702.",
+      "translation": "聽到 702 號班機的最後登機廣播，我們趕緊付了茶錢。",
+      "reason": "call 是廣播通知，final 指最後一次。"
+    },
+    "cloze": {
+      "sentence": "The announcement says this is passengers' last opportunity to get on the plane before boarding closes. It is the ___.",
+      "translation": "廣播說這是關閉登機前最後一次讓乘客上飛機的機會；這是最後登機廣播。",
+      "reason": "call 是廣播通知，final 指最後一次。"
+    },
+    "other": [
+      [
+        "first check-in announcement",
+        "首次報到廣播"
+      ],
+      [
+        "new luggage belt number",
+        "新的行李轉盤號碼"
+      ],
+      [
+        "arrival announcement",
+        "抵達通知"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "boarding-group-group-assigned-to-enter-aircraft-together-20261212-0830",
+    "senseId": "boarding group:group-assigned-to-enter-aircraft-together",
+    "meaning": {
+      "sentence": "My ticket has the number four next to the ___, so I'll wait until they call four.",
+      "translation": "登機證上的登機組別標著四號，因此我要等叫到四號再過去。",
+      "reason": "是依指定次序登機的乘客分組。"
+    },
+    "cloze": {
+      "sentence": "The staff call one set of passengers at a time to queue for the plane. Look on your pass to find your ___.",
+      "translation": "工作人員一次叫一組乘客去排隊登機。請看登機證，確認你的登機組別。",
+      "reason": "是依指定次序登機的乘客分組。"
+    },
+    "other": [
+      [
+        "seat belt",
+        "安全帶"
+      ],
+      [
+        "baggage allowance",
+        "行李額度"
+      ],
+      [
+        "arrival terminal",
+        "抵達航廈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "operating-carrier-airline-that-actually-operates-a-flight-20261212-0830",
+    "senseId": "operating carrier:airline-that-actually-operates-a-flight",
+    "meaning": {
+      "sentence": "One airline sold me the ticket, but the plane and its crew came from the ___.",
+      "translation": "我向一家航空公司買票，但飛機和機組員來自實際執飛的航空公司。",
+      "reason": "operating 指實際承擔飛航營運的一方。"
+    },
+    "cloze": {
+      "sentence": "The name on this line is the airline providing the aircraft and crew, not simply the one that sold the flight. It identifies the ___.",
+      "translation": "這一行寫的是提供飛機和機組人員的航空公司，不只是售票的那家；它指出實際執飛的航空公司。",
+      "reason": "operating 指實際承擔飛航營運的一方。"
+    },
+    "other": [
+      [
+        "hotel booking agent",
+        "旅館訂房代理"
+      ],
+      [
+        "marketing airline only",
+        "只負責銷售的航空公司"
+      ],
+      [
+        "airport shuttle operator",
+        "機場接駁車營運業者"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "codeshare-flight-single-flight-sold-under-multiple-airline-codes-20261212-0830",
+    "senseId": "codeshare flight:single-flight-sold-under-multiple-airline-codes",
+    "meaning": {
+      "sentence": "Our tickets had different airline flight numbers, but we boarded the same plane because it was a ___.",
+      "translation": "我們機票上的航空公司與航班編號不同，卻搭了同一架飛機，因為那是共掛班號航班。",
+      "reason": "多家航空公司用各自班號銷售同一架實際航班。"
+    },
+    "cloze": {
+      "sentence": "Two airlines sell seats on the same physical service under different flight numbers. This service is a ___.",
+      "translation": "兩家航空公司以不同班號銷售同一班實際航班的座位；那是共掛班號航班。",
+      "reason": "多家航空公司用各自班號銷售同一架實際航班。"
+    },
+    "other": [
+      [
+        "private charter flight",
+        "私人包機"
+      ],
+      [
+        "connection to another aircraft",
+        "轉搭另一架飛機"
+      ],
+      [
+        "flight with no published number",
+        "未公布班號的航班"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "same-day-change-switch-to-a-different-departure-on-the-same-day-20261212-0830",
+    "senseId": "same-day change:switch-to-a-different-departure-on-the-same-day",
+    "meaning": {
+      "sentence": "Instead of waiting until Friday, Lou asked for a ___ so he could fly that afternoon rather than that evening.",
+      "translation": "路沒有改到星期五，而是要求改搭當天下午的航班，不等到當天晚上才飛。",
+      "reason": "離開的日期不變，只換成當日另一個航班。"
+    },
+    "cloze": {
+      "sentence": "In this practice scenario, the clerk can move the passenger from the 8 p.m. flight to the 5 p.m. flight on Tuesday. That is a ___.",
+      "translation": "在這個練習情境中，櫃檯人員可以把旅客從星期二晚上八點的航班改到同一天下午五點。這是同日改班。",
+      "reason": "離開的日期不變，只換成當日另一個航班。"
+    },
+    "other": [
+      [
+        "change to the following week",
+        "改到下個星期"
+      ],
+      [
+        "permanent cancellation",
+        "永久取消"
+      ],
+      [
+        "new booking for tomorrow",
+        "改訂明天的班次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "travel-credit-stored-value-applied-to-a-future-trip-20261212-0830",
+    "senseId": "travel credit:stored-value-applied-to-a-future-trip",
+    "meaning": {
+      "sentence": "Ben no longer needed the original ticket and later put his ___ toward a weekend fare.",
+      "translation": "班不再需要原來的車票，之後用旅遊抵用額折抵週末的車資。",
+      "reason": "這筆額度要用於日後的旅程，並非現金退款。"
+    },
+    "cloze": {
+      "sentence": "In this example, the company gives Dana $80 that can only be applied to a future trip, not withdrawn as cash. She receives a ___.",
+      "translation": "在這個例子裡，公司提供黛娜八十美元，只能折抵未來的旅行費用，不能提領現金。她拿到的是旅遊抵用額。",
+      "reason": "這筆額度要用於日後的旅程，並非現金退款。"
+    },
+    "other": [
+      [
+        "cash refund",
+        "現金退款"
+      ],
+      [
+        "parking permit",
+        "停車許可證"
+      ],
+      [
+        "seat assignment",
+        "座位分配"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "meal-voucher-voucher-redeemable-for-food-20261212-0830",
+    "senseId": "meal voucher:voucher-redeemable-for-food",
+    "meaning": {
+      "sentence": "Jo exchanged her ___ for soup at the station café.",
+      "translation": "喬在車站咖啡店用餐券換了一碗湯。",
+      "reason": "憑券換取餐飲，而非搭車或購物折扣。"
+    },
+    "cloze": {
+      "sentence": "At the fictional station, the service desk gives you a ___ to exchange for a sandwich and a drink at the café.",
+      "translation": "在這個虛構車站，服務臺會給你一張餐券，可在咖啡店換三明治和飲料。",
+      "reason": "憑券換取餐飲，而非搭車或購物折扣。"
+    },
+    "other": [
+      [
+        "bus pass",
+        "公車通行證"
+      ],
+      [
+        "parking ticket",
+        "停車單"
+      ],
+      [
+        "hotel room key",
+        "旅館房門鑰匙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "walk-in-rate-rate-offered-to-someone-without-a-reservation-20261212-0830",
+    "senseId": "walk-in rate:rate-offered-to-someone-without-a-reservation",
+    "meaning": {
+      "sentence": "At the front desk, we compared the ___ with the price we'd seen online before the trip.",
+      "translation": "我們在櫃檯把臨櫃入住的房價和旅行前在網路上看到的價格比較了一下。",
+      "reason": "是在沒預訂的情況下到櫃檯詢問當場入住的價格。"
+    },
+    "cloze": {
+      "sentence": "In this hotel example, guests who show up without reserving a room are quoted the ___ at reception.",
+      "translation": "在這個旅館例子中，沒有事先訂房的旅客抵達時，櫃檯會報臨櫃入住的房價。",
+      "reason": "是在沒預訂的情況下到櫃檯詢問當場入住的價格。"
+    },
+    "other": [
+      [
+        "prepaid rate",
+        "預付房價"
+      ],
+      [
+        "rate for confirmed group bookings",
+        "已確認團體訂房的價格"
+      ],
+      [
+        "fee for cancelling early",
+        "提前取消的費用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "no-show-charge-fee-for-not-appearing-for-a-booking-20261212-0830",
+    "senseId": "no-show charge:fee-for-not-appearing-for-a-booking",
+    "meaning": {
+      "sentence": "In the training example, Pat found a ___ on his bill after failing to arrive for the booking.",
+      "translation": "在這個訓練例子裡，派特沒有依約到場，後來發現帳單上有一筆未到費用。",
+      "reason": "在題目的假設中，費用由未取消又未到場而產生。"
+    },
+    "cloze": {
+      "sentence": "Under this fictional inn's policy, a guest who fails to arrive without cancelling must pay a ___.",
+      "translation": "依這家虛構旅館的規定，旅客沒有取消預約也沒來入住，就得付未到費用。",
+      "reason": "在題目的假設中，費用由未取消又未到場而產生。"
+    },
+    "other": [
+      [
+        "fee for an extra breakfast",
+        "加一份早餐的費用"
+      ],
+      [
+        "fee for extending the booking",
+        "延長預約的費用"
+      ],
+      [
+        "early check-in charge",
+        "提前入住費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "courtesy-shuttle-complimentary-transport-offered-by-a-business-20261212-0830",
+    "senseId": "courtesy shuttle:complimentary-transport-offered-by-a-business",
+    "meaning": {
+      "sentence": "Our host offered a ___ so we could ride into the center without paying for a taxi.",
+      "translation": "住宿方免費提供接駁車，讓我們不用付計程車錢就能到市中心。",
+      "reason": "業者出於服務免費提供車輛來回接送。"
+    },
+    "cloze": {
+      "sentence": "In this example, the hotel runs a ___ that takes guests to the convention center at no charge.",
+      "translation": "在這個例子中，旅館有免費接駁車，送房客到會議中心。",
+      "reason": "業者出於服務免費提供車輛來回接送。"
+    },
+    "other": [
+      [
+        "paid private taxi",
+        "付費私人計程車"
+      ],
+      [
+        "bicycle rental",
+        "自行車出租"
+      ],
+      [
+        "walking tour with no vehicles",
+        "全程步行的導覽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "airport-transfer-arranged-transport-between-airport-and-other-place-20261212-0830",
+    "senseId": "airport transfer:arranged-transport-between-airport-and-other-place",
+    "meaning": {
+      "sentence": "I booked an ___ from the terminal to the venue because I didn't want to look for transport after landing.",
+      "translation": "我預約了從航廈到場館的機場接送，不必在降落後再找交通工具。",
+      "reason": "有安排司機在機場接人並載到目的地。"
+    },
+    "cloze": {
+      "sentence": "The driver will meet the guests at arrivals and take them directly to their accommodation, providing an ___.",
+      "translation": "司機會在入境大廳接旅客，直接送他們到住宿地點，這就是機場接送。",
+      "reason": "有安排司機在機場接人並載到目的地。"
+    },
+    "other": [
+      [
+        "onboard meal",
+        "機上餐"
+      ],
+      [
+        "overnight stop inside the terminal",
+        "在航廈過夜"
+      ],
+      [
+        "upgrade offer",
+        "升等優惠"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "blackout-dates-dates-excluded-from-promotional-availability-20261212-0830",
+    "senseId": "blackout dates:dates-excluded-from-promotional-availability",
+    "meaning": {
+      "sentence": "The brochure listed ___ over the long weekend, so the discount didn't apply to those nights.",
+      "translation": "手冊把連假列為優惠不適用日期，所以那幾晚沒有折扣。",
+      "reason": "特定日期不適用該項優惠。"
+    },
+    "cloze": {
+      "sentence": "You can use the coupon most of the year, but the dates it excludes are its ___.",
+      "translation": "這張優惠券一年中大多數時候都能用，但它排除的那些天就是優惠不適用日期。",
+      "reason": "特定日期不適用該項優惠。"
+    },
+    "other": [
+      [
+        "recommended travel days",
+        "建議出遊日"
+      ],
+      [
+        "dates with extra discounts",
+        "額外折扣日"
+      ],
+      [
+        "days when every coupon applies",
+        "每張優惠券都適用的日子"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "waive-the-change-fee-choose-not-to-charge-the-fee-for-an-amendment-20261212-0830",
+    "senseId": "waive the change fee:choose-not-to-charge-the-fee-for-an-amendment",
+    "meaning": {
+      "sentence": "In our role-play, the agent offered to ___, so moving to a later departure cost nothing extra.",
+      "translation": "演練中，客服願意免收更改費，所以換到較晚的班次不用多付錢。",
+      "reason": "更改有辦理，但原本那筆費用免收。"
+    },
+    "cloze": {
+      "sentence": "In this fictional case, the supervisor decides to ___ and changes the booking without charging the usual extra amount.",
+      "translation": "在這個虛構案例中，主管決定免收更改費，調整預約時不加收平常會收的費用。",
+      "reason": "更改有辦理，但原本那筆費用免收。"
+    },
+    "other": [
+      [
+        "double the change fee",
+        "把更改費加倍"
+      ],
+      [
+        "collect the full change fee",
+        "收取全額更改費"
+      ],
+      [
+        "refuse to change the reservation",
+        "拒絕更改預約"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "run-down-deteriorated-from-lack-of-maintenance-20261212-0830",
+    "senseId": "run-down:deteriorated-from-lack-of-maintenance",
+    "meaning": {
+      "sentence": "The once-elegant theater looked ___, with a broken marquee and cracked entrance tiles.",
+      "translation": "以前氣派的劇院如今看來破舊失修，門頭招牌壞了，入口的磁磚也裂了。",
+      "reason": "有多處長期未維護的痕跡，而不是只有年代久。"
+    },
+    "cloze": {
+      "sentence": "The once popular motel is now ___: the gutters sag, paint peels and several windows are broken.",
+      "translation": "那間以前很受歡迎的汽車旅館如今破舊失修：排水槽垂下來、油漆剝落，好幾扇窗也破了。",
+      "reason": "有多處長期未維護的痕跡，而不是只有年代久。"
+    },
+    "other": [
+      [
+        "newly restored",
+        "剛翻修完的"
+      ],
+      [
+        "carefully maintained",
+        "維護得很仔細的"
+      ],
+      [
+        "in perfect condition",
+        "狀況完美的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "guest-house-small-accommodation-establishment-20261212-0830",
+    "senseId": "guest house:small-accommodation-establishment",
+    "meaning": {
+      "sentence": "I booked a room at a ___ with only four rooms and a tiny breakfast area.",
+      "translation": "我在一間只有四間客房和一小塊早餐區的小旅館訂了房。",
+      "reason": "住宿由小型業者提供，且有少數房間供旅客過夜。"
+    },
+    "cloze": {
+      "sentence": "Instead of a large hotel, they stayed in a ___ where the owner rented a few simple rooms for the night.",
+      "translation": "他們沒住大型旅館，而是住在一間由屋主出租幾間簡單客房給旅客過夜的小旅館。",
+      "reason": "住宿由小型業者提供，且有少數房間供旅客過夜。"
+    },
+    "other": [
+      [
+        "public station",
+        "公共車站"
+      ],
+      [
+        "office tower",
+        "辦公大樓"
+      ],
+      [
+        "outdoor market",
+        "戶外市場"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "thunder-sound-following-lightning-in-storm-20261212-0830",
+    "senseId": "thunder:sound-following-lightning-in-storm",
+    "meaning": {
+      "sentence": "The dog hid under the chair when a loud roll of ___ shook the windows.",
+      "translation": "低沉響亮的雷聲震得窗戶響，狗就躲到椅子底下。",
+      "reason": "閃電之後聽見的隆隆響聲是雷聲。"
+    },
+    "cloze": {
+      "sentence": "First we saw a bright flash in the sky, then we heard the deep rumble of ___.",
+      "translation": "我們先看見天空一道亮光，接著聽見低沉的雷聲。",
+      "reason": "閃電之後聽見的隆隆響聲是雷聲。"
+    },
+    "other": [
+      [
+        "silent snowfall",
+        "無聲的降雪"
+      ],
+      [
+        "gentle sunlight",
+        "柔和的陽光"
+      ],
+      [
+        "a clear sky",
+        "晴空"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "foggy-with-air-filled-with-fog-20261212-0830",
+    "senseId": "foggy:with-air-filled-with-fog",
+    "meaning": {
+      "sentence": "At sunrise the valley was so ___ that we could not make out the inn across the river.",
+      "translation": "日出時山谷霧氣很重，我們連河對岸的旅店都看不清楚。",
+      "reason": "近地面霧氣讓遠方難以看清。"
+    },
+    "cloze": {
+      "sentence": "A cloud of tiny water drops hung close to the ground and hid the far end of the bridge. It was ___.",
+      "translation": "細小水滴形成霧氣，籠罩近地面，遮住了橋的另一頭。當時有霧。",
+      "reason": "近地面霧氣讓遠方難以看清。"
+    },
+    "other": [
+      [
+        "perfectly clear",
+        "完全清晰無霧的"
+      ],
+      [
+        "bright and cloudless",
+        "明亮無雲的"
+      ],
+      [
+        "dry with excellent visibility",
+        "乾燥且能見度極佳的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "freezing-extremely-cold-in-temperature-20261212-0830",
+    "senseId": "freezing:extremely-cold-in-temperature",
+    "meaning": {
+      "sentence": "It's ___ in here; even my hands inside my pockets feel cold.",
+      "translation": "這裡冷死了，連塞在口袋裡的手都覺得冷。",
+      "reason": "口語形容特別冷，不是指物體正在結冰。"
+    },
+    "cloze": {
+      "sentence": "The bus shelter felt ___, and we could see our breath there even with thick gloves and scarves on.",
+      "translation": "候車亭裡冷得要命，即使戴著厚手套和圍巾，我們還看得到吐出的白氣。",
+      "reason": "口語形容特別冷，不是指物體正在結冰。"
+    },
+    "other": [
+      [
+        "comfortably warm",
+        "暖得很舒服的"
+      ],
+      [
+        "mild for summer",
+        "以夏天來說是溫和的"
+      ],
+      [
+        "heated to a pleasant temperature",
+        "加熱到舒適溫度的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "humid-air-containing-much-moisture-20261212-0830",
+    "senseId": "humid:air-containing-much-moisture",
+    "meaning": {
+      "sentence": "The laundry stayed damp all day because the room was so ___.",
+      "translation": "房裡太潮濕了，洗好的衣服整天都沒乾。",
+      "reason": "空氣含水氣多，才有潮濕感。"
+    },
+    "cloze": {
+      "sentence": "Though it hadn't rained, the air held so much moisture that it felt heavy and damp. It was ___.",
+      "translation": "雖然沒下雨，空氣裡的水氣卻多得讓人覺得濕重。天氣很潮濕。",
+      "reason": "空氣含水氣多，才有潮濕感。"
+    },
+    "other": [
+      [
+        "extremely dry",
+        "非常乾燥的"
+      ],
+      [
+        "free of moisture",
+        "完全沒有水氣的"
+      ],
+      [
+        "clear with low humidity",
+        "晴朗且濕度低的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "melt-change-from-solid-to-liquid-through-heat-20261212-0830",
+    "senseId": "melt:change-from-solid-to-liquid-through-heat",
+    "meaning": {
+      "sentence": "By lunchtime the little snow figure had begun to ___ in the sun.",
+      "translation": "中午時，小雪人在陽光下開始融化。",
+      "reason": "受熱後由固體變成液體。"
+    },
+    "cloze": {
+      "sentence": "Hold the chocolate over gentle heat and it will ___ from a solid block into a smooth liquid.",
+      "translation": "把巧克力放在溫和的熱源上加熱，它就會從一整塊固體融化成滑順的液體。",
+      "reason": "受熱後由固體變成液體。"
+    },
+    "other": [
+      [
+        "freeze",
+        "結冰"
+      ],
+      [
+        "remain solid",
+        "保持固態"
+      ],
+      [
+        "harden",
+        "變硬"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "breeze-light-movement-of-air-20261212-0830",
+    "senseId": "breeze:light-movement-of-air",
+    "meaning": {
+      "sentence": "A ___ barely moved the leaves above the bench.",
+      "translation": "一陣微風讓長椅上方的葉子輕輕動了一下。",
+      "reason": "吹拂的風力很弱，只輕掀紙角。"
+    },
+    "cloze": {
+      "sentence": "We could feel a ___ lifting the corners of the map, but the tree branches hardly moved.",
+      "translation": "我們感到一陣微風掀起地圖的邊角，樹枝卻幾乎沒動。",
+      "reason": "吹拂的風力很弱，只輕掀紙角。"
+    },
+    "other": [
+      [
+        "violent gust",
+        "猛烈的陣風"
+      ],
+      [
+        "heavy snowfall",
+        "大雪"
+      ],
+      [
+        "sharp lightning flash",
+        "一道刺眼的閃電"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "heatwave-prolonged-period-of-unusually-hot-weather-20261212-0830",
+    "senseId": "heatwave:prolonged-period-of-unusually-hot-weather",
+    "meaning": {
+      "sentence": "The field stayed unusually hot for a whole week, and we moved practice indoors during the ___.",
+      "translation": "球場連續一週異常炎熱，我們就在熱浪期間把練習移到室內。",
+      "reason": "異常高溫持續多天，不只是短暫升溫。"
+    },
+    "cloze": {
+      "sentence": "Temperatures were well above the seasonal average for five days in a row. The region was in a ___.",
+      "translation": "氣溫連續五天遠高於這個季節的平均值，這個地區正遭遇熱浪。",
+      "reason": "異常高溫持續多天，不只是短暫升溫。"
+    },
+    "other": [
+      [
+        "cold snap",
+        "短暫寒潮"
+      ],
+      [
+        "single warm hour",
+        "只有一小時溫暖"
+      ],
+      [
+        "spell of mild weather",
+        "一段溫和的天氣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "changeable-likely-to-vary-often-20261212-0830",
+    "senseId": "changeable:likely-to-vary-often",
+    "meaning": {
+      "sentence": "The sky was ___ that morning: blue at nine, gray at ten and bright again at eleven.",
+      "translation": "那天早上的天氣很多變：九點湛藍、十點變灰，十一點又放晴。",
+      "reason": "天氣狀況來回變化，不穩定。"
+    },
+    "cloze": {
+      "sentence": "The forecast promised no steady pattern: conditions could shift from sun to rain and back several times. It called the weather ___.",
+      "translation": "預報說天氣不會一直一樣，可能從晴轉雨再放晴好幾次。預報形容天氣很多變。",
+      "reason": "天氣狀況來回變化，不穩定。"
+    },
+    "other": [
+      [
+        "steady all day",
+        "整天穩定的"
+      ],
+      [
+        "unchanged throughout",
+        "始終不變的"
+      ],
+      [
+        "consistently sunny",
+        "一直晴朗的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "boiling-extremely-hot-colloquial-adjective-20261212-0830",
+    "senseId": "boiling:extremely-hot-colloquial-adjective",
+    "meaning": {
+      "sentence": "“It's ___ in here,” I said after discovering that someone had left the heater running all afternoon.",
+      "translation": "發現有人讓暖氣開了整個下午，我說：「這裡熱死了。」",
+      "reason": "It's boiling in here 是口語抱怨室內熱得不得了，並非說液體煮滾。"
+    },
+    "cloze": {
+      "sentence": "When the kitchen's ovens are all on, Miki fans herself and says, “It's ___ in here!”",
+      "translation": "廚房的烤箱全開時，美紀一邊搧風一邊說：「這裡熱死了！」",
+      "reason": "It's boiling in here 是口語抱怨室內熱得不得了，並非說液體煮滾。"
+    },
+    "other": [
+      [
+        "chilly",
+        "有點冷的"
+      ],
+      [
+        "pleasantly mild",
+        "溫度宜人的"
+      ],
+      [
+        "below zero",
+        "低於零度的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "soaked-very-wet-throughout-20261212-0830",
+    "senseId": "soaked:very-wet-throughout",
+    "meaning": {
+      "sentence": "My shoes were ___ after I slipped into the puddle.",
+      "translation": "我一腳滑進水窪，鞋子就濕透了。",
+      "reason": "整件吸滿水，不只是微微潮濕。"
+    },
+    "cloze": {
+      "sentence": "The towel had been left out in the rain for hours and dripped when I picked it up. It was ___.",
+      "translation": "毛巾在外面淋了好幾個小時的雨，拿起來還滴水。它完全濕透了。",
+      "reason": "整件吸滿水，不只是微微潮濕。"
+    },
+    "other": [
+      [
+        "bone dry",
+        "乾得不得了"
+      ],
+      [
+        "barely damp",
+        "只有一點潮"
+      ],
+      [
+        "dry enough to store",
+        "乾到可以收起來"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "sunburn-reddened-or-painful-skin-after-sun-exposure-20261212-0830",
+    "senseId": "sunburn:reddened-or-painful-skin-after-sun-exposure",
+    "meaning": {
+      "sentence": "After the outdoor concert, I noticed painful red ___ across the back of my neck.",
+      "translation": "戶外演唱會結束後，我發現脖子後面曬傷了，紅紅的又痛。",
+      "reason": "日照後皮膚泛紅且刺痛，與撞傷或單純變黑不同。"
+    },
+    "cloze": {
+      "sentence": "Her skin became red and sore after several hours in the sun. The redness was ___.",
+      "translation": "她在太陽下待了好幾個小時，皮膚變得又紅又痛。那片紅是曬傷。",
+      "reason": "日照後皮膚泛紅且刺痛，與撞傷或單純變黑不同。"
+    },
+    "other": [
+      [
+        "a bruise from a fall",
+        "跌傷造成的瘀青"
+      ],
+      [
+        "makeup",
+        "化妝品"
+      ],
+      [
+        "a shadow from a hat",
+        "帽子投下的影子"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "scorching-very-intensely-hot-20261212-0830",
+    "senseId": "scorching:very-intensely-hot",
+    "meaning": {
+      "sentence": "The ___ sun beat down on the sand, so we carried our chairs into the shade.",
+      "translation": "酷熱的陽光直曬沙地，我們就把椅子搬到陰影裡。",
+      "reason": "scorching 常形容陽光曝曬般的強烈熱度，這裡連岩石都被曬燙。"
+    },
+    "cloze": {
+      "sentence": "The hikers stayed beneath the trees to avoid the ___ midday sun that made the exposed rocks feel hot.",
+      "translation": "健行的人待在樹下，避開正午酷熱的陽光；陽光把沒遮蔽的石頭都曬燙了。",
+      "reason": "scorching 常形容陽光曝曬般的強烈熱度，這裡連岩石都被曬燙。"
+    },
+    "other": [
+      [
+        "weak",
+        "微弱的"
+      ],
+      [
+        "filtered",
+        "被遮擋過的"
+      ],
+      [
+        "dim",
+        "昏暗的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "sweltering-uncomfortably-hot-and-oppressive-20261212-0830",
+    "senseId": "sweltering:uncomfortably-hot-and-oppressive",
+    "meaning": {
+      "sentence": "We left the ___ workshop for a moment because the still, damp air felt stifling.",
+      "translation": "工作間又濕又悶、空氣不流通，我們就出去透了一下氣。",
+      "reason": "sweltering 強調人在不通風的高溫中感到悶熱、難以忍受。"
+    },
+    "cloze": {
+      "sentence": "Even after dark, the crowded hall felt ___ because it was so hot and stuffy that everyone wanted fresh air.",
+      "translation": "即使天黑了，擠滿人的大廳還是悶熱難受，大家都想出去呼吸新鮮空氣。",
+      "reason": "sweltering 強調人在不通風的高溫中感到悶熱、難以忍受。"
+    },
+    "other": [
+      [
+        "airy and cool",
+        "通風涼快的"
+      ],
+      [
+        "pleasantly fresh",
+        "清爽舒適的"
+      ],
+      [
+        "cold and drafty",
+        "寒冷漏風的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "bitterly-cold-extremely-and-unpleasantly-cold-20261212-0830",
+    "senseId": "bitterly cold:extremely-and-unpleasantly-cold",
+    "meaning": {
+      "sentence": "The wind on the exposed ridge made the morning feel ___.",
+      "translation": "裸露山脊上的風讓早晨冷得刺骨。",
+      "reason": "風寒讓人有刺痛、難耐的感覺，重點是寒冷程度。"
+    },
+    "cloze": {
+      "sentence": "The wind cut right through our thick coats, and the cold seemed to sting our faces. It was ___.",
+      "translation": "寒風一下就穿透厚外套，冷得臉上像被刺一樣。那時真是冷得刺骨。",
+      "reason": "風寒讓人有刺痛、難耐的感覺，重點是寒冷程度。"
+    },
+    "other": [
+      [
+        "mild and gentle",
+        "溫和的"
+      ],
+      [
+        "warm enough for short sleeves",
+        "暖到可以穿短袖的"
+      ],
+      [
+        "noticeably warmer than indoors",
+        "明顯比室內暖的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "blizzard-severe-snowstorm-with-strong-wind-20261212-0830",
+    "senseId": "blizzard:severe-snowstorm-with-strong-wind",
+    "meaning": {
+      "sentence": "The ___ left high drifts along the road after hours of howling wind.",
+      "translation": "暴風雪伴著呼嘯的強風持續好幾個小時，在路邊堆起很高的雪堆。",
+      "reason": "大雪加上強風，吹起的雪讓視線嚴重受阻。"
+    },
+    "cloze": {
+      "sentence": "Strong winds whipped heavy snow across the highway until drivers could barely see past their hoods. It was a ___.",
+      "translation": "強風把大片雪吹過公路，駕駛幾乎連引擎蓋前方都看不見。這是一場暴風雪。",
+      "reason": "大雪加上強風，吹起的雪讓視線嚴重受阻。"
+    },
+    "other": [
+      [
+        "gentle rain shower",
+        "和緩的陣雨"
+      ],
+      [
+        "snow-free fog bank",
+        "沒有降雪的霧團"
+      ],
+      [
+        "brief dust cloud",
+        "短暫揚起的塵土"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "hailstorm-storm-with-falling-ice-pellets-20261212-0830",
+    "senseId": "hailstorm:storm-with-falling-ice-pellets",
+    "meaning": {
+      "sentence": "The flowers were flattened when a ___ hit the village last night.",
+      "translation": "昨晚降冰雹的風暴襲擊村莊，花全被打倒了。",
+      "reason": "風暴降下的是冰粒，不是單純下雨或刮風。"
+    },
+    "cloze": {
+      "sentence": "Hard balls of ice fell from the sky and rattled on the roof during the ___.",
+      "translation": "降冰雹的風暴來襲時，硬硬的冰粒從天上落下，打得屋頂喀喀響。",
+      "reason": "風暴降下的是冰粒，不是單純下雨或刮風。"
+    },
+    "other": [
+      [
+        "heat wave",
+        "熱浪"
+      ],
+      [
+        "sandstorm",
+        "沙塵暴"
+      ],
+      [
+        "dry spell",
+        "少雨期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "gust-short-sudden-strong-burst-of-wind-20261212-0830",
+    "senseId": "gust:short-sudden-strong-burst-of-wind",
+    "meaning": {
+      "sentence": "One ___ slammed the window, though the air had been still a moment before.",
+      "translation": "剛才還沒有風，突然一陣強風把窗戶砰地關上。",
+      "reason": "風是突然短暫變強，而非長時間維持同樣風速。"
+    },
+    "cloze": {
+      "sentence": "A brief, strong burst of wind lifted the sign off the ground. It was a ___.",
+      "translation": "一陣短暫的強風吹得招牌離開地面，那是一陣突如其來的強風。",
+      "reason": "風是突然短暫變強，而非長時間維持同樣風速。"
+    },
+    "other": [
+      [
+        "steady breeze",
+        "持續微風"
+      ],
+      [
+        "long calm period",
+        "長時間無風"
+      ],
+      [
+        "light drizzle",
+        "毛毛雨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "downpour-sudden-or-heavy-rainfall-20261212-0830",
+    "senseId": "downpour:sudden-or-heavy-rainfall",
+    "meaning": {
+      "sentence": "We got soaked in a ___ halfway home.",
+      "translation": "回家的路上突然下起傾盆大雨，我們全身都淋濕了。",
+      "reason": "雨勢又大又急，而非少量、緩慢降雨。"
+    },
+    "cloze": {
+      "sentence": "Rain suddenly fell so heavily that water covered the path within minutes. We hurried inside to wait out the ___.",
+      "translation": "雨突然下得很大，幾分鐘內就淹過步道。我們趕進屋裡等傾盆大雨過去。",
+      "reason": "雨勢又大又急，而非少量、緩慢降雨。"
+    },
+    "other": [
+      [
+        "light mist",
+        "薄霧"
+      ],
+      [
+        "scattered drizzle",
+        "零星細雨"
+      ],
+      [
+        "dry spell",
+        "少雨期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "subside-become-less-strong-or-intense-20261212-0830",
+    "senseId": "subside:become-less-strong-or-intense",
+    "meaning": {
+      "sentence": "Once the applause began to ___, the pianist introduced the next piece.",
+      "translation": "掌聲逐漸減弱後，鋼琴家介紹了下一首曲子。",
+      "reason": "變化方向是由強轉弱，並非聲勢變大。"
+    },
+    "cloze": {
+      "sentence": "The waves grew smaller as we watched from the pier. The rough conditions had begun to ___.",
+      "translation": "我們從碼頭看著浪越來越小，風浪已開始逐漸平息。",
+      "reason": "變化方向是由強轉弱，並非聲勢變大。"
+    },
+    "other": [
+      [
+        "intensify",
+        "加劇"
+      ],
+      [
+        "worsen quickly",
+        "迅速惡化"
+      ],
+      [
+        "reach a new peak",
+        "達到新的高峰"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "connection-onward-travel-service-linked-to-earlier-leg-20261212-0830",
+    "senseId": "connection:onward-travel-service-linked-to-earlier-leg",
+    "meaning": {
+      "sentence": "The conductor said our ___ would depart from platform four ten minutes after this train arrived.",
+      "translation": "列車長說，這班車到站十分鐘後，我們要轉搭的班次會從第四月台出發。",
+      "reason": "指已抵達中途站後接續搭乘的交通班次。"
+    },
+    "cloze": {
+      "sentence": "The morning coach gets us to the terminal, then an onward bus leaves for the village. That onward bus is our ___.",
+      "translation": "早上的客運把我們送到轉運站，接著有一班前往村莊的公車。這班公車就是我們接下來要搭的轉乘班次。",
+      "reason": "指已抵達中途站後接續搭乘的交通班次。"
+    },
+    "other": [
+      [
+        "departure point",
+        "出發地點"
+      ],
+      [
+        "original vehicle",
+        "原本搭乘的車輛"
+      ],
+      [
+        "seat reservation",
+        "座位預約"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "outbound-leg-part-of-return-journey-away-from-start-20261212-0830",
+    "senseId": "outbound leg:part-of-return-journey-away-from-start",
+    "meaning": {
+      "sentence": "On the ___ we stocked up on snacks before leaving the city for the hills.",
+      "translation": "從市區出發去山區的去程段，我們先補足了零食。",
+      "reason": "方向是離開出發點、前往目的地。"
+    },
+    "cloze": {
+      "sentence": "Of the two parts of our round trip, the ___ is the section taking us from home to the destination.",
+      "translation": "這趟往返行程分成兩段，從家出發前往目的地的那一段就是去程段。",
+      "reason": "方向是離開出發點、前往目的地。"
+    },
+    "other": [
+      [
+        "inbound leg",
+        "回程段"
+      ],
+      [
+        "overnight stop",
+        "過夜停留"
+      ],
+      [
+        "baggage transfer",
+        "行李轉運"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "inbound-leg-journey-segment-traveling-back-toward-base-20261212-0830",
+    "senseId": "inbound leg:journey-segment-traveling-back-toward-base",
+    "meaning": {
+      "sentence": "We changed trains in Elmford on the ___ before getting back to our home station.",
+      "translation": "我們在回程段於艾姆福德換車，之後回到原本出發的車站。",
+      "reason": "從目的地回到出發站，是旅程的回程。"
+    },
+    "cloze": {
+      "sentence": "After the conference, the train takes us back to the station where we started. That return section is the ___.",
+      "translation": "會議結束後，火車載我們回到最初出發的車站。返回的這段就是回程段。",
+      "reason": "從目的地回到出發站，是旅程的回程。"
+    },
+    "other": [
+      [
+        "outbound leg",
+        "去程段"
+      ],
+      [
+        "boarding window",
+        "開放登車時段"
+      ],
+      [
+        "initial departure",
+        "最初出發"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "through-ticket-single-ticket-covering-all-legs-to-destination-20261212-0830",
+    "senseId": "through ticket:single-ticket-covering-all-legs-to-destination",
+    "meaning": {
+      "sentence": "The clerk offered me a ___ instead of selling separate fares for the two trains.",
+      "translation": "櫃檯人員給我一張聯程票，而不是把兩段火車票分開賣。",
+      "reason": "同一張票包含多段接續交通。"
+    },
+    "cloze": {
+      "sentence": "Our journey has one train, then a bus. We use just one ___ to cover both services all the way to our destination.",
+      "translation": "旅程先搭火車，再轉公車。我們用一張聯程票涵蓋兩段班次，一路到目的地。",
+      "reason": "同一張票包含多段接續交通。"
+    },
+    "other": [
+      [
+        "platform admission ticket",
+        "月台入場票"
+      ],
+      [
+        "ticket valid for only the first segment",
+        "只適用於第一段的車票"
+      ],
+      [
+        "seat number",
+        "座位號碼"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "cross-platform-interchange-transferring-via-opposite-side-of-same-platform-20261212-0830",
+    "senseId": "cross-platform interchange:transferring-via-opposite-side-of-same-platform",
+    "meaning": {
+      "sentence": "A ___ saved us from having to carry the stroller up to a footbridge.",
+      "translation": "同月台轉乘讓我們不用把嬰兒推車扛上跨線天橋。",
+      "reason": "換車發生在同一座月台兩側，不必上下樓。"
+    },
+    "cloze": {
+      "sentence": "At the station you step off one train and board another on the opposite side of the same platform. That's a ___.",
+      "translation": "在這個站，你下車後可到同一座月台的另一側轉搭別班列車。這就是同月台轉乘。",
+      "reason": "換車發生在同一座月台兩側，不必上下樓。"
+    },
+    "other": [
+      [
+        "street-level transfer",
+        "街面轉乘"
+      ],
+      [
+        "change across town",
+        "跨市區換乘"
+      ],
+      [
+        "ferry crossing",
+        "搭渡輪渡過水域"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "diverted-service-transport-service-following-a-different-route-20261212-0830",
+    "senseId": "diverted service:transport-service-following-a-different-route",
+    "meaning": {
+      "sentence": "I took a ___ through the market district after the main street closed.",
+      "translation": "主要街道封閉後，我搭了改道班次，經過市場區。",
+      "reason": "交通服務仍運行，但暫改走不同路線。"
+    },
+    "cloze": {
+      "sentence": "This bus normally uses the tunnel, but today it is traveling over the hill instead. It is a ___.",
+      "translation": "這班公車通常走隧道，今天卻改為翻過山坡。它是改道班次。",
+      "reason": "交通服務仍運行，但暫改走不同路線。"
+    },
+    "other": [
+      [
+        "canceled service",
+        "已取消的班次"
+      ],
+      [
+        "regular route without changes",
+        "路線沒變的正常班次"
+      ],
+      [
+        "stationary vehicle",
+        "靜止的車輛"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "advance-purchase-fare-fare-available-when-bought-in-advance-20261212-0830",
+    "senseId": "advance-purchase fare:fare-available-when-bought-in-advance",
+    "meaning": {
+      "sentence": "We booked well before the trip to qualify for an ___.",
+      "translation": "我們在出發前很早就訂了票，以取得提前購票價。",
+      "reason": "適用條件是比出發日提早買票。"
+    },
+    "cloze": {
+      "sentence": "This price is available only if you buy at least fourteen days before departure. It's an ___.",
+      "translation": "這個價格只有在出發至少十四天前買票才適用，因此是提前購票價。",
+      "reason": "適用條件是比出發日提早買票。"
+    },
+    "other": [
+      [
+        "walk-up fare",
+        "臨櫃即買即走的票價"
+      ],
+      [
+        "late-booking charge",
+        "晚訂購的附加費"
+      ],
+      [
+        "same-day fare",
+        "當天購票的票價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "companion-fare-special-price-for-accompanying-passenger-20261212-0830",
+    "senseId": "companion fare:special-price-for-accompanying-passenger",
+    "meaning": {
+      "sentence": "The tour listed a ___ for the second person traveling with a full-fare guest.",
+      "translation": "旅遊行程列出了全票旅客的第二位同行者適用的同行者票價。",
+      "reason": "差別在同行夥伴適用的費率。"
+    },
+    "cloze": {
+      "sentence": "One guest pays the regular price; their travel partner can buy a cheaper ticket using the ___.",
+      "translation": "一名旅客付一般票價；與他或她同行的人可用同行者票價買到較便宜的票。",
+      "reason": "差別在同行夥伴適用的費率。"
+    },
+    "other": [
+      [
+        "solo traveler surcharge",
+        "單獨旅遊加價"
+      ],
+      [
+        "standard price for both travelers",
+        "兩位旅客都付一般票價"
+      ],
+      [
+        "luggage fee",
+        "行李費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "open-return-round-trip-ticket-with-flexible-return-time-20261212-0830",
+    "senseId": "open return:round-trip-ticket-with-flexible-return-time",
+    "meaning": {
+      "sentence": "I chose an ___ because I wasn't sure what time I would want to come back.",
+      "translation": "我不確定自己會想幾點回來，所以選了回程時間可彈性安排的來回票。",
+      "reason": "包含來回兩程，回程班次不必事先指定。"
+    },
+    "cloze": {
+      "sentence": "The ticket covers travel in both directions, and you do not have to choose a specific return train in advance. It's an ___.",
+      "translation": "這張票含去回兩程，且不用預先選定回程列車，因此是回程可彈性安排的來回票。",
+      "reason": "包含來回兩程，回程班次不必事先指定。"
+    },
+    "other": [
+      [
+        "outbound-only ticket",
+        "僅限去程的票"
+      ],
+      [
+        "fixed-time return",
+        "指定時間的回程票"
+      ],
+      [
+        "platform pass",
+        "月台通行證"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "wake-up-call-scheduled-phone-call-to-wake-guest-20261212-0830",
+    "senseId": "wake-up call:scheduled-phone-call-to-wake-guest",
+    "meaning": {
+      "sentence": "We asked reception for a ___ before the bakery downstairs opened.",
+      "translation": "我們請櫃檯在樓下麵包店開門前打電話叫醒我們。",
+      "reason": "飯店依指定時間來電，目的是叫醒房客。"
+    },
+    "cloze": {
+      "sentence": "The guest asked the desk to phone her room at 5:30 a.m. so she wouldn't sleep through her departure. She requested a ___.",
+      "translation": "房客請櫃檯早上五點半打電話到她房間，免得她睡過頭錯過出發時間。她要求電話叫醒服務。",
+      "reason": "飯店依指定時間來電，目的是叫醒房客。"
+    },
+    "other": [
+      [
+        "room inspection",
+        "客房檢查"
+      ],
+      [
+        "billing reminder",
+        "帳單提醒"
+      ],
+      [
+        "luggage delivery",
+        "行李遞送"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "point-to-point-service-direct-transport-between-set-places-20261212-0830",
+    "senseId": "point-to-point service:direct-transport-between-set-places",
+    "meaning": {
+      "sentence": "The park offers ___ from the north entrance straight to the visitor center.",
+      "translation": "公園提供從北門直達遊客中心的點對點服務。",
+      "reason": "服務直接連接指定的起點和終點。"
+    },
+    "cloze": {
+      "sentence": "This van picks you up at the cottage and drops you directly at the pier, with no loop or intermediate stop. It's a ___.",
+      "translation": "這輛廂型車從小屋接你，直接送到碼頭，中途不繞圈、不停靠。這是點對點服務。",
+      "reason": "服務直接連接指定的起點和終點。"
+    },
+    "other": [
+      [
+        "loop service",
+        "環線服務"
+      ],
+      [
+        "multi-stop tour",
+        "多站停靠的行程"
+      ],
+      [
+        "stationary exhibit",
+        "固定展覽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "unreserved-coach-rail-car-without-assigned-seat-bookings-20261212-0830",
+    "senseId": "unreserved coach:rail-car-without-assigned-seat-bookings",
+    "meaning": {
+      "sentence": "The last two passengers found seats in an ___ without checking seat numbers.",
+      "translation": "最後上車的兩名乘客在自由座車廂找到座位，不用核對座號。",
+      "reason": "可自由選坐空位，不需事先分配座號。"
+    },
+    "cloze": {
+      "sentence": "Try the ___ at the rear of the train: passengers can sit in any free seat there without reserving one first.",
+      "translation": "去列車後方的自由座車廂看看：乘客不用先劃位，就能坐任何空座位。",
+      "reason": "可自由選坐空位，不需事先分配座號。"
+    },
+    "other": [
+      [
+        "fully reserved coach",
+        "座位全部採指定的車廂"
+      ],
+      [
+        "staff-only carriage",
+        "僅供工作人員使用的車廂"
+      ],
+      [
+        "freight wagon",
+        "貨運車廂"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "unclaimed-baggage-luggage-not-yet-collected-by-owner-20261212-0830",
+    "senseId": "unclaimed baggage:luggage-not-yet-collected-by-owner",
+    "meaning": {
+      "sentence": "The attendant photographed the ___ that was still beside the belt well after the flight arrived.",
+      "translation": "飛機抵達很久後，服務人員拍下仍留在轉盤旁、無人領取的行李。",
+      "reason": "行李確實抵達現場，但沒有人前來領走。"
+    },
+    "cloze": {
+      "sentence": "After all passengers left, two suitcases remained on the belt because nobody picked them up. They were recorded as ___.",
+      "translation": "旅客都離開後，還有兩只行李箱在轉盤上，因為沒人來拿。它們被記錄為無人領取的行李。",
+      "reason": "行李確實抵達現場，但沒有人前來領走。"
+    },
+    "other": [
+      [
+        "collected luggage",
+        "已領取的行李"
+      ],
+      [
+        "items still on board",
+        "仍在機上的物品"
+      ],
+      [
+        "carry-on bags in use",
+        "旅客正使用的隨身行李"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "single-supplement-extra-fee-for-one-person-in-room-priced-for-two-20261212-0830",
+    "senseId": "single supplement:extra-fee-for-one-person-in-room-priced-for-two",
+    "meaning": {
+      "sentence": "The tour's extra cost for using the twin room alone appeared as a ___ on my quote.",
+      "translation": "我一人使用雙床房的額外費用列在報價單上，項目是單人房差。",
+      "reason": "原先以雙人合住計價，獨住時須補差額。"
+    },
+    "cloze": {
+      "sentence": "The tour price assumes two people share a room. One guest who wants the room alone pays a ___.",
+      "translation": "旅費是以兩人合住一間房為基礎計算。想獨住的旅客須付單人房差。",
+      "reason": "原先以雙人合住計價，獨住時須補差額。"
+    },
+    "other": [
+      [
+        "group discount",
+        "團體折扣"
+      ],
+      [
+        "shared-room allowance",
+        "共用房間補助"
+      ],
+      [
+        "meal voucher",
+        "餐券"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "booking-window-period-when-bookings-are-open-20261212-0830",
+    "senseId": "booking window:period-when-bookings-are-open",
+    "meaning": {
+      "sentence": "The gallery extended the ___ after visitors asked for more time to reserve seats.",
+      "translation": "遊客希望多一點時間預約座位，藝廊就延長了開放預約的期間。",
+      "reason": "給定的始末日期規定何時可送出預約。"
+    },
+    "cloze": {
+      "sentence": "Seat reservations can be made only between August 1 and August 12. Those dates define the ___.",
+      "translation": "只能從八月一日到八月十二日預約座位，這段日期就是開放預約的期間。",
+      "reason": "給定的始末日期規定何時可送出預約。"
+    },
+    "other": [
+      [
+        "event duration",
+        "活動持續時間"
+      ],
+      [
+        "seating layout",
+        "座位配置"
+      ],
+      [
+        "performance schedule",
+        "演出時刻表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "day-use-room-hotel-room-booked-for-day-without-overnight-stay-20261212-0830",
+    "senseId": "day-use room:hotel-room-booked-for-day-without-overnight-stay",
+    "meaning": {
+      "sentence": "They rented a ___ between morning checkout and their evening coach ride.",
+      "translation": "早上退房後到傍晚搭客運前，他們租了一間日間使用客房。",
+      "reason": "只在白天短暫使用，不含住宿過夜。"
+    },
+    "cloze": {
+      "sentence": "We need somewhere to rest from noon to five but won't stay overnight. Can we book a ___?",
+      "translation": "我們中午到下午五點需要地方休息，但不過夜。可以訂日間使用客房嗎？",
+      "reason": "只在白天短暫使用，不含住宿過夜。"
+    },
+    "other": [
+      [
+        "three-night package",
+        "三晚套裝方案"
+      ],
+      [
+        "campsite for overnight stays",
+        "過夜露營場地"
+      ],
+      [
+        "full-week rental",
+        "整週租用方案"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "prepaid-rate-price-that-requires-payment-in-advance-20261212-0830",
+    "senseId": "prepaid rate:price-that-requires-payment-in-advance",
+    "meaning": {
+      "sentence": "By selecting the ___ online, I agreed to settle the bill right away.",
+      "translation": "我在線上選了預付價，就同意立刻付清費用。",
+      "reason": "款項在使用服務之前就要支付。"
+    },
+    "cloze": {
+      "sentence": "The guest must pay the entire amount when booking rather than at checkout. The hotel labels this price a ___.",
+      "translation": "房客不能等到退房才付款，必須在訂房時付清。飯店把這個價格標為預付價。",
+      "reason": "款項在使用服務之前就要支付。"
+    },
+    "other": [
+      [
+        "pay-on-departure rate",
+        "離開時付款的費率"
+      ],
+      [
+        "deposit refund",
+        "訂金退款"
+      ],
+      [
+        "complimentary offer",
+        "免費優惠"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "cross-that-bridge-when-you-come-to-it-deal-with-possible-problem-only-if-it-happens-20261212-0830",
+    "senseId": "cross that bridge when you come to it:deal-with-possible-problem-only-if-it-happens",
+    "meaning": {
+      "sentence": "\"Your sister might not even need the car that day,\" Jen said. \"___; keep packing for the trip you already planned.\"",
+      "translation": "「你姊姊那天也許根本不需要用車，」珍說。「問題真出現了再處理，先繼續為已規劃好的旅行收行李。」",
+      "reason": "先不為還沒發生的事傷腦筋，等問題出現再處理。"
+    },
+    "cloze": {
+      "sentence": "We can enjoy opening night without planning for every possible problem. If a real one arises later, ___.",
+      "translation": "我們可以享受開幕之夜，不必把每個可能出現的問題都安排好。之後真遇到問題，到時再處理。",
+      "reason": "先不為還沒發生的事傷腦筋，等問題出現再處理。"
+    },
+    "other": [
+      [
+        "cancel everything just in case",
+        "以防萬一先取消一切"
+      ],
+      [
+        "solve every possible problem now",
+        "現在就解決所有可能的問題"
+      ],
+      [
+        "assume the worst outcome is certain",
+        "認定最糟的結果一定會發生"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "splash-out-spend-more-than-usual-on-a-treat-20261212-0830",
+    "senseId": "splash out:spend-more-than-usual-on-a-treat",
+    "meaning": {
+      "sentence": "For her birthday, Vicky wanted to ___ on a fancy dessert tasting rather than order her usual cake.",
+      "translation": "維琪想在生日那天難得花多一點錢去品嘗高級甜點，而不是訂平常吃的蛋糕。",
+      "reason": "難得願意多花錢享受一次。"
+    },
+    "cloze": {
+      "sentence": "We normally cook at home, but tonight we feel like spending more for a special treat. Let's ___ on the chef's dinner menu.",
+      "translation": "我們通常在家煮，但今晚想多花點錢犒賞自己。不如大方花錢點主廚晚餐套餐吧。",
+      "reason": "難得願意多花錢享受一次。"
+    },
+    "other": [
+      [
+        "choose the cheapest option",
+        "挑最便宜的選項"
+      ],
+      [
+        "cancel the outing",
+        "取消出門的行程"
+      ],
+      [
+        "use up our leftovers instead",
+        "改吃完家裡的剩菜"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "be-at-the-end-of-your-rope-have-no-patience-or-capacity-left-to-cope-20261212-0830",
+    "senseId": "be at the end of your rope:have-no-patience-or-capacity-left-to-cope",
+    "meaning": {
+      "sentence": "After months of trying to fix the same planning problem alone, you may ___ and need someone to take over.",
+      "translation": "幾個月來獨自處理同一個規劃問題，你可能快撐不下去，需要有人接手。",
+      "reason": "已耗盡耐心或力氣，接近無法繼續的程度。"
+    },
+    "cloze": {
+      "sentence": "After the fifth missed connection, you can ___ even before the rebooking desk opens.",
+      "translation": "接連五次沒趕上轉乘，改票櫃檯還沒開，你就可能已經快撐不住了。",
+      "reason": "已耗盡耐心或力氣，接近無法繼續的程度。"
+    },
+    "other": [
+      [
+        "feel fully refreshed",
+        "覺得精神完全恢復"
+      ],
+      [
+        "have plenty of energy left",
+        "還有充足的體力"
+      ],
+      [
+        "want to keep going indefinitely",
+        "想一直繼續做下去"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "fare-cap-upper-limit-on-accumulated-transit-fares-20261212-0830",
+    "senseId": "fare cap:upper-limit-on-accumulated-transit-fares",
+    "meaning": {
+      "sentence": "Even after six bus rides, I paid no more than the local ___ for that day.",
+      "translation": "那天我搭了六趟公車，仍沒有付超過當地規定的當日車資上限。",
+      "reason": "多趟費用累加後不能超過所設定的最高值。"
+    },
+    "cloze": {
+      "sentence": "The fare system stops adding charges when the total paid for the day's rides reaches a fixed maximum. That maximum is the ___.",
+      "translation": "當天搭車的累計車資達到固定金額時，系統就不再收費。那個金額是車資上限。",
+      "reason": "多趟費用累加後不能超過所設定的最高值。"
+    },
+    "other": [
+      [
+        "per-ride penalty",
+        "逐趟加收的罰款"
+      ],
+      [
+        "minimum payment",
+        "最低付款額"
+      ],
+      [
+        "refundable deposit",
+        "可退還的訂金"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "offload-baggage-remove-bags-already-loaded-onto-aircraft-20261212-0830",
+    "senseId": "offload baggage:remove-bags-already-loaded-onto-aircraft",
+    "meaning": {
+      "sentence": "The crew had to ___ after the aircraft went out of service before takeoff.",
+      "translation": "飛機在起飛前停止使用後，機組人員得卸下已裝上的行李。",
+      "reason": "行李已在飛機上，此動作是把它卸到機外。"
+    },
+    "cloze": {
+      "sentence": "The suitcases are already in the aircraft's hold, but they need to be taken back out. Staff must ___.",
+      "translation": "行李箱已放進飛機的貨艙，但現在需要再搬出來。工作人員必須卸下行李。",
+      "reason": "行李已在飛機上，此動作是把它卸到機外。"
+    },
+    "other": [
+      [
+        "load more suitcases",
+        "再裝入更多行李箱"
+      ],
+      [
+        "leave everything in the hold",
+        "把所有東西留在貨艙"
+      ],
+      [
+        "tag carry-on bags",
+        "替手提行李掛標籤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  },
+  {
+    "id": "overbooked-flight-flight-with-more-reservations-than-available-seats-20261212-0830",
+    "senseId": "overbooked flight:flight-with-more-reservations-than-available-seats",
+    "meaning": {
+      "sentence": "They asked for volunteers to wait for another departure because this was an ___.",
+      "translation": "他們徵求願意等搭另一班的旅客，因為這是一班超額訂位的航班。",
+      "reason": "已確認的訂位多於座位容量。"
+    },
+    "cloze": {
+      "sentence": "There are 125 confirmed passengers but only 120 seats on the plane. It is an ___.",
+      "translation": "已有一百二十五人確認訂位，但飛機上只有一百二十個座位。這是超額訂位的航班。",
+      "reason": "已確認的訂位多於座位容量。"
+    },
+    "other": [
+      [
+        "underbooked flight",
+        "訂位不足的航班"
+      ],
+      [
+        "empty aircraft",
+        "空飛機"
+      ],
+      [
+        "exactly full flight with no extra reservations",
+        "剛好滿座而無額外訂位的航班"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d72ae9ec9be4264b6826afc69a8557d6a936348e"
+    }
+  }
+]
