@@ -11270,7 +11270,584 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview0815 = {
+  "out of sight:not-within-view": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We watched until the boat rounded the point and was ___.",
+        "translation": "我們一直看著那艘船，直到它繞過岬角消失在視線外。",
+        "reason": "船繞到岬角另一側後，從原來的位置看不見了。",
+        "optionFeedback": [
+          [
+            "clearly visible",
+            "清楚可見",
+            "如果清楚看得見，就不是被岬角擋住了。"
+          ],
+          [
+            "in full view",
+            "完全看得到",
+            "這裡說的是船已從眼前消失，不是完全看得到。"
+          ],
+          [
+            "right in front of us",
+            "就在我們面前",
+            "船到岬角另一側，不再位於我們眼前。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "clearly visible",
+            "清楚可見"
+          ],
+          [
+            "in full view",
+            "完全看得到"
+          ],
+          [
+            "right in front of us",
+            "就在我們面前"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The hikers disappeared behind a ridge and stayed ___ until they reached a gap between the hills.",
+        "translation": "健行者走到山脊後面就看不見了，直到他們走到山丘之間的缺口才再度現身。",
+        "reason": "山脊遮住人影，從原位置看不到。"
+      }
+    }
+  },
+  "out of tune:not-at-correct-musical-pitch": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The piano was ___ and made the song sound strange.",
+        "translation": "鋼琴音準不對，讓曲子聽起來很怪。",
+        "reason": "這題在說鋼琴的音高不準，不是歌手唱得太低。",
+        "optionFeedback": [
+          [
+            "on pitch",
+            "音準正確",
+            "鋼琴音高若正確，就不是這個調音問題。"
+          ],
+          [
+            "perfectly in tune",
+            "完全沒有走音",
+            "鋼琴的音明顯不準，不是完全合準。"
+          ],
+          [
+            "accurate in pitch",
+            "音高準確",
+            "琴聲偏離應有音高，不能說音高準確。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "on pitch",
+            "音準正確"
+          ],
+          [
+            "perfectly in tune",
+            "完全沒有走音"
+          ],
+          [
+            "accurate in pitch",
+            "音高準確"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The choir director stopped the rehearsal when one singer kept landing too low on the notes and was noticeably ___.",
+        "translation": "有位歌手老是唱得比正確音高低，明顯走音，合唱指揮便叫停排練。",
+        "reason": "唱出的音比應有的音低，是音準不對。"
+      }
+    }
+  },
+  "tell a joke:say-a-humorous-story": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My aunt likes to ___ before a speech to make the audience laugh.",
+        "translation": "我阿姨喜歡在演講前先講個笑話，逗台下的人笑。",
+        "reason": "此處是想用一段幽默內容讓聽眾笑，不是發布正式消息。",
+        "optionFeedback": [
+          [
+            "give a warning",
+            "提出警告",
+            "提出警告是在提醒風險，此處的目的是逗笑。"
+          ],
+          [
+            "read a serious notice",
+            "朗讀嚴肅公告",
+            "嚴肅公告是傳達資訊，不是幽默的開場。"
+          ],
+          [
+            "issue an order",
+            "發布命令",
+            "發布命令是要聽眾照做，而不是讓他們笑。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "give a warning",
+            "提出警告"
+          ],
+          [
+            "read a serious notice",
+            "朗讀嚴肅公告"
+          ],
+          [
+            "issue an order",
+            "發布命令"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The host wanted to make the children laugh, so she offered to ___ about a penguin who could not find his shoes.",
+        "translation": "為了逗孩子笑，主持人要講一個企鵝找不到鞋子的笑話。",
+        "reason": "為了逗人發笑，講一則幽默故事。"
+      }
+    }
+  },
+  "chance": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The scholarship made a year of study abroad possible for me: it gave me a ___ I would not have had otherwise.",
+        "translation": "這筆獎學金讓我有可能出國讀書一年，給了我原本不會有的機會。",
+        "reason": "獎學金讓本來做不到的事成為可能，因此是提供機會。",
+        "optionFeedback": [
+          [
+            "reason",
+            "理由",
+            "沒有財務條件和沒有出國理由是兩回事。"
+          ],
+          [
+            "duty",
+            "義務",
+            "獎學金讓留學可行，並沒有強制要求留學。"
+          ],
+          [
+            "warning",
+            "警告",
+            "這筆資助不是對風險發出的警告。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "reason",
+            "理由"
+          ],
+          [
+            "duty",
+            "義務"
+          ],
+          [
+            "warning",
+            "警告"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The scholarship gave me a chance to study abroad for a year.",
+        "這筆獎學金讓我有機會出國讀書一年。"
+      ],
+      [
+        "Give me a chance to explain.",
+        "給我一個解釋的機會。"
+      ]
+    ]
+  },
+  "hallway": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The meeting room doors line both sides of a long, narrow indoor ___ leading to the lobby.",
+        "translation": "一條狹長的室內走廊通往大廳，兩側都是會議室的門。",
+        "reason": "這是讓人從各房間走到大廳的狹長室內通道。",
+        "optionFeedback": [
+          [
+            "closet",
+            "壁櫥",
+            "壁櫥用於收納，不會連通各會議室和大廳。"
+          ],
+          [
+            "ceiling",
+            "天花板",
+            "天花板在房間上方，不是可以走到大廳的通道。"
+          ],
+          [
+            "courtyard",
+            "庭院",
+            "庭院通常是戶外開放空間，不是題目說的室內走廊。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "closet",
+            "壁櫥"
+          ],
+          [
+            "ceiling",
+            "天花板"
+          ],
+          [
+            "courtyard",
+            "庭院"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The meeting rooms open onto a long hallway connecting them to the lobby.",
+        "會議室的門通向一條長走廊，走廊連接大廳。"
+      ],
+      [
+        "The hallway was dark.",
+        "走廊裡一片昏暗。"
+      ]
+    ]
+  },
+  "maximize": {
+    "quiz": {
+      "cloze": {
+        "sentence": "For this design, we need the largest possible area without changing the perimeter. Choose dimensions that ___ the area.",
+        "translation": "這個設計要在不改變周長的前提下，把面積做得盡可能大。請選能將面積最大化的尺寸。",
+        "reason": "目標不只是求出面積，而是讓它達到固定周長下的最大值。",
+        "optionFeedback": [
+          [
+            "minimize",
+            "最小化",
+            "最小化會導向最小面積，跟目標正相反。"
+          ],
+          [
+            "estimate",
+            "估算",
+            "估算只能得出大約的面積，不一定是最大值。"
+          ],
+          [
+            "halve",
+            "減半",
+            "減半會縮小面積，而這裡要盡量放大。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "minimize",
+            "最小化"
+          ],
+          [
+            "estimate",
+            "估算"
+          ],
+          [
+            "halve",
+            "減半"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "Choose the dimensions that maximize the area for the given perimeter.",
+        "在周長固定時，選擇能讓面積最大的尺寸。"
+      ],
+      [
+        "We want to maximize storage space.",
+        "我們希望把儲物空間用到最大。"
+      ]
+    ]
+  },
+  "get into:become-interested-in": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My daughter keeps asking me for paint and brushes; I think she might ___ painting next year.",
+        "translation": "女兒一直跟我要顏料和畫筆，我覺得她明年可能會開始迷上畫畫。",
+        "reason": "她一直想要畫具，表示可能開始對畫畫產生興趣。",
+        "optionFeedback": [
+          [
+            "lose interest in",
+            "對……失去興趣",
+            "她主動索取畫具，不像是要失去興趣。"
+          ],
+          [
+            "give up",
+            "放棄",
+            "題目在談培養新興趣，不是停止原有的嗜好。"
+          ],
+          [
+            "get into",
+            "陷入；惹上（麻煩）",
+            "另一個意思用在 get into trouble 等不利處境，這裡接的是嗜好。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "lose interest in",
+            "對……失去興趣"
+          ],
+          [
+            "give up",
+            "放棄"
+          ],
+          [
+            "get into",
+            "陷入；惹上（麻煩）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "After hearing a neighbor play guitar, Sam wanted to ___ making music himself.",
+        "translation": "聽鄰居彈吉他後，山姆開始想自己學音樂。",
+        "reason": "受到啟發，想開始培養興趣。"
+      }
+    }
+  },
+  "get into:become-involved-in-difficulty": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The shop might ___ debt if rent increases again.",
+        "translation": "如果房租再漲，這家店可能會負債。",
+        "reason": "經濟負擔加重，可能因此陷入債務。"
+      },
+      "cloze": {
+        "sentence": "Taking the boat out without permission could cause them to ___ trouble with the owner.",
+        "translation": "沒經過主人的同意就把船開出去，可能會讓他們惹上麻煩。",
+        "reason": "擅自開船可能使他們陷入麻煩。",
+        "optionFeedback": [
+          [
+            "avoid",
+            "避免",
+            "這個行為提高了惹麻煩的風險，並非避免麻煩。"
+          ],
+          [
+            "clear",
+            "清除",
+            "原本就沒獲得同意，不是在清除既有的問題。"
+          ],
+          [
+            "stay out of",
+            "不陷入",
+            "stay out of trouble 是不惹麻煩，和擅自開船的可能後果相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "avoid",
+            "避免"
+          ],
+          [
+            "clear",
+            "清除"
+          ],
+          [
+            "stay out of",
+            "不陷入"
+          ]
+        ]
+      }
+    }
+  },
+  "instinctive": {
+    "quiz": {
+      "cloze": {
+        "sentence": "The baby blinked before anyone could teach her what to do. Her response was ___.",
+        "translation": "還沒有人教過這個嬰兒該怎麼做，她就眨了眼。這是本能反應。",
+        "reason": "這個反應是自然出現的，不需要事先學習。",
+        "optionFeedback": [
+          [
+            "learned",
+            "習得的",
+            "習得的反應要先學習，題目明說沒人教過。"
+          ],
+          [
+            "rehearsed",
+            "排練過的",
+            "這不是事先排練過的動作。"
+          ],
+          [
+            "deliberate",
+            "蓄意的",
+            "沒有刻意安排，眨眼只是自然反應。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "learned",
+            "習得的"
+          ],
+          [
+            "rehearsed",
+            "排練過的"
+          ],
+          [
+            "deliberate",
+            "蓄意的"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The blink was an instinctive response, not something the baby had been taught.",
+        "眨眼是本能反應，不是嬰兒學來的。"
+      ],
+      [
+        "Pulling your hand away can be instinctive.",
+        "有時手會本能地縮回來。"
+      ]
+    ]
+  },
+  "interjection": {
+    "quiz": {
+      "cloze": {
+        "sentence": "Which part of speech describes the standalone word “Yikes!” when it expresses sudden alarm? It is classed as the ___ in this exercise.",
+        "translation": "「Yikes!」可以獨立說出來，表示突然受到驚嚇。在這題中，它屬於哪一種詞性？它是感嘆詞。",
+        "reason": "Yikes 可獨立表達突發情緒，這種詞就是感嘆詞。",
+        "optionFeedback": [
+          [
+            "preposition",
+            "介系詞",
+            "介系詞通常與其受詞一起表示關係。"
+          ],
+          [
+            "article",
+            "冠詞",
+            "冠詞用來限定名詞，不是突顯突然的情緒。"
+          ],
+          [
+            "pronoun",
+            "代名詞",
+            "代名詞通常用來指人或事物，不是獨立的驚呼。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "preposition",
+            "介系詞"
+          ],
+          [
+            "article",
+            "冠詞"
+          ],
+          [
+            "pronoun",
+            "代名詞"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "In “Ouch! That hurt,” the first word is an interjection expressing sudden pain.",
+        "在「Ouch! That hurt」中，第一個字是表達突然疼痛的感嘆詞。"
+      ],
+      [
+        "“Wow!” is an interjection.",
+        "「Wow!」是感嘆詞。"
+      ]
+    ]
+  },
+  "improvisational": {
+    "quiz": {
+      "cloze": {
+        "sentence": "There was no script or rehearsal for the scene; every line was invented on the spot, so it was ___.",
+        "translation": "這一幕沒有劇本，也沒排練；每句台詞都是臨場想的，所以是即興演出。",
+        "reason": "台詞當下才想出來而非事先安排，符合即興的意思。",
+        "optionFeedback": [
+          [
+            "scripted",
+            "有劇本的",
+            "這場表演沒有劇本，所以不是照著劇本演的。"
+          ],
+          [
+            "prewritten",
+            "預先寫好的",
+            "台詞當下才想出來，並非預先寫好。"
+          ],
+          [
+            "rehearsed",
+            "排練好的",
+            "題目明說沒排練，內容也不是先練好的。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "scripted",
+            "有劇本的"
+          ],
+          [
+            "prewritten",
+            "預先寫好的"
+          ],
+          [
+            "rehearsed",
+            "排練好的"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "In an improvisational scene, the actors made up all their lines on the spot.",
+        "在即興場景裡，演員現場想出所有台詞。"
+      ],
+      [
+        "The pianist played an improvisational passage.",
+        "鋼琴家當場即興彈了一段。"
+      ]
+    ]
+  },
+  "mineral": {
+    "quiz": {
+      "cloze": {
+        "sentence": "Calcite occurs naturally as a crystalline inorganic solid with a characteristic chemical composition. It is classified as a ___.",
+        "translation": "方解石是天然的無機結晶固體，有典型的化學組成，因此被歸類為礦物。",
+        "reason": "題目的固體為天然形成，具有特定結晶結構和化學特徵。",
+        "optionFeedback": [
+          [
+            "alloy",
+            "合金",
+            "合金以金屬為基礎，而這裡說的是方解石。"
+          ],
+          [
+            "organism",
+            "生物",
+            "方解石不是活的個體，不能歸為生物。"
+          ],
+          [
+            "polymer",
+            "聚合物",
+            "這裡不是由重複分子單元組成的聚合物，而是方解石這類天然礦物。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "alloy",
+            "合金"
+          ],
+          [
+            "organism",
+            "生物"
+          ],
+          [
+            "polymer",
+            "聚合物"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "Quartz is a mineral with a characteristic crystal structure and chemical composition.",
+        "石英是具有特定晶體結構及化學組成的礦物。"
+      ],
+      [
+        "Fluorite is a mineral.",
+        "螢石是一種礦物。"
+      ]
+    ]
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview0815,senseKey(w)) ? {...w,...focusedLiveReview0815[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
