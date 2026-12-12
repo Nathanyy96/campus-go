@@ -1,0 +1,770 @@
+[
+  {
+    "id": "bottle-container-full-20261212-0600",
+    "senseId": "bottle:container-full",
+    "meaning": {
+      "sentence": "The fruit punch recipe calls for half a ___ of sparkling water; leave the other half in its little capped glass container.",
+      "translation": "水果賓治需要半瓶氣泡水，另一半就留在有蓋的小玻璃瓶裡。",
+      "reason": "這裡以瓶內裝滿的量計算，不是數空瓶。"
+    },
+    "cloze": {
+      "sentence": "Each jug of punch takes one full ___ of apple juice; use all the juice from one of the capped glass containers.",
+      "translation": "每壺水果賓治需要整整一瓶蘋果汁；把一個有蓋玻璃瓶裡的果汁全倒進去。",
+      "reason": "這裡以瓶內裝滿的量計算，不是數空瓶。"
+    },
+    "other": [
+      [
+        "drop",
+        "一滴"
+      ],
+      [
+        "spoonful",
+        "一匙"
+      ],
+      [
+        "gallon",
+        "一加侖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ef306c21c7152f1822741c1a94c6ddd3b6b3c1f4"
+    }
+  },
+  {
+    "id": "talk-into-persuade-to-do-20261212-0600",
+    "senseId": "talk into:persuade-to-do",
+    "meaning": {
+      "sentence": "Which classmate did Lena try to ___ joining the stage crew by telling them how much fun rehearsals were?",
+      "translation": "蕾娜跟哪位同學說排演有多好玩，想說服對方加入舞台工作組？",
+      "reason": "先提出理由，再讓某人願意做某件事。"
+    },
+    "cloze": {
+      "sentence": "Who could you ___ helping at the book stall if you explained that it would only take half an hour?",
+      "translation": "如果說明只需要半小時，你能說服誰去書攤幫忙？",
+      "reason": "先提出理由，再讓某人願意做某件事。"
+    },
+    "other": [
+      [
+        "warn against",
+        "警告不要做"
+      ],
+      [
+        "exclude from",
+        "排除，不讓參加"
+      ],
+      [
+        "criticize for",
+        "因這麼做而批評"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "496ca91be8534c308e781b537b002effd8898908"
+    }
+  },
+  {
+    "id": "talk-out-of-persuade-not-to-do-20261212-0600",
+    "senseId": "talk out of:persuade-not-to-do",
+    "meaning": {
+      "sentence": "Which roommate did Evan try to ___ throwing away the broken lamp by showing how easily it could be fixed?",
+      "translation": "艾文向哪位室友示範那盞壞檯燈多容易修，想勸對方別丟掉它？",
+      "reason": "原本想做，聽了勸告之後可能打消念頭。"
+    },
+    "cloze": {
+      "sentence": "Who could you ___ quitting the choir by reminding them that they still enjoy singing?",
+      "translation": "提醒對方仍然喜歡唱歌，可以勸誰打消退出合唱團的念頭？",
+      "reason": "原本想做，聽了勸告之後可能打消念頭。"
+    },
+    "other": [
+      [
+        "encourage to consider",
+        "鼓勵對方考慮"
+      ],
+      [
+        "congratulate on",
+        "為這件事道賀"
+      ],
+      [
+        "thank for",
+        "為這件事道謝"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "496ca91be8534c308e781b537b002effd8898908"
+    }
+  },
+  {
+    "id": "catch-one-s-breath-recover-normal-breathing-20261212-0600",
+    "senseId": "catch one's breath:recover-normal-breathing",
+    "meaning": {
+      "sentence": "It can take a moment to ___ after running to catch a bus.",
+      "translation": "跑去追公車後，可能得花一點時間喘口氣。",
+      "reason": "先讓急促的呼吸恢復，才能輕鬆開口。"
+    },
+    "cloze": {
+      "sentence": "After sprinting up the stairs, it is fine to pause on the landing to ___ before speaking.",
+      "translation": "衝上樓梯後，可以先在樓梯平台停一下，等呼吸平穩再說話。",
+      "reason": "先讓急促的呼吸恢復，才能輕鬆開口。"
+    },
+    "other": [
+      [
+        "hold the next breath",
+        "憋住下一口氣"
+      ],
+      [
+        "practice speaking faster",
+        "練習講話更快"
+      ],
+      [
+        "start another sprint",
+        "再衝刺一次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8cdbabe9f40a14d89d41a67d6b222f55814a3ba2"
+    }
+  },
+  {
+    "id": "find-one-s-feet-become-comfortable-in-a-new-situation-20261212-0600",
+    "senseId": "find one's feet:become-comfortable-in-a-new-situation",
+    "meaning": {
+      "sentence": "It can take weeks to ___ at a new school where everyone else already knows the routines.",
+      "translation": "到了新學校，其他人都已經很熟悉作息，自己可能要花幾週才能適應。",
+      "reason": "這是逐漸熟悉新環境、能獨立行動，不是字面上找腳。"
+    },
+    "cloze": {
+      "sentence": "It's normal to make a few mistakes at a new job before beginning to ___ and work without constant help.",
+      "translation": "剛開始一份新工作時犯點錯很正常，慢慢適應後，就不用一直請人幫忙了。",
+      "reason": "這是逐漸熟悉新環境、能獨立行動，不是字面上找腳。"
+    },
+    "other": [
+      [
+        "forget the routine",
+        "忘了做事流程"
+      ],
+      [
+        "give up on the job",
+        "放棄這份工作"
+      ],
+      [
+        "depend more on others",
+        "更依賴別人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8cdbabe9f40a14d89d41a67d6b222f55814a3ba2"
+    }
+  },
+  {
+    "id": "find-one-s-way-navigate-to-a-place-20261212-0600",
+    "senseId": "find one's way:navigate-to-a-place",
+    "meaning": {
+      "sentence": "It is easy to ___ through the gallery if the signs at each doorway are easy to read.",
+      "translation": "如果每道門口的牌子都很清楚，在展館裡就很容易找到路。",
+      "reason": "靠環境線索找到通往目的地的路。"
+    },
+    "cloze": {
+      "sentence": "Without a phone or a map, it is hard to ___ back to the hostel through these unfamiliar streets.",
+      "translation": "沒有手機也沒有地圖，在這些陌生的街道上很難找到回旅館的路。",
+      "reason": "靠環境線索找到通往目的地的路。"
+    },
+    "other": [
+      [
+        "lose track of time",
+        "沒注意到時間"
+      ],
+      [
+        "ignore the destination",
+        "不管目的地"
+      ],
+      [
+        "avoid every street",
+        "避開每一條街"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8cdbabe9f40a14d89d41a67d6b222f55814a3ba2"
+    }
+  },
+  {
+    "id": "have-one-s-hands-full-be-very-busy-with-responsibilities-20261212-0600",
+    "senseId": "have one's hands full:be-very-busy-with-responsibilities",
+    "meaning": {
+      "sentence": "Between caring for a toddler and renovating a flat, it is easy to ___ even on weekends.",
+      "translation": "照顧學步幼兒又要整修公寓，連週末都很容易忙得不可開交。",
+      "reason": "事情多到手頭已經很忙、沒有餘力。"
+    },
+    "cloze": {
+      "sentence": "It's natural to ___ when three deadlines overlap and nobody else can take on the tasks.",
+      "translation": "三個期限撞在一起，又沒人能分擔工作，難免忙得不可開交。",
+      "reason": "事情多到手頭已經很忙、沒有餘力。"
+    },
+    "other": [
+      [
+        "be free all afternoon",
+        "整個下午都有空"
+      ],
+      [
+        "finish ahead of schedule",
+        "提早完成"
+      ],
+      [
+        "run out of things to do",
+        "沒事可做"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8cdbabe9f40a14d89d41a67d6b222f55814a3ba2"
+    }
+  },
+  {
+    "id": "lose-one-s-nerve-suddenly-lose-courage-20261212-0600",
+    "senseId": "lose one's nerve:suddenly-lose-courage",
+    "meaning": {
+      "sentence": "It's possible to ___ just as the microphone comes on, even after a week of calm rehearsals.",
+      "translation": "就算已經從容排練了一週，麥克風一開，還是可能臨場怯場。",
+      "reason": "到了真要做的關頭突然失去勇氣。"
+    },
+    "cloze": {
+      "sentence": "A steep takeoff ramp can look manageable from below, but it's easy to ___ at the top and back away.",
+      "translation": "陡峭的起跳坡從下面看還好，到了頂端卻很容易突然膽怯、往後退。",
+      "reason": "到了真要做的關頭突然失去勇氣。"
+    },
+    "other": [
+      [
+        "become more confident",
+        "變得更有自信"
+      ],
+      [
+        "complete the jump",
+        "完成起跳"
+      ],
+      [
+        "make a calm decision",
+        "冷靜下決定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8cdbabe9f40a14d89d41a67d6b222f55814a3ba2"
+    }
+  },
+  {
+    "id": "follow-in-someone-s-footsteps-pursue-same-path-20261212-0600",
+    "senseId": "follow in someone's footsteps:pursue-same-path",
+    "meaning": {
+      "sentence": "It can be rewarding to ___ if their work inspired you to choose the same profession.",
+      "translation": "如果某人的工作啟發你選擇同一行，追隨對方的腳步也能讓你很有成就感。",
+      "reason": "採取跟前人相似的道路，並非同時在場或走過同一道路。"
+    },
+    "cloze": {
+      "sentence": "To ___, choose a similar career or course of action, rather than merely admiring them from afar.",
+      "translation": "要追隨某人的腳步，就是選擇相近的職業或行動方向，不只是遠遠欣賞對方。",
+      "reason": "採取跟前人相似的道路，並非同時在場或走過同一道路。"
+    },
+    "other": [
+      [
+        "choose an unrelated path",
+        "選一條不相關的路"
+      ],
+      [
+        "study a person's handwriting",
+        "研究某人的筆跡"
+      ],
+      [
+        "avoid their field altogether",
+        "完全避開對方的領域"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "100d51f9d245f909f9df138a7cf3f776b8ccd161"
+    }
+  },
+  {
+    "id": "stand-one-s-ground-refuse-to-retreat-or-yield-20261212-0600",
+    "senseId": "stand one's ground:refuse-to-retreat-or-yield",
+    "meaning": {
+      "sentence": "It can be hard to ___ when the whole room pressures you to withdraw your objection.",
+      "translation": "滿屋子的人都逼你撤回反對意見，這時要堅持立場並不容易。",
+      "reason": "面對壓力仍堅持原本的主張。"
+    },
+    "cloze": {
+      "sentence": "Even after the other negotiators demanded that the safety clause be removed, it was important to ___ and refuse to drop it.",
+      "translation": "其他談判代表即使要求刪掉安全條款，仍然要堅持立場，不同意刪除。",
+      "reason": "面對壓力仍堅持原本的主張。"
+    },
+    "other": [
+      [
+        "withdraw the objection",
+        "撤回反對意見"
+      ],
+      [
+        "accept the demand",
+        "接受對方的要求"
+      ],
+      [
+        "give up the protection",
+        "放棄這項保障"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "100d51f9d245f909f9df138a7cf3f776b8ccd161"
+    }
+  },
+  {
+    "id": "turn-someone-loose-release-from-restraint-20261212-0600",
+    "senseId": "turn someone loose:release-from-restraint",
+    "meaning": {
+      "sentence": "The film asks when it is right to ___ after keeping them locked away for so long.",
+      "translation": "電影探討，把人關了這麼久後，什麼時候才該還給對方自由。",
+      "reason": "讓已經受到限制的人恢復自由。"
+    },
+    "cloze": {
+      "sentence": "In the story, the guard finally decides to ___ instead of keeping the prisoner in the room any longer.",
+      "translation": "在故事裡，衛兵終於決定把人放了，不再把囚犯關在房裡。",
+      "reason": "讓已經受到限制的人恢復自由。"
+    },
+    "other": [
+      [
+        "keep the door locked",
+        "繼續鎖著門"
+      ],
+      [
+        "extend the confinement",
+        "延長拘禁"
+      ],
+      [
+        "ask for a tighter lock",
+        "要求更牢固的鎖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "100d51f9d245f909f9df138a7cf3f776b8ccd161"
+    }
+  },
+  {
+    "id": "get-down-make-feel-sad-20261212-0600",
+    "senseId": "get down:make-feel-sad",
+    "meaning": {
+      "sentence": "Which of the new employees did those repeated insults seem to ___ the most?",
+      "translation": "那些一再出現的侮辱話語，似乎讓哪位新員工最沮喪？",
+      "reason": "受詞是感到沮喪的人，原因在主詞，不是自己往下移動。"
+    },
+    "cloze": {
+      "sentence": "Who could a string of rejection emails ___ after months of looking for work?",
+      "translation": "找了好幾個月的工作後，接連收到拒絕信可能會讓誰心情低落？",
+      "reason": "受詞是感到沮喪的人，原因在主詞，不是自己往下移動。"
+    },
+    "other": [
+      [
+        "cheer up",
+        "讓人振作"
+      ],
+      [
+        "inspire",
+        "鼓舞人"
+      ],
+      [
+        "win over",
+        "贏得對方的好感"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "93959c6b813461903c7b16431c4265d6bd2119e3"
+    }
+  },
+  {
+    "id": "bite-off-more-than-one-can-chew-take-on-too-much-20261212-0600",
+    "senseId": "bite off more than one can chew:take-on-too-much",
+    "meaning": {
+      "sentence": "With no cohosts, one can easily ___ by offering to run three panels at the same conference.",
+      "translation": "沒有協辦還主動接下同一場研討會的三場座談，很容易接下超出能力的工作。",
+      "reason": "接下的責任多到超出負荷。"
+    },
+    "cloze": {
+      "sentence": "Before accepting four new clients at once, remember how easy it is to ___ and end up unable to serve any of them well.",
+      "translation": "一次接下四位新客戶前，想想接太多多容易超出負荷，最後可能連一位客戶也服務不好。",
+      "reason": "接下的責任多到超出負荷。"
+    },
+    "other": [
+      [
+        "take a light workload",
+        "接下很少的工作"
+      ],
+      [
+        "turn down all offers",
+        "拒絕所有邀約"
+      ],
+      [
+        "delegate every task",
+        "把每件工作都分給別人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8ef9cc40ba9fd820ee0559e9fd092836e722d6e1"
+    }
+  },
+  {
+    "id": "bite-one-s-tongue-stop-oneself-from-speaking-20261212-0600",
+    "senseId": "bite one's tongue:stop-oneself-from-speaking",
+    "meaning": {
+      "sentence": "It took real effort to ___ instead of interrupting the speaker with a harsh reply.",
+      "translation": "要忍住不打斷講者、不回嘴說難聽的話，真的得很克制。",
+      "reason": "話已經到嘴邊，仍克制自己不說。"
+    },
+    "cloze": {
+      "sentence": "When a friend is explaining a sensitive mistake, it may be wise to ___ rather than blurt out a criticism.",
+      "translation": "朋友在解釋一件敏感的失誤時，先忍住不批評，比一開口就直說來得妥當。",
+      "reason": "話已經到嘴邊，仍克制自己不說。"
+    },
+    "other": [
+      [
+        "speak without thinking",
+        "不經思考就說"
+      ],
+      [
+        "make the criticism public",
+        "把批評公開"
+      ],
+      [
+        "cut the other person off",
+        "打斷對方說話"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8ef9cc40ba9fd820ee0559e9fd092836e722d6e1"
+    }
+  },
+  {
+    "id": "blow-one-s-own-trumpet-boast-about-achievements-20261212-0600",
+    "senseId": "blow one's own trumpet:boast-about-achievements",
+    "meaning": {
+      "sentence": "At a formal reception, it can sound awkward to ___ instead of letting others mention the award.",
+      "translation": "在正式酒會上，與其讓別人提到那個獎，自己先開口誇耀可能會顯得尷尬。",
+      "reason": "主動誇耀自己的成績，而不是由別人提起。"
+    },
+    "cloze": {
+      "sentence": "It's tempting to ___ after winning a prize, but there is no need to tell every guest how brilliant you were.",
+      "translation": "得獎後可能忍不住想自吹自擂，不過不必向每位客人誇自己有多厲害。",
+      "reason": "主動誇耀自己的成績，而不是由別人提起。"
+    },
+    "other": [
+      [
+        "praise the other finalists",
+        "稱讚其他決賽入圍者"
+      ],
+      [
+        "thank the judges",
+        "向評審道謝"
+      ],
+      [
+        "downplay the award",
+        "把得獎的事淡化"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4df3224320a5b52aacb3bca8bc6515d11383de67"
+    }
+  },
+  {
+    "id": "spin-one-s-wheels-make-effort-without-progress-20261212-0600",
+    "senseId": "spin one's wheels:make-effort-without-progress",
+    "meaning": {
+      "sentence": "When each draft is rejected for a different reason, it is easy to feel that all one can do is ___.",
+      "translation": "每份草稿都因不同原因被退回時，很容易覺得自己只能白費力氣。",
+      "reason": "有努力但沒有實際前進，不是交通工具的輪胎在打滑。"
+    },
+    "cloze": {
+      "sentence": "Without new data, it is possible to ___ for weeks by rerunning the same analysis without making any progress.",
+      "translation": "沒有新資料時，反覆跑一模一樣的分析，可能忙好幾週卻一點進展也沒有。",
+      "reason": "有努力但沒有實際前進，不是交通工具的輪胎在打滑。"
+    },
+    "other": [
+      [
+        "make steady progress",
+        "穩定取得進展"
+      ],
+      [
+        "resolve the problem at once",
+        "立刻解決問題"
+      ],
+      [
+        "finish the project early",
+        "提早完成專案"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4df3224320a5b52aacb3bca8bc6515d11383de67"
+    }
+  },
+  {
+    "id": "wrap-one-s-head-around-manage-to-understand-difficult-idea-20261212-0600",
+    "senseId": "wrap one's head around:manage-to-understand-difficult-idea",
+    "meaning": {
+      "sentence": "It is hard to ___ a sudden change in plans when no one has explained what went wrong.",
+      "translation": "沒有人說明出了什麼狀況時，很難理解計畫怎麼會突然變了。",
+      "reason": "說的是理解難懂的事，不是用手或布把頭包起來。"
+    },
+    "cloze": {
+      "sentence": "A diagram can make it easier to ___ the idea that two different paths can produce the same result.",
+      "translation": "用圖解說明，會比較容易理解不同路徑也能得到相同結果這個概念。",
+      "reason": "說的是理解難懂的事，不是用手或布把頭包起來。"
+    },
+    "other": [
+      [
+        "turn attention away from",
+        "把注意力從⋯⋯移開"
+      ],
+      [
+        "take a break from",
+        "暫時不碰⋯⋯"
+      ],
+      [
+        "make fun of",
+        "取笑⋯⋯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4df3224320a5b52aacb3bca8bc6515d11383de67"
+    }
+  },
+  {
+    "id": "taper-gradually-shortened-haircut-20261212-0600",
+    "senseId": "taper:gradually-shortened-haircut",
+    "meaning": {
+      "sentence": "The barber left the hair longer at the top and blended it shorter near the neck to create a clean ___.",
+      "translation": "理髮師把頭頂留長，越接近後頸剪得越短，做出俐落的漸短剪裁。",
+      "reason": "髮長逐段縮短，形成自然銜接。"
+    },
+    "cloze": {
+      "sentence": "Instead of a sharp line between long and short hair, ask for a gradual ___ around the ears.",
+      "translation": "不要讓長髮和短髮交界有一條明顯的線，可以請理髮師在耳朵周圍剪出漸短的層次。",
+      "reason": "髮長逐段縮短，形成自然銜接。"
+    },
+    "other": [
+      [
+        "side part",
+        "側分"
+      ],
+      [
+        "straight fringe",
+        "齊瀏海"
+      ],
+      [
+        "one-length bob",
+        "切齊的鮑伯頭"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "14311552737dc9bb8f191f7448accf29ff8f9955"
+    }
+  },
+  {
+    "id": "backwash-wave-water-returning-to-sea-20261212-0600",
+    "senseId": "backwash:wave-water-returning-to-sea",
+    "meaning": {
+      "sentence": "Kids watched a shell slide toward open water as the ___ drained down the sand.",
+      "translation": "回流水沿著沙灘往下退時，孩子看見一個貝殼跟著滑向海裡。",
+      "reason": "重點是浪上岸後，水沿灘面退回海中，不是過濾器的逆向清洗。"
+    },
+    "cloze": {
+      "sentence": "After the wave spread over the beach, the shallower current flowing downhill and out to sea was the ___.",
+      "translation": "浪鋪上沙灘後，較淺的水順著斜坡流回海裡；這股水就是回流。",
+      "reason": "重點是浪上岸後，水沿灘面退回海中，不是過濾器的逆向清洗。"
+    },
+    "other": [
+      [
+        "incoming wave",
+        "往岸上打來的浪"
+      ],
+      [
+        "sea breeze",
+        "海風"
+      ],
+      [
+        "tidal pool",
+        "潮池"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "955f321a2c5fcc4e1f77fbf51bec00b329e88ba9"
+    }
+  },
+  {
+    "id": "at-one-s-disposal-available-for-use-20261212-0600",
+    "senseId": "at one's disposal:available-for-use",
+    "meaning": {
+      "sentence": "It helps to have a quiet room ___ when other study spaces are crowded.",
+      "translation": "其他自習空間都擠滿人時，有一間安靜的房間可供使用會很有幫助。",
+      "reason": "資源可按需求取用或安排，不一定是自己擁有。"
+    },
+    "cloze": {
+      "sentence": "The grant makes it possible to have three lab computers ___ for the whole semester; they are available whenever the research requires them.",
+      "translation": "這筆補助讓研究人員整學期都有三台實驗室電腦可調度，需要時就能用。",
+      "reason": "資源可按需求取用或安排，不一定是自己擁有。"
+    },
+    "other": [
+      [
+        "out of reach",
+        "在搆不到的地方"
+      ],
+      [
+        "under repair",
+        "正在維修"
+      ],
+      [
+        "off limits",
+        "禁止使用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "017f2b7d132bf41feba86dc35db3121825ee30d9"
+    }
+  },
+  {
+    "id": "in-one-s-own-right-on-own-merit-20261212-0600",
+    "senseId": "in one's own right:on-own-merit",
+    "meaning": {
+      "sentence": "It's satisfying to win recognition ___ rather than simply be known as a famous actor's child.",
+      "translation": "靠自己的成就獲得肯定，不只是被人記成某位知名演員的孩子，會很有成就感。",
+      "reason": "認可來自當事人自己的表現，不是借家族名氣。"
+    },
+    "cloze": {
+      "sentence": "A young musician can become respected ___ when listeners value the recordings themselves, rather than the famous family name.",
+      "translation": "年輕音樂家的錄音作品本身就獲得聽眾肯定，不靠知名家族的姓氏，也能憑自己的實力受到尊重。",
+      "reason": "認可來自當事人自己的表現，不是借家族名氣。"
+    },
+    "other": [
+      [
+        "through family connections",
+        "靠家族人脈"
+      ],
+      [
+        "by association alone",
+        "單靠和別人的關係"
+      ],
+      [
+        "by borrowing a famous name",
+        "靠借用名人的名號"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "017f2b7d132bf41feba86dc35db3121825ee30d9"
+    }
+  },
+  {
+    "id": "play-into-someone-s-hands-unintentionally-help-an-opponent-20261212-0600",
+    "senseId": "play into someone's hands:unintentionally-help-an-opponent",
+    "meaning": {
+      "sentence": "In a debate, it is easy to ___ by attacking a side issue that the rival wants everyone to discuss.",
+      "translation": "辯論時如果攻擊對手希望大家討論的枝節，很容易正中對方下懷。",
+      "reason": "無意間替對方達成了原本想要的結果。"
+    },
+    "cloze": {
+      "sentence": "A negotiator can ___ by threatening to leave when the other side was hoping to end the talks anyway.",
+      "translation": "如果對方本來就想結束談判，談判代表放話要離席，可能正中對方下懷。",
+      "reason": "無意間替對方達成了原本想要的結果。"
+    },
+    "other": [
+      [
+        "take away the rival's advantage",
+        "削弱對手的優勢"
+      ],
+      [
+        "frustrate the other side's plan",
+        "讓對方的計畫落空"
+      ],
+      [
+        "protect one's own position",
+        "保住自己的立場"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "93959c6b813461903c7b16431c4265d6bd2119e3"
+    }
+  },
+  {
+    "id": "have-a-chip-on-one-s-shoulder-harbor-resentment-20261212-0600",
+    "senseId": "have a chip on one's shoulder:harbor-resentment",
+    "meaning": {
+      "sentence": "After years of feeling overlooked, it can be easy to ___ and take even friendly jokes personally.",
+      "translation": "長年覺得被忽視後，很容易心懷不滿，連善意的玩笑都覺得在針對自己。",
+      "reason": "重點是積著怨氣、容易覺得別人在針對自己。"
+    },
+    "cloze": {
+      "sentence": "To ___ is to carry so much resentment that a harmless comment may seem like another insult.",
+      "translation": "心懷不滿到了把一句無心的話也當成另一次羞辱的程度，便是這個片語形容的心態。",
+      "reason": "重點是積著怨氣、容易覺得別人在針對自己。"
+    },
+    "other": [
+      [
+        "take a joke well",
+        "能坦然接受玩笑"
+      ],
+      [
+        "assume good intentions",
+        "先相信對方出於好意"
+      ],
+      [
+        "leave past grievances behind",
+        "放下過去的不滿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8ef9cc40ba9fd820ee0559e9fd092836e722d6e1"
+    }
+  },
+  {
+    "id": "set-out-one-s-stall-state-aims-and-position-openly-20261212-0600",
+    "senseId": "set out one's stall:state-aims-and-position-openly",
+    "meaning": {
+      "sentence": "At the start of a campaign, it helps to ___ so voters know what changes one intends to make.",
+      "translation": "競選剛開始時，先公開說明立場和計畫，選民才知道候選人打算推動哪些改變。",
+      "reason": "公開表明接下來的方向和主張，不是在市集擺攤。"
+    },
+    "cloze": {
+      "sentence": "In British political talk, to ___ is to make one's aims and priorities clear in public rather than keep them private.",
+      "translation": "在英式政治用語裡，這個片語指公開說清楚自己的目標和優先事項，而不是把它們藏起來。",
+      "reason": "公開表明接下來的方向和主張，不是在市集擺攤。"
+    },
+    "other": [
+      [
+        "keep one's priorities secret",
+        "把自己的優先事項保密"
+      ],
+      [
+        "withdraw from public debate",
+        "退出公開辯論"
+      ],
+      [
+        "leave one's plans undecided",
+        "不決定自己的計畫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8ef9cc40ba9fd820ee0559e9fd092836e722d6e1"
+    }
+  }
+]
