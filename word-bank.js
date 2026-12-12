@@ -11270,7 +11270,505 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 11:15 正式站內容複審，沿用原義項、正解與選項。
+const focusedLiveReview1815 = {
+  "in the daytime:during-daylight-hours": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The solar panels make power ___ and the batteries keep it for use after dark.",
+        "translation": "太陽能板白天發電，電池把電力存起來供天黑後使用。",
+        "reason": "太陽能板白天有日光時發電，電池把電力存起來供天黑後用。",
+        "optionFeedback": [
+          [
+            "at night",
+            "在夜間",
+            "夜間不是太陽能板有日光可發電的時段。"
+          ],
+          [
+            "after dark",
+            "天黑後",
+            "天黑後用的是電池存下的電，不是太陽能板發電的時段。"
+          ],
+          [
+            "before sunrise",
+            "日出前",
+            "日出前還沒有題目所指的日光。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "at night",
+            "在夜間"
+          ],
+          [
+            "after dark",
+            "天黑後"
+          ],
+          [
+            "before sunrise",
+            "日出前"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The park is only open ___; its gates are locked from sunset until sunrise.",
+        "translation": "這座公園只在白天開放；從日落到日出，入口都上鎖。",
+        "reason": "日落至日出關閉，開放時段是有日光的白天。"
+      }
+    }
+  },
+  "floor to ceiling:extending-over-the-whole-wall-height": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The curtain stretches from ___ without leaving any wall visible above or below it.",
+        "translation": "窗簾從地板延伸到天花板，上下都沒有露出牆面。",
+        "reason": "窗簾從地板一路延伸到天花板，上下都沒有露出牆面。",
+        "optionFeedback": [
+          [
+            "the floor to waist height",
+            "從地板到腰部高度",
+            "如果只到腰部，窗簾上方會露出牆面。"
+          ],
+          [
+            "the floor to halfway up the wall",
+            "從地板到牆面的一半",
+            "如果只到牆面一半，上半面就會露出來。"
+          ],
+          [
+            "one corner to the other at eye level",
+            "在視線高度從一角延伸到另一角",
+            "從一角到另一角描述的是水平方向，不是從地板到天花板。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "the floor to waist height",
+            "從地板到腰部高度"
+          ],
+          [
+            "the floor to halfway up the wall",
+            "從地板到牆面的一半"
+          ],
+          [
+            "one corner to the other at eye level",
+            "在視線高度從一角延伸到另一角"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Bookcases rose from ___ along the back wall, with the lowest shelf just above the floor and the tallest almost touching the light fittings.",
+        "translation": "書架沿後牆從地板排到天花板，最低層略高於地板，最高處幾乎碰到燈具。",
+        "reason": "書架占滿從底部到頂部的整個高度。"
+      }
+    }
+  },
+  "in poor condition:damaged-or-not-well-maintained": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The donated books arrived ___, with torn covers.",
+        "translation": "捐贈的書送來時狀況不好，封面都破了。",
+        "reason": "書的封面已破損，表示書送來時的狀況不佳；題目沒有交代破損原因。",
+        "optionFeedback": [
+          [
+            "in excellent shape",
+            "狀況極佳",
+            "封面已破損，不能說狀況極佳。"
+          ],
+          [
+            "as good as new",
+            "完好如新",
+            "有破掉的封面，就不是完好如新。"
+          ],
+          [
+            "in perfect condition",
+            "完好無缺",
+            "有明顯破損，不能說完好無缺。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "in excellent shape",
+            "狀況極佳"
+          ],
+          [
+            "as good as new",
+            "完好如新"
+          ],
+          [
+            "in perfect condition",
+            "完好無缺"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The bench was ___ after years without maintenance; some boards were rotten and others were loose.",
+        "translation": "長椅多年沒維護，狀況不佳；有些木板腐爛，另一些鬆了。",
+        "reason": "久未維護而出現實際損壞。"
+      }
+    }
+  },
+  "on mute:with-the-microphone-or-audio-muted": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I left my microphone ___, so nobody heard my answer.",
+        "translation": "我的麥克風還在靜音，所以沒人聽到我的回答。",
+        "reason": "麥克風被設為靜音，不會收進說話聲，所以其他人聽不到回答。",
+        "optionFeedback": [
+          [
+            "at full volume",
+            "開至最大聲",
+            "開到最大聲不是關閉麥克風的收音。"
+          ],
+          [
+            "set to maximum output",
+            "設為最大輸出",
+            "最大輸出是音量設定，沒有說明麥克風沒收音。"
+          ],
+          [
+            "turned up loud",
+            "把音量開得很大聲",
+            "把聲音開大與設為靜音的意思相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "at full volume",
+            "開至最大聲"
+          ],
+          [
+            "set to maximum output",
+            "設為最大輸出"
+          ],
+          [
+            "turned up loud",
+            "把音量開得很大聲"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "During the remote interview, the director kept the room speakers ___ so the recording would not pick up any audio from them.",
+        "translation": "遠端訪談時，導演將室內喇叭設為靜音，免得錄音收到喇叭傳出的聲音。",
+        "reason": "喇叭不發出聲音，才不會被錄進去。"
+      }
+    }
+  },
+  "dish:container": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Set the keys in the small ___ by the front door.",
+        "translation": "把鑰匙放在大門旁的小碟子裡。",
+        "reason": "門邊的 dish 是可以放鑰匙的小碟子，不是指一道菜。",
+        "optionFeedback": [
+          [
+            "napkin",
+            "餐巾",
+            "餐巾可以墊在鑰匙下面，並不是可以把鑰匙放進去的小碟子。"
+          ],
+          [
+            "recipe",
+            "食譜",
+            "食譜是料理的做法，不是裝鑰匙的容器。"
+          ],
+          [
+            "dish",
+            "一道菜；料理",
+            "一道菜是食物；這裡指裝鑰匙的器皿。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "napkin",
+            "餐巾"
+          ],
+          [
+            "recipe",
+            "食譜"
+          ],
+          [
+            "dish",
+            "一道菜；料理"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Pour the mixture into a shallow ovenproof ___ before putting it in the oven.",
+        "translation": "把混合物倒入耐熱淺盤，再放進烤箱。",
+        "reason": "能盛裝東西並放進烤箱的盤子"
+      }
+    }
+  },
+  "sandwich:food": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She ate a bean-and-cheese ___ made with two slices of rye bread during the break.",
+        "translation": "她在休息時間吃了一份用兩片黑麥麵包夾豆子和起司做成的三明治。",
+        "reason": "two slices of bread 指夾住內餡的三明治。",
+        "optionFeedback": [
+          [
+            "pudding",
+            "布丁",
+            "布丁不是用兩片麵包夾豆子和起司做成的。"
+          ],
+          [
+            "salad",
+            "沙拉",
+            "沙拉不是這裡描述的兩片麵包夾餡。"
+          ],
+          [
+            "stew",
+            "燉菜",
+            "燉菜是用燉煮方式做的，題目說的是兩片麵包夾著內餡。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "pudding",
+            "布丁"
+          ],
+          [
+            "salad",
+            "沙拉"
+          ],
+          [
+            "stew",
+            "燉菜"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Place the filling between two slices of bread to make a ___.",
+        "translation": "把內餡夾在兩片麵包中間，就能做成三明治。",
+        "reason": "用兩片麵包夾住內餡"
+      }
+    }
+  },
+  "grammatical:grammar-related": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The editor said my sentence was ___: the subject and verb agreed, and the word order was correct, though the style was stiff.",
+        "translation": "編輯說我的句子合乎文法：主詞和動詞一致，語序也正確，只是文風生硬。",
+        "reason": "主詞動詞一致、語序正確是文法問題；句子仍然可能不夠自然。",
+        "optionFeedback": [
+          [
+            "handwritten",
+            "手寫的",
+            "手寫是書寫方式，主詞和動詞是否一致與書寫方式無關。"
+          ],
+          [
+            "humorous",
+            "幽默的",
+            "幽默是風格，題目說的是文法規則。"
+          ],
+          [
+            "optional",
+            "可選的",
+            "可選的是能否省略或選用，跟句子是否合乎文法無關。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "handwritten",
+            "手寫的"
+          ],
+          [
+            "humorous",
+            "幽默的"
+          ],
+          [
+            "optional",
+            "可選的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We changed the word order to make the sentence ___ rather than leaving it in a form the language does not allow.",
+        "translation": "我們調整語序使句子合乎文法，而不是沿用不符合該語言規則的排列。",
+        "reason": "句子遵循語序等文法規則"
+      }
+    }
+  },
+  "hepatitis:liver-inflammation": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The article describes several causes of ___, a condition in which the liver becomes inflamed.",
+        "translation": "文章介紹肝炎的幾種成因；這是一種肝臟發炎的疾病。",
+        "reason": "liver becomes inflamed 指肝臟發炎，並非其他器官。",
+        "optionFeedback": [
+          [
+            "bronchitis",
+            "支氣管炎",
+            "支氣管炎影響支氣管，不是題目指定的肝臟。"
+          ],
+          [
+            "dermatitis",
+            "皮膚炎",
+            "皮膚炎是皮膚發炎，不是肝臟發炎。"
+          ],
+          [
+            "gastritis",
+            "胃炎",
+            "胃炎發生在胃，不是肝臟。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "bronchitis",
+            "支氣管炎"
+          ],
+          [
+            "dermatitis",
+            "皮膚炎"
+          ],
+          [
+            "gastritis",
+            "胃炎"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The word ___ refers specifically to inflammation of the liver, not the lungs or kidneys.",
+        "translation": "肝炎專指肝臟發炎，不是肺部或腎臟發炎。",
+        "reason": "肝臟發炎的名稱"
+      }
+    }
+  },
+  "hip:body-joint": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The skater landed on her left ___, where her thigh bone meets her pelvis.",
+        "translation": "那名滑冰者摔倒時左髖著地，也就是大腿骨和骨盆相接的位置。",
+        "reason": "大腿骨與骨盆相接的位置是髖部，不是膝蓋或腳踝。",
+        "optionFeedback": [
+          [
+            "knee",
+            "膝部",
+            "膝部在大腿和小腿交接處，不在大腿和骨盆之間。"
+          ],
+          [
+            "ankle",
+            "腳踝",
+            "腳踝接在小腿與腳之間，不是大腿骨與骨盆相接的位置。"
+          ],
+          [
+            "hip",
+            "時髦的；潮流的（非正式）",
+            "這裡指身體的一個部位，不是形容人或事物很時髦。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "knee",
+            "膝部"
+          ],
+          [
+            "ankle",
+            "腳踝"
+          ],
+          [
+            "hip",
+            "時髦的；潮流的（非正式）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The physiotherapist asked him to move the joint where the thigh meets the pelvis, his right ___.",
+        "translation": "物理治療師請他活動大腿與骨盆交會的關節，也就是右側髖關節。",
+        "reason": "大腿與骨盆交會的部位"
+      }
+    }
+  },
+  "double:twice-as-much": {
+    "quiz": {
+      "meaning": {
+        "sentence": "With a second oven of the same capacity, we can ___ the number of trays we bake at once, from four to eight.",
+        "translation": "再加一座容量相同的烤箱，我們就能讓同時烘烤的盤數加倍，從四盤增加到八盤。",
+        "reason": "從四盤增加到八盤正好是原先的兩倍。",
+        "optionFeedback": [
+          [
+            "halve",
+            "減半",
+            "從四盤變八盤是增加，不是減半。"
+          ],
+          [
+            "maintain",
+            "維持",
+            "盤數由四變八，不是維持原數量。"
+          ],
+          [
+            "double",
+            "兩倍的；雙份的",
+            "can 後面在這裡需要動詞，形容詞「兩倍的」不能直接接在後面當作動作。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "halve",
+            "減半"
+          ],
+          [
+            "maintain",
+            "維持"
+          ],
+          [
+            "double",
+            "兩倍的；雙份的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "To serve twelve people instead of six, ___ every amount in the recipe.",
+        "translation": "要從六人份做成十二人份，每種食材用量都要加倍。",
+        "reason": "原來的量乘二"
+      }
+    }
+  },
+  "dozen:twelve": {
+    "quiz": {
+      "meaning": {
+        "sentence": "At the bakery, she ordered a ___: exactly twelve cupcakes, one for each guest.",
+        "translation": "她在麵包店訂了一打杯子蛋糕，剛好十二個，每位客人一個。",
+        "reason": "一打是十二個；冒號後面已列出確切數目。",
+        "optionFeedback": [
+          [
+            "pair",
+            "一對",
+            "一對只有兩個，不是十二個。"
+          ],
+          [
+            "score",
+            "二十個",
+            "這個數量用法的 score 是二十個，不是十二個。"
+          ],
+          [
+            "trio",
+            "三個一組",
+            "一組三個，跟題目給的十二個不同。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "pair",
+            "一對"
+          ],
+          [
+            "score",
+            "二十個"
+          ],
+          [
+            "trio",
+            "三個一組"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The bakery put exactly twelve rolls on each tray because the order called for a ___ on every tray.",
+        "translation": "訂單要求每盤一打，麵包店就在每盤放了剛好十二個麵包捲。",
+        "reason": "一打等於十二個"
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1815,senseKey(w)) ? {...w,...focusedLiveReview1815[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
