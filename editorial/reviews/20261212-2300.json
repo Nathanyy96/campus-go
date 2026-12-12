@@ -1,0 +1,1864 @@
+[
+  {
+    "qid": "branch-appointment-main-20261212-2100",
+    "senseId": "branch appointment:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "已約指定分行及時間；銀行 statement 應譯對帳單，非催款帳單。"
+  },
+  {
+    "qid": "appointment-confirmation-main-20261212-2100",
+    "senseId": "appointment confirmation:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "確認已訂妥，不是取消通知；補 M 的確認線索。"
+  },
+  {
+    "qid": "branch-hours-main-20261212-2100",
+    "senseId": "branch hours:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "營業時間可判斷週六是否營業；holiday week 並非整週都放假。"
+  },
+  {
+    "qid": "drive-through-teller-main-20261212-2100",
+    "senseId": "drive-through teller:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "隔車窗向行員辦理業務，不只是免下車的一般接待。"
+  },
+  {
+    "qid": "night-deposit-box-main-20261212-2100",
+    "senseId": "night deposit box:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "非營業時間投入封好的存款袋，與寄信或一般抽屜有別。"
+  },
+  {
+    "qid": "teller-tray-main-20261212-2100",
+    "senseId": "teller tray:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "玻璃隔板下傳送文件用的盤，與盤點或收納無關。"
+  },
+  {
+    "qid": "signature-card-main-20261212-2100",
+    "senseId": "signature card:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "保存客戶簽名以供核對，不是泛指筆跡紀錄。"
+  },
+  {
+    "qid": "authorized-signer-main-20261212-2100",
+    "senseId": "authorized signer:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "獲授權以組織名義簽署，不由身分或到場推定。"
+  },
+  {
+    "qid": "account-mandate-main-20261212-2100",
+    "senseId": "account mandate:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "文件指定誰可操作帳戶，與共同所有權或單筆回條不同。"
+  },
+  {
+    "qid": "joint-account-holder-main-20261212-2100",
+    "senseId": "joint account holder:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "共同持有帳戶有別於聯絡人；statement 改對帳單。"
+  },
+  {
+    "qid": "account-confirmation-letter-main-20261212-2100",
+    "senseId": "account confirmation letter:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "銀行證明戶名或帳戶存在，不提供逐筆交易明細。"
+  },
+  {
+    "qid": "account-verification-deposit-main-20261212-2100",
+    "senseId": "account verification deposit:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "微額入帳本身也可能是退款，補驗證對方掌握正確金額的線索。"
+  },
+  {
+    "qid": "account-nickname-main-20261212-2100",
+    "senseId": "account nickname:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "自訂顯示名稱不改正式帳號，短例直接顯示詞頭。"
+  },
+  {
+    "qid": "deposit-envelope-main-20261212-2100",
+    "senseId": "deposit envelope:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "放現金及存款資料的信封，不誤作提款單。"
+  },
+  {
+    "qid": "deposit-memo-main-20261212-2100",
+    "senseId": "deposit memo:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "用途或來源附註有別於餘額，來源宜與募款活動吻合。"
+  },
+  {
+    "qid": "cheque-image-main-20261212-2100",
+    "senseId": "cheque image:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "影像不是留在紙簿的存根；例題統一與詞頭一致的 cheque。"
+  },
+  {
+    "qid": "cheque-stub-main-20261212-2100",
+    "senseId": "cheque stub:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "用來留存的票根不是掃描圖；統一英式 cheque。"
+  },
+  {
+    "qid": "pay-to-the-order-of-main-20261212-2100",
+    "senseId": "pay to the order of:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "固定支票字樣，克漏字移除非必要的 please。"
+  },
+  {
+    "qid": "amount-in-words-main-20261212-2100",
+    "senseId": "amount in words:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "拼寫金額而非重填數字，兩題測同一核心規則且情境有差。"
+  },
+  {
+    "qid": "crossed-cheque-main-20261212-2100",
+    "senseId": "crossed cheque:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "劃線辨認可明示；作業情境限定並非法律保證。"
+  },
+  {
+    "qid": "cheque-truncation-main-20261212-2100",
+    "senseId": "cheque truncation:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "電子資料代替紙票流通，不是紙票掃描圖本身。"
+  },
+  {
+    "qid": "stale-dated-cheque-main-20261212-2100",
+    "senseId": "stale-dated cheque:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "開立時間過久不等於未署日期；不提供統一有效期限。"
+  },
+  {
+    "qid": "cash-deposit-machine-main-20261212-2100",
+    "senseId": "cash deposit machine:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "收鈔存入而非只能提款，與部件收鈔口不同。"
+  },
+  {
+    "qid": "envelope-free-deposit-main-20261212-2100",
+    "senseId": "envelope-free deposit:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "核心是免先裝信封；不是對任何機種或任何票據的承諾。"
+  },
+  {
+    "qid": "bill-acceptor-main-20261212-2100",
+    "senseId": "bill acceptor:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "能辨識紙鈔的部件不是單純開口，釋義說清楚。"
+  },
+  {
+    "qid": "receipt-slot-main-20261212-2100",
+    "senseId": "receipt slot:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "印出收據的出紙口和讀卡機或投幣盤分工明確。"
+  },
+  {
+    "qid": "card-eject-button-main-20261212-2100",
+    "senseId": "card eject button:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "手動退卡按鈕與取消鍵有交疊可能；補依標示專供退卡。"
+  },
+  {
+    "qid": "retained-card-main-20261212-2100",
+    "senseId": "retained card:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "不是卡片忘在外面，而是被機器卡留，補 C 未退回。"
+  },
+  {
+    "qid": "cash-retraction-main-20261212-2100",
+    "senseId": "cash retraction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "特指先出鈔再收回，避免 fake notes 聽起來像偽鈔。"
+  },
+  {
+    "qid": "short-dispense-main-20261212-2100",
+    "senseId": "short dispense:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "實吐少於應吐，與未領鈔票收回有別。"
+  },
+  {
+    "qid": "balance-slip-main-20261212-2100",
+    "senseId": "balance slip:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "餘額查詢單印出餘額，不是顯示即印，第二題修辭。"
+  },
+  {
+    "qid": "cardless-withdrawal-main-20261212-2100",
+    "senseId": "cardless withdrawal:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "無卡不只是沒插卡，仍可能感應實體卡；M 改明示。"
+  },
+  {
+    "qid": "cashback-at-checkout-main-20261212-2100",
+    "senseId": "cashback at checkout:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "結帳同筆加領現金，不是信用卡現金回饋或退款。"
+  },
+  {
+    "qid": "contactless-limit-main-20261212-2100",
+    "senseId": "contactless limit:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "感應限額不同於卡片整體消費限額，也不是所有不插卡交易的限制。"
+  },
+  {
+    "qid": "fallback-transaction-main-20261212-2100",
+    "senseId": "fallback transaction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "詞義通常指晶片方案讀取失敗後退回其他支援方式，不泛指任意重試。"
+  },
+  {
+    "qid": "chip-malfunction-main-20261212-2100",
+    "senseId": "chip malfunction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "確定是晶片而非電量或螢幕，C 的原語序與冠詞不自然。"
+  },
+  {
+    "qid": "point-of-sale-terminal-main-20261212-2100",
+    "senseId": "point-of-sale terminal:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "POS 櫃檯交易終端，可含刷卡機，不等於泛指每種售貨設備。"
+  },
+  {
+    "qid": "decline-code-main-20261212-2100",
+    "senseId": "decline code:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "回報拒絕的代碼與核准號碼方向相反，兩題明確。"
+  },
+  {
+    "qid": "authorization-code-main-20261212-2100",
+    "senseId": "authorization code:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "核准時供辨識特定交易，不與商家識別碼混淆。"
+  },
+  {
+    "qid": "offline-transaction-main-20261212-2100",
+    "senseId": "offline transaction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "未即時連後端與資料事後送出可並存，不要當成已線上核准。"
+  },
+  {
+    "qid": "settlement-date-main-20261212-2100",
+    "senseId": "settlement date:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "結算完成日可能異於購買日，勿混 clearing 概念。"
+  },
+  {
+    "qid": "merchant-descriptor-main-20261212-2100",
+    "senseId": "merchant descriptor:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "帳單商家識別文字可能與電子收據店名寫法不同。"
+  },
+  {
+    "qid": "card-controls-main-20261212-2100",
+    "senseId": "card controls:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "管理使用方式的設定，而非單筆消費紀錄。"
+  },
+  {
+    "qid": "card-freeze-main-20261212-2100",
+    "senseId": "card freeze:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "暫停使用，不銷卡或關閉帳戶；M 改自然主詞。"
+  },
+  {
+    "qid": "card-suffix-main-20261212-2100",
+    "senseId": "card suffix:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "尾段數字和遮蔽式卡號是不同概念，對照卡號前幾碼。"
+  },
+  {
+    "qid": "masked-card-number-main-20261212-2100",
+    "senseId": "masked card number:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "遮住部分但非只允許固定遮蔽格式；完整卡號作更精準對照。"
+  },
+  {
+    "qid": "authentication-prompt-main-20261212-2100",
+    "senseId": "authentication prompt:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "驗證畫面不限初次登入，且應避免 an 單獨洩題。"
+  },
+  {
+    "qid": "session-expired-main-20261212-2100",
+    "senseId": "session expired:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "保留為畫面提示語，題幹以引述完整訊息較自然。"
+  },
+  {
+    "qid": "automated-voice-menu-main-20261212-2100",
+    "senseId": "automated voice menu:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "由系統念出選項，不只是任意錄音或確認訊息。"
+  },
+  {
+    "qid": "callback-slot-main-20261212-2100",
+    "senseId": "callback slot:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "M 缺回電線索，補客服約定在那段打回，C 足。"
+  },
+  {
+    "qid": "reference-number-main-20261212-2100",
+    "senseId": "reference number:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "參考編號用於找既有案件，與核准代碼專指交易批准分開。"
+  },
+  {
+    "qid": "escalation-desk-main-20261212-2100",
+    "senseId": "escalation desk:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "處理第一線無法解決的事，臺灣中文用進階客服或專責小組。"
+  },
+  {
+    "qid": "duplicate-transaction-main-20261212-2100",
+    "senseId": "duplicate transaction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "重複紀錄與新消費或分期不同，M 調整以免形成循環解釋。"
+  },
+  {
+    "qid": "pending-authorization-main-20261212-2100",
+    "senseId": "pending authorization:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "原中文「待處理授權」像尚未批准；明示已授權、尚未請款入帳。"
+  },
+  {
+    "qid": "cash-advance-fee-main-20261212-2100",
+    "senseId": "cash advance fee:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "借現金收的手續費不是利息或一般交易費；M 可加專款專用線索。"
+  },
+  {
+    "qid": "debit-card-limit-main-20261212-2100",
+    "senseId": "debit card limit:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "限額可能按期間或交易種類區分，不是即時帳戶餘額。"
+  },
+  {
+    "qid": "spending-alert-main-20261212-2100",
+    "senseId": "spending alert:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "消費即時通知而非收據、預約提醒；釋義不必限所有通知都在交易後才發。"
+  },
+  {
+    "qid": "card-present-transaction-main-20261212-2100",
+    "senseId": "card-present transaction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "可感應付款裝置，避免「實體卡片交易」把手機排除；不以是否有人在場單獨判定。"
+  },
+  {
+    "qid": "card-not-present-transaction-main-20261212-2100",
+    "senseId": "card-not-present transaction:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "遠端用卡，未在商家設備直接感應／讀卡；補 paid by card 防止把電話或網路下單一概算用卡。"
+  },
+  {
+    "qid": "batch-settlement-main-20261212-2100",
+    "senseId": "batch settlement:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "本批交易集中結算，不是逐張印單；例句補同一批資料的範圍。"
+  },
+  {
+    "qid": "same-day-posting-main-20261212-2100",
+    "senseId": "same-day posting:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "同日發生並入帳，不等於同日結算；換長例使 reference number 更自然。"
+  },
+  {
+    "qid": "posting-order-main-20261212-2100",
+    "senseId": "posting order:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "入帳先後不一定按購買時間，與配送順序對比。"
+  },
+  {
+    "qid": "coin-counter-main-20261212-2100",
+    "senseId": "coin counter:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "自動清點硬幣；用 count 更自然，避免暗示只計枚數或只計金額。"
+  },
+  {
+    "qid": "card-delivery-address-main-20261212-2100",
+    "senseId": "card delivery address:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "是供寄卡的聯絡地址，不必與住家地址不同，M 只是特例。"
+  },
+  {
+    "qid": "call-waiting-message-main-20261212-2100",
+    "senseId": "call waiting message:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "電話等待接聽與自動選單不同；recording’s voice played 搭配不順。"
+  },
+  {
+    "qid": "cash-withdrawal-receipt-main-20261212-2100",
+    "senseId": "cash withdrawal receipt:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "提款已發生的紙本憑證，不是餘額單。"
+  },
+  {
+    "qid": "account-selection-screen-main-20261212-2100",
+    "senseId": "account selection screen:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "依不同帳戶類別或帳號切換，不是開新戶，M open 易誤解。"
+  },
+  {
+    "qid": "customer-copy-main-20261212-2100",
+    "senseId": "customer copy:main",
+    "batch": "2100",
+    "status": "approved_as_is",
+    "reason": "顧客保留一份，與機構留存聯對照清楚。"
+  },
+  {
+    "qid": "signature-line-main-20261212-2100",
+    "senseId": "signature line:main",
+    "batch": "2100",
+    "status": "approved_amended",
+    "reason": "親筆簽署的欄位和正楷姓名不同；M 補請簽名提示。"
+  },
+  {
+    "qid": "carpool-tag-main-20261212-2130",
+    "senseId": "carpool tag:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "共乘識別牌的功能，不是號碼本身；移除「在故事裡」的旁白。"
+  },
+  {
+    "qid": "pickup-lane-main-20261212-2130",
+    "senseId": "pickup lane:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "車輛走接送車道，非人行步道；譯文接送與接領用詞一致。"
+  },
+  {
+    "qid": "pickup-number-main-20261212-2130",
+    "senseId": "pickup number:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "pickup number 是這個接送制度自行定義的臨時識別標籤；不確定有通用制度或固定搭配。"
+  },
+  {
+    "qid": "walk-up-pickup-main-20261212-2130",
+    "senseId": "walk-up pickup:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "由接送者走到現場，不是孩童自行回家；公車選項用台灣譯語。"
+  },
+  {
+    "qid": "staggered-dismissal-main-20261212-2130",
+    "senseId": "staggered dismissal:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "分批放學時段不是全體同時；改不自然的虛擬機構旁白。"
+  },
+  {
+    "qid": "dismissal-bell-main-20261212-2130",
+    "senseId": "dismissal bell:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "放學鐘明確不同午餐或課間鈴；移除冗餘 final。"
+  },
+  {
+    "qid": "early-release-day-main-20261212-2130",
+    "senseId": "early release day:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "提早放學日仍有課；避免冠詞及「範例行事曆」送分。"
+  },
+  {
+    "qid": "late-pickup-log-main-20261212-2130",
+    "senseId": "late pickup log:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "late pickup log 是描述個別校方表單的名詞串；可教 late pickup / log，而不立任意名稱。"
+  },
+  {
+    "qid": "pickup-roster-main-20261212-2130",
+    "senseId": "pickup roster:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "名單表示當日由誰接學生，不必把名單本身當身分授權。"
+  },
+  {
+    "qid": "sign-out-clipboard-main-20261212-2130",
+    "senseId": "sign-out clipboard:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "sign-out clipboard 只表示用於 sign out 的 clipboard；已有簽退用法，收例句不立卡。"
+  },
+  {
+    "qid": "independent-dismissal-main-20261212-2130",
+    "senseId": "independent dismissal:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "校方允許自行離校，保留各地不同規則，只教語言。"
+  },
+  {
+    "qid": "walking-group-leader-main-20261212-2130",
+    "senseId": "walking group leader:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "walking group leader 是逐字可解的臨時團體領隊職稱，建議改較通用 group leader。"
+  },
+  {
+    "qid": "bus-dismissal-list-main-20261212-2130",
+    "senseId": "bus dismissal list:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "bus dismissal list 為特定學校校務表單的可換名組合，兩題未顯示穩定詞形。"
+  },
+  {
+    "qid": "school-crossing-flag-main-20261212-2130",
+    "senseId": "school crossing flag:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "school crossing flag 容易誤作英語地區通用正式導護術語；沒有穩定用法足以入詞庫。"
+  },
+  {
+    "qid": "curbside-handoff-main-20261212-2130",
+    "senseId": "curbside handoff:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "路邊與室內的交接位置明確；刪故事旁白而不寫照護規則。"
+  },
+  {
+    "qid": "attendance-tablet-main-20261212-2130",
+    "senseId": "attendance tablet:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "attendance tablet 只是用一般平板簽到，宜補在已有 sign in 和 tablet 例句，不立詞條。"
+  },
+  {
+    "qid": "snack-box-main-20261212-2130",
+    "senseId": "snack box:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "是裝點心的小盒，不是水壺或文具盒；長例表達多準備一盒水果。"
+  },
+  {
+    "qid": "water-bottle-station-main-20261212-2130",
+    "senseId": "water bottle station:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "英文主詞不夠定型，補常見的 bottle-filling station 作對照。"
+  },
+  {
+    "qid": "rest-mat-main-20261212-2130",
+    "senseId": "rest mat:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "午休墊鋪地不蓋身；中譯「一張有薄墊的午休墊」累贅。"
+  },
+  {
+    "qid": "nap-blanket-main-20261212-2130",
+    "senseId": "nap blanket:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "午休毯蓋身不鋪地；可教與 rest mat 區別。"
+  },
+  {
+    "qid": "spare-clothes-pouch-main-20261212-2130",
+    "senseId": "spare clothes pouch:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "spare clothes pouch 是臨時描述袋內裝備用衣物的名詞串；非固定詞項。"
+  },
+  {
+    "qid": "daily-care-sheet-main-20261212-2130",
+    "senseId": "daily care sheet:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "照護當日紀錄為可用實務詞；末題比較年帳與月總額不影響唯一性。"
+  },
+  {
+    "qid": "arrival-note-main-20261212-2130",
+    "senseId": "arrival note:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "arrival note 不一定特指到校時給老師的便條，不足以教作固定詞。"
+  },
+  {
+    "qid": "club-fair-main-20261212-2130",
+    "senseId": "club fair:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "社團集體設攤和報名非展演或行政會議，兩種場景清楚。"
+  },
+  {
+    "qid": "club-sponsor-main-20261212-2130",
+    "senseId": "club sponsor:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "美式指指導老師而非金主；詞卡應補相近稱呼 club adviser。"
+  },
+  {
+    "qid": "club-dues-main-20261212-2130",
+    "senseId": "club dues:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "社員定期繳交，和單項活動費不同；兩題有清楚來源。"
+  },
+  {
+    "qid": "club-taster-session-main-20261212-2130",
+    "senseId": "club taster session:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "英式 taster session 稱試上，不等於錄取前試鏡。"
+  },
+  {
+    "qid": "activity-block-main-20261212-2130",
+    "senseId": "activity block:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "指排定時段，非一定要團體輪流；保留原場景但改義項範圍。"
+  },
+  {
+    "qid": "activity-fee-main-20261212-2130",
+    "senseId": "activity fee:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "報名活動的收費而非保證金；規避 an 及原虛構旁白。"
+  },
+  {
+    "qid": "materials-list-main-20261212-2130",
+    "senseId": "materials list:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "準備用料與購買前核對是不同情境；修正從 library corner 借報紙的說法。"
+  },
+  {
+    "qid": "sibling-discount-main-20261212-2130",
+    "senseId": "sibling discount:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "兄弟姊妹都有參加才有折扣，而非早鳥；移除虛構旁白。"
+  },
+  {
+    "qid": "priority-registration-main-20261212-2130",
+    "senseId": "priority registration:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "優先對象提早報名而不是隨機分配；改寫兩個套版表述。"
+  },
+  {
+    "qid": "open-enrollment-period-main-20261212-2130",
+    "senseId": "open enrollment period:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "開放期間可受一般人申請，不代表活動一定限有資格條件不明；移除虛構。"
+  },
+  {
+    "qid": "age-bracket-main-20261212-2130",
+    "senseId": "age bracket:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "年齡分組和技能級別不同；長例譯得簡明。"
+  },
+  {
+    "qid": "mixed-age-group-main-20261212-2130",
+    "senseId": "mixed-age group:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "不同年紀同組；solo 不是一對一，修干擾項中譯。"
+  },
+  {
+    "qid": "capped-enrollment-main-20261212-2130",
+    "senseId": "capped enrollment:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "額滿不再加名額，滾動審核也能有限額，不應互斥。"
+  },
+  {
+    "qid": "makeup-class-main-20261212-2130",
+    "senseId": "makeup class:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "補回未能上的課，長例不把排練突然說成課程。"
+  },
+  {
+    "qid": "session-transfer-main-20261212-2130",
+    "senseId": "session transfer:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "更換既有報名，不要求重新申請；正確語境與名詞型態。"
+  },
+  {
+    "qid": "seat-release-main-20261212-2130",
+    "senseId": "seat release:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "釋出給正在等候的他人；班級名額不翻成實體座位。"
+  },
+  {
+    "qid": "prorated-fee-main-20261212-2130",
+    "senseId": "prorated fee:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "按已剩期間比例計費；不保證所有活動都這樣，虛構旁白可自然拿掉。"
+  },
+  {
+    "qid": "homework-club-main-20261212-2130",
+    "senseId": "homework club:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "放學協助完成作業，並非課外才藝團或旅行。"
+  },
+  {
+    "qid": "library-corner-main-20261212-2130",
+    "senseId": "library corner:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "原本詞義通常可透過 reading corner 教；library corner 在一般文本也可能只是圖書館的一角，避開誤教。"
+  },
+  {
+    "qid": "equipment-sign-out-main-20261212-2130",
+    "senseId": "equipment sign-out:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "QA2100 已有 sign out:record-that-an-item-was-borrowed，搭配直接是 sign out equipment；同義的名詞用途不加重複卡。"
+  },
+  {
+    "qid": "lost-and-found-bin-main-20261212-2130",
+    "senseId": "lost and found bin:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "實體失物箱不同於既有 lost-property register；可列英式拼法。"
+  },
+  {
+    "qid": "class-photo-day-main-20261212-2130",
+    "senseId": "class photo day:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "整班攝影不同於個人相片，長譯改班級合照。"
+  },
+  {
+    "qid": "camp-shirt-main-20261212-2130",
+    "senseId": "camp shirt:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "營隊制服上衣與營隊識別證、泳帽無誤；不用照字譯暑期隊伍。"
+  },
+  {
+    "qid": "field-games-main-20261212-2130",
+    "senseId": "field games:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "戶外團體遊戲和室內讀書、睡覺皆相斥；詞義清楚。"
+  },
+  {
+    "qid": "activity-station-leader-main-20261212-2130",
+    "senseId": "activity station leader:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "activity station leader 是各場活動自行設定的工作職稱，宜作一般句型範例。"
+  },
+  {
+    "qid": "free-choice-time-main-20261212-2130",
+    "senseId": "free-choice time:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "自由選拼圖或者畫畫，和同樣指定活動清楚不同。"
+  },
+  {
+    "qid": "circle-time-main-20261212-2130",
+    "senseId": "circle time:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "幼兒園固定活動時段，非硬性只可做唱歌與朗讀。"
+  },
+  {
+    "qid": "story-rug-main-20261212-2130",
+    "senseId": "story rug:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "story rug 只是故事課用的地毯，是可自由替換的物品用途描述；可教 story time 或 rug。"
+  },
+  {
+    "qid": "sensory-bin-main-20261212-2130",
+    "senseId": "sensory bin:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "材質引導孩子用觸感探索；例句和題目具體。"
+  },
+  {
+    "qid": "calm-down-corner-main-20261212-2130",
+    "senseId": "calm-down corner:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "靜下來平復，不是強制隔離；口語中譯自然。"
+  },
+  {
+    "qid": "visual-timetable-main-20261212-2130",
+    "senseId": "visual timetable:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "用圖示看接下來做什麼，也可能和文字並列，不定義為完全無文字。"
+  },
+  {
+    "qid": "transition-cue-main-20261212-2130",
+    "senseId": "transition cue:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "訊號用於轉換活動，不是特定聲響；兩題用鈴聲及短旋律。"
+  },
+  {
+    "qid": "cleanup-song-main-20261212-2130",
+    "senseId": "cleanup song:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "幼教還原收拾玩具與清工作面；長例注意 began 無明說是人唱。"
+  },
+  {
+    "qid": "table-helper-main-20261212-2130",
+    "senseId": "table helper:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "活動值日生協助配發餐具，不是每種值日生；改詞頭中譯更窄。"
+  },
+  {
+    "qid": "buddy-bench-main-20261212-2130",
+    "senseId": "buddy bench:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "特殊找玩伴用途，非單指坐下休息；兩題清楚。"
+  },
+  {
+    "qid": "peer-buddy-main-20261212-2130",
+    "senseId": "peer buddy:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "同儕協助適應小組、不限老師；不需要把每個 buddy 解為全班導師。"
+  },
+  {
+    "qid": "inclusive-activity-main-20261212-2130",
+    "senseId": "inclusive activity:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "共融意味不同需要均可有參與方式；非僅准許入場，修 an 提示。"
+  },
+  {
+    "qid": "sensory-friendly-session-main-20261212-2130",
+    "senseId": "sensory-friendly session:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "燈光、音量、人流因場地而異，兩道題都以感官負擔降低為例。"
+  },
+  {
+    "qid": "adaptive-equipment-main-20261212-2130",
+    "senseId": "adaptive equipment:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "器材適應不同人的需求，避免生硬「適應性」譯名。"
+  },
+  {
+    "qid": "visual-timer-main-20261212-2130",
+    "senseId": "visual timer:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "色區縮小與聲響不是互斥類型，本題特指視覺倒數。"
+  },
+  {
+    "qid": "homework-folder-main-20261212-2130",
+    "senseId": "homework folder:main",
+    "batch": "2130",
+    "status": "approved_as_is",
+    "reason": "作業歸檔物件，與名詞詞組的用途一致；區別單一作業紙。"
+  },
+  {
+    "qid": "name-tracing-card-main-20261212-2130",
+    "senseId": "name tracing card:main",
+    "batch": "2130",
+    "status": "held",
+    "reason": "name tracing card 是教具名稱的臨時名詞串；偏向活動例句，不立卡。"
+  },
+  {
+    "qid": "art-smock-main-20261212-2130",
+    "senseId": "art smock:main",
+    "batch": "2130",
+    "status": "approved_amended",
+    "reason": "畫畫弄髒而套的保護罩衫；cloze 的 an 送分，去掉。"
+  },
+  {
+    "qid": "hold-slip-main-20261212-2200",
+    "senseId": "hold slip:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "附在指定預約書上以辨識取書人，不是借出後發給讀者的收據。"
+  },
+  {
+    "qid": "holds-locker-main-20261212-2200",
+    "senseId": "holds locker:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "鎖櫃中的書已替讀者保留，非還書或陳列。"
+  },
+  {
+    "qid": "pickup-notice-main-20261212-2200",
+    "senseId": "pickup notice:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "訊息明說「可以來領」，與過期及休館不同。"
+  },
+  {
+    "qid": "queue-position-main-20261212-2200",
+    "senseId": "queue position:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "數字指出排隊前後，與樓層、架位不混。"
+  },
+  {
+    "qid": "hold-limit-main-20261212-2200",
+    "senseId": "hold limit:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "同時存在的預約件數，非已借在手上的件數。"
+  },
+  {
+    "qid": "lending-kit-main-20261212-2200",
+    "senseId": "lending kit:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "一袋一起借走的多項用品，與單份收據無關。"
+  },
+  {
+    "qid": "short-loan-collection-main-20261212-2200",
+    "senseId": "short loan collection:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "這類館藏的借期短，不一定只許館內看。"
+  },
+  {
+    "qid": "loan-history-main-20261212-2200",
+    "senseId": "loan history:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "帳戶列出以前借過的東西，非預約候補；更新重複例。"
+  },
+  {
+    "qid": "renewal-limit-main-20261212-2200",
+    "senseId": "renewal limit:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "續借的是同一件物品；更新英句使兩個例子自然。"
+  },
+  {
+    "qid": "auto-renewal-notice-main-20261212-2200",
+    "senseId": "auto-renewal notice:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "系統自行延借後通知新日期；例句並非通則。"
+  },
+  {
+    "qid": "grace-period-main-20261212-2200",
+    "senseId": "grace period:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "期限後的額外時間；去掉會誤導為建議或所有館適用的措辭。"
+  },
+  {
+    "qid": "lost-item-charge-main-20261212-2200",
+    "senseId": "lost item charge:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "費用源於找不到借走的館藏；試題不推定實際計價公式。"
+  },
+  {
+    "qid": "returns-cart-main-20261212-2200",
+    "senseId": "returns cart:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "裝已歸還的書往書架區移送；非補新書。"
+  },
+  {
+    "qid": "return-slot-flap-main-20261212-2200",
+    "senseId": "return slot flap:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "開口上的活動片會給書讓路；不是整個投入箱。"
+  },
+  {
+    "qid": "checkout-limit-main-20261212-2200",
+    "senseId": "checkout limit:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "帳戶可同時借出的上限，不等於可預約數。"
+  },
+  {
+    "qid": "barcode-wand-main-20261212-2200",
+    "senseId": "barcode wand:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "細長掃描器讀黑白條紋，不是拿來寫字的筆。"
+  },
+  {
+    "qid": "reference-copy-main-20261212-2200",
+    "senseId": "reference copy:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "特定一本供館內參閱；不推定全館規定。"
+  },
+  {
+    "qid": "shelf-location-main-20261212-2200",
+    "senseId": "shelf location:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "得循目录到哪一排哪一層，答案是書的架位。"
+  },
+  {
+    "qid": "shelf-marker-main-20261212-2200",
+    "senseId": "shelf marker:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "本詞義限暫留書位之小牌，不泛指所有架上分類標志。"
+  },
+  {
+    "qid": "floating-collection-main-20261212-2200",
+    "senseId": "floating collection:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "歸還分館可以繼續收藏流通，並不一定送回原分館。"
+  },
+  {
+    "qid": "withdrawn-copy-main-20261212-2200",
+    "senseId": "withdrawn copy:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "已自館藏永久移除，不只是被別人借走。"
+  },
+  {
+    "qid": "damaged-item-slip-main-20261212-2200",
+    "senseId": "damaged item slip:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "仍收回實物但登記磨損，非遺失費。"
+  },
+  {
+    "qid": "library-bindery-main-20261212-2200",
+    "senseId": "library bindery:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "部門工作是修復書脊或裝訂；不是代售或還書櫃檯。"
+  },
+  {
+    "qid": "shelf-end-sign-main-20261212-2200",
+    "senseId": "shelf end sign:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "書架末端的主題牌，與書本封套不同。"
+  },
+  {
+    "qid": "display-stand-main-20261212-2200",
+    "senseId": "display stand:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "支架讓書正面或翻頁朝向讀者。"
+  },
+  {
+    "qid": "reading-room-attendant-main-20261212-2200",
+    "senseId": "reading room attendant:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "輪值人員協助讀者使用閱覽區；與售票、修書不同。"
+  },
+  {
+    "qid": "quiet-study-zone-main-20261212-2200",
+    "senseId": "quiet study zone:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "安靜的個人自習區，與口語練習場地不同。"
+  },
+  {
+    "qid": "group-study-pod-main-20261212-2200",
+    "senseId": "group study pod:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "小隔間供同組人一起使用，對照個人座位。"
+  },
+  {
+    "qid": "study-carrel-main-20261212-2200",
+    "senseId": "study carrel:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "有隔板的單人座位，譯名改為較自然描述。"
+  },
+  {
+    "qid": "room-booking-slip-main-20261212-2200",
+    "senseId": "room booking slip:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "印有指定空間和時段，區別地圖或餘額表。"
+  },
+  {
+    "qid": "library-guest-pass-main-20261212-2200",
+    "senseId": "library guest pass:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "臨時到館人士使用的憑證，不是員工識別證。"
+  },
+  {
+    "qid": "guest-computer-session-main-20261212-2200",
+    "senseId": "guest computer session:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "訪客用公用電腦的單次時段，並非會員身分。"
+  },
+  {
+    "qid": "print-release-station-main-20261212-2200",
+    "senseId": "print release station:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "設備確認文件並放行列印，與網上查書或掃描不同。"
+  },
+  {
+    "qid": "print-credit-main-20261212-2200",
+    "senseId": "print credit:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "可印頁數或費用餘額，中文說明對應。"
+  },
+  {
+    "qid": "assistive-workstation-main-20261212-2200",
+    "senseId": "assistive workstation:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "配備輔助軟硬體，範例不用模糊的不同鍵盤代稱。"
+  },
+  {
+    "qid": "screen-magnification-main-20261212-2200",
+    "senseId": "screen magnification:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "讓字及畫面元素看起來更大，並未提高音量。"
+  },
+  {
+    "qid": "book-scanner-cradle-main-20261212-2200",
+    "senseId": "book scanner cradle:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "承托翻開的書，不是自帶取像功能的機器。"
+  },
+  {
+    "qid": "overhead-book-scanner-main-20261212-2200",
+    "senseId": "overhead book scanner:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "上方鏡頭取得書頁影像，與承托的書架不同。"
+  },
+  {
+    "qid": "microfilm-reader-main-20261212-2200",
+    "senseId": "microfilm reader:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "放大膠卷上微小影像，非一般音訊設備。"
+  },
+  {
+    "qid": "book-club-kit-main-20261212-2200",
+    "senseId": "book club kit:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "同一書多冊與討論資料；與泛稱出借套組對比。"
+  },
+  {
+    "qid": "reading-challenge-card-main-20261212-2200",
+    "senseId": "reading challenge card:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "完成一本記一筆，非館內使用憑證。"
+  },
+  {
+    "qid": "story-walk-main-20261212-2200",
+    "senseId": "story walk:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "沿路逐段讀同一故事，與單一室內場次不同。"
+  },
+  {
+    "qid": "reading-raffle-main-20261212-2200",
+    "senseId": "reading raffle:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "閱讀完成後拿到的是抽獎資格，不是保證得獎。"
+  },
+  {
+    "qid": "take-and-make-kit-main-20261212-2200",
+    "senseId": "take-and-make kit:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "材料還未組裝，領走回家做，而非出借再還。"
+  },
+  {
+    "qid": "author-talk-main-20261212-2200",
+    "senseId": "author talk:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "作家分享作品或過程，非募集物資。"
+  },
+  {
+    "qid": "local-history-talk-main-20261212-2200",
+    "senseId": "local history talk:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "特定地方的歷史變化，不是當日氣象。"
+  },
+  {
+    "qid": "conversation-circle-main-20261212-2200",
+    "senseId": "conversation circle:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "同組練同一目標語，與雙方互教不同。"
+  },
+  {
+    "qid": "language-exchange-table-main-20261212-2200",
+    "senseId": "language exchange table:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "使用不同語言者彼此練習，而非泛指口說班。"
+  },
+  {
+    "qid": "one-on-one-tutoring-main-20261212-2200",
+    "senseId": "one-on-one tutoring:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "只有一名學員和一名老師，不是無人帶領的自修。"
+  },
+  {
+    "qid": "drop-in-tech-help-main-20261212-2200",
+    "senseId": "drop-in tech help:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "無預約仍可問常見裝置問題，不保證代修。"
+  },
+  {
+    "qid": "device-lending-desk-main-20261212-2200",
+    "senseId": "device lending desk:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "借設備的櫃檯，而非單印文件或收捐書。"
+  },
+  {
+    "qid": "computer-basics-course-main-20261212-2200",
+    "senseId": "computer basics course:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "教基本介面與常用操作，不要求程式基礎。"
+  },
+  {
+    "qid": "adult-literacy-class-main-20261212-2200",
+    "senseId": "adult literacy class:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "學員是成人，教生活讀寫，改順例句。"
+  },
+  {
+    "qid": "continuing-education-credit-main-20261212-2200",
+    "senseId": "continuing education credit:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "介紹機構核可場景，不推定所有專業認列。"
+  },
+  {
+    "qid": "certificate-track-main-20261212-2200",
+    "senseId": "certificate track:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "達要求可得證書的一組課，非一場單獨演講。"
+  },
+  {
+    "qid": "noncredit-course-main-20261212-2200",
+    "senseId": "noncredit course:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "不計學分不等於一定沒證書，例句和理由對焦。"
+  },
+  {
+    "qid": "course-catalog-main-20261212-2200",
+    "senseId": "course catalog:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "列班級、時間等供選課，與單課講義不同。"
+  },
+  {
+    "qid": "course-packet-main-20261212-2200",
+    "senseId": "course packet:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "一門課用的講義和練習合集，不是全校課程表。"
+  },
+  {
+    "qid": "skills-assessment-main-20261212-2200",
+    "senseId": "skills assessment:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "確認能力或分班，不等於身分核驗。"
+  },
+  {
+    "qid": "workshop-materials-fee-main-20261212-2200",
+    "senseId": "workshop materials fee:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "材料費是課程實際耗用物品，非晚報或印證書費。"
+  },
+  {
+    "qid": "class-cancellation-notice-main-20261212-2200",
+    "senseId": "class cancellation notice:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "表示該堂不上課，與改教室或提醒有別。"
+  },
+  {
+    "qid": "course-completion-record-main-20261212-2200",
+    "senseId": "course completion record:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "可拿來表示完成哪些課，非課前登記表。"
+  },
+  {
+    "qid": "large-print-shelf-main-20261212-2200",
+    "senseId": "large-print shelf:main",
+    "batch": "2200",
+    "status": "approved_amended",
+    "reason": "大字體書集中區，不是期刊、玩具架。"
+  },
+  {
+    "qid": "library-book-sale-main-20261212-2200",
+    "senseId": "library book sale:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "圖書館辦的售書活動，非一般借還書。"
+  },
+  {
+    "qid": "closed-stacks-request-main-20261212-2200",
+    "senseId": "closed stacks request:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "讀者無法自行進入閉架，須由館員調取。"
+  },
+  {
+    "qid": "use-restriction-main-20261212-2200",
+    "senseId": "use restriction:main",
+    "batch": "2200",
+    "status": "approved_as_is",
+    "reason": "使用有條件而非完全不能查看；同一詞可說地點或拍照限制。"
+  },
+  {
+    "qid": "festival-map-main-20261212-2230",
+    "senseId": "festival map:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "information-tent-main-20261212-2230",
+    "senseId": "information tent:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "site-boundary-main-20261212-2230",
+    "senseId": "site boundary:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "pedestrian-gate-main-20261212-2230",
+    "senseId": "pedestrian gate:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "re-entry-stamp-main-20261212-2230",
+    "senseId": "re-entry stamp:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "明確區分章印與印章工具。"
+  },
+  {
+    "qid": "wristband-check-main-20261212-2230",
+    "senseId": "wristband check:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "held-seats-main-20261212-2230",
+    "senseId": "held seats:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "unreserved-area-main-20261212-2230",
+    "senseId": "unreserved area:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "修訂原題把票號當成座位號碼的線索。"
+  },
+  {
+    "qid": "standing-area-main-20261212-2230",
+    "senseId": "standing area:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "front-row-barrier-main-20261212-2230",
+    "senseId": "front-row barrier:main",
+    "batch": "2230",
+    "status": "held",
+    "reason": "front-row barrier 可依情況自由組合，既有舞台隔欄表述較常用；本義不足以單立為核心詞條。"
+  },
+  {
+    "qid": "exit-lane-main-20261212-2230",
+    "senseId": "exit lane:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "wayfinding-color-main-20261212-2230",
+    "senseId": "wayfinding color:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "accessible-viewing-platform-main-20261212-2230",
+    "senseId": "accessible viewing platform:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "改成無障礙需求者的自然繁中，不把平台用途限縮到單一輔具。"
+  },
+  {
+    "qid": "accessible-entrance-sign-main-20261212-2230",
+    "senseId": "accessible entrance sign:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "temporary-ramp-main-20261212-2230",
+    "senseId": "temporary ramp:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "cable-ramp-main-20261212-2230",
+    "senseId": "cable ramp:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "caption-screen-main-20261212-2230",
+    "senseId": "caption screen:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "audio-description-receiver-main-20261212-2230",
+    "senseId": "audio description receiver:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "interpreter-platform-main-20261212-2230",
+    "senseId": "interpreter platform:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "clear-path-of-travel-main-20261212-2230",
+    "senseId": "clear path of travel:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "level-access-main-20261212-2230",
+    "senseId": "level access:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "accessible-drop-off-bay-main-20261212-2230",
+    "senseId": "accessible drop-off bay:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "不把無障礙上下車區說成只限特定車輛。"
+  },
+  {
+    "qid": "loan-wheelchair-main-20261212-2230",
+    "senseId": "loan wheelchair:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "mobility-aid-parking-main-20261212-2230",
+    "senseId": "mobility aid parking:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "rest-stop-sign-main-20261212-2230",
+    "senseId": "rest stop sign:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "shade-tent-main-20261212-2230",
+    "senseId": "shade tent:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "indoor-fallback-venue-main-20261212-2230",
+    "senseId": "indoor fallback venue:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "weather-call-main-20261212-2230",
+    "senseId": "weather call:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "rain-shelter-main-20261212-2230",
+    "senseId": "rain shelter:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "ground-protection-mats-main-20261212-2230",
+    "senseId": "ground protection mats:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "stall-pitch-main-20261212-2230",
+    "senseId": "stall pitch:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "stall-number-board-main-20261212-2230",
+    "senseId": "stall number board:main",
+    "batch": "2230",
+    "status": "held",
+    "reason": "stall number board 只是攤位、編號及牌子的自由組合；通用說法 stall sign 已足以表達，暫不單立。"
+  },
+  {
+    "qid": "vendor-check-in-desk-main-20261212-2230",
+    "senseId": "vendor check-in desk:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "pack-out-route-main-20261212-2230",
+    "senseId": "pack-out route:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "venue-turnaround-main-20261212-2230",
+    "senseId": "venue turnaround:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "green-room-runner-main-20261212-2230",
+    "senseId": "green-room runner:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "stage-side-holding-area-main-20261212-2230",
+    "senseId": "stage-side holding area:main",
+    "batch": "2230",
+    "status": "held",
+    "reason": "現場可說 offstage waiting area / holding area；stage-side holding area 對此教學主題不是固定必學詞，先不單列。"
+  },
+  {
+    "qid": "volunteer-check-in-main-20261212-2230",
+    "senseId": "volunteer check-in:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "volunteer-lanyard-main-20261212-2230",
+    "senseId": "volunteer lanyard:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "briefing-point-main-20261212-2230",
+    "senseId": "briefing point:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "shift-handover-sheet-main-20261212-2230",
+    "senseId": "shift handover sheet:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "volunteer-break-area-main-20261212-2230",
+    "senseId": "volunteer break area:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "radio-check-main-20261212-2230",
+    "senseId": "radio check:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "對講機測試是通話聽不聽得到，原譯的短訊會誤導成文字訊息。"
+  },
+  {
+    "qid": "channel-assignment-main-20261212-2230",
+    "senseId": "channel assignment:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "equipment-return-table-main-20261212-2230",
+    "senseId": "equipment return table:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "volunteer-dispatch-main-20261212-2230",
+    "senseId": "volunteer dispatch:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "floating-volunteer-main-20261212-2230",
+    "senseId": "floating volunteer:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "roving-information-team-main-20261212-2230",
+    "senseId": "roving information team:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "missing-person-desk-main-20261212-2230",
+    "senseId": "missing person desk:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "crowd-flow-check-main-20261212-2230",
+    "senseId": "crowd flow check:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "one-way-loop-main-20261212-2230",
+    "senseId": "one-way loop:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "queue-spillback-main-20261212-2230",
+    "senseId": "queue spillback:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "secondary-exit-route-main-20261212-2230",
+    "senseId": "secondary exit route:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "替代離場路線不必等主路線關閉才使用。"
+  },
+  {
+    "qid": "crossing-point-main-20261212-2230",
+    "senseId": "crossing point:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "barrier-opening-main-20261212-2230",
+    "senseId": "barrier opening:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "wayfinding-landmark-main-20261212-2230",
+    "senseId": "wayfinding landmark:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "waste-sorting-station-main-20261212-2230",
+    "senseId": "waste sorting station:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "cup-return-point-main-20261212-2230",
+    "senseId": "cup return point:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "event-feedback-card-main-20261212-2230",
+    "senseId": "event feedback card:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "comment-box-main-20261212-2230",
+    "senseId": "comment box:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "event-debrief-main-20261212-2230",
+    "senseId": "event debrief:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "lost-ticket-form-main-20261212-2230",
+    "senseId": "lost ticket form:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "festival-program-board-main-20261212-2230",
+    "senseId": "festival program board:main",
+    "batch": "2230",
+    "status": "held",
+    "reason": "festival program board 為活動臨時標牌標題式的自由組合；同一教學功能可用 programme / schedule + noticeboard，不必單列。"
+  },
+  {
+    "qid": "audience-handout-main-20261212-2230",
+    "senseId": "audience handout:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "逐筆核對詞義、兩則例句、語境和唯一答案，修訂不自然的臺灣繁中或英文線索。"
+  },
+  {
+    "qid": "stroller-parking-main-20261212-2230",
+    "senseId": "stroller parking:main",
+    "batch": "2230",
+    "status": "approved_amended",
+    "reason": "統一題幹的美式 stroller，英式 pushchair 另在詞卡標註。"
+  }
+]

@@ -182,3 +182,17 @@ test('固定兩題型簡化欄位，保留物件順序與含自訂回饋的原�
   assert.doesNotMatch(fallback,/const quizModes/);
   assert.deepEqual(original,extra);
 });
+
+test('兩種題型共用完全一致的文字時不重複儲存，不同解析仍保留',async()=>{
+  const rows=Array.from({length:120},(_,i)=>{
+    const cloze={sentence:'Choose ___ in this new sentence '+i+'.',translation:'替這個句子選一個答案。',reason:'請從前後文判斷，依照提示找出唯一合適的答案。'};
+    const meaning={...cloze,sentence:'What does ___ mean in sample '+i+'?',reason:i%2?'請找出在這句話裡最合適的字義。':cloze.reason};
+    return {id:'word:meaning-'+i,...cloze,quiz:{meaning,cloze}};
+  });
+  const code=renderEditorialRuntime({rows,metadata:{},pending:[]});
+  assert.match(code,/const quizModes/);
+  assert.equal(code.match(/請從前後文判斷，依照提示找出唯一合適的答案。/g)?.length,120);
+  const actual=(await import('data:text/javascript;base64,'+Buffer.from(code).toString('base64'))).editorialRows;
+  assert.deepEqual(actual,rows);
+  assert.deepEqual(Object.keys(actual[0].quiz.meaning),Object.keys(rows[0].quiz.meaning));
+});

@@ -163,10 +163,13 @@ export function renderEditorialRuntime(result){
   });
   const tupleRows=compatible && result.rows.map(row=>'  '+JSON.stringify(keys.map(key=>{
     if(reused && clozeKeys.includes(key))return null;
-    if(compactQuiz && key==='quiz')return quizModes.map(mode=>clozeKeys.map(field=>row.quiz[mode][field]));
+    if(compactQuiz && key==='quiz')return quizModes.map(mode=>clozeKeys.map(field=>{
+      // 兩種題型的文字相同時，只保留克漏字的原字串。
+      return mode==='meaning' && row.quiz.meaning[field]===row.quiz.cloze[field] ? null : row.quiz[mode][field];
+    }));
     return row[key];
   }))).join(',\n');
-  const binding=compactQuiz?'row=>{const quiz=Object.fromEntries(quizModes.map((mode,j)=>[mode,Object.fromEntries(clozeKeys.map((key,k)=>[key,row[quizIndex][j][k]]))]));return Object.fromEntries(rowKeys.map((key,i)=>[key,i===quizIndex?quiz:row[i]===null&&clozeKeys.includes(key)?quiz.cloze[key]:row[i]]));}'
+  const binding=compactQuiz?'row=>{const quiz=Object.fromEntries(quizModes.map((mode,j)=>[mode,Object.fromEntries(clozeKeys.map((key,k)=>[key,row[quizIndex][j][k]??row[quizIndex][1][k]]))]));return Object.fromEntries(rowKeys.map((key,i)=>[key,i===quizIndex?quiz:row[i]===null&&clozeKeys.includes(key)?quiz.cloze[key]:row[i]]));}'
     :reused?'row=>Object.fromEntries(rowKeys.map((key,i)=>[key,row[i]===null&&clozeKeys.includes(key)?row[quizIndex].cloze[key]:row[i]]))'
     :'row=>Object.fromEntries(rowKeys.map((key,i)=>[key,row[i]]))';
   const tuples=compatible?'const rowKeys = '+JSON.stringify(keys)+';\n'+
