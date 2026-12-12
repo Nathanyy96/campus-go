@@ -11270,7 +11270,1391 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 22:15 UTC 正式站逐題複審；保留既有 ID、選項與正解。
+const focusedLiveReviewDec12T2215 = {
+  "out of the sun:away-from-sunlight": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She kept the sandwiches ___ by putting them under the tree.",
+        "translation": "她把三明治放到樹下，免得陽光直曬。",
+        "reason": "樹蔭是要遮蔽直射陽光，不只是換個地方。"
+      },
+      "cloze": {
+        "sentence": "Move the seedlings ___ before midday; their leaves are already turning brown in the direct light.",
+        "translation": "中午前把幼苗移到曬不到太陽的地方，葉子被直曬得已經開始變褐色了。",
+        "reason": "幼苗被陽光直曬後葉片已開始變褐，要把它們移到曬不到太陽的地方。",
+        "optionFeedback": [
+          [
+            "under the noon sun",
+            "在正午烈日下",
+            "正午陽光仍會直射幼苗，和把它們移離陽光的意思相反。"
+          ],
+          [
+            "into the open",
+            "移到空曠處",
+            "移到空曠處不一定避得開陽光；這裡重點是把它們移到曬不到的地方。"
+          ],
+          [
+            "above the water",
+            "移到水面上方",
+            "句子只說幼苗需要躲開直曬，沒有要把它們移到水面上方。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "under the noon sun",
+            "在正午烈日下"
+          ],
+          [
+            "into the open",
+            "移到空曠處"
+          ],
+          [
+            "above the water",
+            "移到水面上方"
+          ]
+        ]
+      }
+    }
+  },
+  "look through:see-through-transparent-opening": {
+    "quiz": {
+      "meaning": {
+        "sentence": "You can ___ the glass door and see who is waiting outside.",
+        "translation": "你可以透過玻璃門看看是誰在外面等。",
+        "reason": "隔著透明的玻璃門往外看，就能看到等候的人；不是翻查資料。",
+        "optionFeedback": [
+          [
+            "cover up",
+            "遮住",
+            "把玻璃門遮住會擋住視線，看不到外面是誰。"
+          ],
+          [
+            "turn away from",
+            "轉身不看",
+            "轉過身不看門外，就不能看到正在等候的人。"
+          ],
+          [
+            "look through",
+            "翻查；逐一檢視以便尋找",
+            "受詞是玻璃門，要透過它看人，不是翻查一份資料找線索。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "cover up",
+            "遮住"
+          ],
+          [
+            "turn away from",
+            "轉身不看"
+          ],
+          [
+            "look through",
+            "翻查；逐一檢視以便尋找"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "If you ___ the hole in the fence, you can see the dog on the other side without opening the gate.",
+        "translation": "透過圍欄的洞往外看，不開門也能看到另一邊的狗。",
+        "reason": "從洞口看見另一側，不需要穿越圍欄。"
+      }
+    }
+  },
+  "on paper:physically-written-on-paper": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I wrote my new phone number ___ so Dad could stick it to the fridge.",
+        "translation": "我把新電話號碼寫在紙上，讓爸爸貼在冰箱上。",
+        "reason": "可以把號碼貼在冰箱上，表示寫在實體紙張上；不是理論上的意思。",
+        "optionFeedback": [
+          [
+            "on a screen",
+            "在螢幕上",
+            "螢幕顯示的是數位內容；爸爸要把寫有號碼的紙貼到冰箱上。"
+          ],
+          [
+            "in a voice message",
+            "在語音訊息裡",
+            "語音只能播放給人聽，不是能直接貼在冰箱上的號碼紙條。"
+          ],
+          [
+            "on paper",
+            "理論上；只就計畫或資料來看",
+            "這裡是可貼起來的紙本，不是在比較計畫與現實。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "on a screen",
+            "在螢幕上"
+          ],
+          [
+            "in a voice message",
+            "在語音訊息裡"
+          ],
+          [
+            "on paper",
+            "理論上；只就計畫或資料來看"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "There was no computer in the cabin, so I wrote the address ___ with a pencil and folded the sheet into my pocket.",
+        "translation": "小木屋裡沒有電腦，所以我用鉛筆把地址寫在紙上，再把紙摺好放進口袋。",
+        "reason": "鉛筆和能摺起來的一張紙都顯示用了實體紙本。"
+      }
+    }
+  },
+  "out loud:audibly-not-just-in-your-head": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I read the story ___ so my little brother could hear it from his bed.",
+        "translation": "我把故事念出聲，讓躺在床上的弟弟聽得見。",
+        "reason": "弟弟要聽見故事，所以要念出聲，而不是在心裡默讀。",
+        "optionFeedback": [
+          [
+            "in your head",
+            "在心裡默念",
+            "默念不會發出聲音，床上的弟弟聽不到故事。"
+          ],
+          [
+            "without moving your lips",
+            "嘴唇不動地",
+            "不動嘴唇不是題目強調的做法；前後文要讓弟弟聽得到聲音。"
+          ],
+          [
+            "without a sound",
+            "不出聲",
+            "不出聲正好和『讓弟弟聽見』相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "in your head",
+            "在心裡默念"
+          ],
+          [
+            "without moving your lips",
+            "嘴唇不動地"
+          ],
+          [
+            "without a sound",
+            "不出聲"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Don't just look at the sentence. Say it ___ so I can hear where you put the stress.",
+        "translation": "不要只看句子，請出聲念，讓我聽聽你把重音放在哪裡。",
+        "reason": "老師必須聽到聲音才能判斷重音位置。"
+      }
+    }
+  },
+  "step by step:in-successive-small-stages": {
+    "quiz": {
+      "meaning": {
+        "sentence": "My aunt showed me how to sew on a button ___, from threading the needle to tying the last knot.",
+        "translation": "姑姑一步一步教我縫鈕扣，從穿針到打最後一個結。",
+        "reason": "從穿針到打完最後一個結，表示姑姑按順序示範每一步。",
+        "optionFeedback": [
+          [
+            "in reverse order",
+            "以相反順序",
+            "從穿針到最後打結是按正常順序，不是倒著做。"
+          ],
+          [
+            "without instructions",
+            "不給任何指示",
+            "姑姑有示範縫鈕扣的方法，不是讓對方自己摸索。"
+          ],
+          [
+            "by skipping most stages",
+            "跳過大多數階段",
+            "從起手到收尾都有示範，並沒有跳過大部分步驟。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "in reverse order",
+            "以相反順序"
+          ],
+          [
+            "without instructions",
+            "不給任何指示"
+          ],
+          [
+            "by skipping most stages",
+            "跳過大多數階段"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The app teaches you how to change a tire ___: first it shows how to park safely, then it guides you through every stage in order.",
+        "translation": "這款應用程式一步一步教你換車胎：先教如何安全停車，接著依序帶你做完每個階段。",
+        "reason": "first、then 和 in order 表示依序分成幾個步驟。"
+      }
+    }
+  },
+  "go off:make-a-sudden-alarm-sound": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I set the kitchen timer to ___ after twelve minutes.",
+        "translation": "我把廚房計時器設成十二分鐘後響起。",
+        "reason": "計時器設為十二分鐘，時間一到就響；不是指食物變質。",
+        "optionFeedback": [
+          [
+            "remain silent",
+            "維持無聲",
+            "題句在說計時到了會響，不是讓計時器保持無聲。"
+          ],
+          [
+            "mute itself",
+            "自動靜音",
+            "自動靜音是把聲音關掉；這裡設定的是讓提醒聲響起。"
+          ],
+          [
+            "go off",
+            "（食物）變質；壞掉（英式常用）",
+            "主詞是計時器，不是食物；這裡不可能是變質的意思。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "remain silent",
+            "維持無聲"
+          ],
+          [
+            "mute itself",
+            "自動靜音"
+          ],
+          [
+            "go off",
+            "（食物）變質；壞掉（英式常用）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "When smoke reached the ceiling sensor, the alarm was the first to ___, making a noise all the neighbors could hear.",
+        "translation": "煙霧到達天花板的感測器時，警報便響起，聲音大到鄰居都聽得見。",
+        "reason": "感測器觸發後發出響亮的警報聲。"
+      }
+    }
+  },
+  "halfway through:at-the-middle-of-an-activity-or-period": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The screen went dark ___ the two-hour movie, almost exactly one hour after it started.",
+        "translation": "兩小時的電影剛好放了一小時左右，螢幕就在中途黑掉了。",
+        "reason": "全片兩小時，過了一小時正是進行到一半。",
+        "optionFeedback": [
+          [
+            "before the start of",
+            "在……開始前",
+            "螢幕黑掉時已經放了一個小時，不是在電影開始前。"
+          ],
+          [
+            "long after the end of",
+            "在……結束很久之後",
+            "黑掉時電影還在播，並不是電影播完很久以後。"
+          ],
+          [
+            "in the closing moments of",
+            "在……即將結束時",
+            "全長是兩小時，剛過一小時還不是快結束的時候。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "before the start of",
+            "在……開始前"
+          ],
+          [
+            "long after the end of",
+            "在……結束很久之後"
+          ],
+          [
+            "in the closing moments of",
+            "在……即將結束時"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Exactly thirty minutes into an hour-long workshop, the instructor paused ___ the session for a short stretch break.",
+        "translation": "一小時的工作坊正好進行三十分鐘時，講師在中途暫停一下，讓大家伸展。",
+        "reason": "一小時已過了三十分鐘，正好進行到一半。"
+      }
+    }
+  },
+  "low in:containing-a-small-amount-of-something": {
+    "quiz": {
+      "meaning": {
+        "sentence": "This yogurt is ___ added sugar, with only one gram per serving.",
+        "translation": "這款優格的添加糖含量低，每份只有一公克。",
+        "reason": "每份優格只有一公克添加糖，題句用 low in 表示添加糖含量低。",
+        "optionFeedback": [
+          [
+            "rich in",
+            "富含",
+            "每份只有一公克添加糖，並不是說優格富含它。"
+          ],
+          [
+            "high in",
+            "含量偏高",
+            "一句中的 only 強調分量很少，和含量偏高的說法相反。"
+          ],
+          [
+            "packed with",
+            "含有大量",
+            "每一份只含一公克，不表示裡面加了大量的糖。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rich in",
+            "富含"
+          ],
+          [
+            "high in",
+            "含量偏高"
+          ],
+          [
+            "packed with",
+            "含有大量"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Compared with the standard recipe, the new crackers are ___ salt and contain just a quarter of the original amount.",
+        "translation": "和標準食譜相比，新餅乾的鹽含量低，只有原來的四分之一。",
+        "reason": "和原配方相比，鹽分只剩少量。"
+      }
+    }
+  },
+  "save room for:leave-appetite-or-space-for": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Remember to ___ dessert when you take your first helping.",
+        "translation": "盛第一份時，記得留點胃口吃甜點。",
+        "reason": "提醒別把第一份盛得太多，好留點胃口吃後面的甜點。",
+        "optionFeedback": [
+          [
+            "eat too much to enjoy",
+            "吃到太飽而無法享用",
+            "先吃太多會沒胃口吃甜點，和這句提醒相反。"
+          ],
+          [
+            "leave no space for",
+            "不留下任何空間給",
+            "這句要你留出一點胃口，不是把自己吃得完全沒空間。"
+          ],
+          [
+            "rule out having",
+            "決定不吃",
+            "不是決定不吃甜點，反而是先留點胃口準備吃。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "eat too much to enjoy",
+            "吃到太飽而無法享用"
+          ],
+          [
+            "leave no space for",
+            "不留下任何空間給"
+          ],
+          [
+            "rule out having",
+            "決定不吃"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "With cake coming after the main course, the children chose small portions so they could ___ a slice later.",
+        "translation": "主菜之後還有蛋糕，孩子們選擇少盛一點，好留點胃口再吃一片。",
+        "reason": "主餐少吃一點，留著胃口給後面的蛋糕。"
+      }
+    }
+  },
+  "would you like a bag:offer-shopping-bag": {
+    "quiz": {
+      "meaning": {
+        "sentence": "“You've already paid for the greeting cards. ___ to carry them home in?” asked the cashier.",
+        "translation": "收銀員問：「賀卡已經結帳了，需要袋子裝回家嗎？」",
+        "reason": "店員在問顧客要不要用袋子把買好的賀卡帶回家。",
+        "optionFeedback": [
+          [
+            "would you like a refund",
+            "需要退款嗎",
+            "賀卡已經結帳，店員在問要用什麼裝，不是在提議退款。"
+          ],
+          [
+            "would you like a sample",
+            "要試用包嗎",
+            "買好的賀卡不是試用品；店員問的是怎麼把它們帶走。"
+          ],
+          [
+            "would you like a seat",
+            "要坐一下嗎",
+            "問題提到把賀卡裝回家，和請顧客坐下無關。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "would you like a refund",
+            "需要退款嗎"
+          ],
+          [
+            "would you like a sample",
+            "要試用包嗎"
+          ],
+          [
+            "would you like a seat",
+            "要坐一下嗎"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "“___ for the groceries, or did you bring something to carry them in?”",
+        "translation": "「這些雜貨你需要袋子嗎？還是你有自己帶東西來裝？」",
+        "reason": "收銀員在問顧客是否需要袋子裝東西。"
+      }
+    }
+  },
+  "noisy:making-a-lot-of-noise": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The street became ___ when the trucks arrived; their engines drowned out our conversation.",
+        "translation": "卡車一到，街上就變得很吵；引擎聲蓋過了我們的說話聲。",
+        "reason": "音量大而嘈雜",
+        "optionFeedback": [
+          [
+            "silent",
+            "寂靜的",
+            "卡車引擎聲蓋過說話聲，街道不可能是完全無聲的。"
+          ],
+          [
+            "empty",
+            "空著的",
+            "題目有卡車抵達，重點也是噪音，不是在說街上空無一物。"
+          ],
+          [
+            "quiet",
+            "安靜的",
+            "連談話聲都被蓋過，明顯不是安靜的情況。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "silent",
+            "寂靜的"
+          ],
+          [
+            "empty",
+            "空著的"
+          ],
+          [
+            "quiet",
+            "安靜的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "It was so ___ inside the factory that we could not hear the guide over the sound of the machines.",
+        "translation": "工廠裡太吵，機器聲大得讓我們聽不到導覽員說話。",
+        "reason": "音量大而嘈雜"
+      }
+    }
+  },
+  "baldly:bluntly": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The supervisor told us ___ that there would be no refund, making no attempt to soften the refusal.",
+        "translation": "主管直截了當地告訴我們不會退款，沒有試著把拒絕的話說得委婉一點。",
+        "reason": "沒把拒絕的話說得委婉，表示態度直白，不加修飾。",
+        "optionFeedback": [
+          [
+            "euphemistically",
+            "委婉地",
+            "主管沒有用比較委婉的字眼掩飾拒絕，而是直接講明。"
+          ],
+          [
+            "vaguely",
+            "含糊地",
+            "主管清楚說了不會退款，沒有含糊其詞。"
+          ],
+          [
+            "diplomatically",
+            "圓融地",
+            "題句刻意強調沒有緩和措辭，不是在講圓融的處理方式。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "euphemistically",
+            "委婉地"
+          ],
+          [
+            "vaguely",
+            "含糊地"
+          ],
+          [
+            "diplomatically",
+            "圓融地"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Instead of softening the bad news, the letter stated ___ that the workshop would close for good.",
+        "translation": "信件沒有把壞消息說得婉轉，而是直白表示工作坊永遠關閉。",
+        "reason": "不加婉飾，直接講明"
+      }
+    }
+  },
+  "bubbly:containing-bubbles": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The soda was still cold and ___, with tiny bubbles rising steadily to the surface.",
+        "translation": "汽水還很冰，小氣泡不斷冒到表面。",
+        "reason": "液體帶有氣泡或正在冒泡",
+        "optionFeedback": [
+          [
+            "flat",
+            "沒氣泡的",
+            "沒氣的汽水不會一直有小氣泡浮上來。"
+          ],
+          [
+            "solid",
+            "固體的",
+            "汽水仍是液體；題目描述它冒泡，而不是結成固體。"
+          ],
+          [
+            "bubbly",
+            "活潑開朗的",
+            "這裡說的是汽水含氣泡，不是在形容某人活潑開朗。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "flat",
+            "沒氣泡的"
+          ],
+          [
+            "solid",
+            "固體的"
+          ],
+          [
+            "bubbly",
+            "活潑開朗的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Stir the powder into water and wait until the mixture turns ___, with little pockets of gas rising to the surface.",
+        "translation": "把粉攪進水裡，等混合液開始冒泡，有一小團團氣體升到表面。",
+        "reason": "液體帶有氣泡或正在冒泡"
+      }
+    }
+  },
+  "calorie:energy-unit": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The package lists the ___ count for a serving to show how much energy it provides.",
+        "translation": "包裝列出每份的熱量，說明每份能提供多少能量。",
+        "reason": "calorie 用來表示熱量；題目問每份食物能提供多少能量。",
+        "optionFeedback": [
+          [
+            "litre",
+            "公升",
+            "公升計量體積，不是用來表示一份食物的能量。"
+          ],
+          [
+            "metre",
+            "公尺",
+            "公尺是長度單位，不能表示熱量。"
+          ],
+          [
+            "gram",
+            "公克",
+            "公克衡量重量；包裝這一欄表示的是食物能量。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "litre",
+            "公升"
+          ],
+          [
+            "metre",
+            "公尺"
+          ],
+          [
+            "gram",
+            "公克"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The food label uses the ___ as a unit for the energy a serving provides.",
+        "translation": "食品標示以卡路里為單位，列出每份提供的能量。",
+        "reason": "衡量食物能量的單位"
+      }
+    }
+  },
+  "fabrication:manufacture": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Steel ___ took place in the workshop next door, where workers cut sheets and welded them into frames.",
+        "translation": "隔壁工坊進行鋼材加工，工人切割鋼板並把它們焊成框架。",
+        "reason": "利用零件或原料實際造出物品",
+        "optionFeedback": [
+          [
+            "disposal",
+            "丟棄",
+            "工人正在把鋼板焊成框架，不是在丟棄鋼材。"
+          ],
+          [
+            "distribution",
+            "配送",
+            "這裡的工作內容是加工和組裝，不是把產品配送到各處。"
+          ],
+          [
+            "fabrication",
+            "捏造；虛構說法",
+            "切鋼板、焊框架描述實際製造，不是編造故事。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "disposal",
+            "丟棄"
+          ],
+          [
+            "distribution",
+            "配送"
+          ],
+          [
+            "fabrication",
+            "捏造；虛構說法"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The company moved ___ of its cabinets to a larger factory where the metal could be cut, bent and assembled.",
+        "translation": "公司把櫃體製造移到較大的工廠，好在那裡切割、折彎並組裝金屬。",
+        "reason": "利用零件或原料實際造出物品"
+      }
+    }
+  },
+  "elect:decide-formally": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Applicants are free to choose a later interview date: if they need more time, they may ___ to reschedule.",
+        "translation": "申請者可以自行選擇較晚的面試日期；如果需要多一點時間，可以選擇改期。",
+        "reason": "這裡有明確的自主選擇權，elect to 指選擇做某事，不是投票選人。",
+        "optionFeedback": [
+          [
+            "refuse",
+            "拒絕",
+            "申請者有權主動選較晚的日期；不是拒絕改期。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "題句說這是一個可以主動做的安排，不是忘記處理。"
+          ],
+          [
+            "elect",
+            "選舉；選出",
+            "這裡是當事人決定改期，沒有投票選人。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "refuse",
+            "拒絕"
+          ],
+          [
+            "forget",
+            "忘記"
+          ],
+          [
+            "elect",
+            "選舉；選出"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Under the rules, any member who wants paper statements can request them and may ___ to receive them instead of the digital version.",
+        "translation": "依規定，想收紙本明細的會員可以提出申請，選擇收紙本而非電子版。",
+        "reason": "較正式地表示主動選擇做某事",
+        "optionFeedback": [
+          [
+            "refuse",
+            "拒絕",
+            "想收到紙本的會員是主動選擇要收，不是拒絕收到。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "會員要主動提出這個選擇，而不是忘記收取。"
+          ],
+          [
+            "hesitate",
+            "猶豫",
+            "句中描述的是作出選擇，不是猶豫要不要收。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "refuse",
+            "拒絕"
+          ],
+          [
+            "forget",
+            "忘記"
+          ],
+          [
+            "hesitate",
+            "猶豫"
+          ]
+        ]
+      }
+    }
+  },
+  "election:vote-process": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ for the next chair was held online, with every member casting a secret ballot.",
+        "translation": "下任主席的選舉在線上舉行，每位成員都用無記名方式投票。",
+        "reason": "選民以投票決定人選的程序",
+        "optionFeedback": [
+          [
+            "interview",
+            "面試",
+            "成員投無記名票決定主席，不是跟某個人進行面談。"
+          ],
+          [
+            "registration",
+            "登記",
+            "投票選人不是填資料或登記參加。"
+          ],
+          [
+            "rehearsal",
+            "彩排",
+            "這次是在正式投票，不是為活動做彩排。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "interview",
+            "面試"
+          ],
+          [
+            "registration",
+            "登記"
+          ],
+          [
+            "rehearsal",
+            "彩排"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "In the club's annual ___, each member votes for one of the three candidates.",
+        "translation": "社團的年度選舉中，每位成員從三名候選人中選一人投票。",
+        "reason": "選民以投票決定人選的程序"
+      }
+    }
+  },
+  "end:finish": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We have to ___ the session before noon so everyone can leave in time to take the noon shuttle.",
+        "translation": "我們得在中午前結束這場活動，大家才來得及離開去搭中午的接駁車。",
+        "reason": "使進行中的事情告一段落",
+        "optionFeedback": [
+          [
+            "resume",
+            "恢復",
+            "為了讓大家離開，得先把活動結束，不是恢復進行。"
+          ],
+          [
+            "begin",
+            "開始",
+            "大家要在中午前離開，這裡表示收尾，而不是剛開始。"
+          ],
+          [
+            "end",
+            "末端；結尾；終點",
+            "這是動詞，指讓活動停止，不是在說物件的末端。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "resume",
+            "恢復"
+          ],
+          [
+            "begin",
+            "開始"
+          ],
+          [
+            "end",
+            "末端；結尾；終點"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "At five, the organiser decided to ___ the meeting, so everyone gathered their things and left.",
+        "translation": "五點時，主辦人決定結束會議，大家便收拾東西離開。",
+        "reason": "與會者收拾離開，說明會議告終。"
+      }
+    }
+  },
+  "tablet:touchscreen-computer": {
+    "quiz": {
+      "meaning": {
+        "sentence": "She took the thin, battery-powered ___ out of her bag and drew directly on its touchscreen without connecting anything to it.",
+        "translation": "她從包包裡拿出一臺薄型、用電池供電的平板，不用再接其他設備，就能直接在觸控螢幕上畫圖。",
+        "reason": "以觸控螢幕為主要操作介面的便攜電腦",
+        "optionFeedback": [
+          [
+            "monitor",
+            "顯示器",
+            "螢幕可以顯示內容，但這裡指能放在包裡並直接運作的平板電腦。"
+          ],
+          [
+            "projector",
+            "投影機",
+            "投影機把畫面投到別處，不是直接在自己的觸控螢幕上畫。"
+          ],
+          [
+            "tablet",
+            "藥錠；錠劑",
+            "這裡有觸控螢幕供畫圖，並不是藥錠。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "monitor",
+            "顯示器"
+          ],
+          [
+            "projector",
+            "投影機"
+          ],
+          [
+            "tablet",
+            "藥錠；錠劑"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The students borrowed a wireless ___ with a touch screen but no attached keyboard to read the digital worksheet.",
+        "translation": "學生借了一臺有觸控螢幕、沒有連接鍵盤的無線平板電腦，來閱讀數位學習單。",
+        "reason": "以觸控螢幕為主要操作介面的便攜電腦"
+      }
+    }
+  },
+  "thunderstorm:storm-with-thunder": {
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ interrupted the match when lightning flashed and thunder rolled over the field.",
+        "translation": "操場上空閃過一道道閃電、傳來隆隆雷聲，一場雷雨使比賽中斷。",
+        "reason": "lightning 和 thunder 一起出現，指的是雷雨，不只是強風、熱浪或乾旱。",
+        "optionFeedback": [
+          [
+            "heat wave",
+            "熱浪",
+            "熱浪指持續高溫；題目指出的是閃電和雷聲。"
+          ],
+          [
+            "drought",
+            "乾旱",
+            "乾旱指長時間缺雨，不能用來稱呼眼前打雷閃電的情況。"
+          ],
+          [
+            "sandstorm",
+            "沙塵暴",
+            "沙塵暴會揚起沙塵；這句的明確線索是雷和閃電，不是沙塵。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "heat wave",
+            "熱浪"
+          ],
+          [
+            "drought",
+            "乾旱"
+          ],
+          [
+            "sandstorm",
+            "沙塵暴"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We heard thunder and saw flashes of lightning as a ___ moved across the valley.",
+        "translation": "雷雨移過山谷時，我們聽見雷聲也看到一道道閃電。",
+        "reason": "伴隨雷聲和閃電的風雨"
+      }
+    }
+  },
+  "physically:relating-to-the-body": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The hike was ___ harder than I had expected: my legs ached halfway up the hill.",
+        "translation": "這趟健行比我原先想的更耗體力：上坡走到一半，腿就痠了。",
+        "reason": "腿痠是身體負荷，而非情緒、費用或法律問題。",
+        "optionFeedback": [
+          [
+            "emotionally",
+            "情緒上",
+            "腿痠表示身體上的負擔，不是在說情緒壓力。"
+          ],
+          [
+            "financially",
+            "財務上",
+            "題目描述腿部感受，沒有拿支出來比較健行難度。"
+          ],
+          [
+            "legally",
+            "法律上",
+            "腿痠與耗體力跟法律難度沒有關係。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "emotionally",
+            "情緒上"
+          ],
+          [
+            "financially",
+            "財務上"
+          ],
+          [
+            "legally",
+            "法律上"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Moving fifty crates upstairs was ___ exhausting because of the strain on the workers' arms and legs.",
+        "translation": "把五十個木箱搬上樓讓人身體很累，因為工人的手臂和雙腿都很吃力。",
+        "reason": "涉及身體負荷及體力"
+      }
+    }
+  },
+  "establishment:founding": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Residents celebrated the ___ of regular bus service to villages that had never had a scheduled route.",
+        "translation": "那幾個村落從未有過固定的公車路線，居民為新開辦的定期公車服務慶祝。",
+        "reason": "原先沒有定期路線，現在新開辦服務，對應「設立」。",
+        "optionFeedback": [
+          [
+            "closure",
+            "關閉",
+            "居民是在慶祝從無到有的公車服務，不是停駛。"
+          ],
+          [
+            "demolition",
+            "拆除",
+            "啟用公車路線不是拆除建築物或設施。"
+          ],
+          [
+            "establishment",
+            "商家；機構；設施",
+            "這裡說的是開辦服務的過程，不是在指一家店或某個機構。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "closure",
+            "關閉"
+          ],
+          [
+            "demolition",
+            "拆除"
+          ],
+          [
+            "establishment",
+            "商家；機構；設施"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Donations led to the ___ of a shelter where none had existed before.",
+        "translation": "捐款促成一間全新收容所成立，以前那裡沒有收容所。",
+        "reason": "設立原本不存在的機構"
+      }
+    }
+  },
+  "even:surprising-emphasis": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The new guides were exhausted, and the trip was tiring ___ for the most experienced guide.",
+        "translation": "新進領隊累壞了，連最有經驗的領隊也覺得這趟旅程很累。",
+        "reason": "前半句已交代新人覺得累，後半句強調連最不容易累的資深領隊也覺得累。",
+        "optionFeedback": [
+          [
+            "only",
+            "只有",
+            "前半句已說新人累了，因此不是只有最資深的人覺得累。"
+          ],
+          [
+            "except",
+            "除了",
+            "最資深的人也覺得累，並沒有把他排除在外。"
+          ],
+          [
+            "even",
+            "平坦的；均勻的",
+            "句中要加強『連……也』的語氣，不是在說數字或表面平整。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "only",
+            "只有"
+          ],
+          [
+            "except",
+            "除了"
+          ],
+          [
+            "even",
+            "平坦的；均勻的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Nobody solved the puzzle, not ___ the student who finished the fastest at last year's final.",
+        "translation": "沒有人解開謎題，連去年決賽最快解出的人也沒有。",
+        "reason": "表現最好的學生也沒解出，not even 表示連這個意外的對象都包括。"
+      }
+    }
+  },
+  "everybody:all-people": {
+    "quiz": {
+      "meaning": {
+        "sentence": "___ laughed when the curtain fell early; not one person in the room kept a straight face.",
+        "translation": "布幕提早落下時，房裡每個人都笑了，沒有人忍得住。",
+        "reason": "not one person 表示沒有任何人忍住不笑，全場的人都笑了。",
+        "optionFeedback": [
+          [
+            "nobody",
+            "沒有人",
+            "現場沒有人能忍住不笑，並不是完全沒有人笑。"
+          ],
+          [
+            "somebody",
+            "某個人",
+            "不是只有某個人笑；後半句說每個人都笑了。"
+          ],
+          [
+            "neither",
+            "兩者都不",
+            "題目是全場，不是把兩個人都排除。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "nobody",
+            "沒有人"
+          ],
+          [
+            "somebody",
+            "某個人"
+          ],
+          [
+            "neither",
+            "兩者都不"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "All of the participants arrived and ___ was given a name badge; no one was left out.",
+        "translation": "全體參加者都到場，每個人都領到名牌，沒有人被漏掉。",
+        "reason": "包括在場的每一個人"
+      }
+    }
+  },
+  "except:excluding": {
+    "quiz": {
+      "meaning": {
+        "sentence": "All the shops were open ___ the bakery, whose door had a CLOSED sign.",
+        "translation": "除了門上掛著「休息中」牌子的麵包店，其他店家都在營業。",
+        "reason": "麵包店沒開門，必須從營業店家中排除。",
+        "optionFeedback": [
+          [
+            "including",
+            "包括",
+            "麵包店門上掛著休息牌，不該算進營業店家。"
+          ],
+          [
+            "together with",
+            "加上",
+            "不能把沒營業的麵包店當成和其他店家一起開門。"
+          ],
+          [
+            "as well as",
+            "以及",
+            "這裡需要排除一間店，不是把它和其他營業店家並列。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "including",
+            "包括"
+          ],
+          [
+            "together with",
+            "加上"
+          ],
+          [
+            "as well as",
+            "以及"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Everyone received a voucher ___ the two organisers, who deliberately excluded themselves.",
+        "translation": "除了兩名主辦人，大家都領到券；那兩人刻意沒把自己算進去。",
+        "reason": "從整組當中排除特定對象"
+      }
+    }
+  },
+  "tomato:edible-fruit": {
+    "quiz": {
+      "meaning": {
+        "sentence": "There is a thick slice of ripe red ___ in the sandwich, with seeds in little pockets of juice.",
+        "translation": "三明治裡夾了一厚片熟透的紅番茄，番茄籽周圍是多汁的果肉。",
+        "reason": "熟紅色、切片後可見多汁種子囊，符合這裡的番茄。",
+        "optionFeedback": [
+          [
+            "cucumber",
+            "小黃瓜",
+            "題目形容熟紅的果肉和多汁的籽囊，不是常見的黃瓜切片。"
+          ],
+          [
+            "potato",
+            "馬鈴薯",
+            "馬鈴薯切片並沒有包著種子的多汁果肉。"
+          ],
+          [
+            "pea",
+            "豌豆",
+            "豌豆通常是一顆顆的，不符合有種子囊的一厚片紅色果肉。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "cucumber",
+            "小黃瓜"
+          ],
+          [
+            "potato",
+            "馬鈴薯"
+          ],
+          [
+            "pea",
+            "豌豆"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The cook chopped a ripe ___, the juicy red fruit commonly used as the base for red pasta sauce.",
+        "translation": "廚師切碎一顆熟番茄。這種紅色多汁的果實常用來做義大利麵的紅醬。",
+        "reason": "常切片或做成紅醬的多汁番茄"
+      }
+    }
+  },
+  "translator:person-who-translates": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The publisher thanked the ___ for turning the original Danish manuscript into English.",
+        "translation": "出版社感謝譯者把丹麥文原稿譯成英文。",
+        "reason": "把原稿改用另一種語言表達的人是譯者。",
+        "optionFeedback": [
+          [
+            "proofreader",
+            "校對人員",
+            "校對主要是檢查文字錯誤；這裡是把丹麥文譯成英文。"
+          ],
+          [
+            "editor",
+            "編輯",
+            "編輯可能整理或修改稿件，但題目明說工作是把原稿譯成另一種語言。"
+          ],
+          [
+            "printer",
+            "印刷商",
+            "印刷人員負責印製，不負責將稿件從丹麥文轉為英文。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "proofreader",
+            "校對人員"
+          ],
+          [
+            "editor",
+            "編輯"
+          ],
+          [
+            "printer",
+            "印刷商"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "A literary ___ converted the entire French manuscript into written English.",
+        "translation": "文學譯者把整份法文稿譯成英文。",
+        "reason": "將所寫內容譯為另一種語言的人"
+      }
+    }
+  },
+  "tuition:school-fees": {
+    "quiz": {
+      "meaning": {
+        "sentence": "A grant paid part of my university ___, but it did not cover rent or travel.",
+        "translation": "一筆補助負擔了我部分的大學學費，但不包含房租或交通。",
+        "reason": "這裡說的是大學教學費用，後半句將住宿與交通排除。",
+        "optionFeedback": [
+          [
+            "rent",
+            "租金",
+            "後半句明說補助不包含房租；這裡支付的是教育費用。"
+          ],
+          [
+            "transport",
+            "交通費",
+            "句子特別把交通費排除，表示重點不是通勤。"
+          ],
+          [
+            "tuition",
+            "教學；指導（英式常用）",
+            "句中指一筆須繳的教學費，不是教學這個行為。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rent",
+            "租金"
+          ],
+          [
+            "transport",
+            "交通費"
+          ],
+          [
+            "tuition",
+            "教學；指導（英式常用）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The scholarship covers ___, the amount the college charges for teaching, but not housing.",
+        "translation": "這項獎學金支付學院因提供教學而收取的學費，不含住宿。",
+        "reason": "為接受教學所繳的費用"
+      }
+    }
+  },
+  "turnover:staff-change": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The manager said staff ___ was unusually low: only one employee had left the café in two years.",
+        "translation": "經理說員工流動率異常低：兩年內只有一名員工離開這間咖啡館。",
+        "reason": "兩年內只有一名員工離職，談的是員工流動程度。",
+        "optionFeedback": [
+          [
+            "pay",
+            "薪資",
+            "只有一個人離職說明人員流動，沒有提供薪資資訊。"
+          ],
+          [
+            "training",
+            "訓練",
+            "員工離開的次數和人員訓練程度不是同一項指標。"
+          ],
+          [
+            "turnover",
+            "營業額；銷售總額（英式常見）",
+            "句子說的是人員離職，不是銷售收入。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "pay",
+            "薪資"
+          ],
+          [
+            "training",
+            "訓練"
+          ],
+          [
+            "turnover",
+            "營業額；銷售總額（英式常見）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "After half the employees left within three months and had to be replaced, the firm reviewed its high employee ___.",
+        "translation": "三個月內有一半員工離職，需要補新人，公司因此檢討過高的員工流動率。",
+        "reason": "人員離開又由新人接替的程度"
+      }
+    }
+  },
+  "turnover:total-sales": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Annual ___, measured as sales revenue before expenses, rose after the company sold twice as many jackets.",
+        "translation": "外套銷量翻倍後，公司年營業額增加。這個數字是還沒扣除開支的銷售收入。",
+        "reason": "扣除開支以前的銷售收入是營業額，不是利潤或員工人數。",
+        "optionFeedback": [
+          [
+            "profit",
+            "利潤",
+            "利潤通常要扣除成本或開支；題句特別說這筆收入是扣除前的。"
+          ],
+          [
+            "headcount",
+            "員工人數",
+            "員工人數不會用售出的外套或銷售收入來衡量。"
+          ],
+          [
+            "turnover",
+            "人員流動率；更替",
+            "這裡以銷售收入計算，題目沒有在談員工離職。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "profit",
+            "利潤"
+          ],
+          [
+            "headcount",
+            "員工人數"
+          ],
+          [
+            "turnover",
+            "人員流動率；更替"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Analysts compared total ___ before costs were deducted, not the profit left after expenses.",
+        "translation": "分析師比較的是扣除成本前的總營業額，不是扣掉費用後剩下的利潤。",
+        "reason": "一段期間的銷售總收入"
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReviewDec12T2215,senseKey(w)) ? {...w,...focusedLiveReviewDec12T2215[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
