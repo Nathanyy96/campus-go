@@ -11270,7 +11270,325 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 歷史內容複審：只更新已確認有歧義或線索不足的題目。
+const focusedLiveReview1215 = {
+  "turn off the tap:stop-water-flow": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I wanted the water to stop flowing immediately, so I reached across the sink to ___.",
+        "translation": "我想立刻讓水停下來，就伸手越過水槽把水龍頭關掉。",
+        "reason": "重點是阻止水龍頭繼續出水，並不是檢查排水或拿水桶裝水。",
+        "reviewedOptions": [
+          [
+            "turn on the tap",
+            "打開水龍頭"
+          ],
+          [
+            "fill another bucket",
+            "裝滿另一個水桶"
+          ],
+          [
+            "check the drain",
+            "檢查排水孔"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "turn on the tap",
+            "打開水龍頭",
+            "打開水龍頭會讓水繼續流，不會讓水停下來。"
+          ],
+          [
+            "fill another bucket",
+            "裝滿另一個水桶",
+            "裝滿另一個水桶不會阻止水龍頭出水。"
+          ],
+          [
+            "check the drain",
+            "檢查排水孔",
+            "檢查排水孔不會切斷水龍頭的水流。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The bucket was almost full, and we ran to ___ before water spilled over the edge.",
+        "translation": "水桶快滿了，我們趕緊關掉水龍頭，以免水溢出來。",
+        "reason": "要阻止水繼續從水龍頭流出，就得把它關掉。"
+      }
+    }
+  },
+  "in the audience:among-the-people-watching-or-listening": {
+    "quiz": {
+      "meaning": {
+        "sentence": "I sat ___ among other people watching the show while my brother played the violin onstage.",
+        "translation": "哥哥在台上拉小提琴時，我和其他來看表演的人坐在觀眾席。",
+        "reason": "說話者和來看表演的人坐在一起，而非在台上、後台或講者席。",
+        "reviewedOptions": [
+          [
+            "on the stage",
+            "在舞台上"
+          ],
+          [
+            "backstage",
+            "在後台"
+          ],
+          [
+            "at the speaker's table",
+            "在講者席"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "on the stage",
+            "在舞台上",
+            "演奏的人才站在台上；說話者坐在看表演的人群中。"
+          ],
+          [
+            "backstage",
+            "在後台",
+            "說話者坐的位置能和其他觀眾一起看演出，不是後台。"
+          ],
+          [
+            "at the speaker's table",
+            "在講者席",
+            "說話者是來看演出的觀眾，不是在講者席發言。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Rather than joining the panel, Rosa sat ___ with other ticket holders and put up her hand at the end.",
+        "translation": "蘿莎沒有加入台上的小組，而是和其他持票人坐在觀眾席，最後才舉手發問。",
+        "reason": "她和買票來觀看的人坐在同一區。"
+      }
+    }
+  },
+  "in the back row:in-the-last-row-of-seats": {
+    "quiz": {
+      "meaning": {
+        "sentence": "They sat ___, with every other row in front of them and just the rear wall behind them.",
+        "translation": "他們坐在最後一排，其他每一排都在前面，身後只有後牆。",
+        "reason": "身後沒有其他座位排，才足以確定是最後一排。",
+        "reviewedOptions": [
+          [
+            "in the front row",
+            "在第一排"
+          ],
+          [
+            "beside the stage",
+            "在舞臺旁"
+          ],
+          [
+            "in the middle row",
+            "在中間那排"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "in the front row",
+            "在第一排",
+            "第一排前面不會還有其他座位排。"
+          ],
+          [
+            "beside the stage",
+            "在舞臺旁",
+            "題目比較的是座位排和後牆的位置，不是在描述舞台旁的位置。"
+          ],
+          [
+            "in the middle row",
+            "在中間那排",
+            "坐中間一排，身後還會有其他座位排。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The only available seats were ___; from there we could see every row in front of us.",
+        "translation": "只剩最後一排還有空位；從那裡能看見前面每一排座位。",
+        "reason": "所有其他排都在前方。"
+      }
+    }
+  },
+  "on stage:in-the-performance-area": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The curtain is open, and the speaker is already ___, facing the audience from the platform.",
+        "translation": "布幕已經拉開，講者站在舞台上，面向觀眾。",
+        "reason": "講者站在觀眾眼前的平台上，不是在幕後、觀眾席或大廳。",
+        "reviewedOptions": [
+          [
+            "behind the curtain",
+            "在布幕後"
+          ],
+          [
+            "in the audience",
+            "在觀眾席"
+          ],
+          [
+            "in the lobby",
+            "在大廳"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "behind the curtain",
+            "在布幕後",
+            "布幕已拉開，講者正站在舞台上面對觀眾，不在幕後。"
+          ],
+          [
+            "in the audience",
+            "在觀眾席",
+            "講者站在台上，而不是坐在或站在觀眾當中。"
+          ],
+          [
+            "in the lobby",
+            "在大廳",
+            "場景在演出區，講者已在觀眾面前，不在大廳。"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "At the end of the number, all five dancers stood ___ and bowed to the audience.",
+        "translation": "節目結束時，五名舞者都站在舞臺上，向觀眾鞠躬。",
+        "reason": "位於真正演出的區域。"
+      }
+    }
+  },
+  "presume": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Investigators should ___ nothing about what happened until evidence is available.",
+        "translation": "在有證據前，調查人員不應對事情的經過作任何推定。",
+        "reason": "沒有證據時，不能先作出任何假設。"
+      },
+      "cloze": {
+        "sentence": "It’s too early to know what happened, but the team will ___ for now that the dates on both receipts are correct.",
+        "translation": "目前還無法知道發生了什麼，但團隊暫時會假定兩張收據上的日期都正確。",
+        "reason": "for now 表示目前先視為真的假設，不是已經證實或公開的事實。",
+        "reviewedOptions": [
+          [
+            "document",
+            "記錄"
+          ],
+          [
+            "disclose",
+            "揭露"
+          ],
+          [
+            "translate",
+            "翻譯"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "document",
+            "記錄",
+            "這裡是暫時把日期當成正確，不是把日期寫下來。"
+          ],
+          [
+            "disclose",
+            "揭露",
+            "題目沒有說要公開資訊，重點是暫時相信日期正確。"
+          ],
+          [
+            "translate",
+            "翻譯",
+            "並未更換語言，而是在資訊不足時先作假設。"
+          ]
+        ]
+      }
+    }
+  },
+  "oblique": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The sunlight struck the wall at an ___ angle, neither parallel nor perpendicular to its surface.",
+        "translation": "陽光以斜角照到牆上，既不平行也不垂直牆面。",
+        "reason": "不是平行或垂直，表示斜向。"
+      },
+      "cloze": {
+        "sentence": "The shaft is neither parallel nor perpendicular to the panel. Its orientation is ___.",
+        "translation": "這根軸既不和板面平行，也不垂直，而是斜向的。",
+        "reason": "oblique 表示相對於參考面以斜角排列，這裡既非平行也非垂直。",
+        "reviewedOptions": [
+          [
+            "perpendicular",
+            "垂直的"
+          ],
+          [
+            "parallel",
+            "平行的"
+          ],
+          [
+            "right",
+            "直角的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "perpendicular",
+            "垂直的",
+            "題目已排除和板面成直角。"
+          ],
+          [
+            "parallel",
+            "平行的",
+            "題目已排除和板面平行。"
+          ],
+          [
+            "right",
+            "直角的",
+            "直角和垂直情況均被題目排除。"
+          ]
+        ]
+      }
+    }
+  },
+  "prominent": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The museum entrance is marked by a ___ red sign visible from across the street.",
+        "translation": "博物館入口有一塊顯眼的紅色標誌，從街對面也看得到。",
+        "reason": "標誌容易被注意到。"
+      },
+      "cloze": {
+        "sentence": "The sign was large and completely unobstructed. It was so ___ that everyone across the street noticed it immediately.",
+        "translation": "那面招牌很大，也完全沒有被擋住。它太顯眼了，連街對面的人也馬上注意到。",
+        "reason": "大而不被遮住，加上刻意吸引路人目光，因此用顯眼的。",
+        "reviewedOptions": [
+          [
+            "concealed",
+            "隱藏的"
+          ],
+          [
+            "inconspicuous",
+            "不顯眼的"
+          ],
+          [
+            "tiny",
+            "微小的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "concealed",
+            "隱藏的",
+            "招牌沒被遮住，路人一眼就會注意到它。"
+          ],
+          [
+            "inconspicuous",
+            "不顯眼的",
+            "路人的注意力立刻被招牌吸引，不是沒注意到。"
+          ],
+          [
+            "tiny",
+            "微小的",
+            "題目清楚說招牌很大，不是很小。"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1215,senseKey(w)) ? {...w,...focusedLiveReview1215[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
