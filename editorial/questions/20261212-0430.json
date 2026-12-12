@@ -1,0 +1,860 @@
+[
+  {
+    "id": "library-card-number-20261212-0430",
+    "senseId": "library card number:main",
+    "meaning": {
+      "sentence": "I found my ___ printed just below the barcode on the back of my card.",
+      "translation": "我在借書證背面的條碼正下方找到了借書證號碼。",
+      "reason": "這串號碼印在借書證上，用來辨識讀者帳戶。"
+    },
+    "cloze": {
+      "sentence": "To sign in to your borrowing account, enter the long ___ printed on your card, then type in your password.",
+      "translation": "要登入借閱帳戶，先輸入借書證上印的那串長號碼，再輸入密碼。",
+      "reason": "題目問借書證上印的帳戶識別號碼，不是另一欄的密碼。"
+    },
+    "other": [
+      [
+        "opening time",
+        "開館時間"
+      ],
+      [
+        "street address",
+        "街道地址"
+      ],
+      [
+        "book title",
+        "書名"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "temporary-library-card-20261212-0430",
+    "senseId": "temporary library card:main",
+    "meaning": {
+      "sentence": "Because he was visiting for only a month, Amir applied for a ___ that would expire before he went home.",
+      "translation": "阿米爾只來探訪一個月，所以辦了一張回家前就會到期的臨時借書證。",
+      "reason": "借書證有短期效期，適合暫時停留的人。"
+    },
+    "cloze": {
+      "sentence": "Nora wanted to check out books during her six-week stay, so the librarian issued her a ___ valid only until the end of her visit.",
+      "translation": "諾拉想在停留的六週內借書，所以館員給了她一張只能用到她離開那天的臨時借書證。",
+      "reason": "這張證件有期限，作用是讓她在停留期間借書。"
+    },
+    "other": [
+      [
+        "bus ticket",
+        "公車票"
+      ],
+      [
+        "reading list",
+        "書單"
+      ],
+      [
+        "parking permit",
+        "停車許可證"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "book-cart-20261212-0430",
+    "senseId": "book cart:main",
+    "meaning": {
+      "sentence": "A volunteer pushed a ___ full of dictionaries along the corridor.",
+      "translation": "志工沿著走廊推著一輛裝滿字典的運書推車。",
+      "reason": "用來推送一批書的有輪推車。"
+    },
+    "cloze": {
+      "sentence": "During the move, we rolled the heavy encyclopedias to the next room on a ___ instead of carrying them one by one.",
+      "translation": "搬東西時，我們用運書推車把厚重的百科全書推到隔壁房間，不用一本一本搬。",
+      "reason": "rolled 和 heavy encyclopedias 指用有輪推車一起運書。"
+    },
+    "other": [
+      [
+        "wall clock",
+        "掛鐘"
+      ],
+      [
+        "cardboard sign",
+        "紙板告示"
+      ],
+      [
+        "return receipt",
+        "歸還收據"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "reading-buddy-20261212-0430",
+    "senseId": "reading buddy:main",
+    "meaning": {
+      "sentence": "At camp, my ___ and I read the same comic on our own and then met to talk about our favorite scene.",
+      "translation": "在營隊，我和閱讀夥伴各自看完同一本漫畫，再碰面聊最喜歡的那一幕。",
+      "reason": "兩人讀同一份作品，再一起聊內容，是閱讀夥伴。"
+    },
+    "cloze": {
+      "sentence": "Suki and her ___ take turns reading each page aloud and help each other with unfamiliar words.",
+      "translation": "蘇琪和她的閱讀夥伴輪流把每一頁念出來，遇到不熟的字就互相幫忙。",
+      "reason": "兩人一起朗讀、彼此協助，而不是單獨練習。"
+    },
+    "other": [
+      [
+        "bus driver",
+        "公車司機"
+      ],
+      [
+        "phone repairer",
+        "手機維修人員"
+      ],
+      [
+        "chess opponent",
+        "西洋棋對手"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "study-cubicle-20261212-0430",
+    "senseId": "study cubicle:main",
+    "meaning": {
+      "sentence": "I chose a ___ with side panels so I could take notes without seeing people walk by.",
+      "translation": "我選了一個兩側有隔板的個人自習座位，這樣做筆記時就看不到旁邊有人經過。",
+      "reason": "兩側的隔板隔出一個人的讀書空間。"
+    },
+    "cloze": {
+      "sentence": "The library gave me a ___ with a desk and partitions, just wide enough for one person to work.",
+      "translation": "圖書館安排了一個有書桌和隔板的個人自習座位，寬度剛好夠一個人讀書。",
+      "reason": "一人使用的書桌加上隔板，是個人自習座位。"
+    },
+    "other": [
+      [
+        "group table",
+        "小組共用桌"
+      ],
+      [
+        "information board",
+        "資訊公告欄"
+      ],
+      [
+        "coat rack",
+        "衣帽架"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "story-hour-20261212-0430",
+    "senseId": "story hour:main",
+    "meaning": {
+      "sentence": "We stayed for ___, and a volunteer read aloud about a fox that could talk.",
+      "translation": "我們留下來參加說故事時間，聽志工念了一個會說話的狐狸的故事。",
+      "reason": "有人把故事念給大家聽，對應說故事時間。"
+    },
+    "cloze": {
+      "sentence": "At ___ this week, the librarian will read a picture book and ask the children what might happen next.",
+      "translation": "這週的說故事時間，館員會念一本繪本，再問孩子接下來可能發生什麼事。",
+      "reason": "館員朗讀故事，孩子一起聽並猜後續發展。"
+    },
+    "other": [
+      [
+        "book sale",
+        "圖書特賣"
+      ],
+      [
+        "quiet study",
+        "安靜自習"
+      ],
+      [
+        "craft workshop",
+        "手作工作坊"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "borrowing-limit-20261212-0430",
+    "senseId": "borrowing limit:main",
+    "meaning": {
+      "sentence": "I could not check out another book because my account was already at the ___.",
+      "translation": "我的借閱數量已達上限，沒辦法再借一本書。",
+      "reason": "借不了下一本是因為數量已達上限。"
+    },
+    "cloze": {
+      "sentence": "The library sets a ___ of two video games per card, so I returned one before choosing another.",
+      "translation": "這間圖書館規定每張借書證最多借兩款遊戲，所以我先還一款才選另一款。",
+      "reason": "每張證件最多兩款，指可借的數量上限。"
+    },
+    "other": [
+      [
+        "return date",
+        "歸還日期"
+      ],
+      [
+        "pickup address",
+        "取件地址"
+      ],
+      [
+        "late fee",
+        "逾期費"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "loan-period-20261212-0430",
+    "senseId": "loan period:main",
+    "meaning": {
+      "sentence": "The ___ begins the day you check out the item and ends on the due date.",
+      "translation": "借期從借出當天開始，到歸還期限當天結束。",
+      "reason": "兩個日期之間可留著物品的時間就是借期。"
+    },
+    "cloze": {
+      "sentence": "The library lends sewing machines for one week, but it offers a longer ___ for printed books.",
+      "translation": "這間圖書館的縫紉機可以借一週，紙本書的借期則比較長。",
+      "reason": "句中是比較兩種物品可以借多久。"
+    },
+    "other": [
+      [
+        "waiting list",
+        "等候名單"
+      ],
+      [
+        "opening hours",
+        "開館時間"
+      ],
+      [
+        "borrowing limit",
+        "借閱數量上限"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "overdue-notice-20261212-0430",
+    "senseId": "overdue notice:main",
+    "meaning": {
+      "sentence": "The due date had already passed when he got the ___ asking him to return the board game.",
+      "translation": "他收到要求歸還桌遊的逾期通知時，歸還期限已經過了。",
+      "reason": "超過期限還沒歸還，才收到逾期通知。"
+    },
+    "cloze": {
+      "sentence": "Kira missed Friday's due date, and on Monday the library emailed her an ___ about two books she still had.",
+      "translation": "琪拉錯過週五的還書期限，週一圖書館寄來逾期通知，提醒她還有兩本書沒還。",
+      "reason": "週一電郵通知的書週五已到期，不是事前提醒。"
+    },
+    "other": [
+      [
+        "due-date reminder",
+        "到期前提醒"
+      ],
+      [
+        "event invitation",
+        "活動邀請函"
+      ],
+      [
+        "pickup confirmation",
+        "取件確認"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "automatic-renewal-20261212-0430",
+    "senseId": "automatic renewal:main",
+    "meaning": {
+      "sentence": "I did not request extra time, but ___ extended my subscription for another month.",
+      "translation": "我沒有申請延長，但系統自動幫我續訂了一個月。",
+      "reason": "不需本人再申請，系統就會接續原本的期限。"
+    },
+    "cloze": {
+      "sentence": "Because ___ was enabled, the system moved the return date without waiting for me to submit a request.",
+      "translation": "因為開啟了自動續借，系統不用等我提出申請，就把歸還日期往後移。",
+      "reason": "沒有手動申請就延長借期，是自動續借。"
+    },
+    "other": [
+      [
+        "manual approval",
+        "人工核准"
+      ],
+      [
+        "account deletion",
+        "刪除帳戶"
+      ],
+      [
+        "late payment",
+        "逾期付款"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "suspend-a-hold-20261212-0430",
+    "senseId": "suspend a hold:main",
+    "meaning": {
+      "sentence": "I won't be here next week. Can I ___ now and reactivate the same request afterward?",
+      "translation": "我下週不在，可以先暫停預約，之後再恢復同一筆嗎？",
+      "reason": "同一筆預約之後要恢復，表示暫停而不是取消。"
+    },
+    "cloze": {
+      "sentence": "Since my book isn't ready yet, I'll ___ until I'm back from my trip instead of removing the request from my account.",
+      "translation": "我的書還沒到，所以我會先暫停預約，等旅行回來再恢復，而不是把預約從帳戶刪掉。",
+      "reason": "instead of removing 直接排除取消，暫停仍保留請求。"
+    },
+    "other": [
+      [
+        "cancel a hold",
+        "取消預約"
+      ],
+      [
+        "return a book",
+        "歸還書籍"
+      ],
+      [
+        "close an account",
+        "關閉帳戶"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "hold-pickup-locker-20261212-0430",
+    "senseId": "hold pickup locker:main",
+    "meaning": {
+      "sentence": "She entered the code, and the door of the ___ opened to reveal the books she had reserved.",
+      "translation": "她輸入密碼後，取件櫃的門就打開了，裡面是她預約的書。",
+      "reason": "有門、用密碼打開，裡面放著待領的預約書。"
+    },
+    "cloze": {
+      "sentence": "My reserved novel is waiting in a ___ outside the branch, where I can open it with the number from my message.",
+      "translation": "我預約的小說放在分館外的取件櫃，拿訊息上的號碼就能開櫃。",
+      "reason": "讀者用專屬號碼開櫃來取件，不是投遞還書。"
+    },
+    "other": [
+      [
+        "book return slot",
+        "還書口"
+      ],
+      [
+        "staff lunchroom",
+        "員工休息用餐室"
+      ],
+      [
+        "payment kiosk",
+        "自助繳費機"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "replacement-fee-20261212-0430",
+    "senseId": "replacement fee:main",
+    "meaning": {
+      "sentence": "After the borrowed microphone was lost, the center charged a ___ to cover the cost of a new one.",
+      "translation": "借來的麥克風弄丟後，中心收了一筆更換費，好買一支新的。",
+      "reason": "收費是因遺失而需要換新，不是因為逾期。"
+    },
+    "cloze": {
+      "sentence": "I was allowed to return the projector late for free, but I still had to pay a ___ for the remote I never found.",
+      "translation": "投影機晚還不用付費，但遙控器一直找不到，我還是得付一筆更換費。",
+      "reason": "費用對應遺失的遙控器，不是投影機的逾期。"
+    },
+    "other": [
+      [
+        "late fee",
+        "逾期費"
+      ],
+      [
+        "membership fee",
+        "會費"
+      ],
+      [
+        "delivery fee",
+        "運費"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "in-library-use-only-20261212-0430",
+    "senseId": "in-library use only:main",
+    "meaning": {
+      "sentence": "The rare album was labeled “___,” so we had to leave it in the reading room when we finished.",
+      "translation": "那本珍貴的相簿標示「僅供館內使用」，所以看完要留在閱覽室。",
+      "reason": "只能在館內看，不能把資料借走。"
+    },
+    "cloze": {
+      "sentence": "The old newspaper is marked “___”: you can read it at a table here, but you cannot take it home.",
+      "translation": "那份舊報紙標示「僅供館內使用」：可以坐在這裡看，但不能帶回家。",
+      "reason": "可以在館內翻閱，不能攜出。"
+    },
+    "other": [
+      [
+        "free to take",
+        "可免費帶走"
+      ],
+      [
+        "for home delivery",
+        "供宅配"
+      ],
+      [
+        "available online only",
+        "僅能在線上使用"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "reciprocal-borrowing-20261212-0430",
+    "senseId": "reciprocal borrowing:main",
+    "meaning": {
+      "sentence": "Thanks to ___, cardholders from either town can visit the other town's library and check out books there.",
+      "translation": "有了圖書館互借制度，兩鎮的持證讀者都可以到另一鎮的圖書館借書。",
+      "reason": "兩地持證者可直接向合作館借閱，方向是雙向的。"
+    },
+    "cloze": {
+      "sentence": "Under ___, Ella showed her home library card at a partner library and borrowed a book directly rather than waiting for it to be sent to her branch.",
+      "translation": "依照跨館互借制度，艾拉在合作館出示原本的借書證，就能直接借書，不用等書送回自己的分館。",
+      "reason": "重點是直接在合作館借，不是由原館代為調書。"
+    },
+    "other": [
+      [
+        "interlibrary loan",
+        "館際調書服務"
+      ],
+      [
+        "homebound delivery",
+        "送書到家"
+      ],
+      [
+        "staff exchange",
+        "員工交流"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "library-consortium-20261212-0430",
+    "senseId": "library consortium:main",
+    "meaning": {
+      "sentence": "Five library systems formed a ___ so they could negotiate database subscriptions together.",
+      "translation": "五個圖書館系統組成聯盟，好一起協商資料庫訂閱費。",
+      "reason": "多個圖書館組成合作組織，以便合辦共同事務。"
+    },
+    "cloze": {
+      "sentence": "The regional ___ runs a shared catalog for twelve member libraries, although each member still manages its own branches.",
+      "translation": "這個區域圖書館聯盟為十二個會員館營運共用目錄，不過各館仍自行管理自己的分館。",
+      "reason": "成員仍是獨立圖書館，但共用某些資源和服務。"
+    },
+    "other": [
+      [
+        "reading group",
+        "讀書小組"
+      ],
+      [
+        "printing company",
+        "印刷公司"
+      ],
+      [
+        "private collection",
+        "私人收藏"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "homebound-delivery-20261212-0430",
+    "senseId": "homebound delivery:main",
+    "meaning": {
+      "sentence": "The library offers ___ to readers who can't make the trip in person because of limited mobility.",
+      "translation": "圖書館為行動不便、沒辦法親自來館的讀者提供送書到家服務。",
+      "reason": "重點是服務難以外出的讀者，把館藏送到住處。"
+    },
+    "cloze": {
+      "sentence": "After learning that Pam could no longer travel to the branch, a volunteer arranged ___ so she could keep borrowing print books.",
+      "translation": "志工得知潘姆沒辦法再親自到分館，就安排送書到家服務，讓她還能繼續借紙本書。",
+      "reason": "讀者無法到館，但要繼續借實體書，服務會把書送到住處。"
+    },
+    "other": [
+      [
+        "curbside pickup",
+        "路邊取件"
+      ],
+      [
+        "digital lending",
+        "數位借閱"
+      ],
+      [
+        "branch transfer",
+        "分館轉運"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "copy-cataloging-20261212-0430",
+    "senseId": "copy cataloging:main",
+    "meaning": {
+      "sentence": "The title already had a record in a shared database, so the library used ___ and added only its local shelving information.",
+      "translation": "共享資料庫早已有這本書的書目紀錄，所以圖書館採用套錄編目，只補上本館的排架資料。",
+      "reason": "先取用已有的書目紀錄，再按館內需要補充，不是重新建檔。"
+    },
+    "cloze": {
+      "sentence": "Rather than keying in every detail from scratch, the librarian used ___ to import and adapt an existing record for that edition.",
+      "translation": "館員用套錄編目匯入該版本現有的書目紀錄再加以調整，沒有從頭輸入所有資料。",
+      "reason": "已有同版本的紀錄，直接匯入修改是套錄編目。"
+    },
+    "other": [
+      [
+        "original cataloging",
+        "原始編目"
+      ],
+      [
+        "inventory counting",
+        "盤點"
+      ],
+      [
+        "physical conservation",
+        "實體保存維護"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "closed-stacks-20261212-0430",
+    "senseId": "closed stacks:main",
+    "meaning": {
+      "sentence": "The manuscript is stored in the ___, and only staff may go in to retrieve it.",
+      "translation": "手稿放在閉架書庫，只有工作人員能進去取。",
+      "reason": "只有工作人員能進書庫，讀者需請人取件。"
+    },
+    "cloze": {
+      "sentence": "We submitted a request for the maps because they were kept in the ___, where visitors cannot fetch materials themselves.",
+      "translation": "我們填單申請調閱地圖，因為地圖放在閉架書庫，訪客不能自行入內取件。",
+      "reason": "讀者要提出調閱申請，不能自行到書庫找。"
+    },
+    "other": [
+      [
+        "open stacks",
+        "開架書庫"
+      ],
+      [
+        "help desk",
+        "服務台"
+      ],
+      [
+        "circulation desk",
+        "借還書櫃檯"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "subject-heading-20261212-0430",
+    "senseId": "subject heading:main",
+    "meaning": {
+      "sentence": "Under the ___ “Street Trees,” the catalog grouped books about the same topic even when their titles used different words.",
+      "translation": "目錄在「行道樹」這個主題標目下，把主題相同、但書名用字不同的書歸在一起。",
+      "reason": "統一的主題標記能把談同一件事的資料歸到一起。"
+    },
+    "cloze": {
+      "sentence": "Clicking a ___ in the catalog takes me to more items about the same topic, not just other works by the author's name.",
+      "translation": "點選目錄裡的主題標目後，就能找到同一主題的更多資料，而不是只顯示同一作者的其他作品。",
+      "reason": "連結是依主題找資料，而不是依作者、日期或書架位置。"
+    },
+    "other": [
+      [
+        "publication date",
+        "出版日期"
+      ],
+      [
+        "author name",
+        "作者姓名"
+      ],
+      [
+        "shelf number",
+        "書架號碼"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "weeding-policy-20261212-0430",
+    "senseId": "weeding policy:main",
+    "meaning": {
+      "sentence": "The ___ helps staff decide when badly damaged books should be withdrawn from the collection.",
+      "translation": "館藏淘汰政策協助館員判斷，嚴重損壞的書何時該從館藏移除。",
+      "reason": "政策是用來判斷哪些現有館藏該移除。"
+    },
+    "cloze": {
+      "sentence": "The library followed its ___ by removing outdated travel guides and offering newer editions in their place.",
+      "translation": "圖書館依照館藏淘汰政策撤下過時的旅遊指南，改提供較新的版本。",
+      "reason": "舊版被撤下不是借期到期，而是館方淘汰不再適用的資料。"
+    },
+    "other": [
+      [
+        "overdue policy",
+        "逾期處理規則"
+      ],
+      [
+        "visitor policy",
+        "訪客管理規則"
+      ],
+      [
+        "staff leave policy",
+        "員工請假規定"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "shelf-reading-20261212-0430",
+    "senseId": "shelf reading:main",
+    "meaning": {
+      "sentence": "During ___, the assistant found a cookbook one shelf above where its call number said it belonged.",
+      "translation": "助理巡架核對時，發現一本食譜比索書號標示的位置高放了一層。",
+      "reason": "檢查書的擺放位置是否符合索書號。"
+    },
+    "cloze": {
+      "sentence": "Before the library opened, we did ___, checking each call number in order and moving titles that were out of place.",
+      "translation": "圖書館開門前，我們先巡架核對，按順序檢查索書號，把放錯位置的書移回去。",
+      "reason": "重點是核對書架上的排架順序，不是讀內容或借書。"
+    },
+    "other": [
+      [
+        "guided reading",
+        "引導閱讀"
+      ],
+      [
+        "catalog searching",
+        "查詢目錄"
+      ],
+      [
+        "cash counting",
+        "清點現金"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "hold-20261212-0430",
+    "senseId": "hold:library-reservation",
+    "meaning": {
+      "sentence": "The new novel is checked out, but you can place a ___ and get a message when it is your turn.",
+      "translation": "新小說已經被借走了，但你可以先預約，輪到你時就會收到通知。",
+      "reason": "place a hold 是先登記借閱，等輪到自己時再來取書。"
+    },
+    "cloze": {
+      "sentence": "Mei placed a ___ on the audiobook in the catalog so she could borrow it when a copy became available.",
+      "translation": "小梅在目錄上預約了有聲書，等有可借的版本時就能借。",
+      "reason": "place a hold on 指在有可借的館藏之前先登記預約。"
+    },
+    "other": [
+      [
+        "fine",
+        "罰款"
+      ],
+      [
+        "review",
+        "評論"
+      ],
+      [
+        "grip",
+        "握住；拿著"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "library-of-things-20261212-0430",
+    "senseId": "library of things:main",
+    "meaning": {
+      "sentence": "We borrowed a tent from the ___ instead of buying camping gear for one weekend.",
+      "translation": "我們到物品借用館借了一頂帳篷，不用為了露營一個週末就買裝備。",
+      "reason": "出借的是帳篷等非書籍物品。"
+    },
+    "cloze": {
+      "sentence": "Before buying a projector for one event, check whether your local ___ lends equipment to cardholders.",
+      "translation": "只為一場活動要買投影機前，先查查當地的物品借用館有沒有出借設備給持證讀者。",
+      "reason": "這種館藏服務可以借器材，而不只借書。"
+    },
+    "other": [
+      [
+        "bookshop",
+        "書店"
+      ],
+      [
+        "repair shop",
+        "維修店"
+      ],
+      [
+        "ticket booth",
+        "售票亭"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "magazine-rack-20261212-0430",
+    "senseId": "magazine rack:main",
+    "meaning": {
+      "sentence": "I put the old sports issues back on the ___ under the window.",
+      "translation": "我把那幾期舊體育雜誌放回窗下的雜誌架。",
+      "reason": "體育刊物按期發行，放在用來展示雜誌的架上。"
+    },
+    "cloze": {
+      "sentence": "Current issues of the cooking magazines are on the ___ by the front desk, with their covers facing out.",
+      "translation": "最新一期的烹飪雜誌都放在櫃檯旁的雜誌架上，封面朝外。",
+      "reason": "封面朝外展示的是雜誌，不是掛衣物或收文件。"
+    },
+    "other": [
+      [
+        "shoe rack",
+        "鞋架"
+      ],
+      [
+        "coat hook",
+        "衣物掛勾"
+      ],
+      [
+        "cash drawer",
+        "現金抽屜"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  },
+  {
+    "id": "library-newsletter-20261212-0430",
+    "senseId": "library newsletter:main",
+    "meaning": {
+      "sentence": "I learned about next month's author talk from this week's ___.",
+      "translation": "我從這週的圖書館電子報得知，下個月有作家講座。",
+      "reason": "定期寄出的圖書館刊物可以公布下次活動。"
+    },
+    "cloze": {
+      "sentence": "If you want event dates in your inbox each month, sign up for the ___ on the branch's website.",
+      "translation": "如果你想每月用電子郵件收到活動日期，可以到分館網站訂閱圖書館電子報。",
+      "reason": "定期收到館方活動資訊，和收據、借閱紀錄等個人資料不同。"
+    },
+    "other": [
+      [
+        "loan receipt",
+        "借閱收據"
+      ],
+      [
+        "reading history",
+        "閱讀紀錄"
+      ],
+      [
+        "overdue notice",
+        "逾期通知"
+      ]
+    ],
+    "provenance": {
+      "entrySnapshot": "39c5718724b2e10e6b5bd69852d3d2ac4347d001",
+      "questions": "Campus English original",
+      "cutoffUTC": "2026-12-12T04:30:00Z"
+    }
+  }
+]
