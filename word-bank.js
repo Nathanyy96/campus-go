@@ -11270,7 +11270,356 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 09:15 正式站內容複審，沿用原義項、正解與選項。
+const focusedLiveReview1615 = {
+  "interested:stake": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The tenants were ___ parties because the agreement would change their rent.",
+        "translation": "房客是利害關係人，因為這份協議將改變他們的租金。",
+        "reason": "措辭指權益會受到結果影響，而不是覺得有趣。",
+        "optionFeedback": [
+          [
+            "independent",
+            "獨立的",
+            "句子沒在說房客是否獨立於其他人，而是說協議會改變他們的租金。"
+          ],
+          [
+            "neutral",
+            "中立的",
+            "句子沒有交代房客支持哪一方。即使不表態，租金受影響仍有利害關係。"
+          ],
+          [
+            "interested",
+            "感興趣的",
+            "不是說房客覺得協議有趣，而是協議會改變他們要付的租金。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "independent",
+            "獨立的"
+          ],
+          [
+            "neutral",
+            "中立的"
+          ],
+          [
+            "interested",
+            "感興趣的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The court treated the owner as an ___ party because the decision would affect her property rights.",
+        "translation": "法院將屋主視為利害關係人，因為判決將影響她的產權。",
+        "reason": "措辭指權益會受到結果影響，而不是覺得有趣。",
+        "optionFeedback": [
+          [
+            "independent",
+            "獨立的",
+            "這句說的是判決會不會影響屋主的權利，不是在判斷她是否獨立於其他當事人。"
+          ],
+          [
+            "neutral",
+            "中立的",
+            "法院認定的是屋主的產權會受影響，不是說她在案件中保持中立。"
+          ],
+          [
+            "unaffected",
+            "不受影響的",
+            "後半句明說判決會影響她的產權，和「不受影響」相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "independent",
+            "獨立的"
+          ],
+          [
+            "neutral",
+            "中立的"
+          ],
+          [
+            "unaffected",
+            "不受影響的"
+          ]
+        ]
+      }
+    }
+  },
+  "as usual:as-normally-happens": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The trash truck came ___ on Tuesday, at the same time it always came, despite the rain.",
+        "translation": "雖然下雨，垃圾車週二還是照常在同一個時間來收垃圾。",
+        "reason": "垃圾車在平常的時間來，表示沒有因為下雨更改時間。",
+        "optionFeedback": [
+          [
+            "behind schedule",
+            "比預定時間晚",
+            "比預定時間晚會錯過原定時間，但垃圾車在平常的時間就到了。"
+          ],
+          [
+            "at a different hour",
+            "在另一個時間",
+            "題目說到達時間和平常相同，不是換了時段。"
+          ],
+          [
+            "earlier than planned",
+            "比預定時間早",
+            "提前到達會比平常更早；句中明說時間沒變。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "behind schedule",
+            "比預定時間晚"
+          ],
+          [
+            "at a different hour",
+            "在另一個時間"
+          ],
+          [
+            "earlier than planned",
+            "比預定時間早"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Although the front door was being painted, the library opened ___ at nine, the same time as on any weekday.",
+        "translation": "雖然大門在油漆，圖書館仍照常在九點開館，與平日同一時間。",
+        "reason": "即使正在油漆，也沒有改變平日的開館時間。"
+      }
+    }
+  },
+  "back to back:with-backs-facing-each-other": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The children sat ___ with their backs touching, each looking toward a different wall.",
+        "translation": "孩子們背靠背坐著，各自面向不同的牆。",
+        "reason": "背部相貼、面向相反方向；這裡說的是位置，不是事情接連發生。",
+        "optionFeedback": [
+          [
+            "face to face",
+            "面對面",
+            "面對面會看向彼此，但這裡是背部相貼。"
+          ],
+          [
+            "side by side facing forward",
+            "並肩面向前方",
+            "一起面向前方會朝同一方向，和兩人各朝不同方向不符。"
+          ],
+          [
+            "back to back",
+            "接連；一件緊接著一件",
+            "這個意思用來說事情接連發生；題目談的是兩人的坐姿。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "face to face",
+            "面對面"
+          ],
+          [
+            "side by side facing forward",
+            "並肩面向前方"
+          ],
+          [
+            "back to back",
+            "接連；一件緊接著一件"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "For the drawing exercise the partners stood ___, each looking in the opposite direction, so neither could see the other's sketch.",
+        "translation": "畫圖練習時，兩名搭檔背靠背站著，各自看向相反方向，這樣誰也看不見對方的草圖。",
+        "reason": "背部相對，因此看不到對方在畫什麼。"
+      }
+    }
+  },
+  "picnic:outdoor-meal": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We spread a blanket on the grass and unpacked sandwiches and fruit for our ___.",
+        "translation": "我們把毯子鋪在草地上，拿出三明治和水果，準備在戶外野餐。",
+        "reason": "準備食物在戶外用餐，才是野餐；光在草地上鋪毯子不一定是。",
+        "optionFeedback": [
+          [
+            "rehearsal",
+            "彩排",
+            "彩排是演出前的排練，題目說的是在戶外吃東西。"
+          ],
+          [
+            "lecture",
+            "演講",
+            "演講是向聽眾說話；這裡沒有人在講課或演說。"
+          ],
+          [
+            "commute",
+            "通勤",
+            "通勤是往返住處和工作或上學的地方；這裡是在草地上用餐。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rehearsal",
+            "彩排"
+          ],
+          [
+            "lecture",
+            "演講"
+          ],
+          [
+            "commute",
+            "通勤"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The team packed sandwiches and a blanket for a ___ under the trees during their lunch break.",
+        "translation": "團隊帶了三明治和毯子，打算午休在樹下野餐。",
+        "reason": "帶食物到戶外用餐。"
+      }
+    }
+  },
+  "punch:strike": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The coach told the boxer not to strike with a closed fist until the bell rang. In other words, the boxer was not allowed to ___ yet.",
+        "translation": "教練告訴拳擊手，鈴聲響以前不能用握緊的拳頭擊打。換句話說，現在還不能出拳。",
+        "reason": "題目指用握緊的拳頭擊打，不是踢、用手掌拍或用手指捏。",
+        "optionFeedback": [
+          [
+            "kick",
+            "踢",
+            "踢是用腳，教練說的動作是用拳頭。"
+          ],
+          [
+            "slap",
+            "用手掌拍",
+            "用手掌拍不是握拳出擊。"
+          ],
+          [
+            "pinch",
+            "捏",
+            "捏是用手指夾住或擠壓，和出拳不同。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "kick",
+            "踢"
+          ],
+          [
+            "slap",
+            "用手掌拍"
+          ],
+          [
+            "pinch",
+            "捏"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Close your fingers into a fist and ___ the padded bag straight ahead, the instructor said.",
+        "translation": "指導者說：「手握成拳，往正前方擊打有軟墊的沙袋。」",
+        "reason": "明說用握緊的拳頭擊打。"
+      }
+    }
+  },
+  "recitation:performance": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Her word-for-word ___ of the poem, spoken aloud from memory, lasted about two minutes.",
+        "translation": "她不看稿、把那首詩逐字背出來，花了大約兩分鐘。",
+        "reason": "逐字把詩背出來是背誦，不是用自己的話改述或評論。",
+        "optionFeedback": [
+          [
+            "paraphrase",
+            "改述",
+            "改述會用自己的話重說，不會逐字照原文念。"
+          ],
+          [
+            "review",
+            "評論",
+            "評論會說出對作品的看法，不是把詩背出來。"
+          ],
+          [
+            "illustration",
+            "插畫",
+            "插畫是圖像，不是用聲音背出詩句。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "paraphrase",
+            "改述"
+          ],
+          [
+            "review",
+            "評論"
+          ],
+          [
+            "illustration",
+            "插畫"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "At the final assembly, a student gave a word-for-word ___ of the original poem without looking at any notes.",
+        "translation": "在最後一次集會上，一名學生沒看任何筆記，逐字背出了原詩。",
+        "reason": "以口頭念出或背出文章、詩作。"
+      }
+    }
+  },
+  "pole:rod": {
+    "quiz": {
+      "meaning": {
+        "sentence": "They fastened the banner to a tall metal ___.",
+        "translation": "他們把布條固定在一根高金屬桿上。",
+        "reason": "長條狀且能支撐物件的桿。"
+      },
+      "cloze": {
+        "sentence": "A rigid aluminum ___ held up the front of the tent until it snapped during the storm.",
+        "translation": "一根堅硬的鋁桿撐著帳篷前端，直到它在暴風雨中折斷。",
+        "reason": "這裡指撐住帳篷的長桿，有鋁製、堅硬且會折斷的線索。",
+        "optionFeedback": [
+          [
+            "rope",
+            "繩索",
+            "繩索可以拉緊固定，但它不是這根堅硬的鋁製支撐物。"
+          ],
+          [
+            "hook",
+            "掛鉤",
+            "掛鉤用來勾住物件；這裡要的是撐起帳篷前端的長桿。"
+          ],
+          [
+            "key",
+            "鑰匙",
+            "鑰匙用來開鎖，不是帳篷的支撐桿。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "rope",
+            "繩索"
+          ],
+          [
+            "hook",
+            "掛鉤"
+          ],
+          [
+            "key",
+            "鑰匙"
+          ]
+        ]
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview1615,senseKey(w)) ? {...w,...focusedLiveReview1615[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
