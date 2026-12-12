@@ -11270,7 +11270,871 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+const focusedLiveReview0415 = {
+  "shake the bottle first:mix-contents-before-use": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The powder has settled at the bottom of this bottle, so ___ to mix it back into the liquid without removing the cap.",
+        "translation": "粉末沉到瓶底了。先搖一搖瓶子，不用打開瓶蓋，也能讓粉末重新混進液體裡。",
+        "reason": "瓶蓋不用打開，搖晃就能把瓶底的粉末混回液體。",
+        "optionFeedback": [
+          [
+            "open the package first",
+            "先打開包裝",
+            "不能拆開包裝，題目要求瓶蓋保持關閉。"
+          ],
+          [
+            "pour the liquid away",
+            "把液體倒掉",
+            "倒掉液體就無法把粉末混回液體裡。"
+          ],
+          [
+            "wipe the outside",
+            "擦一下外面",
+            "擦瓶身不會攪動瓶裡的粉末。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "open the package first",
+            "先打開包裝"
+          ],
+          [
+            "pour the liquid away",
+            "把液體倒掉"
+          ],
+          [
+            "wipe the outside",
+            "擦一下外面"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The paint marker's label says to ___ so the pigment mixes evenly before you use it.",
+        "translation": "補漆筆的標籤寫著，使用前要先搖一搖瓶身，讓顏料混合均勻。",
+        "reason": "使用前搖晃補漆筆的筆身，讓裡頭的顏料混合均勻。",
+        "optionFeedback": [
+          [
+            "open the package first",
+            "先打開包裝",
+            "打開外包裝不會讓筆裡的顏料混合。"
+          ],
+          [
+            "pour the liquid away",
+            "把液體倒掉",
+            "標籤是在教人如何用顏料，不是把顏料倒掉。"
+          ],
+          [
+            "wipe the outside",
+            "擦一下外面",
+            "擦拭筆身外面不會混合裡面的顏料。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "open the package first",
+            "先打開包裝"
+          ],
+          [
+            "pour the liquid away",
+            "把液體倒掉"
+          ],
+          [
+            "wipe the outside",
+            "擦一下外面"
+          ]
+        ]
+      }
+    }
+  },
+  "use the side door:enter-or-exit-through-side-entrance": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The front entrance is blocked by boxes, but the caretaker has unlocked the door on the east wall. To get in now, we'll have to ___.",
+        "translation": "正門被箱子堵住了，不過管理員已經打開東側牆上的門。我們要現在進去，就得走側門。",
+        "reason": "題目說正門堵住，而東側的門已開，可以從側邊進去。",
+        "optionFeedback": [
+          [
+            "knock on the front door",
+            "敲正門",
+            "箱子仍堵著正門，敲門不會讓路變通。"
+          ],
+          [
+            "climb the stairs",
+            "爬樓梯",
+            "題目指出另一個入口，沒說樓梯可以進屋。"
+          ],
+          [
+            "wait by the window",
+            "在窗邊等",
+            "在窗邊等不能達成現在進屋的目的。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "knock on the front door",
+            "敲正門"
+          ],
+          [
+            "climb the stairs",
+            "爬樓梯"
+          ],
+          [
+            "wait by the window",
+            "在窗邊等"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The doors at the front are locked tonight, so ___ next to the bicycle rack.",
+        "translation": "今晚正門上鎖，請走自行車架旁邊的側門。",
+        "reason": "正門上鎖，改走自行車架旁的側門。",
+        "optionFeedback": [
+          [
+            "knock on the front door",
+            "敲正門",
+            "敲上鎖的正門不是題目指定的替代路線。"
+          ],
+          [
+            "climb the stairs",
+            "爬樓梯",
+            "自行車架旁的是入口，不是要你往樓上走。"
+          ],
+          [
+            "wait by the window",
+            "在窗邊等",
+            "題目請人從另一扇門進去，不是在窗邊等。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "knock on the front door",
+            "敲正門"
+          ],
+          [
+            "climb the stairs",
+            "爬樓梯"
+          ],
+          [
+            "wait by the window",
+            "在窗邊等"
+          ]
+        ]
+      }
+    }
+  },
+  "take the next bus:ride-next-departure": {
+    "quiz": {
+      "meaning": {
+        "sentence": "This bus is full, and the driver says another bus on this same route will leave in ten minutes. Shall we ___ instead?",
+        "translation": "這班公車客滿了，司機說同一路線的下一班十分鐘後出發。我們改搭下一班嗎？",
+        "reason": "司機提到同一路線的下一輛公車。",
+        "optionFeedback": [
+          [
+            "catch the last train",
+            "趕搭末班火車",
+            "司機說的是公車，不是一天中的末班火車。"
+          ],
+          [
+            "walk all the way",
+            "全程走路",
+            "全程走路就不會搭十分鐘後發車的公車。"
+          ],
+          [
+            "call a taxi",
+            "叫一輛計程車",
+            "叫計程車不是改搭這條路線的下一班公車。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "catch the last train",
+            "趕搭末班火車"
+          ],
+          [
+            "walk all the way",
+            "全程走路"
+          ],
+          [
+            "call a taxi",
+            "叫一輛計程車"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We've just missed the 8:15, so ___ at 8:30 rather than calling a cab.",
+        "translation": "我們剛錯過八點十五分的公車；別叫計程車，搭八點半的下一班吧。",
+        "reason": "八點半是錯過八點十五分那班之後的下一班公車。",
+        "optionFeedback": [
+          [
+            "catch the last train",
+            "趕搭末班火車",
+            "八點半發車的是公車，題目沒有提到末班火車。"
+          ],
+          [
+            "walk all the way",
+            "全程走路",
+            "八點半是固定的發車時間，與全程走路無關。"
+          ],
+          [
+            "call a taxi",
+            "叫一輛計程車",
+            "句末說不要叫計程車，應改搭八點半的公車。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "catch the last train",
+            "趕搭末班火車"
+          ],
+          [
+            "walk all the way",
+            "全程走路"
+          ],
+          [
+            "call a taxi",
+            "叫一輛計程車"
+          ]
+        ]
+      }
+    }
+  },
+  "out of ink:having-no-ink-left": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The teacher handed me a fresh marker when she noticed that mine was ___ and could no longer write a visible line.",
+        "translation": "老師發現我的麥克筆沒墨水，已畫不出看得見的線，就遞給我一支新的。",
+        "reason": "麥克筆已經畫不出看得見的線，所以老師換給學生一支有墨水的筆。",
+        "optionFeedback": [
+          [
+            "out of paper",
+            "沒有紙",
+            "麥克筆是用來在紙上畫線，不是需要自己裝紙的機器。"
+          ],
+          [
+            "fully stocked with ink",
+            "墨水充足",
+            "這支筆沒辦法畫線，不能說墨水充足。"
+          ],
+          [
+            "printing normally",
+            "正常列印",
+            "這裡是在描述麥克筆，不是印表機的列印狀態。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "out of paper",
+            "沒有紙"
+          ],
+          [
+            "fully stocked with ink",
+            "墨水充足"
+          ],
+          [
+            "printing normally",
+            "正常列印"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The printer was ___, so it fed out blank pages even though the paper tray was full and nothing was jammed.",
+        "translation": "印表機沒墨水了，所以即使紙匣是滿的、也沒卡紙，吐出來的仍是空白紙張。",
+        "reason": "紙匣有紙、沒卡紙，但印出來全是空白，線索指向墨水用完。",
+        "optionFeedback": [
+          [
+            "out of paper",
+            "沒有紙",
+            "紙匣是滿的，所以不是沒有紙。"
+          ],
+          [
+            "fully stocked with ink",
+            "墨水充足",
+            "紙張全印成空白，並不是墨水充足的情況。"
+          ],
+          [
+            "printing normally",
+            "正常列印",
+            "正常列印應該有印出內容，而不是只吐出白紙。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "out of paper",
+            "沒有紙"
+          ],
+          [
+            "fully stocked with ink",
+            "墨水充足"
+          ],
+          [
+            "printing normally",
+            "正常列印"
+          ]
+        ]
+      }
+    }
+  },
+  "get out:leave-an-enclosed-place": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We should ___ before the gate locks.",
+        "translation": "閘門上鎖前，我們應該先出去。",
+        "reason": "閘門即將上鎖，要在那之前先離開，到閘門外面去。",
+        "optionFeedback": [
+          [
+            "stay inside",
+            "留在裡面",
+            "留下來會被關在裡面，不符合趕在上鎖前離開的意思。"
+          ],
+          [
+            "remain seated",
+            "繼續坐著",
+            "坐在原位無法在上鎖前離開。"
+          ],
+          [
+            "get out",
+            "（消息）走漏；流傳出去",
+            "句子是說人從裡面出去，沒有消息對外流傳。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "stay inside",
+            "留在裡面"
+          ],
+          [
+            "remain seated",
+            "繼續坐著"
+          ],
+          [
+            "get out",
+            "（消息）走漏；流傳出去"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "When the taxi reached the hotel, we had to ___ of the back seat with all our bags.",
+        "translation": "計程車到飯店時，我們得提著所有袋子從後座下車。",
+        "reason": "計程車抵達後，要離開後座並下車。",
+        "optionFeedback": [
+          [
+            "stay inside",
+            "留在裡面",
+            "留在裡面就沒有下車。"
+          ],
+          [
+            "remain seated",
+            "繼續坐著",
+            "繼續坐在後座不是離開座位。"
+          ],
+          [
+            "make room",
+            "騰出空間",
+            "騰出空間不表示乘客下車。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "stay inside",
+            "留在裡面"
+          ],
+          [
+            "remain seated",
+            "繼續坐著"
+          ],
+          [
+            "make room",
+            "騰出空間"
+          ]
+        ]
+      }
+    }
+  },
+  "get to:arrive-at": {
+    "quiz": {
+      "meaning": {
+        "sentence": "What time will we ___ the campsite?",
+        "translation": "我們幾點會到露營地？",
+        "reason": "問的是幾點抵達露營地，不是幾點出發。",
+        "optionFeedback": [
+          [
+            "leave",
+            "離開",
+            "leave 指離開露營地，方向相反。"
+          ],
+          [
+            "depart from",
+            "從……出發",
+            "depart from 也是說從露營地出發，不是到那裡。"
+          ],
+          [
+            "get to",
+            "惹得……心煩；讓……受不了",
+            "露營地是要抵達的地點，不是讓誰心煩。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "leave",
+            "離開"
+          ],
+          [
+            "depart from",
+            "從……出發"
+          ],
+          [
+            "get to",
+            "惹得……心煩；讓……受不了"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "We need to ___ the pier by seven, when the first boat leaves.",
+        "translation": "我們要在七點前抵達碼頭，因為第一班船那時開。",
+        "reason": "by seven 說明要在七點前抵達碼頭，好趕上首班船。",
+        "optionFeedback": [
+          [
+            "leave",
+            "離開",
+            "七點前離開碼頭就可能錯過從這裡出發的船。"
+          ],
+          [
+            "depart from",
+            "從……出發",
+            "題目說要在開船前抵達碼頭，而非先從碼頭出發。"
+          ],
+          [
+            "go past",
+            "經過而不停留",
+            "路過碼頭但不停不能上船。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "leave",
+            "離開"
+          ],
+          [
+            "depart from",
+            "從……出發"
+          ],
+          [
+            "go past",
+            "經過而不停留"
+          ]
+        ]
+      }
+    }
+  },
+  "out of date:no-longer-current": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Your copy of the form is ___ and can't be used.",
+        "translation": "你的表格版本已過期，不能使用。",
+        "reason": "表格上所用的是已不再適用的舊版本，所以不能繼續用。",
+        "optionFeedback": [
+          [
+            "up to date",
+            "最新的",
+            "已更新的表格不會因為版本過時而不能用。"
+          ],
+          [
+            "current",
+            "當前有效的",
+            "題目已說這個版本不能使用，不是當前有效的版本。"
+          ],
+          [
+            "accurate",
+            "正確的",
+            "accurate 描述內容是否正確；這裡說的是版本已不適用。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "up to date",
+            "最新的"
+          ],
+          [
+            "current",
+            "當前有效的"
+          ],
+          [
+            "accurate",
+            "正確的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The timetable is ___; it still lists a route that no longer exists.",
+        "translation": "這份時刻表已過時，還列著一條已經不存在的路線。",
+        "reason": "時刻表還列著已取消的路線，所以不反映現在的狀況。",
+        "optionFeedback": [
+          [
+            "up to date",
+            "最新的",
+            "最新的仍符合目前版本，與題意相反。"
+          ],
+          [
+            "current",
+            "當前有效的",
+            "目前有效表示仍能使用，不符合已失效的情境。"
+          ],
+          [
+            "accurate",
+            "正確的",
+            "正確是內容沒有錯；此處一版已不能用，另一版保留了取消的路線。"
+          ]
+        ]
+      }
+    }
+  },
+  "fund": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The school created a ___ to pay for students' emergency travel costs.",
+        "translation": "學校成立基金，支付學生緊急旅行的費用。",
+        "reason": "學校事先留出一筆專款，用來負擔學生遇到緊急情況時的交通費。",
+        "optionFeedback": [
+          [
+            "fine",
+            "罰款",
+            "罰款是對違規行為收取的錢，不是預留的專款。"
+          ],
+          [
+            "loan application",
+            "貸款申請",
+            "貸款申請是借款文件，不是已備妥的一筆錢。"
+          ],
+          [
+            "bill",
+            "帳單",
+            "帳單列出應付金額，並不提供支付的資金。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "fine",
+            "罰款"
+          ],
+          [
+            "loan application",
+            "貸款申請"
+          ],
+          [
+            "bill",
+            "帳單"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The neighbors contributed money each month to build a ___ for replacing the playground equipment.",
+        "translation": "鄰居每個月都出一點錢，累積成一筆更換遊樂場器材的基金。",
+        "reason": "每月把錢集中存下來，是為了某個日後用途。",
+        "optionFeedback": [
+          [
+            "fine",
+            "罰款",
+            "大家是自願出錢，沒有為違規繳罰款。"
+          ],
+          [
+            "loan application",
+            "貸款申請",
+            "居民已在累積資金，不是提出借款申請。"
+          ],
+          [
+            "bill",
+            "帳單",
+            "他們建立的是日後可使用的一筆錢，不是請款帳單。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "fine",
+            "罰款"
+          ],
+          [
+            "loan application",
+            "貸款申請"
+          ],
+          [
+            "bill",
+            "帳單"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The school created a fund to pay for students' emergency travel costs.",
+        "學校成立一筆基金，補助學生遇到緊急狀況時的交通費。"
+      ],
+      [
+        "A local theater started a fund to cover tickets for families who could not otherwise afford to see a show.",
+        "一間地方劇院成立了基金，替原本負擔不起的家庭支付看表演的票錢。"
+      ]
+    ]
+  },
+  "furthermore": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We recommend this route for two reasons: it is shorter; ___, it avoids the toll bridge.",
+        "translation": "我們推薦這條路線有兩個理由：路程較短，此外，它還能避開收費橋。",
+        "reason": "避開收費橋是在較短之外加上的第二個推薦理由。",
+        "optionFeedback": [
+          [
+            "however",
+            "然而",
+            "however 要引出轉折，後面卻補了另一項優點。"
+          ],
+          [
+            "otherwise",
+            "否則",
+            "otherwise 會引出不這樣做的結果，不是第二個並列理由。"
+          ],
+          [
+            "instead",
+            "反而",
+            "instead 會用另一項事物取代前項，但這兩個優點同時成立。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "however",
+            "然而"
+          ],
+          [
+            "otherwise",
+            "否則"
+          ],
+          [
+            "instead",
+            "反而"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The library offers free access to its archive; ___, it provides an index that makes the records easier to find.",
+        "translation": "圖書館免費開放檔案，此外還提供索引，讓人更容易查找資料。",
+        "reason": "免費開放和提供索引是並列的兩項服務。",
+        "optionFeedback": [
+          [
+            "however",
+            "然而",
+            "提供索引沒有反駁免費開放，不需要轉折。"
+          ],
+          [
+            "otherwise",
+            "否則",
+            "索引不是未開放檔案所造成的結果。"
+          ],
+          [
+            "instead",
+            "反而",
+            "索引沒有取代檔案的免費開放。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "however",
+            "然而"
+          ],
+          [
+            "otherwise",
+            "否則"
+          ],
+          [
+            "instead",
+            "反而"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The route is shorter; furthermore, it avoids the toll bridge.",
+        "這條路比較短，此外還能避開收費橋。"
+      ],
+      [
+        "The new lights use less electricity; furthermore, they make the stairs easier to see on cloudy afternoons.",
+        "新燈比較省電，此外，陰天的下午也能讓樓梯更清楚。"
+      ]
+    ]
+  },
+  "daytime": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The nocturnal animal rests during the ___ every day and becomes active only after dark.",
+        "translation": "這種夜行性動物每天白天休息，天黑後才開始活動。",
+        "reason": "every day 說明是每日作息，與 after dark 相反的是白天。",
+        "optionFeedback": [
+          [
+            "night",
+            "夜晚",
+            "天黑後牠才活動，不是這時休息。"
+          ],
+          [
+            "winter",
+            "冬天",
+            "winter 是季節，不是每天與天黑後對比的一段時間。"
+          ],
+          [
+            "midnight",
+            "午夜",
+            "午夜屬於天黑後的時段，與開始活動的線索相反。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "night",
+            "夜晚"
+          ],
+          [
+            "winter",
+            "冬天"
+          ],
+          [
+            "midnight",
+            "午夜"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The community garden opens at sunrise and closes at sunset, so visitors can enter only during the ___.",
+        "translation": "社區花園日出時開放、日落時關門，所以訪客只能在白天入內。",
+        "reason": "日出到日落之間就是白天。",
+        "optionFeedback": [
+          [
+            "night",
+            "夜晚",
+            "夜晚在日落之後，花園已經關門。"
+          ],
+          [
+            "winter",
+            "冬天",
+            "開放時間是按每天的日出日落劃分，沒有提到冬季。"
+          ],
+          [
+            "midnight",
+            "午夜",
+            "午夜在夜間，不在日出到日落之間。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "night",
+            "夜晚"
+          ],
+          [
+            "winter",
+            "冬天"
+          ],
+          [
+            "midnight",
+            "午夜"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The nocturnal animal rests during the daytime and becomes active after dark.",
+        "這種夜行性動物白天休息，天黑後才活動。"
+      ],
+      [
+        "We painted the hallway during the daytime while there was enough light to see where the old color showed through.",
+        "我們趁白天刷走廊，光線夠亮，才看得到哪些地方還透出原來的顏色。"
+      ]
+    ]
+  },
+  "horizon": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The ship dropped below the ___ where the sea appeared to meet the sky.",
+        "translation": "船駛過海天交界處後，就看不見了。",
+        "reason": "遠處看起來海和天空相接的那條線叫做地平線。",
+        "optionFeedback": [
+          [
+            "shoreline",
+            "海岸線",
+            "海岸線是海水和陸地相接的地方，不是海和天空。"
+          ],
+          [
+            "waterfall",
+            "瀑布",
+            "瀑布是從高處流下的水，與遠方的海天交界無關。"
+          ],
+          [
+            "riverbank",
+            "河岸",
+            "河岸是河水與陸地相鄰的地方，題目說的是海天交界。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "shoreline",
+            "海岸線"
+          ],
+          [
+            "waterfall",
+            "瀑布"
+          ],
+          [
+            "riverbank",
+            "河岸"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "From the open field, we watched the sun sink below the ___ where the sky seemed to meet the land.",
+        "translation": "我們在空曠的田野上，看著太陽沒入看似天與地相接的地平線下。",
+        "reason": "這次從田野望出去，地平線看起來是天空與陸地接合的線。",
+        "optionFeedback": [
+          [
+            "shoreline",
+            "海岸線",
+            "海岸線需要海與陸地，這裡沒有海。"
+          ],
+          [
+            "waterfall",
+            "瀑布",
+            "瀑布不是天和地看起來相接的線。"
+          ],
+          [
+            "riverbank",
+            "河岸",
+            "河岸要有河流，這裡說的是遠處的天際。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "shoreline",
+            "海岸線"
+          ],
+          [
+            "waterfall",
+            "瀑布"
+          ],
+          [
+            "riverbank",
+            "河岸"
+          ]
+        ]
+      }
+    },
+    "studyExamples": [
+      [
+        "The ship dropped below the horizon where the sea appeared to meet the sky.",
+        "船駛過海天交界處後，就看不見了。"
+      ],
+      [
+        "The balloon rose just above the horizon, so from the hill it looked like a small dot floating over the distant fields.",
+        "氣球剛升過地平線，從山丘上看，就像一個小點飄在遠處的田野上方。"
+      ]
+    ]
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview0415,senseKey(w)) ? {...w,...focusedLiveReview0415[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
