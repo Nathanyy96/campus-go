@@ -1,0 +1,805 @@
+{
+  "version": "live1015",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "due tomorrow:scheduled-to-be-submitted-next-day",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c96309e57196702a1312b4568c25ad3980f8337e01adeb2200edaf14fa265817",
+      "after": {
+        "sentence": "I don't have to turn in the worksheet today; it's ___, so I'll take it to school in the morning.",
+        "translation": "學習單今天不用交，明天才要交，所以我明早會把它帶去學校。",
+        "reason": "今天不用交，明早才要帶去學校，所以到期日是明天。",
+        "reviewedOptions": [
+          [
+            "due today",
+            "今天到期"
+          ],
+          [
+            "already late",
+            "已經遲交"
+          ],
+          [
+            "due next month",
+            "下個月到期"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "due today",
+            "今天到期",
+            "題幹說今天不用交，所以不是今天到期。"
+          ],
+          [
+            "already late",
+            "已經遲交",
+            "老師還沒要求今天繳交，因此沒有遲交。"
+          ],
+          [
+            "due next month",
+            "下個月到期",
+            "明早就要帶去，不是下個月。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at full volume:with-maximum-loudness",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8bf5e138fe21b74184443b3752c5e9ae721c1bfebc6221e44af325f810d08957",
+      "after": {
+        "sentence": "The radio drowned out the doorbell because someone had turned it all the way up and left it playing ___.",
+        "translation": "有人把收音機一路轉到最大聲，播放時連門鈴聲都被蓋過。",
+        "reason": "turned it all the way up 表示音量已調到最大，不只是比平常大聲。",
+        "reviewedOptions": [
+          [
+            "at low volume",
+            "以低音量"
+          ],
+          [
+            "on mute",
+            "設成靜音"
+          ],
+          [
+            "at half speed",
+            "以一半速度"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "at low volume",
+            "以低音量",
+            "門鈴都被蓋過，和低音量相反。"
+          ],
+          [
+            "on mute",
+            "設成靜音",
+            "靜音聽不到收音機，門鈴不會被它蓋過。"
+          ],
+          [
+            "at half speed",
+            "以一半速度",
+            "播放速度和音量是不同的設定。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "read music:understand-written-notation",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d9ec6b98673e31db125353d734505115901a5aea7c93a21b43338ba136273837",
+      "after": {
+        "sentence": "I can now follow all the notes in my printed part without hearing someone sing it first because I've learned to ___.",
+        "translation": "我現在能照著紙上的音符唱出自己的聲部，不用別人先唱給我聽，因為我已經學會識譜。",
+        "reason": "能看懂印在樂譜上的音符，不靠別人唱給自己聽，就是會識譜。",
+        "reviewedOptions": [
+          [
+            "play by ear",
+            "靠聽覺演奏"
+          ],
+          [
+            "memorize lyrics",
+            "背歌詞"
+          ],
+          [
+            "buy sheet music",
+            "購買樂譜"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "play by ear",
+            "靠聽覺演奏",
+            "靠耳朵演奏要先聽到聲音，這裡讀的是印出來的音符。"
+          ],
+          [
+            "memorize lyrics",
+            "背歌詞",
+            "背歌詞不等於能從譜上判斷各個音。"
+          ],
+          [
+            "buy sheet music",
+            "購買樂譜",
+            "買到樂譜不代表能看懂上面的音符。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at no extra charge:without-additional-payment",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8d5fda4a345065ff94688574e94277de86e3840608c8c932a0ae794edd84bfe2",
+      "after": {
+        "sentence": "The hotel brought us an extra blanket ___; our bill stayed exactly the same.",
+        "translation": "旅館多送來一條毛毯，不另收費；我們的帳單金額完全沒有變。",
+        "reason": "多提供一條毛毯，但帳單金額不增加，表示不另收費。",
+        "reviewedOptions": [
+          [
+            "for a separate fee",
+            "另收一筆費用"
+          ],
+          [
+            "with a delivery surcharge",
+            "加收送貨費"
+          ],
+          [
+            "at twice the advertised fee",
+            "按廣告費用的兩倍收費"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "for a separate fee",
+            "另收一筆費用",
+            "另收一筆費用會讓帳單增加，但金額沒變。"
+          ],
+          [
+            "with a delivery surcharge",
+            "加收送貨費",
+            "加收送貨費也會提高帳單，題幹說沒有。"
+          ],
+          [
+            "at twice the advertised fee",
+            "按廣告費用的兩倍收費",
+            "如果按兩倍收費，帳單就不會維持原價。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in numerical order:arranged-by-number-sequence",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8a9ee4392e582f00d5382a0847ec7ed23cea662414531aac143ad225f2818ea5",
+      "after": {
+        "sentence": "Put the cards ___, from one to ten.",
+        "translation": "把卡片按號碼從一排到十。",
+        "reason": "卡片要從一號排到十號，依據的是上面的號碼，而不是顏色或尺寸。",
+        "reviewedOptions": [
+          [
+            "in alphabetical order",
+            "按字母順序"
+          ],
+          [
+            "by color",
+            "按顏色排列"
+          ],
+          [
+            "from largest to smallest in size",
+            "按尺寸由大到小"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "in alphabetical order",
+            "按字母順序",
+            "卡片是按一到十號排，不是依字母。"
+          ],
+          [
+            "by color",
+            "按顏色排列",
+            "顏色不是排序依據，題幹列的是號碼。"
+          ],
+          [
+            "from largest to smallest in size",
+            "按尺寸由大到小",
+            "由大到小依據尺寸，不是卡片號碼。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "look through:examine-a-collection-to-find-something",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7ca1c49eb353634f26a3e0a5b55964b1fcb5e6f546a576418398137cdd8b240c",
+      "after": {
+        "sentence": "Could you ___ these boxes to find the photo of us at the beach?",
+        "translation": "你可以翻查這幾個箱子，找找我們在海邊拍的那張照片嗎？",
+        "reason": "要在箱子裡翻找指定的海邊合照，不是隔著箱子向外看。",
+        "reviewedOptions": [
+          [
+            "throw away",
+            "扔掉"
+          ],
+          [
+            "cover up",
+            "蓋起來"
+          ],
+          [
+            "look through",
+            "從……往另一側看；透過……看"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "throw away",
+            "扔掉",
+            "丟掉箱子不會讓人找到那張照片。"
+          ],
+          [
+            "cover up",
+            "蓋起來",
+            "把箱子蓋起來更難看到裡面的合照。"
+          ],
+          [
+            "look through",
+            "從……往另一側看；透過……看",
+            "題幹要逐箱找東西，不是透過箱子看另一側。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "make a note of:write-something-down-to-remember",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4e90511bdfb0e714538b7ffa2a371d90e69443bc70b112dd706b112a359ddfae",
+      "after": {
+        "sentence": "I'll ___ the library's closing time so I remember when to return.",
+        "translation": "我會把圖書館的閉館時間記下來，免得忘記什麼時候要回來。",
+        "reason": "把圖書館的閉館時間記下來，好提醒自己該何時回去。",
+        "reviewedOptions": [
+          [
+            "erase all traces of",
+            "清除所有……的痕跡"
+          ],
+          [
+            "discard",
+            "丟棄"
+          ],
+          [
+            "ignore",
+            "忽略"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "erase all traces of",
+            "清除所有……的痕跡",
+            "擦去紀錄和把閉館時間記下來相反。"
+          ],
+          [
+            "discard",
+            "丟棄",
+            "丟掉紀錄不能用來提醒閉館時間。"
+          ],
+          [
+            "ignore",
+            "忽略",
+            "忽略時間對記得何時該回來沒有幫助。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "increase:rise",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "488376e1447cbfd59264762e0d8a5e445c270a8eb40cab0e31d1571c6bfc3e3d",
+      "after": {
+        "sentence": "The report found a twenty-percent ___ in weekday ticket sales after the evening route reopened: sales rose from 100 to 120 tickets per day.",
+        "translation": "晚間路線恢復後，平日售票量從每天 100 張上升到 120 張。報告指出，這等於增加了百分之二十。",
+        "reason": "每天從 100 張變成 120 張，表示增加了兩成。",
+        "reviewedOptions": [
+          [
+            "decrease",
+            "減少"
+          ],
+          [
+            "reduction",
+            "降低"
+          ],
+          [
+            "decline",
+            "下滑"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "decrease",
+            "減少",
+            "decrease 是減少，但售票量反而上升。"
+          ],
+          [
+            "reduction",
+            "降低",
+            "reduction 常指縮減或減量，題中售票量沒有減少。"
+          ],
+          [
+            "decline",
+            "下滑",
+            "decline 是下滑，與 100 變 120 的方向相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medication:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "e841a59a679820c92ae40f8a544474004ee75d4905b2af87aae755594d11e281",
+      "after": {
+        "sentence": "In the novel, the nurse checked the record before bringing the patient the ___ prescribed to relieve the pain.",
+        "translation": "小說裡，護理師先核對紀錄，再把醫師開來止痛的藥拿給病人。",
+        "reason": "prescribed to relieve the pain 指開給病人用來止痛的藥物。",
+        "reviewedOptions": [
+          [
+            "referral",
+            "轉診單"
+          ],
+          [
+            "diagnosis",
+            "診斷"
+          ],
+          [
+            "bandage",
+            "繃帶"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "referral",
+            "轉診單",
+            "referral 是轉診，不是拿來止痛的藥。"
+          ],
+          [
+            "diagnosis",
+            "診斷",
+            "diagnosis 是判斷疾病或病況的結果，不能拿來止痛。"
+          ],
+          [
+            "bandage",
+            "繃帶",
+            "bandage 是繃帶，用於覆蓋或固定，題中是配給病人止痛的藥物。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nap:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0f44868f0cbc5f8838e910be537139b7ba40001cb050bb863be00a282c522366",
+      "after": {
+        "sentence": "Between the morning and evening shifts, she closed her eyes on the sofa and set an alarm so her twenty-minute ___ would not run long.",
+        "translation": "早班和晚班之間，她在沙發上閉眼小睡，設了二十分鐘的鬧鐘，免得睡過頭。",
+        "reason": "閉著眼睛躺在沙發上，還設鬧鐘避免睡過頭，表示她想小睡一會兒。",
+        "reviewedOptions": [
+          [
+            "meal",
+            "一餐"
+          ],
+          [
+            "walk",
+            "散步"
+          ],
+          [
+            "chat",
+            "聊天"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "meal",
+            "一餐",
+            "meal 是一餐，題中閉上眼睛休息而非用餐。"
+          ],
+          [
+            "walk",
+            "散步",
+            "walk 是散步，她留在沙發上。"
+          ],
+          [
+            "chat",
+            "聊天",
+            "chat 是聊天，題中沒有談話，而是設鬧鐘補眠。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "will:try-to-make-happen-by-determination",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "649cf30046f902b5971df5c0ee1f93a98be1088fe88e548dcdbb5870e7a6c35c",
+      "after": {
+        "sentence": "Before the speech, she sat very still and tried to ___ herself to stay calm by sheer force of determination.",
+        "translation": "演講前，她一動也不動地坐著，想光靠意志力讓自己冷靜下來。",
+        "reason": "by sheer force of determination 指光靠意志力壓下緊張，與通常只用言語提醒自己不同。",
+        "reviewedOptions": [
+          [
+            "report",
+            "回報"
+          ],
+          [
+            "explain",
+            "解釋"
+          ],
+          [
+            "introduce",
+            "介紹"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "report",
+            "回報",
+            "report oneself 是通報或報到，不能表達強迫自己冷靜。"
+          ],
+          [
+            "explain",
+            "解釋",
+            "explain oneself 是為自己說明，不是靠意志控制情緒。"
+          ],
+          [
+            "introduce",
+            "介紹",
+            "introduce oneself 是向人自我介紹，不是讓自己冷靜。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warehouse:store-for-future-distribution",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "daa062aa8b196d5501362eca18c6c2dd558600ca5fa2f34174ca3370bd2a412f",
+      "after": {
+        "sentence": "The company will ___ the sealed packages for three weeks in a depot, leaving them unopened until a truck is available.",
+        "translation": "公司會把封好的包裹放在倉庫三週，等有貨車可用時再出貨，期間不拆箱。",
+        "reason": "重點是先把包裹存放在倉庫，以便日後配送。",
+        "reviewedOptions": [
+          [
+            "discard",
+            "丟棄"
+          ],
+          [
+            "deliver",
+            "運送到目的地"
+          ],
+          [
+            "unpack",
+            "開箱"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "discard",
+            "丟棄",
+            "包裹將來還要出貨，並不是要丟掉。"
+          ],
+          [
+            "deliver",
+            "運送到目的地",
+            "暫時沒有貨車，現階段是在倉庫存放，不是送貨。"
+          ],
+          [
+            "unpack",
+            "開箱",
+            "包裹會一直保持封好，不會拆箱。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blind:without-checking-or-prior-knowledge",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "b0d8255607c18e3a973e8aef9fbddabbb621c210c88137e9febdb8e7d3cacc1a",
+      "after": {
+        "sentence": "To keep the brand names hidden, the judges tasted the samples ___; each label stayed covered until all scores were in.",
+        "translation": "為避免評審知道品牌，他們在看不到標籤的情況下試吃，直到所有評分都交出來才揭開標籤。",
+        "reason": "blind 在此是副詞，指品嚐前不知道樣品身分。",
+        "reviewedOptions": [
+          [
+            "with the names announced",
+            "在已公布名稱的情況下"
+          ],
+          [
+            "with the labels showing",
+            "標籤露出時"
+          ],
+          [
+            "by reading the product reviews",
+            "透過讀商品評論"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "with the names announced",
+            "在已公布名稱的情況下",
+            "題幹特別把品牌藏起來，要等評分後才揭曉。"
+          ],
+          [
+            "with the labels showing",
+            "標籤露出時",
+            "評分結束前標籤都被蓋住，並沒有露出。"
+          ],
+          [
+            "by reading the product reviews",
+            "透過讀商品評論",
+            "評審是動口試吃，不是查閱別人寫的商品評論。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "digitalise:put-into-digital-form-or-use-digital-tools",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "d5880e13ccdb32f297d08b47fdb54d4afb47108347b3eccd315fec3b9f3e2000",
+      "after": {
+        "sentence": "Instead of only scanning the paper log, staff will ___ the entire booking process so requests, confirmations, and changes can all be handled online.",
+        "translation": "工作人員不只是把紙本登記簿掃成電子檔，而是要把整個預約流程數位化，讓申請、確認和變更都能上網辦。",
+        "reason": "這裡指改造整個工作流程，不只是把一本登記簿轉成電子檔。",
+        "reviewedOptions": [
+          [
+            "classify",
+            "分類"
+          ],
+          [
+            "archive",
+            "封存"
+          ],
+          [
+            "photocopy",
+            "影印"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "classify",
+            "分類",
+            "依類別整理預約資料，不等於把整個預約流程改到網上。"
+          ],
+          [
+            "archive",
+            "封存",
+            "封存舊預約，不會讓新的申請及變更在網上運作。"
+          ],
+          [
+            "photocopy",
+            "影印",
+            "影印紙本並沒有替換預約流程。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "favorably:with-approval-or-advantage",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "97d4e1828fe3432c9070ada27f223fa8bfac7051b60b7ad5798770a6949fd6b0",
+      "after": {
+        "sentence": "Several members spoke ___ about the change: they endorsed it and urged the rest of the group to approve it.",
+        "translation": "幾名成員對這項變更表示肯定，公開支持，還鼓勵團體裡的其他人投下贊成票。",
+        "reason": "endorse 以及鼓勵大家贊成，都代表明確支持。",
+        "reviewedOptions": [
+          [
+            "neutrally",
+            "不表立場地"
+          ],
+          [
+            "indifferently",
+            "冷淡地"
+          ],
+          [
+            "disapprovingly",
+            "不贊同地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "neutrally",
+            "不表立場地",
+            "明確支持並勸別人贊成，並非不表立場。"
+          ],
+          [
+            "indifferently",
+            "冷淡地",
+            "積極拉大家支持，不是冷淡或不在乎。"
+          ],
+          [
+            "disapprovingly",
+            "不贊同地",
+            "成員明確支持，沒有表示反對。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "virginal:untouched-or-apparently-innocent",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "f1c48b4ce3282f16f1ab26aa0ee7ff4a99dfc10a5612209aafd6e08735d9728d",
+      "after": {
+        "sentence": "In the first photograph, the ___ snow covered the hillside in a clean, unbroken layer: no dirt, footprints, or signs of a thaw were visible.",
+        "translation": "第一張照片裡，山坡覆著一層乾淨完整的雪，看不到泥土、腳印，也沒有融化的跡象。",
+        "reason": "virginal 是文學用語，這裡指表面潔白，尚未受到擾動。",
+        "reviewedOptions": [
+          [
+            "muddy",
+            "泥濘的"
+          ],
+          [
+            "trampled",
+            "踩亂的"
+          ],
+          [
+            "melting",
+            "正在融化的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "muddy",
+            "泥濘的",
+            "題幹明說看不到泥土。"
+          ],
+          [
+            "trampled",
+            "踩亂的",
+            "沒有腳印，表示這片雪沒有被踩過。"
+          ],
+          [
+            "melting",
+            "正在融化的",
+            "題幹明說沒有融化的跡象。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "initial:first",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "271ce7ef5501e63f8112c2ce7460bbbe37872e6702db05f9cc5a9877ece61a78",
+      "after": {
+        "sentence": "The team had drawn up its ___ proposal before meeting any residents, and later replaced that first version with a simpler design.",
+        "translation": "團隊在還沒見過居民之前就擬了最初的提案，後來用比較簡單的設計取代第一版。",
+        "reason": "題幹說明這是首次提出的版本，不是後來的定稿或修正版。",
+        "reviewedOptions": [
+          [
+            "final",
+            "最終的"
+          ],
+          [
+            "revised",
+            "修訂過的"
+          ],
+          [
+            "latest",
+            "最新的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "final",
+            "最終的",
+            "後來仍被替換，而且明說是第一版，不是最後版本。"
+          ],
+          [
+            "revised",
+            "修訂過的",
+            "第一次提出的版本不是依既有提案修訂的。"
+          ],
+          [
+            "latest",
+            "最新的",
+            "題幹回顧首次版本，後來出現的較簡單設計才是最新版本。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "install:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "c1cd0663f710b687e7aaf8acd2edd83f95dffb72c9b8cbbcd2bb3c8d7f7df149",
+      "after": {
+        "sentence": "No apartment had a smoke alarm yet. The landlord hired a technician to ___ one on the ceiling of each apartment so it would be fixed in place and ready to use.",
+        "translation": "每戶都還沒有煙霧警報器。房東請技師在每戶天花板裝上一個，固定好後就能使用。",
+        "reason": "現場沒有原有的設備，技師必須把警報器裝好並讓它可以使用。",
+        "reviewedOptions": [
+          [
+            "remove",
+            "拆除"
+          ],
+          [
+            "inspect",
+            "檢查"
+          ],
+          [
+            "deliver",
+            "送達"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "remove",
+            "拆除",
+            "現場還沒有警報器，無法拆除。"
+          ],
+          [
+            "inspect",
+            "檢查",
+            "檢查設備不會把新的警報器裝到天花板上。"
+          ],
+          [
+            "deliver",
+            "送達",
+            "送到住戶手中不等於裝上，也不能確保裝好後正常運作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "institutional:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "2fa35f597121fc97b08b7db37824990e2d072380941c1483c5086135c7338a2f",
+      "after": {
+        "sentence": "Applicants faced ___ barriers built into the organization’s permanent policy, including a registration rule followed by every branch.",
+        "translation": "申請人面臨制度性障礙：機構的長期政策本身就有限制，包括所有分部都採用的一項登記規定。",
+        "reason": "障礙出自機構的正式制度，而非個人態度、實體環境或短期安排。",
+        "reviewedOptions": [
+          [
+            "personal",
+            "個人的"
+          ],
+          [
+            "physical",
+            "物理的"
+          ],
+          [
+            "temporary",
+            "暫時的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "personal",
+            "個人的",
+            "規則在所有分部生效，不是個人自行設定的限制。"
+          ],
+          [
+            "physical",
+            "物理的",
+            "限制來自申請規則，而不是地形或設備。"
+          ],
+          [
+            "temporary",
+            "暫時的",
+            "這是長期制度，不是暫時措施。"
+          ]
+        ]
+      }
+    }
+  ]
+}
