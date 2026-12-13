@@ -1,0 +1,1249 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "march:organized-walk-for-a-cause",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d73b61e04c9c29f3e2bbf77e2747abf59b3299ba9a82c5c31e7736fdcd29befc",
+      "after": {
+        "sentence": "Hundreds joined the ___, walking together along the parade route to call for safer school crossings.",
+        "translation": "數百人參加遊行，沿著隊伍路線一起走，要求改善學校附近的行人穿越道。",
+        "reason": "題目說有一群人走固定路線，公開表達共同訴求。",
+        "reviewedOptions": [
+          [
+            "lecture",
+            "講座"
+          ],
+          [
+            "petition",
+            "請願書"
+          ],
+          [
+            "forum",
+            "座談會"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lecture",
+            "講座",
+            "講座通常是聽人演講，不是集體上街。"
+          ],
+          [
+            "petition",
+            "請願書",
+            "請願書是把訴求寫成文件；這裡描述的是人群一起走。"
+          ],
+          [
+            "forum",
+            "座談會",
+            "座談會是坐下來討論，不是沿著街道行進。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "march",
+          "齊步行進；遊行"
+        ],
+        "after": [
+          "forum",
+          "座談會"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "mode:way",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "38cca7ffa0b6e79f091a007d21c4f2dee1854df3cb51ccbf6472e86a5d3eaa78",
+      "after": {
+        "sentence": "With the roads washed out, a small ferry became their only ___ of transport.",
+        "translation": "道路被沖毀後，小渡輪成了他們唯一的交通方式。",
+        "reason": "mode of transport 指用什麼方式移動；此處是搭渡輪。",
+        "reviewedOptions": [
+          [
+            "fare",
+            "票價"
+          ],
+          [
+            "delay",
+            "延誤"
+          ],
+          [
+            "destination",
+            "目的地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "fare",
+            "票價",
+            "票價是交通工具的收費，不是交通方式。"
+          ],
+          [
+            "delay",
+            "延誤",
+            "延誤是耽擱的情形，不是一種交通方式。"
+          ],
+          [
+            "destination",
+            "目的地",
+            "目的地是要去的地方；渡輪是怎麼去。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "mode",
+          "模式；運作狀態"
+        ],
+        "after": [
+          "destination",
+          "目的地"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "capture:seize-control-or-take",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0e3435a6d32b3c27607d780c27654b04e5c099f877840c9ea44127e182f7dd3f",
+      "after": {
+        "sentence": "The keeper had to ___ the escaped hen and put it back in its pen before dark.",
+        "translation": "飼養員得捉住逃走的母雞，趕在天黑前把牠放回圍欄。",
+        "reason": "先實際抓到母雞，才有辦法把牠帶回圍欄。",
+        "reviewedOptions": [
+          [
+            "release",
+            "放走"
+          ],
+          [
+            "observe",
+            "觀察"
+          ],
+          [
+            "follow",
+            "跟隨"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "release",
+            "放走",
+            "「放走」會讓母雞離開，不是將牠帶回去。"
+          ],
+          [
+            "observe",
+            "觀察",
+            "光看著母雞，沒辦法把牠放回欄內。"
+          ],
+          [
+            "follow",
+            "跟隨",
+            "跟著母雞走不等於捉住牠。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "capture",
+          "拍下；捕捉影像"
+        ],
+        "after": [
+          "follow",
+          "跟隨"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "move:change-position",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "433a9aa17d96f10bf677b2ae6938e34735e4a95a212f6dab97b858a0486349da",
+      "after": {
+        "sentence": "Please ___ the carton from the hall to the storage room so nobody trips over it.",
+        "translation": "請把紙箱從走廊搬到儲藏室，免得有人絆倒。",
+        "reason": "從走廊搬到儲藏室，是改變紙箱的位置。",
+        "reviewedOptions": [
+          [
+            "paint",
+            "上漆"
+          ],
+          [
+            "measure",
+            "量測"
+          ],
+          [
+            "repair",
+            "修理"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "paint",
+            "上漆",
+            "把箱子上漆不會清出走廊。"
+          ],
+          [
+            "measure",
+            "量測",
+            "測量箱子不會改變箱子的位置。"
+          ],
+          [
+            "repair",
+            "修理",
+            "題目沒說箱子壞了，而是它放在走道上。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "move",
+          "搬家；搬遷"
+        ],
+        "after": [
+          "repair",
+          "修理"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "must:requirement",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "454bddd414bbec2c5bbb64fdeeff412455e4572d75a248b244ed3ad6a11f5443",
+      "after": {
+        "sentence": "The site rules say you ___ wear a helmet beyond this gate. No helmet, no entry.",
+        "translation": "工地規定，進這道門後一定要戴安全帽。不戴就不能進去。",
+        "reason": "不戴就不能進場，表示戴安全帽是硬性規定。",
+        "reviewedOptions": [
+          [
+            "might",
+            "可能"
+          ],
+          [
+            "could",
+            "可以"
+          ],
+          [
+            "would",
+            "會"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "might",
+            "可能",
+            "might 表示可能，不能表達入場規定。"
+          ],
+          [
+            "could",
+            "可以",
+            "could 表示可以做，戴安全帽在這裡不是自由選擇。"
+          ],
+          [
+            "would",
+            "會",
+            "would 通常表假設、意願或預期，不是強制要求。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "must",
+          "想必；一定是"
+        ],
+        "after": [
+          "would",
+          "會"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "natural:not-artificial",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ec8af1c6c74aa0bf3dd7f548422b16749e21fbcfa1336178142fa93a624ff549",
+      "after": {
+        "sentence": "Even with every lamp switched off, the skylight filled the stairwell with ___ light.",
+        "translation": "即使所有燈都關了，天窗仍讓自然光照滿樓梯間。",
+        "reason": "光從天窗進來，即使沒有開燈仍然有光，指自然採光。",
+        "reviewedOptions": [
+          [
+            "synthetic",
+            "合成的"
+          ],
+          [
+            "artificial",
+            "人造的"
+          ],
+          [
+            "electronic",
+            "電子的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "synthetic",
+            "合成的",
+            "合成的東西是人為製成的，這道光是從天窗進來的。"
+          ],
+          [
+            "artificial",
+            "人造的",
+            "燈全關了，這裡的光不是人造光。"
+          ],
+          [
+            "electronic",
+            "電子的",
+            "句子沒有電子裝置供光；電子的也不是天窗光的來源。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "natural",
+          "正常的；自然會有的"
+        ],
+        "after": [
+          "electronic",
+          "電子的"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "neglect:fail-to-care",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7c2fdb79dd84da9ba94f96036b3dbd507cb42e33032c3539bab3bbc517e09fa5",
+      "after": {
+        "sentence": "If you ___ the garden all summer, the weeds will choke the young bean plants.",
+        "translation": "如果整個夏天都不照料花園，雜草會蓋住剛長出來的豆苗。",
+        "reason": "雜草一直沒清，結果影響豆苗生長，是平時疏於照料。",
+        "reviewedOptions": [
+          [
+            "service",
+            "檢修"
+          ],
+          [
+            "maintain",
+            "保養"
+          ],
+          [
+            "replace",
+            "更換"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "service",
+            "檢修",
+            "檢修多用於機器，這裡說的是沒照顧花園。"
+          ],
+          [
+            "maintain",
+            "保養",
+            "保養是在照料、維持，不是任由雜草蔓延。"
+          ],
+          [
+            "replace",
+            "更換",
+            "題目沒有要換一座花園，只是提醒要照料。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "neglect",
+          "忘了做；疏忽未做"
+        ],
+        "after": [
+          "replace",
+          "更換"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "neither:not-either",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6e9d92e362debb5b8cfcebcee187b5038af80b8e5168d010e700f91c47c9dc33",
+      "after": {
+        "sentence": "The brass key and the silver key both jam in the lock. ___ of them can open the door.",
+        "translation": "銅色和銀色的鑰匙都卡在鎖裡，兩把都打不開門。",
+        "reason": "逐一試過兩把都打不開，neither 表示兩個都不行。",
+        "reviewedOptions": [
+          [
+            "both",
+            "兩者都"
+          ],
+          [
+            "each",
+            "每一個"
+          ],
+          [
+            "either",
+            "兩者中任一"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "both",
+            "兩者都",
+            "兩把都能開，和兩把都卡住矛盾。"
+          ],
+          [
+            "each",
+            "每一個",
+            "each 指每一把；整句會變成每把都能開。"
+          ],
+          [
+            "either",
+            "兩者中任一",
+            "either 在這個肯定句表示其中任一把都行，但實際兩把都打不開。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "neither",
+          "既不……也不……"
+        ],
+        "after": [
+          "either",
+          "兩者中任一"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "nice:pleasant",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d13f3ba1060ea568ef5e734364135dc7bebf3fb4b51d8f3391c22eb767b9dfb9",
+      "after": {
+        "sentence": "Lunch under the willow was ___: the food was good and we had plenty of time to chat.",
+        "translation": "在柳樹下吃午餐很愉快：東西好吃，我們也有充裕的時間聊天。",
+        "reason": "食物好吃，又有時間聊天，這裡是說整段用餐體驗很愉快。",
+        "reviewedOptions": [
+          [
+            "miserable",
+            "令人難受的"
+          ],
+          [
+            "awkward",
+            "尷尬的"
+          ],
+          [
+            "rushed",
+            "匆忙的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "miserable",
+            "令人難受的",
+            "miserable 是令人難受的，和放鬆享受相反。"
+          ],
+          [
+            "awkward",
+            "尷尬的",
+            "awkward 指尷尬，題目沒有人覺得不自在。"
+          ],
+          [
+            "rushed",
+            "匆忙的",
+            "rushed 是匆忙的，和坐在樹蔭下好好享用不符。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "nice",
+          "友善的；體貼的"
+        ],
+        "after": [
+          "rushed",
+          "匆忙的"
+        ],
+        "reason": "原本的同形選項與此題語境重疊，改成能由語境清楚排除的詞義。"
+      }
+    },
+    {
+      "id": "newspaper:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a5aa53f81b834b6cbe3e83f873e97979c726cac0c392351716694c0ca43c6c48",
+      "after": {
+        "sentence": "A ___ arrived with the morning mail; its front-page headline announced the election result.",
+        "translation": "早上的郵件送來一份報紙，頭版標題公布了選舉結果。",
+        "reason": "報紙會用頭版標題刊登新聞，例如選舉結果。",
+        "reviewedOptions": [
+          [
+            "textbook",
+            "課本"
+          ],
+          [
+            "calendar",
+            "日曆"
+          ],
+          [
+            "invoice",
+            "帳單"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "textbook",
+            "課本",
+            "課本不是用每天的頭版標題報導選舉。"
+          ],
+          [
+            "calendar",
+            "日曆",
+            "日曆顯示日期，不會有新聞頭版。"
+          ],
+          [
+            "invoice",
+            "帳單",
+            "帳單列的是應付金額，不是選舉新聞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "discharge a duty:fulfill-an-obligation",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4e6dedbca75a140defaec9272ac1807342245ea9899132f6cf34cae2cc19a933",
+      "after": {
+        "sentence": "Advisers can ___ to their clients by disclosing a conflict before recommending an investment.",
+        "translation": "顧問可以在推薦投資前先揭露利益衝突，履行對客戶的義務。",
+        "reason": "先向客戶公開利益衝突，是按規定盡到顧問的責任。",
+        "reviewedOptions": [
+          [
+            "evade an obligation",
+            "逃避義務"
+          ],
+          [
+            "neglect a responsibility",
+            "忽略責任"
+          ],
+          [
+            "refuse to carry out a duty",
+            "拒絕執行職責"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "evade an obligation",
+            "逃避義務",
+            "逃避義務是想辦法不做；題目說顧問已主動揭露。"
+          ],
+          [
+            "neglect a responsibility",
+            "忽略責任",
+            "忽略責任會什麼都不說，這裡已先告知。"
+          ],
+          [
+            "refuse to carry out a duty",
+            "拒絕執行職責",
+            "拒絕履行是明說不做，不是事前向客戶交代。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "no extra charge:no-additional-fee",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ca1e10aa81fd289bb957103f6ae3e67ebea461248a331959fe47638d4597d560",
+      "after": {
+        "sentence": "Our warranty covers the entire repair, including installation of a new cable at ___.",
+        "translation": "保固涵蓋整項維修，連安裝新線也不另外收費。",
+        "reason": "entire repair 包含安裝新線，表示這一項不用再付錢。",
+        "reviewedOptions": [
+          [
+            "an additional fee",
+            "額外費用"
+          ],
+          [
+            "a larger surcharge",
+            "更高的附加費"
+          ],
+          [
+            "double the price",
+            "兩倍價格"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "an additional fee",
+            "額外費用",
+            "保固既然已涵蓋安裝，就沒有額外費用。"
+          ],
+          [
+            "a larger surcharge",
+            "更高的附加費",
+            "新線安裝已含在原服務，不會再加收更高的附加費。"
+          ],
+          [
+            "double the price",
+            "兩倍價格",
+            "保固涵蓋的項目不用再付雙倍價錢。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "no extra charge:no-additional-fee",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "9489d85bd5f3ca8e977cfbe6193c0568bf185ed7747211a34ed3347cb1a80e98",
+      "after": {
+        "sentence": "The tour guide's admission was already covered by the group ticket, so the guide entered at ___.",
+        "translation": "團體票已經包含導遊的門票，所以導遊入場不用另外付錢。",
+        "reason": "團體票已含導遊門票，導遊不用再買票。",
+        "reviewedOptions": [
+          [
+            "an additional fee",
+            "額外費用"
+          ],
+          [
+            "a larger surcharge",
+            "更高的附加費"
+          ],
+          [
+            "double the price",
+            "兩倍價格"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "an additional fee",
+            "額外費用",
+            "已包含門票，不是另外向導遊收費。"
+          ],
+          [
+            "a larger surcharge",
+            "更高的附加費",
+            "沒有再收附加費，遑論提高附加費。"
+          ],
+          [
+            "double the price",
+            "兩倍價格",
+            "導遊不必再買一張票，更不必付雙倍。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mom:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7952fe07970fd6d80c997372b3a3570adb10fa1f1538951f6a5bed9d85ebc18f",
+      "after": {
+        "sentence": "My ___ made pancakes for breakfast. She calls me her eldest child, and my siblings call her “Mama.”",
+        "translation": "我媽媽做了鬆餅當早餐。她說我是她最大的孩子，我的兄弟姊妹都叫她「媽」。",
+        "reason": "她是說話者和兄弟姊妹共同的媽媽；mom 是日常的美式稱呼。",
+        "reviewedOptions": [
+          [
+            "aunt",
+            "阿姨"
+          ],
+          [
+            "sister",
+            "姊妹"
+          ],
+          [
+            "niece",
+            "姪女或外甥女"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "aunt",
+            "阿姨",
+            "阿姨不是這裡稱說話者為自己大孩子的人。"
+          ],
+          [
+            "sister",
+            "姊妹",
+            "姊妹與說話者是同輩，不是題目中的家長。"
+          ],
+          [
+            "niece",
+            "姪女或外甥女",
+            "姪女或外甥女比說話者低一輩，不是這裡大家叫「媽」的人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mom:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0c878b1236e3d09e68f7b51d80f31efa9565aa46311fdc4786314a4b305507f5",
+      "after": {
+        "sentence": "The school form asks for my mother's name, so I write in the name of my ___.",
+        "translation": "學校表格要我填母親的姓名，所以我填媽媽的名字。",
+        "reason": "mother 是母親，mom 是意思相同的美式口語。",
+        "reviewedOptions": [
+          [
+            "aunt",
+            "阿姨"
+          ],
+          [
+            "sister",
+            "姊妹"
+          ],
+          [
+            "niece",
+            "姪女或外甥女"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "aunt",
+            "阿姨",
+            "阿姨不是表格指定的母親。"
+          ],
+          [
+            "sister",
+            "姊妹",
+            "姊妹和母親是不同的親屬。"
+          ],
+          [
+            "niece",
+            "姪女或外甥女",
+            "姪女或外甥女不是自己的母親。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "month:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "36417dff9ffe51eb7a773eb5c9f435c03bf9c63a10c789f0444292038313ade6",
+      "after": {
+        "sentence": "Our rented studio is ours from June 1 until July 1, a full calendar ___.",
+        "translation": "從六月一日到七月一日，這間租來的工作室都歸我們用，整整一個月。",
+        "reason": "從六月一日到七月一日是完整的一個曆月。",
+        "reviewedOptions": [
+          [
+            "week",
+            "星期"
+          ],
+          [
+            "day",
+            "天"
+          ],
+          [
+            "year",
+            "年"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "week",
+            "星期",
+            "六月一日到七月一日超過一週。"
+          ],
+          [
+            "day",
+            "天",
+            "起訖隔了約三十天，不只一天。"
+          ],
+          [
+            "year",
+            "年",
+            "只從六月到七月，沒有跨滿一年。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "monthly:every-month",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d0d46c8bf95c696e43c314504f1336e16bcab0464f6b18a926d005eccfcf5b5d",
+      "after": {
+        "sentence": "The storage company bills us once a month, and the ___ fee comes out of our account on the tenth.",
+        "translation": "倉儲公司每月收一次費，月費固定在十日從帳戶扣款。",
+        "reason": "once a month 指每個月一次，因此是按月收的費用。",
+        "reviewedOptions": [
+          [
+            "weekly",
+            "每週的"
+          ],
+          [
+            "yearly",
+            "每年的"
+          ],
+          [
+            "daily",
+            "每日的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "weekly",
+            "每週的",
+            "每週一次比題幹說的每月一次頻繁。"
+          ],
+          [
+            "yearly",
+            "每年的",
+            "不是每年才扣一次，而是每月十日扣款。"
+          ],
+          [
+            "daily",
+            "每日的",
+            "不是每天扣款，而是每個月固定一天。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "most:greatest-number",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1a96a22faeb658405f731002251b0e2048222b20e385e8688f817e3e3fc7cff9",
+      "after": {
+        "sentence": "Eighteen of the twenty seats were occupied when we got there, so ___ of the chairs were already taken.",
+        "translation": "我們到的時候，二十個座位裡有十八個已經有人坐，也就是大多數的椅子都有人坐了。",
+        "reason": "十八比二十的一半還多，指大多數。",
+        "reviewedOptions": [
+          [
+            "few",
+            "很少幾個"
+          ],
+          [
+            "none",
+            "沒有"
+          ],
+          [
+            "most",
+            "最；程度最高地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "few",
+            "很少幾個",
+            "十八個座位在二十個之中不是少數。"
+          ],
+          [
+            "none",
+            "沒有",
+            "十八個座位有人，不是完全沒有。"
+          ],
+          [
+            "most",
+            "最；程度最高地",
+            "這裡不是最高程度的『最』，而是指椅子的數量超過半數。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mother:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ab336c62fce97f040f5ffeb0e20fe5c3bfc536dcdd67a12e6f0f1f338e809ab9",
+      "after": {
+        "sentence": "His ___ waved from the doorway while his dad called out, “Your mom and I will be here when you get back.”",
+        "translation": "他的媽媽在門口揮手，爸爸則喊著：「你回來時，我跟你媽都會在這裡。」",
+        "reason": "爸爸稱門口的人為 your mom，指他的母親。",
+        "reviewedOptions": [
+          [
+            "daughter",
+            "女兒"
+          ],
+          [
+            "cousin",
+            "表親或堂親"
+          ],
+          [
+            "grandfather",
+            "祖父"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "daughter",
+            "女兒",
+            "女兒是他的下一代，不是爸爸口中的『你媽』。"
+          ],
+          [
+            "cousin",
+            "表親或堂親",
+            "表親或堂親與他同輩，不是題目中的家長。"
+          ],
+          [
+            "grandfather",
+            "祖父",
+            "祖父是爺爺，和爸爸口中的媽媽不是同一個親屬稱謂。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "take apart:disassemble-into-pieces",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "145d68ddf1e4e62ab35f1b93d794e4ee379f2cabce610b7eae6bc02f41c29630",
+      "after": {
+        "sentence": "The fan won't fit through the hatch as one piece, so unplug it before you ___ the whole thing and pass the pieces up one by one.",
+        "translation": "風扇整台搬不過小開口，所以先拔掉插頭，再把整台拆開，把零件一件一件從開口遞上去。",
+        "reason": "只能逐件搬運，要先把整台設備拆成零件。",
+        "reviewedOptions": [
+          [
+            "plug in",
+            "插上電源"
+          ],
+          [
+            "set up",
+            "安裝好"
+          ],
+          [
+            "wipe down",
+            "擦拭表面"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "plug in",
+            "插上電源",
+            "plug in 是插上插頭，題幹反而先要求拔插頭。"
+          ],
+          [
+            "set up",
+            "安裝好",
+            "set up 是組裝或裝好，這裡需要把整台拆成幾件。"
+          ],
+          [
+            "wipe down",
+            "擦拭表面",
+            "擦拭不會讓風扇分成能各自通過開口的小零件。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lean against the wall:rest-on-wall-for-support",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c62b35078a835df774ec8dc3f0c335dc3f3fb20781cb7e19101612536a803f46",
+      "after": {
+        "sentence": "There are no chairs, but you can ___ and stay upright with your back resting on it.",
+        "translation": "這裡沒有椅子，不過可以把背靠在牆上，先站著休息。",
+        "reason": "背靠實體牆面，身體仍維持站姿。",
+        "reviewedOptions": [
+          [
+            "stand without support",
+            "不靠支撐地站著"
+          ],
+          [
+            "lie on the floor",
+            "躺在地板上"
+          ],
+          [
+            "step away from the wall",
+            "離開牆邊"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "stand without support",
+            "不靠支撐地站著",
+            "題幹明說背部要有支撐，不是空站。"
+          ],
+          [
+            "lie on the floor",
+            "躺在地板上",
+            "躺在地板上會失去題幹要求的站姿。"
+          ],
+          [
+            "step away from the wall",
+            "離開牆邊",
+            "背要接觸牆，並不是從牆邊離開。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "space:arrange-at-intervals",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4184586bf506f8ac3b83475c5b698587296dc84beb4fd59a08da4fab3f86522d",
+      "after": {
+        "sentence": "The nursery worker used a ruler to ___ the seedlings evenly in the tray before covering their roots.",
+        "translation": "育苗場員工用尺把幼苗等距排在盤裡，然後才蓋住根部。",
+        "reason": "space 在這裡是把幼苗隔開並等距排列。育苗員用尺來維持相同的間距，題目並未指定公尺數。",
+        "reviewedOptions": [
+          [
+            "remove",
+            "移走"
+          ],
+          [
+            "stack",
+            "堆疊"
+          ],
+          [
+            "crowd together",
+            "擠在一起"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "remove",
+            "移走",
+            "移走是把幼苗拿離育苗盤，不是按間距擺放。"
+          ],
+          [
+            "stack",
+            "堆疊",
+            "堆疊是上下疊放，不是量好每株之間的距離。"
+          ],
+          [
+            "crowd together",
+            "擠在一起",
+            "把幼苗擠在一起與用尺留出規律間距相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "housekeep:manage-household-chores",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "cbbeaeb36453bfa44a28bedbeeda65fdd724b20f55e92f55ecf8c20d175d7e0f",
+      "after": {
+        "sentence": "As the family's only cleaner, she used to ___ on Thursdays, washing clothes and putting fresh sheets on the beds.",
+        "translation": "她是那戶人家唯一的清潔人員，以前每週四去料理家務，幫忙洗衣和換床單。",
+        "reason": "housekeep 是較少見的動詞，這裡指替人料理清潔、洗衣和更換床單等家務。一般更常說 do the housekeeping。",
+        "reviewedOptions": [
+          [
+            "babysit",
+            "照顧小孩"
+          ],
+          [
+            "garden",
+            "整理花園"
+          ],
+          [
+            "shop",
+            "購物"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "babysit",
+            "照顧小孩",
+            "照顧小孩的重點是看顧孩子；這裡列的是清掃、衣物和床單。"
+          ],
+          [
+            "garden",
+            "整理花園",
+            "整理花園主要在戶外；題目列的是室內家務。"
+          ],
+          [
+            "shop",
+            "購物",
+            "購物是採買物品，題目沒提到採買。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jam:get-stuck-or-block",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "86ae0643ea8946c362f118ab27e4c56729664e26bae76a3b88930f0abb3e41ca",
+      "after": {
+        "sentence": "Wet paper can ___ the printer.",
+        "translation": "潮濕的紙會讓印表機卡住。",
+        "reason": "潮濕的紙可能堵住印表機的進紙機件，讓紙張無法繼續送入。jam 在這裡是使機器卡住。",
+        "reviewedOptions": [
+          [
+            "float",
+            "漂浮"
+          ],
+          [
+            "vanish",
+            "消失"
+          ],
+          [
+            "jam",
+            "塞車"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "float",
+            "漂浮",
+            "漂浮不表示堵住印表機的機件。"
+          ],
+          [
+            "vanish",
+            "消失",
+            "消失是看不見或不見了，不是紙堵在進紙機件裡。"
+          ],
+          [
+            "jam",
+            "塞車",
+            "塞車是 jam 的另一個名詞義；這裡空格是動詞，指紙張讓機器卡住。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "write off:record-as-a-financial-loss",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "dbe88695de3ddb15b71717c597ddbdc0b3eeb5c6f4d0e9169c0dbeb48f058779",
+      "after": {
+        "sentence": "The board voted to ___ the old loan as uncollectible.",
+        "translation": "董事會投票決定把那筆收不回的舊貸款沖銷。",
+        "reason": "as uncollectible 表示這筆貸款已被認定收不回來；董事會決定把它從可收款項中沖銷。",
+        "reviewedOptions": [
+          [
+            "pay back",
+            "償還"
+          ],
+          [
+            "take out",
+            "取得（貸款）"
+          ],
+          [
+            "write off",
+            "斷定沒希望；認定不值得再考慮"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "pay back",
+            "償還",
+            "償還是把欠的款項付回去，但此處已認定這筆錢收不回。"
+          ],
+          [
+            "take out",
+            "取得（貸款）",
+            "取得貸款是新借款；董事會處理的是一筆原有且收不回的貸款。"
+          ],
+          [
+            "write off",
+            "斷定沒希望；認定不值得再考慮",
+            "此處處理的是正式帳務，不是口頭認定某件事沒有希望。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "run down:criticize-unduly",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "af8d38c0baee55afb5b99ebcd2b7d0769c2860203c504cc88aa08537f41a12d7",
+      "after": {
+        "sentence": "It's unfair to ___ the staff by calling them incompetent when you haven't even seen them work.",
+        "translation": "你連員工怎麼工作都沒看過，就說他們沒能力、貶低他們，這不公平。",
+        "reason": "說還沒看過表現的員工沒能力，是在貶低人，而不是提出有根據的評語。",
+        "reviewedOptions": [
+          [
+            "praise",
+            "稱讚"
+          ],
+          [
+            "thank",
+            "感謝"
+          ],
+          [
+            "run down",
+            "逐漸耗盡（電力）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "praise",
+            "稱讚",
+            "說員工沒能力是負面評價，不是稱讚。"
+          ],
+          [
+            "thank",
+            "感謝",
+            "這不是對員工表達感謝，而是在否定他們的能力。"
+          ],
+          [
+            "run down",
+            "逐漸耗盡（電力）",
+            "逐漸耗盡是用於電力等事物的同字義，不指評論員工能力。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "set aside:nullify-an-official-decision",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3690e39b467b89b58f0e85f90d18a5d3cb927d8c4bd8ebbfa769939543508251",
+      "after": {
+        "sentence": "If a judge was not authorized to hear the case, a higher court can ___ her ruling so that it no longer has legal effect.",
+        "translation": "如果法官無權審理該案，上級法院可以撤銷她的裁定，使裁定失去法律效力。",
+        "reason": "set aside 在這裡指撤銷一項裁定。題幹明說撤銷後它不再具有法律效力。",
+        "reviewedOptions": [
+          [
+            "uphold",
+            "維持"
+          ],
+          [
+            "enforce",
+            "執行"
+          ],
+          [
+            "set aside",
+            "留出；保留以備使用；把……暫放一旁"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "uphold",
+            "維持",
+            "維持原裁定通常使其繼續有效，和失去效力相反。"
+          ],
+          [
+            "enforce",
+            "執行",
+            "執行是按裁定內容辦理，並不是使裁定失效。"
+          ],
+          [
+            "set aside",
+            "留出；保留以備使用；把……暫放一旁",
+            "暫放一旁只是不立即處理，不能使裁定從法律上失效。"
+          ]
+        ]
+      }
+    }
+  ]
+}
