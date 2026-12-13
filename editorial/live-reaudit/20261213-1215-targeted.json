@@ -1,0 +1,385 @@
+{
+  "version": "live1215",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "on campus:at-or-within-school-grounds",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "359ca3ceb364d241c9b62a77792492fb482c1dd900c0fc16b9b637773703ad4d",
+      "after": {
+        "sentence": "The dorm and the dining hall are both ___, inside the main gate of the school.",
+        "translation": "宿舍和餐廳都在校園內，就在校門裡面。",
+        "reason": "inside the main gate 表示兩處設施都在校門內，也就是在校園裡。",
+        "reviewedOptions": [
+          [
+            "off campus",
+            "在校外"
+          ],
+          [
+            "across town",
+            "在城鎮另一頭"
+          ],
+          [
+            "outside the school gates",
+            "在校門外"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "off campus",
+            "在校外",
+            "off campus 是校外，和兩處設施都在校門裡相反。"
+          ],
+          [
+            "across town",
+            "在城鎮另一頭",
+            "across town 指城鎮的另一頭，題幹定位的是校門內。"
+          ],
+          [
+            "outside the school gates",
+            "在校門外",
+            "outside the school gates 是校門外，和 inside the main gate 方向相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "page by page:one-page-at-a-time",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3d5c747cb765a026293dba452211778394716218f1e79b861ae5784ac138041d",
+      "after": {
+        "sentence": "I looked for the missing picture ___, turning every page of the album in order.",
+        "translation": "我把相簿依序一頁一頁翻過去，尋找那張不見的照片。",
+        "reason": "為了找照片，說話者按順序一頁一頁翻相簿。",
+        "reviewedOptions": [
+          [
+            "all in one stack",
+            "整疊一次放入"
+          ],
+          [
+            "two pages at a time",
+            "一次兩頁"
+          ],
+          [
+            "just the first page",
+            "只掃第一頁"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "all in one stack",
+            "整疊一次放入",
+            "整疊一次處理不是逐頁翻相簿。"
+          ],
+          [
+            "two pages at a time",
+            "一次兩頁",
+            "題幹說把每一頁依序翻過，不是一次翻兩頁。"
+          ],
+          [
+            "just the first page",
+            "只掃第一頁",
+            "找照片時翻遍相簿，不只看第一頁。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "short answer:brief-written-response",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2add3873ba515d6901ec153fabd486d997d1945b6aee5948395bf833e19f366c",
+      "after": {
+        "sentence": "The teacher asked for a ___ of no more than two sentences about the ending.",
+        "translation": "老師要我們用不超過兩句話簡答故事的結尾。",
+        "reason": "老師要求最多兩句，重點是自己寫出簡短的回答，不是一定只能寫一句。",
+        "reviewedOptions": [
+          [
+            "long essay",
+            "長篇作文"
+          ],
+          [
+            "full-page report",
+            "整頁報告"
+          ],
+          [
+            "multiple-choice selection",
+            "選擇題所選的選項"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "long essay",
+            "長篇作文",
+            "長篇作文超過老師給的兩句上限。"
+          ],
+          [
+            "full-page report",
+            "整頁報告",
+            "整頁報告和只要一兩句的要求不合。"
+          ],
+          [
+            "multiple-choice selection",
+            "選擇題所選的選項",
+            "題幹要求用句子回答，不是從選項中選一個。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "runner:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5035b92c33c05d805b6fb5e240ac62b3a4d890eb6a4ca39f6817125b38be9f81",
+      "after": {
+        "sentence": "The fastest ___ in the race crossed the finish line in record time.",
+        "translation": "比賽中跑得最快的選手以破紀錄的成績衝過終點。",
+        "reason": "比賽中衝過終點的是參賽跑者。",
+        "reviewedOptions": [
+          [
+            "spectator",
+            "觀眾"
+          ],
+          [
+            "photographer",
+            "攝影師"
+          ],
+          [
+            "cashier",
+            "收銀員"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "spectator",
+            "觀眾",
+            "觀眾在旁觀看，不是這裡計時的參賽者。"
+          ],
+          [
+            "photographer",
+            "攝影師",
+            "攝影師的工作是拍攝比賽，不是以跑步成績衝線。"
+          ],
+          [
+            "cashier",
+            "收銀員",
+            "收銀員處理付款，和這場比賽的完賽時間無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poetess:woman-poet-dated",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "002bb10ecf7ebf3ad4d12c43b45b5a507ded090939bd1ff1b81c76d690166bdd",
+      "after": {
+        "sentence": "In an old biography about the poems she published, the author calls her a ___.",
+        "translation": "一本舊傳記介紹她發表過的詩，並以舊稱「女詩人」稱呼她。",
+        "reason": "題幹談的是她發表的詩，poetess 是對女性詩人的舊稱；現代通常直接用 poet。",
+        "reviewedOptions": [
+          [
+            "painter",
+            "畫家"
+          ],
+          [
+            "novelist",
+            "小說家"
+          ],
+          [
+            "editor",
+            "編輯"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "painter",
+            "畫家",
+            "畫家主要創作繪畫，題幹的作品是詩。"
+          ],
+          [
+            "novelist",
+            "小說家",
+            "小說家寫小說，題幹談的是她發表的詩。"
+          ],
+          [
+            "editor",
+            "編輯",
+            "編輯負責整理或審閱稿件，不是題幹提到的作者身分。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lust:very-strong-desire",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "27c2ff6ed05d21fe39bb9b36ae7a57a97c3f6ee83c36b06587c6e177548a38c3",
+      "after": {
+        "sentence": "The story follows his ___ for power: he will betray even a close friend to become governor.",
+        "translation": "故事描寫他對權力的貪求：為了當上州長，他甚至會背叛好友。",
+        "reason": "他為了取得權力不惜背叛好友，表示渴求極強，而不只是普通的興趣。",
+        "reviewedOptions": [
+          [
+            "disregard",
+            "漠視"
+          ],
+          [
+            "respect",
+            "敬重"
+          ],
+          [
+            "disdain",
+            "不屑"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "disregard",
+            "漠視",
+            "disregard 是漠視；他非常在乎自己能不能拿到權力。"
+          ],
+          [
+            "respect",
+            "敬重",
+            "respect 是敬重；他想掌權，並不是對權力表示敬意。"
+          ],
+          [
+            "disdain",
+            "不屑",
+            "disdain 是不屑；他不惜背叛好友去追求權力，並沒有看不起它。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "insurance:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4b1d1a14a25e308d792b9c26d84d9af579ba172184f2de2c54b069a0cb32028d",
+      "after": {
+        "sentence": "She checked whether her travel ___ would reimburse her for the hotel if the trip was canceled for a covered reason.",
+        "translation": "她想確認，如果旅程因保單承保的原因取消，旅遊保險會不會補償飯店費用。",
+        "reason": "如果取消原因在承保範圍，這項保障就可能補償飯店費用。",
+        "reviewedOptions": [
+          [
+            "reservation",
+            "預訂"
+          ],
+          [
+            "membership",
+            "會員資格"
+          ],
+          [
+            "itinerary",
+            "行程表"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reservation",
+            "預訂",
+            "訂房只是保留房間，題幹問的是哪一項保障會依承保原因補償。"
+          ],
+          [
+            "membership",
+            "會員資格",
+            "會員資格本身不等於這裡所說的旅行取消保障。"
+          ],
+          [
+            "itinerary",
+            "行程表",
+            "行程表記錄旅遊安排，不會補償已付的飯店費用。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "insubordinately:in-defiance-of-authority",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "68f6166e5128db10ce3d4afc5dbf91089088e998700368e9edb79b1994606149",
+      "after": {
+        "sentence": "He answered ___, openly refusing to follow the supervisor's direct order.",
+        "translation": "他回話時公然抗命，直接拒絕照主管的命令做。",
+        "reason": "openly refusing to follow the supervisor's direct order 表示公然違抗上級指令。",
+        "reviewedOptions": [
+          [
+            "obediently",
+            "順從地"
+          ],
+          [
+            "politely",
+            "客氣地"
+          ],
+          [
+            "quietly",
+            "安靜地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "obediently",
+            "順從地",
+            "他公開拒絕照做，和順從正好相反。"
+          ],
+          [
+            "politely",
+            "客氣地",
+            "是否客氣是說話態度，這裡的線索是他違抗指令。"
+          ],
+          [
+            "quietly",
+            "安靜地",
+            "安靜描述音量或動靜，不表示拒絕服從主管。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "devaluation:official-reduction-in-a-currencys-exchange-value",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "7c8695f8d0de9b5d35857ba55af97e0859de53eda3ae28aa1b13f6d91c599d46",
+      "after": {
+        "sentence": "Unlike a decline in a market-determined rate, this was an official reduction in the currency's fixed value: a ___.",
+        "translation": "這不是市場使匯率下跌，而是官方調低貨幣原先固定的兌換價值，也就是官方貶值。",
+        "reason": "固定的兌換價值由官方下調，這是 devaluation，和市場波動造成的貶值不同。",
+        "reviewedOptions": [
+          [
+            "revaluation",
+            "官方調高幣值"
+          ],
+          [
+            "inflation",
+            "物價通膨"
+          ],
+          [
+            "budget surplus",
+            "預算盈餘"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "revaluation",
+            "官方調高幣值",
+            "revaluation 在這題是官方調高幣值，方向相反。"
+          ],
+          [
+            "inflation",
+            "物價通膨",
+            "通膨是普遍物價上漲，不是官方調低固定匯價。"
+          ],
+          [
+            "budget surplus",
+            "預算盈餘",
+            "預算盈餘是政府收入高於支出，和調整貨幣兌換價值不同。"
+          ]
+        ]
+      }
+    }
+  ]
+}
