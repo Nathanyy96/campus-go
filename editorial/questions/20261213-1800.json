@@ -1,0 +1,674 @@
+[
+  {
+    "id": "rental-counter-main-20261213-1800",
+    "senseId": "rental counter:main",
+    "meaning": {
+      "sentence": "We took our booking number to the ___ and picked up the van keys.",
+      "translation": "我們帶著預訂編號到租車櫃檯領取廂型車鑰匙。",
+      "reason": "領租用車鑰匙；其他選項：ticket gate：驗票口不會憑預約交鑰匙；baggage carousel：轉盤送行李，不辦取車；information screen：螢幕不是交鑰匙的櫃檯。"
+    },
+    "cloze": {
+      "sentence": "The sign directed customers collecting hired cars to the ___ in the arrivals hall.",
+      "translation": "標示引導要取租用車輛的顧客前往入境大廳的租車櫃檯。",
+      "reason": "辦理租車取車的櫃檯；其他選項：ticket gate：租車取車不是驗票；baggage carousel：取的是租車，不是行李；information screen：題目要前往辦理服務的櫃檯。"
+    },
+    "other": [
+      [
+        "ticket gate",
+        "驗票口"
+      ],
+      [
+        "baggage carousel",
+        "行李轉盤"
+      ],
+      [
+        "information screen",
+        "資訊螢幕"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "rental-period-main-20261213-1800",
+    "senseId": "rental period:main",
+    "meaning": {
+      "sentence": "The ___ was three days, from Tuesday morning to Friday morning.",
+      "translation": "租用期間是三天，從星期二早上到星期五早上。",
+      "reason": "從開始到約定歸還的時段；其他選項：rental fee：費用用金額表示，不是三天；mileage cap：里程上限量距離；vehicle size：大小不是開始到結束的時段。"
+    },
+    "cloze": {
+      "sentence": "Our booking began at noon, and the ___ lasted until the van was due back the following evening.",
+      "translation": "預約從中午開始，租用期間到隔天晚上應還廂型車時結束。",
+      "reason": "不是金額或里程；其他選項：rental fee：應還的時間決定租期終點，不是費用本身；mileage cap：里程與隔天晚上無關；vehicle size：車輛大小不會持續到某時。"
+    },
+    "other": [
+      [
+        "rental fee",
+        "租用費用"
+      ],
+      [
+        "mileage cap",
+        "里程上限"
+      ],
+      [
+        "vehicle size",
+        "車輛大小"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "additional-driver-main-20261213-1800",
+    "senseId": "additional driver:main",
+    "meaning": {
+      "sentence": "Since both of us planned to take a turn behind the wheel, I listed Ari as an ___.",
+      "translation": "因為我們兩人都打算輪流開車，我把艾瑞登記為額外駕駛人。",
+      "reason": "額外登記在租約上的開車者；其他選項：unregistered passenger：乘客並不負責輪流開車；return agent：服務人員不一定加入這趟行程；ticket inspector：驗票員不是租約登記的駕駛。"
+    },
+    "cloze": {
+      "sentence": "The form lists Mei as the main renter and Jo as an ___ permitted to drive the car too.",
+      "translation": "表格把小美列為主要承租人，小喬則是另外登記、也能駕駛這輛車的人。",
+      "reason": "不是單純乘客；其他選項：unregistered passenger：題目明說喬獲准開車；return agent：喬是租約內的人，不是受理還車的人員；ticket inspector：驗票不等於具備租車駕駛資格。"
+    },
+    "other": [
+      [
+        "unregistered passenger",
+        "未登記的乘客"
+      ],
+      [
+        "return agent",
+        "還車服務人員"
+      ],
+      [
+        "ticket inspector",
+        "驗票員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "unlimited-mileage-main-20261213-1800",
+    "senseId": "unlimited mileage:main",
+    "meaning": {
+      "sentence": "The example contract offered ___, with no limit on the distance the car could travel.",
+      "translation": "範例合約提供不限里程，不限制車輛行駛距離。",
+      "reason": "沒有最高可開距離；其他選項：a daily mileage limit：里程上限本身就是限制；a fixed route：固定路線會限制行程；a distance surcharge：附加費不是取消距離上限。"
+    },
+    "cloze": {
+      "sentence": "The map showed many possible detours; with ___ included, none would count against a distance allowance.",
+      "translation": "地圖上有不少可以繞去看看的景點；租車不限里程，這些繞路都不會用掉任何里程額度。",
+      "reason": "加開不會撞到里程限制；其他選項：a daily mileage limit：額外長途仍不受距離限制；a fixed route：路線可加長，不是固定；a distance surcharge：題目說不限距離，沒說超額收費。"
+    },
+    "other": [
+      [
+        "a daily mileage limit",
+        "每日里程上限"
+      ],
+      [
+        "a fixed route",
+        "固定路線"
+      ],
+      [
+        "a distance surcharge",
+        "里程附加費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "mileage-cap-main-20261213-1800",
+    "senseId": "mileage cap:main",
+    "meaning": {
+      "sentence": "The ___ was two hundred kilometers, the most the sample contract allowed.",
+      "translation": "範例合約的里程上限是兩百公里。",
+      "reason": "租約允許的最大距離；其他選項：fuel level：油量不以可開的公里上限表示；daily rental price：租金是費用；return deadline：期限以時間表示。"
+    },
+    "cloze": {
+      "sentence": "Before choosing the longer road, we compared the total driving distance with the ___ listed on the booking.",
+      "translation": "改走較遠道路前，我們把總行駛距離和預約單上的里程上限相比。",
+      "reason": "與總路程比較的上限；其他選項：fuel level：遠路增加的是里程而非油表本身；daily rental price：租金不是距離基準；return deadline：期限用日期時間，不用公里。"
+    },
+    "other": [
+      [
+        "fuel level",
+        "油量"
+      ],
+      [
+        "daily rental price",
+        "每日租金"
+      ],
+      [
+        "return deadline",
+        "還車期限"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "excess-mileage-charge-main-20261213-1800",
+    "senseId": "excess mileage charge:main",
+    "meaning": {
+      "sentence": "The renter drove beyond the included distance and received an ___.",
+      "translation": "承租人開超過內含里程，因此被收取超額里程費。",
+      "reason": "超過約定距離而加收的款項；其他選項：advance deposit：押金在租用前支付，不因超里程產生；extra-driver fee：費用不是因多登記駕駛；overnight parking charge：停車費和開太遠無關。"
+    },
+    "cloze": {
+      "sentence": "The sample bill labels the amount for the extra sixty kilometers as an ___.",
+      "translation": "範例帳單把多出的六十公里所收款項標為超額里程費。",
+      "reason": "不是里程上限本身；其他選項：advance deposit：題目對應多開的六十公里；extra-driver fee：沒有多加駕駛人的情節；overnight parking charge：費用按額外距離，不是停放時間。"
+    },
+    "other": [
+      [
+        "advance deposit",
+        "預付押金"
+      ],
+      [
+        "extra-driver fee",
+        "額外駕駛費"
+      ],
+      [
+        "overnight parking charge",
+        "過夜停車費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "after-hours-drop-off-main-20261213-1800",
+    "senseId": "after-hours drop-off:main",
+    "meaning": {
+      "sentence": "Our fictional depot offered ___, so we returned the car after the office had closed.",
+      "translation": "這間虛構據點提供非營業時段還車，因此辦公室關門後我們仍能還車。",
+      "reason": "在門市關閉後歸還車；其他選項：morning pickup：題目是關門後還車；regular-hours return：已關門，不是正常時段；an extension request：實際有還車，沒說延長。"
+    },
+    "cloze": {
+      "sentence": "Since the play ended at midnight, the group scheduled ___ instead of waiting for the rental office to reopen.",
+      "translation": "戲演到半夜才結束，大家安排在非營業時間還車，不必等租車櫃檯再次開門。",
+      "reason": "不是早到取車；其他選項：morning pickup：半夜還車不是早上取車；regular-hours return：樣本標的是營業時間外；an extension request：不是申請延後原歸還期限。"
+    },
+    "other": [
+      [
+        "morning pickup",
+        "早上取車"
+      ],
+      [
+        "regular-hours return",
+        "正常營業時段還車"
+      ],
+      [
+        "an extension request",
+        "申請延長租期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "fuel-policy-main-20261213-1800",
+    "senseId": "fuel policy:main",
+    "meaning": {
+      "sentence": "The ___ explains whether renters must refill the tank before returning the car.",
+      "translation": "加油規定說明承租人還車前是否必須加油。",
+      "reason": "關於取還車油量及相關費用的規定；其他選項：mileage cap：里程上限不說油箱是否要補滿；age requirement：年齡與加油無關；seat layout：座位配置不是租約的油量規則。"
+    },
+    "cloze": {
+      "sentence": "I checked the sample agreement's ___ to see how much fuel the van was supposed to have at return.",
+      "translation": "我查看範例租約的油量與加油規定，確認廂型車還車時應有多少油。",
+      "reason": "查還車油量要求；其他選項：mileage cap：要查的是油箱內應剩多少；age requirement：年齡不提供油量資訊；seat layout：座位不是還車用油規定。"
+    },
+    "other": [
+      [
+        "mileage cap",
+        "里程上限"
+      ],
+      [
+        "age requirement",
+        "年齡要求"
+      ],
+      [
+        "seat layout",
+        "座位配置"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "full-to-full-fuel-policy-main-20261213-1800",
+    "senseId": "full-to-full fuel policy:main",
+    "meaning": {
+      "sentence": "The booking slip described a ___: both the outgoing and incoming fuel readings must show a full tank.",
+      "translation": "預約單上寫的是滿油取還規定：取車時、還車時的油量都得是滿格。",
+      "reason": "交車滿油、還車也滿油；其他選項：return-empty policy：空油交還與滿油相反；prepaid fuel option：付費方式不等於兩端都滿；no-return-fuel rule：不限制便不用滿油。"
+    },
+    "cloze": {
+      "sentence": "In the practice scenario, the car arrives with a full tank and must go back just as full under a ___.",
+      "translation": "練習情境中，交來的是滿油車，依滿油取還規定，還車也必須同樣加滿。",
+      "reason": "兩端同一要求；其他選項：return-empty policy：要求回去一樣滿，並非空油；prepaid fuel option：文中沒提先付油費；no-return-fuel rule：題目明確限定還車油量。"
+    },
+    "other": [
+      [
+        "return-empty policy",
+        "空油還車規定"
+      ],
+      [
+        "prepaid fuel option",
+        "預付油費選項"
+      ],
+      [
+        "no-return-fuel rule",
+        "不限制還車油量的規定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "refueling-fee-main-20261213-1800",
+    "senseId": "refueling fee:main",
+    "meaning": {
+      "sentence": "When staff added fuel on the customer's behalf, the sample bill included a ___.",
+      "translation": "工作人員代顧客補油後，範例帳單列了一筆代加油費。",
+      "reason": "由出租方補油才收的費用；其他選項：cleaning charge：代補的是油，不是清潔；parking fine：這不是停車違規；late return fee：題目未提還車晚。"
+    },
+    "cloze": {
+      "sentence": "Under the sample agreement, the price table lists a ___ for customers who ask the branch to refill the tank for them.",
+      "translation": "範例租約的價目表列有代為補油的費用，適用於請門市人員幫忙加油的顧客。",
+      "reason": "不是顧客自己加油；其他選項：cleaning charge：帳單項目支付補油，不是清洗；parking fine：公司不是因違停加收；late return fee：補油可以發生在準時還車後。"
+    },
+    "other": [
+      [
+        "cleaning charge",
+        "清潔費"
+      ],
+      [
+        "parking fine",
+        "停車罰款"
+      ],
+      [
+        "late return fee",
+        "逾時還車費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "vehicle-condition-report-main-20261213-1800",
+    "senseId": "vehicle condition report:main",
+    "meaning": {
+      "sentence": "Before accepting the car, we recorded a cracked mirror on the ___.",
+      "translation": "取車前，我們在車況紀錄表上記下後視鏡有裂痕。",
+      "reason": "用表單登記車輛外觀及狀況；其他選項：fuel receipt：收據記付費，不是鏡面裂痕；passenger list：乘客名單不記車況；route map：地圖指路，不記損傷。"
+    },
+    "cloze": {
+      "sentence": "The assessor compared a fresh scratch with the marks already shown on the ___.",
+      "translation": "檢查人員把新刮痕和車況紀錄表上原有的記號做比較。",
+      "reason": "對照原有損傷；其他選項：fuel receipt：加油收據不會列出先前刮痕；passenger list：人名不是車身外觀；route map：地圖上的記號指地點，而非車上刮痕。"
+    },
+    "other": [
+      [
+        "fuel receipt",
+        "加油收據"
+      ],
+      [
+        "passenger list",
+        "乘客名單"
+      ],
+      [
+        "route map",
+        "路線圖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "pre-existing-damage-main-20261213-1800",
+    "senseId": "pre-existing damage:main",
+    "meaning": {
+      "sentence": "The clerk recorded the dent as ___ before handing over the keys.",
+      "translation": "店員交出鑰匙前，先把凹痕記為原有損傷。",
+      "reason": "交車前就有損傷；其他選項：recent cleaning：凹痕不是清潔情形；a new collision：沒有說當時撞車；routine wear after return：凹痕在交鑰匙前已有。"
+    },
+    "cloze": {
+      "sentence": "The cracked mirror was already documented when we collected the car, so it counted as ___.",
+      "translation": "取車時就已記下後視鏡裂痕，所以算取車前的原有損傷。",
+      "reason": "裂痕在取車時已有紀錄；其他選項：recent cleaning：裂痕不是清潔紀錄；a new collision：裂痕已先記下，不是新撞出來；routine wear after return：還沒還車就已記錄。"
+    },
+    "other": [
+      [
+        "recent cleaning",
+        "最近清潔"
+      ],
+      [
+        "a new collision",
+        "新發生的碰撞"
+      ],
+      [
+        "routine wear after return",
+        "還車後的自然磨耗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "return-bay-main-20261213-1800",
+    "senseId": "return bay:main",
+    "meaning": {
+      "sentence": "The map guided drivers to the ___, where an agent would collect the rented vehicle after they parked.",
+      "translation": "地圖引導駕駛前往還車車格，停好後就會有服務人員來接收租用的車。",
+      "reason": "還車時指定停放處；其他選項：fuel island：交還鑰匙不是加油；showroom entrance：入口不是還車停放處；staff parking area：顧客並非員工。"
+    },
+    "cloze": {
+      "sentence": "The sign says the ___ is reserved for vehicles customers are bringing back.",
+      "translation": "告示寫著還車車格只供顧客歸還的車輛停放。",
+      "reason": "只有待還車輛可停；其他選項：fuel island：告示指定歸還車輛，不是加油；showroom entrance：此處用於停車歸還，並非進展間；staff parking area：使用者是還車的顧客。"
+    },
+    "other": [
+      [
+        "fuel island",
+        "加油區"
+      ],
+      [
+        "showroom entrance",
+        "展間入口"
+      ],
+      [
+        "staff parking area",
+        "員工停車區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "extend-the-rental-main-20261213-1800",
+    "senseId": "extend the rental:main",
+    "meaning": {
+      "sentence": "Our trip is taking longer than expected, so we'd like to ___.",
+      "translation": "行程比預期久，我們想延長租期。",
+      "reason": "把原本租期往後延；其他選項：cancel the rental：還需要繼續使用，不會取消；return it early：行程變長，不是要提前還；change the rented model：沒有提出換車。"
+    },
+    "cloze": {
+      "sentence": "Rather than give the bicycle back tomorrow, we asked to ___ until Saturday.",
+      "translation": "我們不想明天還自行車，而是要求把租期延到星期六。",
+      "reason": "歸還日期延後；其他選項：cancel the rental：星期六以前仍要租用；return it early：星期六比明天晚；change the rented model：改的是歸還時間，不是車種。"
+    },
+    "other": [
+      [
+        "cancel the rental",
+        "取消租用"
+      ],
+      [
+        "return it early",
+        "提早歸還"
+      ],
+      [
+        "change the rented model",
+        "更換租用車款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "rental-fleet-main-20261213-1800",
+    "senseId": "rental fleet:main",
+    "meaning": {
+      "sentence": "All the small vans in the ___ were booked for the weekend.",
+      "translation": "出租車隊裡的小型廂型車週末全被預訂了。",
+      "reason": "指所有供出租的車；其他選項：employee roster：被預訂的是車，不是員工；service manual：手冊不是可出租的車；customer waiting list：候補的是顧客，不是廂型車。"
+    },
+    "cloze": {
+      "sentence": "By buying twenty more cars to hire out, the company expanded its ___ to eighty vehicles.",
+      "translation": "公司再買二十輛車供出租，車隊因此增到八十輛。",
+      "reason": "數量增加的是出租車；其他選項：employee roster：八十輛是車的數量，不是員工人數；service manual：增加的是車，不是手冊內容；customer waiting list：統計單位是車輛，不是顧客。"
+    },
+    "other": [
+      [
+        "employee roster",
+        "員工名冊"
+      ],
+      [
+        "service manual",
+        "維修手冊"
+      ],
+      [
+        "customer waiting list",
+        "顧客候補名單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "courtesy-car-main-20261213-1800",
+    "senseId": "courtesy car:main",
+    "meaning": {
+      "sentence": "The service desk listed a ___ as a temporary perk for customers whose own vehicles were in the workshop.",
+      "translation": "服務櫃檯列出一項臨時服務：顧客自己的車在修理廠時，可以借用代步車。",
+      "reason": "修車期間借來代步；其他選項：display model：借來要開，不是拿來展覽；tow truck：不是用來拖吊原車；permanent replacement：只有修理期間暫用。"
+    },
+    "cloze": {
+      "sentence": "The mechanic lent Nina a ___ to use until her repaired hatchback was ready.",
+      "translation": "技師借妮娜一輛代步車，讓她等自家掀背車修好前能出門。",
+      "reason": "原車修好就不再用；其他選項：display model：妮娜實際使用車輛，不是來看展示車；tow truck：借車是為了日常代步；permanent replacement：原車修好後可取回。"
+    },
+    "other": [
+      [
+        "display model",
+        "展示車"
+      ],
+      [
+        "tow truck",
+        "拖吊車"
+      ],
+      [
+        "permanent replacement",
+        "永久替代品"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "space-saver-spare-main-20261213-1800",
+    "senseId": "space-saver spare:main",
+    "meaning": {
+      "sentence": "The notice said the ___ was narrower than a standard wheel and for temporary use only.",
+      "translation": "告示寫著，臨時小備胎比標準車輪窄，只供暫用。",
+      "reason": "尺寸較小，供臨時替代；其他選項：full-size spare：告示明說比標準車輪窄；wheel cover：輪圈蓋不能替代車輪；tire pressure gauge：胎壓計是量測工具。"
+    },
+    "cloze": {
+      "sentence": "The diagram shows a ___ tucked under the floor instead of a full-size replacement wheel.",
+      "translation": "圖上顯示底板下藏著一個臨時小備胎，不是全尺寸的替換車輪。",
+      "reason": "不是全尺寸備胎；其他選項：full-size spare：明說非全尺寸；wheel cover：藏的是替換車輪，不是外蓋；tire pressure gauge：胎壓計不會替換車輪。"
+    },
+    "other": [
+      [
+        "full-size spare",
+        "全尺寸備胎"
+      ],
+      [
+        "wheel cover",
+        "輪圈蓋"
+      ],
+      [
+        "tire pressure gauge",
+        "胎壓計"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "parcel-shelf-main-20261213-1800",
+    "senseId": "parcel shelf:main",
+    "meaning": {
+      "sentence": "A scarf lay on the ___ above the luggage at the back of the hatchback.",
+      "translation": "一條圍巾放在掀背車後方行李上面那塊置物板上。",
+      "reason": "置物板在行李上方；其他選項：load floor：底板位在行李下方；dashboard：儀表板不在後行李區；door pocket：圍巾放在板上，不在車門槽裡。"
+    },
+    "cloze": {
+      "sentence": "The removable panel spanning the luggage area behind the rear seats is the ___.",
+      "translation": "橫跨後座後方行李區的可拆板是後行李區置物板。",
+      "reason": "它橫跨後座後方的行李區；其他選項：load floor：底板不是橫在貨物上方的板；dashboard：儀表板在車前方；door pocket：車門置物格不會橫跨行李區。"
+    },
+    "other": [
+      [
+        "load floor",
+        "貨物空間底板"
+      ],
+      [
+        "dashboard",
+        "儀表板"
+      ],
+      [
+        "door pocket",
+        "車門置物格"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "fold-the-rear-seats-down-main-20261213-1800",
+    "senseId": "fold the rear seats down:main",
+    "meaning": {
+      "sentence": "The sales rep demonstrated how to ___, moving the backrests from upright to nearly flat.",
+      "translation": "業務示範怎麼放倒後座椅背，把椅背從直立的位置往前放到幾乎平躺。",
+      "reason": "放倒後座椅背騰出空間；其他選項：raise the backrests：示範時把椅背往前放，並非豎起；shut the cargo door：是在改變椅背角度，不是關貨物門；adjust the mirrors：後視鏡角度跟椅背無關。"
+    },
+    "cloze": {
+      "sentence": "The ladder can't fit with the backrests upright; we'll need to ___ before loading it.",
+      "translation": "後座椅背立著時放不下梯子，得先把它們放倒才能裝。",
+      "reason": "立著的椅背會擋住長梯；其他選項：raise the backrests：問題就是椅背直立；shut the cargo door：要把梯子放入而非先關門；adjust the mirrors：調鏡子不改變後座空間。"
+    },
+    "other": [
+      [
+        "raise the backrests",
+        "豎起椅背"
+      ],
+      [
+        "shut the cargo door",
+        "關上貨物門"
+      ],
+      [
+        "adjust the mirrors",
+        "調整後視鏡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "load-floor-main-20261213-1800",
+    "senseId": "load floor:main",
+    "meaning": {
+      "sentence": "The crates rested directly on the ___ inside the truck.",
+      "translation": "板條箱直接放在貨車的貨物空間底板上。",
+      "reason": "指車內貨物區的底面；其他選項：parcel shelf：後置物板在行李區上方；window ledge：箱子不位在窗邊；roof panel：車頂不在箱子下面。"
+    },
+    "cloze": {
+      "sentence": "The rubber sheet covers the ___, the bottom surface that supports all the cargo.",
+      "translation": "橡膠片覆著貨物空間底板，也就是承托貨物的底面。",
+      "reason": "底板直接承托貨物；其他選項：parcel shelf：題目指定底面；window ledge：窗臺不是車內載貨的底面；roof panel：車頂板不承托車內貨物。"
+    },
+    "other": [
+      [
+        "parcel shelf",
+        "後行李區置物板"
+      ],
+      [
+        "window ledge",
+        "窗臺"
+      ],
+      [
+        "roof panel",
+        "車頂板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  },
+  {
+    "id": "cargo-tie-down-point-main-20261213-1800",
+    "senseId": "cargo tie-down point:main",
+    "meaning": {
+      "sentence": "The label calls the fixed loop beside the crate a ___.",
+      "translation": "標籤將板條箱旁的固定環稱為貨物繫固點。",
+      "reason": "可繫物的固定環；其他選項：door handle：固定環不是開門用的；window latch：裝置不負責扣住窗戶；loose packing strap：環不是可拿起的帶子。"
+    },
+    "cloze": {
+      "sentence": "The van diagram shows a ___ where a strap attaches to hold the freight still.",
+      "translation": "貨車示意圖標出貨物繫固點，可接上束帶，使貨物不移動。",
+      "reason": "束帶接在這個固定點上；其他選項：door handle：車門把手用於開門；window latch：窗扣功能是固定窗戶；loose packing strap：束帶連到固定點，本身不等於固定點。"
+    },
+    "other": [
+      [
+        "door handle",
+        "車門把手"
+      ],
+      [
+        "window latch",
+        "車窗扣鎖"
+      ],
+      [
+        "loose packing strap",
+        "鬆開的包裝束帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2f71fad5f01475c529eb823a2608b4fb36b10965"
+    }
+  }
+]
