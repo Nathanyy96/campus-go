@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===21152&&groups.size===18368&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===21211&&groups.size===18413&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 42614 questions render and grade both incorrect and correct selections',()=>{
+test('all 42732 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +119,7 @@ test('all 42614 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,42614);
+  assert.equal(n,42732);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -1019,4 +1019,32 @@ test('2026-12-13 19:00 audit preserves grading and explains every actually visib
     assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+sibling.zh+'）：'));
   }
   assert.equal(rows.length,157);assert.equal(n,130);assert.ok(questionCount>=42614);
+});
+
+test('2026-12-13 21:00 approved pairs explain the three visible distractors and preserve previous answers',async()=>{
+  const rows=JSON.parse(await readFile(new URL('./editorial/reviews/20261213-2100.json',import.meta.url),'utf8'));
+  const all=new Map(words.map(w=>[senseKey(w),w]));
+  for(const r of rows){
+    if(r.status==='held'){assert.equal(all.has(r.senseId),false,r.senseId);continue;}
+    const w=all.get(r.senseId);assert.ok(w,r.senseId);
+    const c=contexts(w).find(x=>x.pairId===r.qid);assert.ok(c,r.qid);
+    assert.equal(w.studyExamples.length,2,r.qid);
+    for(const mode of ['meaning','cloze']){
+      const options=choicesFor(w,mode,c),col=mode==='meaning'?1:0,item=c.quiz[mode];
+      assert.equal(item.sentence.split('___').length,2,r.qid);
+      assert.equal(new Set(options.map(o=>o[col])).size,4,r.qid);
+      assert.deepEqual(options.filter(o=>o[0]===w.word),[[w.word,w.zh]],r.qid);
+      for(let j=0;j<3;j++){
+        const swap=mode==='meaning'&&options[j+1][1]!==c.other[j][1];
+        assert.ok(item.reason.includes(swap?'同詞另一義（'+options[j+1][1]+'）：':c.other[j][0]+'：'),r.qid);
+      }
+    }
+  }
+  for(const oldID of ['reach:arrive-at-or-extend-to','burn out:become-exhausted-after-prolonged-overwork','come on:urge-someone-to-hurry-or-make-an-effort']){
+    const w=all.get(oldID),c=contexts(w)[0],opts=choicesFor(w,'meaning',c);
+    assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'),oldID);
+    assert.deepEqual(opts[0],[w.word,w.zh],oldID);
+  }
+  assert.equal(rows.length,60);
+  assert.equal(questionCount,42614+2*rows.filter(r=>r.status!=='held').length);
 });
