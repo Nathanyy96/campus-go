@@ -1,0 +1,847 @@
+{
+  "version": "live1415",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "one-way street:one-way-street",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "26ecf6ea119ae7db979b548971b58d9cdf1ebb591238e92c4747f93ee628c817",
+      "after": {
+        "sentence": "Larch Lane is a ___. A driver can go east along it, but to head west a driver must take a different street.",
+        "translation": "落葉松巷是單行道。車可以沿著這條巷子往東開，但要往西就得改走別條路。",
+        "reason": "路上車輛只能往東，不能反向往西，所以這是單行道。",
+        "reviewedOptions": [
+          [
+            "two-way street",
+            "雙向道路"
+          ],
+          [
+            "parking lot",
+            "停車場"
+          ],
+          [
+            "dead-end alley",
+            "死巷"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "two-way street",
+            "雙向道路",
+            "雙向道路允許車輛朝兩個方向行駛，但這裡只准往東。"
+          ],
+          [
+            "parking lot",
+            "停車場",
+            "題目在說巷內行車方向，不在說停放車輛的場地。"
+          ],
+          [
+            "dead-end alley",
+            "死巷",
+            "死巷是前方不通；本題是不能逆向，並沒有說巷子到了盡頭就沒出口。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "take shelter:go-somewhere-protected",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "23d6b61a19b52ca3112f71a28a46a45d07bf0739f00d309106401adab452e70a",
+      "after": {
+        "sentence": "When the rain suddenly came down, we ran to ___ in a covered bus stop.",
+        "translation": "雨突然下大時，我們跑到有頂棚的候車亭躲雨。",
+        "reason": "雨突然下大，他們跑進有頂棚的候車亭，是為了找個遮雨的地方。",
+        "reviewedOptions": [
+          [
+            "stay in the open",
+            "待在露天處"
+          ],
+          [
+            "remain exposed",
+            "繼續暴露在外"
+          ],
+          [
+            "head into the hailstorm",
+            "迎著冰雹走去"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "stay in the open",
+            "待在露天處",
+            "待在露天處沒有遮蔽物，跟跑到候車亭裡不同。"
+          ],
+          [
+            "remain exposed",
+            "繼續暴露在外",
+            "繼續暴露在外等於沒有躲雨，正好與題幹動作相反。"
+          ],
+          [
+            "head into the hailstorm",
+            "迎著冰雹走去",
+            "題幹下的是大雨，不是冰雹；往冰雹裡走也不是找地方躲。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "get the door:hold-a-door-open-for-someone",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2ee5acef9d46ce30d9b15a75cab1651865dc5e87f022214112c113e6aa1a306e",
+      "after": {
+        "sentence": "I could ___ for the teacher so she didn't have to put her books down to open it.",
+        "translation": "我可以幫老師扶住門，這樣她就不用為了開門而放下書。",
+        "reason": "老師雙手得拿著書，所以說話的人幫忙開門讓她通過；不是聽見有人敲門而去應門。",
+        "reviewedOptions": [
+          [
+            "lock the door",
+            "把門鎖上"
+          ],
+          [
+            "close the door",
+            "把門關上"
+          ],
+          [
+            "get the door",
+            "去應門"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lock the door",
+            "把門鎖上",
+            "鎖門會讓老師更難進去，不會省去她開門的動作。"
+          ],
+          [
+            "close the door",
+            "把門關上",
+            "把門關上並不能幫老師通過。"
+          ],
+          [
+            "get the door",
+            "去應門",
+            "此處是幫老師開門，沒有說門外有人按鈴或敲門要人應門。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "running water:water-flowing",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d7d34690dfd6c1f9b68765a0be18ab76e9697bc2ab08e9d385305aa4e3ba6bb0",
+      "after": {
+        "sentence": "At the mountain stream I held my sandy hands in ___, letting the current carry the grit away.",
+        "translation": "我在山溪裡把沾沙的手放進流水中，讓水流把沙粒沖走。",
+        "reason": "山溪本身的水流把沙帶走；這裡強調水正在流動，不是在說有沒有接通供水管線。",
+        "reviewedOptions": [
+          [
+            "still water",
+            "不流動的水"
+          ],
+          [
+            "a dry towel",
+            "乾毛巾"
+          ],
+          [
+            "running water",
+            "自來水；可由管線供應的水"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "still water",
+            "不流動的水",
+            "靜止的水沒有題幹所說的水流，不能順流帶走沙粒。"
+          ],
+          [
+            "a dry towel",
+            "乾毛巾",
+            "乾毛巾可以擦拭，但不是把手放進溪水讓水流沖洗。"
+          ],
+          [
+            "running water",
+            "自來水；可由管線供應的水",
+            "題幹是天然山溪，沒有水龍頭或供水管線；這裡不指自來水供應。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wash off:remove-by-washing",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0ff3ba18c65d686c0310cea43ef9a420c12ab94db2644a5d8523a6b130294b05",
+      "after": {
+        "sentence": "Use a little soap to ___ the grease on your fingers before you touch the paper.",
+        "translation": "碰紙前用一點肥皂把手指上的油洗掉。",
+        "reason": "這裡用肥皂把手指上的油洗掉。油污是被洗掉的東西，說的是人主動清洗。",
+        "reviewedOptions": [
+          [
+            "spread out",
+            "攤開"
+          ],
+          [
+            "paint over",
+            "用油漆蓋住"
+          ],
+          [
+            "wash off",
+            "（污漬、顏料）一洗就掉"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "spread out",
+            "攤開",
+            "把油攤開只會把它分散，沒有從手指上去除。"
+          ],
+          [
+            "paint over",
+            "用油漆蓋住",
+            "用油漆覆蓋只是遮住，並不是用肥皂把油洗掉。"
+          ],
+          [
+            "wash off",
+            "（污漬、顏料）一洗就掉",
+            "這個選項指痕跡自己一洗就掉；本句是人用肥皂去除油污，後面還有受詞 the grease。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "unusually:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "aad4929ae28e4c6b17969c9e2ffa63977120b9f02abec8cc2f3cfa3cd7908ce3",
+      "after": {
+        "sentence": "No one expected the office to be this quiet on a weekday; it was ___ quiet, since most staff had unexpectedly been called to another building.",
+        "translation": "沒人想到辦公室在平日會這麼安靜；多數員工臨時被叫到另一棟大樓，辦公室安靜得不尋常。",
+        "reason": "不是平日常態，大家也事前沒料到。",
+        "reviewedOptions": [
+          [
+            "typically",
+            "照常地"
+          ],
+          [
+            "predictably",
+            "如預料地"
+          ],
+          [
+            "habitually",
+            "習慣性地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "typically",
+            "照常地",
+            "平常不會這麼安靜，不是典型情況。"
+          ],
+          [
+            "predictably",
+            "如預料地",
+            "題目特別說沒人料到，並非可預測。"
+          ],
+          [
+            "habitually",
+            "習慣性地",
+            "臨時調動，並不表示每天都有這個習慣。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "balloon:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d206ac7fffa29932ad47962b557603b0598b0c0554250d9fcceb258a1437c94a",
+      "after": {
+        "sentence": "She blew air into the yellow ___ and tied its rubber neck before hanging it over the gate.",
+        "translation": "她把黃色氣球吹飽，在橡膠氣嘴打個結，再把它掛到門上方。",
+        "reason": "能吹進空氣、再把彈性氣嘴打結的是氣球。",
+        "reviewedOptions": [
+          [
+            "lantern",
+            "燈籠"
+          ],
+          [
+            "flag",
+            "旗幟"
+          ],
+          [
+            "kite",
+            "風箏"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lantern",
+            "燈籠",
+            "燈籠不靠往橡膠氣嘴吹氣打結來撐開。"
+          ],
+          [
+            "flag",
+            "旗幟",
+            "旗幟是布面，不需要吹氣。"
+          ],
+          [
+            "kite",
+            "風箏",
+            "普通風箏靠風和牽線升起，不是把氣嘴打結的橡膠囊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bean:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5f2604478c0c01929de87a8d9e617a0255300ec7801dd8958be75a054dd0287d",
+      "after": {
+        "sentence": "I took a dried kidney ___ from a pod and watched it sprout in the jar.",
+        "translation": "我從豆莢取出一顆乾腰豆，看著它在玻璃罐裡發芽。",
+        "reason": "kidney bean 是腰豆；題目明說種子從豆莢取出。",
+        "reviewedOptions": [
+          [
+            "nut",
+            "堅果"
+          ],
+          [
+            "berry",
+            "漿果"
+          ],
+          [
+            "leaf",
+            "葉片"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "nut",
+            "堅果",
+            "kidney nut 不是本題從豆莢取出的腰豆。"
+          ],
+          [
+            "berry",
+            "漿果",
+            "漿果是果實，此處要的是從豆莢中取出的豆子。"
+          ],
+          [
+            "leaf",
+            "葉片",
+            "葉片不是題目剛從豆莢取出、可在罐中發芽的種子。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "contend:assert-that-a-claim-is-true",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "36c7d52c5a248e361f74d6fbc1826c65b59415783dedf95b0380e57892da18c9",
+      "after": {
+        "sentence": "The authors ___ that reduced service caused longer queues; they explicitly defend that claim against the critics.",
+        "translation": "作者主張，服務減少導致排隊時間變長；他們明確為這項主張辯護，回應批評。",
+        "reason": "作者提出並為因果主張辯護。",
+        "reviewedOptions": [
+          [
+            "deny",
+            "否認"
+          ],
+          [
+            "ignore",
+            "不理會"
+          ],
+          [
+            "withdraw",
+            "撤回"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "deny",
+            "否認",
+            "作者沒有否認因果，反而努力證成它。"
+          ],
+          [
+            "ignore",
+            "不理會",
+            "作者沒有不理會主張，而是明確提出並辯護。"
+          ],
+          [
+            "withdraw",
+            "撤回",
+            "作者沒有撤回說法，反而回應批評以支持它。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "time-honored:long-standing-and-respected",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3785bc1db0c5c1d904cd5ac4c20d6c5864666aaf06716c1be20ff225bc7cdbef",
+      "after": {
+        "sentence": "For more than a century the town has proudly opened the race with a brass bell, a ___ tradition.",
+        "translation": "一百多年來，鎮上都以敲銅鐘宣布比賽開始，並以這項由來已久的傳統為榮。",
+        "reason": "代代沿用且引以為榮，重點是悠久而受珍視。",
+        "reviewedOptions": [
+          [
+            "experimental",
+            "實驗性的"
+          ],
+          [
+            "short-lived",
+            "短暫的"
+          ],
+          [
+            "newly invented",
+            "剛發明的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "experimental",
+            "實驗性的",
+            "延續百年並受珍視，不是在試驗新的作法。"
+          ],
+          [
+            "short-lived",
+            "短暫的",
+            "傳了一百多年，不是短暫流行。"
+          ],
+          [
+            "newly invented",
+            "剛發明的",
+            "已有一百多年，並非剛創立。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "raunchily:in-a-crude-or-sexually-suggestive-way",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3153134d5dd9e5bc6bf6ef0f064196fcc683158f86e34eb26b5498d48eab205e",
+      "after": {
+        "sentence": "The critic called the dialogue ___ funny because its humor relied on rude language and sexual innuendo.",
+        "translation": "評論人說這些對白粗俗但好笑，因為笑點出自粗話和性暗示。",
+        "reason": "靠粗話和性暗示製造笑點，說的是粗俗、帶性暗示的幽默方式。",
+        "reviewedOptions": [
+          [
+            "innocently",
+            "天真地"
+          ],
+          [
+            "quietly",
+            "安靜地"
+          ],
+          [
+            "formally",
+            "正式地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "innocently",
+            "天真地",
+            "不是不帶暗示的天真笑點，而是明說有性暗示。"
+          ],
+          [
+            "quietly",
+            "安靜地",
+            "線索是內容粗俗，並未涉及音量。"
+          ],
+          [
+            "formally",
+            "正式地",
+            "粗話和性暗示不是在形容正式的說話方式。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arrest:detention-by-authorities",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c4a14e3ab08530bb0f50395fb921a98b5cba76b9bf0e6d23dfd285b7ef9910c7",
+      "after": {
+        "sentence": "Before the trial, the judge asked whether the police had grounds for the ___ that put the suspect in custody.",
+        "translation": "審判前，法官詢問警方逮捕並拘留嫌疑人是否有正當依據。",
+        "reason": "警方先把嫌疑人拘留；這裡問的是把人帶走的逮捕行動是否有依據。",
+        "reviewedOptions": [
+          [
+            "acquittal",
+            "無罪宣判"
+          ],
+          [
+            "verdict",
+            "裁決"
+          ],
+          [
+            "release",
+            "釋放"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "acquittal",
+            "無罪宣判",
+            "無罪宣判是法院判定無罪，不是警方拘留嫌疑人的行動。"
+          ],
+          [
+            "verdict",
+            "裁決",
+            "裁決是審理後作出的決定；題幹關心的是審判前警方的行動。"
+          ],
+          [
+            "release",
+            "釋放",
+            "釋放是讓人離開拘留，題幹說的是把人拘留。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "invitation:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "fa78a1e48d7908333bfec915c0629eb3645eda2f0a636b21ded32e9a76b6d2fa",
+      "after": {
+        "sentence": "His ___ asked us to confirm whether we could attend the ceremony and included a map to the hall.",
+        "translation": "他寄來的邀請函附上會場地圖，請我們回覆是否能出席典禮。",
+        "reason": "信裡請人確認能否出席典禮，是在邀請對方參加。",
+        "reviewedOptions": [
+          [
+            "receipt",
+            "收據"
+          ],
+          [
+            "warning",
+            "警告"
+          ],
+          [
+            "apology",
+            "道歉"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "receipt",
+            "收據",
+            "收據是付款或收款的憑證，不是請人回覆能否出席的通知。"
+          ],
+          [
+            "warning",
+            "警告",
+            "警告是提醒危險或後果，題幹沒有危險，也沒有要求避開典禮。"
+          ],
+          [
+            "apology",
+            "道歉",
+            "道歉是為先前的事表達歉意，題幹則是詢問能否參加。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "involve:include",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "325a6efee03c7ab739a0e28f9f0eaf846f9309d076ace33a8dbe87af97617b63",
+      "after": {
+        "sentence": "Even a short visit to the reserve will ___ crossing a shallow stream, so plan to wear shoes that can get wet.",
+        "translation": "就算只在保護區待一下，也得涉過一條淺溪，記得穿不怕弄濕的鞋。",
+        "reason": "鞋可能會濕，因為涉水是這趟行程必經的一段。",
+        "reviewedOptions": [
+          [
+            "avoid",
+            "避開"
+          ],
+          [
+            "prevent",
+            "防止"
+          ],
+          [
+            "forbid",
+            "禁止"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "avoid",
+            "避開",
+            "avoid 指避開；要提醒鞋會濕，是因為得穿過溪水，不是繞開。"
+          ],
+          [
+            "prevent",
+            "防止",
+            "prevent 指阻止；題幹要人為過溪做好準備，不是說不讓人過溪。"
+          ],
+          [
+            "forbid",
+            "禁止",
+            "forbid 指禁止；題幹沒有禁令，反而提醒過溪時要穿合適的鞋。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "item:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "bce175ee240da9d8b7f9273d212f6cc4f0cadea7cd4d4ca4ae3cebc0d9701982",
+      "after": {
+        "sentence": "After checking out, Leila matched every individual ___ on the receipt to a separate product in her grocery bag.",
+        "translation": "結帳後，蕾拉逐一核對收據上的各個品項，確認每個品項都對應到購物袋裡的一樣商品。",
+        "reason": "收據上的每一筆各對應一樣商品，所以這裡指個別品項。",
+        "reviewedOptions": [
+          [
+            "subtotal",
+            "小計"
+          ],
+          [
+            "discount",
+            "折扣"
+          ],
+          [
+            "signature",
+            "簽名"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "subtotal",
+            "小計",
+            "小計是把好幾筆金額加起來，不是一項商品。"
+          ],
+          [
+            "discount",
+            "折扣",
+            "折扣是從價格扣掉的金額，不是購物袋中的另一樣商品。"
+          ],
+          [
+            "signature",
+            "簽名",
+            "簽名用來確認身分或交易，不是收據上列出的商品。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "join:become-member",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "52fa334295618b6a52b36e12e3aa1917b94cc1254ad66f971e2f654f1ce81a70",
+      "after": {
+        "sentence": "They invited me to ___ the choir as a new singer and gave me a copy of next week's rehearsal schedule.",
+        "translation": "他們邀請我加入合唱團當新團員，還給了我下週的排練表。",
+        "reason": "身分是參加排練的新歌手，所以是加入合唱團成為團員。",
+        "reviewedOptions": [
+          [
+            "leave",
+            "退出"
+          ],
+          [
+            "sponsor",
+            "贊助"
+          ],
+          [
+            "join",
+            "接合；連接"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "leave",
+            "退出",
+            "退出是離開團體，和當新團員相反。"
+          ],
+          [
+            "sponsor",
+            "贊助",
+            "贊助是提供金錢或其他支持，不表示要作為歌手參加排練。"
+          ],
+          [
+            "join",
+            "接合；連接",
+            "題目沒有要把兩個物件接起來，而是讓一個人加入團體。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "joke:speak-humorously",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2568e5f0e957c3214a96e52fc555da4ab20c9f686b4f551ab25b87760c22db86",
+      "after": {
+        "sentence": "I like to ___ with my cousins and see who can make everyone laugh first.",
+        "translation": "我喜歡跟表親開玩笑，看誰先把大家逗笑。",
+        "reason": "比的是誰先逗笑大家，表示說笑而不是抱怨或爭執。",
+        "reviewedOptions": [
+          [
+            "argue",
+            "爭辯"
+          ],
+          [
+            "complain",
+            "抱怨"
+          ],
+          [
+            "joke",
+            "笑話；玩笑"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "argue",
+            "爭辯",
+            "argue 指爭辯；這裡的目的是逗笑大家，不是在爭誰說得對。"
+          ],
+          [
+            "complain",
+            "抱怨",
+            "complain 指抱怨，題幹沒有要表達不滿。"
+          ],
+          [
+            "joke",
+            "笑話；玩笑",
+            "joke 在 to 後面是動詞；「笑話、玩笑」是它作名詞時的意思。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jump:sudden-rise",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c853729a2f9dbb689e77818d28d33160211e4fc1a1044926bf8ae406c958d459",
+      "after": {
+        "sentence": "There was a sharp ___ in ticket sales after the singer added a second show, from 300 tickets to 550 in a day.",
+        "translation": "歌手加開第二場後，門票銷量在一天內從 300 張增加到 550 張，明顯跳升。",
+        "reason": "a sharp ___ 需要名詞；銷量一天內由 300 增至 550，表示短時間大幅增加。",
+        "reviewedOptions": [
+          [
+            "decline",
+            "下降"
+          ],
+          [
+            "stabilize",
+            "穩定"
+          ],
+          [
+            "jump",
+            "跳；躍"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "decline",
+            "下降",
+            "decline 指下降，但這裡的門票銷量從 300 增至 550。"
+          ],
+          [
+            "stabilize",
+            "穩定",
+            "stabilize 是趨於穩定，題幹卻顯示銷量在一天內大幅變動。"
+          ],
+          [
+            "jump",
+            "跳；躍",
+            "這裡講的是售票數字，不是人或動物向上跳的動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jump:sudden-rise",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "90c98872c111cd4ec223c8c7ce468f9dd0f79c1b8fb747ebac56cbd16d38cd03",
+      "after": {
+        "sentence": "The library saw a sudden ___ in new memberships when it opened on Sundays, with registrations rising from 18 to 46 in the first week.",
+        "translation": "圖書館開始星期日開館後，新會員數一下子增多，第一週的登記人數從 18 人升到 46 人。",
+        "reason": "a sudden ___ 要填名詞，登記數從 18 升到 46 是突然增加。",
+        "reviewedOptions": [
+          [
+            "decline",
+            "下降"
+          ],
+          [
+            "stabilize",
+            "穩定"
+          ],
+          [
+            "vanish",
+            "消失"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "decline",
+            "下降",
+            "decline 指下滑，但人數是由 18 增至 46。"
+          ],
+          [
+            "stabilize",
+            "穩定",
+            "stabilize 是趨於穩定，題目描述開放後登記數明顯變動。"
+          ],
+          [
+            "vanish",
+            "消失",
+            "vanish 是消失；這裡不但還有登記，數量也比原本多。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kind:considerate",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8b8e3d76e2045052826915a4cdc281c6347ffab297c63406b21fac279c76c702",
+      "after": {
+        "sentence": "It was ___ of you to call and offer to bring groceries while I was sick.",
+        "translation": "我生病時，你特地打電話來，還說可以幫我買東西，真貼心。",
+        "reason": "對方主動打電話，還願意在說話的人生病時幫忙買東西，這是體貼的舉動。",
+        "reviewedOptions": [
+          [
+            "rude",
+            "無禮的"
+          ],
+          [
+            "selfish",
+            "自私的"
+          ],
+          [
+            "kind",
+            "種類；類別"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "rude",
+            "無禮的",
+            "rude 指無禮；這通電話是主動關心並提出幫忙。"
+          ],
+          [
+            "selfish",
+            "自私的",
+            "selfish 指只顧自己；提出替病人採買是在照顧對方。"
+          ],
+          [
+            "kind",
+            "種類；類別",
+            "kind 在 it was ___ of you to 的結構裡作形容詞，這裡不是名詞「種類」。"
+          ]
+        ]
+      }
+    }
+  ]
+}
