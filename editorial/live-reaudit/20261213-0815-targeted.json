@@ -1,0 +1,722 @@
+{
+  "version": "live0815",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "watch the gap:step-over-space-safely",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bae0411e661bd45a78460f7f2c8f8e0d0f92eb564052d9c26612b1b94a97ede3",
+      "after": {
+        "sentence": "The guard looked down at the space between the curved platform and the steps of the train and called, “___.”",
+        "translation": "站務員低頭看了一下彎曲月台和列車踏階間的空隙，喊道：「小心腳下的空隙。」",
+        "reason": "提醒乘客注意月台與車門踏階之間的空隙。",
+        "reviewedOptions": [
+          [
+            "head upstairs",
+            "上樓"
+          ],
+          [
+            "watch your bag",
+            "注意你的包包"
+          ],
+          [
+            "wait for the next train",
+            "等下一班車"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "head upstairs",
+            "上樓",
+            "站務員是在月台邊提醒乘客腳下有空隙，不是要他們上樓。"
+          ],
+          [
+            "watch your bag",
+            "注意你的包包",
+            "這句是防止包包遺失，和腳下空隙無關。"
+          ],
+          [
+            "wait for the next train",
+            "等下一班車",
+            "這是在提醒怎麼安全上車，並沒有叫乘客等下一班。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "watch the gap:step-over-space-safely",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "bf7d4e4bdf0cdce43895a3791c70ac2f4a829e392bf56980b27a2810910a3f54",
+      "after": {
+        "sentence": "The bottom step ends well short of the floating dock. ___ so your foot doesn't land in the water.",
+        "translation": "最下面的踏階離浮動碼頭還有一段空隙。小心腳下，別一腳踩進水裡。",
+        "reason": "線索是踏階和碼頭沒有接上，兩者間的空隙需要跨過。",
+        "reviewedOptions": [
+          [
+            "take off your coat",
+            "脫下外套"
+          ],
+          [
+            "follow the signs",
+            "跟著指標走"
+          ],
+          [
+            "push the door open",
+            "把門推開"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "take off your coat",
+            "脫下外套",
+            "脫外套不能避免踩進踏階與碼頭之間的水裡。"
+          ],
+          [
+            "follow the signs",
+            "跟著指標走",
+            "問題是腳下有段空隙，不是方向不清楚。"
+          ],
+          [
+            "push the door open",
+            "把門推開",
+            "句中沒有門需要打開，而是要注意與碼頭之間的空隙。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "return your tray:bring-tray-back-after-meal",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b9588cad5feac9f8b020b7e0c452d12d2e14dc80edcf036127c91cd6479bc099",
+      "after": {
+        "sentence": "“Please ___ at the dish station,” the attendant told us as we finished lunch and stood up.",
+        "translation": "我們吃完午餐起身時，服務人員說：「請把餐盤拿到餐具回收區。」",
+        "reason": "是服務人員直接對用餐者說話，因此用 your 指用餐者的餐盤。",
+        "reviewedOptions": [
+          [
+            "keep your tray",
+            "先把餐盤留著"
+          ],
+          [
+            "ask for a new menu",
+            "再要一份菜單"
+          ],
+          [
+            "leave your food on the table",
+            "把食物留在桌上"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "keep your tray",
+            "先把餐盤留著",
+            "工作人員請用餐者把餐盤放回回收區，不是繼續留在手邊。"
+          ],
+          [
+            "ask for a new menu",
+            "再要一份菜單",
+            "大家已用完餐，服務人員指的是餐具回收區，不需要再點餐。"
+          ],
+          [
+            "leave your food on the table",
+            "把食物留在桌上",
+            "工作人員是要大家到回收區還餐盤，不是把東西留在桌上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "one item per person:one-unit-limit-for-each-person",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "002f914ddff2a83e11162667e53b5618408db7cdfee6bea6757901076a174a7a",
+      "after": {
+        "sentence": "Four friends may collect four gifts altogether, but the volunteer hands just one to each friend. The limit is ___.",
+        "translation": "四個朋友加起來可以領四份贈品，但志工只發給每個人一份。規定是每人限領一件。",
+        "reason": "每一個人各限一件，而不是全組共用一個名額。",
+        "reviewedOptions": [
+          [
+            "no limit per person",
+            "每人不限件數"
+          ],
+          [
+            "two items per person",
+            "每人限兩件"
+          ],
+          [
+            "one item for the whole group",
+            "全組限一件"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "no limit per person",
+            "每人不限件數",
+            "志工一人只發一件，不是想領幾件就能領幾件。"
+          ],
+          [
+            "two items per person",
+            "每人限兩件",
+            "四人加起來只領四件，不是每人兩件共八件。"
+          ],
+          [
+            "one item for the whole group",
+            "全組限一件",
+            "四個朋友各領到一份，不是全組只拿一份。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "voice:right-to-have-a-say",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "6b0e7f6f3f79172a639502109fc87c5c155737f93d3e16b5703da9fb5b9d7d9f",
+      "after": {
+        "sentence": "The new committee includes shop employees. They can express opinions about opening hours but cannot veto a change, so they still have a ___ in the decision.",
+        "translation": "新委員會納入店員。他們可以對營業時間表達意見，但不能否決變動，所以在決策上仍有發言權。",
+        "reason": "have a voice in 指有發表意見的機會，不等於有否決權。",
+        "reviewedOptions": [
+          [
+            "veto",
+            "否決權"
+          ],
+          [
+            "tenure",
+            "終身職位"
+          ],
+          [
+            "financial stake",
+            "經濟利害關係"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "veto",
+            "否決權",
+            "句中明說店員不能否決變更。"
+          ],
+          [
+            "tenure",
+            "終身職位",
+            "句中談的是這個決策的參與權，不是工作是否有終身保障。"
+          ],
+          [
+            "financial stake",
+            "經濟利害關係",
+            "參與談話不一定有投資或金錢利益，句子的重點是能表達意見。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wound:cause-a-physical-injury",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a377d0e2834ee09c0a267fe71234189425d7ca4464c87111d165da0cc2dc65a4",
+      "after": {
+        "sentence": "The sharp edge of the broken sign could ___ someone by cutting their hand if they picked it up without gloves.",
+        "translation": "破掉的告示牌邊緣很鋒利，沒戴手套去撿，可能會割傷手。",
+        "reason": "由割傷手可知是造成實際外傷，不是傷害感情。",
+        "reviewedOptions": [
+          [
+            "heal",
+            "治癒"
+          ],
+          [
+            "protect",
+            "保護"
+          ],
+          [
+            "wound",
+            "傷害感情；使自尊受創"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "heal",
+            "治癒",
+            "割傷手會造成新的傷口，不是把原有的傷治好。"
+          ],
+          [
+            "protect",
+            "保護",
+            "告示牌的鋒利邊緣有受傷風險，不是在保護人。"
+          ],
+          [
+            "wound",
+            "傷害感情；使自尊受創",
+            "另一個同形義項指情緒受傷，但此處描寫肉體被割傷。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "battery:many-similar-tests-or-questions",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "83a86c0ee9106645671afa043b889c93f967a80983920042a0aac0aa24622daf",
+      "after": {
+        "sentence": "The design went through a ___ of safety tests.",
+        "translation": "這項設計接受了一整套安全測試。",
+        "reason": "同一個設計接受多項安全測試，a battery of 指一整套測試。",
+        "reviewedOptions": [
+          [
+            "single item",
+            "單一項目"
+          ],
+          [
+            "gap",
+            "缺口"
+          ],
+          [
+            "battery",
+            "電池"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "single item",
+            "單一項目",
+            "tests 是複數，指多項安全測試，不是只測一項。"
+          ],
+          [
+            "gap",
+            "缺口",
+            "句中說設計接受測試，沒有指測試流程漏掉什麼。"
+          ],
+          [
+            "battery",
+            "電池",
+            "這裡的 battery 和 of safety tests 搭配，並不是供電設備。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "still:quiet-or-stop-moving",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "825c3571bf38c54f11655856d3888b84fecdfafb46cdeb2082c9b289965b5792",
+      "after": {
+        "sentence": "As the train rocked, she gripped both sides of the tray to ___ it so the glasses would stop rattling.",
+        "translation": "火車晃動時，她用兩手扣住托盤兩側，讓托盤穩下來，免得玻璃杯繼續晃得喀喀作響。",
+        "reason": "她想讓托盤不再晃動，讓玻璃杯安靜下來。",
+        "reviewedOptions": [
+          [
+            "shake",
+            "搖晃"
+          ],
+          [
+            "rattle",
+            "使喀喀作響"
+          ],
+          [
+            "still",
+            "仍然；還是；儘管如此"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "shake",
+            "搖晃",
+            "她抓牢托盤是為了讓它不再晃，不是要搖它。"
+          ],
+          [
+            "rattle",
+            "使喀喀作響",
+            "句尾明說要讓玻璃杯不再喀喀作響。"
+          ],
+          [
+            "still",
+            "仍然；還是；儘管如此",
+            "to 後須接一個表示採取動作的動詞，不能用副詞「仍然」。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "travel:distance-a-part-can-move",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a0c836c900fc0058eb76bff1bb5fd75916f14e9ee97bcf8263409afe971c8bac",
+      "after": {
+        "sentence": "The hinge allows only two centimeters of ___.",
+        "translation": "鉸鏈的活動行程只有兩公分。",
+        "reason": "兩公分是鉸鏈部件能移動的最大距離，也就是行程。",
+        "reviewedOptions": [
+          [
+            "weight",
+            "重量"
+          ],
+          [
+            "temperature",
+            "溫度"
+          ],
+          [
+            "travel",
+            "旅行；移動；傳播"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "weight",
+            "重量",
+            "公分是長度單位，不是衡量重量的單位。"
+          ],
+          [
+            "temperature",
+            "溫度",
+            "鉸鏈活動的範圍用距離表示，沒有談冷熱。"
+          ],
+          [
+            "travel",
+            "旅行；移動；傳播",
+            "這裡的主體是機械部件，指鉸鏈能活動的距離，不是一般旅行或傳播。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "silver:coat-with-a-silver-layer",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3ad83c761aaf522fbf26fd63293b6f10b0a8f05a5962ea8f455bd75bcf093760",
+      "after": {
+        "sentence": "The jeweler decided to ___ the copper pendant so it would have a thin coating of the same metal as a sterling spoon.",
+        "translation": "珠寶工匠決定替銅墜鍍上一層薄銀，讓表面和純銀湯匙是同一種金屬。",
+        "reason": "線索是表面要有一層銀；此處 silver 當動詞，意思是「鍍銀」。",
+        "reviewedOptions": [
+          [
+            "gild",
+            "鍍金"
+          ],
+          [
+            "strip",
+            "剝除表層"
+          ],
+          [
+            "silver",
+            "銀；銀器"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "gild",
+            "鍍金",
+            "鍍金會覆上一層金，這裡要的是銀。"
+          ],
+          [
+            "strip",
+            "剝除表層",
+            "這裡要添加一層金屬，不是去掉舊表層。"
+          ],
+          [
+            "silver",
+            "銀；銀器",
+            "to 後面需要能接銅墜當受詞的動詞，不能填名詞「銀」。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "depressive:related-to-depression",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "254ccc3b6ec7d4f124c352fdce08bb52bb0849975852b1023132d77f222bd9ae",
+      "after": {
+        "sentence": "The study recorded ___ symptoms, including a persistently low mood and a loss of interest in everyday activities.",
+        "translation": "研究記錄了憂鬱相關症狀，包括持續情緒低落、對日常活動失去興趣。",
+        "reason": "持續情緒低落與失去興趣，是此處描述的憂鬱相關症狀。",
+        "reviewedOptions": [
+          [
+            "allergic",
+            "過敏的"
+          ],
+          [
+            "digestive",
+            "消化相關的"
+          ],
+          [
+            "athletic",
+            "運動的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "allergic",
+            "過敏的",
+            "句中列的是情緒與興趣的改變，沒有說接觸某種過敏原。"
+          ],
+          [
+            "digestive",
+            "消化相關的",
+            "這裡沒有談腸胃或消化。"
+          ],
+          [
+            "athletic",
+            "運動的",
+            "句子的重點是情緒與興趣的改變，不是在談運動表現。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "genomically:in-relation-to-the-genome",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a3d960630f96eba2953187391ba8f5081562455e035fad9a0275adaca75ff035",
+      "after": {
+        "sentence": "The two plants look almost identical, but researchers found they are ___ distinct after comparing the complete genetic sequences of both.",
+        "translation": "這兩株植物看起來幾乎一模一樣，但研究人員比對兩者的完整遺傳序列後發現，它們的基因組並不相同。",
+        "reason": "比較依據是完整的遺傳序列，所以指「從基因組的角度」。",
+        "reviewedOptions": [
+          [
+            "visually",
+            "視覺上"
+          ],
+          [
+            "geographically",
+            "地理上"
+          ],
+          [
+            "historically",
+            "歷史上"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "visually",
+            "視覺上",
+            "前半句明說它們外觀看起來幾乎一樣。"
+          ],
+          [
+            "geographically",
+            "地理上",
+            "研究人員比對的是遺傳序列，不是分布地點。"
+          ],
+          [
+            "historically",
+            "歷史上",
+            "句中沒比較過去的事件，只說比對了完整遺傳序列。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fork:branch-point",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "49cdb5ff4a72432b9bd6afdffbcae65467f5bc6aa37758c35034ec86915ba1cc",
+      "after": {
+        "sentence": "Bear left at the ___ in the trail, where one path runs downhill and another climbs toward the lookout.",
+        "translation": "在步道分成兩條的地方往左走；一條路下坡，另一條往觀景台上坡。",
+        "reason": "線索是同一條步道分成兩條，這就是岔路。",
+        "reviewedOptions": [
+          [
+            "bridge",
+            "橋"
+          ],
+          [
+            "gate",
+            "大門"
+          ],
+          [
+            "fork",
+            "叉子"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "bridge",
+            "橋",
+            "橋是讓人跨越水面或缺口的構造，句中描述的是步道分岔。"
+          ],
+          [
+            "gate",
+            "大門",
+            "句中沒有出入口或柵門，重點是一條路分成兩個方向。"
+          ],
+          [
+            "fork",
+            "叉子",
+            "另一個同形義項是餐具，跟步道分岔無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fry:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "63661299869feee4dd153f63267c90856b3e2fa6f4bccc566de7daa3cf208171",
+      "after": {
+        "sentence": "Let's ___ the onions first in a little hot oil, tossing them in the skillet until the edges brown.",
+        "translation": "先把洋蔥放進平底鍋，用一點熱油翻炒，炒到邊緣上色。",
+        "reason": "用平底鍋和熱油翻炒，就是這裡的 fry。",
+        "reviewedOptions": [
+          [
+            "boil",
+            "水煮"
+          ],
+          [
+            "steam",
+            "蒸"
+          ],
+          [
+            "bake",
+            "烘烤"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "boil",
+            "水煮",
+            "水煮要放進沸水，原句寫的是用熱油。"
+          ],
+          [
+            "steam",
+            "蒸",
+            "蒸煮用蒸氣加熱，不是直接在鍋裡用熱油翻炒。"
+          ],
+          [
+            "bake",
+            "烘烤",
+            "原句在爐上的平底鍋裡翻炒，沒有用烤箱。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "communist:supporter-of-communism",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "70b4beb772522306621049d90d73a33caa26e122e9f1d8780dac7af21f764dca",
+      "after": {
+        "sentence": "The historian interviewed a ___ who openly supported the ideas of communism and organized discussion groups about them.",
+        "translation": "歷史學家訪問了一位共產主義者；他公開支持共產主義的理念，也發起相關的討論小組。",
+        "reason": "a 後面指一位受訪的人，不是刊物；他認同的思想是共產主義。",
+        "reviewedOptions": [
+          [
+            "monarchist",
+            "君主制支持者"
+          ],
+          [
+            "historian",
+            "歷史學家"
+          ],
+          [
+            "nonpartisan",
+            "無黨派人士"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "monarchist",
+            "君主制支持者",
+            "君主制支持者主張保留或建立君主制度；訪問談的是這個人認同共產主義的原因。"
+          ],
+          [
+            "historian",
+            "歷史學家",
+            "歷史學家在句中是提出問題的人，不是這次被訪問的那個人。"
+          ],
+          [
+            "nonpartisan",
+            "無黨派人士",
+            "無黨派描述沒有特定政黨立場，沒有指出受訪者支持的思想。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "weight:give-proportional-importance",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "43b2f069e46fb5767b19550fdcc80b21d25feb80fed11881e6fae34a20999426",
+      "after": {
+        "sentence": "The researchers ___ each response by the size of the group it represents.",
+        "translation": "研究人員依各份回覆所代表的群體大小加權。",
+        "reason": "依代表群體的大小，給不同回覆不同的影響比重。",
+        "reviewedOptions": [
+          [
+            "average",
+            "取平均"
+          ],
+          [
+            "copy",
+            "抄錄"
+          ],
+          [
+            "weight",
+            "健身用的配重；啞鈴等重物"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "average",
+            "取平均",
+            "取平均是求平均值；原句特別指定用群體大小調整每份回覆的比重。"
+          ],
+          [
+            "copy",
+            "抄錄",
+            "抄錄只把文字或數值再記一遍，不會改變它們對結果的影響。"
+          ],
+          [
+            "weight",
+            "健身用的配重；啞鈴等重物",
+            "這裡是描述研究人員如何分析回覆，要填動詞，不是健身用品名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wage:conduct-a-sustained-campaign",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "53cb6febc722532728918f96d7d2b9d358f4e472385bd7f42ce5b77dc36b7633",
+      "after": {
+        "sentence": "The staff pledge to ___ a campaign for safer crossings, promising to keep organizing petitions until the street is redesigned.",
+        "translation": "員工承諾推動改善行人過街安全的倡議，會持續發起連署，直到街道重新設計為止。",
+        "reason": "wage a campaign 指展開並持續推動一場活動，這裡的目標是讓行人穿越處更安全。",
+        "reviewedOptions": [
+          [
+            "drop",
+            "放棄"
+          ],
+          [
+            "summarize",
+            "簡述"
+          ],
+          [
+            "wage",
+            "工資；薪資"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "drop",
+            "放棄",
+            "放棄倡議與承諾要展開倡議相反。"
+          ],
+          [
+            "summarize",
+            "簡述",
+            "簡述倡議內容只是介紹它，不等於發起和持續推動。"
+          ],
+          [
+            "wage",
+            "工資；薪資",
+            "to 後面需要能接 a campaign 的動詞，而不是表示薪資的名詞。"
+          ]
+        ]
+      }
+    }
+  ],
+  "study": []
+}
