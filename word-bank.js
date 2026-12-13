@@ -11270,7 +11270,671 @@ const focusedLiveReview2015 = {
     ]
   }
 };
-export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w);
+// 00:15 UTC 正式站逐題複審；保留既有 ID、選項與正解。
+const focusedLiveReviewDec13T0015 = {
+  "far from home:distant-from-where-one-lives": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The exchange student was ___, living across the ocean from her family.",
+        "translation": "交換學生離家很遠，和家人隔著一片海洋。",
+        "reason": "交換學生和家人隔著一片海洋，可見她住的地方離家很遠。",
+        "optionFeedback": [
+          [
+            "just outside his door",
+            "就在家門外",
+            "家門外指就站在家附近，與她和家人相隔一片海洋的情況不符。"
+          ],
+          [
+            "in his own neighborhood",
+            "在自己住的街區",
+            "自家街區是平常住處一帶，這裡卻是在海外生活。"
+          ],
+          [
+            "within walking distance of home",
+            "在走路能到家的距離",
+            "走路能回家表示距離不遠，不能形容相隔一片海洋。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "just outside his door",
+            "就在家門外"
+          ],
+          [
+            "in his own neighborhood",
+            "在自己住的街區"
+          ],
+          [
+            "within walking distance of home",
+            "在走路能到家的距離"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Because Luis was working in another country, several thousand kilometers from his apartment, he spent his birthday ___.",
+        "translation": "路易斯在離住處數千公里的別國工作，因此在離家很遠的地方過生日。",
+        "reason": "工作地和住處的距離有數千公里。"
+      }
+    }
+  },
+  "in shallow water:in-water-not-deep": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The children stood ___ on the pool steps; it reached only their knees even when they stepped down one level.",
+        "translation": "孩子們站在泳池階梯的淺水區，就算往下走了一階，水也只到膝蓋。",
+        "reason": "水到孩子的膝蓋而已，顯示他們站的地方水不深。",
+        "optionFeedback": [
+          [
+            "in the deep end",
+            "在深水區",
+            "題句描寫的地方水只到孩子膝蓋，不是深水區。"
+          ],
+          [
+            "over their heads",
+            "在水深沒過頭的位置",
+            "水深沒過頭與水只到膝蓋互相矛盾。"
+          ],
+          [
+            "in the deepest part",
+            "在最深處",
+            "題句描述的是靠近階梯的淺水位置，不是泳池最深處。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "in the deep end",
+            "在深水區"
+          ],
+          [
+            "over their heads",
+            "在水深沒過頭的位置"
+          ],
+          [
+            "in the deepest part",
+            "在最深處"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The lifeguard directed beginners to stay ___, where the pool reached only to their knees.",
+        "translation": "救生員指示初學者留在水深只到膝蓋的淺水區。",
+        "reason": "水只到膝蓋，所在處水深較淺。"
+      }
+    }
+  },
+  "on the left-hand side:towards-left-side": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Facing the building, look for the mailbox ___ of the entrance; the doorbell is on the opposite side, to your right.",
+        "translation": "面向大樓時，信箱在入口左手邊；門鈴則在對側，也就是右手邊。",
+        "reason": "門鈴在右側、信箱在另一側，所以信箱在左側。",
+        "optionFeedback": [
+          [
+            "on the right-hand side",
+            "在右手邊",
+            "右側是門鈴的位置，不是信箱的位置。"
+          ],
+          [
+            "straight ahead in the middle",
+            "就在正前方中央",
+            "正中央不是右側的對側；題句把兩樣東西放在入口兩旁。"
+          ],
+          [
+            "behind you",
+            "在後方",
+            "背後會在面向大樓時後方；題句把信箱放在入口旁。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "on the right-hand side",
+            "在右手邊"
+          ],
+          [
+            "straight ahead in the middle",
+            "就在正前方中央"
+          ],
+          [
+            "behind you",
+            "在後方"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "As you walk east along the street, watch for the bakery ___; the florist directly opposite it is on your right.",
+        "translation": "沿街往東走時，請留意左手邊的麵包店；它正對面的花店在你的右側。",
+        "reason": "與右側花店相對的是左側。"
+      }
+    }
+  },
+  "to go:remaining-before-completion": {
+    "quiz": {
+      "meaning": {
+        "sentence": "We have two more forms ___ before the packet is complete.",
+        "translation": "我們還剩兩張表格要完成，整份資料才會齊全。",
+        "reason": "還有兩張表格沒完成；此處的 to go 表示仍剩下要做的工作。",
+        "optionFeedback": [
+          [
+            "already covered",
+            "已走過",
+            "這個說法描述已走過的距離，表格還沒做完。"
+          ],
+          [
+            "behind them",
+            "已行經",
+            "這是已行經或已過去的意思，題句談的是剩下沒完成的表格。"
+          ],
+          [
+            "to go",
+            "外帶（北美常用）",
+            "外帶用於買餐點；此處談的是文件完成前還剩兩張表格。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "already covered",
+            "已走過"
+          ],
+          [
+            "behind them",
+            "已行經"
+          ],
+          [
+            "to go",
+            "外帶（北美常用）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The hikers passed the fifth marker on an eight-mile trail and realized they still had three miles ___ before reaching the shelter.",
+        "translation": "健行者走過八英里步道的第五個里程標記後，知道離避難屋還有三英里要走。",
+        "reason": "八英里走了五英里，尚未走完的部分是三英里。"
+      }
+    }
+  },
+  "ear:seed-bearing-head-of-cereal": {
+    "quiz": {
+      "meaning": {
+        "sentence": "He pulled the leaves away from an ___ of corn.",
+        "translation": "他把一根玉米上的外葉剝開。",
+        "reason": "ear of corn 指一整根玉米；句中的外葉包著玉米棒。",
+        "optionFeedback": [
+          [
+            "root",
+            "根",
+            "根長在土裡，不是剝開外葉後看到的一整根玉米。"
+          ],
+          [
+            "leaf",
+            "葉",
+            "葉是被剝掉的外層，不是外葉包住的部分。"
+          ],
+          [
+            "ear",
+            "耳朵",
+            "耳朵是聽覺器官；接 of corn 時指玉米棒。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "root",
+            "根"
+          ],
+          [
+            "leaf",
+            "葉"
+          ],
+          [
+            "ear",
+            "耳朵"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Each ___ of corn was full of tightly packed yellow kernels.",
+        "translation": "每根玉米棒上都緊密排列著黃色的籽粒。",
+        "reason": "kernels 集中在長有玉米籽的穗上。"
+      }
+    }
+  },
+  "fan:spread-out-like-a-fan": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Fold the napkin so the layers ___ out in a semicircle.",
+        "translation": "把餐巾摺好，讓各層呈半圓形展開。",
+        "reason": "餐巾的各層排成半圓形，如同扇子從一點向兩側張開。",
+        "optionFeedback": [
+          [
+            "bunch",
+            "擠成一團",
+            "擠成一團是往中間聚，題句的餐巾各層卻往外攤。"
+          ],
+          [
+            "clump",
+            "聚成一團",
+            "聚成一團不會形成題句所描述有規則的半圓。"
+          ],
+          [
+            "fan",
+            "粉絲；愛好者",
+            "粉絲是名詞，這裡要的是描述餐巾各層怎麼展開的動詞。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "bunch",
+            "擠成一團"
+          ],
+          [
+            "clump",
+            "聚成一團"
+          ],
+          [
+            "fan",
+            "粉絲；愛好者"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "As they left the narrow exit, the dancers began to ___ out into a wide arc.",
+        "translation": "舞者離開狹窄出口後，開始呈扇形散開，形成一個寬弧。",
+        "reason": "out into a wide arc 點出從窄處往兩側張開。"
+      }
+    }
+  },
+  "fat:large-in-size-or-sum": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The contractor earned a ___ bonus for finishing ahead of schedule; it was twice her usual monthly pay.",
+        "translation": "承包商提早完工，拿到一大筆獎金，金額是平常月薪的兩倍。",
+        "reason": "獎金高達平常月薪兩倍；這裡 fat 是口語用法，表示金額豐厚。",
+        "optionFeedback": [
+          [
+            "modest",
+            "不高的",
+            "獎金是平常月薪兩倍，不能說是不高。"
+          ],
+          [
+            "token",
+            "象徵性的",
+            "象徵性獎金通常金額不大，與兩倍月薪不符。"
+          ],
+          [
+            "fat",
+            "脂肪；油脂",
+            "脂肪是名詞；這裡 fat 放在 bonus 前面形容獎金金額。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "modest",
+            "不高的"
+          ],
+          [
+            "token",
+            "象徵性的"
+          ],
+          [
+            "fat",
+            "脂肪；油脂"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "It was a ___ fee, enough to cover more than a year's rent.",
+        "translation": "這是一筆很可觀的費用，比一整年的租金還多。",
+        "reason": "能付超過一年房租，表示金額非常大。"
+      }
+    }
+  },
+  "fix:dishonestly-arrange-result": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The referee was accused of trying to ___ the match by secretly making sure one team would win.",
+        "translation": "裁判被指控暗中安排讓某一隊獲勝，企圖操縱比賽。",
+        "reason": "暗中安排特定隊伍獲勝，是以不正當手段操縱賽果。",
+        "optionFeedback": [
+          [
+            "verify",
+            "核實",
+            "核實是確認資訊真偽，不表示私下讓特定球隊獲勝。"
+          ],
+          [
+            "announce",
+            "公布",
+            "公布是讓人知道結果，不是預先控制哪一隊獲勝。"
+          ],
+          [
+            "fix",
+            "修理；處理問題",
+            "修理是把壞掉的東西修好；題句說的是裁判不當操控勝負。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "verify",
+            "核實"
+          ],
+          [
+            "announce",
+            "公布"
+          ],
+          [
+            "fix",
+            "修理；處理問題"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "The judges refused a bribe offered to ___ the result in one contestant's favor.",
+        "translation": "有人想賄賂評審、操縱結果以偏袒一位參賽者，評審拒絕了。",
+        "reason": "bribe 和 in one's favor 表明是以不正當方式控制結果。"
+      }
+    }
+  },
+  "flat:lacking-expression-or-feeling": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The actor said the final words in a ___ voice, using the same pitch and without showing any emotion.",
+        "translation": "演員說最後幾句話時，音調始終一樣，語氣毫無起伏，也聽不出感情。",
+        "reason": "聲音既沒有音調變化，也不帶明顯感情，所以語氣平板。",
+        "optionFeedback": [
+          [
+            "animated",
+            "生動的",
+            "生動的聲音通常有情緒或變化，與音調始終一樣不符。"
+          ],
+          [
+            "expressive",
+            "富表情的",
+            "富表情表示有感情、有表現力，題句則明說聽不出情緒。"
+          ],
+          [
+            "flat",
+            "平坦的；平放的",
+            "平坦描述表面形狀；這裡描述的是說話的音調與情緒。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "animated",
+            "生動的"
+          ],
+          [
+            "expressive",
+            "富表情的"
+          ],
+          [
+            "flat",
+            "平坦的；平放的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Even during the emotional scene, his delivery stayed ___, with no shift in tone.",
+        "translation": "即使在情緒激動的一幕，他的語調依然平板，沒有任何變化。",
+        "reason": "no shift in tone 指聲音缺少情感上的起伏。"
+      }
+    }
+  },
+  "legion:large-body": {
+    "quiz": {
+      "meaning": {
+        "sentence": "A ___ of admirers gathered at the doors hours before the talk, filling the square from one end to the other.",
+        "translation": "演講開始前好幾個小時，一大群仰慕者就聚集在門口，把整座廣場擠得滿滿的。",
+        "reason": "整座廣場都擠滿了人，a legion of 在這裡形容人數非常多。",
+        "optionFeedback": [
+          [
+            "couple",
+            "兩個人",
+            "兩個人不可能把整座廣場擠得滿滿的。"
+          ],
+          [
+            "handful",
+            "少數幾個人",
+            "handful 表示少數幾人，與廣場擠滿的規模不符。"
+          ],
+          [
+            "legion",
+            "為數眾多的（多接在 be 後）",
+            "這個義項是形容詞，例如 their supporters are legion；a ___ of 在此需要名詞。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "couple",
+            "兩個人"
+          ],
+          [
+            "handful",
+            "少數幾個人"
+          ],
+          [
+            "legion",
+            "為數眾多的（多接在 be 後）"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "A ___ of fans, numbering in the thousands, filled the hall and spilled out onto the street.",
+        "translation": "數以千計的粉絲擠滿了大廳，還一路排到外頭大街上。",
+        "reason": "數量龐大的一群人"
+      }
+    }
+  },
+  "unsure:main": {
+    "quiz": {
+      "meaning": {
+        "sentence": "He was ___ whether his name was on the list; he checked it twice because he couldn't remember registering.",
+        "translation": "他不確定名單上有沒有自己的名字；他不記得有沒有報名，所以查了兩次。",
+        "reason": "因為不記得自己是否報名，他沒把握名單上有沒有自己的名字。",
+        "optionFeedback": [
+          [
+            "certain",
+            "確定的",
+            "certain 表示有把握，他卻不記得自己有沒有報名。"
+          ],
+          [
+            "convinced",
+            "深信的",
+            "convinced 表示深信某事，他反而要再查名單才知道。"
+          ],
+          [
+            "delighted",
+            "高興的",
+            "delighted 描述高興的情緒，題句重點是他對是否上榜沒把握。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "certain",
+            "確定的"
+          ],
+          [
+            "convinced",
+            "深信的"
+          ],
+          [
+            "delighted",
+            "高興的"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "I am still ___ which exit I need, so I will check the map first.",
+        "translation": "我還不確定該從哪個出口出去，所以要先查看地圖。",
+        "reason": "心裡沒有把握"
+      }
+    }
+  },
+  "vacant:main": {
+    "quiz": {
+      "meaning": {
+        "sentence": "The ___ lot had stood empty for a year; no one was using it.",
+        "translation": "這塊空地閒置了一年，沒有人在用。",
+        "reason": "stood empty 指沒有使用者或占用者。"
+      },
+      "cloze": {
+        "sentence": "Please sit in any ___ seat; leave the ones that are occupied, have been assigned, or are reserved for somebody else.",
+        "translation": "請坐任何一個空位；有人坐、已分配或替別人保留的位子請留著。",
+        "reason": "這三種座位都不能坐；vacant 是目前空著、沒有人使用的。",
+        "optionFeedback": [
+          [
+            "occupied",
+            "已有人用的",
+            "occupied 表示位子已有人使用，不是空位。"
+          ],
+          [
+            "assigned",
+            "已分配的",
+            "assigned 表示位子已分配給特定的人，不是這裡可以自由坐的空位。"
+          ],
+          [
+            "reserved",
+            "已保留的",
+            "reserved 表示有人保留了這個位子；題句提醒不要坐保留位。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "occupied",
+            "已有人用的"
+          ],
+          [
+            "assigned",
+            "已分配的"
+          ],
+          [
+            "reserved",
+            "已保留的"
+          ]
+        ]
+      }
+    }
+  },
+  "friendship:main": {
+    "quiz": {
+      "meaning": {
+        "sentence": "Working side by side in the flower shop, they developed a strong ___ and soon began spending their days off together.",
+        "translation": "他們在花店一同工作時建立了深厚的友誼，很快也開始在休假日相約出門。",
+        "reason": "兩人在工作之外還主動相約，題句描述的是親近的朋友關係。",
+        "optionFeedback": [
+          [
+            "feud",
+            "長期爭端",
+            "長期爭端指一直不合，題句說兩人工作之外還主動一起出門。"
+          ],
+          [
+            "rivalry",
+            "競爭關係",
+            "競爭關係強調較量；題句用一起度過休假日來描述兩人的交情。"
+          ],
+          [
+            "contract",
+            "合約",
+            "合約是正式約定，不是一起出門培養出的交情。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "feud",
+            "長期爭端"
+          ],
+          [
+            "rivalry",
+            "競爭關係"
+          ],
+          [
+            "contract",
+            "合約"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "Their ___ lasted for decades: after moving to different countries, they still called each other for advice and met whenever they could.",
+        "translation": "他們的友誼維持了數十年。即使搬到不同國家，還是會打電話聽聽對方的建議，有機會就見面。",
+        "reason": "即使相隔兩地，他們仍互相陪伴、關心，顯示友誼長久。",
+        "optionFeedback": [
+          [
+            "feud",
+            "長期爭端",
+            "題句描述關係融洽，沒有長期吵架或不合。"
+          ],
+          [
+            "rivalry",
+            "競爭關係",
+            "互相請益、找機會見面反映親近，不是互相較量。"
+          ],
+          [
+            "contract",
+            "合約",
+            "合約的存續取決於約定條件，題句談的是兩人多年維持聯繫。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "feud",
+            "長期爭端"
+          ],
+          [
+            "rivalry",
+            "競爭關係"
+          ],
+          [
+            "contract",
+            "合約"
+          ]
+        ]
+      }
+    }
+  },
+  "fruit:main": {
+    "quiz": {
+      "meaning": {
+        "sentence": "For the long bus ride, we packed ___ in a cloth bag: two bananas and a few small oranges.",
+        "translation": "為了搭長途公車，我們用布袋裝了水果，有兩根香蕉和幾顆小橘子。",
+        "reason": "香蕉和橘子都是水果；fruit 在這裡是可吃的水果。",
+        "optionFeedback": [
+          [
+            "bread",
+            "麵包",
+            "麵包是用麵粉等材料烘烤的食物，香蕉和橘子不屬於麵包。"
+          ],
+          [
+            "meat",
+            "肉類",
+            "肉類來自動物，題句列的是香蕉和橘子。"
+          ],
+          [
+            "fruit",
+            "成果；努力所得",
+            "比喻義的 fruit 是付出後得到的成果；布袋裝的是實際水果。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "bread",
+            "麵包"
+          ],
+          [
+            "meat",
+            "肉類"
+          ],
+          [
+            "fruit",
+            "成果；努力所得"
+          ]
+        ]
+      },
+      "cloze": {
+        "sentence": "For dessert the cook served fresh ___: slices of mango, apple, and pear.",
+        "translation": "廚師端出新鮮水果當甜點，有芒果片、蘋果片和梨片。",
+        "reason": "包括蘋果、芒果、梨等在內的食物"
+      }
+    }
+  }
+};
+export const words = [...legacyWords.map(overlay),...editorialRows.filter(w=>w.kind==='word'),...editorialRows.filter(w=>w.kind!=='word')].map(w => Object.hasOwn(reviewedCorrections,senseKey(w)) ? {...w,...reviewedCorrections[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReview2015,senseKey(w)) ? {...w,...focusedLiveReview2015[senseKey(w)]} : w).map(w => Object.hasOwn(focusedLiveReviewDec13T0015,senseKey(w)) ? {...w,...focusedLiveReviewDec13T0015[senseKey(w)]} : w);
 export const contexts = w => [w,...(w.examples ?? [])];
 export const questionCount = words.reduce((n,w)=>n + 2*contexts(w).length,0);
 
