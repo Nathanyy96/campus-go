@@ -1,0 +1,736 @@
+{
+  "version": "live0615",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "home:to-or-at-home",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "143026453d0dd6316ac0f586d434b5bf6b4d7fc2acce4791af87c558b1d291cb",
+      "after": {
+        "sentence": "Rather than going downtown or reporting to my office, I stayed ___ in my own apartment to let the repair technician in.",
+        "translation": "我沒有去市中心，也沒到辦公室，而是留在自己家等維修技師來，再開門讓他進來。",
+        "reason": "stayed home 指留在自己的住處，不必在 home 前加 at。",
+        "reviewedOptions": [
+          [
+            "downtown",
+            "在市中心"
+          ],
+          [
+            "at the office",
+            "在辦公室"
+          ],
+          [
+            "on the train",
+            "在列車上"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "downtown",
+            "在市中心",
+            "原句已說沒有去市中心，downtown 是外出的地點。"
+          ],
+          [
+            "at the office",
+            "在辦公室",
+            "句子明說沒有去辦公室，at the office 和前文相反。"
+          ],
+          [
+            "on the train",
+            "在列車上",
+            "在列車上不能在自己的公寓等人並開門。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hope:want-something-to-happen",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "adca74381055d00486273d20f626c0e9f1817d280ed45c8c06a826b63b679ef2",
+      "after": {
+        "sentence": "Both teams ___ to win; their captains say they'd love to lift the trophy, although neither knows how strong the other side is.",
+        "translation": "兩隊都希望獲勝；隊長都說很想捧起獎盃，儘管誰也不清楚對手有多強。",
+        "reason": "隊長很想捧起獎盃，說的是希望獲勝，而不是賽果。",
+        "reviewedOptions": [
+          [
+            "fail",
+            "失敗"
+          ],
+          [
+            "refuse",
+            "拒絕"
+          ],
+          [
+            "forget",
+            "忘記"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "fail",
+            "失敗",
+            "fail to win 講的是沒贏的結果；這裡還沒比，並在說兩隊想贏。"
+          ],
+          [
+            "refuse",
+            "拒絕",
+            "refuse to win 指拒絕獲勝，和想捧獎盃相反。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "forget to win 指忘了做成某件事；句子強調雙方心裡都想贏。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hope:optimistic-expectation",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "81ec1e2c5a770c8869e3de6971f8ad2d94252f618539b3fe2a7290bb19e09512",
+      "after": {
+        "sentence": "Nobody had a final quote for the last window yet, but the new grant gave the group ___ that it might still afford the repair before winter.",
+        "translation": "最後一扇窗的正式報價還沒出來，不過新補助讓團隊有了希望：也許能在冬天前湊夠修理費。",
+        "reason": "費用尚不確定；補助讓大家盼望好結果，並未證明錢已經夠。",
+        "reviewedOptions": [
+          [
+            "proof",
+            "證明"
+          ],
+          [
+            "permission",
+            "許可"
+          ],
+          [
+            "concern",
+            "擔心"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "proof",
+            "證明",
+            "proof 是確切證據，正式報價沒出來，尚無法證明錢夠。"
+          ],
+          [
+            "permission",
+            "許可",
+            "permission 是准許採取行動；題目未提到核准修繕。"
+          ],
+          [
+            "concern",
+            "擔心",
+            "concern 表示憂慮；might still afford 描述突然有了達成目標的希望。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "horse:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "423e3bf72548747170c69d66198a5e2bb54a030b63048e3c2633dfcd4f6c9f68",
+      "after": {
+        "sentence": "Before the riding lesson, the guide put a saddle on the tall ___ from the stable and adjusted both stirrups.",
+        "translation": "騎馬課開始前，嚮導把馬廄裡那匹高大的馬裝上馬鞍，再調好兩邊的馬鐙。",
+        "reason": "騎馬課上從馬廄牽出的、要用馬鞍和馬鐙的是馬。",
+        "reviewedOptions": [
+          [
+            "cow",
+            "乳牛"
+          ],
+          [
+            "sheep",
+            "綿羊"
+          ],
+          [
+            "dog",
+            "狗"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "cow",
+            "乳牛",
+            "cow 是牛；一般騎術課使用的有鞍、馬鐙的坐騎是馬。"
+          ],
+          [
+            "sheep",
+            "綿羊",
+            "sheep 是綿羊，不是騎馬課上備鞍的坐騎。"
+          ],
+          [
+            "dog",
+            "狗",
+            "dog 是狗，馬鞍、馬鐙及馬廄的線索不指狗。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "take out the trash:remove-household-rubbish",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "2a6ef4001d3ed1dc6b6a623f1a50a28c8ebb5dada3cb64106f5024f5d3214017",
+      "after": {
+        "sentence": "The kitchen bag is full. Tie it shut and ___ by carrying the bag to the outdoor dumpster.",
+        "translation": "廚房的垃圾袋滿了。把袋口綁好，再把它拿到戶外的垃圾集中箱丟掉。",
+        "reason": "把垃圾袋拿到戶外丟是 take out the trash；這個說法也不限定只能拿袋子。",
+        "reviewedOptions": [
+          [
+            "wash the kitchen floor",
+            "洗廚房地板"
+          ],
+          [
+            "sort the clean dishes",
+            "整理乾淨碗盤"
+          ],
+          [
+            "bring the trash back in",
+            "把垃圾拿回室內"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "wash the kitchen floor",
+            "洗廚房地板",
+            "洗廚房地板不會把滿的垃圾袋拿到室外。"
+          ],
+          [
+            "sort the clean dishes",
+            "整理乾淨碗盤",
+            "整理乾淨碗盤不是處理這一包垃圾。"
+          ],
+          [
+            "bring the trash back in",
+            "把垃圾拿回室內",
+            "bring the trash back in 的方向相反，是把已在外面的垃圾帶回屋內。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hot:spicy",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "aeb17c94c7db26e522a01657f40c7f802730d7a94ccb335dd007e0838a2f52a6",
+      "after": {
+        "sentence": "The sauce was served cold, but it was so ___ from the chilies that her tongue stung after the first bite.",
+        "translation": "這道醬汁是冰的，但辣椒放得太多，她才吃第一口，舌頭就辣得刺痛。",
+        "reason": "醬汁本身是冰的，刺痛來自辣椒，所以 hot 在此是辣，不是溫度高。",
+        "reviewedOptions": [
+          [
+            "mild",
+            "溫和的"
+          ],
+          [
+            "sweet",
+            "甜的"
+          ],
+          [
+            "bland",
+            "淡而無味的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "mild",
+            "溫和的",
+            "mild 指味道溫和不刺激，與吃了舌頭刺痛相反。"
+          ],
+          [
+            "sweet",
+            "甜的",
+            "sweet 指甜；句子說刺激是辣椒造成，不是糖的味道。"
+          ],
+          [
+            "bland",
+            "淡而無味的",
+            "bland 是淡而無味；舌頭立刻被辣得刺痛，不是沒味道。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "if:conditional",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "6336f8dc98114d834092b971f09e3f40f9e1e86143ec19f2922588e23d6a29e8",
+      "after": {
+        "sentence": "We don't know what the weather will do. We'll eat outside ___ the rain holds off; otherwise we'll use the hall.",
+        "translation": "我們還不知道天氣會怎樣。如果雨沒下，我們就在外面吃；要是下雨，就進大廳。",
+        "reason": "前句說天氣尚未確定，後句以是否下雨作為選擇場所的條件。",
+        "reviewedOptions": [
+          [
+            "though",
+            "雖然"
+          ],
+          [
+            "until",
+            "直到"
+          ],
+          [
+            "because",
+            "因為"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "though",
+            "雖然",
+            "though 表讓步，不能直接用來提出兩種擇一的未定條件。"
+          ],
+          [
+            "until",
+            "直到",
+            "until 表示某行動持續到一個時間點；這裡不是說待在戶外直到不下雨。"
+          ],
+          [
+            "because",
+            "因為",
+            "because 是已知原因，但還不知道會不會下雨。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "if:whether",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "312f75c4d2d2c60f0833c2a3f67556897dcfd5865d7d60363b1d04ac1b9527e4",
+      "after": {
+        "sentence": "The visitor did not know ___ the help desk was open on Sunday, and there was nobody nearby to ask.",
+        "translation": "訪客不知道服務櫃台星期日到底有沒有開，也沒有人可以問。",
+        "reason": "know 後要補訪客不知道的內容，if 在這裡是「是否」。",
+        "reviewedOptions": [
+          [
+            "because",
+            "因為"
+          ],
+          [
+            "although",
+            "雖然"
+          ],
+          [
+            "if",
+            "如果；假如"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "because",
+            "因為",
+            "because 是「因為」，不能把不確定的櫃台營業狀態連成 know 所缺的內容。"
+          ],
+          [
+            "although",
+            "雖然",
+            "although 是「雖然」，表示讓步，不是有沒有開的疑問。"
+          ],
+          [
+            "if",
+            "如果；假如",
+            "「如果；假如」會引出條件；本句在說訪客不知道櫃台是否營業，不是描述一個條件成立才不知道。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ignore:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8850062fbebb211c71b2f4e16d63c49441c0ec7e79b199fb0a1ca3a045688434",
+      "after": {
+        "sentence": "The board read 'Staff Only', but he decided to ___ the sign and walked into the corridor anyway.",
+        "translation": "牌子明寫「員工專用」，他卻不理會，還是走進走廊。",
+        "reason": "看到警示卻照樣走進去，是刻意不理會。",
+        "reviewedOptions": [
+          [
+            "follow",
+            "遵循"
+          ],
+          [
+            "obey",
+            "服從"
+          ],
+          [
+            "consult",
+            "查閱"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "follow",
+            "遵循",
+            "follow 是照標示行動；此人沒有遵守。"
+          ],
+          [
+            "obey",
+            "服從",
+            "obey 是服從規定；他明知員工專用仍進入。"
+          ],
+          [
+            "consult",
+            "查閱",
+            "consult 指查閱資料；重點不是查看，而是看了也不理。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dislike:feeling-of-not-liking",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "9f0c3c85dd6e8ec386b4f955b2fca0cb85a7242a773ce2b67dc42f2e29509e5a",
+      "after": {
+        "sentence": "She deliberately chose the restaurant with the quietest dining room because of her ___ of noisy spaces.",
+        "translation": "她不喜歡吵鬧的空間，所以特地選了用餐環境最安靜的餐廳。",
+        "reason": "她刻意避免噪音，說的就是對吵雜場所的不喜歡。",
+        "reviewedOptions": [
+          [
+            "love",
+            "喜愛"
+          ],
+          [
+            "need",
+            "需要"
+          ],
+          [
+            "memory",
+            "記憶"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "love",
+            "喜愛",
+            "love 是喜愛；偏好吵雜場所和刻意挑安靜環境的線索相反。"
+          ],
+          [
+            "need",
+            "需要",
+            "need 是需求；她不是因為需要噪音才挑最安靜的場所。"
+          ],
+          [
+            "memory",
+            "記憶",
+            "memory 是記憶；題目未涉及忘記或回想，只有選店的偏好。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "download:downloaded-file-or-act",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8f1d7b00cd5a3ea03a641195ee1daf11477f72d1b455e7041cba9d00b17291ed",
+      "after": {
+        "sentence": "The ___ is in my files folder; I saved a copy after the progress bar finished.",
+        "translation": "下載的檔案在我的資料夾裡；進度跑完後，我存了一份。",
+        "reason": "The 後面需要名詞，句子說已下載完成且實際存起來的檔案。",
+        "reviewedOptions": [
+          [
+            "upload",
+            "上傳檔案"
+          ],
+          [
+            "bookmark",
+            "書籤"
+          ],
+          [
+            "download",
+            "（動詞）下載"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "upload",
+            "上傳檔案",
+            "upload 是送往遠端；這裡的複本是從遠端取得並存到自己裝置。"
+          ],
+          [
+            "bookmark",
+            "書籤",
+            "bookmark 只是記下位置的書籤，不是已經存下的資料檔。"
+          ],
+          [
+            "download",
+            "（動詞）下載",
+            "（動詞）下載是做一個動作；The 和 is 之間要放名詞，說的是下載好的檔案。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "he:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "1aed57922b8cf98acf8e12bb60473fff3360f9e92829b304a6e8ce8d105073c0",
+      "after": {
+        "sentence": "My brother says that ___ himself will meet us at the station rather than send someone else.",
+        "translation": "我哥哥說他會親自到車站跟我們會合，不會請別人代替。",
+        "reason": "himself 呼應前文提到的 my brother，空格要用男性的第三人稱單數主格。",
+        "reviewedOptions": [
+          [
+            "she",
+            "她"
+          ],
+          [
+            "it",
+            "它"
+          ],
+          [
+            "we",
+            "我們"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "she",
+            "她",
+            "my brother 是男性；she 也不能和這裡的 himself 呼應。"
+          ],
+          [
+            "it",
+            "它",
+            "it 通常指事物或動物，不能在這個稱呼中代替 my brother。"
+          ],
+          [
+            "we",
+            "我們",
+            "we 是第一人稱複數，若要加強語氣也要用 ourselves，不是 himself。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "help:assist",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "75c68ffa125d5575d6c8448bf76fa91ae8a47459b3dfe00802b0fc261299f60d",
+      "after": {
+        "sentence": "Could you ___ me carry these bags to the car?",
+        "translation": "你能幫我把這些袋子搬到車上嗎？",
+        "reason": "意思是請對方搭把手搬袋子，不是請對方阻止或拖慢搬運。",
+        "reviewedOptions": [
+          [
+            "prevent",
+            "阻止"
+          ],
+          [
+            "hinder",
+            "妨礙"
+          ],
+          [
+            "ignore",
+            "不理會"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "prevent",
+            "阻止",
+            "prevent 是阻止搬運，和請對方幫忙相反。"
+          ],
+          [
+            "hinder",
+            "妨礙",
+            "hinder 指使搬運更困難，這裡是請對方讓事情容易些。"
+          ],
+          [
+            "ignore",
+            "不理會",
+            "ignore 是不理會對方，和主動幫忙搬不一樣。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "help:assistance",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "43bae8a9599ce64e4ba288c2758058d65b1bef7a19d9649c4dbc1962a8ec69ed",
+      "after": {
+        "sentence": "We asked for ___ with the boxes.",
+        "translation": "我們請人幫忙搬箱子。",
+        "reason": "ask for help 是請別人搭把手，不是請求許可或付款。",
+        "reviewedOptions": [
+          [
+            "permission",
+            "許可"
+          ],
+          [
+            "payment",
+            "付款"
+          ],
+          [
+            "criticism",
+            "批評"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "permission",
+            "許可",
+            "這裡是請別人動手搬箱子，不是詢問可不可以搬。"
+          ],
+          [
+            "payment",
+            "付款",
+            "情境沒有請對方付款，重點是有人幫忙。"
+          ],
+          [
+            "criticism",
+            "批評",
+            "批評是指出問題，並不等於幫忙搬東西。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sign here:write-signature-here",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "df7f3d54351f74fe8cddce6bc9ba32a7f6d23c4caf0eceb50cfb27f322e12c0e",
+      "after": {
+        "sentence": "After checking the address, please ___ in the signature box on the front of this form.",
+        "translation": "確認地址無誤後，請在這份表單正面的簽名欄簽名。",
+        "reason": "空格指在眼前指定的簽名欄簽名；位置在表單正面。",
+        "reviewedOptions": [
+          [
+            "print a fresh copy",
+            "重新印一份"
+          ],
+          [
+            "write today's date instead",
+            "改寫今天日期"
+          ],
+          [
+            "sign on the back",
+            "在背面簽名"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "print a fresh copy",
+            "重新印一份",
+            "重新列印不表示已在指定位置簽名。"
+          ],
+          [
+            "write today's date instead",
+            "改寫今天日期",
+            "日期跟簽名用途不同，這格是要你簽自己的名字。"
+          ],
+          [
+            "sign on the back",
+            "在背面簽名",
+            "題目指定表單正面，不是在背面簽。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0b47ec1b868416dc8f90f9eb3c59b8c4fa70cb9689c8c98ec3cca70d6fb14499",
+      "after": {
+        "sentence": "Four step-by-step diagrams show ___ to remove the lid without breaking its seal.",
+        "translation": "四張步驟圖說明怎麼在不破壞封條的情況下取下蓋子。",
+        "reason": "步驟圖告訴讀者取下蓋子的方法，不是在說何時或由誰來做。",
+        "reviewedOptions": [
+          [
+            "why",
+            "為什麼"
+          ],
+          [
+            "when",
+            "何時"
+          ],
+          [
+            "who",
+            "誰"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "why",
+            "為什麼",
+            "why 問原因；這裡有步驟圖，要說的是做法。"
+          ],
+          [
+            "when",
+            "何時",
+            "when 問時間；圖說重點是一步一步怎麼操作。"
+          ],
+          [
+            "who",
+            "誰",
+            "who 問執行的人；圖未指定人員，只示範作法。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "devastate:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "8080a465282ff9044a7149e1097592b0de7cbdd4353a2b0037ed66840f9f70c7",
+      "after": {
+        "sentence": "Hearing that the storm had destroyed their home could ___ the family, even if everyone had made it to safety.",
+        "translation": "就算全家人都已平安脫險，聽到住家被暴風雨摧毀，還是可能讓他們悲痛不已。",
+        "reason": "即使人都平安，家園毀損的消息也會帶來情緒上的重創。",
+        "reviewedOptions": [
+          [
+            "reassure",
+            "使安心"
+          ],
+          [
+            "comfort",
+            "安慰"
+          ],
+          [
+            "cheer",
+            "使振作"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reassure",
+            "使安心",
+            "題目問家園毀損帶來的打擊，不是確認平安後的放心。"
+          ],
+          [
+            "comfort",
+            "安慰",
+            "comfort 是安慰；家園被毀的消息本身會讓人非常難過。"
+          ],
+          [
+            "cheer",
+            "使振作",
+            "cheer 指使心情轉好；這個壞消息不是在替家人打氣。"
+          ]
+        ]
+      }
+    }
+  ],
+  "study": [
+    {
+      "id": "spare room:extra-room-available-for-guests",
+      "index": 1,
+      "before": [
+        "We moved the boxes out of the spare room because my sister was coming to stay for the long weekend.",
+        "我的手足連假要來住，所以我們把箱子搬出了客房。"
+      ],
+      "after": [
+        "We moved the boxes out of the spare room because my sister was coming to stay for the long weekend.",
+        "我姊連假要來住，我們就先把客房裡的箱子搬出來。"
+      ],
+      "reason": "原英語明寫 sister；臺灣日常語境可自然使用姊或妹，而不是性別模糊且偏生硬的「手足」。"
+    }
+  ]
+}
