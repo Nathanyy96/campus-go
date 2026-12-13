@@ -1,0 +1,322 @@
+[
+  {
+    "id": "alpha-main-20261213-2130",
+    "senseId": "alpha:main",
+    "meaning": {
+      "sentence": "On the chart of Greek letters, ___ comes before beta and gamma.",
+      "translation": "在希臘字母表上，alpha 排在 beta 和 gamma 前面。",
+      "reason": "alpha 是第一個希臘字母；其他選項：omega：omega 排在最後；beta：beta 在第二位，不會排在自己前面；delta：delta 排第四，在 beta 和 gamma 後面"
+    },
+    "cloze": {
+      "sentence": "The guide shows Α and α on the first line of the Greek alphabet; both stand for ___.",
+      "translation": "手冊把 Α 和 α 列在希臘字母表第一行，兩個都是 alpha。",
+      "reason": "Α、α 是同一個希臘字母的大寫與小寫；其他選項：omega：Ω、ω 才是 omega；beta：Β、β 才是 beta；delta：Δ、δ 才是 delta"
+    },
+    "other": [
+      [
+        "omega",
+        "最後一個希臘字母"
+      ],
+      [
+        "beta",
+        "第二個希臘字母"
+      ],
+      [
+        "delta",
+        "第四個希臘字母"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "cartel-main-20261213-2130",
+    "senseId": "cartel:main",
+    "meaning": {
+      "sentence": "Three suppliers agreed not to compete on price and operated as a ___.",
+      "translation": "三家供應商約好不打價格戰，組成了卡特爾。",
+      "reason": "幾家原本互相競爭的供應商合作限制價格競爭；其他選項：charity：這是同業協議，不是以公益為目的的機構；labor union：協議由供應商訂立，不是勞工為維護權益組織工會；single retailer：題幹有三家供應商，不是一間零售商"
+    },
+    "cloze": {
+      "sentence": "The report described a secret ___, formed by competing companies that agreed to divide the market and not sell in each other’s areas.",
+      "translation": "報告描述了一個秘密卡特爾：幾家競爭公司私下瓜分市場，約定不在彼此的區域銷售。",
+      "reason": "本來互相競爭的公司私下瓜分市場，以限制競爭；其他選項：charity：瓜分銷售區域並非從事公益；labor union：參與協議的是同業公司，不是組織工會的勞工；single retailer：題幹明說有多家競爭公司"
+    },
+    "other": [
+      [
+        "charity",
+        "慈善機構"
+      ],
+      [
+        "labor union",
+        "工會"
+      ],
+      [
+        "single retailer",
+        "單一零售商"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "coup-main-20261213-2130",
+    "senseId": "coup:main",
+    "meaning": {
+      "sentence": "Securing the first interview with the famous author was a ___ for the local student newspaper.",
+      "translation": "率先訪到那位名作家，對這家學生報來說是難得的成就。",
+      "reason": "學生報取得難得的獨家訪問機會；其他選項：setback：這是突破而非挫折；mere formality：搶先訪到名作家不是走例行程序；public defeat：學生報得到了想要的訪問，沒有敗給別人"
+    },
+    "cloze": {
+      "sentence": "The small gallery thought it could borrow only one sketch, so getting the artist’s entire private collection was a ___.",
+      "translation": "小畫廊原以為只借得到一幅素描，沒想到竟借到藝術家的整批私人收藏，真是難得的成就。",
+      "reason": "借到的展品大幅超出預期，是難得的成功；其他選項：setback：借到更多展品是成功，不是挫折；mere formality：原先只盼能借到一幅，借到整批收藏不是走例行程序；public defeat：畫廊達到遠超預期的成果，沒有公開落敗"
+    },
+    "other": [
+      [
+        "setback",
+        "挫折；阻礙"
+      ],
+      [
+        "mere formality",
+        "單純的例行手續"
+      ],
+      [
+        "public defeat",
+        "公開的失敗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "macro-main-20261213-2130",
+    "senseId": "macro:main",
+    "meaning": {
+      "sentence": "One click ran a ___ that renamed every sheet and updated the totals.",
+      "translation": "按一下就執行了巨集，自動重新命名每張工作表並更新總計。",
+      "reason": "一次執行多個預設指令，是巨集的用途；其他選項：font：字型改變文字外觀，不能替工作表改名；cell border：儲存格框線是視覺格式，不會更新總計；password：密碼用來驗證身分，不會執行工作表指令"
+    },
+    "cloze": {
+      "sentence": "Nina recorded a ___ to sort the monthly orders, hide two columns, and print the summary in one pass instead of repeating all three steps by hand.",
+      "translation": "妮娜錄了一個巨集，一次就能替本月訂單排序、隱藏兩欄並印出摘要，不用再手動做這三步。",
+      "reason": "將三個操作錄下來，再一次自動執行；其他選項：font：字型無法替訂單排序或列印摘要；cell border：框線只改儲存格的外觀，不能執行這幾個步驟；password：密碼不是錄下操作步驟的功能"
+    },
+    "other": [
+      [
+        "font",
+        "字型"
+      ],
+      [
+        "cell border",
+        "儲存格框線"
+      ],
+      [
+        "password",
+        "密碼"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "presidency-main-20261213-2130",
+    "senseId": "presidency:main",
+    "meaning": {
+      "sentence": "Her ___ lasted only four years, but a permanent museum archive now records her time as president.",
+      "translation": "她只當了四年總統，不過博物館設有永久檔案，記錄她執政期間的事。",
+      "reason": "四年指的是她擔任總統的整段期間；其他選項：inauguration：就職典禮是上任時的一次活動，不會持續四年；election night：開票當晚不是就任到卸任的四年；press conference：記者會只是任內可能舉辦的一場活動"
+    },
+    "cloze": {
+      "sentence": "The interviewer asked what he had hoped to achieve during his ___, from his first day in that office to his last.",
+      "translation": "訪問者問他，從就任到卸任，他原本希望在總統任內達成什麼目標。",
+      "reason": "從就任到卸任描述總統任期；其他選項：inauguration：就職典禮在就任時舉行，不含整段任期；election night：開票當晚發生在就職前，沒有涵蓋從當選到卸任的期間；press conference：一場記者會不會從他就任一路持續到卸任"
+    },
+    "other": [
+      [
+        "inauguration",
+        "就職典禮"
+      ],
+      [
+        "election night",
+        "開票當晚"
+      ],
+      [
+        "press conference",
+        "記者會"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "prosecute-main-20261213-2130",
+    "senseId": "prosecute:main",
+    "meaning": {
+      "sentence": "Prosecutors decided to ___ the manager on a fraud charge and filed the case in criminal court.",
+      "translation": "檢方決定對這名經理提出詐欺指控，並向刑事法院提起訴訟。",
+      "reason": "檢方決定以涉嫌詐欺為由提起刑事訴訟；其他選項：acquit：判決無罪是法院的裁判，不是檢方提起訴訟；pardon：赦免與向法院追究刑事責任的意思不同；interview：訊問或訪談是詢問，不等於提起訴訟"
+    },
+    "cloze": {
+      "sentence": "After reviewing the evidence, the district attorney said the office would ___ the driver in criminal court rather than close the case.",
+      "translation": "地方檢察官看過證據後表示，檢方會起訴這名駕駛，交由刑事法院審理，而不是就此結案。",
+      "reason": "檢方選擇提出刑事控訴，而不是停止辦案；其他選項：acquit：檢方不能代表法院宣判無罪；pardon：題幹說要提起刑事訴訟，不是要赦免；interview：在這裡不是單純蒐集口供，檢方要把案子送交法院"
+    },
+    "other": [
+      [
+        "acquit",
+        "判決無罪"
+      ],
+      [
+        "pardon",
+        "特赦；赦免"
+      ],
+      [
+        "interview",
+        "訪談；訊問"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "tort-main-20261213-2130",
+    "senseId": "tort:main",
+    "meaning": {
+      "sentence": "The law student called the careless damage to the neighbor’s fence a possible ___, a civil wrong for which the neighbor could claim compensation.",
+      "translation": "法律系學生說，因疏忽弄壞鄰居的圍欄，可能構成民事侵權，鄰居可以請求賠償。",
+      "reason": "疏忽造成他人損害，可能是一種可請求賠償的民事侵權；其他選項：contract term：弄壞他人的財物是一個行為，不是契約中的一項約定；court fee：法院規費是程序上的收費，不是造成財物損害的行為；building permit：建築許可是行政機關的核准，並不是造成損害的民事行為"
+    },
+    "cloze": {
+      "sentence": "Although the homeowner had never signed a contract with the tree service, her lawyer argued that cutting down her tree by mistake was a ___.",
+      "translation": "屋主從沒和那家樹木維護公司簽過約，但她的律師主張，對方誤砍她的樹仍構成侵權。",
+      "reason": "即使雙方沒有合約，誤砍他人的樹也可能構成民事侵權；其他選項：contract term：屋主沒和對方簽約，重點也不是契約內的約定；court fee：誤砍他人財物不是繳給法院的費用；building permit：爭點是誤砍造成的損害，不是工程許可"
+    },
+    "other": [
+      [
+        "contract term",
+        "契約條款"
+      ],
+      [
+        "court fee",
+        "法院規費"
+      ],
+      [
+        "building permit",
+        "建築許可"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "woe-main-20261213-2130",
+    "senseId": "woe:main",
+    "meaning": {
+      "sentence": "In the old ballad, the sailor hangs his head in ___ and wipes away tears as his family disappears from view.",
+      "translation": "那首古老的民謠裡，水手望著家人的身影消失，悲傷地低下頭、擦去眼淚。",
+      "reason": "低頭落淚、目送家人遠去，帶出文學語境中的悲苦；其他選項：relief：水手落淚不是因為卸下壓力而寬慰；merriment：離別落淚不是嬉鬧或慶祝；good fortune：好運不是水手在離別時表現出的情緒"
+    },
+    "cloze": {
+      "sentence": "“A tale of ___,” the reviewer wrote, describing a novel in which the main character loses everything she cares about.",
+      "translation": "書評人形容它是「一個充滿悲傷的故事」，因為小說主角失去了她在乎的一切。",
+      "reason": "a tale of woe 描寫一連串失去和悲傷；其他選項：relief：失去在乎的一切沒有令主角寬慰；merriment：主角的重大失落不是讓人歡快的事；good fortune：失去一切不是好運"
+    },
+    "other": [
+      [
+        "relief",
+        "鬆一口氣；寬慰"
+      ],
+      [
+        "merriment",
+        "歡樂；嬉鬧"
+      ],
+      [
+        "good fortune",
+        "好運"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "02d85275d6c6768a030b10b978b15bcdb7cc5ba4"
+    }
+  },
+  {
+    "id": "point-of-order-objection-based-on-meeting-procedure-20261213-2130",
+    "senseId": "point of order:objection-based-on-meeting-procedure",
+    "meaning": {
+      "sentence": "The meeting paused for a ___ after a visitor was counted as a voting member.",
+      "translation": "列席訪客被誤算成有投票權的成員，有人提出程序異議，會議因而暫停。",
+      "reason": "異議針對誰能投票，而不是議案內容；其他選項：policy objection：題幹挑戰的是投票資格，不是政策；motion of thanks：與會者在指出計票資格有誤，不是在致謝；request for more seating：座位多少和投票資格無關"
+    },
+    "cloze": {
+      "sentence": "The member supported the proposal but raised a ___ because the rules required a second speaker before voting.",
+      "translation": "這位委員支持提案，但仍提出程序異議，因為規則要求表決前還要再有一人發言。",
+      "reason": "委員支持提案，但要求遵守先發言再表決的程序；其他選項：policy objection：委員並不反對政策，只認為表決前的程序有誤；motion of thanks：沒有人提出感謝，是在要求遵守發言次序；request for more seating：所缺的是一次發言，不是椅子"
+    },
+    "other": [
+      [
+        "policy objection",
+        "對政策內容的異議"
+      ],
+      [
+        "motion of thanks",
+        "致謝動議"
+      ],
+      [
+        "request for more seating",
+        "增加座位的請求"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8405228b6a4eb38ad841368845e50bbb4c510af8"
+    }
+  },
+  {
+    "id": "root-flare-main-20261213-2130",
+    "senseId": "root flare:main",
+    "meaning": {
+      "sentence": "The guide pointed to the ___, where the base of the trunk began to widen above the soil line.",
+      "translation": "導覽員指著根頸膨大處，也就是樹幹底部靠近土表、開始向外張開的地方。",
+      "reason": "辨識線索是樹幹底部向主要根部外張；其他選項：tree crown：樹冠在樹的上端，不在近地面的樹幹底部；trunk cavity：題目描述樹幹外張，而非內部形成空洞；outer bark：外樹皮覆蓋許多部位，不特指樹幹底部外張的地方"
+    },
+    "cloze": {
+      "sentence": "With the compacted soil brushed away, the arborist could see the ___, the widened area from which the tree’s main roots emerged.",
+      "translation": "撥開壓實的土後，樹藝師看見了根頸膨大處，也就是粗根從樹幹底部向外長出的地方。",
+      "reason": "由樹幹底部向主要根部過渡的外張部位就是根頸膨大處；其他選項：tree crown：粗根從樹基部向外長出，不是從樹冠長出；trunk cavity：樹幹空洞是中空，而非底部向外變寬；outer bark：一般外樹皮不是沿著主根外張的那個特定部位"
+    },
+    "other": [
+      [
+        "tree crown",
+        "樹冠"
+      ],
+      [
+        "trunk cavity",
+        "樹幹空洞"
+      ],
+      [
+        "outer bark",
+        "外樹皮"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "5c2f7adf188a2bc24013880a8d0e0031463095a5"
+    }
+  }
+]

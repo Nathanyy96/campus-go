@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===21211&&groups.size===18413&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===21260&&groups.size===18440&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 42732 questions render and grade both incorrect and correct selections',()=>{
+test('all 42830 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +119,7 @@ test('all 42732 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,42732);
+  assert.equal(n,42830);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -1046,5 +1046,33 @@ test('2026-12-13 21:00 approved pairs explain the three visible distractors and 
     assert.deepEqual(opts[0],[w.word,w.zh],oldID);
   }
   assert.equal(rows.length,60);
-  assert.equal(questionCount,42614+2*rows.filter(r=>r.status!=='held').length);
+  assert.equal(questionCount-2*49,42614+2*rows.filter(r=>r.status!=='held').length);
+});
+
+test('2026-12-13 23:00 every approved new mode has a unique answer and reasons for the visible options',async()=>{
+  const decisions=JSON.parse(await readFile(new URL('./editorial/reviews/20261213-2300.json',import.meta.url)));
+  const all=new Map(words.map(w=>[senseKey(w),w]));
+  assert.equal(decisions.length,49);
+  assert.equal(new Set(decisions.map(r=>r.qid)).size,49);
+  for(const d of decisions){
+    const w=all.get(d.senseId); assert.ok(w,d.senseId);
+    const c=contexts(w).find(c=>c.pairId===d.qid);assert.ok(c,d.qid);
+    assert.equal(w.studyExamples.length,2,d.qid);
+    for(const mode of ['meaning','cloze']){
+      const o=choicesFor(w,mode,c), it=c.quiz[mode], col=mode==='meaning'?1:0;
+      assert.equal(it.sentence.split('___').length,2,d.qid);
+      assert.equal(new Set(o.map(x=>x[col])).size,4,d.qid);
+      assert.deepEqual(o.filter(x=>x[0]===w.word),[[w.word,w.zh]],d.qid);
+      for(let j=0;j<3;j++){
+        const sibling=(mode==='meaning'&&o[j+1][1]!==c.other[j][1]);
+        assert.ok(it.reason.includes(sibling?'同詞另一義（'+o[j+1][1]+'）：':c.other[j][0]+'：'),d.qid+' '+mode+' '+j);
+      }
+      assert.doesNotMatch(it.reason,/若顯示|如果保留/,d.qid);
+    }
+  }
+  for(const id of ['shed:outbuilding','fog:main','sun:star-at-centre-of-solar-system','scratch:scrape-surface-with-claws-or-sharp-point','breeze:light-movement-of-air','steep:main','stall:main']){
+    const w=all.get(id),c=contexts(w)[0],opts=choicesFor(w,'meaning',c);
+    assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'),id);
+  }
+  assert.equal(questionCount,42732+2*decisions.length);
 });
