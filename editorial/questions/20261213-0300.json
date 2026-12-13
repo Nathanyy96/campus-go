@@ -1,0 +1,450 @@
+[
+  {
+    "id": "the-last-train-home-main-20261213-0300",
+    "senseId": "the last train home:main",
+    "meaning": {
+      "sentence": "The match ended late, so Jia checked when ___ left; missing it meant taking a taxi.",
+      "translation": "比賽很晚才結束，小佳去查回家的末班火車幾點開；錯過就只能搭計程車。",
+      "reason": "重點是今晚最後一班能回家的火車。"
+    },
+    "cloze": {
+      "sentence": "At midnight, ___ was about to depart, and there would be no later train to our town.",
+      "translation": "午夜時，回家的末班火車就要開了，之後沒有回我們鎮上的車。",
+      "reason": "今晚之後沒有同方向的火車。"
+    },
+    "other": [
+      [
+        "the first train tomorrow",
+        "明天的首班車"
+      ],
+      [
+        "the next bus downtown",
+        "下一班去市中心的公車"
+      ],
+      [
+        "the express train away from town",
+        "開往外地的快車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "station-concourse-main-20261213-0300",
+    "senseId": "station concourse:main",
+    "meaning": {
+      "sentence": "Before separating for different platforms, they agreed to meet again in the ___ beside the ticket machines.",
+      "translation": "分頭去不同月台前，他們約好回到車站大廳、售票機旁碰面。",
+      "reason": "指月台以外、共用的車站大廳。"
+    },
+    "cloze": {
+      "sentence": "The walkway from the main doors widened into the ___, with ticket counters on one side and stairs to several platforms on the other.",
+      "translation": "從正門往內的走道通向開闊的車站大廳，一側是售票櫃台，另一側通往幾座月台。",
+      "reason": "入口、售票處和多座月台之間的開放空間。"
+    },
+    "other": [
+      [
+        "train cab",
+        "列車駕駛室"
+      ],
+      [
+        "baggage locker",
+        "行李置物櫃"
+      ],
+      [
+        "maintenance yard",
+        "維修場"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "an-onward-connection-main-20261213-0300",
+    "senseId": "an onward connection:main",
+    "meaning": {
+      "sentence": "We reached the junction on time, giving us ten minutes to catch ___ to the coast.",
+      "translation": "我們準時到了轉乘站，有十分鐘趕搭下一班開往海邊的車。",
+      "reason": "抵達轉乘站後，還要搭另一班車前往下一個目的地。"
+    },
+    "cloze": {
+      "sentence": "The clerk changed the second leg of my journey because the delayed flight left me without ___ to the island that evening.",
+      "translation": "第一班飛機延誤，我當晚接不上去島上的班次，櫃台人員只好幫我改第二段行程。",
+      "reason": "第二段接不上的是後續轉乘班次。"
+    },
+    "other": [
+      [
+        "a return ticket",
+        "回程票"
+      ],
+      [
+        "a seat upgrade",
+        "座位升等"
+      ],
+      [
+        "an arrival confirmation",
+        "抵達確認"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "exit-only-main-20261213-0300",
+    "senseId": "exit only:main",
+    "meaning": {
+      "sentence": "The gate is marked “___”: people can leave through it, but they cannot come back in there.",
+      "translation": "閘門標示「只供出站」：可以從那裡出去，但不能從同一處進來。",
+      "reason": "動線只允許離開，不允許進入。"
+    },
+    "cloze": {
+      "sentence": "The sign on the side door says “___,” so anyone entering must walk around to the main doors.",
+      "translation": "側門上寫著「只可離開」，要進來得繞到正門。",
+      "reason": "進入要走正門，側門只能出去。"
+    },
+    "other": [
+      [
+        "entrance only",
+        "只供進入"
+      ],
+      [
+        "staff only",
+        "僅限員工"
+      ],
+      [
+        "no entry after six",
+        "六點後不得進入"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-peak-hour-surcharge-main-20261213-0300",
+    "senseId": "a peak-hour surcharge:main",
+    "meaning": {
+      "sentence": "The base fare did not change, but the evening rush meant the taxi meter added ___.",
+      "translation": "基本車資沒變，但正值傍晚尖峰，我多付了一筆費用。",
+      "reason": "這是尖峰時段另外加收的錢。"
+    },
+    "cloze": {
+      "sentence": "A ride at seven in the morning costs more than the same ride at eleven because the company adds ___ to the earlier trip.",
+      "translation": "同一趟車，早上七點比十一點貴，因為業者對較早的尖峰班次加收費用。",
+      "reason": "路線沒變，價差來自尖峰時段的加收費。"
+    },
+    "other": [
+      [
+        "a student discount",
+        "學生優惠"
+      ],
+      [
+        "a booking refund",
+        "訂位退款"
+      ],
+      [
+        "a flat fare",
+        "固定票價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-barrier-free-entrance-main-20261213-0300",
+    "senseId": "a barrier-free entrance:main",
+    "meaning": {
+      "sentence": "The guide pointed us to ___ where a ramp and wide automatic doors replaced the stairs.",
+      "translation": "導覽員指引我們走無障礙入口，那裡用斜坡和寬敞的自動門取代階梯。",
+      "reason": "斜坡和寬門讓行動不便的人也能進入。"
+    },
+    "cloze": {
+      "sentence": "The new clinic opened ___ with no steps or raised threshold, so visitors with walkers could enter independently.",
+      "translation": "新診所開放了一處沒有台階或凸起門檻的無障礙入口，使用助行器的訪客可以自行進入。",
+      "reason": "入口沒有台階和門檻，不用跨越障礙。"
+    },
+    "other": [
+      [
+        "a locked staff door",
+        "上鎖的員工門"
+      ],
+      [
+        "a staircase",
+        "階梯"
+      ],
+      [
+        "a narrow turnstile",
+        "狹窄的旋轉閘門"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-rail-shuttle-main-20261213-0300",
+    "senseId": "a rail shuttle:main",
+    "meaning": {
+      "sentence": "With no room for road traffic between the terminals, the airport ran ___ that carried passengers back and forth on tracks.",
+      "translation": "航廈之間沒有空間讓公路車輛通行，機場便用接駁列車在兩端來回載客。",
+      "reason": "在兩個航廈間走軌道來回載客。"
+    },
+    "cloze": {
+      "sentence": "The main service ended at the junction, but ___ made frequent short trips on the branch to the exhibition grounds.",
+      "translation": "主線列車只開到交會站，但有接駁列車頻繁跑這段短支線，把旅客載到展場。",
+      "reason": "短距離且反覆往返的是接駁列車。"
+    },
+    "other": [
+      [
+        "a coach bus",
+        "遊覽車"
+      ],
+      [
+        "a long-distance express",
+        "長途快車"
+      ],
+      [
+        "a nonstop flight",
+        "直飛航班"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-passing-loop-main-20261213-0300",
+    "senseId": "a passing loop:main",
+    "meaning": {
+      "sentence": "The local train pulled into ___, parallel to the main line, so a train coming the other way could pass.",
+      "translation": "區間車先駛入會車側線，讓對向列車從單線主線通過。",
+      "reason": "在單線鐵路上，可暫時讓出主線以便會車。"
+    },
+    "cloze": {
+      "sentence": "Engineers added ___ halfway along the single-track branch, allowing two trains to meet without either backing up to a station.",
+      "translation": "工程人員在單線支線的中段增設會車側線，兩班車交會時就不用倒回車站。",
+      "reason": "設在單線中途，功能是讓相向而行的列車交會。"
+    },
+    "other": [
+      [
+        "a turntable",
+        "鐵路轉盤"
+      ],
+      [
+        "an end-of-line buffer",
+        "軌道末端緩衝器"
+      ],
+      [
+        "a level crossing",
+        "平交道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-turnback-siding-main-20261213-0300",
+    "senseId": "a turnback siding:main",
+    "meaning": {
+      "sentence": "To start the return service without occupying a station platform, the driver reversed the train in ___.",
+      "translation": "為了不占用車站月台就能跑回程，司機在折返側線上讓列車反向行駛。",
+      "reason": "列車在主線外改變行進方向，準備回程。"
+    },
+    "cloze": {
+      "sentence": "Planners put ___ beyond the terminal so an arriving train could leave the platform, change direction, and later head back toward town.",
+      "translation": "規劃人員在終點站外設了折返側線，進站列車可以先離開月台、換方向，之後再往市區開。",
+      "reason": "終點站外有一條線專供列車掉頭。"
+    },
+    "other": [
+      [
+        "a cargo loading bay",
+        "貨物裝卸區"
+      ],
+      [
+        "a level crossing",
+        "平交道"
+      ],
+      [
+        "a ticket barrier",
+        "驗票閘門"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "level-boarding-main-20261213-0300",
+    "senseId": "level boarding:main",
+    "meaning": {
+      "sentence": "The new train allows ___: its entrance is about the same height as the platform, without a step between them.",
+      "translation": "新列車採平面上車設計，車廂入口與月台差不多高，中間沒有台階。",
+      "reason": "指月台與車廂入口等高，方便直接進出。"
+    },
+    "cloze": {
+      "sentence": "When the operator raised the old platform to match the train floor, passengers finally had ___ at this station.",
+      "translation": "營運單位把舊月台抬高到和車廂地板齊平後，旅客終於可以在這站平面上車。",
+      "reason": "改善的是車廂與月台的高度落差。"
+    },
+    "other": [
+      [
+        "priority boarding",
+        "優先登車"
+      ],
+      [
+        "reserved seating",
+        "預約座位"
+      ],
+      [
+        "a fare waiver",
+        "免收車資"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "a-railhead-main-20261213-0300",
+    "senseId": "a railhead:main",
+    "meaning": {
+      "sentence": "Freight arrived at ___, the end of the railway, and continued into the hills by truck.",
+      "translation": "貨物運到鐵路終點後，改由卡車繼續送往山區。",
+      "reason": "指鐵路抵達的端點，貨物可在那裡改走公路。"
+    },
+    "cloze": {
+      "sentence": "Since there are no tracks beyond the valley, the project uses the last station as ___ and continues the journey by road.",
+      "translation": "山谷再往前就沒有鐵軌，所以這項計畫把最後一站當作鐵路終點，後續改走公路。",
+      "reason": "軌道在這裡結束，接續需改用別的交通方式。"
+    },
+    "other": [
+      [
+        "a midway halt",
+        "中途停靠站"
+      ],
+      [
+        "a railway crossing",
+        "鐵路平交道"
+      ],
+      [
+        "a parallel track",
+        "平行軌道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "change-here-for-main-20261213-0300",
+    "senseId": "change here for:main",
+    "meaning": {
+      "sentence": "At Civic Center, the recording said, “___ the Blue Line,” so Mei got off and looked for that line's platform.",
+      "translation": "在市政中心站，廣播說「藍線請在本站轉乘」，梅就下車去找藍線月台。",
+      "reason": "通知你在目前的車站換另一條線。"
+    },
+    "cloze": {
+      "sentence": "The driver announced, “___ airport services. This train continues toward the university.”",
+      "translation": "司機廣播：「前往機場請在本站轉乘，本車將繼續開往大學。」",
+      "reason": "目前這班車不去機場，需要在這一站換車。"
+    },
+    "other": [
+      [
+        "stay on this train for",
+        "請留在本車前往"
+      ],
+      [
+        "follow the exit signs for",
+        "請依出口標誌前往"
+      ],
+      [
+        "wait until the last stop for",
+        "請等到終點站前往"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "doors-closing-main-20261213-0300",
+    "senseId": "doors closing:main",
+    "meaning": {
+      "sentence": "A voice said “___,” and the two glass panels slid together, so Eli waited on the platform.",
+      "translation": "語音提示「車門即將關閉」，兩片玻璃門隨即合上，伊萊便留在月台等候。",
+      "reason": "門正要關，不適合再上車。"
+    },
+    "cloze": {
+      "sentence": "The train was about to leave when we heard “___; please stand clear” over the speaker.",
+      "translation": "列車快要出發時，喇叭傳來「車門即將關閉，請勿靠近」。",
+      "reason": "列車即將離站，廣播提醒不要靠近要關的門。"
+    },
+    "other": [
+      [
+        "doors opening",
+        "車門正在開啟"
+      ],
+      [
+        "tickets ready",
+        "請備好票券"
+      ],
+      [
+        "next stop",
+        "下一站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  },
+  {
+    "id": "service-resumes-at-main-20261213-0300",
+    "senseId": "service resumes at:main",
+    "meaning": {
+      "sentence": "The notice read “___ 3 p.m.,” meaning there would be no ferries until the afternoon reopening time.",
+      "translation": "告示寫著「下午三點恢復營運」，意思是下午三點以前都沒有渡輪。",
+      "reason": "暫停的服務會在指定時間重新開始。"
+    },
+    "cloze": {
+      "sentence": "Trains are suspended for track repairs. The operator says that ___ 6 a.m., when the line is due to reopen.",
+      "translation": "鐵路因修繕暫停行駛，營運單位表示預計早上六點重開，也就是六點恢復營運。",
+      "reason": "修繕後重新發車的時間。"
+    },
+    "other": [
+      [
+        "service ends at",
+        "服務於某時結束"
+      ],
+      [
+        "service pauses at",
+        "服務於某時暫停"
+      ],
+      [
+        "service is suspended from",
+        "服務自某時起暫停"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "fc0d1bfd2d1a9ec54d73fdd27939e9d6573c59b1"
+    }
+  }
+]
