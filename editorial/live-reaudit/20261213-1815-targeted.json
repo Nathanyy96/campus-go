@@ -1,0 +1,1585 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "bank teller:employee-at-a-bank-counter",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "619cac68cec610fa104200a3ab5e4f74f20626329e25323d21892da42a53d241",
+      "after": {
+        "sentence": "The ___ passed my receipt back through the opening in the glass after I deposited my cash.",
+        "translation": "我存完現金後，銀行櫃員從玻璃隔板的開口把收據遞回給我。",
+        "reason": "櫃員處理現金存款，並從銀行櫃檯隔板下把存款收據遞回。",
+        "reviewedOptions": [
+          [
+            "shop cashier",
+            "商店收銀員"
+          ],
+          [
+            "train conductor",
+            "列車長"
+          ],
+          [
+            "hotel porter",
+            "旅館行李員"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "shop cashier",
+            "商店收銀員",
+            "這是銀行存款，不是在商店買東西。"
+          ],
+          [
+            "train conductor",
+            "列車長",
+            "列車長負責列車事務，不在銀行收存款。"
+          ],
+          [
+            "hotel porter",
+            "旅館行李員",
+            "行李員協助搬運旅館行李，不辦理銀行交易。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mathematics:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a8adf791f10a2c51c6565c181aecf61126623625a701d9739085c90c70121396",
+      "after": {
+        "sentence": "He studies ___ online and spends most of the lessons solving equations and proving facts about triangles.",
+        "translation": "他上網學數學，大部分課程都在解方程式和證明三角形的性質。",
+        "reason": "解方程式與研究幾何性質都是數學課的內容。",
+        "reviewedOptions": [
+          [
+            "literature",
+            "文學"
+          ],
+          [
+            "geography",
+            "地理"
+          ],
+          [
+            "theater",
+            "戲劇"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "literature",
+            "文學",
+            "文學著重讀寫作品，不以解方程式及證明三角形性質為主。"
+          ],
+          [
+            "geography",
+            "地理",
+            "地理主要研究地點和環境，不是這裡所說的代數與幾何課。"
+          ],
+          [
+            "theater",
+            "戲劇",
+            "戲劇重表演與劇本，不是此處的方程式練習。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maybe:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8a38fc45c3ea10e092066ea314020f1aa93153e4ed5818d3eed55266c25f608e",
+      "after": {
+        "sentence": "I haven't checked yet, but ___ the key is in the drawer.",
+        "translation": "我還沒查看，不過鑰匙也許在抽屜裡。",
+        "reason": "還沒有查看，語氣只有猜測，並不確定。",
+        "reviewedOptions": [
+          [
+            "certainly",
+            "肯定地"
+          ],
+          [
+            "never",
+            "從不"
+          ],
+          [
+            "always",
+            "永遠"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "certainly",
+            "肯定地",
+            "既然沒有查過，就不能根據題幹說肯定在。"
+          ],
+          [
+            "never",
+            "從不",
+            "這裡在猜位置，不是在說從來沒有發生的事。"
+          ],
+          [
+            "always",
+            "永遠",
+            "題目只談這次鑰匙的位置，不表示一直都在。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "meal:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "98c63d4eb5573e15219c786aba2d8afe45b895b522c492e1b713cca037605e8b",
+      "after": {
+        "sentence": "They shared a hot ___ with a main dish, two sides, and enough soup for both of them.",
+        "translation": "他們一起吃了一頓熱食，有主菜、兩道配菜，湯也夠兩人喝。",
+        "reason": "主菜、配菜與湯合起來是一整餐。",
+        "reviewedOptions": [
+          [
+            "snack",
+            "點心"
+          ],
+          [
+            "ingredient",
+            "食材"
+          ],
+          [
+            "beverage",
+            "飲料"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "snack",
+            "點心",
+            "不只少量點心，題目說有主菜、兩道配菜和湯。"
+          ],
+          [
+            "ingredient",
+            "食材",
+            "食材指用來做菜的材料，不是已經上桌的幾道菜。"
+          ],
+          [
+            "beverage",
+            "飲料",
+            "飲料不包含整套熱食與配菜。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "meanwhile:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4df24d50c70ba76c8827c555114efc94d70d53bfcf02e10db1eead2cc74a183b",
+      "after": {
+        "sentence": "I'll be on the phone for a few minutes. Could you ___ check the map so we can both finish at the same time?",
+        "translation": "我會講幾分鐘電話。你可以同時查一下地圖嗎？這樣我們就能一起做完。",
+        "reason": "兩件事要同時進行，才能一起做完。",
+        "reviewedOptions": [
+          [
+            "afterward",
+            "後來"
+          ],
+          [
+            "previously",
+            "先前"
+          ],
+          [
+            "eventually",
+            "最後"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "afterward",
+            "後來",
+            "打完電話才查地圖，便不是同步進行。"
+          ],
+          [
+            "previously",
+            "先前",
+            "先前表示已經在另一事件前發生，不是請你現在一起做。"
+          ],
+          [
+            "eventually",
+            "最後",
+            "最後總會做到不代表與電話同步。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "measurement:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8f786972d5f4ca355fe9cc4b4c9213b1bccbc76a70cc1d145995e064dd548409",
+      "after": {
+        "sentence": "She put a ruler against the shelf and read her ___ aloud: forty-two centimeters.",
+        "translation": "她把尺貼著層板，念出量到的數字：四十二公分。",
+        "reason": "四十二公分是用尺實際量出來的結果。",
+        "reviewedOptions": [
+          [
+            "instruction",
+            "指示"
+          ],
+          [
+            "prediction",
+            "預測"
+          ],
+          [
+            "limit",
+            "上限"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "instruction",
+            "指示",
+            "不是告訴別人怎麼做，而是念出尺上讀值。"
+          ],
+          [
+            "prediction",
+            "預測",
+            "她已用了尺，數字不是事先預測。"
+          ],
+          [
+            "limit",
+            "上限",
+            "她在讀實際長度，沒有訂最高可到哪裡。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "entertain:consider-possible",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "aaf1c638ec4c4163756bdf292ba6030e49be49f802185039bef27b72f3a0c0bb",
+      "after": {
+        "sentence": "We should ___ the idea of outdoor classes long enough to weigh its potential benefits, even if we decide against it later.",
+        "translation": "就算最後決定不去戶外上課，我們也該先把這個構想納入考量，看看它可能有哪些好處。",
+        "reason": "先把方案納入考量、衡量好處，不代表最後一定採用。",
+        "reviewedOptions": [
+          [
+            "reject",
+            "拒絕"
+          ],
+          [
+            "deny",
+            "否認"
+          ],
+          [
+            "entertain",
+            "使消遣"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reject",
+            "拒絕",
+            "不是一開始就拒絕，而是先想想看。"
+          ],
+          [
+            "deny",
+            "否認",
+            "這裡沒有要否認某件事，而是要考量一項構想。"
+          ],
+          [
+            "entertain",
+            "使消遣",
+            "這裡的受詞是上課構想，重點是考慮它，不是招待或逗人開心。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "list:offer-for-sale",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4c391086bae0413f99f79a537d1f1ac1c6a36460224a3fd1055b74f69057cb10",
+      "after": {
+        "sentence": "Without inviting offers privately, the owners decided to ___ their flat on a property website, showing its photos and asking price.",
+        "translation": "屋主不打算私下詢價，而是決定把房子的照片和開價放上房產網站，公開刊登出售。",
+        "reason": "把開價和照片公開刊登，好讓有意購買的人看見。",
+        "reviewedOptions": [
+          [
+            "inspect",
+            "檢查"
+          ],
+          [
+            "demolish",
+            "拆除"
+          ],
+          [
+            "list",
+            "清單；名單"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "inspect",
+            "檢查",
+            "題目不是檢查公寓狀況，而是在網站上貼出出售資訊。"
+          ],
+          [
+            "demolish",
+            "拆除",
+            "公寓是要拿來出售，不是拆除。"
+          ],
+          [
+            "list",
+            "清單；名單",
+            "這裡需要表示刊登的動詞，不是指一張清單或名單。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spot:supervise-a-lift",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "e3e24f6ab96a1e9556c5f67455d6b24007895d3f6c3167a2de7c53e444889eb0",
+      "after": {
+        "sentence": "Could you ___ me during the bench press and help take the weight if I can't get the bar back up?",
+        "translation": "我做臥推時，你能不能在旁保護我？如果我推不起槓鈴，請幫我接住重量。",
+        "reason": "健身時在旁注意並在必要時協助舉重者，就是 spot。",
+        "reviewedOptions": [
+          [
+            "time",
+            "計時"
+          ],
+          [
+            "film",
+            "拍攝"
+          ],
+          [
+            "spot",
+            "發現；認出"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "time",
+            "計時",
+            "計時不會在槓鈴推不上去時提供協助。"
+          ],
+          [
+            "film",
+            "拍攝",
+            "拍攝只會留下畫面，並不負責在必要時扶住槓鈴。"
+          ],
+          [
+            "spot",
+            "發現；認出",
+            "這裡不是要對方發現或認出你，而是請對方在一旁協助你完成動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "start:sudden-surprised-motion",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "fc24dee0ff82aaabbc0bf8f51e795d23286c1d9199e7259a7aa3570a377ae3f7",
+      "after": {
+        "sentence": "A sudden bang shook the window, and he woke with a ___, sitting straight up before he knew what had happened.",
+        "translation": "一聲巨響震動窗戶，他嚇得猛然驚醒，還沒搞清楚發生什麼事就坐直了。",
+        "reason": "巨響讓人驚得忽然動了一下，with a start 就是這種猛然反應。",
+        "reviewedOptions": [
+          [
+            "yawn",
+            "呵欠"
+          ],
+          [
+            "sigh",
+            "嘆息"
+          ],
+          [
+            "start",
+            "開始；啟動"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "yawn",
+            "呵欠",
+            "打呵欠通常不是被巨響嚇得立刻坐起來的反應。"
+          ],
+          [
+            "sigh",
+            "嘆息",
+            "嘆氣是呼一口氣，不是整個人突然驚動。"
+          ],
+          [
+            "start",
+            "開始；啟動",
+            "這裡說的是驚嚇反應，不是某件事開始。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "faux pas:embarrassing-social-mistake",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "865e6614f193e8945b878889eee803bc301bfe07f3bb5b7b311162de071cb935",
+      "after": {
+        "sentence": "Not realizing the host was still speaking, I raised my glass and began my own toast. It was an awkward ___.",
+        "translation": "我沒發現主人還沒講完，就舉杯開始敬酒。場面頓時很尷尬，這個舉動實在失禮。",
+        "reason": "說話者不是故意搶話，而是沒留意禮節，不小心打斷主人。",
+        "reviewedOptions": [
+          [
+            "calculated insult",
+            "蓄意侮辱"
+          ],
+          [
+            "kind gesture",
+            "善意的舉動"
+          ],
+          [
+            "formal invitation",
+            "正式邀請"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "calculated insult",
+            "蓄意侮辱",
+            "題目說沒發現主人還在講，不是存心冒犯。"
+          ],
+          [
+            "kind gesture",
+            "善意的舉動",
+            "就算本意是敬酒，把主人的話打斷仍是失禮。"
+          ],
+          [
+            "formal invitation",
+            "正式邀請",
+            "這裡是在說冒失的舉動，不是在發出正式邀請。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "entail:involve-as-an-unavoidable-part",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "b30a8257b87599768c9ea2b89abfb05f9eec6e6bad0ae7e4d504093714e606d8",
+      "after": {
+        "sentence": "Changing the festival's date will ___ contacting every stallholder and issuing replacement tickets.",
+        "translation": "節慶如果改期，就得聯絡每位攤商，還要重新發放活動票券。",
+        "reason": "改期少不了通知攤商和換發票券，這些是改期必須做的事。",
+        "reviewedOptions": [
+          [
+            "eliminate the need for",
+            "免除……的必要"
+          ],
+          [
+            "have no effect on",
+            "對……沒有影響"
+          ],
+          [
+            "make it unnecessary to consider",
+            "使……沒必要考慮"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "eliminate the need for",
+            "免除……的必要",
+            "題目說改期後仍然得聯絡攤商、換發票券，並沒有省下這些工作。"
+          ],
+          [
+            "have no effect on",
+            "對……沒有影響",
+            "原日期變更直接影響攤商和票券，不能說毫無影響。"
+          ],
+          [
+            "make it unnecessary to consider",
+            "使……沒必要考慮",
+            "通知和換發票券都得處理，不是可以不考慮的事。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "commercialized:turned-toward-making-money-from-something",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6df3b0a8f92978134df386de40c204443dd6d9e79e470e6206184ef03abd7674",
+      "after": {
+        "sentence": "Once neighborhood groups ran the celebration for free. After sponsors took over and paid ads filled every stall, it felt thoroughly ___.",
+        "translation": "這場慶祝活動原本是由社區團體免費舉辦。後來贊助商接手，每個攤位都擺滿付費廣告，整個活動變得很商業化。",
+        "reason": "活動原先由社區免費舉辦，後來越來越以贊助和廣告為主。",
+        "reviewedOptions": [
+          [
+            "community-led",
+            "由社區主導的"
+          ],
+          [
+            "non-commercial",
+            "非商業性的"
+          ],
+          [
+            "free of advertising",
+            "沒有廣告的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "community-led",
+            "由社區主導的",
+            "題目說贊助商已接手，不再是社區團體作主。"
+          ],
+          [
+            "non-commercial",
+            "非商業性的",
+            "付費廣告遍及會場，活動已不再是非商業性質。"
+          ],
+          [
+            "free of advertising",
+            "沒有廣告的",
+            "每個攤位都有廣告，不能說沒有廣告。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "defendant:person-against-whom-case-is-brought",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2c4dd898687098875aecea28bf7ef3409e545842470c2835bffa8df800e1fd9c",
+      "after": {
+        "sentence": "The landlord filed a lawsuit against the tenant over the lease. In court, the ___ denied having broken the agreement.",
+        "translation": "房東以租約爭議起訴房客。出庭時，被告否認自己違反租約。",
+        "reason": "房客是被房東提告的一方，因此是被告。",
+        "reviewedOptions": [
+          [
+            "plaintiff",
+            "原告"
+          ],
+          [
+            "court clerk",
+            "法院書記官"
+          ],
+          [
+            "witness",
+            "證人"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "plaintiff",
+            "原告",
+            "提出訴訟的是房東，不是這名被提告的房客。"
+          ],
+          [
+            "court clerk",
+            "法院書記官",
+            "書記官協助辦理法院事務，不是租約爭議中被提告的一方。"
+          ],
+          [
+            "witness",
+            "證人",
+            "證人提供所知的事實；房客在本案中還是被提告的一方。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chart-topping:reaching-number-one-on-a-ranking",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ec2466048bb077781757f276875ce7c0ee17431c12fa535c37ddd0d54a969788",
+      "after": {
+        "sentence": "Once her single reached number one, the singer stepped onstage and sang the lyrics to her ___ hit with the crowd.",
+        "translation": "她的單曲登上排行榜第一名後，她走上舞台，跟全場觀眾一起唱這首冠軍歌曲。",
+        "reason": "這首歌已登上排行榜第一名。",
+        "reviewedOptions": [
+          [
+            "unreleased",
+            "尚未發行的"
+          ],
+          [
+            "little-known",
+            "鮮為人知的"
+          ],
+          [
+            "instrumental",
+            "純演奏的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "unreleased",
+            "尚未發行的",
+            "歌曲已發行、還登上了榜首，不是尚未發行。"
+          ],
+          [
+            "little-known",
+            "鮮為人知的",
+            "題目把它描述成榜首熱門歌曲，觀眾也能跟唱，不是沒什麼人知道。"
+          ],
+          [
+            "instrumental",
+            "純演奏的",
+            "歌手和觀眾一起唱歌詞，不是單純的器樂演奏。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chart-topping:reaching-number-one-on-a-ranking",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4d7fdc9af6f1257075990d7006cb75cde595f97d1fb8b84f8ceab7269198abdd",
+      "after": {
+        "sentence": "The film ended with a ___ song: its vocalist sang the final lines of a single that had sold more copies than any other on that week's chart.",
+        "translation": "電影最後播了一首冠軍歌曲：歌手唱出那首單曲的最後幾句歌詞，這首歌當週銷量高居榜首。",
+        "reason": "單曲那一週的銷量排名第一，因此是冠軍歌曲。",
+        "reviewedOptions": [
+          [
+            "unreleased",
+            "尚未發行的"
+          ],
+          [
+            "little-known",
+            "鮮為人知的"
+          ],
+          [
+            "instrumental",
+            "純演奏的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "unreleased",
+            "尚未發行的",
+            "既然有銷量且已登上當週排行榜，就不是尚未發行。"
+          ],
+          [
+            "little-known",
+            "鮮為人知的",
+            "這首歌是該週賣得最好的單曲，並不是乏人知曉的作品。"
+          ],
+          [
+            "instrumental",
+            "純演奏的",
+            "題目明說有人唱出歌詞，並不是純器樂。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "discharge:release-an-electrical-charge",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "62e4b9cc12f584ee74b39d6cb6e34502f319001d818c92a6fc2477d671a55c79",
+      "after": {
+        "sentence": "As the charged capacitor begins to ___ through the resistor, the voltage across its plates decreases.",
+        "translation": "已充電的電容器開始透過電阻放電時，兩片極板間的電壓會下降。",
+        "reason": "電荷經電阻移動，極板間的電壓隨放電降低；電容器儲存的是電荷，不是電壓。",
+        "reviewedOptions": [
+          [
+            "recharge",
+            "重新充電"
+          ],
+          [
+            "store charge",
+            "儲存電荷"
+          ],
+          [
+            "insulate",
+            "絕緣"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "recharge",
+            "重新充電",
+            "重新充電和題目的放電方向不同，而且這裡沒有接上充電電源。"
+          ],
+          [
+            "store charge",
+            "儲存電荷",
+            "極板間電壓在下降，重點是釋放原有電荷，不是增加儲存的電荷。"
+          ],
+          [
+            "insulate",
+            "絕緣",
+            "電阻在這個例子裡提供通路，不是把電容兩端完全隔離。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lap:upper-surface-of-seated-thighs",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2fd285ed4dbb40f037a4b843fe35be2f9884d7e507ddac2dcd843178274ad63f",
+      "after": {
+        "sentence": "On the train, I stayed seated and rested the laptop across both thighs, right on my ___.",
+        "translation": "我坐在火車座位上，把筆電放在兩條大腿上。",
+        "reason": "坐著時兩條大腿上方能放東西的地方，叫作 lap。",
+        "reviewedOptions": [
+          [
+            "shoulder",
+            "肩膀"
+          ],
+          [
+            "back",
+            "背"
+          ],
+          [
+            "foot",
+            "腳"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "shoulder",
+            "肩膀",
+            "肩膀在上半身，筆電是橫放在大腿上。"
+          ],
+          [
+            "back",
+            "背",
+            "背在身體後方，不是坐著時放筆電的大腿上。"
+          ],
+          [
+            "foot",
+            "腳",
+            "題目說筆電橫跨兩條大腿，不是擱在腳上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "amateur:nonprofessional",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "eb39f64c6758eb9f88614d2892ce5ac011401a10536e0a1afbe06c454448bece",
+      "after": {
+        "sentence": "He entered the ___ photography contest, which was open only to people who took pictures as a hobby and did not earn a living from it.",
+        "translation": "他參加了業餘攝影比賽。比賽只開放給把攝影當興趣、不靠它維生的人。",
+        "reason": "只開放給把攝影當興趣的人，這是業餘比賽。",
+        "reviewedOptions": [
+          [
+            "professional",
+            "職業的"
+          ],
+          [
+            "salaried",
+            "受薪的"
+          ],
+          [
+            "full-time",
+            "全職的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "professional",
+            "職業的",
+            "職業攝影者是把攝影當工作做的人，不符合這裡的參賽條件。"
+          ],
+          [
+            "salaried",
+            "受薪的",
+            "受薪指有固定薪資，題目沒有提供受薪資格，反而排除靠攝影維生的人。"
+          ],
+          [
+            "full-time",
+            "全職的",
+            "全職指當成主要工作；這裡攝影是參賽者的興趣。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "convict:person-convicted-of-a-crime",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b5931c5c1cfdca2278814878b1a14e15949015f41c1f32b0257afb2ddbddd846",
+      "after": {
+        "sentence": "The former ___ had been sentenced to prison for theft. After his release, he volunteered at a centre that helps people return to the community.",
+        "translation": "這名前服刑者曾因偷竊遭判入獄。獲釋後，他到一間協助更生人重返社區的機構當志工。",
+        "reason": "他經法院定罪並入獄，現已服過刑，所以是前服刑者。",
+        "reviewedOptions": [
+          [
+            "juror",
+            "陪審員"
+          ],
+          [
+            "witness",
+            "證人"
+          ],
+          [
+            "warden",
+            "監獄長"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "juror",
+            "陪審員",
+            "陪審員參與審判，並不是因該罪服刑的人。"
+          ],
+          [
+            "witness",
+            "證人",
+            "證人向法院作證，不表示自己已被判刑。"
+          ],
+          [
+            "warden",
+            "監獄長",
+            "監獄長負責管理監獄，不是因本案獲罪入獄的人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lack:not-have",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a86c367655e5e9f9d60f4bde98d974469a9776bbd13040cbfb4db31352ffc3cc",
+      "after": {
+        "sentence": "Some applicants ___ the required documents.",
+        "translation": "有些申請人沒有備齊必須繳交的文件。",
+        "reason": "lack 在這裡指有些申請人缺少必備文件。",
+        "reviewedOptions": [
+          [
+            "replace",
+            "更換"
+          ],
+          [
+            "share",
+            "共用"
+          ],
+          [
+            "repair",
+            "修理"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "replace",
+            "更換",
+            "換掉文件不等於沒有備齊文件。"
+          ],
+          [
+            "share",
+            "共用",
+            "有沒有和別人共用文件，無法說明自己是否備齊。"
+          ],
+          [
+            "repair",
+            "修理",
+            "題目說缺少文件，並沒有東西需要修理。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "lack",
+          "缺乏；不足"
+        ],
+        "after": [
+          "repair",
+          "修理"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "lead:guide",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8ad0e6cc2fadddde19dfc7ef3ec59acf96d867e693c5a3aac019a8d495695c77",
+      "after": {
+        "sentence": "Please ___ us to the front gate.",
+        "translation": "請帶我們走到大門口。",
+        "reason": "lead us to 指引路，把我們帶到大門口。",
+        "reviewedOptions": [
+          [
+            "delay",
+            "耽擱"
+          ],
+          [
+            "follow",
+            "跟隨"
+          ],
+          [
+            "surprise",
+            "使驚訝"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "delay",
+            "耽擱",
+            "耽擱會讓人更晚到，而不是帶人到目的地。"
+          ],
+          [
+            "follow",
+            "跟隨",
+            "跟隨是走在別人後面；這裡是請對方帶路。"
+          ],
+          [
+            "surprise",
+            "使驚訝",
+            "句子提出帶路的請求，不是要給大家驚喜。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "lead",
+          "領導；主持"
+        ],
+        "after": [
+          "surprise",
+          "使驚訝"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "quote:price-estimate",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d6de7ba29b104c0cadc4053ae6979ab0111b616e5c9aa12fb55ecdf5e2f5f1c3",
+      "after": {
+        "sentence": "Before the work began, the installer sent a written ___ estimating the cost at nine hundred dollars.",
+        "translation": "動工以前，安裝人員寄來一份書面報價，估計費用是九百美元。",
+        "reason": "quote 是開工前提供的估計價格，這裡是書面列出的九百美元。",
+        "reviewedOptions": [
+          [
+            "receipt",
+            "收據"
+          ],
+          [
+            "discount",
+            "折扣"
+          ],
+          [
+            "interview",
+            "訪談"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "receipt",
+            "收據",
+            "收據證明款項已付，不是開工前估計費用。"
+          ],
+          [
+            "discount",
+            "折扣",
+            "折扣是原價的減免；九百美元是施工估價，不是減免多少。"
+          ],
+          [
+            "interview",
+            "訪談",
+            "訪談是問答或談話，不是書面估價。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "quote",
+          "報價"
+        ],
+        "after": [
+          "interview",
+          "訪談"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "damp-proof course:barrier-against-moisture-rising-in-wall",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "7c7fc5fc5cd3649fe4f29974f2e2b55b2979b3094e47c5619b270fa82d89879a",
+      "after": {
+        "sentence": "At the base of the older wall, the surveyor looked for the horizontal ___ that should keep moisture from wicking up through the masonry.",
+        "translation": "驗屋人員在舊牆底部找水平防潮層；這層材料本來應該阻止水氣沿磚牆往上滲。",
+        "reason": "牆腳的防潮層用來攔住地面的水氣，避免它沿磚牆往上滲。",
+        "reviewedOptions": [
+          [
+            "roof gutter",
+            "屋頂排水槽"
+          ],
+          [
+            "drain cover",
+            "排水孔蓋"
+          ],
+          [
+            "coat of interior paint",
+            "一道室內油漆"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "roof gutter",
+            "屋頂排水槽",
+            "屋頂排水槽收集屋面的雨水，不會阻隔牆腳水氣。"
+          ],
+          [
+            "drain cover",
+            "排水孔蓋",
+            "排水孔蓋蓋住排水口，不是設在磚牆裡的水平材料層。"
+          ],
+          [
+            "coat of interior paint",
+            "一道室內油漆",
+            "室內油漆塗在牆面，不能代替牆腳內的防潮層。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rights clearance:permission-for-reuse-of-copyrighted-work",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ca90c873a80f539f3cf6227719d37e6c88c954113d0a242ba649e370f61913f3",
+      "after": {
+        "sentence": "We needed ___ before reusing the photographer's image in our brochure.",
+        "translation": "要把攝影師的照片用在我們的宣傳手冊上，得先取得授權。",
+        "reason": "rights clearance 是確認並取得重用照片所需的許可。",
+        "reviewedOptions": [
+          [
+            "a color proof",
+            "彩色校樣"
+          ],
+          [
+            "a new printer cartridge",
+            "新的印表機墨匣"
+          ],
+          [
+            "a reader survey",
+            "讀者問卷"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "a color proof",
+            "彩色校樣",
+            "彩色校樣能確認照片的印刷效果，不能授予使用權。"
+          ],
+          [
+            "a new printer cartridge",
+            "新的印表機墨匣",
+            "換新的墨匣只影響印刷，不代表攝影師同意使用照片。"
+          ],
+          [
+            "a reader survey",
+            "讀者問卷",
+            "讀者問卷能收集意見，但不能取代權利人的同意。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mess:untidiness",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4ce72205897e72758d31511434a0668d5ff08f6dfeadef142652009013ecd595",
+      "after": {
+        "sentence": "After the children played, blocks and cushions were everywhere and the room was a ___.",
+        "translation": "孩子們玩過以後，遊戲室到處都是積木和靠墊，亂成一團。",
+        "reason": "積木和靠墊散落各處，這裡的 mess 指房間沒收拾、亂成一團。",
+        "reviewedOptions": [
+          [
+            "pattern",
+            "圖案"
+          ],
+          [
+            "line",
+            "一排"
+          ],
+          [
+            "display",
+            "陳列"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "pattern",
+            "圖案",
+            "圖案是排列出的樣式，不是玩具和靠墊亂丟。"
+          ],
+          [
+            "line",
+            "一排",
+            "一排是有順序地排開，積木並沒有排整齊。"
+          ],
+          [
+            "display",
+            "陳列",
+            "陳列是有意擺放給人看，房間只是玩過沒收拾。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "mess",
+          "棘手局面；亂局（口語）"
+        ],
+        "after": [
+          "display",
+          "陳列"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "last:previous",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "93765efe535347c85dd388d0b85f3b24a5d3f17e56164112591c4c144abba336",
+      "after": {
+        "sentence": "Our next meeting is on Friday. After our ___ meeting on Monday, I left my gloves in the hall.",
+        "translation": "我們下次是星期五開會。上次星期一開完會，我把手套忘在大廳。",
+        "reason": "句子說星期五還會再開；星期一那次是上一場，不是所有會議的最後一場。",
+        "reviewedOptions": [
+          [
+            "next",
+            "下一個的"
+          ],
+          [
+            "first",
+            "第一個的"
+          ],
+          [
+            "last",
+            "最後的；最末的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "next",
+            "下一個的",
+            "下次會議是星期五，忘了手套是在星期一那次之後。"
+          ],
+          [
+            "first",
+            "第一個的",
+            "題目沒說星期一是第一次，只說它在下一場之前。"
+          ],
+          [
+            "last",
+            "最後的；最末的",
+            "既然星期五還要開會，星期一就不是最後一場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lead:be-in-charge",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "30e6ad9ecda98d1fdde1939bc8fe1ff11e6de80c0551f4c0bbaac7bebf9d8d53",
+      "after": {
+        "sentence": "Rosa will ___ the meeting on Thursday: she'll chair the discussion and decide who speaks next.",
+        "translation": "蘿莎會主持星期四的會議，負責安排討論，並決定下一位發言者。",
+        "reason": "安排誰先說、讓討論順利進行，表示蘿莎擔任主持人。",
+        "reviewedOptions": [
+          [
+            "join",
+            "參加"
+          ],
+          [
+            "observe",
+            "觀察"
+          ],
+          [
+            "record",
+            "記錄"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "join",
+            "參加",
+            "參加會議不等於負責主持與安排發言。"
+          ],
+          [
+            "observe",
+            "觀察",
+            "觀察討論可以不參與，更不用決定誰先說話。"
+          ],
+          [
+            "record",
+            "記錄",
+            "記錄是寫下會議內容，不等於掌控討論與發言順序。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "lead",
+          "引導；帶領"
+        ],
+        "after": [
+          "record",
+          "記錄"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "menu:food-list",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "84ad7e2b5459aaf1f41954714e52b8e10156115dbe2c4d33dea243b8c3dde0b8",
+      "after": {
+        "sentence": "The server handed us the ___ so we could compare the dessert prices before ordering.",
+        "translation": "服務生把菜單遞給我們，好讓我們點餐前比較甜點的價錢。",
+        "reason": "服務生拿的是列出餐點和價格、供客人點餐用的菜單。",
+        "reviewedOptions": [
+          [
+            "receipt",
+            "收據"
+          ],
+          [
+            "recipe",
+            "食譜"
+          ],
+          [
+            "brochure",
+            "簡介"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "receipt",
+            "收據",
+            "收據是已付款的交易憑證，這時大家還沒點餐。"
+          ],
+          [
+            "recipe",
+            "食譜",
+            "食譜教人怎麼做甜點，不是給客人看點餐價格。"
+          ],
+          [
+            "brochure",
+            "簡介",
+            "一般簡介可以介紹餐廳，但這裡要用來選甜點和比價的是菜單。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "menu",
+          "選單；選項列表"
+        ],
+        "after": [
+          "brochure",
+          "簡介"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "lie:false-statement",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4d72a6d913f84a7d366fa45a9c5d6459c7e4f29a4e276ce23c139cbb1141d35d",
+      "after": {
+        "sentence": "Nora later admitted that her claim about winning the contest was a ___ she had invented to impress her classmates.",
+        "translation": "諾拉後來承認，她說自己贏了比賽，其實是為了讓同學刮目相看而編的謊話。",
+        "reason": "她知道自己沒有贏，卻故意編造得獎的說法，因此是謊言。",
+        "reviewedOptions": [
+          [
+            "rumour",
+            "傳聞"
+          ],
+          [
+            "fact",
+            "事實"
+          ],
+          [
+            "promise",
+            "承諾"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "rumour",
+            "傳聞",
+            "傳聞可以只是轉述不確定的消息；諾拉承認是自己故意編的。"
+          ],
+          [
+            "fact",
+            "事實",
+            "她根本沒得獎，得獎就不是事實。"
+          ],
+          [
+            "promise",
+            "承諾",
+            "承諾是答應將來要做的事；這裡說的是捏造過去的比賽結果。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "light:not-heavy",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6e52ab7a8583f4bd768b6b1615299cf6bc24facd29687d0c32d7d3659f4ba3a5",
+      "after": {
+        "sentence": "The bag feels quite ___; I can raise it with just one finger.",
+        "translation": "這個袋子提起來很輕，我只用一根手指就能提起它。",
+        "reason": "只用一根手指就提得起來，表示袋子的重量很輕。",
+        "reviewedOptions": [
+          [
+            "heavy",
+            "沉重的"
+          ],
+          [
+            "large",
+            "大的"
+          ],
+          [
+            "light",
+            "光；照明"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "heavy",
+            "沉重的",
+            "很重的袋子通常無法只用一根手指提起來。"
+          ],
+          [
+            "large",
+            "大的",
+            "題目比較的是提起來的重量，沒有交代袋子的大小。"
+          ],
+          [
+            "light",
+            "光；照明",
+            "light 在這裡形容重量，不是照明用的光。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "light:make-burn-or-shine",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0785d42efe30158c2991b6e1c8d439201d9b18ad13fd667d51c4cadc4a91c39b",
+      "after": {
+        "sentence": "Before the guests arrived, Owen used a match to ___ the candles on the dining table.",
+        "translation": "客人還沒來，歐文先用火柴點燃餐桌上的蠟燭。",
+        "reason": "用了火柴讓蠟燭開始燃燒，light 在這裡是點燃。",
+        "reviewedOptions": [
+          [
+            "cover",
+            "蓋住"
+          ],
+          [
+            "extinguish",
+            "熄滅"
+          ],
+          [
+            "light",
+            "光；照明"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "cover",
+            "蓋住",
+            "蓋住蠟燭不會讓燭芯著火。"
+          ],
+          [
+            "extinguish",
+            "熄滅",
+            "熄滅是讓火焰停止，和用火柴點燃相反。"
+          ],
+          [
+            "light",
+            "光；照明",
+            "這裡要做的是點燃，不是在說蠟燭放出的光。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limit:restrict",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "761ec2a71af465b4e9e12a346393505f5349017f95838b25a580845264a3654e",
+      "after": {
+        "sentence": "We should ___ unnecessary spending.",
+        "translation": "我們應該限制不必要的支出。",
+        "reason": "limit 在這裡是控制支出，不讓不必要的花費增加。",
+        "reviewedOptions": [
+          [
+            "increase",
+            "提高"
+          ],
+          [
+            "advertise",
+            "宣傳"
+          ],
+          [
+            "estimate",
+            "估算"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "increase",
+            "提高",
+            "提高支出會花得更多，跟控制花費相反。"
+          ],
+          [
+            "advertise",
+            "宣傳",
+            "宣傳是把資訊告訴別人，並不限制本身的開銷。"
+          ],
+          [
+            "estimate",
+            "估算",
+            "估算可以先了解要花多少，但不等於實際控制花費。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "limit",
+          "限制；上限"
+        ],
+        "after": [
+          "estimate",
+          "估算"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "link:connect",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bee0889b521b45b963dd8d209016078a7b9957ca7dc6ca02a96a7ed85bc438ac",
+      "after": {
+        "sentence": "A bridge will ___ both paths.",
+        "translation": "一座橋將把兩條步道接起來。",
+        "reason": "link 在這裡是用橋接起步道，讓人能從一條走到另一條。",
+        "reviewedOptions": [
+          [
+            "replace",
+            "替換"
+          ],
+          [
+            "separate",
+            "分隔"
+          ],
+          [
+            "rename",
+            "更名"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "replace",
+            "替換",
+            "接起兩條步道不用拆掉其中一條、改用另一條。"
+          ],
+          [
+            "separate",
+            "分隔",
+            "分隔是把步道間的連接切開，和造橋接通相反。"
+          ],
+          [
+            "rename",
+            "更名",
+            "給步道改名字不會使它們在路線上相通。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "link",
+          "連結；關聯"
+        ],
+        "after": [
+          "rename",
+          "更名"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    },
+    {
+      "id": "log:record-entry",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ca43562f312332739e14f5e3a4a80f4e60a5232e4b93a80f299f65161419e886",
+      "after": {
+        "sentence": "After the parcel arrived, we used the app to ___ the exact time shown on the driver's receipt.",
+        "translation": "包裹送到後，我們用應用程式登錄司機收據上寫的確切時間。",
+        "reason": "這裡的 log 是把送達時間輸入系統，留下一筆紀錄。",
+        "reviewedOptions": [
+          [
+            "discard",
+            "丟棄"
+          ],
+          [
+            "guess",
+            "猜"
+          ],
+          [
+            "ignore",
+            "忽略"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "discard",
+            "丟棄",
+            "丟掉時間資訊不會留下送達紀錄。"
+          ],
+          [
+            "guess",
+            "猜",
+            "收據寫明了時間，這次不是靠猜測。"
+          ],
+          [
+            "ignore",
+            "忽略",
+            "忽略收據上的時間，就不會把它輸入系統。"
+          ]
+        ]
+      },
+      "correctedDistractor": {
+        "position": 3,
+        "before": [
+          "log",
+          "紀錄；日誌"
+        ],
+        "after": [
+          "ignore",
+          "忽略"
+        ],
+        "reason": "同形干擾項在此題與正解中文義重疊，沿用本義項克漏字中已存在且可明確排除的干擾選項。"
+      }
+    }
+  ]
+}
