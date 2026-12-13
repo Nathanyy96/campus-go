@@ -16,7 +16,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===19913&&groups.size===17134&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run('return words.length===20193&&groups.size===17413&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +98,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 40136 questions render and grade both incorrect and correct selections',()=>{
+test('all 40696 questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +119,7 @@ test('all 40136 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,40136);
+  assert.equal(n,40696);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -883,4 +883,30 @@ test('candidate review keeps the coin impression, garment examples and lighting 
       assert.equal(opts.filter(([en])=>en===w.word).length,1);
     }
   }
+});
+
+test('2026-12-13 11:00 audit adds exact only-approved stable identities and complete modes',async()=>{
+  const reviewed=JSON.parse(await readFile(new URL('./editorial/reviews/20261213-1100.json',import.meta.url),'utf8'));
+  const bank=new Map(words.map(w=>[senseKey(w),w]));
+  let count=0;
+  for(const raw of reviewed){
+    if(raw.status==='held'){
+      assert.ok(!bank.has(raw.senseId),raw.senseId);
+      continue;
+    }
+    const w=bank.get(raw.senseId);assert.ok(w,raw.senseId);
+    const context=contexts(w).find(c=>c.pairId===raw.qid);assert.ok(context,raw.qid);
+    assert.equal(w.studyExamples.length,2,raw.senseId);
+    assert.notEqual(context.quiz.meaning.sentence,context.quiz.cloze.sentence,raw.qid);
+    for(const mode of ['meaning','cloze']){
+      const col=mode==='meaning'?1:0, options=choicesFor(w,mode,context);
+      assert.equal(context.quiz[mode].sentence.split('___').length,2,raw.qid);
+      assert.equal(new Set(options.map(x=>x[col])).size,4,raw.qid);
+      assert.deepEqual(options.filter(x=>x[0]===w.word),[[w.word,w.zh]],raw.qid);
+    }
+    count++;
+  }
+  assert.equal(reviewed.length,294);
+  assert.equal(count,280);
+  assert.equal(questionCount,40696);
 });
