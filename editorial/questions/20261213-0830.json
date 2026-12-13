@@ -1,0 +1,2274 @@
+[
+  {
+    "id": "an-extension-number-main-20261213-0830",
+    "senseId": "an extension number:main",
+    "meaning": {
+      "sentence": "I dialed the company's main number and then entered ___ to reach payroll.",
+      "translation": "我先撥公司總機，再輸入分機號碼聯絡薪資部門。",
+      "reason": "在總機號碼之外，用來指定某支電話。"
+    },
+    "cloze": {
+      "sentence": "The desk card lists ___ for anyone who wants the call routed to this particular phone.",
+      "translation": "櫃檯卡片上有個分機號碼，可把電話轉到這一支。",
+      "reason": "在總機號碼之外，用來指定某支電話。"
+    },
+    "other": [
+      [
+        "a postal code",
+        "郵遞區號"
+      ],
+      [
+        "a street address",
+        "街道地址"
+      ],
+      [
+        "a booking date",
+        "預約日期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "a-dropped-call-main-20261213-0830",
+    "senseId": "a dropped call:main",
+    "meaning": {
+      "sentence": "Our conversation ended suddenly in ___ before either of us said goodbye.",
+      "translation": "我們都還沒道別，通話就突然斷線了。",
+      "reason": "通話意外中途終止。"
+    },
+    "cloze": {
+      "sentence": "The reporter had to repeat her question because ___ interrupted the interview mid-sentence.",
+      "translation": "一通電話講到一半意外斷線，記者只好重問她的問題。",
+      "reason": "通話意外中途終止。"
+    },
+    "other": [
+      [
+        "a successful connection",
+        "成功接通"
+      ],
+      [
+        "a completed interview",
+        "完成的訪談"
+      ],
+      [
+        "a clear recording",
+        "清楚的錄音"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "go-straight-to-voicemail-main-20261213-0830",
+    "senseId": "go straight to voicemail:main",
+    "meaning": {
+      "sentence": "Calls to this number sometimes ___ without making the handset ring.",
+      "translation": "打這支號碼有時電話連響都沒響，就直接轉進語音信箱。",
+      "reason": "未接通便直接轉入留言系統。"
+    },
+    "cloze": {
+      "sentence": "The test confirmed that calls would ___ whenever the line was set to take messages without first connecting.",
+      "translation": "測試證實，設定成不先接通、直接接收留言時，電話就會直接轉進語音信箱。",
+      "reason": "未接通便直接轉入留言系統。"
+    },
+    "other": [
+      [
+        "connect to a live agent",
+        "接通真人客服"
+      ],
+      [
+        "ring until answered",
+        "一直響到有人接"
+      ],
+      [
+        "reach the switchboard",
+        "接通總機"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "on-the-other-end-of-the-line-main-20261213-0830",
+    "senseId": "on the other end of the line:main",
+    "meaning": {
+      "sentence": "When I dialed the number, my uncle was ___ and recognized my voice.",
+      "translation": "我撥通號碼時，是叔叔在電話另一頭，他聽出我的聲音。",
+      "reason": "指電話通話的對方所在處。"
+    },
+    "cloze": {
+      "sentence": "We were in different cities, but the child ___ could hear me describe the drawing over the phone.",
+      "translation": "我們人在不同城市，但電話另一頭的小孩聽得到我描述那幅畫。",
+      "reason": "指電話通話的對方所在處。"
+    },
+    "other": [
+      [
+        "standing beside me",
+        "站在我旁邊"
+      ],
+      [
+        "in the same room",
+        "在同一個房間"
+      ],
+      [
+        "on the seat next to mine",
+        "在我隔壁座位"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "the-line-went-dead-main-20261213-0830",
+    "senseId": "the line went dead:main",
+    "meaning": {
+      "sentence": "We were arranging the meeting over the phone when ___.",
+      "translation": "我們正用電話安排會議，電話卻突然斷線。",
+      "reason": "原已接通的電話突然沒聲音且失去連線。"
+    },
+    "cloze": {
+      "sentence": "The caller's voice stopped halfway through a word as ___ and the connection ended.",
+      "translation": "電話斷線時，來電者才說到半個字就沒了聲音，連線也中斷了。",
+      "reason": "原已接通的電話突然沒聲音且失去連線。"
+    },
+    "other": [
+      [
+        "the caller lowered her voice",
+        "來電者放低音量"
+      ],
+      [
+        "the audio became clearer",
+        "聲音變得更清楚"
+      ],
+      [
+        "the connection improved",
+        "連線變得更好"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "call-waiting-main-20261213-0830",
+    "senseId": "call waiting:main",
+    "meaning": {
+      "sentence": "___ alerted me to a second incoming call while I was speaking to the plumber.",
+      "translation": "我在和水電師傅通話時，插撥功能提醒我有第二通來電。",
+      "reason": "通話尚未結束，系統便通知另有來電。"
+    },
+    "cloze": {
+      "sentence": "The handout calls the feature that announces a new call during an ongoing one ___.",
+      "translation": "講義把通話中提示另一通來電的功能叫作插撥。",
+      "reason": "通話尚未結束，系統便通知另有來電。"
+    },
+    "other": [
+      [
+        "call recording",
+        "通話錄音"
+      ],
+      [
+        "caller blocking",
+        "來電封鎖"
+      ],
+      [
+        "volume control",
+        "音量控制"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "take-it-off-speaker-main-20261213-0830",
+    "senseId": "take it off speaker:main",
+    "meaning": {
+      "sentence": "The conversation was coming out of the loudspeaker, so I asked them to ___.",
+      "translation": "通話聲從擴音器傳出來，所以我請他們關掉擴音。",
+      "reason": "關閉擴音模式，但不結束通話。"
+    },
+    "cloze": {
+      "sentence": "To hear the caller only through the earpiece instead of the room's speaker, she needed to ___.",
+      "translation": "她想只用聽筒聽對方，而不是讓聲音從室內喇叭傳出來，因此需要關掉擴音。",
+      "reason": "關閉擴音模式，但不結束通話。"
+    },
+    "other": [
+      [
+        "turn the speaker up",
+        "調高擴音音量"
+      ],
+      [
+        "end the call",
+        "結束通話"
+      ],
+      [
+        "put the phone on speaker",
+        "開啟擴音"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "leave-word-main-20261213-0830",
+    "senseId": "leave word:main",
+    "meaning": {
+      "sentence": "If the editor isn't at her desk, I'll ___ with her assistant about the changed deadline.",
+      "translation": "如果編輯不在座位上，我會託助理轉達期限改了。",
+      "reason": "請接話的人稍後轉達口信。"
+    },
+    "cloze": {
+      "sentence": "Unable to see the caretaker in person, Mara asked if she could ___ at the office for him.",
+      "translation": "瑪拉無法親自見到管理員，就問能不能在辦公室留話給他。",
+      "reason": "請接話的人稍後轉達口信。"
+    },
+    "other": [
+      [
+        "ask for a receipt",
+        "索取收據"
+      ],
+      [
+        "make a payment",
+        "付款"
+      ],
+      [
+        "collect a key",
+        "領取鑰匙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "a-service-outage-main-20261213-0830",
+    "senseId": "a service outage:main",
+    "meaning": {
+      "sentence": "The school could not access the internet during ___.",
+      "translation": "服務中斷時，學校無法上網。",
+      "reason": "原有服務暫時完全無法使用。"
+    },
+    "cloze": {
+      "sentence": "All customers in the block temporarily lost access to the network, which the provider reported as ___.",
+      "translation": "整個街區的顧客暫時無法連上網路，業者通報這是服務中斷。",
+      "reason": "原有服務暫時完全無法使用。"
+    },
+    "other": [
+      [
+        "an account update",
+        "帳戶更新"
+      ],
+      [
+        "a billing change",
+        "計費變更"
+      ],
+      [
+        "a connection upgrade",
+        "連線升級"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "an-automated-menu-main-20261213-0830",
+    "senseId": "an automated menu:main",
+    "meaning": {
+      "sentence": "Instead of a receptionist, ___ asked us to choose numbered options.",
+      "translation": "不是櫃檯人員接聽，而是電話自動選單請我們選數字。",
+      "reason": "以預錄語音提供可選服務。"
+    },
+    "cloze": {
+      "sentence": "As soon as I called the cinema, ___ played a list of departments I could select from my phone.",
+      "translation": "我一打電話給戲院，自動選單就播放可用手機選擇的部門清單。",
+      "reason": "以預錄語音提供可選服務。"
+    },
+    "other": [
+      [
+        "an operator's greeting",
+        "接線員的問候"
+      ],
+      [
+        "a printed leaflet",
+        "印刷傳單"
+      ],
+      [
+        "a silent pause",
+        "一段無聲的等待"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "return-a-call-main-20261213-0830",
+    "senseId": "return a call:main",
+    "meaning": {
+      "sentence": "I stepped outside to ___ from the neighbor who had tried to reach me that morning.",
+      "translation": "我走到外面回電話給當天早上找過我的鄰居。",
+      "reason": "收到來電後主動打回去。"
+    },
+    "cloze": {
+      "sentence": "If you see a missed number from the clinic, you may need to ___ rather than wait for them to try again.",
+      "translation": "如果看到診所的未接來電，可能得主動回電，不必等他們再打來。",
+      "reason": "收到來電後主動打回去。"
+    },
+    "other": [
+      [
+        "make a first call",
+        "第一次致電"
+      ],
+      [
+        "delete a contact",
+        "刪除聯絡人"
+      ],
+      [
+        "avoid the caller",
+        "避開來電的人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "recorded-message-main-20261213-0830",
+    "senseId": "recorded message:main",
+    "meaning": {
+      "sentence": "The caller heard a ___ made last week when the studio closed for repairs.",
+      "translation": "工作室因維修關閉時，來電者聽到上週預先錄好的訊息。",
+      "reason": "先錄好，再於來電時播放。"
+    },
+    "cloze": {
+      "sentence": "No one spoke live; a ___ played the same greeting each time a customer dialed.",
+      "translation": "不是現場有人說話；每次顧客撥電話，預錄訊息都播放同樣的問候。",
+      "reason": "先錄好，再於來電時播放。"
+    },
+    "other": [
+      [
+        "live conversation",
+        "即時對話"
+      ],
+      [
+        "written receipt",
+        "書面收據"
+      ],
+      [
+        "photo caption",
+        "照片說明"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "voicemail-greeting-main-20261213-0830",
+    "senseId": "voicemail greeting:main",
+    "meaning": {
+      "sentence": "My ___ tells callers to say their name and number after the tone.",
+      "translation": "我的語音信箱問候語請來電者在提示音後留下姓名和電話。",
+      "reason": "不是來電者自己的留言，而是請人留言時事先錄好的開場。"
+    },
+    "cloze": {
+      "sentence": "When I couldn't reach the ceramics class, its ___ asked me to leave the date of the workshop along with my message.",
+      "translation": "我打不通陶藝課的電話時，語音信箱問候語請我留言時一併說明工作坊的日期。",
+      "reason": "不是來電者自己的留言，而是請人留言時事先錄好的開場。"
+    },
+    "other": [
+      [
+        "missed call alert",
+        "未接來電提醒"
+      ],
+      [
+        "call history",
+        "通話紀錄"
+      ],
+      [
+        "busy signal",
+        "忙線聲"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "be-tied-up-main-20261213-0830",
+    "senseId": "be tied up:main",
+    "meaning": {
+      "sentence": "I may ___ with rehearsal all afternoon, so don't count on me to answer a call.",
+      "translation": "我整個下午可能都在彩排，忙得抽不開身，別指望我能接電話。",
+      "reason": "指被事情佔住時間，不是實際被綁住。"
+    },
+    "cloze": {
+      "sentence": "Anna will ___ helping visitors until the event ends; could you call her this evening instead?",
+      "translation": "活動結束前，安娜都會忙著協助訪客，抽不開身。你可以改成今晚打給她嗎？",
+      "reason": "指被事情佔住時間，不是實際被綁住。"
+    },
+    "other": [
+      [
+        "be available immediately",
+        "立刻有空"
+      ],
+      [
+        "be off duty",
+        "沒有值班"
+      ],
+      [
+        "be free all day",
+        "整天有空"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "phone-tag-main-20261213-0830",
+    "senseId": "phone tag:main",
+    "meaning": {
+      "sentence": "I called while Leo was at lunch, and he called when I was on the bus. We've been playing ___ all day.",
+      "translation": "我趁里歐午休時打給他，他回撥時我卻在公車上。我們一整天都錯過彼此的電話。",
+      "reason": "雙方輪流撥打，但一直沒在同一時間接通。"
+    },
+    "cloze": {
+      "sentence": "We finally stopped the ___ by agreeing to talk at nine, when neither of us had work.",
+      "translation": "我們約好九點通話，那時兩人都沒事，才不用一直錯過彼此的電話。",
+      "reason": "雙方輪流撥打，但一直沒在同一時間接通。"
+    },
+    "other": [
+      [
+        "a conference call",
+        "電話會議"
+      ],
+      [
+        "a group chat",
+        "群組聊天"
+      ],
+      [
+        "an in-person meeting",
+        "面對面會議"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "revised-opening-hours-main-20261213-0830",
+    "senseId": "revised opening hours:main",
+    "meaning": {
+      "sentence": "The clinic closes at four now. Check the ___ posted beside the entrance before you plan a visit.",
+      "translation": "診所現在四點就關門。安排看診前，先看看入口旁更新的營業時間。",
+      "reason": "線索是開門或關門時間有變，不是原本的時段或別種公告。"
+    },
+    "cloze": {
+      "sentence": "The sign still lists nine to six, but those times changed on Monday. The ___ are on the website.",
+      "translation": "門口告示還寫著九點到六點，但星期一就改時間了。新的營業時間可以上網站查。",
+      "reason": "線索是開門或關門時間有變，不是原本的時段或別種公告。"
+    },
+    "other": [
+      [
+        "original schedule",
+        "原本的時間表"
+      ],
+      [
+        "admission prices",
+        "入場價格"
+      ],
+      [
+        "office address",
+        "辦公地址"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "while-you-wait-service-main-20261213-0830",
+    "senseId": "while-you-wait service:main",
+    "meaning": {
+      "sentence": "The shoe shop provides a ___: they replace a torn buckle in ten minutes while you sit in the shop.",
+      "translation": "修鞋店提供現場快修：你坐在店裡等十分鐘，他們就能換好斷掉的鞋扣。",
+      "reason": "留在店裡稍等，服務就能做完，不必隔天再來。"
+    },
+    "cloze": {
+      "sentence": "If you want your spare key cut before you leave the store, ask for the ___ by the front counter.",
+      "translation": "如果你想離開店裡前就配好備用鑰匙，可到前面櫃檯詢問現場等候服務。",
+      "reason": "留在店裡稍等，服務就能做完，不必隔天再來。"
+    },
+    "other": [
+      [
+        "mail-in service",
+        "郵寄送件的服務"
+      ],
+      [
+        "home delivery",
+        "送貨到家"
+      ],
+      [
+        "next-week pickup",
+        "下週取件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "same-day-turnaround-main-20261213-0830",
+    "senseId": "same-day turnaround:main",
+    "meaning": {
+      "sentence": "The print shop guarantees ___ if you send the file by noon: your posters will be ready before closing.",
+      "translation": "印刷店保證中午前傳檔的話可以當天交件，關門前就能拿到海報。",
+      "reason": "起訖都在同一天，不是只在同一天收件或收通知。"
+    },
+    "cloze": {
+      "sentence": "The team needs ___: the translation must go from request to delivery before the office closes tonight.",
+      "translation": "團隊需要當天完成翻譯，今晚辦公室關門前就要從接件做到交稿。",
+      "reason": "起訖都在同一天，不是只在同一天收件或收通知。"
+    },
+    "other": [
+      [
+        "next-day delivery",
+        "隔天交件"
+      ],
+      [
+        "two-week wait",
+        "等候兩週"
+      ],
+      [
+        "morning pickup tomorrow",
+        "明天上午取件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "get-served-main-20261213-0830",
+    "senseId": "get served:main",
+    "meaning": {
+      "sentence": "At the deli, people who took a number before us will ___ first and have their orders filled before ours.",
+      "translation": "熟食店裡，比我們早拿號碼牌的人會先輪到，他們的餐也會先做好。",
+      "reason": "拿號碼牌排隊，叫到號碼後就由店員辦理。"
+    },
+    "cloze": {
+      "sentence": "Show your number to the clerk when it is called so you can ___ without losing your place in line.",
+      "translation": "叫到號碼時把號碼牌出示給店員，這樣就能輪到你，不會錯過順序。",
+      "reason": "拿號碼牌排隊，叫到號碼後就由店員辦理。"
+    },
+    "other": [
+      [
+        "start serving other people",
+        "開始服務其他人"
+      ],
+      [
+        "close the counter",
+        "把櫃檯關掉"
+      ],
+      [
+        "go to the end of the line",
+        "到隊伍最後面重排"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "appointment-card-main-20261213-0830",
+    "senseId": "appointment card:main",
+    "meaning": {
+      "sentence": "The dentist printed the date and time of my next visit on a small ___ that I slipped into my wallet.",
+      "translation": "牙醫把下次看診的日期和時間印在預約卡上，我就順手放進錢包。",
+      "reason": "卡上是已經約好的日期和時間，不是收費或藥品用法。"
+    },
+    "cloze": {
+      "sentence": "The receptionist wrote “Thursday, 2:30” on my ___ before I left, so I could check the booking later.",
+      "translation": "我離開前，櫃檯人員在我的預約卡上寫了「星期四，兩點半」，方便我之後核對。",
+      "reason": "卡上是已經約好的日期和時間，不是收費或藥品用法。"
+    },
+    "other": [
+      [
+        "cash receipt",
+        "付款收據"
+      ],
+      [
+        "medicine label",
+        "藥品標籤"
+      ],
+      [
+        "bus pass",
+        "公車乘車證"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "book-me-in-main-20261213-0830",
+    "senseId": "book me in:main",
+    "meaning": {
+      "sentence": "If there's still an open slot at four, could you ___ for a haircut then?",
+      "translation": "如果四點還有空檔，可以幫我約那個時間剪頭髮嗎？",
+      "reason": "對方要把說話的人排進預約，而不是取消。"
+    },
+    "cloze": {
+      "sentence": "The repair shop offered me Friday morning, so I asked the clerk to ___ for the first appointment.",
+      "translation": "維修店說星期五早上有空，我就請店員幫我約那天第一個時段。",
+      "reason": "對方要把說話的人排進預約，而不是取消。"
+    },
+    "other": [
+      [
+        "take my name off the list",
+        "把我的名字從名單上刪掉"
+      ],
+      [
+        "send me an invoice",
+        "寄帳單給我"
+      ],
+      [
+        "show me the exit",
+        "帶我去出口"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "telecom-main-20261213-0830",
+    "senseId": "telecom:main",
+    "meaning": {
+      "sentence": "The career fair has a ___ section for companies that provide internet and telephone connections.",
+      "translation": "徵才活動有一個電信專區，提供網路與電話連線服務的公司在那裡設攤。",
+      "reason": "指電話、網路等遠距傳輸服務所屬的產業。"
+    },
+    "cloze": {
+      "sentence": "She works in ___, helping a company that supplies voice and data connections to schools across the region.",
+      "translation": "她在電信業工作，協助一家公司為區內各校提供語音與資料連線。",
+      "reason": "指電話、網路等遠距傳輸服務所屬的產業。"
+    },
+    "other": [
+      [
+        "retail",
+        "零售業"
+      ],
+      [
+        "hospitality",
+        "餐旅業"
+      ],
+      [
+        "publishing",
+        "出版業"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "issuer-main-20261213-0830",
+    "senseId": "issuer:main",
+    "meaning": {
+      "sentence": "The name of the ___ appears on each pass so we know which office officially released it.",
+      "translation": "每張通行證都印有核發單位的名稱，讓我們知道哪間辦公室正式發出了通行證。",
+      "reason": "負責正式發出的是 issuer，不一定是送件的人。"
+    },
+    "cloze": {
+      "sentence": "The card was delivered by the mailroom, but the ___ listed on it is the community center that authorized it.",
+      "translation": "卡片是收發室送來的，但卡上列出的發行單位是正式核發卡片的社區中心。",
+      "reason": "負責正式發出的是 issuer，不一定是送件的人。"
+    },
+    "other": [
+      [
+        "courier",
+        "送件員"
+      ],
+      [
+        "visitor",
+        "訪客"
+      ],
+      [
+        "ticket collector",
+        "驗票員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "policyholder-main-20261213-0830",
+    "senseId": "policyholder:main",
+    "meaning": {
+      "sentence": "In the example, Ren applied for insurance in her own name, making her the ___.",
+      "translation": "範例裡，任以自己名義向保險公司投保，因此她是要保人。",
+      "reason": "以自己名義申請投保的人，不一定與被保險人相同。"
+    },
+    "cloze": {
+      "sentence": "The exercise identifies May as the ___; the rest of the story is about the person she signed the contract to insure.",
+      "translation": "習題說梅是要保人；故事其餘部分則談她簽約為其投保的那個人。",
+      "reason": "以自己名義申請投保的人，不一定與被保險人相同。"
+    },
+    "other": [
+      [
+        "receptionist",
+        "接待人員"
+      ],
+      [
+        "insurance agent",
+        "保險業務員"
+      ],
+      [
+        "passerby",
+        "路人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "policymaker-main-20261213-0830",
+    "senseId": "policymaker:main",
+    "meaning": {
+      "sentence": "In the novel, the mayor is portrayed as a ___ who helps set the city's priorities for public parks.",
+      "translation": "小說把市長描寫成一名政策制定者，他參與決定市立公園政策的優先事項。",
+      "reason": "負責設計公共政策，不能只依職業上的參與來判斷。"
+    },
+    "cloze": {
+      "sentence": "The pretend ___ asks community groups for input before designing a new public transport program.",
+      "translation": "扮演政策制定者的人先徵詢社區團體意見，再規劃新的大眾運輸方案。",
+      "reason": "負責設計公共政策，不能只依職業上的參與來判斷。"
+    },
+    "other": [
+      [
+        "bus driver",
+        "公車司機"
+      ],
+      [
+        "shop customer",
+        "商店顧客"
+      ],
+      [
+        "museum visitor",
+        "博物館訪客"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "prosperity-main-20261213-0830",
+    "senseId": "prosperity:main",
+    "meaning": {
+      "sentence": "The railway brought work and customers, and the village enjoyed years of ___.",
+      "translation": "鐵路帶來工作和顧客，村子享有多年繁榮。",
+      "reason": "經濟情況好，居民與商家的生活或生意都更穩定。"
+    },
+    "cloze": {
+      "sentence": "The novel describes ___ after the market expanded: more locals found jobs and many shops were able to grow.",
+      "translation": "小說描寫市集擴張後的繁榮：更多當地人找到工作，許多店家也得以擴大規模。",
+      "reason": "經濟情況好，居民與商家的生活或生意都更穩定。"
+    },
+    "other": [
+      [
+        "poverty",
+        "貧窮"
+      ],
+      [
+        "isolation",
+        "孤立"
+      ],
+      [
+        "uncertainty",
+        "不確定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "valuation-main-20261213-0830",
+    "senseId": "valuation:main",
+    "meaning": {
+      "sentence": "The gallery requested an independent ___ to find out what the painting might be worth.",
+      "translation": "畫廊請第三方估價，想知道這幅畫可能值多少。",
+      "reason": "估算的是物品的價值，並未實際成交。"
+    },
+    "cloze": {
+      "sentence": "The task is to produce a ___ of a model boat by estimating how much someone might pay for it, not to sell it.",
+      "translation": "任務是估算有人可能願意花多少錢買那艘模型船，而不是真的把它賣出去。",
+      "reason": "估算的是物品的價值，並未實際成交。"
+    },
+    "other": [
+      [
+        "donation",
+        "捐贈"
+      ],
+      [
+        "shipping label",
+        "寄送標籤"
+      ],
+      [
+        "repair bill",
+        "維修帳單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "multiplier-main-20261213-0830",
+    "senseId": "multiplier:main",
+    "meaning": {
+      "sentence": "In the example, three acts as the ___ when the students calculate four times three.",
+      "translation": "範例裡，學生算四乘以三時，三是乘數。",
+      "reason": "指乘式裡用來乘另一個數的數值。"
+    },
+    "cloze": {
+      "sentence": "The teacher writes 6 × 2 on the board and asks which ___ tells us what to multiply six by.",
+      "translation": "老師在黑板上寫下六乘以二，問哪個乘數告訴我們該用多少去乘六。",
+      "reason": "指乘式裡用來乘另一個數的數值。"
+    },
+    "other": [
+      [
+        "divisor",
+        "除數"
+      ],
+      [
+        "difference",
+        "差"
+      ],
+      [
+        "sum",
+        "總和"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "predictor-main-20261213-0830",
+    "senseId": "predictor:main",
+    "meaning": {
+      "sentence": "The model uses the number of clear days as a ___ of how many people might visit the beach.",
+      "translation": "模型用晴天數作為預測因子，推測可能有多少人去海灘。",
+      "reason": "這個變數可預估後果，但不必直接造成結果。"
+    },
+    "cloze": {
+      "sentence": "In this pretend survey, early sign-ups are a useful ___ of later turnout, but they don't guarantee the final number.",
+      "translation": "在這份假想調查裡，早期報名人數能幫助預測後來出席人數，但不能保證最後結果。",
+      "reason": "這個變數可預估後果，但不必直接造成結果。"
+    },
+    "other": [
+      [
+        "final result",
+        "最終結果"
+      ],
+      [
+        "unrelated detail",
+        "無關細節"
+      ],
+      [
+        "report title",
+        "報告標題"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "determinant-main-20261213-0830",
+    "senseId": "determinant:main",
+    "meaning": {
+      "sentence": "Venue size turned out to be the main ___ of which town would host the exhibition.",
+      "translation": "場地大小最後成為決定展覽由哪座城鎮主辦的關鍵因素。",
+      "reason": "決定結果的是這個因素，不只是用來預測或描述。"
+    },
+    "cloze": {
+      "sentence": "For this class exercise, the key ___ of availability is room capacity: groups that are too large must choose another space.",
+      "translation": "這個課堂練習裡，能否用那間教室的關鍵條件是容納人數：太大的團體得選別的空間。",
+      "reason": "決定結果的是這個因素，不只是用來預測或描述。"
+    },
+    "other": [
+      [
+        "side effect",
+        "副作用"
+      ],
+      [
+        "final decision",
+        "最後決定"
+      ],
+      [
+        "casual observation",
+        "隨口的觀察"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "expectancy-main-20261213-0830",
+    "senseId": "expectancy:main",
+    "meaning": {
+      "sentence": "The quiet ___ in the audience grew as the stage lights began to fade.",
+      "translation": "舞台燈開始暗下來，觀眾安靜地越來越期待接下來的演出。",
+      "reason": "重要或令人感興趣的事即將發生，大家有所期待。"
+    },
+    "cloze": {
+      "sentence": "An air of ___ filled the kitchen while the children waited for the birthday guest to arrive.",
+      "translation": "孩子們等著壽星出現時，廚房裡有一種期待的氣氛。",
+      "reason": "重要或令人感興趣的事即將發生，大家有所期待。"
+    },
+    "other": [
+      [
+        "resentment",
+        "怨懟"
+      ],
+      [
+        "boredom",
+        "無聊"
+      ],
+      [
+        "relief",
+        "鬆了一口氣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "rage-main-20261213-0830",
+    "senseId": "rage:main",
+    "meaning": {
+      "sentence": "The final chapter shows the character in a ___ after hearing the false accusation.",
+      "translation": "最後一章寫那個角色聽了不實指控之後氣得不得了。",
+      "reason": "超過一般不滿，指非常強烈的憤怒。"
+    },
+    "cloze": {
+      "sentence": "It wasn't mild annoyance: a flash of ___ crossed his face when he saw his work thrown away.",
+      "translation": "那不是稍微不高興；看到自己的作品被丟掉時，他臉上閃過暴怒的表情。",
+      "reason": "超過一般不滿，指非常強烈的憤怒。"
+    },
+    "other": [
+      [
+        "delight",
+        "喜悅"
+      ],
+      [
+        "calm",
+        "平靜"
+      ],
+      [
+        "gratitude",
+        "感激"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "restructure-main-20261213-0830",
+    "senseId": "restructure:main",
+    "meaning": {
+      "sentence": "We didn't just rename the folders; we had to ___ the whole archive so people could find files by project.",
+      "translation": "我們不是只替資料夾改名，而得重整整個檔案庫，讓大家能按專案找到檔案。",
+      "reason": "改變內部安排或結構，不只是換名字。"
+    },
+    "cloze": {
+      "sentence": "The program will ___ its three units into two larger sections, with hands-on work at the beginning of each.",
+      "translation": "課程會把三個單元重整成兩個較大的部分，每個部分都先做實作。",
+      "reason": "改變內部安排或結構，不只是換名字。"
+    },
+    "other": [
+      [
+        "advertise",
+        "宣傳"
+      ],
+      [
+        "postpone",
+        "延期"
+      ],
+      [
+        "print",
+        "印製"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "reformist-main-20261213-0830",
+    "senseId": "reformist:main",
+    "meaning": {
+      "sentence": "The novel's ___ faction wants to improve the old system through gradual changes, not destroy it.",
+      "translation": "小說裡的改革派陣營希望逐步改變舊制度、讓它變好，而不是把它摧毀。",
+      "reason": "主張透過修改現有制度來改善運作。"
+    },
+    "cloze": {
+      "sentence": "In the fictional assembly, ___ members support revising the existing rules one at a time to make the institution work better.",
+      "translation": "在虛構議會裡，改革派成員支持逐條修改現有規則，讓機構運作得更好。",
+      "reason": "主張透過修改現有制度來改善運作。"
+    },
+    "other": [
+      [
+        "traditionalist",
+        "主張維持傳統的"
+      ],
+      [
+        "indifferent",
+        "漠不關心的"
+      ],
+      [
+        "ceremonial",
+        "禮儀性的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "statute-main-20261213-0830",
+    "senseId": "statute:main",
+    "meaning": {
+      "sentence": "In the novel, the assembly voted to enact a new ___ rather than merely issue a recommendation.",
+      "translation": "小說裡，議會表決通過一項新的成文法，而不是只提出建議。",
+      "reason": "由立法機關正式制定的是法律，不是習俗。"
+    },
+    "cloze": {
+      "sentence": "The fictional town's history distinguishes a ___ enacted by lawmakers from an informal custom followed by residents.",
+      "translation": "虛構城鎮的歷史把立法者制定的成文法，和居民遵循的非正式習俗分開說明。",
+      "reason": "由立法機關正式制定的是法律，不是習俗。"
+    },
+    "other": [
+      [
+        "custom",
+        "習俗"
+      ],
+      [
+        "personal opinion",
+        "個人意見"
+      ],
+      [
+        "unwritten agreement",
+        "不成文的約定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "trustee-main-20261213-0830",
+    "senseId": "trustee:main",
+    "meaning": {
+      "sentence": "In the story, her role as ___ is to manage money held for the benefit of the school.",
+      "translation": "故事裡，她擔任受託管理人，負責管理為學校利益保留的款項。",
+      "reason": "此人代表他人或機構管理受託的財產。"
+    },
+    "cloze": {
+      "sentence": "The novel's ___ was entrusted with managing the donated property on behalf of the institution, rather than owning it personally.",
+      "translation": "小說裡的受託管理人被委託代表機構管理捐贈財產，而不是以個人身分擁有那些財產。",
+      "reason": "此人代表他人或機構管理受託的財產。"
+    },
+    "other": [
+      [
+        "visitor",
+        "訪客"
+      ],
+      [
+        "buyer",
+        "買主"
+      ],
+      [
+        "performer",
+        "表演者"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "constitutional-main-20261213-0830",
+    "senseId": "constitutional:main",
+    "meaning": {
+      "sentence": "The novel raises a ___ dispute about whether the elected assembly can change the state's founding charter.",
+      "translation": "小說引出一場憲法爭議：民選議會是否有權修改國家的根本章程。",
+      "reason": "爭點牽涉政府權力的根本規則。"
+    },
+    "cloze": {
+      "sentence": "In the fictional republic, the dispute is ___ because it concerns the founding rules that define the powers of government.",
+      "translation": "在虛構共和國裡，這是憲法爭議，因為涉及界定政府權力的根本規則。",
+      "reason": "爭點牽涉政府權力的根本規則。"
+    },
+    "other": [
+      [
+        "commercial",
+        "商業的"
+      ],
+      [
+        "medical",
+        "醫療的"
+      ],
+      [
+        "linguistic",
+        "語言的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "cleric-main-20261213-0830",
+    "senseId": "cleric:main",
+    "meaning": {
+      "sentence": "In the play, a ___ leads prayers and explains the temple's rituals to visitors.",
+      "translation": "劇中有一位神職人員帶領祈禱，並向訪客解說寺院儀式。",
+      "reason": "他在宗教團體裡擔任正式職務。"
+    },
+    "cloze": {
+      "sentence": "The novel calls him a ___ because he holds an official religious role, rather than simply attending services.",
+      "translation": "小說把他稱為神職人員，因為他在宗教團體中有正式職務，不只是去參加宗教活動。",
+      "reason": "他在宗教團體裡擔任正式職務。"
+    },
+    "other": [
+      [
+        "tourist",
+        "觀光客"
+      ],
+      [
+        "carpenter",
+        "木工"
+      ],
+      [
+        "publisher",
+        "出版商"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "chancellor-main-20261213-0830",
+    "senseId": "chancellor:main",
+    "meaning": {
+      "sentence": "The fictional university's ___ welcomed the new students at the opening ceremony.",
+      "translation": "那所虛構大學的高階主管在開學典禮歡迎新生。",
+      "reason": "此處是大學的高階職位，不是政府職務。"
+    },
+    "cloze": {
+      "sentence": "The novel introduces the ___ as the university's senior official who presides over its graduation ceremony.",
+      "translation": "小說介紹大學高階主管的身分：這位負責主持畢業典禮的人是校方高階人員。",
+      "reason": "此處是大學的高階職位，不是政府職務。"
+    },
+    "other": [
+      [
+        "first-year student",
+        "大一新生"
+      ],
+      [
+        "visiting performer",
+        "來訪的表演者"
+      ],
+      [
+        "lab technician",
+        "實驗室技術員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "operative-main-20261213-0830",
+    "senseId": "operative:main",
+    "meaning": {
+      "sentence": "The trial's new scoring rule is not yet ___, so everyone still uses the old one.",
+      "translation": "試辦的新計分規則還沒生效，所以大家仍採用舊規則。",
+      "reason": "等到指定時間，規則才正式適用。"
+    },
+    "cloze": {
+      "sentence": "The guidebook for the imaginary game says the replacement rule becomes ___ only after the first round ends.",
+      "translation": "虛構遊戲的手冊說明，替代規則要等首輪結束後才生效。",
+      "reason": "等到指定時間，規則才正式適用。"
+    },
+    "other": [
+      [
+        "irrelevant",
+        "不相關的"
+      ],
+      [
+        "obsolete",
+        "已淘汰的"
+      ],
+      [
+        "nonbinding",
+        "沒有約束力的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "redemption-main-20261213-0830",
+    "senseId": "redemption:main",
+    "meaning": {
+      "sentence": "The store's leaflet shows where coupon ___ takes place at the event.",
+      "translation": "店家傳單標示活動現場可以在哪裡兌換優惠券。",
+      "reason": "把原有點數換成想要的物品或服務。"
+    },
+    "cloze": {
+      "sentence": "The sample site calls the exchange of reward points for admission tickets point ___.",
+      "translation": "示範網站把用獎勵點數換入場券稱為點數兌換。",
+      "reason": "把原有點數換成想要的物品或服務。"
+    },
+    "other": [
+      [
+        "expiration",
+        "到期"
+      ],
+      [
+        "accumulation",
+        "累積"
+      ],
+      [
+        "calculation",
+        "計算"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "ethanol-main-20261213-0830",
+    "senseId": "ethanol:main",
+    "meaning": {
+      "sentence": "One panel at the exhibit identifies ___ as the type of alcohol found in alcoholic beverages.",
+      "translation": "展覽的一塊說明板指出，酒精飲料含有的那類酒精叫乙醇。",
+      "reason": "ethyl alcohol 和 ethanol 指的是同一種物質。"
+    },
+    "cloze": {
+      "sentence": "The story describes a bottle marked “ethyl alcohol,” another name for ___.",
+      "translation": "故事描述一個標著「ethyl alcohol」的瓶子，這個名稱也就是乙醇。",
+      "reason": "ethyl alcohol 和 ethanol 指的是同一種物質。"
+    },
+    "other": [
+      [
+        "water",
+        "水"
+      ],
+      [
+        "table salt",
+        "食鹽"
+      ],
+      [
+        "vinegar",
+        "醋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "fraudulent-main-20261213-0830",
+    "senseId": "fraudulent:main",
+    "meaning": {
+      "sentence": "In the play, the promoter's ___ claim was based on figures she had invented to mislead buyers.",
+      "translation": "劇中推廣人員捏造數字來誤導買家，她的說法帶有欺騙性。",
+      "reason": "明知資料不實，仍拿來誤導別人。"
+    },
+    "cloze": {
+      "sentence": "The novel calls the appeal ___ because it knowingly presents false facts to persuade donors to send money.",
+      "translation": "小說稱這項募款訴求具有欺騙性，因為它刻意用虛假資訊說服捐助者匯錢。",
+      "reason": "明知資料不實，仍拿來誤導別人。"
+    },
+    "other": [
+      [
+        "truthful",
+        "誠實的"
+      ],
+      [
+        "independently verified",
+        "經過獨立核實的"
+      ],
+      [
+        "fully documented",
+        "有完整紀錄的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "realizable-main-20261213-0830",
+    "senseId": "realizable:main",
+    "meaning": {
+      "sentence": "The first sketch was ambitious, but only the simpler design was ___ with the available tools.",
+      "translation": "第一張草圖構想很大，但用現有工具，只有較簡單的設計做得出來。",
+      "reason": "具備把構想落實所需的條件。"
+    },
+    "cloze": {
+      "sentence": "Once the group had enough time, money and materials, the plan became ___ instead of remaining an idea on paper.",
+      "translation": "小組有了足夠的時間、錢和材料後，計畫就能實現，不再只是紙上的點子。",
+      "reason": "具備把構想落實所需的條件。"
+    },
+    "other": [
+      [
+        "impossible",
+        "不可能的"
+      ],
+      [
+        "purely imaginary",
+        "純屬想像的"
+      ],
+      [
+        "permanently out of reach",
+        "永遠無法達成的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "spare-a-minute-main-20261213-0830",
+    "senseId": "spare a minute:main",
+    "meaning": {
+      "sentence": "Could you ___ to check the spelling on my label? I know you're busy.",
+      "translation": "你能不能抽一點空幫我核對標籤上的拼字？我知道你很忙。",
+      "reason": "請對方暫時抽出一點時間幫忙。"
+    },
+    "cloze": {
+      "sentence": "Before you leave for the meeting, can you ___ to show me where we keep the extra keys?",
+      "translation": "你去開會前，能不能撥一點時間告訴我備用鑰匙放哪裡？",
+      "reason": "請對方暫時抽出一點時間幫忙。"
+    },
+    "other": [
+      [
+        "take the afternoon off",
+        "下午請假"
+      ],
+      [
+        "wait until next week",
+        "等到下週"
+      ],
+      [
+        "leave without looking",
+        "看也不看就離開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "run-into-a-snag-main-20261213-0830",
+    "senseId": "run into a snag:main",
+    "meaning": {
+      "sentence": "We can set up the display this afternoon unless we ___, such as finding that the frame is missing a screw.",
+      "translation": "我們下午就能把展示架好，除非碰到小麻煩，比如發現框架少了一顆螺絲。",
+      "reason": "原本可以繼續，途中碰到沒預料的小障礙。"
+    },
+    "cloze": {
+      "sentence": "If you ___ when filling in the form, call the help desk before trying to submit it again.",
+      "translation": "填表遇到小問題時，先打給服務台，再試著重新送出。",
+      "reason": "原本可以繼續，途中碰到沒預料的小障礙。"
+    },
+    "other": [
+      [
+        "get special permission",
+        "獲得特別許可"
+      ],
+      [
+        "finish without difficulty",
+        "毫不費力地完成"
+      ],
+      [
+        "find a better price",
+        "找到更好的價格"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "get-a-straight-answer-main-20261213-0830",
+    "senseId": "get a straight answer:main",
+    "meaning": {
+      "sentence": "I asked whether the fee was refundable three times but still couldn't ___ about whether I'd see my money again.",
+      "translation": "我問了三次費用能不能退，還是沒人明白告訴我錢拿不拿得回來。",
+      "reason": "需要直接回答「能不能」或釐清是哪種情況。"
+    },
+    "cloze": {
+      "sentence": "To ___, ask whether the train is canceled or merely late, rather than saying “Is there a problem?”",
+      "translation": "想得到明確答覆，就問火車是取消還是誤點，不要只問「有問題嗎？」",
+      "reason": "需要直接回答「能不能」或釐清是哪種情況。"
+    },
+    "other": [
+      [
+        "reach a compromise",
+        "達成妥協"
+      ],
+      [
+        "hear a long story",
+        "聽一段很長的故事"
+      ],
+      [
+        "raise another question",
+        "提出另一個問題"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "put-the-word-out-main-20261213-0830",
+    "senseId": "put the word out:main",
+    "meaning": {
+      "sentence": "The club still needs a drummer, so let's ___ through the local music groups.",
+      "translation": "社團還缺一名鼓手，我們透過本地音樂社群把消息傳出去吧。",
+      "reason": "需要讓原本不知道的人得知消息。"
+    },
+    "cloze": {
+      "sentence": "Could you ___ that Saturday's public tour starts at the side entrance instead of the front gate?",
+      "translation": "你能不能幫忙通知大家，星期六的公開導覽改從側門集合，不是在正門？",
+      "reason": "需要讓原本不知道的人得知消息。"
+    },
+    "other": [
+      [
+        "keep it a secret",
+        "保守秘密"
+      ],
+      [
+        "cancel the event",
+        "取消活動"
+      ],
+      [
+        "change the subject",
+        "轉移話題"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "fit-someone-in-main-20261213-0830",
+    "senseId": "fit someone in:main",
+    "meaning": {
+      "sentence": "Could you ___ between the ten and eleven appointments if their repair only takes fifteen minutes?",
+      "translation": "如果那位客人的維修只要十五分鐘，你可以在十點和十一點的預約中間挪個空檔嗎？",
+      "reason": "行程已有其他安排，但還能找到小空檔。"
+    },
+    "cloze": {
+      "sentence": "Even with a crowded schedule, the tutor can sometimes ___ just after their usual evening class.",
+      "translation": "即使行程排得很滿，家教有時還是能在平常的晚課後挪時間，再安排一個學生。",
+      "reason": "行程已有其他安排，但還能找到小空檔。"
+    },
+    "other": [
+      [
+        "clear the entire schedule",
+        "清空整份行程"
+      ],
+      [
+        "turn everyone away",
+        "把所有人都婉拒"
+      ],
+      [
+        "close for the day",
+        "今天不再營業"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "on-your-behalf-main-20261213-0830",
+    "senseId": "on your behalf:main",
+    "meaning": {
+      "sentence": "If you're still abroad when the package arrives, I can sign for it ___ so it isn't sent back.",
+      "translation": "包裹到的時候如果你還在國外，我可以替你簽收，就不會退回去了。",
+      "reason": "另一個人得到同意，代表當事人處理或說明。"
+    },
+    "cloze": {
+      "sentence": "I can't share the record with them unless my manager has your permission to speak ___.",
+      "translation": "除非我的主管得到你的同意、可以代表你發言，否則我不能把紀錄分享給他們。",
+      "reason": "另一個人得到同意，代表當事人處理或說明。"
+    },
+    "other": [
+      [
+        "against your wishes",
+        "違背你的意願"
+      ],
+      [
+        "out of your hearing",
+        "在你聽不到的地方"
+      ],
+      [
+        "without a witness",
+        "沒有見證人在場"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "go-to-a-lot-of-trouble-main-20261213-0830",
+    "senseId": "go to a lot of trouble:main",
+    "meaning": {
+      "sentence": "The neighbors ___ each winter: they collect warm coats, wash them and sort them by size before giving them away.",
+      "translation": "鄰居們每年冬天都費很多工夫：先募集厚外套，再洗乾淨、按尺寸分類後送出去。",
+      "reason": "特意多花時間和力氣處理，或告訴對方不用如此費心。"
+    },
+    "cloze": {
+      "sentence": "Why ___ over a single missing receipt when the cashier can print a new one in seconds?",
+      "translation": "收銀員幾秒鐘就能補印，何必為了一張不見的收據費這麼多心力？",
+      "reason": "特意多花時間和力氣處理，或告訴對方不用如此費心。"
+    },
+    "other": [
+      [
+        "make a quick guess",
+        "快速猜一下"
+      ],
+      [
+        "avoid taking any action",
+        "完全不採取行動"
+      ],
+      [
+        "leave at once",
+        "馬上離開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "a-lost-cause-main-20261213-0830",
+    "senseId": "a lost cause:main",
+    "meaning": {
+      "sentence": "Everyone had already thrown the broken pieces away, so trying to reassemble the mug was ___.",
+      "translation": "大家早就把碎片丟掉了，要把馬克杯拼回去已經沒希望了。",
+      "reason": "能解決問題的材料或備份已不存在，再努力也難以成功。"
+    },
+    "cloze": {
+      "sentence": "The file was overwritten and there was no backup; looking for that exact copy on the old drive was ___.",
+      "translation": "檔案已經被覆寫，又沒有備份；想在舊硬碟找回那一份已經沒希望了。",
+      "reason": "能解決問題的材料或備份已不存在，再努力也難以成功。"
+    },
+    "other": [
+      [
+        "an easy fix",
+        "很容易解決的小問題"
+      ],
+      [
+        "a fresh start",
+        "重新開始"
+      ],
+      [
+        "a promising lead",
+        "有希望的線索"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "take-it-from-me-main-20261213-0830",
+    "senseId": "take it from me:main",
+    "meaning": {
+      "sentence": "You may think the mountain bus runs late on Sunday, but ___: I've missed that last bus myself.",
+      "translation": "你可能以為星期天的山區公車開到很晚，但相信我，我自己就錯過那班末班車。",
+      "reason": "說話人請對方相信自己，因為有親身經驗。"
+    },
+    "cloze": {
+      "sentence": "If you want a quiet seat, avoid the first car; ___, I made that trip every day for a year.",
+      "translation": "想找安靜的座位就避開第一節車廂；相信我，我有一整年每天搭這班車。",
+      "reason": "說話人請對方相信自己，因為有親身經驗。"
+    },
+    "other": [
+      [
+        "find out for yourself",
+        "自己去查清楚"
+      ],
+      [
+        "forget I said anything",
+        "忘了我剛說的"
+      ],
+      [
+        "make up your own facts",
+        "自己編造事實"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "have-a-word-with-main-20261213-0830",
+    "senseId": "have a word with:main",
+    "meaning": {
+      "sentence": "Could I ___ you in the hall before we tell the rest of the group?",
+      "translation": "在通知其他組員之前，我可以先到走廊私下跟你說幾句話嗎？",
+      "reason": "特地找一個人簡短說幾句，常不在大家面前。"
+    },
+    "cloze": {
+      "sentence": "I'll ___ the new cashier after the last customer leaves and tell her how to shut down the register.",
+      "translation": "最後一位客人離開後，我會找新來的收銀員說幾句，告訴她怎麼關收銀機。",
+      "reason": "特地找一個人簡短說幾句，常不在大家面前。"
+    },
+    "other": [
+      [
+        "make a speech about",
+        "以此為題演講"
+      ],
+      [
+        "send a package to",
+        "寄包裹給"
+      ],
+      [
+        "change places with",
+        "和某人換位置"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "in-the-first-instance-main-20261213-0830",
+    "senseId": "in the first instance:main",
+    "meaning": {
+      "sentence": "If the package does not arrive, contact the seller ___ before you ask your bank to step in.",
+      "translation": "包裹沒收到時，先聯絡賣家，再請銀行介入。",
+      "reason": "指定第一個步驟，後面還有第二個處理管道。"
+    },
+    "cloze": {
+      "sentence": "New members should speak to their group leader ___; only if that doesn't help should they contact the coordinator.",
+      "translation": "新成員應該先找自己的組長，沒有幫助時才聯絡協調人。",
+      "reason": "指定第一個步驟，後面還有第二個處理管道。"
+    },
+    "other": [
+      [
+        "as a last resort",
+        "不得已時才採用"
+      ],
+      [
+        "at the same time",
+        "同時"
+      ],
+      [
+        "after everything else",
+        "等其他都做完以後"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "get-the-runaround-main-20261213-0830",
+    "senseId": "get the runaround:main",
+    "meaning": {
+      "sentence": "Every time I call about the refund, I ___: billing sends me to sales, and sales sends me back again.",
+      "translation": "每次打去問退費，我都被推來推去：帳務部門叫我找業務，業務又叫我打回帳務部門。",
+      "reason": "對方一直把問題推給別人，當事人始終沒得到處理。"
+    },
+    "cloze": {
+      "sentence": "If you ___ at the front desk while trying to collect your card, ask who is actually authorized to issue it.",
+      "translation": "如果你到櫃檯領卡卻被一直轉來轉去，問清楚到底誰有權發卡。",
+      "reason": "對方一直把問題推給別人，當事人始終沒得到處理。"
+    },
+    "other": [
+      [
+        "get clear directions",
+        "得到清楚指示"
+      ],
+      [
+        "receive a refund at once",
+        "立刻拿到退款"
+      ],
+      [
+        "get everything in writing",
+        "把一切寫成書面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "put-your-foot-in-it-main-20261213-0830",
+    "senseId": "put your foot in it:main",
+    "meaning": {
+      "sentence": "Imagine you ___, blurting out how expensive the gift looks before anyone has opened it.",
+      "translation": "想像一下，禮物都還沒拆，你就脫口說它看起來很貴，這樣說錯話會讓場面很尷尬。",
+      "reason": "因為不知道情況而說了不合時宜的話。"
+    },
+    "cloze": {
+      "sentence": "If you ask how old her mother is before realizing that's actually her sister, you could ___.",
+      "translation": "如果你還沒發現那是她姊姊，就開口問對方「妳媽媽幾歲」，可能會說得讓場面很尷尬。",
+      "reason": "因為不知道情況而說了不合時宜的話。"
+    },
+    "other": [
+      [
+        "make a good impression",
+        "留下好印象"
+      ],
+      [
+        "change your shoes",
+        "換鞋"
+      ],
+      [
+        "keep the conversation neutral",
+        "讓談話保持中立"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "leave-it-hanging-main-20261213-0830",
+    "senseId": "leave it hanging:main",
+    "meaning": {
+      "sentence": "Tell them whether Friday works, even if you can't pick a time yet; don't just ___.",
+      "translation": "就算還沒辦法選時間，也先告訴他們星期五行不行，別讓這件事一直沒下文。",
+      "reason": "要給答覆卻遲遲不給，把事情懸著。"
+    },
+    "cloze": {
+      "sentence": "The committee should give the volunteers a yes or no about the extra shift instead of deciding to ___ indefinitely.",
+      "translation": "委員會應該明確告訴志工要不要多排那一班，不該無限期把這件事擱著。",
+      "reason": "要給答覆卻遲遲不給，把事情懸著。"
+    },
+    "other": [
+      [
+        "give a firm answer",
+        "給明確答覆"
+      ],
+      [
+        "put a date in writing",
+        "把日期寫下來"
+      ],
+      [
+        "settle the issue today",
+        "今天解決這個問題"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "not-to-worry-main-20261213-0830",
+    "senseId": "not to worry:main",
+    "meaning": {
+      "sentence": "“I spilled a little tea.” “___; that's an old tablecloth, and I can wash it tonight.”",
+      "translation": "「我打翻了一點茶。」「不用擔心，那是舊桌巾，我今晚洗一下就好。」",
+      "reason": "回應對方的擔心，表示事情沒那麼嚴重。"
+    },
+    "cloze": {
+      "sentence": "“I think I broke your pencil.” “___; I have plenty of others.”",
+      "translation": "「我好像弄斷了你的鉛筆。」「沒關係，我還有很多支。」",
+      "reason": "回應對方的擔心，表示事情沒那麼嚴重。"
+    },
+    "other": [
+      [
+        "watch out",
+        "小心"
+      ],
+      [
+        "too late",
+        "太遲了"
+      ],
+      [
+        "you must pay",
+        "你一定要賠"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "no-time-to-lose-main-20261213-0830",
+    "senseId": "no time to lose:main",
+    "meaning": {
+      "sentence": "The train doors are about to shut. There's ___; we need to get on now.",
+      "translation": "火車門就要關上了，沒時間耽擱，我們得現在就上車。",
+      "reason": "門要關了或警報響了，需要立刻行動。"
+    },
+    "cloze": {
+      "sentence": "When the alarms went off, the teacher told us there was ___ and led the class straight outside.",
+      "translation": "警報響起時，老師說沒時間耽擱，馬上帶全班往外走。",
+      "reason": "門要關了或警報響了，需要立刻行動。"
+    },
+    "other": [
+      [
+        "plenty of time to wait",
+        "有的是時間慢慢等"
+      ],
+      [
+        "no need to move",
+        "不必移動"
+      ],
+      [
+        "another hour to spare",
+        "還有一小時可用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "come-again-main-20261213-0830",
+    "senseId": "come again:main",
+    "meaning": {
+      "sentence": "“The warehouse code is P-19.” “___? I caught the P, but not the number.”",
+      "translation": "「倉庫代碼是 P-19。」「可以再說一次嗎？我聽到了 P，沒聽清楚數字。」",
+      "reason": "因沒聽清楚而要求再說一次，不是要對方改天回來。"
+    },
+    "cloze": {
+      "sentence": "When the driver said the street name over the noisy radio, I replied, “___? I missed the last word.”",
+      "translation": "司機用雜音很多的無線電說了街名，我回道：「可以再說一次嗎？我沒聽清楚最後一個字。」",
+      "reason": "因沒聽清楚而要求再說一次，不是要對方改天回來。"
+    },
+    "other": [
+      [
+        "say no more",
+        "不用再說了"
+      ],
+      [
+        "speak later",
+        "之後再談"
+      ],
+      [
+        "please leave",
+        "請離開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "more-than-welcome-main-20261213-0830",
+    "senseId": "more than welcome:main",
+    "meaning": {
+      "sentence": "You're ___ to borrow my folding chair. I'll be at home all afternoon if you want to pick it up.",
+      "translation": "你儘管來借我的折疊椅。我整個下午都在家，你可以過來拿。",
+      "reason": "說話人樂意接受，還主動提供方便。"
+    },
+    "cloze": {
+      "sentence": "If your sister wants to join us for dinner, she's ___ to come along; we'll set another place.",
+      "translation": "你姊姊想跟我們一起吃晚餐的話，當然很歡迎她一起來；我們會多擺一副餐具。",
+      "reason": "說話人樂意接受，還主動提供方便。"
+    },
+    "other": [
+      [
+        "not allowed",
+        "不被允許"
+      ],
+      [
+        "under no obligation",
+        "沒有義務"
+      ],
+      [
+        "unable",
+        "無法"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "over-to-you-main-20261213-0830",
+    "senseId": "over to you:main",
+    "meaning": {
+      "sentence": "I've introduced the project and shown the first slide. Now, ___, Lena, to explain the results.",
+      "translation": "我已介紹完專案，也放了第一張投影片。莉娜，接下來交給你說明結果。",
+      "reason": "自己說完了，把發言順序交給指定的人。"
+    },
+    "cloze": {
+      "sentence": "“That's all from the kitchen,” said the radio host. “___, Ben, for the travel report.”",
+      "translation": "電台主持人說：「廚房的消息就到這裡。班，接下來交給你播路況。」",
+      "reason": "自己說完了，把發言順序交給指定的人。"
+    },
+    "other": [
+      [
+        "back where we started",
+        "回到起點"
+      ],
+      [
+        "out of time",
+        "時間用完了"
+      ],
+      [
+        "away for the day",
+        "今天外出不在"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "you-and-me-both-main-20261213-0830",
+    "senseId": "you and me both:main",
+    "meaning": {
+      "sentence": "“I could use another day off.” “___; I haven't had a free weekend in weeks.”",
+      "translation": "「我還想再放一天假。」「我也是；我好幾個星期沒有一個空閒的週末了。」",
+      "reason": "後一句表明第二個人也有同樣的心情或需要。"
+    },
+    "cloze": {
+      "sentence": "“I'm nervous about the result.” “___. I've been checking my phone since breakfast.”",
+      "translation": "「我對結果很緊張。」「我也是。我從早餐時間就一直在看手機。」",
+      "reason": "後一句表明第二個人也有同樣的心情或需要。"
+    },
+    "other": [
+      [
+        "you're on your own",
+        "你得自己想辦法"
+      ],
+      [
+        "not in the least",
+        "一點也不"
+      ],
+      [
+        "I don't mind either way",
+        "我哪一種都可以"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "here-we-go-again-main-20261213-0830",
+    "senseId": "here we go again:main",
+    "meaning": {
+      "sentence": "When the elevator stopped between floors for the third time that month, Matt groaned, “___.”",
+      "translation": "電梯那個月第三次卡在樓層之間時，馬特嘆了一聲：「又來了。」",
+      "reason": "不想碰到的同一件事又發生，語氣無奈。"
+    },
+    "cloze": {
+      "sentence": "The printer started flashing the same error we fixed yesterday, and Lily sighed, “___.”",
+      "translation": "印表機跳出昨天才修好的錯誤，莉莉嘆氣說：「又來了。」",
+      "reason": "不想碰到的同一件事又發生，語氣無奈。"
+    },
+    "other": [
+      [
+        "that's a nice surprise",
+        "真是個驚喜"
+      ],
+      [
+        "for the first time",
+        "第一次"
+      ],
+      [
+        "what a relief",
+        "總算放心了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "hold-it-against-someone-main-20261213-0830",
+    "senseId": "hold it against someone:main",
+    "meaning": {
+      "sentence": "A volunteer made one honest mistake; a fair supervisor won't ___ for something that happened on their first day.",
+      "translation": "志工不小心犯了一次錯；公平的主管不會因為別人第一天做錯就一直怪他。",
+      "reason": "不是單指發現錯誤，而是因為那件事長期責怪某人。"
+    },
+    "cloze": {
+      "sentence": "There will be delays that nobody can control. It wouldn't be fair to ___ for missing a deadline caused by a power outage.",
+      "translation": "有些延誤沒人能控制。因為停電而錯過截止時間，不能一直怪在某個人身上。",
+      "reason": "不是單指發現錯誤，而是因為那件事長期責怪某人。"
+    },
+    "other": [
+      [
+        "give someone credit",
+        "肯定某人的功勞"
+      ],
+      [
+        "ask someone for help",
+        "向某人求助"
+      ],
+      [
+        "pass on a message",
+        "轉達消息"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "at-a-push-main-20261213-0830",
+    "senseId": "at a push:main",
+    "meaning": {
+      "sentence": "This tent is meant for two people. It could fit three people ___, but no one would have much room.",
+      "translation": "這頂帳篷是兩人用的。勉強可以擠進三個人，但每個人的空間都會很小。",
+      "reason": "時間或空間很緊，但真的有需要仍勉強做得到。"
+    },
+    "cloze": {
+      "sentence": "I usually need an hour to get there, but I could make it in forty minutes ___ if I caught a taxi immediately.",
+      "translation": "我平常要一小時才到那裡，不過如果立刻搭計程車，勉強可以四十分鐘內到。",
+      "reason": "時間或空間很緊，但真的有需要仍勉強做得到。"
+    },
+    "other": [
+      [
+        "without any effort",
+        "毫不費力地"
+      ],
+      [
+        "with room to spare",
+        "還有很多多餘空間"
+      ],
+      [
+        "for no reason",
+        "沒有理由地"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "when-the-dust-settles-main-20261213-0830",
+    "senseId": "when the dust settles:main",
+    "meaning": {
+      "sentence": "Let's wait until the two departments have stopped arguing and talk again ___.",
+      "translation": "等兩個部門不再吵了，事情平息後我們再談。",
+      "reason": "不確定或衝突結束後，才接著處理或等消息。"
+    },
+    "cloze": {
+      "sentence": "Nobody knows which shop will stay open after the sudden merger, but the town expects clearer answers ___.",
+      "translation": "兩家公司突然合併，沒人知道哪家店會留下；鎮上居民希望事情平息後能得到更明確的答覆。",
+      "reason": "不確定或衝突結束後，才接著處理或等消息。"
+    },
+    "other": [
+      [
+        "while everyone is still arguing",
+        "趁大家還在爭論時"
+      ],
+      [
+        "before the change begins",
+        "在變化開始前"
+      ],
+      [
+        "the moment trouble starts",
+        "問題剛發生的那一刻"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "a-shot-in-the-dark-main-20261213-0830",
+    "senseId": "a shot in the dark:main",
+    "meaning": {
+      "sentence": "There was no return address and I only recognized the town, so typing the bakery's name into the search box was ___.",
+      "translation": "沒有寄件地址，我也只認得鎮名，所以在搜尋欄輸入麵包店的名字只是沒把握地試試看。",
+      "reason": "掌握的資訊很少，仍猜測或碰運氣試試。"
+    },
+    "cloze": {
+      "sentence": "I had no way to know who owned the bicycle, but I thought I'd take ___ and ask at the café next door.",
+      "translation": "我不知道腳踏車是誰的，不過去隔壁咖啡店問一問，也值得碰個運氣。",
+      "reason": "掌握的資訊很少，仍猜測或碰運氣試試。"
+    },
+    "other": [
+      [
+        "a sure thing",
+        "十拿九穩的事"
+      ],
+      [
+        "a confirmed address",
+        "已確認的地址"
+      ],
+      [
+        "a final receipt",
+        "最後一張收據"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "tie-up-loose-ends-main-20261213-0830",
+    "senseId": "tie up loose ends:main",
+    "meaning": {
+      "sentence": "The main work is done, but I need this afternoon to ___: send the final receipts and return the borrowed camera.",
+      "translation": "主要工作已經完成，但我需要今天下午收尾，把最後幾張收據寄出去，再把借來的相機歸還。",
+      "reason": "處理仍未完成的零碎事項，好把工作結束或交接。"
+    },
+    "cloze": {
+      "sentence": "Before I hand the files to the next coordinator, I want to ___ so she doesn't inherit unpaid bills or unanswered emails.",
+      "translation": "在把檔案交給下一任協調人之前，我想先把剩下的細節處理好，不讓她接手積欠的帳單和沒回的信。",
+      "reason": "處理仍未完成的零碎事項，好把工作結束或交接。"
+    },
+    "other": [
+      [
+        "start from scratch",
+        "從頭開始"
+      ],
+      [
+        "leave all decisions open",
+        "讓所有決定都懸著"
+      ],
+      [
+        "cancel the whole project",
+        "取消整個專案"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  },
+  {
+    "id": "left-luggage-office-main-20261213-0830",
+    "senseId": "left luggage office:main",
+    "meaning": {
+      "sentence": "Our hotel check-in was hours away, so we left the bags at the ___ and went to see the harbor.",
+      "translation": "飯店還要好幾小時才開放入住，所以我們先把行李寄放在行李寄存處，再去看港口。",
+      "reason": "暫時保管行李，稍後能再取回。"
+    },
+    "cloze": {
+      "sentence": "It costs three pounds to store a suitcase until evening at the ___ next to the platforms.",
+      "translation": "在月台旁的行李寄存處，花三英鎊就能把行李箱寄放到晚上。",
+      "reason": "暫時保管行李，稍後能再取回。"
+    },
+    "other": [
+      [
+        "ticket inspector's desk",
+        "查票員櫃檯"
+      ],
+      [
+        "taxi rank",
+        "計程車排班區"
+      ],
+      [
+        "platform entrance",
+        "月台入口"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "75bd519e61596acf183383dc47a25fc8d78085fe"
+    }
+  }
+]
