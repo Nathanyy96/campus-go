@@ -1,0 +1,2678 @@
+[
+  {
+    "qid": "payback-main-20261213-0900",
+    "senseId": "payback:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "報復而非還款；解釋指出回應先前受辱或不當對待。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1122",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "unsecured-main-20261213-0900",
+    "senseId": "unsecured:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "未固定的物品義，與無擔保借貸的 unsecured 不同。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1675",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "receivable-main-20261213-0900",
+    "senseId": "receivable:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "應收款是已取得收款權利、尚未收錢，不等於補助或退款。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1290",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "refinance-main-20261213-0900",
+    "senseId": "refinance:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "用新貸款清償和替換原貸款；例中只讀概念、不作借貸建議。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1306",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "revaluation-main-20261213-0900",
+    "senseId": "revaluation:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "重新估價與已核定 valuation 的初次估價區別；修剪對房屋的套版語氣。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1371",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "underwrite-main-20261213-0900",
+    "senseId": "underwrite:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "指贊助者承擔資金風險，而非排練或主辦，也未涉及承銷義。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1657",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "liquidate-main-20261213-0900",
+    "senseId": "liquidate:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "變賣換現、非只處理破產清算；出清庫存與出售設備都對。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "916",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "taxable-main-20261213-0900",
+    "senseId": "taxable:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "只教應課稅的詞義，免稅正反夠清楚；兩題改為實際收據／課堂。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1571",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "taxpayer-main-20261213-0900",
+    "senseId": "taxpayer:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "納稅人不等於記帳員；不把虛構身分當作法律建議。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1573",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "equity-main-20261213-0900",
+    "senseId": "equity:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "按個別障礙提供公平機會，和一律相同不同。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "606",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "fraud-main-20261213-0900",
+    "senseId": "fraud:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "蓄意欺騙且牟利，不能只說文件偶然有錯；修台灣中文。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "688",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "ratify-main-20261213-0900",
+    "senseId": "ratify:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "依程序正式批准，和簽草案的舊例不同；修改第二題的 result 搭配。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1273",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "decree-main-20261213-0900",
+    "senseId": "decree:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "由掌權者正式發布，允許開放或要求關閉皆適用。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "407",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "governmental-main-20261213-0900",
+    "senseId": "governmental:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "governmental 關於政府，字義題改自然的 governmental program 定語。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "718",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "nationalize-main-20261213-0900",
+    "senseId": "nationalize:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "國有化的所有權由私人轉國家，與民營化相反。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1019",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "privatize-main-20261213-0900",
+    "senseId": "privatize:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "民營化由國家持有或經營轉到私人，兩題方向一致。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "1202",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "liberalize-main-20261213-0900",
+    "senseId": "liberalize:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "兩道放寬會員資格，保留第一題改第二題限制時段。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5",
+    "sourceRecord": "909",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "order-on-approval-main-20261213-0900",
+    "senseId": "order on approval:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "on approval 是先試用並可拒買的商務用法，與預先付款相反。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "a-short-shipment-main-20261213-0900",
+    "senseId": "a short shipment:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "實收份數少於訂購，修「短交」為台灣易懂的短少。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "a-bill-of-sale-main-20261213-0900",
+    "senseId": "a bill of sale:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "記載成交與物品移轉，改掉虛構／道具兩則例句重複外殼。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "a-fair-price-main-20261213-0900",
+    "senseId": "a fair price:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "fair price 是自由形容詞＋名詞，合理價可納入 fair 的例句而不另立詞義。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "on-back-order-main-20261213-0900",
+    "senseId": "on back order:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "可先下單的缺貨待補狀態，與 back-order notice 是狀態 vs 通知。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "rain-check-main-20261213-0900",
+    "senseId": "rain check:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "零售的缺貨保留原優惠義，和已收 take a rain check 婉拒改天是兩義。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "buy-in-bulk-main-20261213-0900",
+    "senseId": "buy in bulk:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "固定商務語組 buy in bulk；兩題大批一次採買。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "easy-on-the-wallet-main-20261213-0900",
+    "senseId": "easy on the wallet:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "easy on the wallet 為實惠的口語，不等於一律免錢。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "bang-for-your-buck-main-20261213-0900",
+    "senseId": "bang for your buck:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "同價有更多價值，詞頭 buck 為美式口語，不必字譯美元。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "not-as-advertised-main-20261213-0900",
+    "senseId": "not as advertised:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "商品和服務都能與廣告不符；fully compliant 未限定必須遵守廣告，因此換明確錯項。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "missed-delivery-attempt-main-20261213-0900",
+    "senseId": "missed delivery attempt:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "已嘗試配送但未成功；短感物流詞義和確認出貨有別。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "pause-a-subscription-main-20261213-0900",
+    "senseId": "pause a subscription:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "pause 加一項 subscription 為可自由替換受詞組合；可作 pause 詞義的使用例。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "auto-renewal-main-20261213-0900",
+    "senseId": "auto-renewal:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "固定自動續約名詞，與提醒通知不同；改掉範例畫面套版。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "month-to-month-plan-main-20261213-0900",
+    "senseId": "month-to-month plan:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "逐月延續不綁一年，和固定年約清楚區分。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "get-a-refund-main-20261213-0900",
+    "senseId": "get a refund:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "取得退款是動詞搭配，區別要求更換；翻譯修自然。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "pay-separately-main-20261213-0900",
+    "senseId": "pay separately:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "常見付費用語分開結帳，各付自己的餐飲；不等同均分總額。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "come-to-a-total-of-main-20261213-0900",
+    "senseId": "come to a total of:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "come to a total of 是可複用財務搭配，改寫過度字面的重複加總。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "sold-by-weight-main-20261213-0900",
+    "senseId": "sold by weight:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "按重量計價，與按件、按袋定價區別。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "on-its-way-main-20261213-0900",
+    "senseId": "on its way:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "指配送途中，its 可隨主詞改變；修模擬辦公室。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "one-item-short-main-20261213-0900",
+    "senseId": "one item short:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "one item short 是可變的數量差額句式，宜放在 short 的數量義，而非固定整句；M 原解析還寫成 C 數量。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "price-match-main-20261213-0900",
+    "senseId": "price match:main",
+    "batch": "0900",
+    "status": "approved_unchanged",
+    "reason": "採用同款商品另一家店的價格，和保固、運費無關。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "price-adjustment-main-20261213-0900",
+    "senseId": "price adjustment:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "價格調整指收費變動，不需比另一家店；刪反覆虛構套語。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "weigh-out-main-20261213-0900",
+    "senseId": "weigh out:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "用秤量出指定份量；weigh out 可分，兩題都須稱重。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "bag-up-main-20261213-0900",
+    "senseId": "bag up:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "裝袋義與既有 bag your own groceries 側重自助不同；修長例買方找票與紙提袋的關係。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "fly-off-the-shelves-main-20261213-0900",
+    "senseId": "fly off the shelves:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "保留具商品／庫存語境的常用比喻；兩題須能從很快售完排除單純下架或包裝問題。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "cash-in-hand-main-20261213-0900",
+    "senseId": "cash in hand:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "名詞及補語都能用，避免不自然的 dollars cash in hand；兩題專指可立即拿去付的現金。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "sold-loose-main-20261213-0900",
+    "senseId": "sold loose:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "loose 指按件、按重買，非綑綁或工廠封裝；改為自然的五金門市情境。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "a-price-hike-main-20261213-0900",
+    "senseId": "a price hike:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "不必都是非常巨幅才叫 price hike；例句和次題改為同一幣別及語氣更口語。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "put-a-figure-on-main-20261213-0900",
+    "senseId": "put a figure on:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "可估出費用、時間等明確數字，比 price up 只算某項費用更廣；改不清楚的短例。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "cover-the-difference-main-20261213-0900",
+    "senseId": "cover the difference:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "已收 pay the difference:pay-the-gap-between-two-prices；兩題都是補兩個金額相差的部分，未教獨立新義。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "running-costs-main-20261213-0900",
+    "senseId": "running costs:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": " recurring operating costs 有別一次性採購，保留設備和賣家語境並調整中文。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "stay-within-budget-main-20261213-0900",
+    "senseId": "stay within budget:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "已收 within budget:not-over-allocated-funds；stay 是既有片語的普通動詞搭配，不另立同義卡。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "money-down-the-drain-main-20261213-0900",
+    "senseId": "money down the drain:main",
+    "batch": "0900",
+    "status": "held",
+    "reason": "已收 down the drain:wasted-or-lost；money 是既有用法的典型搭配，兩題都在練白白浪費。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "spread-the-cost-main-20261213-0900",
+    "senseId": "spread the cost:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "保留分攤到人、跨期兩種真實用法，與 pay in installments 的單一付款方式有別。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "in-credit-main-20261213-0900",
+    "senseId": "in credit:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "談多繳帳款之後留下可折抵的貸方餘額；修重複的「正額」直譯並標英式常用。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "loss-leader-main-20261213-0900",
+    "senseId": "loss leader:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "引流品須低價吸客並期待其他商品獲利；保留不一定價格低於成本的廣義，例子明示這次虧本。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "sticker-shock-main-20261213-0900",
+    "senseId": "sticker shock:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "重點是看到高價吃驚，還沒買也可；次題增加明確的預算落差。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "price-ceiling-main-20261213-0900",
+    "senseId": "price ceiling:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "管制設定最高價，而非單純建議最高；首題自然、次題修價錢不能『違反』的措辭。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "dead-stock-main-20261213-0900",
+    "senseId": "dead stock:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "釐清數年沒賣的是保護殼、並非箱子或手機本身。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "factory-seconds-main-20261213-0900",
+    "senseId": "factory seconds:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "對照工廠外觀檢驗的瑕疵與使用過的貨；修過度直譯及並存的干擾項。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "warehouse-sale-main-20261213-0900",
+    "senseId": "warehouse sale:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "品牌在自己的儲貨場所公開打折出售，配合裝卸區語境；更換先行可並存的盤點項。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "flash-sale-main-20261213-0900",
+    "senseId": "flash sale:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "限時一小段時間，兩題即將終止挑明實際促銷；修『推出只剩』的時序。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "in-store-only-main-20261213-0900",
+    "senseId": "in-store only:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "只限親自到門市，不是只擋宅配；修改兩個帶模糊排除條件的例句。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "price-point-main-20261213-0900",
+    "senseId": "price point:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "價位指定位的價格層級，不是付款期限或商品折扣；補足可比較款式的長例句。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "shelf-life-main-20261213-0900",
+    "senseId": "shelf life:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "兩題保持可食用期限區別於重量和儲放地點；改掉談教材措辭的長例與重複句。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "shop-floor-main-20261213-0900",
+    "senseId": "shop floor:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "保留零售店顧客區的語境，不把工廠作業區義混進來；調整地毯詞序和次題動線。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "recurring-charge-main-20261213-0900",
+    "senseId": "recurring charge:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "定期費用不一定實際由銀行自動扣款；改以定期收費為主義，詞型跟隨語境。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "upfront-cost-main-20261213-0900",
+    "senseId": "upfront cost:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "這個名詞搭配指起始階段的費用，與已收 pay up front 的付款動作不同；長例換自然情境。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "money-for-old-rope-main-20261213-0900",
+    "senseId": "money for old rope:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "英式慣用語表示幾乎不費力就有收入，非錢付給舊繩子；修 Ben 及機器的譯句。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "pay-over-the-odds-main-20261213-0900",
+    "senseId": "pay over the odds:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "英式 pay over the odds 常用於超過正常市價，不盡等於較強烈的 pay through the nose；修第二題比較對象。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "at-a-knockdown-price-main-20261213-0900",
+    "senseId": "at a knockdown price:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "英式表短期特價或清貨的用語，重點大幅低價；次題只說出清還不足以排除標準價。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "a-snip-main-20261213-0900",
+    "senseId": "a snip:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "英式低價買到物超所值；跟一般 bargain 不是相同表記，調整 felt like 的搭配。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "pay-its-way-main-20261213-0900",
+    "senseId": "pay its way:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "能用自身收入支應而不是精準零獲利，與 break even 語義有區別；重寫第三干擾項避免純語法猜題。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "shoulder-the-cost-main-20261213-0900",
+    "senseId": "shoulder the cost:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "shoulder 強調承擔責任；換掉可能同時爭論並付款的干擾項，且題幹不要因 of 洩露答案。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "to-the-tune-of-main-20261213-0900",
+    "senseId": "to the tune of:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "可引出相當可觀的金額，也可能是捐款；兩題先明示損失或超支金額，避免兩個數額解讀都通。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "hard-sell-main-20261213-0900",
+    "senseId": "hard sell:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "只收強勢推銷用法，並不收「難說服人接受」的另一義；保留名詞用法並修去賣場拖長的譯文。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "soft-sell-main-20261213-0900",
+    "senseId": "soft sell:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "用不施壓的推銷，引導有興趣者試用；改成正常商業情境，區別於一般告知型資訊。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "get-what-you-pay-for-main-20261213-0900",
+    "senseId": "get what you pay for:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "一分錢一分貨表示品質跟價格常相應，不必然保證便宜品差；例句提醒勿讀成退費。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "worth-every-penny-main-20261213-0900",
+    "senseId": "worth every penny:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "高價但認為得到的體驗值得，兩題合格；將 seats 寫為座位票，語義更準。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "clear-the-balance-main-20261213-0900",
+    "senseId": "clear the balance:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "保留帳務常用的 clear the balance，與 settle up 一般性結帳、pay off 償還債務不完全相同。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "not-for-sale-main-20261213-0900",
+    "senseId": "not for sale:main",
+    "batch": "0900",
+    "status": "approved_amended",
+    "reason": "商品展示而不販售，與 not on sale 不打折不同；第二題原『可訂購』也可能減少問價，改加明示無法購買。",
+    "entryCommit": "8e26392059ffc8f4f58644384e32af2576df3575",
+    "questionCommit": "543285e812f3efdbea3e317438e977101d39f6c5"
+  },
+  {
+    "qid": "puzzle-main-20261213-0930",
+    "senseId": "puzzle:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "名詞與既有動詞「使困惑」不同；改善三扇門題及長例句的英繁對應。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470",
+    "sourceRecord": "1255",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "stochastic-main-20261213-0930",
+    "senseId": "stochastic:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "模型「可能」因抽樣出不同數值，而非每次必定不同；兩題都以機率線索排除靜態、定性及確定性。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470",
+    "sourceRecord": "1507",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "to-a-first-approximation-main-20261213-0930",
+    "senseId": "to a first approximation:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "技術語指暫時略去次要作用；曲面面積與先忽略凸紋是不同適用情境。修首題標點及次題用詞。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "on-the-order-of-main-20261213-0930",
+    "senseId": "on the order of:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "應表示同等量級或粗估，不暗示一定略低；原填空「除此之外」也可能成立，補總上限線索及排除選項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "out-of-alignment-main-20261213-0930",
+    "senseId": "out of alignment:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "上、下鉸鏈應共線；修為自然英文並說清磨到的是門框。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "under-controlled-conditions-main-20261213-0930",
+    "senseId": "under controlled conditions:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "條件維持一致與是否監督可以同時成立；排除另有看管與否這類可並存的干擾項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "all-other-things-being-equal-main-20261213-0930",
+    "senseId": "all other things being equal:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "以其他條件相同凸顯單一差異；原可讀成出乎意料或緊急，明示同重同價並換掉可並存的說法。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "on-closer-examination-main-20261213-0930",
+    "senseId": "on closer examination:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "修從『像真的』到印反查驗的清楚推論；偶然發現會與仔細查驗並存，換掉重疊選項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "bring-into-question-main-20261213-0930",
+    "senseId": "bring into question:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 call into question:make-something-open-to-doubt，兩候選都表示新證據使原本說法不再可信。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-moving-target-main-20261213-0930",
+    "senseId": "a moving target:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "日程不斷改版符合比喻義；用一再變動的時限取代容易落到物理移動的『瞄準』。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "for-the-sake-of-comparison-main-20261213-0930",
+    "senseId": "for the sake of comparison:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "兩項按共同比例或份量比較；式樣清楚，改善『兩個食譜』和資料之間的語氣。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "to-the-best-of-our-knowledge-main-20261213-0930",
+    "senseId": "to the best of our knowledge:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 to the best of my knowledge:limited-personal-knowledge；our 是現有句型的人稱變化。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-working-definition-main-20261213-0930",
+    "senseId": "a working definition:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "暫時採用以便利後續討論，補上『回訪次數』怎麼衡量受歡迎，修掉文句重複。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "test-a-hunch-main-20261213-0930",
+    "senseId": "test a hunch:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "以觀察驗證直覺而非把猜測視為定論；修不自然的深色條紋、地圖測試譯文。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-practice-run-main-20261213-0930",
+    "senseId": "a practice run:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 a dry run:practice-before-actual-event（正式前的預演或試跑），本稿沒有更窄的獨立語義，建議加同卡替代說法。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "walk-before-you-run-main-20261213-0930",
+    "senseId": "walk before you run:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "保留完整諺語；第二例用老師直接引述，讓詞頭不會因人稱轉換而隱形。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-point-of-reference-main-20261213-0930",
+    "senseId": "a point of reference:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 reference point:fixed-basis-from-which-comparisons-are-made；同指既定比較基準。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-sounding-board-main-20261213-0930",
+    "senseId": "a sounding board:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "說想法後收意見，不是找人代做；首題擬為聽與回饋，避免還可能是旁觀者。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "steer-the-discussion-main-20261213-0930",
+    "senseId": "steer the discussion:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "穩定搭配用於調整對話方向；原暫停休息語義與 toward/back to 不搭，改為同類且明顯偏題的選項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-sticking-point-main-20261213-0930",
+    "senseId": "a sticking point:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "保留阻礙定案的具體爭點；把『卡住』譯成自然語句並修活動長例語序。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "go-around-the-room-main-20261213-0930",
+    "senseId": "go around the room:main",
+    "batch": "0930",
+    "status": "approved_unchanged",
+    "reason": "輪到每個座位的人發言，區別於親自在房間走一圈。維持可移植情境。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "give-everyone-a-say-main-20261213-0930",
+    "senseId": "give everyone a say:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 have a say:participate-in-decision；give + 受益人 表示給予同一發言／決策權，應合併到現有搭配，不另立義。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "to-be-fair-main-20261213-0930",
+    "senseId": "to be fair:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "承認相反一面而不表示放棄批評；修掉 although 後的雙重逗號與迂迴中文。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "on-a-related-note-main-20261213-0930",
+    "senseId": "on a related note:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "從當前主題延伸相關事項；短例補前因／翻譯，使 note 不是書面便條。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "put-another-way-main-20261213-0930",
+    "senseId": "put another way:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "已收錄 say that another way，但本項是句首的固定被動省略轉承語，並非命令或請求別人重述；保留並修可兼容的干擾項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-meeting-of-minds-main-20261213-0930",
+    "senseId": "a meeting of minds:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "多番對話後理念契合；搭配宜用 reach a meeting of minds，修首題 found 和短例無故加入『終於』。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "leave-it-there-main-20261213-0930",
+    "senseId": "leave it there:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 leave it at that:stop-discussing，本項兩例兩題均為同一結束討論的義項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "use-your-own-words-main-20261213-0930",
+    "senseId": "use your own words:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 in your own words:in-your-own-words；use 只是帶入這個既有寫作方式，宜補例而非另立義。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "active-recall-main-20261213-0930",
+    "senseId": "active recall:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "確為不靠提示主動提取記憶，學習科學用語；修翻卡的方向與直譯。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "worked-example-main-20261213-0930",
+    "senseId": "worked example:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "兩種作題線索均有完整步驟；修『附上一道示例』和最後答案的贅語。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "practice-paper-main-20261213-0930",
+    "senseId": "practice paper:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "practice paper 在此為英式學校模擬考卷；修 take a paper 搭配並標示語域。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "project-brief-main-20261213-0930",
+    "senseId": "project brief:main",
+    "batch": "0930",
+    "status": "approved_unchanged",
+    "reason": "專題簡報的 brief 是任務要求文件，不是口頭報告；首題展板和第二題開工前檢核是不同舉例。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "control-group-main-20261213-0930",
+    "senseId": "control group:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "對照組提供基準照明／既有程序；修第一題『把植物和一組比較』量級不一致的英文。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "data-table-main-20261213-0930",
+    "senseId": "data table:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "欄為 column、列為 row；第二題『各欄之間』自然且能對應英文。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "draw-a-conclusion-main-20261213-0930",
+    "senseId": "draw a conclusion:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "用資料歸納結論；調整兩題英文不自然的 which 與 most preferred，去掉純語法淘汰干擾。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "therein-lies-the-problem-main-20261213-0930",
+    "senseId": "therein lies the problem:main",
+    "batch": "0930",
+    "status": "approved_unchanged",
+    "reason": "指前述條件就是問題，非『有其內在問題』；兩題均有明確衝突。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "hit-a-wall-main-20261213-0930",
+    "senseId": "hit a wall:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "找到解不開的瓶頸；原 began to hit 略彆扭，且解法不是『弄壞測試』。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "get-bogged-down-main-20261213-0930",
+    "senseId": "get bogged down:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "因處理細節拖慢進度，兩題選項皆與變慢對照；把 writers 寫作小組、missed deadline 譯為沒能如期交件。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "go-back-over-main-20261213-0930",
+    "senseId": "go back over:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 go over:review-or-check-carefully，back 在兩題不衍生新義，應作既有複習義的變體。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "have-the-final-say-main-20261213-0930",
+    "senseId": "have the final say:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 have the last word:make-final-argument-or-decision（含握有最終決定權）；這兩題都在練已收錄的決策權義。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-vote-of-confidence-main-20261213-0930",
+    "senseId": "a vote of confidence:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "真實行動代表能力受信任；修不自然的 『vote ... in her singing』。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-control-run-main-20261213-0930",
+    "senseId": "a control run:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "對照測試而非對照組，語義區別；長例明確同一次量測與對照讀值作比對。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-unifying-thread-main-20261213-0930",
+    "senseId": "a unifying thread:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "主題串起不同材料；在散文集中用 essays 譯成文章並補標點。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-line-of-reasoning-main-20261213-0930",
+    "senseId": "a line of reasoning:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "一系列理由或證據如何一步步推出結論；修 show 的直譯及換出具語法線索的標籤錯項。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-testable-prediction-main-20261213-0930",
+    "senseId": "a testable prediction:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "可驗證預測有明確的可觀察結果，修譯文重複及原『無法查驗』非最自然搭配。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-null-result-main-20261213-0930",
+    "senseId": "a null result:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "未檢出不等於證明不存在；修重複的『未觀察到…結果』及不自然 worksheet 題幹。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-line-of-inquiry-main-20261213-0930",
+    "senseId": "a line of inquiry:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "後續追問的問題線索，與已有推理出結論的說法不同；修口語化譯法及 suggested 搭配。 改用 pursued 搭配與不同情境，不與字義題共用八詞片段。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "frame-the-question-main-20261213-0930",
+    "senseId": "frame the question:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "設定問題的角度與範圍；換成非政治隱喻的研究情境，保留搭配使用。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "by-no-stretch-of-the-imagination-main-20261213-0930",
+    "senseId": "by no stretch of the imagination:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "原兩題正向副詞不靠文意也能成句，須補明示缺失；將解釋改為廣泛否定，而非兩題都寫『已準備好』。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "lose-the-plot-main-20261213-0930",
+    "senseId": "lose the plot:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "英式口語可指失去脈絡；兩例、兩題都指定此義而非情緒失控；修英國標籤和誤稱前後因果的解釋。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "bury-the-lede-main-20261213-0930",
+    "senseId": "bury the lede:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "美式新聞用語，不能只理解成自然界『埋』；長例清楚交代最重要的消息被冗長前言淹沒。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "under-the-microscope-main-20261213-0930",
+    "senseId": "under the microscope:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "細查說法和數據，比喻義；唯一可能是逐項審核，修『不公開記錄』的中文。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "hang-fire-main-20261213-0930",
+    "senseId": "hang fire:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "英式暫緩後再行動；原語意未限定安全問題，兩題情境相符。使兩個可能不合目的語的錯項具同句法。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "where-the-rubber-meets-the-road-main-20261213-0930",
+    "senseId": "where the rubber meets the road:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "從規劃進實作的關鍵考驗；首題 shows where... 略含糊，換為正面指定關鍵時刻。 改獨立試用情境，避免同一義項的長例與題幹重疊。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "hammer-home-main-20261213-0930",
+    "senseId": "hammer home:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "重複或有力說明使人真正理解；解析不要限於例子數量，修題中文信號為訊號。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "sink-in-main-20261213-0930",
+    "senseId": "sink in:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "讓訊息過一會兒才被消化；第二題避免「花幾分鐘理解，然後才明白」的循環。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "like-for-like-main-20261213-0930",
+    "senseId": "like for like:main",
+    "batch": "0930",
+    "status": "held",
+    "reason": "已收錄 compare like with like:compare-equivalent-items-or-conditions；本項所有示例均使用 compare 的同義異型，未引入 like-for-like 的形容詞義。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "a-line-in-the-sand-main-20261213-0930",
+    "senseId": "a line in the sand:main",
+    "batch": "0930",
+    "status": "approved_amended",
+    "reason": "劃定不可逾越的底線；原 crossed 搭配可用，但措辭稍冒險，安排明確已定規則與實際逾越。",
+    "entryCommit": "ae03b6649f50d930295263d3c8fdae9c5fb66269",
+    "questionCommit": "446a4cf73284464ed2e4853c4ef65dfee2457470"
+  },
+  {
+    "qid": "analytic-main-20261213-1000",
+    "senseId": "analytic:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "分析式量表和區域色彩分析情境明確；短例可改採用分析方法。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "64",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "lawsuit-main-20261213-1000",
+    "senseId": "lawsuit:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "民事提起訴訟與簽合約分清；向民事法院提告在台灣可寫提起民事訴訟。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "889",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "litigation-main-20261213-1000",
+    "senseId": "litigation:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "arbitration 並非在法院審判，克漏唯一；習語「走上訴訟」偏硬。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "920",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "plaintiff-main-20261213-1000",
+    "senseId": "plaintiff:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "filed the claim 譯「提起訴訟」而非在民刑語境都易混淆的「提出告訴」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1156",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "testify-main-20261213-1000",
+    "senseId": "testify:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "現辨義理由提到不存在的 under oath；改為證人對親眼所見作證。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1589",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "tribunal-main-20261213-1000",
+    "senseId": "tribunal:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "housing 可譯租屋，更合兩位房客；審裁機構為維持一般詞條而非特定程序名稱。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1636",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "treasury-main-20261213-1000",
+    "senseId": "treasury:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "熟悉語境政府公款明確；「存放」可改入帳而不是字面儲放。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1631",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "taxation-main-20261213-1000",
+    "senseId": "taxation:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "課稅籌措經費區別借款、廣告和慈善；中文自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1572",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "inflationary-main-20261213-1000",
+    "senseId": "inflationary:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "inflationary 不只季節波動，解說廣泛價格上漲較精確。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "807",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "macroeconomic-main-20261213-1000",
+    "senseId": "macroeconomic:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "國家層次的產出與失業和個別企業相對，語法合宜。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "936",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "macroeconomics-main-20261213-1000",
+    "senseId": "macroeconomics:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "課程用失業、整體物價和景氣，與形容詞 macroeconomic 分開。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "937",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "denominate-main-20261213-1000",
+    "senseId": "denominate:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "active denominate prices in + currency 正常；「訂成加幣」誤將計價當價格本身。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "431",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "prospectus-main-20261213-1000",
+    "senseId": "prospectus:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "prospectus 財務義清楚；share offering 說新股發行，不提供投資建議。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1233",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "liquidation-main-20261213-1000",
+    "senseId": "liquidation:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "清算不保證全額退款；克漏「用來償還債權人一部分欠款」較清楚。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "917",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "liberalization-main-20261213-1000",
+    "senseId": "liberalization:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "被取消的是阻礙競爭的規定，兩題都符合放寬管制。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "908",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "privatization-main-20261213-1000",
+    "senseId": "privatization:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "民營化不等同維護/擴展，兩題分別公車和渡輪。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1201",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "pursuant-main-20261213-1000",
+    "senseId": "pursuant:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "pursuant to productive 法律搭配可補既有 pursuant to the agreement 並互參；by noon 包含整點，中文應「最晚中午」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712",
+    "sourceRecord": "1253",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "music-room-main-20261213-1000",
+    "senseId": "music room:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "音樂教室專用線索完整；dining hall 翻餐廳即可。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "piano-bench-main-20261213-1000",
+    "senseId": "piano bench:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "the keyboard 可是電子琴，例用「拉到琴鍵前」較自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "give-it-a-listen-main-20261213-1000",
+    "senseId": "give it a listen:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "試聽和看標題對照；原題 cover 與廣播語境不吻合，但只干擾，正解唯一。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "in-stereo-main-20261213-1000",
+    "senseId": "in stereo:main",
+    "batch": "1000",
+    "status": "held",
+    "reason": "既有 stereo 立體聲已涵蓋介系詞 in 的常規搭配；保留例題作原詞條增補而非重開詞條。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "in-mono-main-20261213-1000",
+    "senseId": "in mono:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "in mono 未找到既有 mono 詞條；解說可補單一聲道不是一個喇叭。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "take-requests-main-20261213-1000",
+    "senseId": "take requests:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "take requests 在此是觀眾點歌，不泛指處理任何要求；樂手與電台來電兩題皆有線索。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "change-the-station-main-20261213-1000",
+    "senseId": "change the station:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "「這個頻道都是談話節目」自然；until you reach the channel that is 和上一題同具轉台線索。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "by-popular-demand-main-20261213-1000",
+    "senseId": "by popular demand:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "歌不是重演，現場樂團再唱或再演奏較自然；電影的再上映例正確。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "trade-fours-main-20261213-1000",
+    "senseId": "trade fours:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "trade fours 是輪流四小節即興；克漏應明寫兩人即興，否則只描述四拍交替也可以。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "in-good-voice-main-20261213-1000",
+    "senseId": "in good voice:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "今晚音色清楚；cloze Rina 不是 Lina，翻譯應不同名。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "back-in-the-groove-main-20261213-1000",
+    "senseId": "back in the groove:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "back ... again 冗餘；out of practice 也可文法成立但 with glad 語意排除。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "guide-vocal-main-20261213-1000",
+    "senseId": "guide vocal:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "guide vocal 導唱與樂器示範區別；「和聲歌手要從哪個位置進」更像台灣用語。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "listen-back-main-20261213-1000",
+    "senseId": "listen back:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "回聽與重錄差別明確；注意 skip the playback 可是名詞? 此處是合理對比動詞。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "play-the-head-main-20261213-1000",
+    "senseId": "play the head:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "爵士 head 是主題，有時獨奏後也重奏；釋義不該限定只在樂曲開頭。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "alternate-take-main-20261213-1000",
+    "senseId": "alternate take:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「a completely different song」跟現有 an 形成文法送分，但可改 original score 等都搭 an 仍選唯一。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "drum-fill-main-20261213-1000",
+    "senseId": "drum fill:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "drum fill 鼓過門與鼓花用語可並列；「標記」可用鼓花銜接主歌和團員進來。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "backbeat-main-20261213-1000",
+    "senseId": "backbeat:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "backbeat 是單一名詞非片語；採「反拍重音」並明示四拍常落 2/4。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "turnaround-main-20261213-1000",
+    "senseId": "turnaround:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "音樂義 turnaround 與房間／場地周轉是同字不同義，保留原 ID、正確名詞標。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "sing-off-key-main-20261213-1000",
+    "senseId": "sing off-key:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「最高的那一句開始走音」原文是在最高樂句唱走音，沒有「開始」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "play-off-each-other-main-20261213-1000",
+    "senseId": "play off each other:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "actors 在事先未定對話的用法合理；「回句」不自然，改接話。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "sit-in-with-main-20261213-1000",
+    "senseId": "sit in with:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "既有 sit in 是旁聽，sit in with 表共同演奏，獨立義成立；「聽他們」干擾不符合受邀加入的上下文。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "stick-the-landing-main-20261213-1000",
+    "senseId": "stick the landing:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "釋義為比喻收尾，別讓第一個中譯像體操的落地；與字面義分開。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "ahead-of-the-beat-main-20261213-1000",
+    "senseId": "ahead of the beat:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「鈴鼓…稍微搶拍了」成句順調；cloze 數到四前為前提有規定要落第四拍，補此項。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "behind-the-beat-main-20261213-1000",
+    "senseId": "behind the beat:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "有意稍晚也不改 BPM，解說和兩題都清楚；第一短例「她刻意把音落在拍點後」可更口語。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "pick-up-the-tempo-main-20261213-1000",
+    "senseId": "pick up the tempo:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "BPM 是每分鐘拍數，「提高節拍進行的速度」改提高每分鐘拍數。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "an-octave-higher-main-20261213-1000",
+    "senseId": "an octave higher:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "同名音往上一個八度，12 半音準確；較低弦樂是低音弦樂聲部。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "sing-harmony-main-20261213-1000",
+    "senseId": "sing harmony:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「齊唱」也可能多人唱不同部，中文干擾加「同音齊唱」以明確。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "play-it-straight-main-20261213-1000",
+    "senseId": "play it straight:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "遊戲／表演有其他比喻義，這批為照譜，不加裝飾，兩題完整。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "backing-track-main-20261213-1000",
+    "senseId": "backing track:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "音樂試演常稱「試演／甄選」非鏡頭試鏡；節拍提示如果僅伴隨也可作伴奏但第一題有預錄樂器線索。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "click-track-main-20261213-1000",
+    "senseId": "click track:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "steady ticks 不是大家同時進入的充要，題目只說同速度可維持；「以相同速度進入」不自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "sectional-rehearsal-main-20261213-1000",
+    "senseId": "sectional rehearsal:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「分部排練兩個較難的進入點」應「先練兩個比較難在正確時機進來的段落」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "staggered-breathing-main-20261213-1000",
+    "senseId": "staggered breathing:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "換氣不必全團每人永不一起吸氣；cloze 要維持長和弦線索清楚，辨義調自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "ear-training-main-20261213-1000",
+    "senseId": "ear training:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "matching an unknown pitch 改憑耳朵找到老師彈的音，而非配對陌生音高。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "resolve-to-the-tonic-main-20261213-1000",
+    "senseId": "resolve to the tonic:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "屬音與主音分開，G major settling on G 理由正確。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "sound-booth-main-20261213-1000",
+    "senseId": "sound booth:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "現場音控空間和聲學用音室皆可能是 sound booth，這批只考前者；翻「錄音工程師」會任意限定，採音控人員。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "monitor-mix-main-20261213-1000",
+    "senseId": "monitor mix:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「更多貝斯」改為貝斯聲更清楚；群眾與台上監聽音量不同。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "stage-monitor-main-20261213-1000",
+    "senseId": "stage monitor:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "舞台監聽為喇叭，和 monitor mix 是混音的資訊分開；楔形可保留。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "headline-act-main-20261213-1000",
+    "senseId": "headline act:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "headline act 是主秀表演，不只陣容；「節慶介紹主秀」改活動請主秀登場。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "set-break-main-20261213-1000",
+    "senseId": "set break:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "set break 演出組之間休息不是結尾；可用「中場休息」作易懂譯法。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "on-the-beat-main-20261213-1000",
+    "senseId": "on the beat:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "on 是精準合拍而非前後，舞者和鼓例自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "lose-your-place-main-20261213-1000",
+    "senseId": "lose your place:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "在演奏或閱讀找不到當前位置；「聽副歌在哪」可改聽出副歌開始再對照樂譜。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "run-through-the-set-main-20261213-1000",
+    "senseId": "run through the set:main",
+    "batch": "1000",
+    "status": "held",
+    "reason": "既有 run through 表過一遍，the set 為一般賓語，應併回既有詞條作音樂例題。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "changeover-time-main-20261213-1000",
+    "senseId": "changeover time:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "和 set break 區分：這段是換場換設備，不一定讓觀眾休息；用字自然。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "line-check-main-20261213-1000",
+    "senseId": "line check:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "line check 逐路線與 sound check 全場試音不相同；「為音樂混音前」去掉為。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "patch-cable-main-20261213-1000",
+    "senseId": "patch cable:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "patch cable 也用於網路，保留此音訊義；「短接線」常指短路測試，學習主譯宜用「音訊跳線」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "clip-on-tuner-main-20261213-1000",
+    "senseId": "clip-on tuner:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "夾調音器與調鼓工具區別；「鼓用調音鑰匙」台灣俗稱「鼓鎖／調音扳手」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "spare-strings-main-20261213-1000",
+    "senseId": "spare strings:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "英文 drumsticks 同時是鼓棒和雞腿，建議 distractor 用一字拼法。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "instrument-case-main-20261213-1000",
+    "senseId": "instrument case:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「有襯墊的樂器盒讓主人...時能保護它」代詞指代不明，直接寫能保護小號；盒、箱可按大小。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "stand-light-main-20261213-1000",
+    "senseId": "stand light:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "譜架燈正確；「地面暖器」可用「落地暖氣機」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "mic-check-main-20261213-1000",
+    "senseId": "mic check:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "mic check 是試人聲麥克風，line check 是全部各路；保持兩者分辨。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "ghost-note-main-20261213-1000",
+    "senseId": "ghost note:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "幽靈音特徵是弱，非無聲或收尾；「強拍重音」不必把所有重音當強拍。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "grace-note-main-20261213-1000",
+    "senseId": "grace note:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "小音、持續旋律音過分直譯，應用短促裝飾音、持續的主音符（不是調性主音）。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "double-stop-main-20261213-1000",
+    "senseId": "double stop:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "不同音高不是絕對必要（如同度雙音）；教「同時奏響兩條弦」可避免過度限定。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "power-chord-main-20261213-1000",
+    "senseId": "power chord:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "音量大不是強力和弦的定義，例應表達根音+純五度、可再加八度、不帶三度。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "strike-the-right-note-main-20261213-1000",
+    "senseId": "strike the right note:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "搭配 with + audience 與 by + doing 皆可，但 with + tone 彆扭，重點是語氣符合場合。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "change-your-tune-main-20261213-1000",
+    "senseId": "change your tune:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "「對這個計畫可能會改口」可改「你可能就不會再反對這個計畫那麼肯定」或「可能就會改口」。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "deep-cut-main-20261213-1000",
+    "senseId": "deep cut:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "deep cut 較冷門不一定未發成單曲，修 gloss/解說，「曾未作單曲發行」只屬這個案例。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "signature-tune-main-20261213-1000",
+    "senseId": "signature tune:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "與已有 theme song 有重疊；signature tune 可純旋律，亦標誌特定表演者，保留但不都說只聯想到表演者。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "opening-number-main-20261213-1000",
+    "senseId": "opening number:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "開場曲目確指表演第一首，而非 opening act 暖場演出；兩題分開。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "closing-number-main-20261213-1000",
+    "senseId": "closing number:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "壓軸不一定最後一首，closing number 主譯「收尾曲」可避免誤以為重頭戲義。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "in-the-pocket-main-20261213-1000",
+    "senseId": "in the pocket:main",
+    "batch": "1000",
+    "status": "approved_unchanged",
+    "reason": "節奏組合拍且律動穩，不是任何單人略早都會與之絕對相反；題文明示主要含義。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "first-chair-main-20261213-1000",
+    "senseId": "first chair:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "first chair 是聲部首席，並不是固定只能小提琴，「坐在首席位置」可改擔任首席。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "live-room-main-20261213-1000",
+    "senseId": "live room:main",
+    "batch": "1000",
+    "status": "approved_amended",
+    "reason": "live room 區分 control room；長例和辨義都在隔間示例，英文可留但優化一段不同用途。",
+    "entryCommit": "c8db7f3fa4cebdc148186b7622e741dea2e6808d",
+    "questionCommit": "c77c42c966e0ffff886d6517fccc57eb52075712"
+  },
+  {
+    "qid": "franc-main-20261213-1030",
+    "senseId": "franc:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "瑞士貨幣義；M 原解析引用的 CHF 未出現。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "686",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "peso-main-20261213-1030",
+    "senseId": "peso:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "菲律賓和墨西哥披索名稱不同，題目明確有地名線索。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1138",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "yuan-main-20261213-1030",
+    "senseId": "yuan:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "兩題都是人民幣元；M 不引用未出現的 CNY。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1744",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "sterling-main-20261213-1030",
+    "senseId": "sterling:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "正式貨幣名詞，付款和舊帳兩個用法不同。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1505",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "leverage-main-20261213-1030",
+    "senseId": "leverage:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "直接善用錄音或設施，排除丟掉或重買。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "905",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "monopolist-main-20261213-1030",
+    "senseId": "monopolist:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "壟斷者為唯一供應者且不能把可能同時成立的批發或加盟當錯項。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1003",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "speculator-main-20261213-1030",
+    "senseId": "speculator:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "購畫或地產為短期轉賣，而非自用或收藏。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1479",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "syndicate-main-20261213-1030",
+    "senseId": "syndicate:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "出版商同攤費用、貸款業者共出資，都不是單一部門。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1560",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "tranche-main-20261213-1030",
+    "senseId": "tranche:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "分批款項內的其中一批，有首批採料及最後驗收。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1621",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "subprime-main-20261213-1030",
+    "senseId": "subprime:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "按信用條件分類而非發放時機、期間或是否免息。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1518",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "parliament-main-20261213-1030",
+    "senseId": "parliament:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "修國會定義，不影射所有議員都必然民選；翻譯不用台灣職稱。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1111",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "parliamentary-main-20261213-1030",
+    "senseId": "parliamentary:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "國會的程序與委員會皆有立法線索，非學術、司法。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1112",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "senator-main-20261213-1030",
+    "senseId": "senator:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "參議院議員和州長、法官有職能區分。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1422",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "sovereignty-main-20261213-1030",
+    "senseId": "sovereignty:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "租用港口不等於掌握領土政治主權。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1468",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "sovereign-main-20261213-1030",
+    "senseId": "sovereign:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "富裕和主權可同時成立，改 M 為明確的定義線索。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17",
+    "sourceRecord": "1467",
+    "sourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9"
+  },
+  {
+    "qid": "pull-apart-main-20261213-1030",
+    "senseId": "pull apart:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "原先兩塊黏住才能拉開，並保留可分動詞用法。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "against-the-wall-main-20261213-1030",
+    "senseId": "against the wall:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "既有 lean against the wall 及 stack boxes against the wall 已教同一可替換方位。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "room-to-spare-main-20261213-1030",
+    "senseId": "room to spare:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "既有 with room to spare 同一固定義，不靠刪介詞另立卡。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "lay-it-flat-main-20261213-1030",
+    "senseId": "lay it flat:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "lay + 物件 + flat 是可自由組合的意義。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "lock-up-behind-you-main-20261213-1030",
+    "senseId": "lock up behind you:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "lock up 加 behind you 不產生新固定義。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "key-drop-main-20261213-1030",
+    "senseId": "key drop:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "無人接收時的鑰匙歸還箱，櫃檯用台灣慣用譯字。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "go-back-for-main-20261213-1030",
+    "senseId": "go back for:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "折返回原處取遺落，M 改成明確的旅館地圖線索。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "out-of-the-box-main-20261213-1030",
+    "senseId": "out of the box:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "開箱即用，有不須加零件或設定的兩種語境。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "by-the-front-door-main-20261213-1030",
+    "senseId": "by the front door:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "by 加前門是可換的自由方位。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "hold-the-door-main-20261213-1030",
+    "senseId": "hold the door:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "同義已有 hold the door open。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "off-the-floor-main-20261213-1030",
+    "senseId": "off the floor:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "離地而非碰地，C 用不拖到地面。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "under-lock-and-key-main-20261213-1030",
+    "senseId": "under lock and key:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "固定妥善上鎖之義，C 改獎牌保險箱讓句子自然。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "empty-handed-main-20261213-1030",
+    "senseId": "empty-handed:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "未買到燈或未領到包裹，空手而回這兩情境皆合理。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "to-let-main-20261213-1030",
+    "senseId": "to let:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "英式待出租標牌，非待售，不改穩定詞頭。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "spill-out-main-20261213-1030",
+    "senseId": "spill out:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "從抽屜開口掉出；修改戲劇式話頭與具體物品。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "take-the-weight-main-20261213-1030",
+    "senseId": "take the weight:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "柱與梁皆承受上方結構重量，非測量或上漆。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "out-of-harm-s-way-main-20261213-1030",
+    "senseId": "out of harm's way:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "移到不會碰撞的位置可保護碗或舞台道具，兩題同一語義。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "a-load-off-my-mind-main-20261213-1030",
+    "senseId": "a load off my mind:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "物主人稱可換，補搭配標示。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "within-arm-s-reach-main-20261213-1030",
+    "senseId": "within arm's reach:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "坐著就能伸手取得，說明不必離開原位而非不動身體。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "on-wheels-main-20261213-1030",
+    "senseId": "on wheels:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "輪子提供推移方式，用縫紉桌取代推車有輪的重複解釋。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "leave-a-mark-main-20261213-1030",
+    "senseId": "leave a mark:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "紙上墨水未乾會留下痕跡，修台灣中文。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "furniture-sliders-main-20261213-1030",
+    "senseId": "furniture sliders:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "可避免櫃腳摩擦地板，重寫自然長例。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "tape-gun-main-20261213-1030",
+    "senseId": "tape gun:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "工具能拉出並切斷箱用膠帶，非量尺或貼標。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "broom-clean-main-20261213-1030",
+    "senseId": "broom clean:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "基本清掃不等於清空，修短例及交接的直譯。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "turn-in-the-keys-main-20261213-1030",
+    "senseId": "turn in the keys:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "turn in 所加鑰匙是可換受詞，不是新詞義。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "final-sweep-main-20261213-1030",
+    "senseId": "final sweep:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "離場前最後巡查，桌櫃和門廊情境都能排除例行排練等。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "drive-up-unit-main-20261213-1030",
+    "senseId": "drive-up unit:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "車輛可直接接近個別出租儲物間區別室內走廊式。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "pack-flat-main-20261213-1030",
+    "senseId": "pack flat:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "平整裝箱的動詞和家具的一種類型不同。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "let-go-of-main-20261213-1030",
+    "senseId": "let go of:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "本義為不再保留舊物，修「把椅子放手」。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "settle-into-a-routine-main-20261213-1030",
+    "senseId": "settle into a routine:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "搬完家和上夜班都需逐步形成固定作息。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "first-things-first-main-20261213-1030",
+    "senseId": "first things first:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "先做當下要事，中文採口語。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "move-in-stages-main-20261213-1030",
+    "senseId": "move in stages:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "move in stages 是普通動詞加方式用法，不專指搬家。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "box-up-main-20261213-1030",
+    "senseId": "box up:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "是可分的裝箱動詞，明確標示代名詞語序。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "the-heavy-lifting-main-20261213-1030",
+    "senseId": "the heavy lifting:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "字面搬重物可由組成詞直接理解，不另教一個自由名詞詞組。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "carry-on-essentials-main-20261213-1030",
+    "senseId": "carry-on essentials:main",
+    "batch": "1030",
+    "status": "held",
+    "reason": "carry-on essentials 是透明的攜帶物品組合。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "freight-elevator-main-20261213-1030",
+    "senseId": "freight elevator:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "固定貨梯名詞，兩題皆有貨物上下樓這個功能。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "loading-ramp-main-20261213-1030",
+    "senseId": "loading ramp:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "斜坡的高差已有足夠證據；刪除 C 贅字。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "load-order-main-20261213-1030",
+    "senseId": "load order:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "先要用的最後裝車，修 M 翻譯語自然。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "live-out-of-boxes-main-20261213-1030",
+    "senseId": "live out of boxes:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "物品還在紙箱未歸位，換一題成整修以別於初搬家。 讓例句與第一道題各有獨立搭配，避免連續八詞重複。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "loading-bay-main-20261213-1030",
+    "senseId": "loading bay:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "有些地區的 loading dock 與此用語範圍重合，因此換掉兩義近的錯項。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "in-storage-main-20261213-1030",
+    "senseId": "in storage:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "暫時存放的狀態，不是固定一種出租空間。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "storage-unit-main-20261213-1030",
+    "senseId": "storage unit:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "提供獨立上鎖或租用的格間，與走廊、展示櫃、裝卸區可區別。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "climate-controlled-storage-main-20261213-1030",
+    "senseId": "climate-controlled storage:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "必有一定溫控，是否含濕度依設施，題解析應反映這點。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "between-addresses-main-20261213-1030",
+    "senseId": "between addresses:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "交還舊鑰匙但新租約未開始，語境直接。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "take-up-space-main-20261213-1030",
+    "senseId": "take up space:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "有體積的物品即使空也占空間，與騰出空間相對。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "a-change-of-scenery-main-20261213-1030",
+    "senseId": "a change of scenery:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "換地方活動，短程圖書館及海邊均為合理場景。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "key-safe-main-20261213-1030",
+    "senseId": "key safe:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "是一個小型上鎖鑰匙盒，而非投信口；修中文用字。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "key-deposit-main-20261213-1030",
+    "senseId": "key deposit:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "還鑰匙才退回的款項，讓對話現實化。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "loading-dock-main-20261213-1030",
+    "senseId": "loading dock:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "連接架高的車廂與卸貨區，修原解析句語。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "parking-bay-main-20261213-1030",
+    "senseId": "parking bay:main",
+    "batch": "1030",
+    "status": "approved_unchanged",
+    "reason": "英式單一停車格，明確非行人穿越道或自行車道。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "on-familiar-ground-main-20261213-1030",
+    "senseId": "on familiar ground:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "回到熟悉領域而非地理位置，修短例。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "home-comforts-main-20261213-1030",
+    "senseId": "home comforts:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "傢用品帶來熟悉舒適感，改掉第一題生硬的 of。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "a-roof-over-your-head-main-20261213-1030",
+    "senseId": "a roof over your head:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "慣用語可換物主，補搭配欄。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "rattle-around-main-20261213-1030",
+    "senseId": "rattle around:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "人住在過大的空間；修不自然「人空蕩蕩」。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  },
+  {
+    "qid": "crash-on-the-couch-main-20261213-1030",
+    "senseId": "crash on the couch:main",
+    "batch": "1030",
+    "status": "approved_amended",
+    "reason": "暫睡沙發不是住客房，修隔天房間的譯語。",
+    "entryCommit": "dd06f69888c76e18c3e7a28e317c6e2d60385aea",
+    "questionCommit": "c8af7fa1f2d51d12c686054c9baf752667fedc17"
+  }
+]
