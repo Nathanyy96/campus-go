@@ -1,0 +1,1099 @@
+{
+  "version": "live1615",
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "keep your receipt handy:have-proof-of-purchase-ready",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "c0d34710b6814939cbeb6f50c79b4412b5a9437f472478b49788b7e20a23df07",
+      "after": {
+        "sentence": "You'll need proof of the original price to request an adjustment, so ___ instead of packing it deep in your suitcase.",
+        "translation": "想申請退回差價，要證明原本付了多少錢。把收據放在好拿的地方，不要塞到行李箱最底下。",
+        "reason": "keep your receipt handy 指把收據放在隨手拿得到的地方，方便核對原先的價格。",
+        "reviewedOptions": [
+          [
+            "throw your receipt away",
+            "丟掉收據"
+          ],
+          [
+            "put your cash in the safe",
+            "把現金放進保險箱"
+          ],
+          [
+            "remove the price tag",
+            "拆掉價標"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "throw your receipt away",
+            "丟掉收據",
+            "丟掉收據就少了證明原價的憑據。"
+          ],
+          [
+            "put your cash in the safe",
+            "把現金放進保險箱",
+            "收好現金並不能證明先前付了多少錢。"
+          ],
+          [
+            "remove the price tag",
+            "拆掉價標",
+            "拆價標不能代替出示當時交易的收據。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hand over the keys:pass-keys-to-another-person",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "f081327b54cf8e5d1cba4b991f49f45f1e0779c76e6b858e906f37b0355096ad",
+      "after": {
+        "sentence": "The new tenant cannot unlock the front door with the old entry code, so we must ___ in person before she can get inside.",
+        "translation": "新房客用舊密碼打不開大門，所以我們得親手把鑰匙交給她，她才能進屋。",
+        "reason": "hand over 是把手上持有的東西交給對方。這裡要交的是能打開大門的鑰匙。",
+        "reviewedOptions": [
+          [
+            "read the house rules",
+            "讀住宿規定"
+          ],
+          [
+            "inspect the ceiling",
+            "檢查天花板"
+          ],
+          [
+            "rent a second room",
+            "再租一個房間"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "read the house rules",
+            "讀住宿規定",
+            "讀住宿規定不會讓新房客拿到鑰匙。"
+          ],
+          [
+            "inspect the ceiling",
+            "檢查天花板",
+            "檢查天花板無法解決大門打不開的問題。"
+          ],
+          [
+            "rent a second room",
+            "再租一個房間",
+            "再租一間房也不會讓這扇大門打開。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "opening paragraph:first-paragraph-of-text",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1cd27ffabcfcefc03decf368a95657d08afda65eaf33463ffc964defc269b64c",
+      "after": {
+        "sentence": "The ___ introduces the character before the later paragraphs describe her journey.",
+        "translation": "開頭段先介紹角色，後面的段落才描述她的旅程。",
+        "reason": "opening paragraph 是文章第一段；這一段先介紹角色，旅程則留到後面的段落再寫。",
+        "reviewedOptions": [
+          [
+            "closing paragraph",
+            "結尾段落"
+          ],
+          [
+            "footnote",
+            "註腳"
+          ],
+          [
+            "final appendix",
+            "末尾的附錄"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "closing paragraph",
+            "結尾段落",
+            "結尾段在正文最後，不會在描寫旅程的多個後續段落之前。"
+          ],
+          [
+            "footnote",
+            "註腳",
+            "註腳是補充資訊，不是正文第一段。"
+          ],
+          [
+            "final appendix",
+            "末尾的附錄",
+            "附錄通常放在正文之後，不是開場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stepping stones:stones-placed-for-walking-across-a-surface",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7259f64cc8a662d94047234000b3b8947d2ce86292c3a8bcbf502e056ded494f",
+      "after": {
+        "sentence": "We kept our shoes dry by using the ___ rather than walking through the puddle.",
+        "translation": "我們踩踏腳石而不是走進積水中，所以鞋子沒有濕。",
+        "reason": "踏腳石是一塊塊可踩上去的石頭；在這句裡，人踩在石頭上，鞋子就不用踏進積水。",
+        "reviewedOptions": [
+          [
+            "fence posts",
+            "圍籬柱"
+          ],
+          [
+            "floating leaves",
+            "漂浮的葉子"
+          ],
+          [
+            "river signs",
+            "河岸路牌"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "fence posts",
+            "圍籬柱",
+            "圍籬柱通常直立在地上，用來支撐圍籬，並非跨過水窪的踏面。"
+          ],
+          [
+            "floating leaves",
+            "漂浮的葉子",
+            "漂在水面的葉子撐不起人的重量。"
+          ],
+          [
+            "river signs",
+            "河岸路牌",
+            "河岸路牌可以指路，但不提供可以踩過水窪的踏面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lake:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b3b7e8ab7ce922cfe9235e3a3532673739ad41e2aba0523f29a09eafa53c1b47",
+      "after": {
+        "sentence": "The round ___ beside the cabin froze into a flat sheet of ice. It was surrounded by land on every side, with no current running through it.",
+        "translation": "小屋旁的圓形湖泊結成一片平坦的冰。四面都是陸地，也沒有水流穿過。",
+        "reason": "湖泊是一大片四周由陸地圍住的水域。題目說的是整片結冰的水體，不是它的岸邊。",
+        "reviewedOptions": [
+          [
+            "river",
+            "河流"
+          ],
+          [
+            "shore",
+            "岸"
+          ],
+          [
+            "field",
+            "田野"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "river",
+            "河流",
+            "河流有河道，水會沿著河道往下游流；這裡描述的是圍成一整片的水域。"
+          ],
+          [
+            "shore",
+            "岸",
+            "岸是水域邊緣，不是整片結冰的水體。"
+          ],
+          [
+            "field",
+            "田野",
+            "田野是陸地，不是小屋旁結冰的那片水。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "law:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "734f5b12e78e87d66348f76428959440125bcd370402806172512228f8d171b0",
+      "after": {
+        "sentence": "The council passed a ___ requiring businesses on the street to keep the public walkway clear of signs and tables.",
+        "translation": "市議會通過一項法規，要求沿街店家不要讓招牌和桌子擋住人行道。",
+        "reason": "pass a law 指通過一項有法律效力的規定；這裡規定店家不得用招牌或桌子擋住通道。",
+        "reviewedOptions": [
+          [
+            "suggestion",
+            "建議"
+          ],
+          [
+            "custom",
+            "習俗"
+          ],
+          [
+            "forecast",
+            "預報"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "suggestion",
+            "建議",
+            "建議可以鼓勵店家保持暢通，但題目說市議會通過的是有約束力的規定。"
+          ],
+          [
+            "custom",
+            "習俗",
+            "習俗是長期形成的做法，不是這裡由市議會表決通過的規定。"
+          ],
+          [
+            "forecast",
+            "預報",
+            "預報是預測未來，不會規定店家怎麼擺放東西。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "broom:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1e066571a4d5645a6e323db85d84d53a94ae27ab6753a1c69cc53891c003a247",
+      "after": {
+        "sentence": "The custodian reached for a ___ to sweep shavings into a dustpan without getting the floor wet.",
+        "translation": "管理員拿了把掃帚，把碎木屑掃進畚斗，不用弄濕地板。",
+        "reason": "把乾碎屑掃進畚斗，要用掃帚。",
+        "reviewedOptions": [
+          [
+            "mop",
+            "拖把"
+          ],
+          [
+            "shovel",
+            "鏟子"
+          ],
+          [
+            "bucket",
+            "水桶"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "mop",
+            "拖把",
+            "這裡是乾掃木屑，不是用拖把擦地。"
+          ],
+          [
+            "shovel",
+            "鏟子",
+            "鏟子能鏟動木屑，但題目是把地上的碎屑掃進畚斗。"
+          ],
+          [
+            "bucket",
+            "水桶",
+            "水桶是容器，不能拿來把木屑掃進畚斗。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bug:software-fault",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "66d2eb3751032365ab5e7f674d6903d2b74b34c7bd2f05ae8f248b26cda8cb88",
+      "after": {
+        "sentence": "The latest update fixed a ___ that had made the reminders arrive a day after their due dates.",
+        "translation": "提醒通知原本總是比到期日晚一天才送出，最新更新已修正這個程式錯誤。",
+        "reason": "提醒本來就該在到期日或之前送出，晚到表示程式運作出了錯。",
+        "reviewedOptions": [
+          [
+            "shortcut",
+            "捷徑"
+          ],
+          [
+            "feature",
+            "功能"
+          ],
+          [
+            "bug",
+            "小蟲；昆蟲（口語）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "shortcut",
+            "捷徑",
+            "捷徑是快速操作的方法，題目談的是提醒的送出時間不對。"
+          ],
+          [
+            "feature",
+            "功能",
+            "功能是程式原本要提供的用途，不是提醒通知晚到這個非預期結果。"
+          ],
+          [
+            "bug",
+            "小蟲；昆蟲（口語）",
+            "這是在修正程式的通知時機，沒有真的昆蟲。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "barbecue:grill-food",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a3f9557b809196c84b4b430390c650ddc202952b62666826969caf51b5c9223f",
+      "after": {
+        "sentence": "We'll ___ the corn on a grate over hot coals; turn each ear when the kernels start to char.",
+        "translation": "我們會把玉米放在炭火上方的烤架上烤，玉米粒一開始焦就翻面。",
+        "reason": "題目描述架在炭火上烤玉米。",
+        "reviewedOptions": [
+          [
+            "steam",
+            "蒸"
+          ],
+          [
+            "freeze",
+            "冷凍"
+          ],
+          [
+            "barbecue",
+            "戶外烤肉；烤肉聚會"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "steam",
+            "蒸",
+            "蒸玉米靠蒸氣，不是架在炭火上烤到表面微焦。"
+          ],
+          [
+            "freeze",
+            "冷凍",
+            "冷凍要降溫，題目是在炭火上加熱。"
+          ],
+          [
+            "barbecue",
+            "戶外烤肉；烤肉聚會",
+            "這裡填的是料理動作，不是指烤肉聚會或餐點的名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bargain:negotiate-price-or-terms",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "909f93332bada0f2d8c9915139e8180a86f5fc6a72db7badc445be14dd34d9b9",
+      "after": {
+        "sentence": "Rather than accept the stallholder’s first offer for the used bike, I want to ___ over the price and see if we can settle on a figure between our two offers.",
+        "translation": "攤商先替那輛二手腳踏車開了價，我不想直接答應，打算討價還價，看看能不能談到雙方都能接受的中間價。",
+        "reason": "先出不同的價，再試著談到雙方能接受的價格。",
+        "reviewedOptions": [
+          [
+            "walk away",
+            "走開"
+          ],
+          [
+            "pay the full amount",
+            "付全額"
+          ],
+          [
+            "bargain",
+            "便宜貨；划算的交易"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "walk away",
+            "走開",
+            "說話者還想和賣家談，沒有打算直接走人。"
+          ],
+          [
+            "pay the full amount",
+            "付全額",
+            "想提出更低的價格，不是照原價付清。"
+          ],
+          [
+            "bargain",
+            "便宜貨；划算的交易",
+            "這裡填的是議價的動作，不是已經談成的划算交易。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deck:raised-outdoor-platform",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8b05cb2f336cecc9ac3193dc27b7d1b9db32b92034d871859cf70b2e27fb7699",
+      "after": {
+        "sentence": "We stepped through the kitchen’s back door and had breakfast on the wooden ___ attached to the house.",
+        "translation": "我們走出廚房的後門，在緊靠房子的木造露臺上吃早餐。",
+        "reason": "從後門走出去、連著房子的戶外木平台是露臺。",
+        "reviewedOptions": [
+          [
+            "attic",
+            "閣樓"
+          ],
+          [
+            "hallway",
+            "走廊"
+          ],
+          [
+            "deck",
+            "甲板"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "attic",
+            "閣樓",
+            "閣樓通常在屋頂下方，不是廚房後門外的平台。"
+          ],
+          [
+            "hallway",
+            "走廊",
+            "走廊是通行空間，這裡描述的是房子外可坐下吃飯的平台。"
+          ],
+          [
+            "deck",
+            "甲板",
+            "這座平台連著房子，不是在船上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "delegate:chosen-representative",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "3ac4961fbc4991b6331296a2ff2a1584372a3f12a1193ff22a53756888344c77",
+      "after": {
+        "sentence": "Branch members elected a ___ to vote on their behalf at the national conference; she reported the results to them the following week.",
+        "translation": "分會會員選出一名代表到全國會議代他們投票；她隔週回來向大家報告結果。",
+        "reason": "分會選出一個人代表會員投票並回報結果。",
+        "reviewedOptions": [
+          [
+            "spectator",
+            "旁觀者"
+          ],
+          [
+            "host",
+            "主辦人"
+          ],
+          [
+            "interpreter",
+            "口譯員"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "spectator",
+            "旁觀者",
+            "旁觀者可以觀看，但不代表分會投票。"
+          ],
+          [
+            "host",
+            "主辦人",
+            "主辦人負責籌辦會議，不是分會推派去代會員投票的人。"
+          ],
+          [
+            "interpreter",
+            "口譯員",
+            "口譯員翻譯發言，不會因此取得代分會投票的資格。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "platonic:close-without-romance",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d80340d8f369b9a5eac802e4424b46e06b048503f05e3e507f1251737496d7a8",
+      "after": {
+        "sentence": "They have been close personal friends ever since childhood and have never worked together or dated; they describe the relationship as ___.",
+        "translation": "他們從小就是很要好的朋友，沒一起工作過，也沒交往過；他們說彼此純粹是朋友。",
+        "reason": "兩人關係親近，但是友誼，並沒有戀愛。",
+        "reviewedOptions": [
+          [
+            "romantic",
+            "帶戀愛感情的"
+          ],
+          [
+            "hostile",
+            "充滿敵意的"
+          ],
+          [
+            "strictly professional",
+            "純粹公事上的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "romantic",
+            "帶戀愛感情的",
+            "題目明說沒交往，兩人把這段關係看成友誼。"
+          ],
+          [
+            "hostile",
+            "充滿敵意的",
+            "兩人是相處多年的好友，並非互有敵意。"
+          ],
+          [
+            "strictly professional",
+            "純粹公事上的",
+            "兩人沒有共事過；這是私下的友誼，不是公事往來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "overstate:describe-as-greater-than-true",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "2fea20aa862a79e2bd7eda4b4ca1cb7c52c0d778b94cfe60f4e07cc7195d636b",
+      "after": {
+        "sentence": "Calling the entire room flooded when water reached only one corner would ___ the extent of the leak.",
+        "translation": "水只流到一個角落，卻說整個房間都淹水了，會誇大漏水的範圍。",
+        "reason": "把只影響角落的漏水說成整間房淹水，是把範圍說大了。",
+        "reviewedOptions": [
+          [
+            "understate",
+            "低估"
+          ],
+          [
+            "describe precisely",
+            "精確描述"
+          ],
+          [
+            "leave out completely",
+            "完全省略"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "understate",
+            "低估",
+            "原本只有一角受影響，說成整間是誇大，不是低估。"
+          ],
+          [
+            "describe precisely",
+            "精確描述",
+            "說整間淹水和實際範圍不符，並不是精確描述。"
+          ],
+          [
+            "leave out completely",
+            "完全省略",
+            "漏水有被提到，問題在說得太嚴重，不是完全沒提。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "confer:grant-right-or-status",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8e75e479fdab3e31dadd2a8a63ed4ded13202440750d7c1882bc347d006d8370",
+      "after": {
+        "sentence": "The award gives no access to the building, but the owner can ___ that right on the winner by signing a separate agreement.",
+        "translation": "得獎不代表能使用這棟大樓，但屋主可以另簽一份協議，授予得獎者使用權。",
+        "reason": "屋主可以另簽協議，讓得獎者取得原本沒有的使用權。",
+        "reviewedOptions": [
+          [
+            "revoke",
+            "撤銷"
+          ],
+          [
+            "deny",
+            "拒絕給予"
+          ],
+          [
+            "withhold",
+            "保留不給"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "revoke",
+            "撤銷",
+            "原本沒有使用權可撤銷，協議是要新增這項權利。"
+          ],
+          [
+            "deny",
+            "拒絕給予",
+            "簽協議是給得獎者使用權，不是拒絕。"
+          ],
+          [
+            "withhold",
+            "保留不給",
+            "這裡說屋主同意把權利給得獎者，不是保留不給。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "congressional:relating-to-congress",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "fd16ba295ffe11d3cb056dc3769c36fb777c274646e4f618cd2f73c500560199",
+      "after": {
+        "sentence": "A committee of the United States Congress organized a ___ hearing on public transportation at the Capitol.",
+        "translation": "美國國會的一個委員會在國會大廈舉辦了一場關於大眾運輸的國會聽證會。",
+        "reason": "聽證會由美國國會的委員會召集。",
+        "reviewedOptions": [
+          [
+            "municipal",
+            "市政的"
+          ],
+          [
+            "judicial",
+            "司法的"
+          ],
+          [
+            "private",
+            "私人性質的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "municipal",
+            "市政的",
+            "召集的是國會委員會，不是市政府。"
+          ],
+          [
+            "judicial",
+            "司法的",
+            "聽證不是法院召開的司法程序。"
+          ],
+          [
+            "private",
+            "私人性質的",
+            "這是國會委員會的正式聽證，不是私人會議。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in toto:as-a-complete-whole",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3bd11b1a40ec0dfc0dd7d25238037d34d7793eb2124c23dd3790d53ce29fbfa1",
+      "after": {
+        "sentence": "The board approved the plan ___: every clause passed, with nothing removed or exempted.",
+        "translation": "董事會全數通過這項計畫：每條條文都通過，沒有刪除任何內容，也沒有例外。",
+        "reason": "每一條都通過，意思是整份全數接受。",
+        "reviewedOptions": [
+          [
+            "only in part",
+            "只接受其中一部分"
+          ],
+          [
+            "with the key sections left out",
+            "省略關鍵部分"
+          ],
+          [
+            "with important exceptions",
+            "有重大例外"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "only in part",
+            "只接受其中一部分",
+            "題目說每條條文都通過，不是只接受部分。"
+          ],
+          [
+            "with the key sections left out",
+            "省略關鍵部分",
+            "沒有刪除任何條文，關鍵段落也沒省略。"
+          ],
+          [
+            "with important exceptions",
+            "有重大例外",
+            "已明說沒有任何例外，不可能另設重大例外。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "make a virtue of:present-weakness-as-merit",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "21731b13c8f128e13c2d88936222110965be23dc8e1670716bb786dfade8ee91",
+      "after": {
+        "sentence": "The team chose to ___ its tiny office, telling visitors that working in one room made it easier to share ideas.",
+        "translation": "團隊把辦公室小這件事說成優點，告訴訪客大家在同一個房間工作，反而更方便交流想法。",
+        "reason": "團隊沒有遮掩辦公室小，而是說明這個限制帶來的好處。",
+        "reviewedOptions": [
+          [
+            "apologize for",
+            "為……道歉"
+          ],
+          [
+            "complain about",
+            "抱怨"
+          ],
+          [
+            "hide",
+            "隱藏"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "apologize for",
+            "為……道歉",
+            "團隊沒有為辦公室小道歉，而是特別說明好處。"
+          ],
+          [
+            "complain about",
+            "抱怨",
+            "抱怨會把辦公室小當成缺點；這裡是把它說成優點。"
+          ],
+          [
+            "hide",
+            "隱藏",
+            "團隊主動告訴訪客空間小，沒有隱瞞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "make a virtue of:present-weakness-as-merit",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "38149d7d7f95b3ab12bd46efdcaca0e8705aef80dc9e75cc4ea9f9e52b58bc6a",
+      "after": {
+        "sentence": "The hotel decided to ___ having no television in its rooms, advertising the lack of screens as a benefit for guests who wanted to read.",
+        "translation": "飯店把房間沒有電視這點變成賣點，主打沒有螢幕干擾，讓想看書的房客能安心閱讀。",
+        "reason": "沒有電視原本可能是缺點，飯店卻用這一點主打安靜閱讀。",
+        "reviewedOptions": [
+          [
+            "apologize for",
+            "為……道歉"
+          ],
+          [
+            "complain about",
+            "抱怨"
+          ],
+          [
+            "hide",
+            "隱藏"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "apologize for",
+            "為……道歉",
+            "飯店沒有說抱歉，是拿沒有電視當賣點。"
+          ],
+          [
+            "complain about",
+            "抱怨",
+            "飯店沒有抱怨缺設備，而是強調安靜閱讀的好處。"
+          ],
+          [
+            "hide",
+            "隱藏",
+            "宣傳清楚點出沒電視，並不是試圖瞞過旅客。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on a point of information:raising-an-intervention-to-ask-or-offer-information",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3f75957fd0227f1f7ca1a000b5f4d47caebf9ae9f893a2dd995487f802a7bdd9",
+      "after": {
+        "sentence": "The chair recognized Ben ___; he wanted the speaker to give the source of a disputed figure.",
+        "translation": "主席准許班為釐清資訊而發言；他希望講者說明某項有爭議的數字從何而來。",
+        "reason": "他想詢問某項數字的來源，以釐清資料，不是在質疑議事程序。",
+        "reviewedOptions": [
+          [
+            "on a point of order",
+            "以程序問題為由"
+          ],
+          [
+            "to open a separate debate",
+            "為了另開一場辯論"
+          ],
+          [
+            "to propose a new motion",
+            "為了提出一項新動議"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "on a point of order",
+            "以程序問題為由",
+            "若有人跳過必須遵守的程序，才會以程序問題提出異議；這裡只問數字從哪裡來。"
+          ],
+          [
+            "to open a separate debate",
+            "為了另開一場辯論",
+            "他想追問同一場辯論正在引用的數字，沒有要求另開一場討論。"
+          ],
+          [
+            "to propose a new motion",
+            "為了提出一項新動議",
+            "他問的是現有數字的出處，並沒有提交一項新提案。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "life:living-state",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "aff2e1b9bc9b6ee4fd4e0a487c7a1aa27712c222c8f543c5a39fdcf0d8721119",
+      "after": {
+        "sentence": "The seeds had sat in a drawer for years, but the roots emerging from them showed that there was still ___ inside.",
+        "translation": "這些種子在抽屜裡放了好幾年，但冒出來的根顯示它們仍有生命。",
+        "reason": "種子發根是在生長，證明它還活著，而不只是發生位移。",
+        "reviewedOptions": [
+          [
+            "pollution",
+            "汙染"
+          ],
+          [
+            "danger",
+            "危險"
+          ],
+          [
+            "motion",
+            "動作"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "pollution",
+            "汙染",
+            "發根不是汙染種子的跡象。"
+          ],
+          [
+            "danger",
+            "危險",
+            "句子要從根的生長推知種子還活著，沒有說根造成危險。"
+          ],
+          [
+            "motion",
+            "動作",
+            "重點是種子能發根、生長，不只是有東西在動。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "like:enjoy",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "b0588debff391a66b5a3fd197bfe952c4af3ec8308ff9597c2daa11c03524b8a",
+      "after": {
+        "sentence": "I look forward to our Sunday book club all week because I ___ discussing novels with people who notice different details.",
+        "translation": "我一整個星期都在期待週日的讀書會，因為我喜歡和會留意不同細節的人一起聊小說。",
+        "reason": "一整週都期待讀書會，表示說話者享受和成員聊小說。",
+        "reviewedOptions": [
+          [
+            "avoid",
+            "避免"
+          ],
+          [
+            "dislike",
+            "不喜歡"
+          ],
+          [
+            "postpone",
+            "延後"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "avoid",
+            "避免",
+            "說話者期待去讀書會，不是刻意避開和大家討論。"
+          ],
+          [
+            "dislike",
+            "不喜歡",
+            "會期待這項活動，和不喜歡討論小說不符。"
+          ],
+          [
+            "postpone",
+            "延後",
+            "這裡說的是期待參加，不是把原定討論推到以後。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "liquid:substance",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9b2b6bb5e84f7a7cbdd4ac1d51f8ef49fec317320ecf0c1e607a11261531bc35",
+      "after": {
+        "sentence": "She poured the green ___ into a shallow bowl, where it spread out and settled at the bottom.",
+        "translation": "她把綠色液體倒進淺碗裡，液體流開後聚在碗底。",
+        "reason": "這種物質倒出來會流動，然後在碗底聚起來；題目中的 liquid 作名詞。",
+        "reviewedOptions": [
+          [
+            "powder",
+            "粉末"
+          ],
+          [
+            "vapor",
+            "蒸氣"
+          ],
+          [
+            "liquid",
+            "液態的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "powder",
+            "粉末",
+            "粉末是固體細粒；題幹描述的是流開並聚在碗底的液體。"
+          ],
+          [
+            "vapor",
+            "蒸氣",
+            "蒸氣是氣態，不會像句中倒出的物質那樣聚成一碗液體。"
+          ],
+          [
+            "liquid",
+            "液態的",
+            "這個選項是形容物質處於液態；這裡空格是在指那種被倒入碗中的物質。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "liquid:substance",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "adb281abbd6293a492e3b218b4c6870a41b66fe8a824a1f73c1cd84f53492ab8",
+      "after": {
+        "sentence": "When the ice melted completely, the clear ___ flowed from the tray into a cup placed below it.",
+        "translation": "冰完全融化後，透明液體從托盤流進下方的杯子。",
+        "reason": "冰融化後變成水，水能從托盤流進下方的杯子；這時是液體。",
+        "reviewedOptions": [
+          [
+            "powder",
+            "粉末"
+          ],
+          [
+            "vapor",
+            "蒸氣"
+          ],
+          [
+            "crystal",
+            "晶體"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "powder",
+            "粉末",
+            "冰融化後是水，不是粉末顆粒。"
+          ],
+          [
+            "vapor",
+            "蒸氣",
+            "題幹只說冰融化，沒有說水再汽化成蒸氣。"
+          ],
+          [
+            "crystal",
+            "晶體",
+            "看見物質流進杯子，表示冰已融化，不再是固態晶體。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "literature:creative-writing",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "28f69f818df7665fc52a7977c5ac2ad562d78c33942847a0d9e6a386c177ba93",
+      "after": {
+        "sentence": "In her American ___ course, students read poems by several authors and compare how the poets use rhythm.",
+        "translation": "在她教的美國文學課上，學生讀幾位作者的詩，並比較詩人運用節奏的方式。",
+        "reason": "課程讀詩並分析寫作手法，說的是文學作品。",
+        "reviewedOptions": [
+          [
+            "statistics",
+            "統計"
+          ],
+          [
+            "geography",
+            "地理"
+          ],
+          [
+            "literature",
+            "相關文獻；已發表的資料"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "statistics",
+            "統計",
+            "課堂比較詩人怎麼運用節奏，沒有分析統計數據。"
+          ],
+          [
+            "geography",
+            "地理",
+            "課程內容是詩作與寫法，不是地區或地形。"
+          ],
+          [
+            "literature",
+            "相關文獻；已發表的資料",
+            "這裡讀的是詩歌創作，不是彙整某項研究主題的已發表資料。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lunch:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0b34a0841e76fbe8ac0f81e2b54b51401f174aa67d46ce3ddaaf7f35db0cf4c5",
+      "after": {
+        "sentence": "At noon, he ate noodles for ___ before heading back to work.",
+        "translation": "中午他吃麵當午餐，吃完就回去工作。",
+        "reason": "中午吃的一餐是午餐，for 後面在本句接名詞。",
+        "reviewedOptions": [
+          [
+            "breakfast",
+            "早餐"
+          ],
+          [
+            "dinner",
+            "晚餐"
+          ],
+          [
+            "lunch",
+            "吃午餐（較正式）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "breakfast",
+            "早餐",
+            "早餐通常是一天吃的第一餐；這裡明說他中午吃麵，吃完回去工作。"
+          ],
+          [
+            "dinner",
+            "晚餐",
+            "情境是中午休息而非晚餐時段。"
+          ],
+          [
+            "lunch",
+            "吃午餐（較正式）",
+            "這個義項是「吃午餐」的動詞；for 後面在這裡需要餐別名詞。"
+          ]
+        ]
+      }
+    }
+  ]
+}
