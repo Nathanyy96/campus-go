@@ -1,0 +1,1049 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "rosterHash": "0ff702009c76fcf902f35af4a160b0f5cec4be7d26652e8533ebfe8057a4fc3a",
+  "hashRecipe": "SHA-256 over JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options}) in that order; optionFeedback is null when absent; options are the base choicesFor pairs in canonical order before shuffling",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "in working order:functioning-properly",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "a54050640651e0395891610d5c7642d80933e25c2cf15bca6ab517db7a7e39ff",
+      "after": {
+        "sentence": "The borrowed printer is still ___: it printed three clean pages without a hitch.",
+        "translation": "借來的印表機仍能正常運作，一口氣印了三頁清楚的文件，沒有出狀況。",
+        "reason": "印表機順利印完三頁，表示功能完好。",
+        "optionFeedback": [
+          [
+            "out of order",
+            "故障",
+            "故障不符合順利印完的結果。"
+          ],
+          [
+            "unable to work",
+            "無法運作",
+            "能印好三頁，並非無法運作。"
+          ],
+          [
+            "completely broken",
+            "完全壞掉",
+            "完全壞掉的機器不能順利印好這些頁面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "with room to spare:having-extra-space-or-capacity",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bf0ec234abe4522867db0a848f66e67f4c27b61d0842217c741811f8e22a0e7e",
+      "after": {
+        "sentence": "We fitted the chairs in the van ___: a whole row of floor space was still empty.",
+        "translation": "椅子都裝上廂型車後還有餘裕：地板空間還空出一整排。",
+        "reason": "椅子全裝完後車內仍有一整排空位。",
+        "optionFeedback": [
+          [
+            "with no space left",
+            "沒有剩下空間",
+            "車內還空出一整排，並不是沒有空間了。"
+          ],
+          [
+            "with several items still outside",
+            "還有幾件在外面",
+            "椅子全裝進去了，並沒有幾件留在外面。"
+          ],
+          [
+            "barely",
+            "勉強才裝得下",
+            "還空出一整排，不是勉強才裝得下。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in conjunction with:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7b1183871cd8e0430e353318c469585914d79625d72499e74d7d2105ac7c0fe6",
+      "after": {
+        "sentence": "Use the worksheet ___ the video: the two were designed to be used together.",
+        "translation": "請把學習單搭配影片使用：設計時就預計兩者要一起用。",
+        "reason": "兩份材料要搭配使用，不是挑一份替代另一份。",
+        "optionFeedback": [
+          [
+            "instead of",
+            "取代",
+            "學習單和影片要一起使用，沒有取代影片。"
+          ],
+          [
+            "in isolation from",
+            "與……分開",
+            "題目明說配套使用，不是把學習單和影片分開。"
+          ],
+          [
+            "at the expense of",
+            "犧牲",
+            "搭配影片不需要犧牲影片。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shape:form-or-influence",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "39c86fc8abf517a51d0373bc42a7dded70016b6527103d561e7bbef744afaaf4",
+      "after": {
+        "sentence": "Use your hands to ___ the soft clay into a bowl.",
+        "translation": "用雙手把柔軟的陶土塑成碗。",
+        "reason": "把陶土做成碗的形狀，此處用的是動詞。",
+        "optionFeedback": [
+          [
+            "hide",
+            "隱藏",
+            "把陶土做成碗不是把它藏起來。"
+          ],
+          [
+            "duplicate",
+            "複製",
+            "這裡改變的是一塊陶土的形狀，不是仿製另一個碗。"
+          ],
+          [
+            "shape",
+            "身體狀況；體能狀態",
+            "這裡缺的是表示塑形的動詞，不是描述人的身體狀況或體能。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break the bank:cost-more-than-one-can-afford",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "9603b2caacfb632ea749347830ae6065d9295bb02960da0ff2a3b56301345da5",
+      "after": {
+        "sentence": "A holiday abroad would ___ this year, so we're planning a picnic near home.",
+        "translation": "今年出國度假會超出我們的負擔，所以我們打算在住家附近野餐。",
+        "reason": "出國會花太多錢，才換成附近野餐。",
+        "optionFeedback": [
+          [
+            "stay within budget",
+            "控制在預算內",
+            "出國會花太多錢，並未控制在預算內。"
+          ],
+          [
+            "save us money",
+            "替我們省錢",
+            "出國是被更便宜的野餐取代的方案，不是用來省錢的方案。"
+          ],
+          [
+            "cost next to nothing",
+            "幾乎不用花錢",
+            "因價格負擔而改近郊野餐，出國並非幾乎免費。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shoulder:body-part-or-bear",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3bf54fece36862ddfdef864fcc5198d361f96c2eacb79be6e348e0f57c69dc40",
+      "after": {
+        "sentence": "The landlord agreed to ___ the cost of replacing the old pipes.",
+        "translation": "房東同意承擔更換舊管線的費用。",
+        "reason": "shoulder 此處是動詞，指扛起責任或承擔費用。",
+        "optionFeedback": [
+          [
+            "ankle",
+            "腳踝",
+            "腳踝是身體部位，不能表示承擔管線費用。"
+          ],
+          [
+            "knee",
+            "膝蓋",
+            "這裡是在說誰出錢，不是在指膝蓋。"
+          ],
+          [
+            "heel",
+            "腳跟",
+            "腳跟不表示負擔這筆換管線的費用。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "settle up:pay-what-remains-owed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "df138894abfd88ef067c873beb0c2527296a6bb842cca72b9d69a30be40e8ff1",
+      "after": {
+        "sentence": "I owe you for yesterday's ride, so let's ___ when I see you after school.",
+        "translation": "我還欠你昨天的車錢，放學碰面時就把它結清吧。",
+        "reason": "把昨天欠的車錢付清，就是 settle up。",
+        "optionFeedback": [
+          [
+            "borrow more",
+            "再借一些",
+            "已有車錢待付，不是要再借一些。"
+          ],
+          [
+            "ask for another loan",
+            "再申請一筆借款",
+            "放學碰面是要還車錢，不是要再申請借款。"
+          ],
+          [
+            "delay repayment",
+            "延後還款",
+            "約放學付錢，是約好結清，不是要拖著不還。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in practice:in-actual-use-or-situation",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "35fbe23a7437cba17a7be90baa1968f8d40c530f4be03dc9d815c70d50f19a8b",
+      "after": {
+        "sentence": "The lock looks easy to use on paper, but it's awkward ___.",
+        "translation": "從說明看，這把鎖好像很好用，但實際用起來卻不順手。",
+        "reason": "用起來不順手是實際操作的情況，與紙上說明形成對照。",
+        "optionFeedback": [
+          [
+            "only in theory",
+            "只在理論上",
+            "說明上的理想情況是好操作，不順手出現在實際使用時。"
+          ],
+          [
+            "solely in a computer model",
+            "只在電腦模型中",
+            "這裡對照的是說明和使用體驗，沒有提到用電腦模擬。"
+          ],
+          [
+            "according to an untested prediction",
+            "按照尚未驗證的預測",
+            "不順手描述操作時的情況，不是未驗證的預測。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slowly:at-low-speed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6396d5afb4daf53bb9e6b3299ea4c0097d35c4a6782995030edee331e3ce5ebc",
+      "after": {
+        "sentence": "The turtle moved ___ across the lawn, taking nearly ten minutes to cover just a few meters.",
+        "translation": "烏龜慢慢走過草地，短短幾公尺就花了快十分鐘。",
+        "reason": "距離短、所花時間長，描述的是速度慢。",
+        "optionFeedback": [
+          [
+            "quickly",
+            "迅速地",
+            "短短幾公尺就花了快十分鐘，不是速度快。"
+          ],
+          [
+            "carelessly",
+            "粗心地",
+            "題目給的是距離與時間，沒有說烏龜粗心。"
+          ],
+          [
+            "silently",
+            "無聲地",
+            "題目沒有描述聲音，而是用距離與時間表示移動速度。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "settlement:inhabited-place",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "08365b9d2cbae2bc6e24367f9f4b5e9f60fe211584aa0cd7834a65ad254c12cb",
+      "after": {
+        "sentence": "The archaeologists mapped an ancient farming ___ by the river where several families lived in permanent homes.",
+        "translation": "考古人員繪出河邊一處古老農業聚落的地圖。曾有幾戶人家在那裡長住。",
+        "reason": "有多戶人家住在固定房屋裡，指聚落。",
+        "optionFeedback": [
+          [
+            "warehouse",
+            "倉庫",
+            "倉庫用來存貨，不是多戶人家長住的聚落。"
+          ],
+          [
+            "campground",
+            "露營場",
+            "露營場供人短暫停留，題目說的是固定住所。"
+          ],
+          [
+            "settlement",
+            "和解；解決爭議的協議",
+            "這裡測繪的是河岸居民的住處，不是和解協議。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shade:shelter-from-light",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e4f6e463837f27f5d67901b814c9692d7e302d719c1962559a461acb493303e0",
+      "after": {
+        "sentence": "A cloth will ___ the seedlings from the afternoon sun.",
+        "translation": "一塊布可以替幼苗遮擋午後的陽光。",
+        "reason": "布可以替幼苗擋住直射陽光；空格中的 shade 是動詞，表示遮住光線。",
+        "optionFeedback": [
+          [
+            "sun",
+            "陽光",
+            "布會擋住陽光，不會讓幼苗曬到更多陽光。"
+          ],
+          [
+            "rain",
+            "雨中",
+            "句子說要遮午後的陽光，不是指下雨或淋雨。"
+          ],
+          [
+            "shade",
+            "逐漸過渡成另一類事物",
+            "布直接擋光，不是說幼苗逐漸變成另一類事物。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sheet:bed-covering",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "301fab42917658332fbbd95cc83fcd443e103360717e79854202032b15ece1d3",
+      "after": {
+        "sentence": "The toddler’s juice soaked through the ___ that covered the mattress, so we stripped it off and put a fresh one on the bed.",
+        "translation": "幼兒打翻的果汁浸透了床墊上的床單，我們就把床單拆下來，換了一張乾淨的。",
+        "reason": "直接鋪在床墊上、沾濕可拆下更換的是床單。",
+        "optionFeedback": [
+          [
+            "curtain",
+            "窗簾",
+            "窗簾掛在窗邊，並非直接罩住床墊。"
+          ],
+          [
+            "quilt",
+            "被子",
+            "被子是蓋在人身上保暖的，這裡換的是鋪在床墊表面的布。"
+          ],
+          [
+            "sheet",
+            "大片連續的層面",
+            "大片連續的層面是較廣的另一義，這裡特指可拆換的寢具。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in part:partly-or-to-some-extent",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4ec98729cd961f793aae1fb1f5ad07ab0f5bd5a6808ae23959033c6cef66b65b",
+      "after": {
+        "sentence": "My interest in cooking started ___ because of my uncle, but a school course helped too.",
+        "translation": "我對做菜產生興趣，有一部分是因為叔叔，學校的課程也有幫助。",
+        "reason": "叔叔讓我對做菜感興趣，學校的課也有幫助；兩者各占一部分。",
+        "optionFeedback": [
+          [
+            "solely",
+            "單單",
+            "學校課程也有影響，不能說只因為叔叔。"
+          ],
+          [
+            "almost never",
+            "幾乎從不",
+            "句子在說原因占多少，不是在說多常做菜。"
+          ],
+          [
+            "not at all",
+            "完全不是",
+            "叔叔確實有影響，不能說完全不是原因。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on the cheap:with-very-little-spending",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6f5b40bb31e04f78e0d8150c4546f10619a13db8019595d9b93386c75b37e027",
+      "after": {
+        "sentence": "We furnished the room ___ with used furniture and a donated rug.",
+        "translation": "我們用二手家具和別人捐的地毯，花很少的錢布置房間。",
+        "reason": "用二手傢俱和別人捐的地毯布置房間，能少花很多錢，就是 on the cheap。",
+        "optionFeedback": [
+          [
+            "at great expense",
+            "以很高的代價",
+            "二手與免費取得的物品是為了減少支出，不是花大錢。"
+          ],
+          [
+            "at luxury prices",
+            "以昂貴價格",
+            "沒有挑高價新品，地毯甚至是人家捐的。"
+          ],
+          [
+            "without regard to cost",
+            "不考慮成本",
+            "省錢正是使用二手品和捐贈品的目的，並非不在意成本。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "subject to availability:only-if-stock-or-space-allows",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e09f77d76f3f7a899e7d7e6271d0968efc789a095efc495309277b4bdc58592c",
+      "after": {
+        "sentence": "Window seats are ___ and cannot be promised in advance.",
+        "translation": "靠窗座位視空位而定，不能提前保證。",
+        "reason": "有沒有靠窗空位尚未確定，因此現在不能保證安排到靠窗座位。",
+        "optionFeedback": [
+          [
+            "guaranteed regardless of stock",
+            "不論庫存都保證",
+            "沒有靠窗空位就無法保證，並非不論供應情形都能安排。"
+          ],
+          [
+            "automatic even when sold out",
+            "售完也會自動提供",
+            "座位滿了便無法安排，不會自動補出靠窗空位。"
+          ],
+          [
+            "unconditional",
+            "不附任何條件",
+            "能否提供取決於是否有空位，並不是無條件。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slide:presentation-page-or-sliding-structure",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "72b7e27e376b85ec89797d583b1ca0433474ce0ed4199ed114006c9af0e9c382",
+      "after": {
+        "sentence": "The children climbed the ladder and took turns going down the ___.",
+        "translation": "孩子們爬上梯子，輪流溜下滑梯。",
+        "reason": "孩子爬上梯子再沿斜坡溜下來，這裡的 slide 是遊樂場的滑梯。",
+        "optionFeedback": [
+          [
+            "footnote",
+            "註腳",
+            "註腳是文字補充，孩子不能爬上去再溜下來。"
+          ],
+          [
+            "microphone",
+            "麥克風",
+            "麥克風用來收音，不是有梯子和斜坡的遊具。"
+          ],
+          [
+            "slide",
+            "滑動；滑行；使滑入",
+            "the 後面要填的是孩子溜下來的遊具，不是滑行的動詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slow:not-fast",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "76e7146f3cba4e724eafa5b175e98575031f36f2d7572d4b485cee987b334a20",
+      "after": {
+        "sentence": "Drivers must ___ down near the crosswalk.",
+        "translation": "駕駛接近行人穿越道時必須放慢速度。",
+        "reason": "slow down 在這裡是動詞片語，表示接近行人穿越道時要放慢車速。",
+        "optionFeedback": [
+          [
+            "noisy",
+            "吵雜的",
+            "嘈雜描述聲音大小，不是駕駛減速的動作。"
+          ],
+          [
+            "narrow",
+            "狹窄的",
+            "狹窄可以描述道路，不表示車輛放慢。"
+          ],
+          [
+            "quick",
+            "快速的",
+            "快速與接近穿越道時減速的要求相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dust off:bring-old-thing-back-into-use",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "745a636077a7777f48aeca24abd7c47ff759b7fb03f22408bd56a401624f11fc",
+      "after": {
+        "sentence": "After years away from music, I'd like to ___ my old piano skills and start playing again.",
+        "translation": "多年沒碰音樂後，我想把從前的鋼琴技巧重新撿起來，再開始彈奏。",
+        "reason": "多年沒彈琴後重新拿起練過的鋼琴技巧，是比喻重新使用久未用到的本事。",
+        "optionFeedback": [
+          [
+            "scrap",
+            "廢棄",
+            "他打算再開始彈琴，並非放棄原有技巧。"
+          ],
+          [
+            "forget about",
+            "不再考慮",
+            "重新開始會用到舊技巧，不是決定不再理會。"
+          ],
+          [
+            "dust off",
+            "撢去灰塵；把某物上的灰清掉",
+            "鋼琴技巧不是實物，不會真的積灰需要撢掉。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soak up:take-in-information-eagerly",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "55aa56524d6a013fe0736d902b5c23f044c0b8b7b13d8d81b114742a6c2ac863",
+      "after": {
+        "sentence": "The young chess player went to the club to ___ every tip the older players could teach him.",
+        "translation": "小棋手到社團去，積極吸收資深棋手教他的每一個技巧。",
+        "reason": "年輕棋手去社團積極學習資深棋手教的技巧，這是比喻吸收知識。",
+        "optionFeedback": [
+          [
+            "write off",
+            "不當一回事",
+            "他特地去學技巧，並不認為建議不值得理會。"
+          ],
+          [
+            "dismiss",
+            "不予理會",
+            "他想吸收每個技巧，而不是不予理會。"
+          ],
+          [
+            "soak up",
+            "吸收液體；把液體吸乾",
+            "tips 是棋藝建議，不是液體可以吸乾。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at cost:for-seller-cost-without-markup",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e7ab7b0e9fa3da44cc4082feb266ea0e2e450e8882f4c4dd553af17223efef5e",
+      "after": {
+        "sentence": "The school sells notebooks ___, charging exactly what it pays the supplier.",
+        "translation": "學校按成本價出售筆記本，收的錢和付給供應商的一樣多。",
+        "reason": "學校收的價錢和支付給供應商的成本完全相同。",
+        "optionFeedback": [
+          [
+            "at a profit",
+            "以能獲利的價格",
+            "售價沒有高過學校的進貨成本，所以沒有利潤。"
+          ],
+          [
+            "at a loss",
+            "以虧損的價格",
+            "售價和成本相同，不是賣得比成本低。"
+          ],
+          [
+            "for free",
+            "免費",
+            "學校有向買家收取筆記本的費用。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cash back:cash-withdrawal-during-card-purchase",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "5f282f764b08980b659e91add4acbf3ab073e87a2250fa20ed553010522cec8c",
+      "after": {
+        "sentence": "I asked for ___ when I paid for my milk with a debit card, and the cashier handed me $40 in notes.",
+        "translation": "我用簽帳金融卡買牛奶時順便提領現金，收銀員給了我四十美元的鈔票。",
+        "reason": "用簽帳金融卡結帳時，同時由收銀員交付四十美元紙鈔；這指結帳時提領自己的現金。",
+        "optionFeedback": [
+          [
+            "loyalty points",
+            "會員點數",
+            "收銀員交付的是四十美元紙鈔，不是帳戶裡的會員點數。"
+          ],
+          [
+            "a store voucher",
+            "商店抵用券",
+            "收到的是現金，不是只能在店內抵用的券。"
+          ],
+          [
+            "cash back",
+            "消費回饋金；現金回饋",
+            "這是在付款時提領現金，而非因購買牛奶而獲得獎勵。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shine:give-light-or-polish",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "368ae36379648b4ebd4930f82a8502d3c8163dfb7fd83e44c7441853c3a735c4",
+      "after": {
+        "sentence": "Could you ___ these shoes until they look polished?",
+        "translation": "你可以把這雙鞋擦亮嗎？",
+        "reason": "這裡 shine 是及物動詞，指把鞋擦到亮，而不是鞋自己發光。",
+        "optionFeedback": [
+          [
+            "vanish",
+            "消失",
+            "鞋子沒有消失；要處理的是鞋面。"
+          ],
+          [
+            "flicker",
+            "閃爍",
+            "閃爍指光忽明忽暗，不是把鞋擦亮。"
+          ],
+          [
+            "stain",
+            "弄髒",
+            "把鞋弄髒和擦亮皮鞋的目的相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in installments:in-several-scheduled-payments",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "718c4e8e708950fe9762afc79fcfdadd141da354f1286bdb12afead70cb1e449",
+      "after": {
+        "sentence": "We bought the washing machine and will pay ___, one amount each month for six months.",
+        "translation": "我們買了洗衣機，打算分期付款，連付六個月，每個月付一筆。",
+        "reason": "不是立刻付清，而是在六個月內按月分期。",
+        "optionFeedback": [
+          [
+            "in one lump sum",
+            "一次付清",
+            "六個月每月付款，不是一筆付清。"
+          ],
+          [
+            "by sharing one payment with a friend",
+            "和朋友分攤同一筆付款",
+            "題中沒有朋友；重點是按月分成數筆付款。"
+          ],
+          [
+            "in full on the first day",
+            "第一天就全額付清",
+            "第一天並未付掉整筆洗衣機款項。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sell at a loss:sell-for-less-than-cost",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "240df52ef4609092bb745e483ccb535a98a2b313c5a24474e6800c2144232bd2",
+      "after": {
+        "sentence": "The shop paid $18 per lamp but accepted just $12 to clear the warehouse; it agreed to ___.",
+        "translation": "店家每盞燈以十八美元進貨，為清出倉庫只收十二美元，同意賠本出售。",
+        "reason": "每盞燈的售價低於成本六美元。",
+        "optionFeedback": [
+          [
+            "sell at cost",
+            "按成本出售",
+            "按成本出售應收十八美元，而不是十二美元。"
+          ],
+          [
+            "make a profit",
+            "獲利",
+            "每盞少收六美元，所以沒有獲利。"
+          ],
+          [
+            "charge more than the original cost",
+            "收取高於原成本的價錢",
+            "十二美元低於原成本，不是高過原成本。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "show:performance-or-program",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bc847cf585f7d9835a31a0c4234001a9065399206a57858561dafe4d5e73488c",
+      "after": {
+        "sentence": "My niece danced in the school talent ___.",
+        "translation": "我姪女在學校才藝表演中跳舞。",
+        "reason": "才藝表演是表演者在觀眾面前演出；這裡 show 是名詞。",
+        "optionFeedback": [
+          [
+            "rehearsal",
+            "彩排",
+            "句子沒說姪女只是為正式活動排練。"
+          ],
+          [
+            "audition",
+            "試鏡",
+            "她在學校才藝表演時跳舞，不是為了爭取角色而試鏡。"
+          ],
+          [
+            "show",
+            "展示；指出；表明",
+            "此格接在 school talent 後面，需要名詞，不是「展示／指出」這個動詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "course load:amount-of-classes-student-takes",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "58781379adc80fe85906f84e6a167b7a33b347c6f69b368ad06d4d1ff5037045",
+      "after": {
+        "sentence": "With four science classes and two language classes, I have a heavy ___ this year.",
+        "translation": "今年我修了四門自然科學和兩門語言課，修課負擔很重。",
+        "reason": "六門課同一年要修，這裡 heavy 指修課量與負擔很重。",
+        "optionFeedback": [
+          [
+            "classroom furniture",
+            "教室家具",
+            "四門自然科學和兩門語言課是課程數，不是桌椅的重量。"
+          ],
+          [
+            "campus meal plan",
+            "校園餐飲方案",
+            "所列的是修讀科目，不是餐飲方案中的餐次。"
+          ],
+          [
+            "reading speed",
+            "閱讀速度",
+            "這裡在說同期間修多少課，沒有測量讀書速度。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in theory:according-to-assumptions-or-theoretical-model",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d6555798a0380ce7880bcd0c1edbbba21583527ee772fefb93220fa1d32c5add",
+      "after": {
+        "sentence": "The plan should work ___, but we still need to test it with real users.",
+        "translation": "理論上計畫可行，不過還得找實際使用者測試。",
+        "reason": "計畫依推想應該可行，但尚未經實際使用者測試。",
+        "optionFeedback": [
+          [
+            "as actually measured on a busy day",
+            "依繁忙日的實際測量",
+            "還需要找人試用，並非已有測量資料。"
+          ],
+          [
+            "as confirmed by real traffic data",
+            "經實際車流資料證實",
+            "題中沒有交通資料，更沒有實測結果。"
+          ],
+          [
+            "in everyday operation",
+            "在日常實際運作中",
+            "還在評估計畫，沒有說它已在日常使用中運作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soak up:enjoy-or-absorb-experience",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c415f744daae87bca3f69fd6e87d0fed37222f69be80f926bb355c716cd0f546",
+      "after": {
+        "sentence": "We went to the hilltop to ___ the last warmth of the afternoon sun.",
+        "translation": "我們走到山頂，盡情享受午後陽光最後的一點暖意。",
+        "reason": "在山頂感受午後陽光最後一點暖意，用 soak up 表示盡情享受。",
+        "optionFeedback": [
+          [
+            "tune out",
+            "不理會",
+            "去山頂正是想感受暖意，不是刻意不理它。"
+          ],
+          [
+            "run away from",
+            "逃離",
+            "他們走上山是為了享受陽光，不是逃開陽光。"
+          ],
+          [
+            "soak up",
+            "吸收液體；把液體吸乾",
+            "這裡沒有液體；soak up 的受詞是陽光的暖意。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sex:biological-category-or-activity",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2c7daea2cbc694965b8af6be3db6b1f0a607d67fbb47f52af083e050be7ec3fd",
+      "after": {
+        "sentence": "The researchers recorded each participant’s ___, using the categories listed under “Biological characteristics” on the form.",
+        "translation": "研究人員依表格「生理特徵」欄下的分類，記錄每位參與者的生理性別。",
+        "reason": "這裡要填研究表格上的生理性別。",
+        "optionFeedback": [
+          [
+            "address",
+            "地址",
+            "地址屬聯絡資料，不是生理特徵。"
+          ],
+          [
+            "occupation",
+            "職業",
+            "職業是工作資訊，不是生理分類。"
+          ],
+          [
+            "income",
+            "收入",
+            "收入是經濟資料，不是生理特徵。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "close the deal:finalize-negotiated-sale-or-agreement",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "38611684265aec69bc9d543b5f4114da7ffafbf82afedc9ebe1407890985be81",
+      "after": {
+        "sentence": "We can ___ as soon as both sides sign the final contract.",
+        "translation": "雙方一簽妥最後合約，就能敲定這筆交易。",
+        "reason": "雙方簽了最後合約，交易就正式敲定。",
+        "optionFeedback": [
+          [
+            "reopen talks from scratch",
+            "重頭開始談判",
+            "雙方已要簽最後版本，不是回到談判起點。"
+          ],
+          [
+            "cancel the sale",
+            "取消交易",
+            "簽合約是讓交易成立，不是取消買賣。"
+          ],
+          [
+            "delay signing indefinitely",
+            "無限期延後簽約",
+            "雙方一簽就能敲定，不是在拖延簽約。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shirt:upper-body-garment",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "400252b8b6906135a0709480b585999c6175052ab32a200d3c2ea1d49961b161",
+      "after": {
+        "sentence": "He buttoned his blue ___ from the collar to the waist before putting on his jacket for the interview.",
+        "translation": "面試前，他把藍襯衫從領口一路扣到腰間，再穿上外套。",
+        "reason": "從領口往下扣的是穿在外套裡的襯衫。",
+        "optionFeedback": [
+          [
+            "scarf",
+            "圍巾",
+            "圍巾圍在脖子上，不會從領口扣到腰間。"
+          ],
+          [
+            "skirt",
+            "裙子",
+            "裙子穿在腰部以下，沒有襯衫領口。"
+          ],
+          [
+            "belt",
+            "皮帶",
+            "皮帶只在腰間扣起，不會從領口一路扣下來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "short:not-long-or-lacking",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d41c413d530cdae1d292d6cdf3c725b4207fc9fdcb97b6f7d396e76bbaea6705",
+      "after": {
+        "sentence": "We took a ___ break for water and got back to work in less than a minute.",
+        "translation": "我們停下來喝口水，不到一分鐘就回去工作了。",
+        "reason": "不到一分鐘就回去工作，重點是休息時間短。",
+        "optionFeedback": [
+          [
+            "lengthy",
+            "漫長的",
+            "不到一分鐘談不上漫長。"
+          ],
+          [
+            "regular",
+            "定期的",
+            "句子交代的是這次休息多久，不是多久休息一次。"
+          ],
+          [
+            "unexpected",
+            "意外的",
+            "這裡沒有說休息出乎預期，線索是不到一分鐘。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shout:speak-loudly",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "26e83819f967e51d625cefde1e4829732c632b4528e1d7545280187ec6b275aa",
+      "after": {
+        "sentence": "A loud ___ from the hallway interrupted our discussion.",
+        "translation": "走廊傳來一聲大喊，打斷了我們的討論。",
+        "reason": "冠詞 a 和形容詞 loud 後面要接名詞；這裡指走廊傳來的一聲大喊。",
+        "optionFeedback": [
+          [
+            "whisper",
+            "低語",
+            "低語通常很小聲，與走廊傳來的響亮喊聲不合。"
+          ],
+          [
+            "mumble",
+            "含糊低語",
+            "含糊低語的重點是小聲且聽不清楚，不是高聲喊叫。"
+          ],
+          [
+            "nod",
+            "點頭",
+            "點頭是動作，不會從走廊傳來響亮聲音。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hit the books:start-studying-seriously",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fa58555c376ea1fa249681de63e58fef7034eb7da169cb8601e9203edbffa696",
+      "after": {
+        "sentence": "After lunch I need to ___ for the quiz tomorrow.",
+        "translation": "午餐過後，我得開始認真念書，準備明天的小考。",
+        "reason": "午餐後開始用功，是為了準備隔天的小考。",
+        "optionFeedback": [
+          [
+            "keep playing games",
+            "繼續玩遊戲",
+            "繼續玩遊戲不是為隔天的小考讀書。"
+          ],
+          [
+            "forget about studying",
+            "不再想著要讀書",
+            "忘了讀書與題意想準備小考相反。"
+          ],
+          [
+            "take the rest of the day off",
+            "今天剩下的時間都休息",
+            "如果剩下的時間都放假，就沒有開始讀書。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slice:thin-flat-piece",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ec24bb4a025aac26b33bdea3a2b8462cc3109df50ffecbed4fb9dd018a81d86c",
+      "after": {
+        "sentence": "Please ___ the cucumber into thin rounds for the salad.",
+        "translation": "請把小黃瓜切成薄圓片，拿來做沙拉。",
+        "reason": "這裡是動詞：把小黃瓜切成薄薄的圓片。",
+        "optionFeedback": [
+          [
+            "spoonful",
+            "一匙",
+            "一匙是份量單位，不能說明把小黃瓜切成圓片的動作。"
+          ],
+          [
+            "cup",
+            "一杯",
+            "一杯是容量單位；題目不是量小黃瓜的容量。"
+          ],
+          [
+            "pinch",
+            "一小撮",
+            "一小撮常用來量少量調味料，不會把整條小黃瓜切成薄片。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in summary:introducing-a-concluding-overview",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "07a5edf1bae9395ec2b57939a4f008a865fc320dcb85b04126cba004d8e8663c",
+      "after": {
+        "sentence": "The report ends with the words “So, ___, the evidence supports a different plan.”",
+        "translation": "報告最後寫道：「所以，總結來說，證據支持另外一種方案。」",
+        "reason": "這是報告最後一句，概括前面證據所支持的結論。",
+        "optionFeedback": [
+          [
+            "as a new topic",
+            "作為新話題",
+            "報告在收尾，沒有另開新話題。"
+          ],
+          [
+            "without drawing any conclusion",
+            "完全不下結論",
+            "這句明確說證據支持另一個方案，確實得出了結論。"
+          ],
+          [
+            "before presenting any evidence",
+            "在提出任何證據之前",
+            "說話者正在回顧已有的證據，不是在出示證據前開場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "small:little-in-size-or-number",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1f3a4afc95bd83efc94c438ed2e1d7f793d47398599b19f38c702ceab03c983a",
+      "after": {
+        "sentence": "We rented a ___ van because a full-size one would not fit into the narrow garage.",
+        "translation": "我們租了一輛小廂型車，因為一般尺寸的廂型車開不進狹窄的車庫。",
+        "reason": "車庫進不去的問題是車身太大，這裡需要車身較小。",
+        "optionFeedback": [
+          [
+            "spacious",
+            "寬敞的",
+            "車內寬敞無法說明外部尺寸是否放得進車庫。"
+          ],
+          [
+            "bright",
+            "明亮的",
+            "光線明亮不會讓車身變窄。"
+          ],
+          [
+            "empty",
+            "空的",
+            "車子有沒有載貨不會改變車身外部尺寸。"
+          ]
+        ]
+      }
+    }
+  ]
+}
