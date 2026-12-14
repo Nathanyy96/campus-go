@@ -1,0 +1,655 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "4bb11b4b79bc44a2d245fe607aa60cdf87d056b115eeb3579c5b2738e9b0f2fb",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "break into:suddenly-start-an-expression-or-action",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c4f95f069c34927ba2f72b62cf9d09b233b327e3f32b60eb06dc85124ad949be",
+      "after": {
+        "sentence": "The room fell quiet for a second, then the guests began to ___ song without waiting for the music.",
+        "translation": "房間安靜了一下，接著來賓沒等音樂響起就突然唱了起來。",
+        "reason": "大家本來安靜，隨後突然開口唱歌；break into song 就是這個用法。",
+        "optionFeedback": [
+          [
+            "hold back",
+            "忍住",
+            "忍住是克制自己不唱；題目說來賓實際開口唱了。"
+          ],
+          [
+            "try to hide",
+            "試圖藏起",
+            "藏起來也不是開始唱歌。"
+          ],
+          [
+            "break into",
+            "闖進；非法破門進入",
+            "這裡接 song，表示唱了起來，不是闖進某個地方。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recognition:identification",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "87f959697588f399abff94e93395ba7992268e0353de090fc81f03bf960df8af",
+      "after": {
+        "sentence": "The device uses facial ___ to verify identity.",
+        "translation": "這台裝置使用臉部辨識驗證身分。",
+        "reason": "裝置透過辨識臉部特徵來確認使用者身分。facial recognition 是「臉部辨識」。",
+        "optionFeedback": [
+          [
+            "creation",
+            "創造",
+            "裝置要辨認眼前這個人，不是在創造一張新面孔。"
+          ],
+          [
+            "playback",
+            "播放",
+            "裝置是比對臉部特徵來辨識身分，不是播放既有畫面。"
+          ],
+          [
+            "recognition",
+            "認可；肯定；表揚",
+            "這裡說技術辨認使用者，沒有肯定或表揚誰的成就。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "delivery exception:delivery-exception",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fe85622071aa3fa53ab9569cf4a9fa7c6c1bc4341b8cee6f615c4afc4e0d12ec",
+      "after": {
+        "sentence": "The parcel status changed to “___” after a damaged label prevented the driver from finding the address.",
+        "translation": "標籤損壞，司機找不到地址後，包裹狀態改列為「配送異常」。",
+        "reason": "標籤損壞，司機無法找到地址，原定配送流程因此中斷，物流狀態顯示配送異常。",
+        "optionFeedback": [
+          [
+            "successful handoff",
+            "成功交付",
+            "司機連地址都找不到，題目沒有說包裹已經成功交到收件人手上。"
+          ],
+          [
+            "confirmed pickup",
+            "已確認領件",
+            "問題出在配送找不到地址，不是通知收件人已可領取或已領走。"
+          ],
+          [
+            "completed return",
+            "退件已完成",
+            "包裹尚未正常送達，但句中沒有說已完成退件。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "turn over:rotate-engine",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "342b6bacf2466d5d702aa1551d4f10bab653371b3750bfd7d0e48a1d791c80e3",
+      "after": {
+        "sentence": "The starter made the engine ___ several times, but the engine never started running on its own.",
+        "translation": "啟動馬達帶動引擎轉了幾下，但引擎始終沒有自行運轉起來。",
+        "reason": "引擎有被帶動而轉動，並不表示已成功發動。",
+        "optionFeedback": [
+          [
+            "remain motionless",
+            "保持不動",
+            "題目明說引擎轉了幾下，不是一直不動。"
+          ],
+          [
+            "seize",
+            "卡死",
+            "引擎能被帶動轉動，不是完全卡死。"
+          ],
+          [
+            "turn over",
+            "翻面；翻到另一側",
+            "這裡指引擎內部轉動，沒有把引擎整個翻面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pickup point:designated-location-to-collect-goods",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "baa42b8f0d6a57699788955dde59ccb38e0097c97427715b873b592430ded30e",
+      "after": {
+        "sentence": "If you order online, you can enter your collection code at the bakery's ___ and collect your parcel from the cashier.",
+        "translation": "如果你在網路上下單，可以在麵包店的取貨點輸入取貨碼，再向店員領包裹。",
+        "reason": "能核對取貨碼、把包裹交給顧客的地方，就是取貨點。",
+        "optionFeedback": [
+          [
+            "loading bay",
+            "裝卸區",
+            "顧客是憑代碼領自己的包裹，不是在車邊裝卸貨物。"
+          ],
+          [
+            "repair counter",
+            "維修櫃檯",
+            "題目說的是領包裹，不是把東西送修。"
+          ],
+          [
+            "ticket booth",
+            "售票亭",
+            "取貨碼是拿來核對購物訂單，沒有買票。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parcel redirection:parcel-redirection",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "a4e3f9230c0f51c9dd4b062c40869ace85646000f302e2ea6b5fbe090901cd76",
+      "after": {
+        "sentence": "Her package was still at the sorting centre, so she asked for ___ to send that box to her office instead of her former home.",
+        "translation": "她的包裹還在分揀中心，所以她申請包裹改投，想把那一箱送到辦公室，而不是以前住的地方。",
+        "reason": "改的是同一件在途包裹的投遞地址，不是要求把所有郵件轉寄。",
+        "optionFeedback": [
+          [
+            "a tracking number",
+            "查件號碼",
+            "查件號碼可以看包裹到了哪裡，不能變更地址。"
+          ],
+          [
+            "mail forwarding for all letters",
+            "所有信件的轉寄",
+            "這裡只改這一箱的地址，沒有辦理全部信件轉寄。"
+          ],
+          [
+            "proof of delivery",
+            "送達證明",
+            "包裹還在分揀中心；送達證明要在送達後才派得上用場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cut in:move-suddenly-in-front-of-a-vehicle",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6188ca06e58ba08c7ac6941056e13e0a04da880a328a404d1e3460d418ceb962",
+      "after": {
+        "sentence": "A taxi may suddenly ___ and take the small gap just ahead of you, forcing you to brake.",
+        "translation": "計程車可能突然切到你前方，擠進原本不大的車距，害你得煞車。",
+        "reason": "計程車從旁突然插進前方空隙，讓後車不得不煞車。",
+        "optionFeedback": [
+          [
+            "pull over",
+            "靠邊停",
+            "靠邊停是把車移到路旁，不是突然占用你正前方的車距。"
+          ],
+          [
+            "slow down",
+            "減速",
+            "只減速沒有切入車道；題目說計程車突然移進你前方空隙。"
+          ],
+          [
+            "cut in",
+            "插話；打斷別人說話",
+            "題目描述車輛插到前面，沒有打斷對話。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "code-switch between languages:code-switch-between-languages",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ce0ffe3ee5db6b8ed299b653a2d849812a75302202b1e4c35d2604bfda04be18",
+      "after": {
+        "sentence": "Listen to the students ___ in a single conversation: a joke starts in Mandarin and finishes in English.",
+        "translation": "聽學生在同一段談話中切換語言：一個笑話先用國語開場，後面改用英文講完。",
+        "reason": "同一段談話裡從國語換成英文，就是改用另一種語言。",
+        "optionFeedback": [
+          [
+            "use only one language",
+            "只用一種語言",
+            "笑話前後用了兩種語言，不是全程同一種。"
+          ],
+          [
+            "translate everything in writing",
+            "把所有內容譯成書面文字",
+            "這是用嘴說笑話，不是把話寫下來翻譯。"
+          ],
+          [
+            "remain silent",
+            "保持沉默",
+            "學生正在說笑話，並沒有保持沉默。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on a par with:equal-in-standard",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "cc77b730f6f449a6e4c097d146471b434b68ed338eea985a1cdc892dc423af48",
+      "after": {
+        "sentence": "At the festival, the judges gave our small choir the same performance rating as the choirs twice as large. In musical quality, we were ___ those larger groups.",
+        "translation": "音樂節上，評審給我們和人數多一倍的合唱團相同的評等。就音樂表現而言，我們和那些較大的團體不相上下。",
+        "reason": "評審給相同評等，表示雙方的音樂表現達到同一水準。",
+        "optionFeedback": [
+          [
+            "well below the standard set by",
+            "遠低於……所設標準",
+            "評等相同，不能說我們遠低於大團體的水準。"
+          ],
+          [
+            "far superior to",
+            "遠優於",
+            "評等相同，沒有任何一方明顯勝過另一方。"
+          ],
+          [
+            "completely different from",
+            "與……完全不同",
+            "問的是評等相同所代表的水準，不是在比較合唱團彼此有哪些差別。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regard:consideration-or-respect",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0f6f9c62ebfd9f52c8796843054019a86b6852fc3a877ed386fc89b0d7fbd933",
+      "after": {
+        "sentence": "By cancelling the last bus without even reading the riders' letters, the board showed very little ___ for their concerns.",
+        "translation": "董事會連乘客的來信都沒讀就取消末班車，幾乎沒把他們的疑慮放在心上。",
+        "reason": "董事會不看乘客意見就決定取消班次，顯出不重視對方的顧慮。",
+        "optionFeedback": [
+          [
+            "fear",
+            "害怕",
+            "看不出董事會在害怕什麼；真正的問題是根本沒去了解乘客的顧慮。"
+          ],
+          [
+            "dislike",
+            "不喜歡",
+            "沒有說董事會討厭乘客或他們的意見，是做決定時沒有把意見放在心上。"
+          ],
+          [
+            "regard",
+            "把……視為；認為",
+            "這裡空格是名詞，表示在不在意對方的顧慮，不是動詞「把……視為」。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hold back:withhold-details-or-resources",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "856e737d917393e0bc511ea9005238f4906f2c2ad2f295066397c6bbd0b2df0b",
+      "after": {
+        "sentence": "Since the auditor could examine every receipt, our manager warned us not to ___ a single document from the file he had requested.",
+        "translation": "因為稽核人員有權檢查每張收據，主管提醒我們，他要看的那份檔案一張文件都不能扣著不交。",
+        "reason": "稽核人員可以查閱整份檔案，不得刻意隱藏其中任何一份資料。",
+        "optionFeedback": [
+          [
+            "release",
+            "公開",
+            "交付與公開可以供稽核查看，不是被禁止的動作。"
+          ],
+          [
+            "hand over",
+            "交出",
+            "主管是要提供文件，不是禁止把東西交出去。"
+          ],
+          [
+            "hold back",
+            "忍住；克制（情緒或反應）",
+            "不能扣著的是實際文件，並不是忍住情緒或反應。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "register:official-list",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "72e0601cb570122e825e207709d62c7b8d44d929ade233440c96a70acfa2ad46",
+      "after": {
+        "sentence": "Only names entered in the official ___ count when a worker checks which members have renewed their enrolment; names printed on public notices do not count.",
+        "translation": "工作人員查核會員是否已續辦登記時，只認正式名冊裡的名字；印在公開公告上的名字不算。",
+        "reason": "工作人員依持續維護的正式名冊查核續辦身分，不是依公告或意見調查。",
+        "optionFeedback": [
+          [
+            "poster",
+            "海報",
+            "題幹明說印在公開公告上的名字不算，海報不能當作查核依據。"
+          ],
+          [
+            "survey",
+            "調查",
+            "意見調查蒐集回覆，不是用來確認誰完成續辦登記的正式名單。"
+          ],
+          [
+            "register",
+            "語域；語體",
+            "這份文件用來查登記會員的名字，不是在表示說話的正式程度或語體。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lay aside:save-for-later-use",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d04b09dde7963a99c764746be062b5d5d3ecbef97fa81087db33052af4c19d5c",
+      "after": {
+        "sentence": "Every payday, I move a little cash into a separate envelope so I can ___ money for emergencies instead of spending it.",
+        "translation": "每次領薪水，我都把一點現金放進另一個信封，把錢留著應急，而不是花掉。",
+        "reason": "把錢另放在信封裡，是留到緊急時再用。",
+        "optionFeedback": [
+          [
+            "cut up immediately",
+            "立刻剪碎",
+            "剪碎現金就不能留作應急。"
+          ],
+          [
+            "throw away",
+            "丟掉",
+            "放進另一個信封是保存，不是丟掉。"
+          ],
+          [
+            "use up now",
+            "現在全部用完",
+            "題幹明說不把這筆錢花掉，而是留待急用。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play up:cause-trouble-or-malfunction",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "543b7e42efd63ea566fd2727bdae843bb68d58bf2ae3d4193bc87c2ad2240d2b",
+      "after": {
+        "sentence": "My old laptop tends to ___ when I open two large files: the screen freezes and I have to restart it.",
+        "translation": "我一開兩個大檔案，舊筆電就容易出狀況：畫面卡住，我只好重新開機。",
+        "reason": "畫面卡住、得重新開機，表示筆電運作不正常。",
+        "optionFeedback": [
+          [
+            "run reliably",
+            "穩定運作",
+            "常卡住並得重開機，並非運作可靠。"
+          ],
+          [
+            "maintain a steady temperature",
+            "維持穩定溫度",
+            "題幹說的是畫面卡住，沒有說溫度是否穩定。"
+          ],
+          [
+            "play up",
+            "刻意強調；渲染",
+            "這裡是筆電出狀況，不是有人刻意強調某個重點。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "back up:support-with-evidence",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7fca3fc2138b00f3ca439d0ec0d9f9c00386f48bbd3cbb682f6f48deeba1f08b",
+      "after": {
+        "sentence": "The dated receipt matches his story exactly, so we can use it to ___ what he told us.",
+        "translation": "有日期的收據和他的說法完全吻合，可以拿來佐證他告訴我們的事。",
+        "reason": "收據的日期和他的說法吻合，可以用來支持他的說法。",
+        "optionFeedback": [
+          [
+            "refute",
+            "反駁",
+            "收據和他的說法相符，不能用來證明他的說法錯誤。"
+          ],
+          [
+            "dispute",
+            "質疑",
+            "收據提供相符的證據，不是在質疑說法。"
+          ],
+          [
+            "back up",
+            "備份（資料）",
+            "用收據支持說法，不是另外存一份資料以免遺失。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regularly:repeated-at-intervals",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d92d20802784f18e9def3ac59fba204aeace17442cb306fcba06153e8b878e8f",
+      "after": {
+        "sentence": "We ___ check for loose screws: that's the first job on our checklist every Monday morning.",
+        "translation": "我們會定期檢查螺絲有沒有鬆動，這是每週一早上的第一項工作。",
+        "reason": "每週一早上都會做，表示依固定週期重複。",
+        "optionFeedback": [
+          [
+            "rarely",
+            "很少",
+            "每週一次是固定安排，不是極少才做。"
+          ],
+          [
+            "never",
+            "從不",
+            "每週一都做，並非從來沒做過。"
+          ],
+          [
+            "randomly",
+            "隨機地",
+            "每次都安排在週一早上，時間不是隨機的。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relative:family-member",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "79dd0ceadeace474e3cb6a8aa87c5a309866457cd0480246ee0a46f117f6f0df",
+      "after": {
+        "sentence": "My father's sister offered us her spare room while the kitchen was being repaired, so we stayed with a ___.",
+        "translation": "廚房整修期間，姑姑讓我們住她家的空房，所以我們暫住在親戚家。",
+        "reason": "爸爸的姊姊與我們有家族關係，是親戚。",
+        "optionFeedback": [
+          [
+            "colleague",
+            "同事",
+            "題幹說的是爸爸的姊姊，不是一起工作的人。"
+          ],
+          [
+            "tenant",
+            "房客",
+            "借住對方的空房並不表示對方是我們的房客；此處以家族關係辨識。"
+          ],
+          [
+            "relative",
+            "相對的；比較而言的",
+            "此處需要指人的名詞；爸爸的姊姊屬於家人，並非形容程度要與別人比較。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "release:publish-or-make-available",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "43e1dba3f381e8cd87fa5e4ac89f0cea19a3e14178cd818fcf956994d2eac38d",
+      "after": {
+        "sentence": "The novel is set for June, when the publisher will ___ it and readers can buy their copies for the first time.",
+        "translation": "這本小說定在六月發行，屆時讀者將首次能買到書。",
+        "reason": "讀者首次能從市面上買到書，對應出版發行。",
+        "optionFeedback": [
+          [
+            "withhold",
+            "扣住不發",
+            "扣著不發就不會讓讀者在六月首次買到小說。"
+          ],
+          [
+            "retract",
+            "撤回",
+            "撤回會把原本安排或公開的出版內容收回，和首次推出相反。"
+          ],
+          [
+            "release",
+            "放出；釋放；放飛",
+            "這裡的受詞是出版物，不是把受困的人或動物放出去。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "neck and neck:extremely-close-in-contest",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c4fd8628f2ce132fae432bd6c44ea8dca6ac2178cc3692ec00d3d61261cc9b86",
+      "after": {
+        "sentence": "The runners stayed ___ for three laps: they reached the final bend shoulder to shoulder.",
+        "translation": "跑者連跑三圈都不分高下，到最後一個彎道仍並肩前進。",
+        "reason": "兩名跑者到最後一個彎道仍並排，沒有一人明顯領先。",
+        "optionFeedback": [
+          [
+            "separated by a wide margin",
+            "差距懸殊",
+            "兩名跑者並排或非常接近，並不是一人已落後很遠。"
+          ],
+          [
+            "certain of a landslide",
+            "篤定會壓倒性勝出",
+            "跑到最後一個彎道仍難分高下，不能說誰篤定大勝。"
+          ],
+          [
+            "nowhere near equal",
+            "遠不相等",
+            "題目說兩人接近並行，並非實力表現差得很遠。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relief:less-pain-or-worry",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a8f6ae3a7f4c843a7cb374e362d3b7359262ca6ca77354514a20d81eb5d1836c",
+      "after": {
+        "sentence": "We felt ___ when the lights came on again and we realized nobody would have to walk down the dark stairs.",
+        "translation": "燈重新亮起，我們發現不用摸黑走下樓梯，這才鬆了一口氣。",
+        "reason": "原本擔心要摸黑下樓，燈一亮便解除這個顧慮。",
+        "optionFeedback": [
+          [
+            "dismay",
+            "沮喪",
+            "燈亮後不用走漆黑樓梯，讓人放心，不是失望沮喪。"
+          ],
+          [
+            "regret",
+            "遺憾",
+            "並非在後悔自己做了什麼，而是煩惱得到解除。"
+          ],
+          [
+            "alarm",
+            "驚恐",
+            "驚恐可能出現在燈熄滅時；這裡照明已恢復，危險已減少。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "religion:system-of-belief",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f6c099c3a8c0a25fbad31a93c2f7afc3d8d7d95aeb00a5551685a8c083f33689",
+      "after": {
+        "sentence": "The course has a unit on ___ that explores prayer, worship, and the stories people consider sacred.",
+        "translation": "這門課有個宗教單元，探討祈禱、禮拜以及信徒奉為神聖的故事。",
+        "reason": "祈禱、禮拜和神聖故事都指向宗教信仰。",
+        "optionFeedback": [
+          [
+            "agriculture",
+            "農業",
+            "課程不在談作物或農耕，而是規範禮拜的法律與宗教傳統。"
+          ],
+          [
+            "architecture",
+            "建築",
+            "沒有要比較不同建築的形式，焦點是信徒為什麼遵循傳統。"
+          ],
+          [
+            "transport",
+            "交通運輸",
+            "題目不是考交通方式或路線，而是禮拜和信仰。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "religious:connected-with-faith",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ea153cd8d662e09d030a0c9d5509546515cd2160ee41bc662764ba097ebb77db",
+      "after": {
+        "sentence": "Is it a ___ holiday observed with prayers at the temple, or a civic day marking the founding of the town?",
+        "translation": "這是個會在廟裡祈禱的宗教節日，還是紀念小鎮成立的地方紀念日？",
+        "reason": "在廟裡祈禱是宗教儀式，與後面一般地方紀念日相對。",
+        "optionFeedback": [
+          [
+            "commercial",
+            "商業的",
+            "題幹以廟裡祈禱為特徵，沒有在談促銷或交易。"
+          ],
+          [
+            "athletic",
+            "運動的",
+            "沒有比賽或運動項目，說的是信仰儀式。"
+          ],
+          [
+            "secular",
+            "世俗的",
+            "題目把有寺廟祈禱的節日和一般民間紀念日對照，所問的第一種不是世俗的。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rely:depend",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7b0467edcbe244ccf91742dea2d2b8ac54aae8ef9296c7d9b544a2c5e9e08423",
+      "after": {
+        "sentence": "We ___ on public transport to get to work because there is no car in our household.",
+        "translation": "我們家沒有車，因此每天靠大眾運輸上班。",
+        "reason": "沒有自用車，去上班要倚靠公車、捷運等大眾運輸。",
+        "optionFeedback": [
+          [
+            "insist",
+            "堅持",
+            "說的不是不肯用別的選擇，而是家裡沒車、日常通勤靠大眾運輸。"
+          ],
+          [
+            "comment",
+            "評論",
+            "題目不是針對大眾運輸發表看法，而是說靠它上班。"
+          ],
+          [
+            "report",
+            "通報",
+            "沒有通報事件或提供報告，重點是依賴交通工具。"
+          ]
+        ]
+      }
+    }
+  ]
+}
