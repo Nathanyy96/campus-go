@@ -1,0 +1,977 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "public holiday:official-holiday-when-many-services-close",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "69e88623dc893fb802ba30167044519b3a70773b652e623e32d07c1348454975",
+      "after": {
+        "sentence": "The clinic doesn't open on a ___ such as the country's national day, so my appointment was moved to the next working day.",
+        "translation": "國慶日之類的國定假日，這間診所不開門，所以我的預約改到下一個上班日。",
+        "reason": "題目以國慶日為例，指政府公告的假日；診所那天不開門。",
+        "reviewedOptions": [
+          [
+            "personal day off",
+            "個人休假"
+          ],
+          [
+            "private celebration",
+            "私人慶祝活動"
+          ],
+          [
+            "trial opening",
+            "試營運"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "personal day off",
+            "個人休假",
+            "個人自行請假不等於全國假日。"
+          ],
+          [
+            "private celebration",
+            "私人慶祝活動",
+            "國慶日不是某個人的私人慶祝活動。"
+          ],
+          [
+            "trial opening",
+            "試營運",
+            "試營運是在正式開張前先開門試做，不是政府公告的假日。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "letter opener:tool-for-envelopes",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1321cbeeac9135585923b18e6b35effb28a81370fd79155b3223b8175e9b9972",
+      "after": {
+        "sentence": "Mason took the ___, a slim tool made specifically for opening envelopes, and slid it under the flap without harming the letter inside.",
+        "translation": "梅森拿起細長的拆信刀，把刀尖從信封封口下方滑過，沒弄破裡面的信。",
+        "reason": "題目明說這支細長的工具專門用來拆信封。",
+        "reviewedOptions": [
+          [
+            "pencil sharpener",
+            "削鉛筆機"
+          ],
+          [
+            "paper cutter",
+            "裁紙刀"
+          ],
+          [
+            "hole punch",
+            "打孔機"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "pencil sharpener",
+            "削鉛筆機",
+            "削鉛筆機用來削筆，不是伸進封口把信劃開。"
+          ],
+          [
+            "paper cutter",
+            "裁紙刀",
+            "裁紙刀或裁紙器通常裁整張紙，題目指的是沿信封封口滑動的細長工具。"
+          ],
+          [
+            "hole punch",
+            "打孔機",
+            "打孔機壓出圓孔，不會沿著封口把它劃開。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "by the time we get there:when-we-arrive",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "c6b3e353494f97dfe603e266806c10706cf1db924f9b289131c241d1f2214095",
+      "after": {
+        "sentence": "The hall closes at five. We set out at four for a two-hour drive, so ___ it will already be six.",
+        "translation": "會堂五點關門。我們四點出發，車程兩小時，所以等我們到了就已經六點了。",
+        "reason": "四點出發，車程兩小時，抵達時已經是六點。",
+        "reviewedOptions": [
+          [
+            "before we set out",
+            "我們出發以前"
+          ],
+          [
+            "when we leave this place to begin the journey",
+            "我們剛從這裡出發時"
+          ],
+          [
+            "while we are still waiting at home",
+            "我們還在家等的時候"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "before we set out",
+            "我們出發以前",
+            "出發前還沒到四點，不可能已經六點。"
+          ],
+          [
+            "when we leave this place to begin the journey",
+            "我們剛從這裡出發時",
+            "一出發是四點，不是六點。"
+          ],
+          [
+            "while we are still waiting at home",
+            "我們還在家等的時候",
+            "句子說的是車程結束的時間，不是還在家等待。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at the touch of a button:one-button-action",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "02b7d2fc97f935914a65ad9440344ec89796280fbd51baeec19ec30863ea9cb7",
+      "after": {
+        "sentence": "The staff member tapped the single button beside the counter; the glass panel opened ___, without anyone having to touch a handle or lift the glass.",
+        "translation": "店員按了櫃檯旁唯一的按鈕，玻璃板就打開了，不必轉把手或用手抬玻璃。",
+        "reason": "按一個按鈕就能啟動玻璃板。",
+        "reviewedOptions": [
+          [
+            "with a turn of the handle",
+            "轉一下把手"
+          ],
+          [
+            "one piece at a time",
+            "一次處理一件"
+          ],
+          [
+            "by hand",
+            "用手操作"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "with a turn of the handle",
+            "轉一下把手",
+            "題幹明說不用摸把手，更沒轉動把手。"
+          ],
+          [
+            "one piece at a time",
+            "一次處理一件",
+            "只開一面玻璃板，不是在逐件處理。"
+          ],
+          [
+            "by hand",
+            "用手操作",
+            "玻璃板由按鈕啟動，不是用手把玻璃抬起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on alternate days:every-other-day",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f87dc1a2a349f11f29f41b8cce45924a02fcb596e0f303f2b1005e31d85468e7",
+      "after": {
+        "sentence": "Jay cooks ___, leaving a full day between his turns. He cooks Monday and Wednesday, and Bo cooks Tuesday and Thursday.",
+        "translation": "傑每隔一天做一次飯，中間會隔一整天。他負責週一和週三，博負責週二和週四。",
+        "reason": "只看傑的班，每兩次之間隔一整天。",
+        "reviewedOptions": [
+          [
+            "twice daily",
+            "每天兩次"
+          ],
+          [
+            "on consecutive days",
+            "在連續幾天"
+          ],
+          [
+            "once a month",
+            "每月一次"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "twice daily",
+            "每天兩次",
+            "傑每隔一天做一餐，不是每天做兩次。"
+          ],
+          [
+            "on consecutive days",
+            "在連續幾天",
+            "週一和週三並不連續，中間的週二換博。"
+          ],
+          [
+            "once a month",
+            "每月一次",
+            "一個星期就有至少兩次，並非每月一次。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clear:unobstructed-or-not-cloudy",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "18ed3225f001ff7a60205090bdd11c1a1b249c09b5e26ae161d7ca5c4c536c18",
+      "after": {
+        "sentence": "There was nothing between our seats and the brightly lit stage, so we had a completely ___ view of the performers' hands.",
+        "translation": "座位和燈光明亮的舞台之間毫無遮擋，所以我們能清楚看見表演者的手。",
+        "reason": "沒有遮擋，舞台也明亮，所以能清楚看見。",
+        "reviewedOptions": [
+          [
+            "murky",
+            "混濁的；模糊的"
+          ],
+          [
+            "dark",
+            "暗的"
+          ],
+          [
+            "clear",
+            "清除"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "murky",
+            "混濁的；模糊的",
+            "景象並不混濁或模糊，手部動作看得很清楚。"
+          ],
+          [
+            "dark",
+            "暗的",
+            "舞台明亮，並非暗得看不見。"
+          ],
+          [
+            "clear",
+            "清除",
+            "「清除」是動作，這裡需要形容視線不受遮擋的形容詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conflict:be-incompatible",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5cc4eb9e6bc5eead513be44b356c1fdf93e0aa617d08196763422f927de49e5e",
+      "after": {
+        "sentence": "The lid says to add cold water, but the printed rules say to use hot water. The rules ___ with the instructions on the lid.",
+        "translation": "蓋子上說要加冷水，印出的規則卻說用熱水。這兩套說明互相牴觸。",
+        "reason": "一份說用冷水，另一份說用熱水，內容互相牴觸。",
+        "reviewedOptions": [
+          [
+            "agree",
+            "一致"
+          ],
+          [
+            "circulate",
+            "流通"
+          ],
+          [
+            "conflict",
+            "衝突；時間相抵"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "agree",
+            "一致",
+            "兩份說明對水溫的要求不同，並不一致。"
+          ],
+          [
+            "circulate",
+            "流通",
+            "句子在比較兩份指示的內容，不是在說規則到處流傳。"
+          ],
+          [
+            "conflict",
+            "衝突；時間相抵",
+            "「衝突；時間相抵」是同字另一義，這裡不是約見撞期或發生爭執，而是兩份指示的內容互相牴觸。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cool:calm-or-unruffled",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "13721978f205a1365f51b9b49fcb61544c895ac6c1212c55c181728480fdd468",
+      "after": {
+        "sentence": "Rosa calmly switched to a backup microphone and kept speaking in the same steady voice. She stayed ___ even when the first microphone failed.",
+        "translation": "蘿莎從容地換上備用麥克風，繼續用平穩的聲音說下去。第一支麥克風失靈時，她依然保持冷靜。",
+        "reason": "平穩繼續演講，表現出遇到狀況仍沉著。",
+        "reviewedOptions": [
+          [
+            "tense",
+            "緊繃的"
+          ],
+          [
+            "silent",
+            "沉默的"
+          ],
+          [
+            "cool",
+            "涼爽的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "tense",
+            "緊繃的",
+            "她從容換設備、聲音平穩，沒有表現出緊張。"
+          ],
+          [
+            "silent",
+            "沉默的",
+            "她繼續講話，並沒有安靜不出聲。"
+          ],
+          [
+            "cool",
+            "涼爽的",
+            "這裡在描述面對故障的心情，不是在說溫度涼爽。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hold up:remain-sound-under-examination",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "e769f3a11def42b63a7558e7a9012c423044de94bec716bd8aee95fccafbfc3e",
+      "after": {
+        "sentence": "The original records confirmed every detail; the auditor concluded that the claim would ___ under even closer scrutiny.",
+        "translation": "原始紀錄證實了每個細節。稽核人員判斷，即使再仔細查驗，這項說法也站得住腳。",
+        "reason": "原始紀錄支持全部細節，所以這項說法能再經受查驗。",
+        "reviewedOptions": [
+          [
+            "collapse",
+            "瓦解"
+          ],
+          [
+            "fade away",
+            "逐漸消失"
+          ],
+          [
+            "hold up",
+            "耽誤；拖住（進度或人）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "collapse",
+            "瓦解",
+            "紀錄支持說法；說法沒有因查驗而瓦解。"
+          ],
+          [
+            "fade away",
+            "逐漸消失",
+            "被證實的說法不會逐漸消退，題目說的是能否通過查證。"
+          ],
+          [
+            "hold up",
+            "耽誤；拖住（進度或人）",
+            "這裡的主詞是說法，沒有說它拖慢別人或耽誤任何程序。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hold against:resent-someone-for",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "e593243a9ede85da058c9870f5eebba2404cda146513153ffc3cfefa13cf9afb",
+      "after": {
+        "sentence": "What could they possibly ___ me if I have their permission to leave early?",
+        "translation": "我已經得到他們的同意可以先走，他們還能因為這件事怪我什麼？",
+        "reason": "What 代替被怪罪的那件事；原語序是 hold something against someone。",
+        "reviewedOptions": [
+          [
+            "praise",
+            "稱讚"
+          ],
+          [
+            "credit",
+            "歸功於"
+          ],
+          [
+            "thank",
+            "感謝"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "praise",
+            "稱讚",
+            "praise 是稱讚某人；若說稱讚某人做了什麼，通常用 praise someone for something。"
+          ],
+          [
+            "credit",
+            "歸功於",
+            "credit 是將功勞歸於某人，與因某事責怪人不同。"
+          ],
+          [
+            "thank",
+            "感謝",
+            "thank 是向某人道謝，不是對他有芥蒂。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count against:be-a-disadvantage-in-assessment",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4ca17d5181ee29fed13e420524faa1f5f4c51325665458ea876d531a02481ea2",
+      "after": {
+        "sentence": "The rules say an incomplete application loses five points. Will the missing certificate ___ my application?",
+        "translation": "規定寫著文件不齊要扣五分。少了那張證明，會對我的申請不利嗎？",
+        "reason": "文件不齊會扣分，因此少了證明是不利因素。",
+        "reviewedOptions": [
+          [
+            "help",
+            "有助於"
+          ],
+          [
+            "improve",
+            "改善"
+          ],
+          [
+            "support",
+            "支持"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "help",
+            "有助於",
+            "扣分是會讓申請不利，不是在幫忙。"
+          ],
+          [
+            "improve",
+            "改善",
+            "少了文件而被扣分，並不會改善申請結果。"
+          ],
+          [
+            "support",
+            "支持",
+            "規則沒有加分或給予支持，反而會扣分。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "for good measure:as-an-extra-precaution-or-addition",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f0ba9b9173b163ff5ba2d69856a13f6abce51576d4c900b436b3ca7bd3ec6933",
+      "after": {
+        "sentence": "My pen was still working, so I kept it and packed a spare ___ in case the ink ran out during the exam.",
+        "translation": "原本那支筆還能寫，我把它留著，又多帶一支備用，免得考到一半沒墨水。",
+        "reason": "原本那支還留著，多帶一支只是以防萬一。",
+        "reviewedOptions": [
+          [
+            "instead of the original one",
+            "用來取代原本那支"
+          ],
+          [
+            "without preparing for any problem",
+            "完全不為意外做準備"
+          ],
+          [
+            "to run out of ink sooner",
+            "為了讓墨水更快用完"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "instead of the original one",
+            "用來取代原本那支",
+            "原本的筆仍留著，所以新帶的這支不是拿來取代它。"
+          ],
+          [
+            "without preparing for any problem",
+            "完全不為意外做準備",
+            "說話者明說是怕考試時沒墨水，有為意外做準備。"
+          ],
+          [
+            "to run out of ink sooner",
+            "為了讓墨水更快用完",
+            "多帶筆是怕墨水用完，不是想加快耗掉墨水。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "under cover of:with-concealment-provided-by",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f8803583d59017c334ab34b28f22f3325af3b8e314afe25de59899ac0e6ae545",
+      "after": {
+        "sentence": "The fox moved ___ thick mist.",
+        "translation": "狐狸在濃霧的掩護下移動。",
+        "reason": "濃霧擋住視線，讓狐狸移動時不容易被看到。",
+        "reviewedOptions": [
+          [
+            "in full view during",
+            "在……期間被看得一清二楚"
+          ],
+          [
+            "without concealment during",
+            "在……期間毫無遮掩"
+          ],
+          [
+            "in the spotlight during",
+            "在……期間位於聚光燈下"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "in full view during",
+            "在……期間被看得一清二楚",
+            "濃霧遮住視線，狐狸並未在別人看得一清二楚的情況下移動。"
+          ],
+          [
+            "without concealment during",
+            "在……期間毫無遮掩",
+            "這裡有濃霧提供掩護，不是毫無遮掩。"
+          ],
+          [
+            "in the spotlight during",
+            "在……期間位於聚光燈下",
+            "題目沒有聚光燈，反而有霧擋住視線。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bring down the house:receive-loud-approval-from-an-audience",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c2459303fc692ecc181609534aa2f410f72b31057450b519ca0397c3d4ca871a",
+      "after": {
+        "sentence": "When the comedian finished the final story, the audience erupted in laughter and applause. That story was enough to ___.",
+        "translation": "喜劇演員講完最後一個故事，全場爆出笑聲和掌聲。光是這個故事就贏得滿堂喝采。",
+        "reason": "聽眾大笑又大聲鼓掌，表示演出獲得熱烈反應。",
+        "reviewedOptions": [
+          [
+            "be met with silence",
+            "只得到一片寂靜"
+          ],
+          [
+            "fall flat",
+            "未能引起反應"
+          ],
+          [
+            "draw no applause",
+            "毫無掌聲"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "be met with silence",
+            "只得到一片寂靜",
+            "觀眾笑了也鼓掌，不是一片寂靜。"
+          ],
+          [
+            "fall flat",
+            "未能引起反應",
+            "故事引起極熱烈的回應，不是冷場。"
+          ],
+          [
+            "draw no applause",
+            "毫無掌聲",
+            "題目明說有人鼓掌，不是毫無掌聲。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go on record:make-a-public-attributable-statement",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9d10c102b287c366f9e24ee9cfcc7e72db8fe31523d1ae30319cd98b6dc1d072",
+      "after": {
+        "sentence": "The director agreed to ___ as opposing the closure.",
+        "translation": "主管同意公開表明自己反對關閉。",
+        "reason": "go on record as opposing 表示正式表明反對，讓他人能引用或查到這個立場。題目不一定涉及記者。",
+        "reviewedOptions": [
+          [
+            "speak privately",
+            "私下說明"
+          ],
+          [
+            "keep her opinion to herself",
+            "把意見留在心裡"
+          ],
+          [
+            "make no public statement",
+            "不作公開說明"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "speak privately",
+            "私下說明",
+            "私下說明不會留下可公開歸屬的立場。"
+          ],
+          [
+            "keep her opinion to herself",
+            "把意見留在心裡",
+            "把意見留在心裡與正式表明反對不同。"
+          ],
+          [
+            "make no public statement",
+            "不作公開說明",
+            "此處同意公開留下反對立場，不是拒絕公開說明。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play:perform-music",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "12f7c189f880108d5810fdcaf15626f937c8a74c648aa69c57e9c32545e569e8",
+      "after": {
+        "sentence": "Could you ___ that tune on the piano a little more slowly, without looking at the music?",
+        "translation": "你可以不看樂譜，用鋼琴把那首曲子彈慢一點嗎？",
+        "reason": "on the piano 指用鋼琴演奏已知的旋律，不是操作播放器。",
+        "reviewedOptions": [
+          [
+            "compose",
+            "作曲"
+          ],
+          [
+            "hear",
+            "聽見"
+          ],
+          [
+            "play",
+            "播放音訊或影片"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "compose",
+            "作曲",
+            "曲子已經存在，要用鋼琴彈出來，不是重新創作。"
+          ],
+          [
+            "hear",
+            "聽見",
+            "聽旋律不會讓你在鋼琴上把它彈得慢一點。"
+          ],
+          [
+            "play",
+            "播放音訊或影片",
+            "此處要求當場在鋼琴上彈，不是將錄音或影片按下播放。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pleasant:enjoyable-or-friendly",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5373607a5bb887efbcf2bd4f56ce39fe0c01bf2652f5b031f7a18e7ed7ab17ab",
+      "after": {
+        "sentence": "There was a ___ breeze on deck; it cooled everyone down without making them cold.",
+        "translation": "甲板上有一陣舒服的微風，讓大家涼快下來，又不至於覺得冷。",
+        "reason": "微風吹來讓人舒服；不會冷到讓人不適。",
+        "reviewedOptions": [
+          [
+            "unpleasant",
+            "令人不快的"
+          ],
+          [
+            "noisy",
+            "吵鬧的"
+          ],
+          [
+            "uncomfortable",
+            "不舒適的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "unpleasant",
+            "令人不快的",
+            "大家吹了風覺得涼快，沒有覺得不愉快。"
+          ],
+          [
+            "noisy",
+            "吵鬧的",
+            "題目在說吹起來舒服，沒有說風聲很大。"
+          ],
+          [
+            "uncomfortable",
+            "不舒適的",
+            "微風既能降溫又不讓人覺得冷，因此不會不舒服。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "point:position-or-moment",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b2996df3dca2371cabe490cf6e22acb7b6cc3f658e73998329357926a9c862be",
+      "after": {
+        "sentence": "We turned back at the narrowest ___ in the trail.",
+        "translation": "我們在步道最窄的地方折返。",
+        "reason": "這裡指步道上最窄的那一處實體位置，不是時間點。",
+        "reviewedOptions": [
+          [
+            "tool",
+            "工具"
+          ],
+          [
+            "member",
+            "成員"
+          ],
+          [
+            "point",
+            "指向；指出方向"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "tool",
+            "工具",
+            "工具是用來做事的物件，題目說的是步道上的一處。"
+          ],
+          [
+            "member",
+            "成員",
+            "成員是群體中的人或項目，不是步道上的位置。"
+          ],
+          [
+            "point",
+            "指向；指出方向",
+            "此處的 point 是名詞，指具體位置，而不是做出指向的動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "point:scoring-unit",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bb101d69f5244a364ef7e1602ca21421ddd936fa2f174458b52aab4a7027402e",
+      "after": {
+        "sentence": "The team scored one ___ just before halftime.",
+        "translation": "球隊就在中場休息前拿下一分。",
+        "reason": "score a point 是比賽中拿一分，不限問答計分。",
+        "reviewedOptions": [
+          [
+            "minute",
+            "分鐘"
+          ],
+          [
+            "attempt",
+            "嘗試"
+          ],
+          [
+            "point",
+            "指向；指出方向"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "minute",
+            "分鐘",
+            "分鐘是時間單位；題目說球隊得分，不是在計時。"
+          ],
+          [
+            "attempt",
+            "嘗試",
+            "嘗試是出手或努力一次，不表示有得分。"
+          ],
+          [
+            "point",
+            "指向；指出方向",
+            "此處的 point 是名詞「一分」，不是指向某處的動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "positive:indicating-presence",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2540d3383fd24dff83782e1d54e71388a008db32f3d59d69e641a7eab9a24923",
+      "after": {
+        "sentence": "The test was ___ for traces of lead: the technician confirmed that the sample contained a small amount.",
+        "translation": "檢測驗出了微量鉛：技術人員確認樣本裡有少量的鉛。",
+        "reason": "技術人員確定驗到了鉛，因此這次檢測是陽性。",
+        "reviewedOptions": [
+          [
+            "negative",
+            "陰性的"
+          ],
+          [
+            "inconclusive",
+            "無確切結論的"
+          ],
+          [
+            "positive",
+            "正面的；樂觀的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "negative",
+            "陰性的",
+            "陰性表示依這次檢測未驗出目標，與已確認驗到鉛相反。"
+          ],
+          [
+            "inconclusive",
+            "無確切結論的",
+            "技術人員已確認樣本含鉛，不是沒有結論。"
+          ],
+          [
+            "positive",
+            "正面的；樂觀的",
+            "這裡不是對結果感到樂觀，而是說檢測確實驗到某個物質。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "possibly:perhaps-or-conceivably",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0410b1065eac74d5f0f6ba5e7afb4b1150b69ef86c5436c5bca268520e9c6b55",
+      "after": {
+        "sentence": "We don't know who sent the message or why; it was ___ sent by mistake.",
+        "translation": "我們不知道訊息是誰傳的，也不知道原因；可能是誤傳。",
+        "reason": "沒有足夠資訊確定原因；誤傳只是其中一種可能。",
+        "reviewedOptions": [
+          [
+            "certainly",
+            "確定地"
+          ],
+          [
+            "deliberately",
+            "故意地"
+          ],
+          [
+            "inevitably",
+            "無可避免地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "certainly",
+            "確定地",
+            "說話者並不確定，不能斷言一定是誤傳。"
+          ],
+          [
+            "deliberately",
+            "故意地",
+            "故意傳送與 by mistake（不小心傳送）矛盾。"
+          ],
+          [
+            "inevitably",
+            "無可避免地",
+            "沒有證據顯示這則訊息一定會誤傳、無法避免。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "potato:edible-tuber",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a24d55bbfd4699d6fd9518e84a71882247ba634ed17beb160f7bc9630922b832",
+      "after": {
+        "sentence": "Peel the ___ before mashing it with butter; the same starchy tuber can also be sliced to make French fries.",
+        "translation": "先把馬鈴薯削皮，再加奶油壓成泥；這種富含澱粉的塊莖也能切條做成薯條。",
+        "reason": "可削皮、壓泥，還能切條做薯條的澱粉質塊莖是馬鈴薯。",
+        "reviewedOptions": [
+          [
+            "lettuce",
+            "萵苣"
+          ],
+          [
+            "apple",
+            "蘋果"
+          ],
+          [
+            "mushroom",
+            "蘑菇"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lettuce",
+            "萵苣",
+            "萵苣是葉菜，不是可切成薯條的澱粉質塊莖。"
+          ],
+          [
+            "apple",
+            "蘋果",
+            "蘋果雖然可以去皮煮成泥，但它是水果，不是做薯條的塊莖。"
+          ],
+          [
+            "mushroom",
+            "蘑菇",
+            "蘑菇是真菌，不是能做成薯條的澱粉質塊莖。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pound:currency-unit",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9d1550e84818c451defa72610e96de2e17b633aa9dc3762081275eaf0f8f645a",
+      "after": {
+        "sentence": "A single ticket in London costs one ___; the price is printed as £1.",
+        "translation": "在倫敦，單張票要一英鎊，票價標示為 £1。",
+        "reason": "英國的 £ 是英鎊符號，所以 £1 代表一英鎊。",
+        "reviewedOptions": [
+          [
+            "dollar",
+            "美元"
+          ],
+          [
+            "yen",
+            "日圓"
+          ],
+          [
+            "pound",
+            "猛敲；反覆重擊"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "dollar",
+            "美元",
+            "美元通常用 $ 表示，題目寫的是 £。"
+          ],
+          [
+            "yen",
+            "日圓",
+            "日圓用 ¥ 表示，不是倫敦票價上的 £。"
+          ],
+          [
+            "pound",
+            "猛敲；反覆重擊",
+            "這裡是票價的貨幣單位，不是在說重複敲擊的動作。"
+          ]
+        ]
+      }
+    }
+  ]
+}
