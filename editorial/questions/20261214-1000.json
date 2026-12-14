@@ -1,0 +1,610 @@
+[
+  {
+    "id": "return-fare-price-of-a-round-trip-ticket-20261214-1000",
+    "senseId": "return fare:price-of-a-round-trip-ticket",
+    "meaning": {
+      "sentence": "The ___ includes the trip out on Tuesday and the journey home on Thursday, all on one ticket.",
+      "translation": "這個來回票價包含星期二去、星期四回，全都開在同一張票上。",
+      "reason": "一個票價同時涵蓋去程與回程。其他選項：single fare：兩段路都包含在票價內，不是一段；seat reservation fee：費用買到往返交通，而非只保留座位；baggage charge：問題是旅客兩程的車錢，不是行李。"
+    },
+    "cloze": {
+      "sentence": "At the station, I asked for the ___ because the price on the sign covered only the outward journey.",
+      "translation": "車站的牌子只標了去程價格，所以我問了來回票價。",
+      "reason": "outward journey 是去程，詢問的則是含回程的價格。其他選項：single fare：要確認的是去回合計，不是只買去程；seat reservation fee：櫃台比較的是整段來回行程，不是加價保留座位；baggage charge：即使不帶行李也要知道來回交通的費用。"
+    },
+    "other": [
+      [
+        "single fare",
+        "單程票價"
+      ],
+      [
+        "seat reservation fee",
+        "座位預訂費"
+      ],
+      [
+        "baggage charge",
+        "行李費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "peak-hour-time-when-a-service-or-place-is-busiest-20261214-1000",
+    "senseId": "peak hour:time-when-a-service-or-place-is-busiest",
+    "meaning": {
+      "sentence": "The ferry runs extra trips during the morning ___ because so many workers cross at the same time.",
+      "translation": "許多上班族同一時間渡河，渡輪因此在早上尖峰時段加開班次。",
+      "reason": "需求集中，所以在最繁忙的時段加班。其他選項：off-peak period：七點半搭車需求最大，不是需求比較低的時段；maintenance window：多人上班搭車是加班次的原因，不是維修；last departure：為應付人潮而加開多班，不是在說當日最後一班。"
+    },
+    "cloze": {
+      "sentence": "At 7:30, every carriage is full of commuters; traveling before that ___ is usually quieter.",
+      "translation": "七點半每節車廂都擠滿通勤的人；避開那個尖峰時段早點搭車，通常沒那麼擠。",
+      "reason": "通勤車廂全滿，指出客流最密集的時段。其他選項：off-peak period：最忙的正是早上通勤時段，不是離峰；maintenance window：擁擠來自通勤需求，不是例行維修；last departure：七點半是早上，不是一天中最後一班車。"
+    },
+    "other": [
+      [
+        "off-peak period",
+        "離峰時段"
+      ],
+      [
+        "maintenance window",
+        "維護時段"
+      ],
+      [
+        "last departure",
+        "末班車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "pick-up-point-designated-place-to-collect-person-or-item-20261214-1000",
+    "senseId": "pick-up point:designated-place-to-collect-person-or-item",
+    "meaning": {
+      "sentence": "The driver texted a photo of the ___, the exact spot by the clock where the minibus would collect us.",
+      "translation": "司機傳來接送地點的照片，說小巴會在時鐘旁那個位置接我們。",
+      "reason": "collect us 表示車在那裡接人。其他選項：drop-off point：要在這裡上車，而不是抵達後下車；ticket counter：定位是為了搭上接駁車，不是購票；waiting room：小巴會在指定位子接人，不只提供等候空間。"
+    },
+    "cloze": {
+      "sentence": "The message gives the shop counter as your ___; show the code there to collect the parcel.",
+      "translation": "訊息說商店櫃台是領取地點，到那裡出示代碼就能把包裹領走。",
+      "reason": "在指定櫃台出示代碼取貨，並不是在那裡寄件。其他選項：drop-off point：要到櫃台領走包裹，而不是交件；ticket counter：寄來的是領取通知，不是購票資訊；waiting room：櫃台用來領包裹，不是讓人候車。"
+    },
+    "other": [
+      [
+        "drop-off point",
+        "下車或送達地點"
+      ],
+      [
+        "ticket counter",
+        "售票櫃台"
+      ],
+      [
+        "waiting room",
+        "候車室"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "come-into-effect-begin-to-apply-as-a-rule-20261214-1000",
+    "senseId": "come into effect:begin-to-apply-as-a-rule",
+    "meaning": {
+      "sentence": "The library board has approved the changes; they ___ on the first of May, when the new borrowing limits start.",
+      "translation": "圖書館理事會已核准調整，新的借閱上限從五月一日開始生效。",
+      "reason": "五月一日開始適用，不是核准或提案本身。其他選項：be repealed：新規定要開始適用，並非撤銷；be put on hold：有明確起算日，並沒有延後；be proposed：通過後已排定實施日期，不只在提議階段。"
+    },
+    "cloze": {
+      "sentence": "The new parking rates ___ this Saturday, so everyone arriving that day will pay the updated amount.",
+      "translation": "新的停車費率本週六開始生效，當天到場就要照新費率付費。",
+      "reason": "當天開始向所有人收取新的金額。其他選項：be repealed：新的費用開始計收，不是取消規定；be put on hold：週末就採用新費率，不是先暫停；be proposed：顧客當天起要實付新費率，不是尚待討論。"
+    },
+    "other": [
+      [
+        "be repealed",
+        "被撤銷"
+      ],
+      [
+        "be put on hold",
+        "暫緩實施"
+      ],
+      [
+        "be proposed",
+        "被提議"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "there-is-no-getting-around-it-acknowledge-an-unavoidable-fact-20261214-1000",
+    "senseId": "there is no getting around it:acknowledge-an-unavoidable-fact",
+    "meaning": {
+      "sentence": "All the copies show the wrong address, and ___: we'll have to print them again.",
+      "translation": "每一份地址都印錯了，這件事沒法迴避，只能全部重印。",
+      "reason": "每份都錯且必須重印，沒有跳過這一步的辦法。其他選項：there is an easy way out：每一份都得重印，沒有簡單的替代做法；there is no reason to worry：原印件全有錯誤，問題確實需要處理；there is nothing left to do：全部重印還沒完成。"
+    },
+    "cloze": {
+      "sentence": "The permit is required even if we move the event, so ___; someone has to apply before Friday.",
+      "translation": "就算活動改期還是需要許可，所以這件事躲不掉，得有人在星期五前申請。",
+      "reason": "改活動日期也不能省去申請。其他選項：there is an easy way out：就算換日期也不會解除規定；there is no reason to worry：要求仍須達成，不是可以放心不管；there is nothing left to do：仍有必要申請的工作要做。"
+    },
+    "other": [
+      [
+        "there is an easy way out",
+        "有簡單的脫身辦法"
+      ],
+      [
+        "there is no reason to worry",
+        "沒有理由擔心"
+      ],
+      [
+        "there is nothing left to do",
+        "沒有剩下的事可做"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "scope-out-look-over-a-place-before-making-plans-20261214-1000",
+    "senseId": "scope out:look-over-a-place-before-making-plans",
+    "meaning": {
+      "sentence": "Can we ___ the new meeting room before committing, to see if there's a clear path for wheelchairs?",
+      "translation": "我們答應使用前能先去看一下新會議室，確認輪椅能順利進出嗎？",
+      "reason": "先到場確認空間和動線，再決定。其他選項：turn down：是在判斷場地條件，還沒有拒絕；book：勘查是訂位以前的步驟，題目說還未承諾；clear out：要看看動線，沒有要搬空任何物品。"
+    },
+    "cloze": {
+      "sentence": "We should ___ the service yard first so we know where to unload the tables on Saturday.",
+      "translation": "我們應該先去後方作業區看看，才知道星期六要在哪裡卸下桌子。",
+      "reason": "先到現場找出卸貨位置。其他選項：turn down：先看現場不是謝絕這個工作；book：此刻要先找合適的位置，不是預約場地；clear out：目的是找進入口，不是清除器材。"
+    },
+    "other": [
+      [
+        "turn down",
+        "拒絕"
+      ],
+      [
+        "book",
+        "預訂"
+      ],
+      [
+        "clear out",
+        "清空"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "mean-well-have-good-intentions-even-when-the-result-is-unhelpful-20261214-1000",
+    "senseId": "mean well:have-good-intentions-even-when-the-result-is-unhelpful",
+    "meaning": {
+      "sentence": "People can ___ and still create a mess, as our neighbor did when he sorted the papers without knowing their order.",
+      "translation": "有些人是出於好意，卻還是會把事情弄亂；像鄰居不清楚順序就幫我們整理文件。",
+      "reason": "意圖是幫忙，即使不知情導致壞結果。其他選項：show off：他想幫忙整理，不是在展現自己；mean harm：他不知道自己弄亂順序，並非故意；take over：重點是出發點好但結果不理想，不是掌控整個工作。"
+    },
+    "cloze": {
+      "sentence": "I know you ___, but labeling the folders before we agree on categories makes the work harder.",
+      "translation": "我知道你是好意，但還沒確定分類就先貼標籤，反而讓大家更難做事。",
+      "reason": "肯定對方出發點，而非肯定做法。其他選項：show off：她只是想分擔工作，沒有炫耀的線索；mean harm：她以為自己是在幫忙，而不是想造成麻煩；take over：她是想幫忙，不是來接管小組的任務。"
+    },
+    "other": [
+      [
+        "show off",
+        "炫耀"
+      ],
+      [
+        "mean harm",
+        "存心傷害"
+      ],
+      [
+        "take over",
+        "接手掌控"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "reading-corner-small-area-set-aside-for-reading-20261214-1000",
+    "senseId": "reading corner:small-area-set-aside-for-reading",
+    "meaning": {
+      "sentence": "The classroom has a ___ with two cushions and a basket of books for children to read on their own.",
+      "translation": "教室裡有個閱讀角，放了兩個坐墊和一籃書，讓小朋友自己讀。",
+      "reason": "書和坐墊把一小區規劃成供人閱讀的地方。其他選項：front desk：描述的是坐著看書的小區域，不是辦理登記的地方；playground：有書和坐墊給兒童閱讀，不是戶外遊戲設施；storage closet：留下坐位與讀物是給人使用，不是單純儲存。"
+    },
+    "cloze": {
+      "sentence": "Near the library window, we plan to set up a ___ where families can sit and share a story.",
+      "translation": "我們打算在圖書館窗邊布置閱讀角，讓家人坐下來一起讀故事。",
+      "reason": "窗邊特地留了一小區供坐下共讀。其他選項：front desk：要布置的是安靜讀書區，不是服務台；playground：空間在圖書館窗邊，用途是讀故事；storage closet：有採光與椅子供人讀書，不是關起來放雜物。"
+    },
+    "other": [
+      [
+        "front desk",
+        "櫃台"
+      ],
+      [
+        "playground",
+        "遊戲場"
+      ],
+      [
+        "storage closet",
+        "儲藏間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "floor-mat-piece-of-material-laid-down-to-protect-the-floor-20261214-1000",
+    "senseId": "floor mat:piece-of-material-laid-down-to-protect-the-floor",
+    "meaning": {
+      "sentence": "Leave the wet boots on the ___ by the entrance so the water won't run across the tiles.",
+      "translation": "把溼靴子留在入口的腳踏墊上，水就不會流得到處都是。",
+      "reason": "靴子放在地上鋪的一塊墊子上。其他選項：tablecloth：放在腳下吸水，不是鋪在桌面；bath towel：固定鋪在入口讓人擦鞋，不是洗澡後擦身；doorstop：題幹重點是攔水和泥，不是把門固定住。"
+    },
+    "cloze": {
+      "sentence": "A thick ___ under the workbench protects the ground when a metal tool slips out of your hand.",
+      "translation": "工作檯下的厚地墊能在金屬工具滑落時保護地面。",
+      "reason": "鋪在地上用來隔開工具和地板。其他選項：tablecloth：工具掉到地上，需要墊住地面而非桌面；bath towel：要常鋪在工作區保護地板，不是拿來擦身；doorstop：門擋不能墊住整塊工作區地面。"
+    },
+    "other": [
+      [
+        "tablecloth",
+        "桌布"
+      ],
+      [
+        "bath towel",
+        "浴巾"
+      ],
+      [
+        "doorstop",
+        "門擋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "name-tag-label-on-clothing-showing-your-name-20261214-1000",
+    "senseId": "name tag:label-on-clothing-showing-your-name",
+    "meaning": {
+      "sentence": "Each volunteer wore a ___ on their shirt so visitors could address them by their first name.",
+      "translation": "每位志工都在上衣戴了名牌，來賓可以直接叫他們的名字。",
+      "reason": "佩戴的物件顯示個人姓名。其他選項：price sticker：貼紙要讓人知道志工的名字，不是商品價格；door sign：佩戴在胸前的是人名，不是門上的資訊；entry ticket：目的為介紹自己，而非確認入場資格。"
+    },
+    "cloze": {
+      "sentence": "At the workshop, Dan lost the small ___ with his name on it and asked for another before meeting the group.",
+      "translation": "丹在工作坊弄丟了寫有自己名字的小名牌，和大家見面前又要了一個。",
+      "reason": "要補的是讓其他人知道他名字的標籤。其他選項：price sticker：它供人認出佩戴者，不是標示價錢；door sign：姓名寫在隨身配戴的牌上，不是貼在門上；entry ticket：丟了會使人不知道他叫什麼，不是不能進場。"
+    },
+    "other": [
+      [
+        "price sticker",
+        "標價貼紙"
+      ],
+      [
+        "door sign",
+        "門牌或門上告示"
+      ],
+      [
+        "entry ticket",
+        "入場券"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "check-with-someone-ask-a-person-to-confirm-or-give-permission-20261214-1000",
+    "senseId": "check with someone:ask-a-person-to-confirm-or-give-permission",
+    "meaning": {
+      "sentence": "Before moving the shelves, please ___ who has permission to approve changes to this room.",
+      "translation": "搬架子前，請先找有權核准這間房間變動的人確認一下。",
+      "reason": "向能核准的人取得確認。其他選項：avoid asking anyone：題目要求向負責人確認；decide on your own：得先有許可，不能自行決定；tell everyone afterward：要先確認才能搬動，不是搬完通知。"
+    },
+    "cloze": {
+      "sentence": "We should ___ from the rehearsal team before we print the new arrival time on every pass.",
+      "translation": "在每張通行證上印新到場時間以前，我們應該先問排練組的人確認。",
+      "reason": "印製前找知道狀況的人確認資訊。其他選項：avoid asking anyone：先問知道安排的人，不是閉口不問；decide on your own：提出前應該找對方確認，不是自己判斷；tell everyone afterward：問清時間要在印之前，不是印完再告知。"
+    },
+    "other": [
+      [
+        "avoid asking anyone",
+        "避免問任何人"
+      ],
+      [
+        "decide on your own",
+        "自己決定"
+      ],
+      [
+        "tell everyone afterward",
+        "事後通知所有人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "pull-rank-use-a-higher-position-to-get-your-way-20261214-1000",
+    "senseId": "pull rank:use-a-higher-position-to-get-your-way",
+    "meaning": {
+      "sentence": "Instead of listening to the objections, the supervisor chose to ___ and told us his title gave him the final say.",
+      "translation": "主管不肯聽異議，反而仗著職位要求照辦，說自己的頭銜給了他最後決定權。",
+      "reason": "靠職位高低壓過別人的意見。其他選項：ask for a vote：他不用表決，直接用職權要求照辦；request a favor：不是可以拒絕的請託，而是靠職位發令；step aside：他以較高職位干預，並沒有退讓。"
+    },
+    "cloze": {
+      "sentence": "She could ___ and use her position to move our booking, but she agreed to leave the schedule alone.",
+      "translation": "她本來可以仗著職位改掉我們的預約，但她同意不動時程。",
+      "reason": "用上級身分要求更動，而不是跟大家協商。其他選項：ask for a vote：原安排不是用投票改掉的；request a favor：對方不是單純請人幫忙，而是用職位施壓；step aside：上級改掉既定安排，不是把決策交回原班人馬。"
+    },
+    "other": [
+      [
+        "ask for a vote",
+        "提議表決"
+      ],
+      [
+        "request a favor",
+        "請人幫忙"
+      ],
+      [
+        "step aside",
+        "退讓；讓出位置"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "price-oneself-out-of-the-market-charge-so-much-that-customers-go-elsewhere-20261214-1000",
+    "senseId": "price oneself out of the market:charge-so-much-that-customers-go-elsewhere",
+    "meaning": {
+      "sentence": "It is possible to ___ by charging so much for an ordinary delivery that customers simply use another service.",
+      "translation": "一般配送如果收得太貴，顧客乾脆找別家，店家就可能因為定價失去市場競爭力。",
+      "reason": "定價過高導致顧客改用可替代的服務。其他選項：cut prices to stay competitive：問題源自價格太高，不是降價；attract a wider range of customers：顧客選替代品，客群反而縮小；win business through better service：服務沒有改善，客人因高價格流失。"
+    },
+    "cloze": {
+      "sentence": "Without a clear reason for charging double what nearby sellers charge, it is easy to ___ and lose even regular buyers.",
+      "translation": "如果沒有明確理由，開價卻是附近店家的兩倍，很容易就因價格失去市場，連常客都跑了。",
+      "reason": "overpricing 造成原有買家流失。其他選項：cut prices to stay competitive：同類產品一樣，自己卻定得遠高於同行；attract a wider range of customers：高價讓常客離開，不是讓市場變廣；win business through better service：此處差異是價格，沒有說服務品質更好。"
+    },
+    "other": [
+      [
+        "cut prices to stay competitive",
+        "降價維持競爭力"
+      ],
+      [
+        "attract a wider range of customers",
+        "吸引更多不同客群"
+      ],
+      [
+        "win business through better service",
+        "靠更好的服務贏得生意"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "portfolio-range-of-investments-held-by-a-person-or-organization-20261214-1000",
+    "senseId": "portfolio:range-of-investments-held-by-a-person-or-organization",
+    "meaning": {
+      "sentence": "Her investment ___ includes a bond fund and some shares, with a little cash left over between purchases.",
+      "translation": "她的投資組合有債券基金和一些股票，另外也留了一點現金，方便在兩次買進之間調度。",
+      "reason": "多種資產共同組成持有人的投資組合。其他選項：payroll：持有的是存款與債券，不是員工薪資；shopping basket：存款或債券不是購物車裡待買的商品；collection of work：此處是持有股票等資產，不是展示作品。"
+    },
+    "cloze": {
+      "sentence": "Rather than placing all the fund's money in one company, the manager built a ___ of shares in ten different businesses.",
+      "translation": "經理沒有把基金的錢全投入一家公司，而是用十家不同公司的股票組成投資組合。",
+      "reason": "持有不同公司的股份所形成的整體。其他選項：payroll：基金範圍指所持股份，不是發薪資料；shopping basket：十種股份是長期持有的投資，不是當次購物；collection of work：此處是持有股票等資產，不是展示作品。"
+    },
+    "other": [
+      [
+        "payroll",
+        "薪資名冊；薪資支出"
+      ],
+      [
+        "shopping basket",
+        "購物籃；準備結帳的商品"
+      ],
+      [
+        "collection of work",
+        "作品集"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "loom-machine-used-for-weaving-thread-into-cloth-20261214-1000",
+    "senseId": "loom:machine-used-for-weaving-thread-into-cloth",
+    "meaning": {
+      "sentence": "The guide used a wooden ___ to weave a narrow strip, passing the blue thread across the long threads many times.",
+      "translation": "導覽員用木製織布機織出一條窄布帶，讓藍線一遍一遍穿過縱向的線。",
+      "reason": "橫線與縱線交織成布是這種機具的用途。其他選項：spinning wheel：線已經準備好，機具是把不同方向的線織成布；sewing machine：沒有兩片已織好的布要縫合，是在編織新的布；tower：現場說的是把線織成布的機器，不是事物赫然出現或迫近。"
+    },
+    "cloze": {
+      "sentence": "The yellow stripes in this fabric were woven on a ___, not painted onto the cloth afterward.",
+      "translation": "布上的黃色條紋是在織布機上織出來的，不是事後塗上去的。",
+      "reason": "條紋是織進布料的，使用的是織布機。其他選項：spinning wheel：任務是完成布料，不是先把纖維紡成線；sewing machine：布上的條紋由交錯的線織成，不是把布片縫起來；tower：現場說的是把線織成布的機器，不是事物赫然出現或迫近。"
+    },
+    "other": [
+      [
+        "spinning wheel",
+        "紡紗輪"
+      ],
+      [
+        "sewing machine",
+        "縫紉機"
+      ],
+      [
+        "tower",
+        "赫然聳立"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "freight-carry-goods-for-payment-by-transport-20261214-1000",
+    "senseId": "freight:carry-goods-for-payment-by-transport",
+    "meaning": {
+      "sentence": "We will ___ the boxed display cases to the next city by rail instead of trying to fit them into the passenger van.",
+      "translation": "我們會用鐵路貨運把裝箱的展示櫃送到下一座城市，不會硬塞進載人的廂型車。",
+      "reason": "by rail 並指成批商品，說明是貨運。其他選項：carry by hand：所指的是送往另一個城市的整段貨運，不是人工搬著走；put on display：東西會被送到展館，尚未擺出來；cargo：空格是表示承運貨品的動作，不是所運的貨物本身。"
+    },
+    "cloze": {
+      "sentence": "The equipment is too heavy for us to carry, so the supplier will ___ it by truck to the port tomorrow.",
+      "translation": "器材太重，我們搬不動，供應商明天會用卡車把它以貨運送到港口。",
+      "reason": "有安排車輛來運貨，不是由收貨人隨身搬送。其他選項：carry by hand：設備太重，安排的是卡車，不是手提；put on display：明早由卡車送去港口，不是拿來展示；cargo：空格是表示承運貨品的動作，不是所運的貨物本身。"
+    },
+    "other": [
+      [
+        "carry by hand",
+        "用手拿或搬"
+      ],
+      [
+        "put on display",
+        "陳列展示"
+      ],
+      [
+        "cargo",
+        "運送的貨物"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "pay-at-the-door-pay-for-entry-when-arriving-at-the-venue-20261214-1000",
+    "senseId": "pay at the door:pay-for-entry-when-arriving-at-the-venue",
+    "meaning": {
+      "sentence": "If you miss the online sale, you can ___ at the hall; a volunteer takes cash just inside the entrance.",
+      "translation": "如果錯過線上售票，可以到會場入口付費；門內有志工收現金。",
+      "reason": "入口現場有收款人，表示抵達後才付。其他選項：reserve without paying：入口會付費，不是單純留位；request a refund：這是買入場資格，不是退回款項；buy online in advance：先前沒電腦付款，也能在抵達時買票。"
+    },
+    "cloze": {
+      "sentence": "The school has no online ticket service for the play, so please bring cash and ___ when you arrive.",
+      "translation": "學校的戲劇演出沒有線上售票，請帶現金，到場後在入口付費。",
+      "reason": "when you arrive 配帶現金，明確說不是預購。其他選項：reserve without paying：不必先付款，但進門時要結帳；request a refund：收費處會向來賓取款，不是退款；buy online in advance：題幹說沒有線上售票服務。"
+    },
+    "other": [
+      [
+        "reserve without paying",
+        "只預約不付錢"
+      ],
+      [
+        "request a refund",
+        "申請退款"
+      ],
+      [
+        "buy online in advance",
+        "事先上網購票"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "charter-hire-a-vehicle-for-exclusive-use-20261214-1000",
+    "senseId": "charter:hire-a-vehicle-for-exclusive-use",
+    "meaning": {
+      "sentence": "The evening trains were canceled, so the school had to ___ a coach just for its two teams.",
+      "translation": "晚上的列車停駛了，學校只好包租一輛巴士，專門載兩支校隊。",
+      "reason": "just for its two teams 指整車供特定團體使用。其他選項：resell：學校要暫包車使用，不是賣掉任何車；repair：無車可搭要另包一輛，沒有車故障；founding document：有付費獨用交通工具的動作，不是組織章程。"
+    },
+    "cloze": {
+      "sentence": "The group plans to ___ a boat for the morning, paying the owner to carry only their group across the lake.",
+      "translation": "這個團體打算早上包船，付錢請船主只載他們這一團到湖對岸。",
+      "reason": "付費獨用整艘船的特定時段。其他選項：resell：團體向船主取得一趟使用權，不是轉賣；repair：談的是租用一段時間，不是請人維修；founding document：有付費獨用交通工具的動作，不是組織章程。"
+    },
+    "other": [
+      [
+        "resell",
+        "轉售"
+      ],
+      [
+        "repair",
+        "修理"
+      ],
+      [
+        "founding document",
+        "章程；組織的正式權責文件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  },
+  {
+    "id": "neutral-gear-position-that-does-not-drive-the-wheels-20261214-1000",
+    "senseId": "neutral:gear-position-that-does-not-drive-the-wheels",
+    "meaning": {
+      "sentence": "Put the van in ___ before pushing it by hand so the engine will not drive the wheels.",
+      "translation": "用手推廂型車以前，先打到空檔，這樣引擎就不會帶動車輪。",
+      "reason": "手推時車輪不由引擎帶動。其他選項：reverse：要向前用手推，不是用倒車檔提供動力；park：需要能推動，停車檔會限制移動；impartial：題中是車子的空檔，不是對事情持中立立場。"
+    },
+    "cloze": {
+      "sentence": "The instructor shifted into ___ to let the car roll gently without any drive from the engine.",
+      "translation": "教練打到空檔，讓車不靠引擎帶動就能緩緩滑行。",
+      "reason": "不傳遞引擎動力，仍讓車輪能滾動。其他選項：reverse：輪組可自由轉動，沒有倒車動力；park：發動機未連動車輪但車輪要自由滾動，並沒有鎖住；impartial：題中是車子的空檔，不是對事情持中立立場。"
+    },
+    "other": [
+      [
+        "reverse",
+        "倒車檔"
+      ],
+      [
+        "park",
+        "停車檔"
+      ],
+      [
+        "impartial",
+        "中立的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "71c3c25656078aef4edf5d1b40055a46315663a1"
+    }
+  }
+]
