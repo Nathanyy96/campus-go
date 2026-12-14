@@ -1,0 +1,930 @@
+[
+  {
+    "id": "bulk-bin-self-serve-container-for-goods-sold-by-weight-20261214-1400",
+    "senseId": "bulk bin:self-serve-container-for-goods-sold-by-weight",
+    "meaning": {
+      "sentence": "At the market, we took dried beans from a ___ and paid for only the amount we put in our bag.",
+      "translation": "在市場，我們從散裝取貨桶舀乾豆，只付自己裝進袋裡的那一份。",
+      "reason": "語境指「散裝取貨桶；讓顧客自取秤重商品的容器」。其他選項：return cart：豆子是讓客人自行舀取購買，不是退回的貨；display fridge：從容器舀取乾豆，不是開冷藏櫃取出商品；donation box：顧客按取走的豆子份量付款，沒捐東西。"
+    },
+    "cloze": {
+      "sentence": "The sign on the ___ asks shoppers to close the clear lid after scooping out the cereal they want to weigh.",
+      "translation": "散裝取貨桶上的告示請顧客舀出要秤重的穀片後，把透明蓋蓋好。",
+      "reason": "語境指「散裝取貨桶；讓顧客自取秤重商品的容器」。其他選項：return cart：輸送退貨的推車不提供自取秤重商品；display fridge：告示說的是舀穀片後蓋上桶蓋，不是保持冷藏；donation box：要買秤重穀片，不是把東西捐進箱內。"
+    },
+    "other": [
+      [
+        "return cart",
+        "退貨推車"
+      ],
+      [
+        "display fridge",
+        "冷藏展示櫃"
+      ],
+      [
+        "donation box",
+        "捐物箱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "by-the-pound-sold-or-priced-for-each-pound-of-weight-20261214-1400",
+    "senseId": "by the pound:sold-or-priced-for-each-pound-of-weight",
+    "meaning": {
+      "sentence": "The shop sells cherries ___, so your total depends on how many pounds you pick.",
+      "translation": "店裡的櫻桃按磅計價，總價要看你挑了幾磅。",
+      "reason": "語境指「按磅計；每磅計價」。其他選項：by the dozen：收費基準是幾磅，不是幾組十二個；by the case：挑多少秤多少，沒按整箱結帳；by the hour：當場買水果，沒有依時間計費。"
+    },
+    "cloze": {
+      "sentence": "I asked if the loose potatoes were priced ___ because the sticker showed a dollar amount next to “lb.”",
+      "translation": "我問散裝馬鈴薯是不是按磅計價，因為標籤的美元金額旁邊寫著「lb」。",
+      "reason": "語境指「按磅計；每磅計價」。其他選項：by the dozen：「lb」是重量單位，不是十二個一組；by the case：問的是散裝商品按重量計費，不是整箱買；by the hour：每單位重量有價格，不是在買使用時數。"
+    },
+    "other": [
+      [
+        "by the dozen",
+        "按打計算"
+      ],
+      [
+        "by the case",
+        "按箱計算"
+      ],
+      [
+        "by the hour",
+        "按小時計算"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "net-weight-weight-of-contents-not-including-packaging-20261214-1400",
+    "senseId": "net weight:weight-of-contents-not-including-packaging",
+    "meaning": {
+      "sentence": "The ___ on the tin gives the weight of the biscuits alone, without the tin or the paper inside it.",
+      "translation": "鐵盒標示的淨重只算餅乾，不含盒子和裡面的紙。",
+      "reason": "語境指「淨重；不含外包裝的重量」。其他選項：gross weight：題目明說不含包裝，毛重則包含；unit price：盒上這個數字說的是重量而不是錢；serving size：算的是盒內所有餅乾，不是一次吃的份量。"
+    },
+    "cloze": {
+      "sentence": "To compare how much tea I was actually getting, I read the ___ rather than weighing each closed package.",
+      "translation": "為了比較實際買到多少茶葉，我看了淨重，沒有把整包沒拆封的茶秤下去。",
+      "reason": "語境指「淨重；不含外包裝的重量」。其他選項：gross weight：整包秤下去會把包材一起算進去；unit price：問題是實際茶葉多重，不是每單位多少錢；serving size：要比整份商品，不是建議每次用多少茶葉。"
+    },
+    "other": [
+      [
+        "gross weight",
+        "毛重"
+      ],
+      [
+        "unit price",
+        "單位價格"
+      ],
+      [
+        "serving size",
+        "一份食用量"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "fruit-tray-tray-holding-fruit-for-serving-20261214-1400",
+    "senseId": "fruit tray:tray-holding-fruit-for-serving",
+    "meaning": {
+      "sentence": "The ___ came with slices of pear and orange in separate sections and little forks for guests.",
+      "translation": "水果拼盤分格排著梨片、柳橙片，附小叉子讓客人取用。",
+      "reason": "語境指「水果拼盤；盛放切好水果供人取用的盤子或整份水果」。其他選項：cheese board：分格放的是梨和柳橙，沒看到起司；bread basket：盤裡排的是切好的水果，不是麵包；soup bowl：客人用小叉取切片，沒有湯。"
+    },
+    "cloze": {
+      "sentence": "On the buffet table, the ___ ran out of melon first, even though it still had plenty of berries.",
+      "translation": "自助餐檯的水果拼盤最先被拿光的是瓜果，莓果倒還剩很多。",
+      "reason": "語境指「水果拼盤；盛放切好水果供人取用的盤子或整份水果」。其他選項：cheese board：被取用的是多種水果，不是不同起司；bread basket：瓜果和莓果都不是麵包籃裡的主食；soup bowl：桌上是盛多樣水果的拼盤，不是裝液體的碗。"
+    },
+    "other": [
+      [
+        "cheese board",
+        "起司拼盤"
+      ],
+      [
+        "bread basket",
+        "麵包籃"
+      ],
+      [
+        "soup bowl",
+        "湯碗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "melon-baller-small-scoop-for-cutting-round-balls-of-melon-20261214-1400",
+    "senseId": "melon baller:small-scoop-for-cutting-round-balls-of-melon",
+    "meaning": {
+      "sentence": "To decorate the dessert cups, Jen dipped a ___ into the melon and twisted it to lift out even little spheres.",
+      "translation": "珍把挖球器伸進瓜肉裡轉了一下，挖出大小相近的小圓球，裝飾甜點杯。",
+      "reason": "語境指「挖球器；把瓜果挖成小圓球的工具」。其他選項：sieve：轉動工具從瓜肉挖圓球，不是在濾東西；bread knife：鋸齒刀切片，不能一轉就挖出小圓球；vegetable peeler：工作在瓜肉裡，不是刮掉外皮。"
+    },
+    "cloze": {
+      "sentence": "Scoop the chilled watermelon with a ___ rather than slicing it if you want round pieces for the drinks.",
+      "translation": "如果想在飲料裡放圓形西瓜球，就用挖球器挖冷藏西瓜，不要切片。",
+      "reason": "語境指「挖球器；把瓜果挖成小圓球的工具」。其他選項：sieve：篩網不能挖出成形瓜球；bread knife：題目特別不要切片，要挖出圓球；vegetable peeler：削皮器能削薄片，無法挖完整小球。"
+    },
+    "other": [
+      [
+        "sieve",
+        "篩網"
+      ],
+      [
+        "bread knife",
+        "麵包刀"
+      ],
+      [
+        "vegetable peeler",
+        "削皮器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "apple-corer-tool-for-removing-an-apple-core-20261214-1400",
+    "senseId": "apple corer:tool-for-removing-an-apple-core",
+    "meaning": {
+      "sentence": "The tubular blade of the ___ cut around the seeds and lifted the tough center out in one piece.",
+      "translation": "蘋果去芯器的圓筒刀刃沿籽周圍切下，把硬的果芯整段抽出來。",
+      "reason": "語境指「蘋果去芯器；挖掉蘋果中間果芯的工具」。其他選項：fruit peeler：刀刃伸到中間取芯，不只是在外面削皮；nutcracker：要取出蘋果中間的芯，不是夾開堅果硬殼；lemon squeezer：硬芯被整段抽出，沒有把果肉壓成汁。"
+    },
+    "cloze": {
+      "sentence": "Push the ___ straight down through the middle before cutting the apple into rings.",
+      "translation": "先用蘋果去芯器從正中央直直壓下，再把蘋果切成圓圈。",
+      "reason": "語境指「蘋果去芯器；挖掉蘋果中間果芯的工具」。其他選項：fruit peeler：削外皮不會挖空中間以便切出圓圈；nutcracker：需要可以穿過果實中央的工具，不是夾鉗；lemon squeezer：這裡要保留完整蘋果以便切圈，不是擠汁。"
+    },
+    "other": [
+      [
+        "fruit peeler",
+        "削果皮器"
+      ],
+      [
+        "nutcracker",
+        "胡桃鉗"
+      ],
+      [
+        "lemon squeezer",
+        "檸檬擠汁器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "citrus-juicer-tool-for-squeezing-juice-from-citrus-fruit-20261214-1400",
+    "senseId": "citrus juicer:tool-for-squeezing-juice-from-citrus-fruit",
+    "meaning": {
+      "sentence": "The cook pressed half a grapefruit onto the ridged cone of a ___ until the juice ran into the bowl.",
+      "translation": "廚師把半顆葡萄柚壓在柑橘榨汁器有稜角的錐頭上，直到果汁流進碗裡。",
+      "reason": "語境指「柑橘榨汁器；用來榨柳橙、檸檬等果汁的工具」。其他選項：garlic press：錐頭是用來榨半顆柑橘，不是壓蒜瓣；box grater：果汁因擠壓流出，而非把食物刨成細絲；coffee filter：需要先把果汁從果肉擠出，不是只過濾。"
+    },
+    "cloze": {
+      "sentence": "I borrowed a ___ to squeeze fresh lime juice for the dressing without getting seeds in it.",
+      "translation": "我借了柑橘榨汁器，擠新鮮萊姆汁做淋醬，又不讓籽掉進去。",
+      "reason": "語境指「柑橘榨汁器；用來榨柳橙、檸檬等果汁的工具」。其他選項：garlic press：要的是無籽萊姆汁，不是蒜泥；box grater：題目要榨汁，不是刨水果皮或起司；coffee filter：濾紙無法把萊姆榨成汁。"
+    },
+    "other": [
+      [
+        "garlic press",
+        "壓蒜器"
+      ],
+      [
+        "box grater",
+        "立式刨絲器"
+      ],
+      [
+        "coffee filter",
+        "咖啡濾紙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "garden-twine-string-used-to-tie-and-support-plants-20261214-1400",
+    "senseId": "garden twine:string-used-to-tie-and-support-plants",
+    "meaning": {
+      "sentence": "When the sweet pea vines started to droop, we used ___ to tie them gently to a support.",
+      "translation": "香豌豆的藤開始垂下來時，我們用園藝綁繩輕輕把藤綁到支架上。",
+      "reason": "語境指「園藝綁繩；用來綁住、撐住植物的細繩」。其他選項：drip hose：要扶住下垂的藤，不是送水到土裡；garden label：任務是把藤綁到支架，不是寫下品種；mesh screen：把單根藤固定到架上要用細繩，不是架一面網。"
+    },
+    "cloze": {
+      "sentence": "Cut a short piece of ___ for each tomato stem; the soft string should hold the plant without pinching it.",
+      "translation": "每根番茄莖剪一小段園藝綁繩，柔軟的細繩要能扶住植株，又不要勒得太緊。",
+      "reason": "語境指「園藝綁繩；用來綁住、撐住植物的細繩」。其他選項：drip hose：細繩用於固定莖，不是讓水滴到根部；garden label：可以剪成一段段綁住莖的是繩子，不是標示用的小牌；mesh screen：每段要柔軟好綁，網屏不是細繩。"
+    },
+    "other": [
+      [
+        "drip hose",
+        "滴灌管"
+      ],
+      [
+        "garden label",
+        "園藝標籤"
+      ],
+      [
+        "mesh screen",
+        "網屏"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "nursery-pot-container-used-by-a-nursery-to-grow-young-plants-20261214-1400",
+    "senseId": "nursery pot:container-used-by-a-nursery-to-grow-young-plants",
+    "meaning": {
+      "sentence": "The young basil was still growing in the ___ the nursery had used before putting it up for sale.",
+      "translation": "這株羅勒幼苗還長在苗圃販售前用過的育苗盆裡。",
+      "reason": "語境指「育苗盆；苗圃培育幼株用的盆」。其他選項：shipping carton：幼株一直在盆內生長，不是只用盒子運送；display vase：這是連根培養的羅勒而非剪下來插瓶的花枝；seed packet：植株已經長葉，不是在賣未播的種子。"
+    },
+    "cloze": {
+      "sentence": "I kept the starter plant in its lightweight ___ until it was time to transfer it to a large ceramic planter.",
+      "translation": "在換到大陶盆前，我先把小苗留在原本輕薄的育苗盆裡。",
+      "reason": "語境指「育苗盆；苗圃培育幼株用的盆」。其他選項：shipping carton：小苗暫住的是可栽的容器，不是外層包裝；display vase：之後要移栽，現在仍在育苗用的盆內；seed packet：移到大盆的是整株苗，不是紙包裡的種子。"
+    },
+    "other": [
+      [
+        "shipping carton",
+        "運送紙箱"
+      ],
+      [
+        "display vase",
+        "展示花瓶"
+      ],
+      [
+        "seed packet",
+        "種子包"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "sheet-mulching-creating-garden-cover-with-layered-organic-materials-20261214-1400",
+    "senseId": "sheet mulching:creating-garden-cover-with-layered-organic-materials",
+    "meaning": {
+      "sentence": "For ___, we spread flattened cardboard over the lawn, then added layers of leaves and compost instead of turning all the grass under.",
+      "translation": "做分層覆蓋時，我們把攤平的硬紙板鋪在草地上，再加幾層落葉和堆肥，而不是把草全翻到土裡。",
+      "reason": "語境指「分層覆蓋法；把可分解的材料分層鋪在地上做覆蓋」。其他選項：deep tilling：材料鋪在原地表，並未往下翻土；direct seeding：做的是鋪設覆蓋層，還沒撒種子；drip irrigation：紙板和有機材料是覆蓋，不是送水設備。"
+    },
+    "cloze": {
+      "sentence": "The garden group used ___ to prepare a new bed by covering the existing ground with overlapping layers of decomposable material.",
+      "translation": "園藝小組用分層覆蓋法整理新菜畦，把一層又一層可分解的材料交疊鋪在原地上。",
+      "reason": "語境指「分層覆蓋法；把可分解的材料分層鋪在地上做覆蓋」。其他選項：deep tilling：題目重點在地面分層覆蓋，不是深入翻鬆下層土；direct seeding：說明在整地而不是把種子直接種進地裡；drip irrigation：鋪有機物的方法不需要滴水管線。"
+    },
+    "other": [
+      [
+        "deep tilling",
+        "深翻土壤"
+      ],
+      [
+        "direct seeding",
+        "直接播種"
+      ],
+      [
+        "drip irrigation",
+        "滴灌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "flower-food-preparation-added-to-vase-water-to-keep-cut-flowers-fresh-20261214-1400",
+    "senseId": "flower food:preparation-added-to-vase-water-to-keep-cut-flowers-fresh",
+    "meaning": {
+      "sentence": "The florist said to stir the packet of ___ into the vase water so the bouquet would last longer.",
+      "translation": "花店店員叫我把那包切花保鮮劑攪進花瓶水裡，讓花束開得久一點。",
+      "reason": "語境指「切花保鮮劑；加在花瓶水裡延長花枝觀賞時間的材料」。其他選項：potting soil：剪下的花要插瓶，不是靠土扎根；seed starter：已剪好的花束不用播種；plant label：能攪進水的是溶解的保鮮用品，不是標示牌。"
+    },
+    "cloze": {
+      "sentence": "There was a sachet of ___ with the roses, marked for use in water rather than in garden soil.",
+      "translation": "玫瑰附了一小包切花保鮮劑，上面說要加在水裡，不是放進花園的土中。",
+      "reason": "語境指「切花保鮮劑；加在花瓶水裡延長花枝觀賞時間的材料」。其他選項：potting soil：包裝註明加入花瓶的水，不是用土種花；seed starter：用於插花水，不用來讓種子發芽；plant label：小包內容物要加進水，不是用來識別品種。"
+    },
+    "other": [
+      [
+        "potting soil",
+        "盆栽土"
+      ],
+      [
+        "seed starter",
+        "播種介質"
+      ],
+      [
+        "plant label",
+        "植物標籤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "flower-spike-upright-stalk-bearing-several-flowers-20261214-1400",
+    "senseId": "flower spike:upright-stalk-bearing-several-flowers",
+    "meaning": {
+      "sentence": "A tall ___ rose above the leaves, with a line of buds running up one stalk.",
+      "translation": "葉片上方抽出一支高高的花穗，同一支莖上有一串花苞。",
+      "reason": "語境指「花穗；直立花梗上排列著多朵花」。其他選項：root ball：看得見的是地面上帶花苞的花莖，不是土裡的根團；seed tray：植物長出一支帶花苞的莖，不是用來育苗的容器；leaf blade：花苞沿著花梗排列，不等於單片葉子。"
+    },
+    "cloze": {
+      "sentence": "Even after the lowest flowers dropped, the top of the ___ still carried several unopened buds.",
+      "translation": "即使下面的花已經掉落，花穗頂端還留著幾個沒開的花苞。",
+      "reason": "語境指「花穗；直立花梗上排列著多朵花」。其他選項：root ball：頂端有花苞，根團上不會開花；seed tray：同一花穗上不同高度的花先後開落，不是盤中各株幼苗；leaf blade：上面有多朵花或花苞，不是單純長葉。"
+    },
+    "other": [
+      [
+        "root ball",
+        "根團"
+      ],
+      [
+        "seed tray",
+        "育苗盤"
+      ],
+      [
+        "leaf blade",
+        "葉片"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "harvest-collect-material-or-data-for-use-20261214-1400",
+    "senseId": "harvest:collect-material-or-data-for-use",
+    "meaning": {
+      "sentence": "With permission, the project will ___ anonymized timestamps from the survey platform for a study of response times.",
+      "translation": "經過許可後，這個專案會從問卷平台蒐集匿名時間戳記，用來研究作答速度。",
+      "reason": "語境指「蒐集以供使用；擷取可利用的資料或材料」。其他選項：erase：研究要收集資料，不能先抹除時間戳記；hide：匿名化方式不等於不讀取資料，目的是取得時間值；同詞另一義（收成）：題目中的 harvest 接在 will 後面，表示從平台蒐集資料的動作，不是名詞「收成」。。"
+    },
+    "cloze": {
+      "sentence": "The script can ___ thousands of public catalog records every hour without a person copying them one at a time.",
+      "translation": "這支程式每小時可擷取幾千筆公開目錄資料，不用人工逐筆複製。",
+      "reason": "語境指「蒐集以供使用；擷取可利用的資料或材料」。其他選項：erase：目錄紀錄要接收供後續使用，並非刪除；hide：只把紀錄藏起來，不會把公開資料蒐集到手；discard：程式替代的是逐筆收集，不是批次丟棄。"
+    },
+    "other": [
+      [
+        "erase",
+        "抹除"
+      ],
+      [
+        "hide",
+        "隱藏"
+      ],
+      [
+        "discard",
+        "丟棄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "pack-of-six-package-containing-six-items-20261214-1400",
+    "senseId": "pack of six:package-containing-six-items",
+    "meaning": {
+      "sentence": "If each of the three swimmers needs two bottles, we can buy one ___ instead of several single bottles.",
+      "translation": "三位泳客各需要兩瓶，我們可以買一組六入裝，不必單買好幾瓶。",
+      "reason": "語境指「六個一包；六入裝」。其他選項：single item：三人各兩瓶共六瓶，不是買一瓶；pair：兩瓶只夠一位泳客，不夠三個人；pack of four：四瓶不夠三位泳客一人兩瓶。"
+    },
+    "cloze": {
+      "sentence": "I chose a ___ of rolls so all six guests would get one at the table.",
+      "translation": "我選了一包六個的小麵包，這樣六位客人都能各拿一個。",
+      "reason": "語境指「六個一包；六入裝」。其他選項：single item：大家各一個，單件無法分給六個人；pair：一對只有兩個，無法讓六人各拿一份；pack of four：要讓桌上六人各拿一個，四入少了兩個。"
+    },
+    "other": [
+      [
+        "single item",
+        "單件商品"
+      ],
+      [
+        "pair",
+        "一對"
+      ],
+      [
+        "pack of four",
+        "四入裝"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "produce-bag-small-bag-for-loose-fruits-and-vegetables-20261214-1400",
+    "senseId": "produce bag:small-bag-for-loose-fruits-and-vegetables",
+    "meaning": {
+      "sentence": "I pulled a ___ off the little roll next to the fruit so I could keep my loose plums together.",
+      "translation": "我從水果旁那小捲上抽了一個蔬果袋，好把散裝李子裝在一起。",
+      "reason": "語境指「蔬果袋；裝散裝蔬果的小袋子」。其他選項：frozen-food carrier：小袋從一捲抽下來裝水果，不是厚的隔熱袋；gift bag：店內工具是為了集中散裝李子結帳，不是送禮；receipt sleeve：小袋要能容納多顆李子，收據套只放紙。"
+    },
+    "cloze": {
+      "sentence": "She reused a small ___ for onions, then put it inside the large tote that held the rest of her shopping.",
+      "translation": "她重複使用小蔬果袋裝洋蔥，再將它放進裝著其他商品的大提袋。",
+      "reason": "語境指「蔬果袋；裝散裝蔬果的小袋子」。其他選項：frozen-food carrier：洋蔥本身不用保冷，這是裝散裝蔬果的小內袋；gift bag：裝袋要讓洋蔥不散開，不是把禮物提去送人；receipt sleeve：內裝的是洋蔥，不是單據。"
+    },
+    "other": [
+      [
+        "frozen-food carrier",
+        "冷凍食品保冷袋"
+      ],
+      [
+        "gift bag",
+        "禮品提袋"
+      ],
+      [
+        "receipt sleeve",
+        "收據套"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "soil-scoop-hand-scoop-for-moving-soil-20261214-1400",
+    "senseId": "soil scoop:hand-scoop-for-moving-soil",
+    "meaning": {
+      "sentence": "I dipped the ___ into the bag and lifted enough potting soil to fill two small pots.",
+      "translation": "我把土鏟伸進袋裡，舀了夠裝兩個小花盆的培養土。",
+      "reason": "語境指「土鏟；用來舀取培養土的小鏟」。其他選項：soil thermometer：要搬運培養土，不是量測溫度；pruning shears：沒有樹枝要剪，工作是舀土進盆；watering wand：要拿起一鏟的土，不是在澆水。"
+    },
+    "cloze": {
+      "sentence": "Instead of pulling the whole sack across the bench, grab the ___ and move the soil a little at a time.",
+      "translation": "別把整袋土拖過工作檯。拿土鏟，一點一點把土舀過來。",
+      "reason": "語境指「土鏟；用來舀取培養土的小鏟」。其他選項：soil thermometer：溫度計不能分次舀土；pruning shears：要盛裝搬動土，不是剪掉枝條；watering wand：題目在移動培養土，不是噴水到工作檯。"
+    },
+    "other": [
+      [
+        "soil thermometer",
+        "土壤溫度計"
+      ],
+      [
+        "pruning shears",
+        "修枝剪"
+      ],
+      [
+        "watering wand",
+        "澆水長桿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "flower-press-device-using-pressure-to-flatten-and-dry-flowers-20261214-1400",
+    "senseId": "flower press:device-using-pressure-to-flatten-and-dry-flowers",
+    "meaning": {
+      "sentence": "Between flat wooden boards, the ___ held the daisies under pressure until they were dry enough for the card.",
+      "translation": "壓花器用平木板夾住雛菊，等它們壓乾了，就能拿來做卡片。",
+      "reason": "語境指「壓花器；用壓力把花壓平、乾燥的工具」。其他選項：plant mister：目的是把花夾扁並乾燥，噴水會加濕；seed tray：壓花器處理已摘下的花，育苗盤是讓種子長；vase stand：要把花壓平放到卡片上，不是支撐花瓶。"
+    },
+    "cloze": {
+      "sentence": "Tighten the screws on the ___ evenly so the petals dry flat and don’t slide to one side.",
+      "translation": "把壓花器的螺絲均勻鎖緊，花瓣乾後才會平整，不會滑向一邊。",
+      "reason": "語境指「壓花器；用壓力把花壓平、乾燥的工具」。其他選項：plant mister：螺絲用來控制加壓，不是噴霧；seed tray：要把花瓣平整壓乾，不是讓它們在盤裡發芽；vase stand：裝置要鎖緊施壓，花瓶架沒有這種用途。"
+    },
+    "other": [
+      [
+        "plant mister",
+        "植物噴霧器"
+      ],
+      [
+        "seed tray",
+        "育苗盤"
+      ],
+      [
+        "vase stand",
+        "花瓶架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "pot-feet-small-supports-that-raise-a-plant-pot-off-the-ground-20261214-1400",
+    "senseId": "pot feet:small-supports-that-raise-a-plant-pot-off-the-ground",
+    "meaning": {
+      "sentence": "Without ___, the large planter sat flat and water pooled between its base and the patio tiles.",
+      "translation": "沒裝花盆墊腳時，大花盆底部緊貼地磚，水積在盆底和地磚之間。",
+      "reason": "語境指「花盆墊腳；把花盆墊離地面的小支架」。其他選項：plant ties：要讓容器底部離地，綁帶只固定植株；drain covers：擋的是盆底貼地造成積水，加蓋不會抬高花盆；pot labels：標籤不能讓花盆懸高並留空隙。"
+    },
+    "cloze": {
+      "sentence": "I slid three little ___ under the pot to lift it without shifting it to a different spot.",
+      "translation": "我在盆底下面塞了三個小墊腳，把它墊高，不必搬到另一個地方。",
+      "reason": "語境指「花盆墊腳；把花盆墊離地面的小支架」。其他選項：plant ties：要墊高花盆而不是綁住枝條；drain covers：小支架要承重，排水蓋不是墊高用品；pot labels：沒有要標品種，工作是把盆底墊高。"
+    },
+    "other": [
+      [
+        "plant ties",
+        "植物綁帶"
+      ],
+      [
+        "drain covers",
+        "排水口蓋"
+      ],
+      [
+        "pot labels",
+        "花盆標籤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "bulb-forcing-inducing-flower-bulbs-to-bloom-before-their-natural-season-20261214-1400",
+    "senseId": "bulb forcing:inducing-flower-bulbs-to-bloom-before-their-natural-season",
+    "meaning": {
+      "sentence": "Through ___, the growers planned to have daffodils blooming in January even though the same variety outdoors normally opens in spring.",
+      "translation": "種植者用球根促成栽培，希望水仙一月開花，雖然同品種在室外通常春天才開。",
+      "reason": "語境指「球根促成栽培；讓球根在正常花期前開花的栽培方式」。其他選項：seed saving：處理的是球根以調整開花時間，不是在收種子；bulb division：同一品種提前開花，沒把球根分成幾株；hand pollination：花還沒照正常季節開，目標是提早出花，不是轉移花粉。"
+    },
+    "cloze": {
+      "sentence": "The winter display depended on ___, with the bulbs moved into warmth so they would flower earlier than usual.",
+      "translation": "冬季展出的花卉靠球根促成栽培，把球根移到較暖的地方，讓它們比平常早開花。",
+      "reason": "語境指「球根促成栽培；讓球根在正常花期前開花的栽培方式」。其他選項：seed saving：目的是提前開花，不是在花後留種；bulb division：題目改變的是開花時程，而非繁殖株數；hand pollination：移往溫暖處是為了逼花，沒有替花授粉。"
+    },
+    "other": [
+      [
+        "seed saving",
+        "留種"
+      ],
+      [
+        "bulb division",
+        "球根分株"
+      ],
+      [
+        "hand pollination",
+        "人工授粉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "soil-crust-thin-hardened-layer-on-top-of-soil-20261214-1400",
+    "senseId": "soil crust:thin-hardened-layer-on-top-of-soil",
+    "meaning": {
+      "sentence": "The exposed ground dried into a hard ___, which the tiny cucumber shoots could barely break through.",
+      "translation": "裸露地面乾成硬硬的土壤硬殼，小黃瓜的新芽很難頂穿。",
+      "reason": "語境指「土壤板結表層；土面形成的一層薄硬殼」。其他選項：root mat：地表乾硬，而不是根長得交織成一片；leaf mulch：硬殼由土面乾燥形成，不是另外鋪上落葉；gravel bed：題目說原本裸露的土形成薄層，不是鋪石頭。"
+    },
+    "cloze": {
+      "sentence": "The soil below was still soft; only the thin ___ on the surface had hardened after the rain.",
+      "translation": "下面的土仍很鬆軟，只有雨後表面形成的那層薄薄土壤硬殼變硬。",
+      "reason": "語境指「土壤板結表層；土面形成的一層薄硬殼」。其他選項：root mat：硬的是表面土，沒有說根系糾結在一起；leaf mulch：雨後變硬的是土不是鋪在上面的葉子；gravel bed：表層由土變硬，沒有碎石材料。"
+    },
+    "other": [
+      [
+        "root mat",
+        "根毯"
+      ],
+      [
+        "leaf mulch",
+        "落葉覆蓋物"
+      ],
+      [
+        "gravel bed",
+        "碎石層"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "squeeze-bottle-flexible-bottle-dispensing-liquid-when-pressed-20261214-1400",
+    "senseId": "squeeze bottle:flexible-bottle-dispensing-liquid-when-pressed",
+    "meaning": {
+      "sentence": "The pancake cook pressed the sides of a ___ to send a thin stream of batter onto the griddle.",
+      "translation": "煎鬆餅的人一捏擠壓瓶兩側，細細的麵糊就流到煎台上。",
+      "reason": "語境指「擠壓瓶；用手捏就能擠出液體的軟瓶」。其他選項：glass pitcher：玻璃壺的側邊擠不動，得傾斜才會倒出；wide bowl：題目要捏容器後擠出一道細流，寬碗沒有控制出口；mixing spoon：匙是拿來舀或攪，不是可擠的儲存容器。"
+    },
+    "cloze": {
+      "sentence": "Pour the dressing into a clean ___ so guests can press out a little at a time.",
+      "translation": "把淋醬倒進乾淨的擠壓瓶，讓客人一次只擠出一點。",
+      "reason": "語境指「擠壓瓶；用手捏就能擠出液體的軟瓶」。其他選項：glass pitcher：要從瓶身捏出液體，不是把壺倒過來；wide bowl：不能像捏瓶身一樣擠出定量；mixing spoon：要先把醬倒進去，攪拌匙裝不下整份。"
+    },
+    "other": [
+      [
+        "glass pitcher",
+        "玻璃壺"
+      ],
+      [
+        "wide bowl",
+        "寬口碗"
+      ],
+      [
+        "mixing spoon",
+        "攪拌匙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "jam-jar-glass-jar-used-for-jam-20261214-1400",
+    "senseId": "jam jar:glass-jar-used-for-jam",
+    "meaning": {
+      "sentence": "I washed the empty ___ after we finished the last of the plum spread, then filled it with paper clips.",
+      "translation": "梅子果醬吃完後，我把空果醬罐洗乾淨，裝了迴紋針。",
+      "reason": "語境指「果醬罐；原本用來裝果醬的玻璃罐」。其他選項：tea tin：題目原本盛可抹的果醬，不是裝茶葉；salt shaker：這個空玻璃罐原本盛果醬，不是從小孔撒鹽；milk carton：是可洗淨重複裝迴紋針的果醬罐，不是紙盒。"
+    },
+    "cloze": {
+      "sentence": "The lid on the ___ was so tight that I couldn’t get to the strawberry spread inside.",
+      "translation": "果醬罐的蓋子鎖得太緊，我沒辦法拿到裡面的草莓果醬。",
+      "reason": "語境指「果醬罐；原本用來裝果醬的玻璃罐」。其他選項：tea tin：裡面要取出的是草莓果醬，不是茶葉；salt shaker：果醬要開蓋取出，並非從孔洞撒出鹽粒；milk carton：有旋緊的罐蓋且內裝果醬，不是牛奶軟紙盒。"
+    },
+    "other": [
+      [
+        "tea tin",
+        "茶葉罐"
+      ],
+      [
+        "salt shaker",
+        "鹽罐"
+      ],
+      [
+        "milk carton",
+        "牛奶紙盒"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "bottle-opener-tool-for-prying-off-bottle-caps-20261214-1400",
+    "senseId": "bottle opener:tool-for-prying-off-bottle-caps",
+    "meaning": {
+      "sentence": "She hooked the ___ under the metal cap of the soda and lifted it off with one quick pull.",
+      "translation": "她把開瓶器卡在汽水瓶的金屬蓋下，手一拉就把蓋子撬開。",
+      "reason": "語境指「開瓶器；用來撬開瓶蓋的工具」。其他選項：can opener：要撬下玻璃瓶的小瓶蓋，不是沿鐵罐邊割開；funnel：沒要把液體倒進狹口，是要把蓋子拆掉；straw：吸管不能卡住金屬瓶蓋並將它撬起。"
+    },
+    "cloze": {
+      "sentence": "The lemonade came in a glass bottle with a cap you can’t twist off, so we asked for a ___.",
+      "translation": "檸檬飲料裝在玻璃瓶裡，瓶蓋沒辦法轉開，所以我們借了開瓶器。",
+      "reason": "語境指「開瓶器；用來撬開瓶蓋的工具」。其他選項：can opener：飲料裝在玻璃瓶裡，需要撬蓋，不是打開金屬罐；funnel：漏斗不能撬瓶蓋，只在已開瓶後方便倒入；straw：瓶蓋還沒開，不能直接插吸管喝。"
+    },
+    "other": [
+      [
+        "can opener",
+        "開罐器"
+      ],
+      [
+        "funnel",
+        "漏斗"
+      ],
+      [
+        "straw",
+        "吸管"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "checkout-divider-marker-separating-different-customers-purchases-on-a-conveyor-20261214-1400",
+    "senseId": "checkout divider:marker-separating-different-customers-purchases-on-a-conveyor",
+    "meaning": {
+      "sentence": "I set the ___ across the moving belt to show the cashier where my groceries ended and the next customer's began.",
+      "translation": "我把結帳分隔棒橫放在移動的輸送帶上，讓店員知道我的商品到哪裡為止，後面是下一位客人的。",
+      "reason": "語境指「結帳分隔棒；在輸送帶上隔開不同客人商品的棒子」。其他選項：price tag：橫放在購物品之間分隔兩筆，不是標示價格；produce scale：帶上要放分隔棒標出界線，不需要秤重；card reader：輸送帶上要分開商品，付款機放收銀機旁。"
+    },
+    "cloze": {
+      "sentence": "The ___ was missing, so the cashier nearly scanned the shopper's loaf of bread as part of my order.",
+      "translation": "輸送帶上找不到結帳分隔棒，店員差點把後面客人的吐司算進我的帳。",
+      "reason": "語境指「結帳分隔棒；在輸送帶上隔開不同客人商品的棒子」。其他選項：price tag：缺少的是提醒店員不要算錯人的物品，不是麵包價錢；produce scale：問題是歸到哪一筆帳，不是麵包多重；card reader：還沒掃好商品，並非信用卡讀不到。"
+    },
+    "other": [
+      [
+        "price tag",
+        "價格標籤"
+      ],
+      [
+        "produce scale",
+        "蔬果秤"
+      ],
+      [
+        "card reader",
+        "刷卡機"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "string-bag-shopping-bag-made-of-interwoven-cord-20261214-1400",
+    "senseId": "string bag:shopping-bag-made-of-interwoven-cord",
+    "meaning": {
+      "sentence": "The onions showed through my ___ because it was made of knotted cords instead of solid cloth.",
+      "translation": "洋蔥從我的編織網袋看得見，因為網袋是用繩打結編成的，不是整塊布。",
+      "reason": "語境指「編織網袋；用線繩編成、常用來提菜的袋子」。其他選項：lunch box：裝東西的是繩編提袋，不是硬盒；paper sack：繩與繩之間有縫隙，不是紙面；glass jar：玻璃罐可能透明，卻不是用線繩編成。"
+    },
+    "cloze": {
+      "sentence": "The ___ folded into a tiny bundle, then stretched open wide enough to carry four oranges.",
+      "translation": "編織網袋摺起來小小一團，撐開卻足夠裝四顆柳橙。",
+      "reason": "語境指「編織網袋；用線繩編成、常用來提菜的袋子」。其他選項：lunch box：便當盒不能摺小後再撐成網袋；paper sack：紙袋可以摺，但不會像編繩那樣撐伸；glass jar：硬玻璃不能摺成小團再展開。"
+    },
+    "other": [
+      [
+        "lunch box",
+        "便當盒"
+      ],
+      [
+        "paper sack",
+        "紙袋"
+      ],
+      [
+        "glass jar",
+        "玻璃罐"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "cooler-bag-insulated-bag-for-carrying-cold-items-20261214-1400",
+    "senseId": "cooler bag:insulated-bag-for-carrying-cold-items",
+    "meaning": {
+      "sentence": "Put the ice cream in the ___ for the long ride; the thick insulated lining will slow down melting.",
+      "translation": "這趟路有點長，把冰淇淋放進保冷袋吧，厚厚的隔熱內層能讓它融得慢一點。",
+      "reason": "語境指「保冷袋；用隔熱材質讓冷食維持低溫的袋子」。其他選項：mesh tote：網孔讓空氣流通，沒有厚隔熱層；paper envelope：薄紙無法像厚內層隔熱，也不是裝冰淇淋的包袋；shopping basket：開放式籃子沒有保冷內層。"
+    },
+    "cloze": {
+      "sentence": "I zipped the ___ around the chilled sandwiches before carrying them to the picnic.",
+      "translation": "我把冰過的三明治放進保冷袋，拉上拉鍊再帶去野餐。",
+      "reason": "語境指「保冷袋；用隔熱材質讓冷食維持低溫的袋子」。其他選項：mesh tote：要讓三明治保冷，不是用有孔網袋通風；paper envelope：題目要帶低溫食物去野餐，不是在裝信件；shopping basket：籃子通常沒有可拉上的隔熱包覆。"
+    },
+    "other": [
+      [
+        "mesh tote",
+        "網狀提袋"
+      ],
+      [
+        "paper envelope",
+        "紙信封"
+      ],
+      [
+        "shopping basket",
+        "購物籃"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "freezer-block-reusable-rigid-pack-frozen-to-keep-things-cold-20261214-1400",
+    "senseId": "freezer block:reusable-rigid-pack-frozen-to-keep-things-cold",
+    "meaning": {
+      "sentence": "A solid blue ___ went from the freezer to the lunch bag, where it kept the yogurt cool without melting into loose water.",
+      "translation": "一塊硬硬的藍色保冷冰磚從冷凍庫拿出來放進午餐袋，讓優格維持低溫，又不會融成一灘水。",
+      "reason": "語境指「保冷冰磚；可冷凍後重複用來保冷的硬殼冰袋」。其他選項：tea light：硬殼用品要保冷，不是點燃提供熱與光；paper towel：冷凍過的用品靠內部保冷材料，不是靠紙吸水；food thermometer：目的在讓優格保冷，溫度計只能測量。"
+    },
+    "cloze": {
+      "sentence": "The ___ had thawed by evening, so we put it back into the freezer for tomorrow's trip.",
+      "translation": "保冷冰磚到了晚上已經解凍，我們把它放回冷凍庫，明天出門再用。",
+      "reason": "語境指「保冷冰磚；可冷凍後重複用來保冷的硬殼冰袋」。其他選項：tea light：放回冷凍庫是要反覆保冷，不是再點火；paper towel：能冷凍、解凍後再次使用的是冰磚，不是擦拭用品；food thermometer：明天出門要用凍好的保冷用品，不是把量溫工具凍起來。"
+    },
+    "other": [
+      [
+        "tea light",
+        "小蠟燭"
+      ],
+      [
+        "paper towel",
+        "廚房紙巾"
+      ],
+      [
+        "food thermometer",
+        "食物溫度計"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "sell-by-date-date-used-by-a-shop-to-manage-how-long-to-display-goods-20261214-1400",
+    "senseId": "sell-by date:date-used-by-a-shop-to-manage-how-long-to-display-goods",
+    "meaning": {
+      "sentence": "The store uses the ___ as the cutoff for leaving a carton on its shelves, not the date the contents were packed.",
+      "translation": "店家以銷售期限決定紙盒最後能在架上放到哪天，不是內容物裝盒的日期。",
+      "reason": "語境指「銷售期限；店家用來管理商品上架期限的日期」。其他選項：manufacturing date：問的是何時把貨撤下，不是何時做出商品；delivery date：不是紙盒何時送達店內，而是哪天不再陳列販售；payment due date：日期管理的是貨放架上的時間，沒有未付帳單。"
+    },
+    "cloze": {
+      "sentence": "Before stocking the new delivery, the clerk checked the ___ printed on the older cartons to see if their time on sale had ended.",
+      "translation": "在補上新貨前，店員確認舊紙盒印的銷售期限，看看是否已過可販售的日期。",
+      "reason": "語境指「銷售期限；店家用來管理商品上架期限的日期」。其他選項：manufacturing date：店員依據的日期決定販售期是否已結束，不是在記何時生產；delivery date：店員查舊貨能否再賣，不是查新貨何時送到；payment due date：商品的販售期與帳單應在何時付款是兩回事。"
+    },
+    "other": [
+      [
+        "manufacturing date",
+        "製造日期"
+      ],
+      [
+        "delivery date",
+        "到貨日"
+      ],
+      [
+        "payment due date",
+        "付款到期日"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  },
+  {
+    "id": "storage-life-time-a-stored-product-keeps-its-intended-quality-20261214-1400",
+    "senseId": "storage life:time-a-stored-product-keeps-its-intended-quality",
+    "meaning": {
+      "sentence": "In a tightly closed container, the crackers had a longer ___ before they stopped being crisp.",
+      "translation": "餅乾用密封容器裝起來後，可以保持酥脆比較久，保存期也較長。",
+      "reason": "語境指「保存期；以指定方式存放時能維持預期品質的時間」。其他選項：shelf space：問的是保留口感多久，不是占多少格；delivery time：餅乾已放進容器，談的是存放能維持多久；serving size：保存期是時間，不是每人分到多少餅乾。"
+    },
+    "cloze": {
+      "sentence": "The project compared the ___ of dry samples kept in two different types of packaging and checked their quality each week.",
+      "translation": "這個專案比較兩種包裝下乾燥樣品的保存期，並每週確認它們的品質。",
+      "reason": "語境指「保存期；以指定方式存放時能維持預期品質的時間」。其他選項：shelf space：每週看品質改變，不是在量包裝占用的架面；delivery time：比較樣品放在包裝中維持品質的長短，並未寄送；serving size：檢查的是存放品質，樣品不是拿來分食。"
+    },
+    "other": [
+      [
+        "shelf space",
+        "貨架空間"
+      ],
+      [
+        "delivery time",
+        "運送時間"
+      ],
+      [
+        "serving size",
+        "食用份量"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f767998ea6f116ca7d9c2152f4473d895e451a15"
+    }
+  }
+]
