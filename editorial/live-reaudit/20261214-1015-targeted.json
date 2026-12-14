@@ -1,0 +1,683 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "quarter:us-coin",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "29ae1e81380bc72df37d1f14aec0d4d0c4d27e2734057ac1d36ad66a36a3df5a",
+      "after": {
+        "sentence": "I found a ___ under the bus seat and slipped the twenty-five-cent coin into my pocket.",
+        "translation": "我在公車座位下找到一枚二十五美分的硬幣，就把它放進口袋。",
+        "reason": "有面額、可以放進口袋的是硬幣；二十五美分對應 quarter。",
+        "optionFeedback": [
+          [
+            "dime",
+            "十分硬幣",
+            "dime 的面額是十美分，不是二十五美分。"
+          ],
+          [
+            "nickel",
+            "五分硬幣",
+            "nickel 的面額是五美分，不是二十五美分。"
+          ],
+          [
+            "quarter",
+            "一刻鐘；十五分鐘",
+            "一刻鐘是十五分鐘，不能像硬幣一樣撿起來放進口袋。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quarter:us-coin",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "126b46126d81bdae0b147901faaf221468054b7af77443226f23cae1da90e4f7",
+      "after": {
+        "sentence": "The older machine takes only a ___, so find a US coin worth twenty-five cents before you use it.",
+        "translation": "這臺舊機器只收二十五美分硬幣，所以使用前要先找一枚這個面額的美國硬幣。",
+        "reason": "美國的 quarter 面額是二十五美分。",
+        "optionFeedback": [
+          [
+            "dime",
+            "十分硬幣",
+            "dime 只有十美分，機器需要二十五美分硬幣。"
+          ],
+          [
+            "nickel",
+            "五分硬幣",
+            "nickel 只有五美分，面額不符。"
+          ],
+          [
+            "penny",
+            "一分硬幣",
+            "penny 只有一美分，不是機器指定的二十五美分。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cross over:move-into-a-different-field-or-audience",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "69ad47aae799e747c39685ef5dc76fa9b0ba3370d6c4ad84ec5ba5be125c420d",
+      "after": {
+        "sentence": "Some actors ___ into music for the first time and find a new audience.",
+        "translation": "有些演員首次跨入音樂界，找到新的受眾。",
+        "reason": "從熟悉的領域進到另一個領域。",
+        "optionFeedback": [
+          [
+            "withdraw",
+            "退出",
+            "演員第一次進入音樂圈拓展受眾，不是退出。"
+          ],
+          [
+            "return",
+            "回到先前領域",
+            "for the first time 表示第一次進入，不是回到先前的領域。"
+          ],
+          [
+            "cross over",
+            "走到另一邊；跨過",
+            "這裡從演戲跨到音樂，不是在空間中跨到另一邊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cross over:move-into-a-different-field-or-audience",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4ff502280043330c9a74fec4b661efa0715e8739b98dc84434a25c99152bd76d",
+      "after": {
+        "sentence": "After years in radio, the presenter began to ___ into documentary film and reached a wider audience.",
+        "translation": "這位主持人做了多年廣播後開始跨入紀錄片領域，接觸到更廣的受眾。",
+        "reason": "從熟悉的領域進到另一個領域。",
+        "optionFeedback": [
+          [
+            "withdraw",
+            "退出",
+            "他開始做紀錄片拓展聽眾，沒有退出這個領域。"
+          ],
+          [
+            "return",
+            "回到先前領域",
+            "多年從事廣播後才開始進入紀錄片領域，沒有在說重返舊職。"
+          ],
+          [
+            "retreat",
+            "退回",
+            "接觸到更多受眾，這是跨入新領域，不是往回撤。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "by invitation only:restricted-to-invited-people",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0c20da2c0c66ccbae8459bf1c50016c9cec8720de9a74b7fa98517b1c3f0db3d",
+      "after": {
+        "sentence": "The reception is ___, so guests who did not receive a personal invitation will be turned away.",
+        "translation": "這場招待會只限受邀者，沒收到邀請的人不能入場。",
+        "reason": "特定邀請是入場必要條件。",
+        "optionFeedback": [
+          [
+            "open to everyone",
+            "對所有人開放",
+            "沒收到邀請的人不能進場，活動並未開放所有人參加。"
+          ],
+          [
+            "first come, first served",
+            "先到先得",
+            "先到不會改變是否有邀請的入場資格。"
+          ],
+          [
+            "free with any day ticket",
+            "有任何一日票即可免費進入",
+            "題目說要有個人邀請，不是有一日票就能入場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pop quiz:short-test-announced-with-little-or-no-warning",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "c0bcd4314b474b446c2f1454fd851fa94028f6a5e1348b06737a934cbe1cffc7",
+      "after": {
+        "sentence": "We got five test questions as soon as we sat down, with no warning at all. It was a ___.",
+        "translation": "我們才坐下就得回答五道考題，完全沒事先通知。這是突襲小考。",
+        "reason": "不預告的短測驗，不是早就排好的考試。",
+        "optionFeedback": [
+          [
+            "scheduled exam",
+            "排定的考試",
+            "這場小考事前毫無預告，不是大家知道時間的排定考試。"
+          ],
+          [
+            "class survey",
+            "班級問卷",
+            "教室發的是測驗題，不是在收集學生意見。"
+          ],
+          [
+            "practice presentation",
+            "簡報練習",
+            "大家剛坐下就拿到五道測驗題，不是上台練習簡報。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reader:person-who-reads",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "627df4ff51ac0b74e6f5263ba2596bc1ba4ed3a801c391a6d139552c09f65767",
+      "after": {
+        "sentence": "One ___ wrote to the author after finishing the novel and questioned its ending.",
+        "translation": "一位讀者讀完小說後寫信給作者，對結局提出疑問。",
+        "reason": "讀完小說才去信的人是讀者。",
+        "optionFeedback": [
+          [
+            "driver",
+            "駕駛",
+            "題目用讀完小說來辨認身分，跟開車無關。"
+          ],
+          [
+            "director",
+            "導演",
+            "題目沒有拍攝或執導工作，重點是讀完小說後寫信。"
+          ],
+          [
+            "reader",
+            "讀取器；讀卡機",
+            "讀取器能掃描資料，這裡則是讀完作品並寫信給作者的人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at worst:state-the-least-favorable-outcome",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "a407b44da7e54190abeb94c92474ed6e4ae221e99745449a511c3c13d15400ef",
+      "after": {
+        "sentence": "___, we will have to replace the whole frame if the spare piece also fails; no other outcome would cost as much.",
+        "translation": "最糟的情況是備用零件也失效，我們得把整個框架換掉；其他情況都不會花這麼多錢。",
+        "reason": "換掉整個框架成本最高，因此是最壞的結果。",
+        "optionFeedback": [
+          [
+            "at best",
+            "最樂觀情況下",
+            "整個重換成本最高，不是最樂觀的結果。"
+          ],
+          [
+            "for the most part",
+            "大致上",
+            "題目在比較最糟的結果，不是在概括多數狀況。"
+          ],
+          [
+            "on the house",
+            "由店家招待",
+            "全文說的是維修費用，沒有人免費招待。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "put back:reschedule-for-later",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9ef13f434418fe712620fc780e0e89fd12ab9004c03482c89757e95613c8a431",
+      "after": {
+        "sentence": "Because the instructor's flight was delayed, they had to ___ the workshop until the following week rather than hold it on Monday as planned.",
+        "translation": "講師班機延誤，工作坊只好從原定的星期一延到下一週。",
+        "reason": "活動改到比原定日期更晚的下一週，所以是延後。",
+        "optionFeedback": [
+          [
+            "move up",
+            "提前",
+            "改到下一週比原訂星期一晚，不是提前。"
+          ],
+          [
+            "cancel",
+            "取消",
+            "工作坊改期後仍會舉行，沒有取消。"
+          ],
+          [
+            "put back",
+            "放回原處",
+            "這裡改的是日期，不是把東西放回原位。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rather:fairly-or-somewhat",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "79417489298c79dceb7828fecda1acde5d2e93d774bf36efec6565f5b80626b8",
+      "after": {
+        "sentence": "The soup is ___ spicy: my mouth is tingling, but I can still finish my bowl.",
+        "translation": "這湯還滿辣的，嘴巴有點麻，但我還是能把整碗喝完。",
+        "reason": "rather 修飾 spicy，表示喝得出辣味、相當辣，但仍能喝完。",
+        "optionFeedback": [
+          [
+            "hardly",
+            "幾乎不",
+            "嘴巴已經感覺到辣，不是幾乎不辣。"
+          ],
+          [
+            "not at all",
+            "一點也不",
+            "喝了嘴巴會麻，不能說完全不辣。"
+          ],
+          [
+            "rather",
+            "寧可；而不是",
+            "這裡形容辣的程度，沒有要在兩個選擇中表示偏好。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "listen in:listen-to-others-conversation",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "17c4e4df4e4bdcbd2d93f9dbf842d729917ab0ab5cf4beba5d3a026eaa07d8f7",
+      "after": {
+        "sentence": "With both microphones muted, the new trainees were allowed to ___ while their colleagues rehearsed the customer call.",
+        "translation": "兩位新進人員可以在同事排練客服通話時旁聽，但兩人的麥克風都要保持關閉。",
+        "reason": "同事進行通話練習，新進人員不開麥、只在一旁聽。",
+        "optionFeedback": [
+          [
+            "speak up",
+            "大聲說話",
+            "麥克風保持關閉，不是要求出聲。"
+          ],
+          [
+            "take over",
+            "接手",
+            "仍由原本的人進行練習，兩位新人沒有接手。"
+          ],
+          [
+            "drop out",
+            "退出",
+            "新人加入旁聽，沒有退出這場練習。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "find common ground:identify-shared-views-or-interests",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6ccf67d623c9ae037e74f7dcfbf48792a852261cef761ea81c059885efe15874",
+      "after": {
+        "sentence": "The two neighbors managed to ___ when they realized they both wanted a quieter street.",
+        "translation": "兩位鄰居發現彼此都想要更安靜的街道，於是找到共同點。",
+        "reason": "兩位鄰居都希望街道安靜一點，這個共同目標讓他們找到可以合作的地方。",
+        "optionFeedback": [
+          [
+            "shift the blame",
+            "轉嫁責任",
+            "他們發現共同目標，並不是把責任推給對方。"
+          ],
+          [
+            "widen the divide",
+            "加深分歧",
+            "兩人對安靜街道的期待相同，不是增加對立。"
+          ],
+          [
+            "cancel the talks",
+            "取消談判",
+            "他們找到了能繼續談的共同點，沒有取消談話。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a bitter pill to swallow:hard-truth-or-outcome-to-accept",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4d359de8f54b307c0fb25d117c2a4594efc06f834c65eebc38a57e1ec31ea3e2",
+      "after": {
+        "sentence": "Missing the championship by one point was ___ for a team that had trained all year.",
+        "translation": "這支隊伍練了一整年，卻以一分之差沒拿到冠軍，這結果很難接受。",
+        "reason": "球隊練習了一整年，卻以一分之差與冠軍擦身而過，這個結果很難接受。",
+        "optionFeedback": [
+          [
+            "a welcome surprise",
+            "令人高興的驚喜",
+            "這場結果令人失望，不是讓球隊高興的驚喜。"
+          ],
+          [
+            "a relief",
+            "讓人鬆口氣的事",
+            "長期努力後差一分落敗，並不是讓人鬆一口氣。"
+          ],
+          [
+            "a reward for success",
+            "成功的獎勵",
+            "球隊沒拿到冠軍；題目說的是落敗，不是成功得到獎勵。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on the house:free-from-business-to-customer",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "66390a9e378dd8a691b6ee1e44a3341e38feaaf307fc3d501327233013091a05",
+      "after": {
+        "sentence": "When our order was late, the owner said the soup was ___ and removed it from the bill.",
+        "translation": "我們的餐點遲遲沒送到，店主說這碗湯算店裡招待，便把它從帳單上扣掉。",
+        "reason": "店主把湯從帳單刪掉，所以這碗不收錢。",
+        "optionFeedback": [
+          [
+            "at full price",
+            "以原價",
+            "這碗湯已從帳單扣除，不是照原價收費。"
+          ],
+          [
+            "sold separately",
+            "分開計價",
+            "帳單裡已不計這碗湯，不是另外計價。"
+          ],
+          [
+            "charged to your room",
+            "記在你房帳上",
+            "湯是免費的，不是把費用轉記到房帳。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in good time:well-before-needed",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8042193ac642bfb355353d42430ed10c22ff1582b3f075bf9ec554e5e6d0c560",
+      "after": {
+        "sentence": "Send the request ___ so the office can reply before Friday.",
+        "translation": "請及早送出請求，好讓辦公室能在星期五前回覆。",
+        "reason": "提早送出請求，是為了讓辦公室有足夠時間在星期五前回覆。",
+        "optionFeedback": [
+          [
+            "at the last minute",
+            "在最後一刻",
+            "太晚送會壓縮辦公室處理的時間，不符合提前留出回覆時間的目的。"
+          ],
+          [
+            "after departure",
+            "出發之後",
+            "這裡說的是辦公室回覆期限，沒有交通出發的時間點。"
+          ],
+          [
+            "behind schedule",
+            "比時程晚",
+            "比時程晚會妨礙按時回覆，不是請你趁早送出。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bring around:restore-consciousness",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "bb75d30004e1ed0253936f305294b45536fa8fa8cdc06ec79cca4fa4c9823b21",
+      "after": {
+        "sentence": "The attendant managed to ___ the passenger who had fainted; he opened his eyes and answered her as she called his name.",
+        "translation": "乘務員叫著昏倒乘客的名字，成功讓他恢復意識；對方睜開眼睛並回答了她。",
+        "reason": "乘客昏倒後睜開眼睛；此處是讓他恢復意識。",
+        "optionFeedback": [
+          [
+            "put to sleep",
+            "使睡著",
+            "他從昏厥恢復並開口，並不是被哄睡。"
+          ],
+          [
+            "knock out",
+            "使昏迷",
+            "乘客是醒過來，不是被打昏。"
+          ],
+          [
+            "send away",
+            "打發走",
+            "乘務員讓乘客恢復意識，沒有把他請走。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "question:doubt-or-interrogate",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bb5e8c31893eeaeffe33cd9766581d9a5f6eba35e8d35eed0d7a8bde4959e862",
+      "after": {
+        "sentence": "The detective will ___ the witness about what she saw.",
+        "translation": "警探會詢問證人她看見了什麼。",
+        "reason": "警探請證人說明她看到的經過。question someone about something 在這裡是問話，不一定是懷疑對方。",
+        "optionFeedback": [
+          [
+            "trust",
+            "信任",
+            "信任是相信證人；本句說警探要向她問話。"
+          ],
+          [
+            "ignore",
+            "不理會",
+            "警探主動詢問證人，並沒有不理會她。"
+          ],
+          [
+            "question",
+            "問題；疑問；待討論的事項",
+            "這個選項顯示名詞義「問題」；will 後要用動詞，指向證人問話。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quickly:fast",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f39b10250b105b229eb9bb964c0a74ba471dd52d7532f11cefeb99714cadc49d",
+      "after": {
+        "sentence": "The ink dried ___: it took only two seconds before I could touch it without smudging the page.",
+        "translation": "墨水很快就乾了。才兩秒鐘，摸上去就不會把字弄糊。",
+        "reason": "才兩秒鐘就乾，描述的是速度很快。",
+        "optionFeedback": [
+          [
+            "slowly",
+            "緩慢地",
+            "兩秒鐘就乾，不是慢慢乾。"
+          ],
+          [
+            "gradually",
+            "逐漸地",
+            "題目強調耗時極短，不是在說墨跡一點一點變乾。"
+          ],
+          [
+            "reluctantly",
+            "不情願地",
+            "墨水沒有意願；句子明說它乾得很快。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loud and clear:heard-clearly-or-understood-unambiguously",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "56386561b326a97d814ee4e4a2cb382310f572c1d68eb0713091788fd421c687",
+      "after": {
+        "sentence": "“Can you hear me?” “___; I caught every word, even with the engine running,” the driver replied over the radio.",
+        "translation": "「你聽得到嗎？」「聽得清清楚楚。即使引擎開著，你說的每個字我都聽到了。」司機用無線電回覆。",
+        "reason": "司機一字不漏地接收到訊息。",
+        "optionFeedback": [
+          [
+            "barely at all",
+            "幾乎完全聽不到",
+            "每個字都聽見了，不是幾乎聽不到。"
+          ],
+          [
+            "only in fragments",
+            "只斷斷續續聽到幾段",
+            "完整聽見每個字，不是只收到零星片段。"
+          ],
+          [
+            "with some words missing",
+            "有幾個字沒聽到",
+            "題幹明說每個字都收到，沒有少聽幾個字。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "from all walks of life:from-many-social-backgrounds",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5e0a4d7cef300b3da66a7af9432a17e7061d5fade70a61ceb055f1c312bc9629",
+      "after": {
+        "sentence": "Among the volunteers were retired nurses, shop apprentices and farmers; it was a group of people ___.",
+        "translation": "志工裡有退休護理師、店裡的學徒和農民，是一群來自各行各業的人。",
+        "reason": "列出的幾類人有不同職業和生活背景，表示人員來自各行各業。",
+        "optionFeedback": [
+          [
+            "of the same age",
+            "年齡相同",
+            "題幹沒有說志工年齡相同，列舉的是不同的職業和生活背景。"
+          ],
+          [
+            "from one department",
+            "來自同一部門",
+            "護理師、學徒和農民不屬於同一個工作部門。"
+          ],
+          [
+            "on full scholarships",
+            "全額獎學金生",
+            "題目談的是志工的職業背景，不是有沒有人拿到全額獎學金。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "through no fault of:without-the-person-being-responsible",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "59779d1005039b517a2151a62acd00a5df866c1ab449f3d0b6a7f657e130b301",
+      "after": {
+        "sentence": "The tutor arrived on schedule, but a burst pipe closed the whole building; the class was called off ___ the tutor.",
+        "translation": "老師準時到了，但水管破裂，整棟大樓因此關閉。課程取消不是老師的錯。",
+        "reason": "課程因大樓水管破裂而取消，老師有準時到，並無過失。",
+        "optionFeedback": [
+          [
+            "at the insistence of",
+            "在……堅持下",
+            "大樓關閉是因為水管破裂，不是老師主動要求取消。"
+          ],
+          [
+            "at the expense of",
+            "以……為代價",
+            "題目沒有說取消讓老師付出代價；它指出老師不是造成取消的人。"
+          ],
+          [
+            "in the company of",
+            "在……陪伴下",
+            "這裡談的是取消原因，不是取消時有誰在場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rapid:quick",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "99573892d37533277397251567af3e2c0c6e49e12e6c7d533911cbd4fc6e1a79",
+      "after": {
+        "sentence": "The area saw ___ growth: its population doubled in just 18 months.",
+        "translation": "這個地區人口成長得很快，短短十八個月就增加到兩倍。",
+        "reason": "人口在短時間內翻倍，題目強調成長速度快。",
+        "optionFeedback": [
+          [
+            "gradual",
+            "漸進的",
+            "短短十八個月就翻倍，不是逐步緩慢增加。"
+          ],
+          [
+            "slow",
+            "緩慢的",
+            "題目把十八個月形容為很短，並非成長慢。"
+          ],
+          [
+            "minor",
+            "輕微的",
+            "增加到兩倍，不只是輕微增加。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rarely:not-often",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "497d2ed883a319a3e794da924fbe04a5ab1cc18816bfbb577df66b643ae4041c",
+      "after": {
+        "sentence": "The alarm ___ goes off at night. It sounded only once all last year.",
+        "translation": "這個警報很少在夜間響起，去年一整年只響過一次。",
+        "reason": "一整年只響一次，表示頻率很低。",
+        "optionFeedback": [
+          [
+            "always",
+            "總是",
+            "只響過一次，不是每次或每晚都響。"
+          ],
+          [
+            "usually",
+            "通常",
+            "只有一次是少見情況，不是通常會發生。"
+          ],
+          [
+            "often",
+            "經常",
+            "一整年一次，不算經常。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "off the table:no-longer-being-considered",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "9a5f472c55bd49e7d7a8f969d127e21221015e34bd6729d5f61551b3562066a0",
+      "after": {
+        "sentence": "The organizer crossed Friday off the list because the hall will be closed for repairs that day. Friday is now ___; Thursday is our only remaining choice.",
+        "translation": "因為會場週五會關閉維修，主辦人把週五從名單上劃掉了。現在週五不再考慮，唯一能選的是週四。",
+        "reason": "主辦人已將週五劃掉，唯一剩下的選項是週四。",
+        "optionFeedback": [
+          [
+            "still possible",
+            "仍有可能",
+            "週五會場關閉，已不可能選這一天。"
+          ],
+          [
+            "being proposed",
+            "正在提議",
+            "主辦人把週五劃掉，不是提出週五這個選項。"
+          ],
+          [
+            "already booked",
+            "已預約",
+            "週五不能用是因為會場關閉維修，不是因為有人預約了。"
+          ]
+        ]
+      }
+    }
+  ]
+}
