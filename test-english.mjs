@@ -7,6 +7,8 @@ import {collectionCatalog} from './collection-catalog.js';
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {server} from './server.mjs';
 const html=await readFile(new URL('./index.html',import.meta.url),'utf8');
+const qaDec14=JSON.parse(await readFile(new URL('./editorial/reviews/20261214-0100.json',import.meta.url)));
+const qaDec14Accepted=qaDec14.filter(x=>x.status!=='held').length;
 const script=html.split('<script type="module">')[1].split('</script>')[0].replace(/^import .*;$/gm,'');
 function run(extra, prior=null, scopedMath=Math){
   const nodes={app:{innerHTML:''},nav:{innerHTML:''}},handlers={};
@@ -16,7 +18,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run('return words.length===21260&&groups.size===18440&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);'),true));
+test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted}&&groups.size===18551&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -98,7 +100,7 @@ test('all skipped at a selected level produces a safe empty state',()=>{
     return q===null&&app.innerHTML.includes('可以換一級');
   `),true);
 });
-test('all 42830 questions render and grade both incorrect and correct selections',()=>{
+test('all audited questions render and grade both incorrect and correct selections',()=>{
   const n=run(`
     let count=0;
     const click=i=>handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
@@ -119,7 +121,7 @@ test('all 42830 questions render and grade both incorrect and correct selections
     }
     return count;
   `);
-  assert.equal(n,42830);
+  assert.equal(n,42830+qaDec14Accepted*2);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -1046,7 +1048,7 @@ test('2026-12-13 21:00 approved pairs explain the three visible distractors and 
     assert.deepEqual(opts[0],[w.word,w.zh],oldID);
   }
   assert.equal(rows.length,60);
-  assert.equal(questionCount-2*49,42614+2*rows.filter(r=>r.status!=='held').length);
+  assert.equal(questionCount-2*(49+qaDec14Accepted),42614+2*rows.filter(r=>r.status!=='held').length);
 });
 
 test('2026-12-13 23:00 every approved new mode has a unique answer and reasons for the visible options',async()=>{
@@ -1074,5 +1076,27 @@ test('2026-12-13 23:00 every approved new mode has a unique answer and reasons f
     const w=all.get(id),c=contexts(w)[0],opts=choicesFor(w,'meaning',c);
     assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'),id);
   }
-  assert.equal(questionCount,42732+2*decisions.length);
+  assert.equal(questionCount,42732+2*(decisions.length+qaDec14Accepted));
+});
+
+test('2026-12-14 01:00 audit adds only independently reviewed pairs and explains displayed choices',()=>{
+  assert.equal(qaDec14.length,207);
+  assert.equal(new Set(qaDec14.map(r=>r.qid)).size,207);
+  const all=new Map(words.map(w=>[senseKey(w),w]));
+  for(const r of qaDec14){
+    if(r.status==='held'){assert.equal(all.has(r.senseId),false,r.qid);continue;}
+    const w=all.get(r.senseId),c=w&&contexts(w).find(x=>x.pairId===r.qid);
+    assert.ok(c,r.qid);assert.equal(w.studyExamples.length,2,r.qid);
+    for(const mode of ['meaning','cloze']){
+      const opts=choicesFor(w,mode,c),type=mode==='meaning'?1:0,feedback=c.quiz[mode].reason;
+      assert.equal(new Set(opts.map(o=>o[type])).size,4,r.qid+' '+mode);
+      assert.deepEqual(opts.filter(o=>o[0]===w.word),[[w.word,w.zh]],r.qid+' '+mode);
+      for(let j=0;j<3;j++){
+        const swapped=mode==='meaning'&&opts[j+1][1]!==c.other[j][1];
+        assert.ok(feedback.includes(swapped?'同詞另一義（'+opts[j+1][1]+'）：':c.other[j][0]),r.qid+' '+mode);
+      }
+      assert.doesNotMatch(feedback,/若顯示|如果保留/,r.qid+' '+mode);
+    }
+  }
+  assert.equal(questionCount,42830+2*qaDec14Accepted);
 });

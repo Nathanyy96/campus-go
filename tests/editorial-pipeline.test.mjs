@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir,mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {compileEditorial,runEditorialCompiler,renderEditorialRuntime} from '../scripts/compile-editorial.mjs';
+import {applyAuditedReasonOverlays,compileEditorial,runEditorialCompiler,renderEditorialRuntime} from '../scripts/compile-editorial.mjs';
 
 const original='Campus English 原創';
 const entry=(word='take place',slug='happen')=>({
@@ -49,6 +49,18 @@ test('additional pairs attach as question contexts',()=>{
 });
 
 function pickQuestions({meaning,cloze}){return {meaning,cloze};}
+
+test('audited corrections guard the frozen Meaning reason and preserve all other question data',()=>{
+  const q=pair(),unchanged=structuredClone(q);
+  const row={pairId:q.id,mode:'meaning',previousReason:q.meaning.reason,reason:'此處問頒獎典禮的時間，不是物件發放的時間。'};
+  const [patched]=applyAuditedReasonOverlays([q],[row]);
+  assert.deepEqual(patched,{...q,meaning:{...q.meaning,reason:row.reason}});
+  assert.deepEqual(q,unchanged);
+  assert.throws(()=>applyAuditedReasonOverlays([q],[{...row,mode:'cloze'}]),/only visible Meaning/);
+  assert.throws(()=>applyAuditedReasonOverlays([q],[{...row,previousReason:'不符'}]),/unexpected previous reason/);
+  assert.throws(()=>applyAuditedReasonOverlays([q],[{...row,pairId:'missing'}]),/unexpected previous reason/);
+  assert.throws(()=>applyAuditedReasonOverlays([q],[{...row,cloze:q.cloze}]),/unexpected cloze/);
+});
 
 test('legacy overlays preserve IDs and use append-only question contexts',()=>{
   const old={word:'take place',zh:'發生；舉行',id:'take place',examples:[{sentence:'An older sentence ___ here.'}]};

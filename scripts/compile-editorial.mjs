@@ -182,11 +182,40 @@ export function renderEditorialRuntime(result){
     'export const editorialPending = '+JSON.stringify(result.pending,null,2)+';\n';
 }
 
+// A later sense can change one displayed distractor on an existing Meaning
+// question. This separate audit overlay changes feedback only, never the
+// frozen question pack, grading key, context or progress identity.
+export function applyAuditedReasonOverlays(questions, overlays){
+  const byId=new Map(questions.map((q,i)=>[q.id,i])), revised=[...questions];
+  overlays.forEach((row,i)=>{
+    const where='audited reason overlay['+i+']';
+    record(row,['pairId','mode','previousReason','reason'],where);
+    for(const k of ['pairId','mode','previousReason','reason'])str(row[k],where+'.'+k);
+    if(row.mode!=='meaning')fail(where,'only visible Meaning feedback can be overlaid');
+    const idx=byId.get(row.pairId), old=revised[idx];
+    if(!old||old.meaning?.reason!==row.previousReason)fail(where,'unexpected previous reason for '+row.pairId);
+    if(row.previousReason===row.reason)fail(where,'override must change the visible feedback');
+    revised[idx]={...old,meaning:{...old.meaning,reason:row.reason}};
+  });
+  return revised;
+}
+
+async function readAuditedReasonOverlays(root){
+  const dir=join(root,'editorial','reviews');let names;
+  try{names=await readdir(dir,{withFileTypes:true});}
+  catch(error){if(error.code==='ENOENT')return [];throw error;}
+  const packs=await Promise.all(names.filter(e=>e.isFile()&&/^\d{8}-\d{4}-older-visible-feedback\.json$/.test(e.name)).map(e=>e.name).sort().map(async name=>{
+    const pack=JSON.parse(await readFile(join(dir,name),'utf8'));
+    isArray(pack,name);return pack;
+  }));
+  return packs.flat();
+}
+
 export async function runEditorialCompiler(root=fileURLToPath(new URL('..',import.meta.url)),{check=false}={}){
-  const [entries,questions,legacySenses]=await Promise.all([
-    readPacks(join(root,'editorial','entries')),readPacks(join(root,'editorial','questions')),readLegacySenses(root)
+  const [entries,questions,legacySenses,overlays]=await Promise.all([
+    readPacks(join(root,'editorial','entries')),readPacks(join(root,'editorial','questions')),readLegacySenses(root),readAuditedReasonOverlays(root)
   ]);
-  const result=compileEditorial({entries,questions,legacySenses});
+  const result=compileEditorial({entries,questions:applyAuditedReasonOverlays(questions,overlays),legacySenses});
   if(result.duplicates.length){
     fail('duplicate editorial sentences',result.duplicates.map(({first,second})=>first+' = '+second).join('; '));
   }
