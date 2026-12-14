@@ -35,6 +35,10 @@ const qaDec14Ninth=JSON.parse(await readFile(new URL('./editorial/reviews/202612
 const qaDec14NinthNew=qaDec14Ninth.accepted;
 const qaDec14NinthModes=2*qaDec14NinthNew;
 const qaDec14NinthHeads=qaDec14Ninth.totals.heads;
+const qaDec14Tenth=JSON.parse(await readFile(new URL('./editorial/reviews/20261214-1900.json',import.meta.url)));
+const qaDec14TenthNew=qaDec14Tenth.accepted;
+const qaDec14TenthModes=qaDec14TenthNew*2;
+const qaDec14TenthHeads=qaDec14Tenth.totals.heads;
 
 
 
@@ -47,7 +51,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted+qaDec14SecondAccepted+qaDec14ThirdNew+qaDec14FourthNew+qaDec14FifthNew+qaDec14SixthNew+qaDec14SeventhNew+qaDec14EighthNew+qaDec14NinthNew}&&groups.size===${qaDec14NinthHeads}&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
+test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted+qaDec14SecondAccepted+qaDec14ThirdNew+qaDec14FourthNew+qaDec14FifthNew+qaDec14SixthNew+qaDec14SeventhNew+qaDec14EighthNew+qaDec14NinthNew+qaDec14TenthNew}&&groups.size===${qaDec14TenthHeads}&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -150,7 +154,7 @@ test('all audited questions render and grade both incorrect and correct selectio
     }
     return count;
   `);
-  assert.equal(n,42830+(qaDec14Accepted+qaDec14SecondAccepted)*2+qaDec14ThirdModes+qaDec14FourthModes+qaDec14FifthModes+qaDec14SixthModes+qaDec14SeventhModes+qaDec14EighthModes+qaDec14NinthModes);
+  assert.equal(n,42830+(qaDec14Accepted+qaDec14SecondAccepted)*2+qaDec14ThirdModes+qaDec14FourthModes+qaDec14FifthModes+qaDec14SixthModes+qaDec14SeventhModes+qaDec14EighthModes+qaDec14NinthModes+qaDec14TenthModes);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -1077,7 +1081,7 @@ test('2026-12-13 21:00 approved pairs explain the three visible distractors and 
     assert.deepEqual(opts[0],[w.word,w.zh],oldID);
   }
   assert.equal(rows.length,60);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*(49+qaDec14Accepted+qaDec14SecondAccepted),42614+2*rows.filter(r=>r.status!=='held').length);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*(49+qaDec14Accepted+qaDec14SecondAccepted),42614+2*rows.filter(r=>r.status!=='held').length);
 });
 
 test('2026-12-13 23:00 every approved new mode has a unique answer and reasons for the visible options',async()=>{
@@ -1105,7 +1109,7 @@ test('2026-12-13 23:00 every approved new mode has a unique answer and reasons f
     const w=all.get(id),c=contexts(w)[0],opts=choicesFor(w,'meaning',c);
     assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'),id);
   }
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*qaDec14SecondAccepted,42732+2*(decisions.length+qaDec14Accepted));
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*qaDec14SecondAccepted,42732+2*(decisions.length+qaDec14Accepted));
 });
 
 test('2026-12-14 01:00 audit adds only independently reviewed pairs and explains displayed choices',()=>{
@@ -1127,14 +1131,14 @@ test('2026-12-14 01:00 audit adds only independently reviewed pairs and explains
       assert.doesNotMatch(feedback,/若顯示|如果保留/,r.qid+' '+mode);
     }
   }
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*qaDec14SecondAccepted,42830+2*qaDec14Accepted);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes-2*qaDec14SecondAccepted,42830+2*qaDec14Accepted);
 });
 
 test('2026-12-14 03:00 review admits only vetted pairs and explains displayed distractors',async()=>{
   const all=new Map(words.map(w=>[senseKey(w),w]));
   assert.equal(qaDec14Second.length,84);
   assert.equal(qaDec14SecondAccepted,83);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes,43410);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes-qaDec14ThirdModes,43410);
   for(const r of qaDec14Second){
     if(r.status==='held'){assert.ok(!all.has(r.senseId),r.senseId);continue;}
     const w=all.get(r.senseId),c=w&&contexts(w).find(x=>x.pairId===r.qid);
@@ -1168,7 +1172,7 @@ test('2026-12-14 05:00 reviewed first questions and additive legacy contexts pre
   assert.equal(qaDec14Third.length,96);
   assert.equal(qaDec14ThirdApproved.length,96);
   assert.equal(qaDec14ThirdNew,67);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes,43602);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes-qaDec14FourthModes,43602);
   for(const r of qaDec14ThirdApproved){
     const w=bySense.get(r.senseId), cs=contexts(w), c=cs.find(x=>x.pairId===r.qid);
     assert.ok(c,r.qid);
@@ -1203,7 +1207,7 @@ test('2026-12-14 07:00 review preserves old question IDs and checks all new disp
   assert.equal(qaDec14Fourth.length,61);
   assert.equal(qaDec14FourthApproved.length,61);
   assert.equal(qaDec14FourthNew,20);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes,43724);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes-qaDec14FifthModes,43724);
   const senses=new Map(words.map(w=>[senseKey(w),w]));
   for(const record of qaDec14FourthApproved){
     const w=senses.get(record.senseId), questions=contexts(w), item=questions.find(x=>x.pairId===record.qid);
@@ -1240,7 +1244,7 @@ test('2026-12-14 09:00 accepted pairs and integrity of held senses',async()=>{
   assert.equal(qaDec14Fifth.accepted,57);
   assert.equal(qaDec14FifthNew,38);
   assert.equal(qaDec14Fifth.sourceChecks.length,7);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes,43838);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes-qaDec14SixthModes,43838);
   const senses=new Map(words.map(w=>[senseKey(w),w]));
   const approved=JSON.parse(await readFile(new URL('./editorial/questions/qa-approved-20261214-0900.json',import.meta.url)));
   assert.equal(approved.length,57);
@@ -1262,7 +1266,7 @@ test('2026-12-14 11:00 integrates only accepted reviewed senses and both locked 
   assert.equal(qaDec14Sixth.decisions.filter(x=>x.status==='hold').length,9);
   assert.equal(qaDec14SixthNew,108);
   assert.equal(qaDec14Sixth.sourceProof.length,28);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes,44054);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes-qaDec14SeventhModes,44054);
   const approved=JSON.parse(await readFile(new URL('./editorial/questions/qa-approved-20261214-1100.json',import.meta.url)));
   const keys=new Set(approved.map(q=>q.senseId)), map=new Map(words.map(w=>[senseKey(w),w]));
   assert.equal(approved.length,108);
@@ -1290,8 +1294,8 @@ test('2026-12-14 13:00 audits four immutable producer batches with stable keys a
   assert.equal(r.decisions.length,108);
   assert.equal(e.length,r.accepted);
   assert.equal(contents.length,r.accepted);
-  assert.equal(questionCount-qaDec14NinthModes-qaDec14EighthModes,44054+2*r.accepted);
-  assert.equal(words.length-qaDec14NinthNew-qaDec14EighthNew,21783+r.accepted);
+  assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes-qaDec14EighthModes,44054+2*r.accepted);
+  assert.equal(words.length-qaDec14TenthNew-qaDec14NinthNew-qaDec14EighthNew,21783+r.accepted);
   assert.equal(r.sourceProof.length,24);
   for(const x of r.decisions) assert.equal(included.has(x.senseId),x.status==='accept',x.senseId);
   for(const q of contents){
@@ -1320,8 +1324,8 @@ test('2026-12-14 15:00 QA four frozen scopes, preserve IDs and reviewed option a
  assert.equal(data.length,129);
  assert.equal(study.length,129);
  assert.equal(report.sourceProof.length,14);
- assert.equal(words.length-qaDec14NinthNew,21891+report.accepted);
- assert.equal(questionCount-qaDec14NinthModes,44270+2*report.accepted);
+ assert.equal(words.length-qaDec14TenthNew-qaDec14NinthNew,21891+report.accepted);
+ assert.equal(questionCount-qaDec14TenthModes-qaDec14NinthModes,44270+2*report.accepted);
  const included=new Set(data.map(q=>q.senseId)),keys=new Map(words.map(w=>[senseKey(w),w]));
  for(const d of report.decisions)assert.equal(included.has(d.senseId),d.status==='accept',d.senseId);
  assert.equal(included.has('ceramic glaze:coating-applied-to-ceramic-ware-and-hardened-by-firing'),false);
@@ -1348,9 +1352,9 @@ test('2026-12-14 17:00 四批審核僅收錄合格義項，維持答題與詳解
  const pairs=JSON.parse(await readFile(new URL('./editorial/questions/qa-approved-20261214-1700.json',import.meta.url)));
  assert.equal(report.decisions.length,134);
  assert.equal(report.counts.length,4);
- assert.equal(questionCount,44528+2*report.accepted);
- assert.equal(words.length,22020+report.accepted);
- assert.equal(new Set(words.map(w=>w.word)).size,report.totals.heads);
+ assert.equal(questionCount-qaDec14TenthModes,44528+2*report.accepted);
+ assert.equal(words.length-qaDec14TenthNew,22020+report.accepted);
+ assert.equal(qaDec14NinthHeads,report.totals.heads);
  assert.equal(study.length,report.accepted);
  assert.equal(pairs.length,report.accepted);
  const included=new Set(pairs.map(x=>x.senseId)),by=new Map(words.map(w=>[senseKey(w),w]));
@@ -1361,4 +1365,30 @@ test('2026-12-14 17:00 四批審核僅收錄合格義項，維持答題與詳解
    for(let i=1;i<4;i++){const label=mode==='meaning'&&o[i][1]!==x.other[i-1][1]?'同詞另一義（'+o[i][1]+'）：':x.other[i-1][0]+'：';assert(x[mode].reason.includes(label),x.id+' '+label);}
   }
  }
+});
+
+test('2026-12-14 19:00 四個題包逐筆編審、保留原題及精確錯項解說', async()=>{
+ const r=qaDec14Tenth, admitted=new Set(), a=new Map(words.map(w=>[senseKey(w),w]));
+ assert.equal(r.intake,138);assert.equal(r.counts.length,4);
+ assert.equal(questionCount,44788+2*r.accepted);
+ assert.equal(words.length,22150+r.accepted);
+ assert.equal(new Set(words.map(w=>w.word)).size,r.totals.heads);
+ for(const pack of r.counts){
+  const study=JSON.parse(await readFile(new URL('./'+pack.files[0],import.meta.url)));
+  const pairs=JSON.parse(await readFile(new URL('./'+pack.files[1],import.meta.url)));
+  assert.equal(study.length,pack.accepted); assert.equal(pairs.length,pack.accepted);
+  const inPack=new Set(pairs.map(q=>q.senseId));
+  for(const d of pack.review)assert.equal(inPack.has(d.id),d.action==='accept',d.id);
+  for(const q of pairs){
+   assert(!admitted.has(q.senseId));admitted.add(q.senseId);
+   const w=a.get(q.senseId),ctx=contexts(w).find(c=>c.pairId===q.id);
+   assert(ctx,q.id);assert.equal(w.studyExamples.length,2);
+   for(const mode of ['meaning','cloze']){
+    assert.deepEqual(ctx.quiz[mode],q[mode]);const o=choicesFor(w,mode,ctx);
+    assert.deepEqual(o[0],[w.word,w.zh]);assert.equal(new Set(o.map(x=>x[mode==='meaning'?1:0])).size,4);
+    for(let i=1;i<4;i++){const k=o[i][1]!==q.other[i-1][1]?'同詞另一義（'+o[i][1]+'）：':o[i][0]+'：';assert(q[mode].reason.includes(k),q.id+'/'+k);}
+   }
+  }
+ }
+ assert.equal(admitted.size,r.accepted);
 });

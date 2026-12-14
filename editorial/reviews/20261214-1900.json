@@ -1,0 +1,946 @@
+{
+  "intake": 138,
+  "accepted": 131,
+  "examinedModes": 276,
+  "held": 7,
+  "amended": 70,
+  "bands": [
+    52,
+    50,
+    29
+  ],
+  "phrases": 124,
+  "counts": [
+    {
+      "q": "1700",
+      "e": "1644",
+      "qsha": "62cb2c5f0695a469908ee7dbbe3ad22ac1a0c8aa",
+      "esha": "f128c4bbb4ff28ee6d425ba548e2d688c2fc8a95",
+      "intake": 35,
+      "unpaired": 3,
+      "accepted": 35,
+      "held": 0,
+      "amended": 35,
+      "unchanged": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261214-1900-1700.json",
+        "editorial/questions/qa-approved-20261214-1900-1700.json"
+      ],
+      "review": [
+        {
+          "id": "bus lane:traffic-lane-reserved-mostly-for-buses",
+          "action": "accept",
+          "note": "公車限定標示與塞車仍走專用道兩題明確；兩例與英義一致。",
+          "edited": true
+        },
+        {
+          "id": "seat back:upright-part-of-a-seat-that-supports-the-back",
+          "action": "accept",
+          "note": "座椅調直與肩膀靠處排除頭枕扶手；raise 譯成調直較貼近機構。",
+          "edited": true
+        },
+        {
+          "id": "middle seat:seat-between-two-other-seats",
+          "action": "accept",
+          "note": "靠窗與靠走道兩側均有乘客，明確中間；伴侶長例語意自然。",
+          "edited": true
+        },
+        {
+          "id": "overhead rack:raised-shelf-above-seats-for-bags",
+          "action": "accept",
+          "note": "行李向上舉及乘客頭頂落物是線索；原解說「票券袋放不進手提箱」方向反了。",
+          "edited": true
+        },
+        {
+          "id": "under-seat storage:space-below-a-seat-for-stowing-things",
+          "action": "accept",
+          "note": "長椅和乘客正下方皆指座位下收納，與行李架詞義對照。",
+          "edited": true
+        },
+        {
+          "id": "miss your stop:get-off-too-late-or-not-at-your-intended-stop",
+          "action": "accept",
+          "note": "已上車但睡過站和錯過搭車不同；代名詞可替換，例句示範。",
+          "edited": true
+        },
+        {
+          "id": "short turn:early-termination-of-a-transit-run-before-its-usual-endpoint",
+          "action": "accept",
+          "note": "不到原終點即折返回繁忙路段，與原地休息不同；英中及運輸語域一致。",
+          "edited": true
+        },
+        {
+          "id": "headway:time-gap-between-transit-vehicles-on-the-same-route",
+          "action": "accept",
+          "note": "兩班的時間差而非單一行車用時，兩題清楚；台灣大眾運輸用「月台」。",
+          "edited": true
+        },
+        {
+          "id": "deadhead:move-a-transit-vehicle-without-carrying-passengers",
+          "action": "accept",
+          "note": "非載客服務且目的地明寫維修或調度；營運顯示譯「營運路線顯示」更清楚。",
+          "edited": true
+        },
+        {
+          "id": "turnaround time:time-provided-for-a-vehicle-to-be-prepared-for-its-next-trip",
+          "action": "accept",
+          "note": "抵達與再次發車之間整備，與上車或行車時間不同。",
+          "edited": true
+        },
+        {
+          "id": "pull in:vehicle-arrives-and-comes-to-a-stop-at-a-station-or-place",
+          "action": "accept",
+          "note": "列車煞車、巴士靠站供乘客上車皆對；C could 語意冗弱，調整為 after a stop。",
+          "edited": true
+        },
+        {
+          "id": "slow lane:lane-generally-used-by-slower-moving-traffic",
+          "action": "accept",
+          "note": "慢車依指引使用指定車道，非緊急車道；兩例搭配正確。",
+          "edited": true
+        },
+        {
+          "id": "taxi rank:designated-place-where-taxis-queue-for-passengers",
+          "action": "accept",
+          "note": "車輛排隊依序載客，與公車候車亭有別；註記英式。",
+          "edited": true
+        },
+        {
+          "id": "rear entrance:entrance-at-the-back-of-a-building-or-vehicle",
+          "action": "accept",
+          "note": "後側建築入口，與 rear door 的實體車門區隔；改明實體門未必是入口，避免把後方出口視同。",
+          "edited": true
+        },
+        {
+          "id": "rear door:door-at-the-back-of-a-vehicle-or-building",
+          "action": "accept",
+          "note": "上車下車的實體折疊車門可判；保留車輛用例，與建築後方入口區隔。",
+          "edited": true
+        },
+        {
+          "id": "step-free entrance:entrance-reachable-without-using-steps",
+          "action": "accept",
+          "note": "人行道無階梯通大廳、推車直接進入，都限定無階差通道。",
+          "edited": true
+        },
+        {
+          "id": "boarding ramp:sloping-platform-used-to-enter-a-vehicle-or-ship",
+          "action": "accept",
+          "note": "放下連續斜板讓輪子通過，與階面明顯不同；修輪椅使用者動作的中譯。",
+          "edited": true
+        },
+        {
+          "id": "platform gap:space-between-train-door-and-platform-edge",
+          "action": "accept",
+          "note": "列車門和月台邊的間隙與其他交通設施不混；C 中文避免兩次車廂。",
+          "edited": true
+        },
+        {
+          "id": "fare evasion:avoiding-payment-required-to-use-a-transit-service",
+          "action": "accept",
+          "note": "未付規定車資及無有效票券，兩題屬逃票義；不作跨地區法律保證。",
+          "edited": true
+        },
+        {
+          "id": "service gap:longer-than-usual-period-without-transit-service",
+          "action": "accept",
+          "note": "數十分鐘空白、有加班次補空檔，與路線延伸不同。",
+          "edited": true
+        },
+        {
+          "id": "bus bridge:temporary-bus-shuttle-connecting-parts-of-an-interrupted-rail-line",
+          "action": "accept",
+          "note": "淹水中斷及只開到榆樹站皆需公車接駁鐵路兩端；跟隨告示的中譯較自然。",
+          "edited": true
+        },
+        {
+          "id": "platform screen door:door-barrier-between-platform-and-track-that-opens-with-train",
+          "action": "accept",
+          "note": "對齊並同步開啟的邊緣安全門是月台門，非驗票閘門。",
+          "edited": true
+        },
+        {
+          "id": "squeeze through:pass-through-a-narrow-space-with-difficulty",
+          "action": "accept",
+          "note": "側身窄縫與抱住包袋通過，均不是繞開；courier 譯為快遞員合適。",
+          "edited": true
+        },
+        {
+          "id": "file out:leave-one-after-another-in-a-line",
+          "action": "accept",
+          "note": "排成一列往出口方向離開，不與 file in 混；兩例自然。",
+          "edited": true
+        },
+        {
+          "id": "file in:enter-in-a-line-one-after-another",
+          "action": "accept",
+          "note": "進門及入場就座均辨左右方向；M 補明是正在外面等待入內。",
+          "edited": true
+        },
+        {
+          "id": "in the way:causing-an-obstruction",
+          "action": "accept",
+          "note": "實體箱椅導致無法通行，反義 out of the way 可判。",
+          "edited": true
+        },
+        {
+          "id": "get turned around:become-confused-about-which-direction-to-go",
+          "action": "accept",
+          "note": "辨向不清和走向錯誤通道指到失去方位感，兩例各有線索；M 人稱一致。",
+          "edited": true
+        },
+        {
+          "id": "ramp:sloped-surface-connecting-two-different-heights",
+          "action": "accept",
+          "note": "推車走坡不必抬下三階和高低兩地連接，與水平路徑區分。",
+          "edited": true
+        },
+        {
+          "id": "trunk:enclosed-storage-compartment-of-a-car",
+          "action": "accept",
+          "note": "後座後方封閉置物區與前手套箱、外車頂架不同；英美用法補註。",
+          "edited": true
+        },
+        {
+          "id": "handrail:rail-to-hold-while-walking-up-or-down",
+          "action": "accept",
+          "note": "階梯或斜坡可手握欄桿，與頂梁地墊沒有重疊。",
+          "edited": true
+        },
+        {
+          "id": "boarding step:step-used-to-climb-into-a-vehicle",
+          "action": "accept",
+          "note": "第一腳階面、後續爬入車內為線索；旁列斜坡板時注意原 M 單一步仍稍弱。",
+          "edited": true
+        },
+        {
+          "id": "keep left:stay-on-the-left-side-of-a-road-path-or-passage",
+          "action": "accept",
+          "note": "兩題都明寫局部靠左指示，不暗示全球交通規則。",
+          "edited": true
+        },
+        {
+          "id": "safety line:marked-line-showing-where-to-stay-back",
+          "action": "accept",
+          "note": "等車停穩／遠離運轉機具是安全線，不指競賽終點；behind 調準為「線後方」。",
+          "edited": true
+        },
+        {
+          "id": "one-way ticket:ticket-valid-for-travel-in-one-direction-only",
+          "action": "accept",
+          "note": "不需回程與只有效單趟是單程票，與月票或升等不同。",
+          "edited": true
+        },
+        {
+          "id": "dispatch:operations-desk-that-coordinates-vehicles-or-crews",
+          "action": "accept",
+          "note": "call/check with 指派中心而非發送動作，精確 BSL 504，M 保留派遣；發送之同詞標籤。",
+          "edited": true
+        }
+      ]
+    },
+    {
+      "q": "1730",
+      "e": "1714",
+      "qsha": "2f72e4de2a0d59eeaf3ea2c52d33522d0e9fda32",
+      "esha": "f06b3eba8d547322286dbe53aba2ac4b8e84da9d",
+      "intake": 36,
+      "unpaired": 2,
+      "accepted": 36,
+      "held": 0,
+      "amended": 16,
+      "unchanged": 20,
+      "files": [
+        "editorial/entries/qa-approved-20261214-1900-1730.json",
+        "editorial/questions/qa-approved-20261214-1900-1730.json"
+      ],
+      "review": [
+        {
+          "id": "picnic shelter:roofed-outdoor-structure-covering-picnic-area",
+          "action": "accept",
+          "note": "遮雨吃飯與可預約設施的區別；重寫接近例句的 M。",
+          "edited": true
+        },
+        {
+          "id": "picnic basket:basket-used-to-carry-food-and-supplies-for-a-picnic",
+          "action": "accept",
+          "note": "提取把手與編織的容器各提供獨立線索。",
+          "edited": false
+        },
+        {
+          "id": "ice pack:sealed-pack-of-ice-or-coolant-used-to-keep-things-cold",
+          "action": "accept",
+          "note": "M 加入冷凍凝膠，排除也可能敷上的熱敷墊。",
+          "edited": true
+        },
+        {
+          "id": "public grill:grill-in-a-public-place-provided-for-users",
+          "action": "accept",
+          "note": "開放給任何人且供自行烹調，與以燃料分類的 charcoal grill 有別。",
+          "edited": false
+        },
+        {
+          "id": "charcoal grill:cooking-grill-that-burns-charcoal",
+          "action": "accept",
+          "note": "兩題都有木炭燃料證據，和公用烤肉設備的所有權不同。",
+          "edited": true
+        },
+        {
+          "id": "ash bin:container-provided-for-used-fire-ashes",
+          "action": "accept",
+          "note": "冷灰和空罐分流，容器用途清楚且不同於柴架。",
+          "edited": false
+        },
+        {
+          "id": "picnic area:outdoor-area-designated-for-picnicking",
+          "action": "accept",
+          "note": "野餐區是整體區域，不要求 picnic shelter 的屋頂。",
+          "edited": false
+        },
+        {
+          "id": "grass stain:green-or-brown-mark-left-by-contact-with-grass",
+          "action": "accept",
+          "note": "M 加染色線索，排除膝蓋摩擦的刮痕。",
+          "edited": true
+        },
+        {
+          "id": "play tag:play-a-chasing-game-and-switch-who-is-it",
+          "action": "accept",
+          "note": "碰人後換鬼而非借助器材；兩譯一致。",
+          "edited": false
+        },
+        {
+          "id": "fly a kite:send-a-kite-up-in-the-air-and-control-its-line",
+          "action": "accept",
+          "note": "M 原與 E 的 wind/lift 高度接近，改成持線與修復紙翼情境。",
+          "edited": true
+        },
+        {
+          "id": "kite string:thin-line-used-to-hold-and-control-a-kite",
+          "action": "accept",
+          "note": "明確結合線軸、風箏及手指；不把風箏與風箏線混為一物。",
+          "edited": false
+        },
+        {
+          "id": "climbing frame:playground-structure-designed-for-children-to-climb",
+          "action": "accept",
+          "note": "需抓橫桿攀爬，和多功能組合遊具區別。",
+          "edited": false
+        },
+        {
+          "id": "play structure:built-equipment-unit-for-children-to-play-on",
+          "action": "accept",
+          "note": "滑梯、橋與平台連成一套，是範圍比攀爬架大的概念。",
+          "edited": false
+        },
+        {
+          "id": "bucket swing:enclosed-swing-seat-for-small-children",
+          "action": "accept",
+          "note": "包覆座位、腳洞或由人推動是區別平板座及翹翹板的核心。",
+          "edited": false
+        },
+        {
+          "id": "lawn chair:portable-chair-usually-used-outdoors",
+          "action": "accept",
+          "note": "折疊戶外座椅可坐；C 補金屬框和椅背排除其他摺疊物。",
+          "edited": true
+        },
+        {
+          "id": "pick up litter:collect-trash-left-in-public-places",
+          "action": "accept",
+          "note": "兩場景皆拾起別人棄置的包裝或杯罐；與其他整理活動有別。",
+          "edited": false
+        },
+        {
+          "id": "walk-in site:campsite-reached-on-foot-rather-than-by-vehicle",
+          "action": "accept",
+          "note": "不能開車到的營位而非先到先得；改 by foot 為 on foot。",
+          "edited": true
+        },
+        {
+          "id": "camp host:on-site-person-who-helps-campers-and-cares-for-campsite",
+          "action": "accept",
+          "note": "M 原重述 E 用水情境，改成正式接待並指引營位。",
+          "edited": true
+        },
+        {
+          "id": "tent pad:prepared-level-area-for-pitching-a-tent",
+          "action": "accept",
+          "note": "木框整地及碎石地面是營位設備，不是隨車攜帶的地布。",
+          "edited": false
+        },
+        {
+          "id": "rain fly:separate-waterproof-cover-placed-over-a-tent",
+          "action": "accept",
+          "note": "網頂上方的防水覆層明確，與鋪地布的方位相反。",
+          "edited": false
+        },
+        {
+          "id": "guyline:cord-used-to-steady-a-tent-or-shelter",
+          "action": "accept",
+          "note": "繩從天幕斜拉到地釘，兩者為不同物件。",
+          "edited": false
+        },
+        {
+          "id": "tent stake:peg-used-to-fix-a-tent-or-line-to-the-ground",
+          "action": "accept",
+          "note": "一題敲入硬地，一題鬆脫；繩子接在釘上而不是釘子。",
+          "edited": false
+        },
+        {
+          "id": "pitch a tent:put-up-a-tent-for-use",
+          "action": "accept",
+          "note": "M 原來能撿柴或做其他事，加入帳桿與可過夜的遮蔽。",
+          "edited": true
+        },
+        {
+          "id": "strike camp:take-down-a-camp-and-prepare-to-leave",
+          "action": "accept",
+          "note": "疏散也可直接往回走；M 改成明確先拆營，C 保留清場語境。",
+          "edited": true
+        },
+        {
+          "id": "campground loop:road-or-path-loop-through-campsites",
+          "action": "accept",
+          "note": "兩個環狀回起點的線索皆足夠，與僅有入口或死路不同。",
+          "edited": false
+        },
+        {
+          "id": "day-use area:place-for-visits-during-day-without-overnight-stays",
+          "action": "accept",
+          "note": "日用區的選項以是否開放夜宿區別，不是約束遊客身分。",
+          "edited": true
+        },
+        {
+          "id": "tent footprint:groundsheet-cut-to-outline-of-a-tent-floor",
+          "action": "accept",
+          "note": "M 原近 E 地布抗礫石情境，改為雨後掀帳取出獨立地布。",
+          "edited": true
+        },
+        {
+          "id": "duck pond:pond-where-ducks-live-or-gather",
+          "action": "accept",
+          "note": "M 原近 E 母鴨領小鴨，改成岸邊拍攝鴨群。",
+          "edited": true
+        },
+        {
+          "id": "walking path:route-set-aside-for-people-on-foot",
+          "action": "accept",
+          "note": "步行對比旁邊自行車道及專供步行牌，與主題自然步道不等同。",
+          "edited": false
+        },
+        {
+          "id": "lookout point:spot-from-which-people-can-look-out-over-an-area",
+          "action": "accept",
+          "note": "M/C 補指定觀景設施，避開步道交會處也能眺望的情況。",
+          "edited": true
+        },
+        {
+          "id": "nature trail:marked-outdoor-route-for-exploring-and-observing-nature",
+          "action": "accept",
+          "note": "物種解說與不同棲地支持自然觀察專門用途，不只是一般行人路。",
+          "edited": false
+        },
+        {
+          "id": "trail junction:point-where-two-or-more-trails-meet",
+          "action": "accept",
+          "note": "M 原近 E 的湖與稜線情境，改採不同路線從兩端會合。",
+          "edited": true
+        },
+        {
+          "id": "park map:map-showing-the-layout-and-features-of-a-park",
+          "action": "accept",
+          "note": "地圖標示園區位置；C 補出用筆畫圈而非抽象電子工具。",
+          "edited": true
+        },
+        {
+          "id": "park ranger:worker-who-patrols-and-helps-protect-a-park",
+          "action": "accept",
+          "note": "M 封道護鳥，C 巡查通報棲地，對應巡護職務。",
+          "edited": false
+        },
+        {
+          "id": "sealed container:container-closed-to-prevent-its-contents-from-escaping",
+          "action": "accept",
+          "note": "容器本身和氣密蓋的關係明確；與單一 lid 物件不同。",
+          "edited": false
+        },
+        {
+          "id": "reusable cutlery:knives-forks-and-spoons-meant-to-be-washed-and-used-again",
+          "action": "accept",
+          "note": "重複清洗再用且具體為刀叉湯匙；不是把任何食物容器當 cutlery。",
+          "edited": false
+        }
+      ]
+    },
+    {
+      "q": "1800",
+      "e": "1744",
+      "qsha": "a03c6e4f51a78ad719c258f2d1f46be548382d9d",
+      "esha": "662cb234be8e0b6cbdff65022676e904460b1860",
+      "intake": 35,
+      "unpaired": 1,
+      "accepted": 31,
+      "held": 4,
+      "amended": 8,
+      "unchanged": 23,
+      "files": [
+        "editorial/entries/qa-approved-20261214-1900-1800.json",
+        "editorial/questions/qa-approved-20261214-1900-1800.json"
+      ],
+      "review": [
+        {
+          "id": "tank heater:device-that-warms-water-in-a-fish-tank",
+          "action": "accept",
+          "note": "Heater’s thermostat and precise water temperature distinguish it from lighting and timing.",
+          "edited": false
+        },
+        {
+          "id": "aquarium filter:device-that-treats-water-circulating-through-an-aquarium",
+          "action": "accept",
+          "note": "Both circulation trap and clogged pad support a filter; not the lid or a net.",
+          "edited": false
+        },
+        {
+          "id": "filter media:materials-inside-a-filter-that-remove-or-treat-impurities",
+          "action": "accept",
+          "note": "Separate consumable filter media from device and components; Taiwan 濾材 natural.",
+          "edited": false
+        },
+        {
+          "id": "air stone:porous-aquarium-piece-that-disperses-pumped-air-into-bubbles",
+          "action": "accept",
+          "note": "Pores and line explicitly produce bubbles, uniquely distinguish diffuser from pump and other aquarium parts.",
+          "edited": false
+        },
+        {
+          "id": "airline tubing:small-flexible-tubing-that-carries-air-from-a-pump",
+          "action": "accept",
+          "note": "Air conduit and stoppage due to kink avoid confusing tube with a power cord or drain.",
+          "edited": false
+        },
+        {
+          "id": "feeding ring:floating-ring-that-keeps-fish-food-in-one-area",
+          "action": "accept",
+          "note": "Floating ring versus divider and thermometer independently clear; useful named accessory.",
+          "edited": false
+        },
+        {
+          "id": "fish flakes:thin-dry-pieces-of-food-sold-for-fish",
+          "action": "accept",
+          "note": "Dry flake form contrasts with pellets in both; preserve countable 薄片 in dictionary examples.",
+          "edited": true
+        },
+        {
+          "id": "bottom feeder:aquatic-animal-that-mainly-feeds-on-or-near-the-bottom",
+          "action": "accept",
+          "note": "Feeds along bed versus surface, literal distinct from later possible disparaging figurative sense.",
+          "edited": false
+        },
+        {
+          "id": "community tank:aquarium-for-keeping-different-compatible-species-together",
+          "action": "accept",
+          "note": "Mixed compatible species and separate incompatible ones define community tank; two examples work.",
+          "edited": false
+        },
+        {
+          "id": "planted tank:aquarium-set-up-with-live-aquatic-plants",
+          "action": "accept",
+          "note": "Live aquatic plants distinguish from décor; clarify moss and contrast actual tank types.",
+          "edited": true
+        },
+        {
+          "id": "tank mate:animal-sharing-the-same-aquarium-with-another",
+          "action": "accept",
+          "note": "Two different animal companion scenes fit tank mate distinctly from keeper and divider.",
+          "edited": false
+        },
+        {
+          "id": "hiding spot:place-that-provides-cover-so-someone-or-something-is-not-easily-seen",
+          "action": "accept",
+          "note": "Animal hiding places from multiple settings; not confined to aquarium. Explicit no-view location makes options clear.",
+          "edited": false
+        },
+        {
+          "id": "algae scraper:tool-for-removing-algae-from-an-aquarium-surface",
+          "action": "accept",
+          "note": "Glass-surface scraping against free-floating collection clear; tool and tank-clue labels distinct.",
+          "edited": false
+        },
+        {
+          "id": "gravel vacuum:aquarium-tool-that-siphons-water-and-loose-debris-from-gravel",
+          "action": "accept",
+          "note": "Suction between stones differs from flat scraping or simple siphon-hose transport. Reword Zh away from assuming all extracted water is dirty.",
+          "edited": true
+        },
+        {
+          "id": "siphon hose:hose-that-moves-liquid-by-siphoning",
+          "action": "accept",
+          "note": "Gravity transfer toward lower container without a pump distinct from gravel-specific vacuum; correct ‘by gravity alone’ simplification in C.",
+          "edited": true
+        },
+        {
+          "id": "cloudy water:water-with-reduced-clarity-because-of-suspended-material",
+          "action": "hold",
+          "note": "Existing murky water:main teaches same mixed-up/reduced clarity; cloudy + water can be taught under cloudy, not as additional independent card."
+        },
+        {
+          "id": "water test kit:set-of-tools-for-checking-properties-of-water",
+          "action": "accept",
+          "note": "Set of testing supplies distinct from the single test strip; both contrasts describe independent configurations.",
+          "edited": false
+        },
+        {
+          "id": "test strip:narrow-piece-of-treated-material-used-to-check-a-condition-or-substance",
+          "action": "accept",
+          "note": "Narrow reagent-bearing strip and comparing colors distinguish from general water kit; natural Taiwan technical gloss.",
+          "edited": false
+        },
+        {
+          "id": "touch tank:shallow-public-aquarium-exhibit-allowing-supervised-touch",
+          "action": "accept",
+          "note": "Supervised touch in an exhibit is a conventional use, distinct from ordinary viewing or separate quarantine.",
+          "edited": false
+        },
+        {
+          "id": "feeding demonstration:public-demonstration-showing-how-animals-are-fed",
+          "action": "accept",
+          "note": "Recognizable aquarium event label distinct from routine private feeding; both examples show audience with separate species.",
+          "edited": true
+        },
+        {
+          "id": "sea slug:informal-group-name-for-shell-less-marine-gastropods",
+          "action": "accept",
+          "note": "Recognizable animal group; don't say strictly shell-less when base says no obvious external shell, and correct gloss use in M.",
+          "edited": true
+        },
+        {
+          "id": "tide chart:table-or-graph-showing-expected-or-observed-tide-times-and-heights",
+          "action": "accept",
+          "note": "Tide timing/heights strongly distinct from schedules or maps; second example’s time phrasing can improve.",
+          "edited": true
+        },
+        {
+          "id": "dive down:move-under-water-toward-a-greater-depth",
+          "action": "hold",
+          "note": "Same literal downward-water movement already taught by dive:plunge-into-water; down here direction reinforcement, no separately needed glossary/quiz."
+        },
+        {
+          "id": "jellyfish tank:aquarium-tank-used-to-keep-or-display-jellyfish",
+          "action": "hold",
+          "note": "Transparent animal + tank combination adds no new lexical unit or specialized tank function; teach as example/collocation under tank or jellyfish."
+        },
+        {
+          "id": "glass tunnel:passage-with-transparent-glass-walls-or-ceiling",
+          "action": "accept",
+          "note": "Conventional term for visitor passage with structural glass, physical enclosure and viewpoints discriminate both.",
+          "edited": false
+        },
+        {
+          "id": "press up against:lean-or-push-until-in-close-contact-with",
+          "action": "accept",
+          "note": "Contact under pressure versus retreat or simply passing, with people and animal subjects across contexts.",
+          "edited": false
+        },
+        {
+          "id": "lean over:bend-the-upper-body-forward-or-sideways-over-something",
+          "action": "accept",
+          "note": "Prior lean forward is generic toward front; over specifies posture in relation to a desk/edge and can be lateral. Distinct regimen and complete clues.",
+          "edited": false
+        },
+        {
+          "id": "clear the way:remove-obstacles-so-someone-or-something-can-pass",
+          "action": "accept",
+          "note": "Hall vs parade, enabling passage rather than creating gathering; both concrete and clear.",
+          "edited": false
+        },
+        {
+          "id": "peek over:look-briefly-over-the-top-of-something",
+          "action": "accept",
+          "note": "Looking briefly above source and lowering head contrasts with staring; clear complement both cases.",
+          "edited": false
+        },
+        {
+          "id": "nose to nose:facing-each-other-at-extremely-close-range",
+          "action": "accept",
+          "note": "Physical close position independently contrasted with back-to-back or side-by-side; no duplicate metaphor.",
+          "edited": false
+        },
+        {
+          "id": "reach into:extend-a-hand-or-arm-into-a-place-or-container",
+          "action": "accept",
+          "note": "Reach into distinguishes putting a hand/arm inside from generic reach and pointing; unlike mere contact, clearly spatial entry.",
+          "edited": false
+        },
+        {
+          "id": "tight-fitting lid:lid-made-to-fit-snugly-on-a-container",
+          "action": "accept",
+          "note": "Tight fit does not guarantee hermetic seal; general closeness distinct from loose-fitting cover, revise Taiwanese gloss and rationale overclaim.",
+          "edited": true
+        },
+        {
+          "id": "swim past:pass-someone-or-something-while-swimming",
+          "action": "hold",
+          "note": "Productive swim + path adverb past with no special sense; water movement can illustrate swim or past without another card."
+        },
+        {
+          "id": "drift by:pass-slowly-as-carried-by-air-or-water",
+          "action": "accept",
+          "note": "Drift + by conventional appearance of slowly passing under wind/current, distinct modes and good idiomatic by-position.",
+          "edited": false
+        },
+        {
+          "id": "open ocean:part-of-the-ocean-away-from-the-coast",
+          "action": "accept",
+          "note": "Conventional wider marine area, distinguish from bay/shore, natural 外海 label.",
+          "edited": false
+        }
+      ]
+    },
+    {
+      "q": "1830",
+      "e": "1814",
+      "qsha": "5fb72706c8f6b9fcfdedc7a9c1c9ff29af0751bf",
+      "esha": "9d5f1fa2060b60076e19c995f4aa98dbc99691cf",
+      "intake": 32,
+      "unpaired": 2,
+      "accepted": 29,
+      "held": 3,
+      "amended": 11,
+      "unchanged": 18,
+      "files": [
+        "editorial/entries/qa-approved-20261214-1900-1830.json",
+        "editorial/questions/qa-approved-20261214-1900-1830.json"
+      ],
+      "review": [
+        {
+          "id": "wheel throwing:pottery-shaping-on-a-rotating-wheel",
+          "action": "hold",
+          "note": "已審 throw:shape-clay-on-a-spinning-pottery-wheel 直接用旋轉陶土、陶藝師雙拇指拉出碟子，同一拉坯技法；wheel throwing 可留作名詞搭配，不再建同一技法卡。"
+        },
+        {
+          "id": "slab roller:machine-with-rollers-for-making-flat-even-clay-sheets",
+          "action": "accept",
+          "note": "土團穿過滾輪等厚、先調滾輪間距，均為壓泥板設備，而非陶輪、窯或切泥線。",
+          "edited": false
+        },
+        {
+          "id": "slip decoration:pottery-decoration-made-with-fluid-clay",
+          "action": "hold",
+          "note": "已審 slip trailing 的題目明寫用擠壓瓶擠凸起的泥漿細線，與此詞長例凸線及 Meaning 擠壓瓶做杯身波浪線完全重疊。廣義化妝土裝飾可另編不同工法再審。"
+        },
+        {
+          "id": "kiln load:group-of-objects-placed-in-a-kiln-for-one-firing",
+          "action": "accept",
+          "note": "入窯時間和一批同燒、同冷卻的物件明確；窯裝填長例宜用「把一窯剩下的空間裝滿」。",
+          "edited": true
+        },
+        {
+          "id": "sanding block:firm-hand-tool-that-holds-abrasive-material-for-sanding",
+          "action": "accept",
+          "note": "補土與門邊磨平，使用手握硬塊保持平整；異於油漆、刻章或測量。",
+          "edited": true
+        },
+        {
+          "id": "work mat:mat-protecting-a-surface-while-someone-works",
+          "action": "accept",
+          "note": "墊在工作檯保護表面與接橡皮屑兩種情境均成立；不是搬運箱或展示框。",
+          "edited": false
+        },
+        {
+          "id": "mixing tray:shallow-tray-used-for-blending-small-amounts-of-material",
+          "action": "accept",
+          "note": "白漆黑漆與凝膠分格調色都代表可裝並混合的淺盤；別把所有工具一律稱調色盤。",
+          "edited": false
+        },
+        {
+          "id": "brush holder:object-that-holds-brushes-in-place",
+          "action": "accept",
+          "note": "直立收好乾筆、厚底防倒是收納用途，與畫到一半的小擱筆架不同；長英句及短句型自然。",
+          "edited": true
+        },
+        {
+          "id": "brush rest:small-support-for-setting-a-brush-down-while-in-use",
+          "action": "accept",
+          "note": "正在畫而暫擱一支濕筆、筆放淺槽防滾，與直立收納多支筆不同。",
+          "edited": false
+        },
+        {
+          "id": "sponge brush:brush-with-a-sponge-or-foam-head-for-applying-material",
+          "action": "accept",
+          "note": "泡棉刷頭與拍染色劑進淺槽能唯一辨識海綿刷；中文「吸水」宜按能吸染色劑來寫。",
+          "edited": true
+        },
+        {
+          "id": "detail brush:small-fine-brush-used-for-precise-work",
+          "action": "accept",
+          "note": "鐘面刻度與單根鬍鬚都需細筆鋒，兩例不會與大面積滾刷混淆。",
+          "edited": false
+        },
+        {
+          "id": "dab on:apply-small-amounts-by-brief-light-touches",
+          "action": "accept",
+          "note": "布角快速點染料與棉花棒畫雀斑都點上少量材料而不抹平；回饋修正 I 被誤稱她。",
+          "edited": true
+        },
+        {
+          "id": "blot off:remove-liquid-or-surface-material-by-pressing-an-absorbent-material",
+          "action": "accept",
+          "note": "紙巾／吸水棉直壓帶走茶水或過量膠；用於材料轉移而非把污漬抹開。",
+          "edited": true
+        },
+        {
+          "id": "press into:push-something-with-force-into-a-material-or-surface",
+          "action": "accept",
+          "note": "金屬凸紋壓入蠟與柱插入泡棉都談物件進到材料內，與只往下施力可區分。",
+          "edited": false
+        },
+        {
+          "id": "trace around:draw-a-line-following-the-outside-of-something",
+          "action": "accept",
+          "note": "順彎角樣板和順木製雲外緣同是描出輪廓，非在輪廓裡上色；譯文「剪影剪下」太繞。",
+          "edited": true
+        },
+        {
+          "id": "gloss finish:surface-finish-with-a-shiny-reflective-look",
+          "action": "accept",
+          "note": "室內燈的鏡面反光和同色板上的清楚倒影，都測光澤而非漆是透明或顆粒粗糙。",
+          "edited": false
+        },
+        {
+          "id": "clear coat:transparent-top-layer-applied-over-a-surface",
+          "action": "accept",
+          "note": "讓原印色與刻字木紋保持可見的最後保護塗層，與亮面處理的反光不必相同。",
+          "edited": false
+        },
+        {
+          "id": "paper craft:activity-or-object-made-by-working-with-paper",
+          "action": "accept",
+          "note": "雜誌剪貼做鳥與摺紙條展品區分紙、木、線布、金屬；分別是活動與作品。",
+          "edited": false
+        },
+        {
+          "id": "paper trimmer:tool-guiding-a-straight-cut-across-paper",
+          "action": "hold",
+          "note": "已審 a rotary paper trimmer 的題目教圓刀沿軌道滑動、切紙成直線；本教學註解也限定沿導軌，Meaning 同樣拿紙對齊導軌和滑刀。作泛稱可改教不同型式再審，不重複發這一對。"
+        },
+        {
+          "id": "guide mark:small-mark-used-as-a-reference-for-placement-or-shaping",
+          "action": "accept",
+          "note": "裝支架前標出對齊點、珠列對高均為小定位記號，不是標價、警示或序號。",
+          "edited": false
+        },
+        {
+          "id": "fold line:line-showing-where-material-should-be-folded",
+          "action": "accept",
+          "note": "卡片摺合和紙板形成蓋片都要求沿標線摺，題意不會導向裁線或上膠點。",
+          "edited": false
+        },
+        {
+          "id": "corner punch:paper-tool-that-cuts-or-shapes-a-corner",
+          "action": "accept",
+          "note": "一壓切彎角與在書籤角打出星孔，兼教兩種邊角打孔工具；「切在」可自然改為「打出」。",
+          "edited": true
+        },
+        {
+          "id": "scoring board:grooved-board-for-pressing-fold-guides-into-paper",
+          "action": "accept",
+          "note": "溝槽引導鈍頭工具壓紙，不割紙，區分切割墊以及形似的 scoreboard。",
+          "edited": false
+        },
+        {
+          "id": "double-sided tape:adhesive-tape-sticky-on-both-sides",
+          "action": "accept",
+          "note": "同條膠帶兩面夾貼與撕第二層離型紙皆證明雙面黏；不因兩面看不見就假設磁吸。",
+          "edited": false
+        },
+        {
+          "id": "paper fastener:small-device-that-joins-sheets-of-paper",
+          "action": "accept",
+          "note": "穿過紙孔的可重開固定扣為泛稱；長例改螺絲式扣，避免以雙摺腳做轉軸與 split pin 完全同例。",
+          "edited": true
+        },
+        {
+          "id": "split pin:fastener-with-two-legs-that-spread-after-insertion",
+          "action": "accept",
+          "note": "兩叉腳穿過紙鐘或紙模型關節後張開固定；與螺紋固定型、單桿圖釘及紙夾差異清楚。",
+          "edited": false
+        },
+        {
+          "id": "transfer paper:paper-used-to-transfer-a-design-or-mark-to-another-surface",
+          "action": "accept",
+          "note": "描線轉到牆面和熱壓轉到衣料代表兩種轉印紙，和普通筆記紙、砂紙不會混淆。",
+          "edited": false
+        },
+        {
+          "id": "carbon paper:coated-paper-that-transfers-writing-through-pressure",
+          "action": "accept",
+          "note": "筆壓讓下頁同時出現副本，而非吸除多墨或護貝；與轉印紙的畫線轉圖用途可分教。",
+          "edited": false
+        },
+        {
+          "id": "press down:push-downward-on-something",
+          "action": "accept",
+          "note": "強調朝下壓印章或蓋子；第二題原本複製長例的同一動作場景，改用泡棉貼件垂直固定。",
+          "edited": true
+        },
+        {
+          "id": "wipe clean:remove-dirt-completely-by-wiping",
+          "action": "accept",
+          "note": "兩題用濕布除麵粉／海綿擦掉果汁，結果補語 clean 清楚；不同於抹上或覆住污垢。",
+          "edited": false
+        },
+        {
+          "id": "mesh screen:screen-made-from-interlaced-threads-or-wire",
+          "action": "accept",
+          "note": "網目讓泥漿通過、擋結塊；拉在框上通風擋蟲則是網面，與實板、橡膠條不同。",
+          "edited": true
+        },
+        {
+          "id": "test patch:small-area-used-to-try-a-treatment-before-wider-use",
+          "action": "accept",
+          "note": "桌面上油與櫃後先局部試擦都只觀察材質反應；與測色卡及整面收尾區分。",
+          "edited": false
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "senses": 22281,
+    "heads": 19211,
+    "questions": 45050
+  },
+  "before": {
+    "senses": 22150,
+    "heads": 19081,
+    "questions": 44788,
+    "commit": "23bbef6ac557daae04f430c9c57f29226f4159e2"
+  },
+  "runtimeSHA256": "9f0808e1bd43b0e3beb28a9a3bfb41ddf4a407f1490cd681821fd8df781f5e72",
+  "comparison": {
+    "refs": 622,
+    "count": 524,
+    "windows": 5186,
+    "flags": [],
+    "missing": []
+  },
+  "renderedOptionParity": {
+    "count": 131,
+    "oldQuestions": 44788,
+    "newQuestions": 45050,
+    "newSenses": 22281,
+    "newHeads": 19211,
+    "options": 786,
+    "shifts": [],
+    "sibling": [
+      {
+        "word": "dispatch",
+        "id": "dispatch:operations-desk-that-coordinates-vehicles-or-crews",
+        "label": "派遣；發送",
+        "mode": "meaning"
+      }
+    ],
+    "missing": []
+  },
+  "scope": "隔離編審候選；正式網站、產品介面、答題進度與收藏均不改。"
+}
