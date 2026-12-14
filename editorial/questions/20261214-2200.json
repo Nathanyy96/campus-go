@@ -1,0 +1,834 @@
+[
+  {
+    "id": "bus-timetable-published-list-of-bus-departure-times-20261214-2200",
+    "senseId": "bus timetable:published-list-of-bus-departure-times",
+    "meaning": {
+      "sentence": "The hotel printed a ___ so guests could check when the last service left the village.",
+      "translation": "旅館印了一份公車時刻表，讓房客知道最後一班車什麼時候離開村子。",
+      "reason": "查每一班公車的發車時間。其他選項：street map：地圖不能查末班車何時離開；fare chart：這裡要查時間，不是票價；lost-property notice：房客要找車班，不是認領物品。"
+    },
+    "cloze": {
+      "sentence": "I looked at the ___ at the stop and saw that the next bus to campus was due at 3:20.",
+      "translation": "我看了站上的公車時刻表，發現下一班到校園的公車預計三點二十分到。",
+      "reason": "標出到站時間的表就是公車時刻表。其他選項：street map：地圖標地點，不會標下一班公車的到站時間；fare chart：車資表列價格而非到站時間；lost-property notice：公告處理失物，不會排出公車時段。"
+    },
+    "other": [
+      [
+        "street map",
+        "街道地圖"
+      ],
+      [
+        "fare chart",
+        "車資表"
+      ],
+      [
+        "lost-property notice",
+        "失物公告"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "driving-range-place-for-practicing-golf-shots-20261214-2200",
+    "senseId": "driving range:place-for-practicing-golf-shots",
+    "meaning": {
+      "sentence": "At the ___, Pia rented a bucket of balls and practiced her swing without playing a full round.",
+      "translation": "皮雅在高爾夫練習場租了一桶球來練揮桿，沒有下場打完整輪。",
+      "reason": "以多顆球反覆練揮桿，而不是打完整球局。其他選項：tennis court：她練的是高爾夫揮桿，不是隔網打球；putting green：租一整桶球反覆向遠處擊球不是短距離推桿；batting cage：練習者用高爾夫球桿，不是棒球球棒。"
+    },
+    "cloze": {
+      "sentence": "The coach took us to the ___ to hit golf balls toward a series of distance markers.",
+      "translation": "教練帶我們到高爾夫練習場，朝標示不同距離的記號打球。",
+      "reason": "練習朝不同距離擊球的高爾夫場地。其他選項：tennis court：網球場是有球網的比賽場地，不用來量高爾夫球的飛行距離；putting green：推桿是讓球在草地滾向近距離球洞，不是朝不同距離揮桿飛球；batting cage：在球網圍成的區域練棒球，題中練的是高爾夫。"
+    },
+    "other": [
+      [
+        "tennis court",
+        "網球場"
+      ],
+      [
+        "putting green",
+        "推桿練習區"
+      ],
+      [
+        "batting cage",
+        "棒球打擊練習區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "trail-entrance-place-where-a-trail-begins-20261214-2200",
+    "senseId": "trail entrance:place-where-a-trail-begins",
+    "meaning": {
+      "sentence": "We stopped at the ___ to check the route sign before starting the hike.",
+      "translation": "我們在步道入口先看路線牌，再開始健行。",
+      "reason": "入口是踏上步道前的起點。其他選項：summit marker：他們還沒出發，不是已走到山頂；picnic shelter：看完標示才出發，不是在涼亭用餐；creek crossing：句子在找步道起點，沒有過溪。"
+    },
+    "cloze": {
+      "sentence": "The ___ is the gap between the two posts where the marked hiking path starts.",
+      "translation": "兩根柱子中間有個開口，標好的健行路線從那裡開始，那就是步道入口。",
+      "reason": "起點處可以走入步道的開口。其他選項：summit marker：山頂標記在高點，不是步道起點的開口；picnic shelter：涼亭供人用餐或休息，不表示路線由此開始；creek crossing：溪流穿越點是跨過水流的地方，句中沒有水道。"
+    },
+    "other": [
+      [
+        "summit marker",
+        "山頂標記"
+      ],
+      [
+        "picnic shelter",
+        "野餐涼亭"
+      ],
+      [
+        "creek crossing",
+        "溪流穿越點"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "roadside-assistance-help-for-a-vehicle-breakdown-away-from-home-20261214-2200",
+    "senseId": "roadside assistance:help-for-a-vehicle-breakdown-away-from-home",
+    "meaning": {
+      "sentence": "Our van broke down far from home, so we waited for ___ to send a tow truck.",
+      "translation": "貨車在離家很遠的地方拋錨，我們等道路救援派拖吊車過來。",
+      "reason": "車輛拋錨，請人到路上協助。其他選項：a rental agency：需求是來拖自有故障車，不是出租一輛車；a taxi service：不是叫一輛車載人，而是等拖吊車協助；a car wash：車不能開，要的是排除故障而非清洗。"
+    },
+    "cloze": {
+      "sentence": "When the car wouldn't start at the rest area, I called ___ and a mechanic arrived with a battery pack.",
+      "translation": "車在休息站發不動，我就叫了道路救援，師傅帶著電池來了。",
+      "reason": "救援人員到現場處理車發不動的問題。其他選項：a rental agency：租車公司提供車輛租用，不是專門前往故障地點協助的服務；a taxi service：計程車載人，不會派師傅現場處理電瓶；a car wash：洗車場清洗車身，不會帶工具去替車發動。"
+    },
+    "other": [
+      [
+        "a rental agency",
+        "租車公司"
+      ],
+      [
+        "a taxi service",
+        "計程車服務"
+      ],
+      [
+        "a car wash",
+        "洗車場"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "turning-circle-diameter-of-smallest-circle-vehicle-can-turn-in-20261214-2200",
+    "senseId": "turning circle:diameter-of-smallest-circle-vehicle-can-turn-in",
+    "meaning": {
+      "sentence": "The bus needed a wider ___ than the little car and couldn't turn around in the same yard.",
+      "translation": "公車迴轉需要的空間比小車大，沒辦法在同一個院子裡掉頭。",
+      "reason": "這裡指車輛能轉出的最小圓的大小。其他選項：vehicle height：院子夠不夠迴轉無關車頂高度；wheel size：院子限制的是整輛車的轉向空間，不是輪胎本身直徑；stopping distance：車輛卡在轉不回來，不是直線停不住。"
+    },
+    "cloze": {
+      "sentence": "The spec sheet gives the smallest circle each van can make by steering fully to one side under the heading ___.",
+      "translation": "規格表在「迴轉直徑」那一欄，列出各型廂型車把方向盤轉到底時所能繞出的最小圓有多大。",
+      "reason": "量的是車輛迴轉時的最小圓，而非直線尺寸。其他選項：vehicle height：車高量車身垂直高度，不是轉彎的圓；wheel size：這是單一車輪的規格，不是整輛車轉彎的尺寸；stopping distance：煞停距離是從煞車到停住的長度，不是把方向盤打到底轉彎。"
+    },
+    "other": [
+      [
+        "vehicle height",
+        "車高"
+      ],
+      [
+        "wheel size",
+        "輪胎尺寸；輪圈尺寸"
+      ],
+      [
+        "stopping distance",
+        "煞停距離"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "traffic-island-raised-divider-apart-from-traffic-lanes-20261214-2200",
+    "senseId": "traffic island:raised-divider-apart-from-traffic-lanes",
+    "meaning": {
+      "sentence": "We paused on the ___ in the middle of the road before crossing the second set of lanes.",
+      "translation": "過完第一段後，我們在路中央的交通島停了一下，再過另一側車道。",
+      "reason": "路中央區隔車流，可暫時停留的區塊。其他選項：bus lane：句中他們等在路中央的隔開區，不是在公車行駛的路面；bike rack：沒有停車或鎖車，行人要過另一段路；road shoulder：路肩在路邊，而他們停在路中央。"
+    },
+    "cloze": {
+      "sentence": "The city built a small raised ___ between the two directions of traffic, giving walkers somewhere to wait midway.",
+      "translation": "市府在雙向車流之間加了一座小型高起的交通島，好讓行人走到一半有地方等。",
+      "reason": "抬高並設在車流之間，供行人分段等候。其他選項：bus lane：公車要在上面行駛，不能當行人等候區；bike rack：車架用來停自行車，不是把兩向車流隔開的區塊；road shoulder：路肩在車道外側，不在雙向車流中間。"
+    },
+    "other": [
+      [
+        "bus lane",
+        "公車專用車道"
+      ],
+      [
+        "bike rack",
+        "自行車架"
+      ],
+      [
+        "road shoulder",
+        "路肩"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "raised-crossing-pedestrian-crossing-raised-above-road-level-20261214-2200",
+    "senseId": "raised crossing:pedestrian-crossing-raised-above-road-level",
+    "meaning": {
+      "sentence": "The school added a ___ that brings the striped walkway up to sidewalk level.",
+      "translation": "學校增設了抬升式行人穿越道，把畫了白線的路面抬到跟人行道一樣高。",
+      "reason": "形容過馬路的表面被抬高，不只是標線。其他選項：footbridge：不是上橋跨過車道，是讓過街路面與人行道同高；pedestrian underpass：行人不用往地下走；painted crosswalk：重點除了白線，還在於路面的高度。"
+    },
+    "cloze": {
+      "sentence": "The ___ carries people straight across at sidewalk height; drivers have to go up a short slope to pass over it.",
+      "translation": "行人可以在抬高到人行道高度的穿越道上直接通過，車子經過時則得先開上一小段斜坡。",
+      "reason": "仍是地面過街，但抬高到人行道高度。其他選項：footbridge：天橋從車道上空通過，車不會開上行人走的橋面；pedestrian underpass：地下道讓行人從路面下方走，不是與人行道同高；painted crosswalk：畫線本身不表示路面有墊高，題中車要爬一小段斜坡。"
+    },
+    "other": [
+      [
+        "footbridge",
+        "行人天橋"
+      ],
+      [
+        "pedestrian underpass",
+        "行人地下道"
+      ],
+      [
+        "painted crosswalk",
+        "有標線的行人穿越道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "tow-away-zone-area-where-improperly-parked-vehicles-may-be-towed-20261214-2200",
+    "senseId": "tow-away zone:area-where-improperly-parked-vehicles-may-be-towed",
+    "meaning": {
+      "sentence": "A truck left at the curb in a ___ was removed before its owner returned.",
+      "translation": "那輛貨車停在違停拖吊區的路邊，車主回來前就被拖走了。",
+      "reason": "該處禁止停車，違規的車可能被拖走。其他選項：long-stay lot：路邊不是供車主長停的停車場；passenger drop-off area：車留在那裡直到被拖走，重點不是乘客快速下車；taxi rank：沒有計程車排班，描述的是停在該處會被拖走。"
+    },
+    "cloze": {
+      "sentence": "The sign marks this curb as a ___, not a pickup spot, and warns that parked cars will be removed by truck.",
+      "translation": "標示提醒，這段路邊是違停拖吊區，不是接送區，停車就會被拖走。",
+      "reason": "標示明說違停會拖離，指拖吊區。其他選項：long-stay lot：長時停車場提供長時間停車，不是這條標明會拖車的路邊；passenger drop-off area：下車區以接送乘客為用途，名稱沒有說明車會被拖走；taxi rank：排班處供計程車等客，題目重點是違停會被拖走。"
+    },
+    "other": [
+      [
+        "long-stay lot",
+        "長時停車場"
+      ],
+      [
+        "passenger drop-off area",
+        "乘客下車區"
+      ],
+      [
+        "taxi rank",
+        "計程車排班處"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "visitor-parking-permit-authorization-to-park-as-a-guest-20261214-2200",
+    "senseId": "visitor parking permit:authorization-to-park-as-a-guest",
+    "meaning": {
+      "sentence": "The security guard asked me to display my ___ when I came to see a friend who lived in the building.",
+      "translation": "我來拜訪住在大樓的朋友時，警衛請我把訪客停車證放在看得見的地方。",
+      "reason": "這張證明允許來訪的人在此處停車。其他選項：resident pass：說話者來訪，沒有住戶身分；driving licence：警衛在核對在此停車的授權，不是在檢查會不會開車；repair invoice：朋友並不是請他來處理維修付款。"
+    },
+    "cloze": {
+      "sentence": "The apartment desk gave my guest a ___ to put inside her windscreen, showing that she was allowed to leave the car in the guest spaces.",
+      "translation": "公寓櫃檯給我的客人一張訪客停車證，請她放在前擋風玻璃內側，證明她可以停訪客車位。",
+      "reason": "停車許可是給來訪客人，而非住戶本人的長期資格。其他選項：resident pass：題目對象是訪客，不是公寓住戶；driving licence：駕照證明能駕車，不代表可以占用公寓訪客位；repair invoice：收據列維修項目，不能取得訪客停車資格。"
+    },
+    "other": [
+      [
+        "resident pass",
+        "住戶通行證"
+      ],
+      [
+        "driving licence",
+        "駕照"
+      ],
+      [
+        "repair invoice",
+        "維修收據"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "passing-place-roadside-widening-where-vehicles-can-pass-on-narrow-road-20261214-2200",
+    "senseId": "passing place:roadside-widening-where-vehicles-can-pass-on-narrow-road",
+    "meaning": {
+      "sentence": "With both cars facing each other on the narrow track, I reversed into a ___ to let the other driver through.",
+      "translation": "小路上兩台車面對面，我把車倒進會車處，讓對方先過。",
+      "reason": "狹窄路上一小段加寬，讓迎面而來的車能交會。其他選項：toll booth：倒進去是為了讓車通過，不是交費；fuel station：沒有買油，是暫時讓車；overtaking lane：兩輛車是相向，不是同方向超車。"
+    },
+    "cloze": {
+      "sentence": "The lane only fits one car most of the way, but there's a ___ where it widens enough for two drivers to get past each other.",
+      "translation": "這條小路大部分只能過一輛車，但有個加寬的會車處，兩台車可以在那裡交會。",
+      "reason": "為狹窄道路交會而加寬的地方。其他選項：toll booth：收費亭是收通行費的設施，不是讓來車互相通過的加寬處；fuel station：加油站供車補充燃油，題中是道路臨時變寬；overtaking lane：超車道讓同方向快車超越慢車，不是解決迎面來車。"
+    },
+    "other": [
+      [
+        "toll booth",
+        "收費亭"
+      ],
+      [
+        "fuel station",
+        "加油站"
+      ],
+      [
+        "overtaking lane",
+        "超車道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "temporary-speed-restriction-reduced-speed-limit-applying-for-a-limited-period-20261214-2200",
+    "senseId": "temporary speed restriction:reduced-speed-limit-applying-for-a-limited-period",
+    "meaning": {
+      "sentence": "A ___ lowered the limit only while the bridge was being inspected.",
+      "translation": "橋梁檢查期間實施臨時速限，車速限制只在那段時間調低。",
+      "reason": "速限只在特定時段有效。其他選項：permanent speed limit：檢查完就不再適用；full road closure：車還能通過，不是把整座橋封住；height restriction：變動的是車速而不是可通過車輛的高度。"
+    },
+    "cloze": {
+      "sentence": "The usual limit will return on Monday; until then, the roadworks are covered by a ___ that reduces the maximum speed by 20 kilometers an hour.",
+      "translation": "原本的速限星期一恢復，在那之前施工路段有臨時速限，最高速度調低每小時二十公里。",
+      "reason": "限速暫時降低，施工結束後即恢復。其他選項：permanent speed limit：星期一就恢復原限速，不是永久變更；full road closure：道路仍允許行車，只是限速較低；height restriction：每小時二十公里說的是速度，不是車高。"
+    },
+    "other": [
+      [
+        "permanent speed limit",
+        "永久速限"
+      ],
+      [
+        "full road closure",
+        "道路全面封閉"
+      ],
+      [
+        "height restriction",
+        "限高"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "bus-gate-point-on-a-road-where-only-authorized-vehicles-may-pass-20261214-2200",
+    "senseId": "bus gate:point-on-a-road-where-only-authorized-vehicles-may-pass",
+    "meaning": {
+      "sentence": "Buses went through the ___ on the high street while private cars had to take the next turn.",
+      "translation": "公車通過大街上的公車專用通行點，私人汽車則得從下一個路口轉彎。",
+      "reason": "是道路上的限制通行點，不只是等車地點。其他選項：bus stop：題目不是乘客上車，而是車輛能否繼續走；taxi rank：沒安排計程車等客；school crossing：轉向限制來自限行，不是行人正在穿越。"
+    },
+    "cloze": {
+      "sentence": "The road is open at both ends, but the sign at the ___ says only buses and other authorized vehicles may go through that point.",
+      "translation": "道路兩端都開放，不過中間的公車專用通行點有標示：只有公車等獲准車輛才能通過。",
+      "reason": "限制的是誰能通過道路上某一處。其他選項：bus stop：公車站用來上下車，不會因為是站牌就禁止私人汽車通過；taxi rank：排班處是等候乘客的地方，不是公車優先通行點；school crossing：穿越處讓行人過街，不是限制通過車種的關口。"
+    },
+    "other": [
+      [
+        "bus stop",
+        "公車站"
+      ],
+      [
+        "taxi rank",
+        "計程車排班處"
+      ],
+      [
+        "school crossing",
+        "學校周邊行人穿越處"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "leading-pedestrian-interval-signal-phase-giving-pedestrians-a-head-start-before-cars-20261214-2200",
+    "senseId": "leading pedestrian interval:signal-phase-giving-pedestrians-a-head-start-before-cars",
+    "meaning": {
+      "sentence": "At the junction, a ___ gave people already waiting to cross several seconds before parallel drivers got green.",
+      "translation": "路口的行人早開時相，讓準備過街的人比同向車輛早幾秒得到綠燈。",
+      "reason": "在同一循環中，行人先走，同向汽車稍後。其他選項：pedestrian clearance interval：題目重點是開始過街，不是讓已上路的人走完；all-red interval：並非只讓汽車暫停，還明說行人先拿到綠燈；protected turn phase：不是讓車輛先轉彎。"
+    },
+    "cloze": {
+      "sentence": "The signal engineer added a ___ specifically so the walk signal would appear before the green light for adjacent cars, rather than at the same time.",
+      "translation": "號誌工程師增設行人早開時相，讓行人綠燈比旁邊同向汽車的綠燈先亮，而不是同時亮。",
+      "reason": "測的是行人和同向車輛的開燈先後。其他選項：pedestrian clearance interval：清道是在行人起步時段之後，不是讓行人提早起步；all-red interval：全紅指車輛號誌的清道階段，並不必然開放行人先走；protected turn phase：這段給轉向車輛使用，題目則說行人先得到步行訊號。"
+    },
+    "other": [
+      [
+        "pedestrian clearance interval",
+        "行人清道時相；讓已在路上的行人走完的時段"
+      ],
+      [
+        "all-red interval",
+        "全紅時段"
+      ],
+      [
+        "protected turn phase",
+        "轉向專用時相"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "yield-marking-road-marking-indicating-a-point-to-give-way-20261214-2200",
+    "senseId": "yield marking:road-marking-indicating-a-point-to-give-way",
+    "meaning": {
+      "sentence": "The new ___ tells drivers where to give way before entering the roundabout.",
+      "translation": "新的讓路標線提醒駕駛，進圓環前要在哪裡讓路。",
+      "reason": "是畫在路面、提示讓行優先權的標線。其他選項：lane divider：車要在入圓環前讓行，不單是分開並行的車道；crosswalk：重點是讓圓環裡的車先走，不是標示給行人穿越的位置；speed hump：描述是新畫的路面標示，不是墊高路面。"
+    },
+    "cloze": {
+      "sentence": "The row of triangles painted across the approach is a ___: if traffic has priority, wait behind it and let that traffic through first.",
+      "translation": "入口前路面畫的一排三角形是讓路標線：如果別的車有優先權，就等在標線後面，先讓對方通過。",
+      "reason": "按有無優先車流判斷是否等候。其他選項：lane divider：分隔線劃分車道，沒有指示在哪裡等優先車流；crosswalk：穿越道標示行人過街範圍，題中說的是讓優先車流；speed hump：減速丘是墊高路面，不是一排用來提示讓行的三角形。"
+    },
+    "other": [
+      [
+        "lane divider",
+        "車道分隔線"
+      ],
+      [
+        "crosswalk",
+        "行人穿越道"
+      ],
+      [
+        "speed hump",
+        "減速丘"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "parklet-small-public-space-converted-from-roadside-parking-20261214-2200",
+    "senseId": "parklet:small-public-space-converted-from-roadside-parking",
+    "meaning": {
+      "sentence": "The bookshop and its neighbors turned one parking space into a ___ with benches for passersby.",
+      "translation": "書店和鄰店把一格停車位改成路邊小休憩區，放了長椅讓路人坐。",
+      "reason": "在原本的路邊停車空間設公共座位。其他選項：drive-through lane：長椅供路人坐，不是讓車取餐；loading dock：沒要卸貨，而是在路邊供人休息；private patio：書店鄰居出力，但座位是給路人使用，不是私人用。"
+    },
+    "cloze": {
+      "sentence": "Instead of leaving cars at those two curb spaces, the city installed a public deck with plants and seating, known as a ___.",
+      "translation": "市府不再在那兩格路邊車位停車，改搭了有植栽和座位的公共平台，也就是路邊小休憩區。",
+      "reason": "parklet 把一小段原停車空間改作公共休憩。其他選項：drive-through lane：仍讓車通行取餐，不是把停車格改成公共座位；loading dock：月臺用來裝卸貨物，不是公共休息平台；private patio：題中是市府設置、供公眾坐的空間，並非私人露臺。"
+    },
+    "other": [
+      [
+        "drive-through lane",
+        "得來速車道"
+      ],
+      [
+        "loading dock",
+        "裝卸月臺"
+      ],
+      [
+        "private patio",
+        "私人露臺"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "curb-extension-sidewalk-projecting-out-into-the-road-near-a-crossing-20261214-2200",
+    "senseId": "curb extension:sidewalk-projecting-out-into-the-road-near-a-crossing",
+    "meaning": {
+      "sentence": "The ___ pushed the corner of the sidewalk outward, cutting the distance people had to cross.",
+      "translation": "路緣外推把轉角人行道往外延伸，縮短了行人的過街距離。",
+      "reason": "從人行道往車道伸出去，與道路中央設島不同。其他選項：traffic island：句子說的是路邊人行道往外伸，不是在路中央做島；painted lane line：靠畫線不能把轉角實體人行道往外推；curb ramp：縮短距離靠外推，不是把路緣做成斜面。"
+    },
+    "cloze": {
+      "sentence": "Instead of adding a platform in the middle of the road, the design adds a ___ that projects out from one curb into the parking lane.",
+      "translation": "設計沒有在路中央加平台，而是把一側人行道往停車車道延伸，做成路緣外推。",
+      "reason": "題目指定從路邊向外延伸。其他選項：traffic island：交通島與道路邊緣分開，題目明說不在道路中央加平台；painted lane line：標線只畫在既有路面，沒有把人行道加寬；curb ramp：斜坡銜接高低差，不一定把路緣往外推進停車車道。"
+    },
+    "other": [
+      [
+        "traffic island",
+        "交通島"
+      ],
+      [
+        "painted lane line",
+        "車道標線"
+      ],
+      [
+        "curb ramp",
+        "路緣斜坡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "press-stud-fastener-that-closes-when-two-halves-are-pressed-together-20261214-2200",
+    "senseId": "press stud:fastener-that-closes-when-two-halves-are-pressed-together",
+    "meaning": {
+      "sentence": "A ___ on the sleeve clicks shut when I squeeze the two parts together.",
+      "translation": "袖子上的壓扣，兩半對好一壓就扣上了。",
+      "reason": "兩半用壓的合起來，是壓扣而不是要穿過扣眼的扣子。其他選項：zipper：題目是壓下去一聲卡住，不是拉拉頭；belt buckle：袖口是一組互相按合的零件，不是把皮帶穿過扣環；sewn-on button：扣件有可按合的兩半，不是單一顆鈕扣。"
+    },
+    "cloze": {
+      "sentence": "There is no hole to thread a button through; just press the two round halves of the ___ until they click together.",
+      "translation": "這裡沒有扣眼要穿，只要把壓扣的兩個圓形部分對好，按到卡住就可以了。",
+      "reason": "不用扣眼，兩半是按壓卡合的。其他選項：zipper：拉鍊靠拉頭把兩排齒接起來，不是對好兩個圓扣按壓；belt buckle：皮帶扣固定皮帶，一般是把帶子穿入或把扣針穿進孔；sewn-on button：通常需要把鈕扣穿過扣眼，題目特別說沒有扣眼。"
+    },
+    "other": [
+      [
+        "zipper",
+        "拉鍊"
+      ],
+      [
+        "belt buckle",
+        "皮帶扣"
+      ],
+      [
+        "sewn-on button",
+        "縫在布上的鈕扣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "bread-tie-small-tie-used-to-close-a-bread-bag-20261214-2200",
+    "senseId": "bread tie:small-tie-used-to-close-a-bread-bag",
+    "meaning": {
+      "sentence": "I unwound the ___ to open the loaf, then put it back to keep the bag shut.",
+      "translation": "我先解開麵包袋的束帶，拿完麵包後再束回去封袋。",
+      "reason": "是束在麵包袋袋口，可取下也能再綁的小帶子。其他選項：price sticker：價格標籤不用繞著袋口解開綁回；bread clip：扣片靠卡槽夾住，不靠解開再扭回去；rubber spatula：刮刀不能這樣拆下來再束住袋口。"
+    },
+    "cloze": {
+      "sentence": "Save the thin wire ___ from the loaf bag; after breakfast we can twist its ends around the plastic to seal it again.",
+      "translation": "把麵包袋口那根細鐵絲束帶留著，早餐後還可以把它繞回袋口扭緊。",
+      "reason": "可以反覆扭緊、固定麵包袋口。其他選項：price sticker：貼紙標價格，不是拿來扭緊袋口的束帶；bread clip：扣片卡住袋口，這裡說有一條可從袋口解開再扭上的帶子；rubber spatula：刮刀刮麵糊，不會束袋口。"
+    },
+    "other": [
+      [
+        "price sticker",
+        "價格貼紙"
+      ],
+      [
+        "bread clip",
+        "麵包袋扣片"
+      ],
+      [
+        "rubber spatula",
+        "橡膠刮刀"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "reroute-a-bus-send-a-bus-along-a-different-route-20261214-2200",
+    "senseId": "reroute a bus:send-a-bus-along-a-different-route",
+    "meaning": {
+      "sentence": "The operator had to ___ via Hill Street after a fallen tree blocked its regular road.",
+      "translation": "倒下的樹擋住原本的路，客運公司只好讓一輛公車改走山街。",
+      "reason": "把車從原本的路線轉到替代道路。其他選項：cancel a bus：改走山街表示仍然出車；refuel a bus：樹擋了原路，不表示缺油；park a bus：車會沿另一條街繼續跑，沒有停止服務。"
+    },
+    "cloze": {
+      "sentence": "If the market closes River Road this Saturday, the transit agency will ___ along Bridge Street instead, with the same stops at either end.",
+      "translation": "如果星期六市集封閉河岸路，公車單位會讓一輛公車改走橋街，但路線兩端仍停原本的站。",
+      "reason": "班車照常，只換中間通行路線。其他選項：cancel a bus：公車還是會走橋街，不是取消服務；refuel a bus：封路後需改行駛方向，與補充燃料無關；park a bus：這輛公車仍要行駛，不是停在橋街。"
+    },
+    "other": [
+      [
+        "cancel a bus",
+        "取消一班公車"
+      ],
+      [
+        "refuel a bus",
+        "替公車加油"
+      ],
+      [
+        "park a bus",
+        "停放公車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "bus-bunching-buses-on-the-same-route-arriving-together-instead-of-spaced-apart-20261214-2200",
+    "senseId": "bus bunching:buses-on-the-same-route-arriving-together-instead-of-spaced-apart",
+    "meaning": {
+      "sentence": "After one late bus picked up a long queue, two buses caught it and arrived behind it; that is ___.",
+      "translation": "前面那班公車誤點後一次接走很多人，後面兩班追上來、連著到站，這就是公車成串到站。",
+      "reason": "幾班公車偏離預定班距，結果前後擠在一起。其他選項：bus diversion：後車追上前車，不等於路線改走別條路；service suspension：服務誤點但有車到，沒有取消行駛；fare evasion：描述同路線車距，沒說付費狀況。"
+    },
+    "cloze": {
+      "sentence": "The monitor flagged ___ when four buses on one route reached the terminal almost together after a twenty-minute gap.",
+      "translation": "連續二十分鐘沒車後，同一路線四班車一下子擠到終點站，監控系統標記為公車成串到站。",
+      "reason": "重點是先有長空檔，接著同路線多車同時到。其他選項：bus diversion：四輛車到的是同一終點，沒有提到繞路；service suspension：雖然有較長空檔，四班車仍有實際到站；fare evasion：監控的是車輛到站間隔，不是乘客有沒有付費。"
+    },
+    "other": [
+      [
+        "bus diversion",
+        "公車改道"
+      ],
+      [
+        "service suspension",
+        "停駛"
+      ],
+      [
+        "fare evasion",
+        "逃票；未付車資"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "deadhead-mileage-distance-traveled-by-transit-vehicles-out-of-passenger-service-20261214-2200",
+    "senseId": "deadhead mileage:distance-traveled-by-transit-vehicles-out-of-passenger-service",
+    "meaning": {
+      "sentence": "The planner logged twenty kilometers of ___ for trips from the depot to the first stop, before any riders were allowed on.",
+      "translation": "從車庫到第一站的車程還不能載客，規劃人員就把這二十公里列為空駛里程。",
+      "reason": "公車尚未開放載客就開出的里程，屬於空駛。其他選項：passenger miles：乘客還不能上車，未發生乘客旅程；in-service mileage：這廂車還沒開始停站載客服務；idle time：以公里計，不是閒置幾分鐘。"
+    },
+    "cloze": {
+      "sentence": "Returning straight to the depot after the last stop adds to ___ because the bus is moving without offering passenger service.",
+      "translation": "末站之後直接開回車庫會增加空駛里程，因為公車還在開，卻不再提供載客服務。",
+      "reason": "這段是調度，不是有提供乘客服務的路段。其他選項：passenger miles：這段沒有載客，不可能為乘客累加旅客里程；in-service mileage：回車庫路段已停止提供搭乘；idle time：題目加總的是行駛距離，而非經過多久。"
+    },
+    "other": [
+      [
+        "passenger miles",
+        "旅客里程；乘客行程的總距離"
+      ],
+      [
+        "in-service mileage",
+        "載客服務里程"
+      ],
+      [
+        "idle time",
+        "怠速時間；閒置時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "headway-adherence-consistency-of-actual-spacing-with-target-spacing-between-transit-vehicles-20261214-2200",
+    "senseId": "headway adherence:consistency-of-actual-spacing-with-target-spacing-between-transit-vehicles",
+    "meaning": {
+      "sentence": "To report ___, the analyst looked at whether the spacing between consecutive buses stayed close to the intended schedule gap.",
+      "translation": "分析人員檢查連續兩班公車的間隔是否接近原訂班距，以回報班距符合度。",
+      "reason": "是比對實際車與車間隔，以及預先設定的間隔。其他選項：mean trip duration：重點不是一趟車程的時間；vehicle occupancy：這份報告沒在算乘客或空座位；route coverage：是在同一段路比較每班的間隔，不是看哪些街區有車。"
+    },
+    "cloze": {
+      "sentence": "If the target is eight minutes between buses, comparing that target to the observed gaps of seven, eight and fifteen minutes measures ___.",
+      "translation": "如果公車目標是八分鐘一班，把目標跟實際量到的七、八和十五分鐘相比，就是衡量班距符合度。",
+      "reason": "測量班次之間的實際間隔與目標相差多少。其他選項：mean trip duration：平均單程時間是同一輛車跑完全程要多久，不是兩輛車隔幾分鐘；vehicle occupancy：載客率看車廂多滿，不比較發車或到站間隔；route coverage：涵蓋範圍是公車服務到了哪些地區，與班次間隔不同。"
+    },
+    "other": [
+      [
+        "mean trip duration",
+        "平均單程時間"
+      ],
+      [
+        "vehicle occupancy",
+        "車輛載客率"
+      ],
+      [
+        "route coverage",
+        "路線涵蓋範圍"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "two-hour-parking-parking-limited-to-two-hours-20261214-2200",
+    "senseId": "two-hour parking:parking-limited-to-two-hours",
+    "meaning": {
+      "sentence": "The sign offers ___, so we can leave the car here through lunch but not for the whole afternoon.",
+      "translation": "牌子上寫限停兩小時，所以吃午餐時可以停，卻不能停一整個下午。",
+      "reason": "標示限制車輛最多只能停留兩個小時。其他選項：overnight parking：只能停到午餐結束附近，沒有過夜權限；fifteen-minute parking：標示不是只准短暫停十五分鐘；unlimited parking：不能停整個下午，表示有時間上限。"
+    },
+    "cloze": {
+      "sentence": "Our appointment is at ten and should finish at eleven, so ___ is plenty; the sign allows us to stay up to 120 minutes.",
+      "translation": "我們約十點，應該十一點就結束了，所以限停兩小時就夠了；牌子上寫最多停 120 分鐘。",
+      "reason": "120 分鐘等於兩小時，限制的是可停時間。其他選項：overnight parking：題目只說最多兩小時，不能停過整晚；fifteen-minute parking：十五分鐘不夠應付一小時的行程；unlimited parking：題目明明說最長 120 分鐘，並非不限時間。"
+    },
+    "other": [
+      [
+        "overnight parking",
+        "可停過夜"
+      ],
+      [
+        "fifteen-minute parking",
+        "限停十五分鐘"
+      ],
+      [
+        "unlimited parking",
+        "不限時間停車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "reusable-ticket-ticket-kept-for-more-than-one-use-20261214-2200",
+    "senseId": "reusable ticket:ticket-kept-for-more-than-one-use",
+    "meaning": {
+      "sentence": "I hung on to the ___ because the rink loads each new visit onto the same card.",
+      "translation": "我把可以重複使用的票卡留著，因為溜冰場每次都會把新的入場紀錄加到同一張卡裡。",
+      "reason": "同一張卡不是用完即丟，下次還能重新拿來用。其他選項：single-use ticket：同一張卡可用在不只一次入場；receipt：溜冰場把入場記在卡上，不是在原收據上再收費；waiting-list number：並非在排隊等候，而是保留下次入場用的媒介。"
+    },
+    "cloze": {
+      "sentence": "The attendant gave us a ___ that we can top up on future visits, instead of issuing a new slip every time.",
+      "translation": "工作人員給了我們一張可重複使用的票卡，下次能再加值，而不是每次發一張新票。",
+      "reason": "票卡本體可以留著並在以後重新使用。其他選項：single-use ticket：只用一次就不能再用同一張票；receipt：收據證明付款，不是可加值的出入憑證；waiting-list number：號碼只代表等待順序，不會用來加值。"
+    },
+    "other": [
+      [
+        "single-use ticket",
+        "一次性票券"
+      ],
+      [
+        "receipt",
+        "收據"
+      ],
+      [
+        "waiting-list number",
+        "候補號碼"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "a-case-of-mistaken-identity-situation-where-someone-is-taken-for-another-person-20261214-2200",
+    "senseId": "a case of mistaken identity:situation-where-someone-is-taken-for-another-person",
+    "meaning": {
+      "sentence": "The usher thought I was the speaker because our badges looked alike, but it was ___.",
+      "translation": "引導員以為我是講者，因為我們的識別證很像；後來發現是認錯人。",
+      "reason": "把一個人誤當成另一個人。其他選項：a booking error：識別證相似才認錯講者，不是訂位有問題；a change of plans：講者沒有因計畫變動而換人；a trick of the light：看錯不是因為光線，而是把識別證相似的人當成講者。"
+    },
+    "cloze": {
+      "sentence": "The neighbor apologized after realizing she'd called out to a stranger in the same blue coat as her daughter; it was ___.",
+      "translation": "鄰居發現自己叫住的是一個穿了跟女兒同款藍外套的陌生人，就道了歉；原來她認錯人了。",
+      "reason": "把陌生人當成女兒，是對人身分的誤認。其他選項：a booking error：沒有任何預訂出了問題，是當面認錯人；a change of plans：沒有人改計畫，是把別人當成原本想叫的人；a trick of the light：弄錯的線索是外套一樣，沒有提照明或光影造成視覺錯覺。"
+    },
+    "other": [
+      [
+        "a booking error",
+        "預訂錯誤"
+      ],
+      [
+        "a change of plans",
+        "計畫有變"
+      ],
+      [
+        "a trick of the light",
+        "光線造成的錯覺"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  },
+  {
+    "id": "smooth-the-way-remove-difficulties-before-something-happens-20261214-2200",
+    "senseId": "smooth the way:remove-difficulties-before-something-happens",
+    "meaning": {
+      "sentence": "Rehearsing with an interpreter beforehand helped ___ for a much clearer parent meeting.",
+      "translation": "會前先跟口譯員練習，讓後來的家長會溝通順暢不少。",
+      "reason": "意思是事前做準備，降低後續困難。其他選項：raise doubts：和口譯員先練習幫助理解，不是製造疑問；create obstacles：先配合是為了溝通好一些，不是增加困難；set a deadline：會前彩排沒有指定會後哪天得完成工作。"
+    },
+    "cloze": {
+      "sentence": "The early permit check should ___ for the mural project by resolving access issues before the painters arrive.",
+      "translation": "先確認許可並解決進出場地的問題，畫家抵達後，壁畫計畫就比較容易推展。",
+      "reason": "在正式開始之前排除障礙。其他選項：raise doubts：事前確認是為了解決問題，不是讓大家更不確定；create obstacles：進出問題會先解決，不是多設關卡；set a deadline：題目在處理進出場地，不是在決定完工期限。"
+    },
+    "other": [
+      [
+        "raise doubts",
+        "引起疑慮"
+      ],
+      [
+        "create obstacles",
+        "製造障礙"
+      ],
+      [
+        "set a deadline",
+        "訂下截止時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ba3dd81031a077ed6c6ff54e50227a0b7e525783"
+    }
+  }
+]
