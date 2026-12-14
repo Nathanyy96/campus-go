@@ -1,0 +1,1426 @@
+{
+  "base": "6400a99dfa8c52a2968d780fa276c3684d0a9fc1",
+  "counts": [
+    {
+      "slot": "1300",
+      "intake": 34,
+      "approved": 34,
+      "unpaired": [
+        {
+          "senseId": "starting block:raised-platform-from-which-a-race-begins",
+          "word": "starting block",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "concession:stand-or-business-selling-food-or-drinks-at-a-venue",
+          "word": "concession",
+          "reason": "producer hold: not part of immutable paired intake"
+        }
+      ],
+      "counts": {
+        "Original": 25,
+        "unchanged": 17,
+        "amended": 17,
+        "BSL": 8,
+        "EnglishCue": 1
+      },
+      "entryCommit": "febca17cbc0b5d22f295f7d650d01acb6f6eccb3",
+      "questionCommit": "5f4995b50dfcedf2a79b3ec486d125a13a865b6b",
+      "entrySha": "82768e9628c3e8217084d8b9ff21388f5360563302ebd63edacc9f4f1339429f",
+      "questionsSha": "180e0c2f47b2f343f7f4385536755d76aa249f00ab73e54f39814ce417f6ba23"
+    },
+    {
+      "slot": "1330",
+      "intake": 33,
+      "approved": 32,
+      "unpaired": [
+        {
+          "senseId": "wash up:clean-hands-or-body",
+          "word": "wash up",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "allowance:maximum-amount-permitted",
+          "word": "allowance",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "conversion:visitor-taking-a-desired-action",
+          "word": "conversion",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "debit:take-money-out-of-an-account",
+          "word": "debit",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "refund:give-a-payment-back",
+          "word": "refund",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "peg:fasten-clothing-with-clips-for-drying",
+          "word": "peg",
+          "reason": "producer hold: not part of immutable paired intake"
+        }
+      ],
+      "counts": {
+        "Original": 28,
+        "amended": 20,
+        "unchanged": 12,
+        "BSL": 4,
+        "held": 1
+      },
+      "entryCommit": "6f10a345e874df1bc4aa1143862653b0e5046637",
+      "questionCommit": "8e1402d4cf4f23caa6d04f8869573fc1144f4efb",
+      "entrySha": "b44efc774d349434b9b676fd4fd99ee71072e640b8ca177ad06a1c32bfea94a2",
+      "questionsSha": "3b25035a624ad2f125384a6ce0aae5d82289878db7f8dd824c146e06f44cee99"
+    },
+    {
+      "slot": "1400",
+      "intake": 29,
+      "approved": 29,
+      "unpaired": [
+        {
+          "senseId": "plug:young-plant-grown-in-a-small-cell-with-rooted-medium",
+          "word": "plug",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "spoil:become-unfit-to-eat-or-use",
+          "word": "spoil",
+          "reason": "producer hold: not part of immutable paired intake"
+        }
+      ],
+      "counts": {
+        "Original": 28,
+        "amended": 21,
+        "unchanged": 8,
+        "BSL": 1
+      },
+      "entryCommit": "f767998ea6f116ca7d9c2152f4473d895e451a15",
+      "questionCommit": "aa5fb23ad45cb570e29d648f480ba3f6a9e1dab6",
+      "entrySha": "4d320475bd0001fa99d4d3d40e84f48b4d2c92bb32335d796a0e138d2f865521",
+      "questionsSha": "e9404cc76432fe3eb5172df95dd03ee7cc652ba4e58de3f572110713a2c6e0a1"
+    },
+    {
+      "slot": "1430",
+      "intake": 34,
+      "approved": 34,
+      "unpaired": [
+        {
+          "senseId": "engagement:booked-public-appearance-or-period-of-performances",
+          "word": "engagement",
+          "reason": "producer hold: not part of immutable paired intake"
+        },
+        {
+          "senseId": "queue:place-a-digital-item-in-a-line-to-be-handled-later",
+          "word": "queue",
+          "reason": "producer hold: not part of immutable paired intake"
+        }
+      ],
+      "counts": {
+        "Original": 34,
+        "amended": 28,
+        "unchanged": 6
+      },
+      "entryCommit": "692c7c6acf547a1c35472b98c20b57ed601dec10",
+      "questionCommit": "4166e9274a5d74c4ea08f67528c09170eb0c3387",
+      "entrySha": "18092956165d7bbc4a80f2fd44825b99c9482bbdc11b2266563f2c71d865a46d",
+      "questionsSha": "3b18eca975d515753b5c86fcb6d4c35316495fc7f1453347dfe52101085ff739"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "swim lesson:lesson-in-learning-or-improving-swimming",
+      "qid": "swim-lesson-lesson-in-learning-or-improving-swimming-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "教練教漂浮、熟悉泳池排除自由游泳；兩例都示教學搭配。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "lane sharing:practice-of-more-than-one-swimmer-using-a-lane",
+      "qid": "lane-sharing-practice-of-more-than-one-swimmer-using-a-lane-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "多人同道明寫於兩題，和按特定環路游的下一義項可區別。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "circle swimming:swimming-around-a-lane-in-an-agreed-loop",
+      "qid": "circle-swimming-swimming-around-a-lane-in-an-agreed-loop-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "前去後回的泳道循環足以排除並排或單人衝刺。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "wet floor sign:sign-warning-people-that-the-floor-is-wet",
+      "qid": "wet-floor-sign-sign-warning-people-that-the-floor-is-wet-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "濕地與告示目的明確，走廊前改成入口自然。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "pool cover:sheet-or-structure-that-covers-a-pool-when-not-in-use",
+      "qid": "pool-cover-sheet-or-structure-that-covers-a-pool-when-not-in-use-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "整面阻落葉、整片捲離與浮繩不同；at sunset 對齊日落時。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "passing lane:traffic-lane-used-to-go-past-slower-vehicles",
+      "qid": "passing-lane-traffic-lane-used-to-go-past-slower-vehicles-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "超車後回原車道排除出口匝道；不把例句當普遍道路規定。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "water shoes:shoes-designed-to-protect-feet-in-and-around-water",
+      "qid": "water-shoes-shoes-designed-to-protect-feet-in-and-around-water-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "親水鞋護腳但並非保證不受傷；調整中譯及襪子解析。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "shower caddy:portable-holder-for-shampoo-and-other-shower-items",
+      "qid": "shower-caddy-portable-holder-for-shampoo-and-other-shower-items-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "可攜瓶罐和有排水孔符合盥洗籃；洗衣袋本也能裝瓶，題幹補硬質分格線索。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "shoe cubby:small-open-compartment-for-one-persons-shoes",
+      "qid": "shoe-cubby-small-open-compartment-for-one-persons-shoes-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "入口鞋格與編號格有實體線索；中譯「推進」改「放進」。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "guest pass:temporary-pass-allowing-a-visitor-to-enter",
+      "qid": "guest-pass-temporary-pass-allowing-a-visitor-to-enter-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "一日訪客與離開即交回證件，排除年度會員及置物櫃。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "timing mat:sensor-mat-detecting-runners-race-chips",
+      "qid": "timing-mat-sensor-mat-detecting-runners-race-chips-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "踏過墊子讀晶片可判，中文「便攜式」改「可攜式」。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "course marshal:volunteer-or-official-directing-participants-along-a-route",
+      "qid": "course-marshal-volunteer-or-official-directing-participants-along-a-route-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "路線指引適切；C 干擾解析有「岔路右錯」明顯錯字。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "chip time:race-time-measured-between-an-individual-crossing-start-and-finish",
+      "qid": "chip-time-race-time-measured-between-an-individual-crossing-start-and-finish-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "個人越起終點間耗時明確；只在後才語序生硬。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "gun time:race-time-measured-from-the-official-starting-signal",
+      "qid": "gun-time-race-time-measured-from-the-official-starting-signal-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "鳴槍開始計時到各人終點，與晶片過線算起分明。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "manual timing:timing-done-by-a-person-rather-than-automatically",
+      "qid": "manual-timing-timing-done-by-a-person-rather-than-automatically-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "裁判按碼錶與以感應器自動計時的對比清楚。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "course record:fastest-recognized-time-on-a-specific-race-route",
+      "qid": "course-record-fastest-recognized-time-on-a-specific-race-route-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "舊路與新路的分別為成績不可直接比較，中譯「抄」可改「從較短的橋上路段通過」。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "breathe out:send-air-out-of-the-lungs",
+      "qid": "breathe-out-send-air-out-of-the-lungs-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "呼氣吸氣對照明確，兩例各有獨立活動。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "stay afloat:manage-to-continue-operating-despite-financial-pressure",
+      "qid": "stay-afloat-manage-to-continue-operating-despite-financial-pressure-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "財務風險的比喻義明確；double its profits 的 its 和 theatre 可配，第一題也可能語法上同時保開門，收入下滑是語境排除。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "lost property desk:desk-where-found-belongings-are-returned",
+      "qid": "lost-property-desk-desk-where-found-belongings-are-returned-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "眼鏡交來及描述圍巾兩題明確；「通票閘門」改驗票閘門。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "adult swim:scheduled-pool-session-for-adults-only",
+      "qid": "adult-swim-scheduled-pool-session-for-adults-only-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "over eighteen 嚴格指已超過十八歲，不是年滿十八歲；改英文 eighteen or older 配合譯文。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "drop-in swim:swim-session-open-without-advance-booking",
+      "qid": "drop-in-swim-swim-session-open-without-advance-booking-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "免預約時段與要預訂不同；會員限定未必需要預約，題幹補不須會籍。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "spectator fee:charge-for-someone-who-watches-an-event",
+      "qid": "spectator-fee-charge-for-someone-who-watches-an-event-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "費用給觀眾而非參與者，押金可退與純收費對照；不推定所有賽事政策。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "team bench:seating-area-set-aside-for-a-team-during-a-game",
+      "qid": "team-bench-seating-area-set-aside-for-a-team-during-a-game-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "替補和教練坐在球場旁符合球隊席；球衣交給場邊隊伍明確。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "rinse station:place-provided-for-washing-off-sand-or-dirt",
+      "qid": "rinse-station-place-provided-for-washing-off-sand-or-dirt-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "沖洗腳沙或鞋泥不是飲用，兩例用在不同場域。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "aqua aerobics:group-aerobic-exercise-done-in-water",
+      "qid": "aqua-aerobics-group-aerobic-exercise-done-in-water-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "在水中跟音樂做動作和團體有氧課排除游泳競賽。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "bracket:chart-showing-who-plays-whom-in-a-knockout-event",
+      "qid": "bracket-chart-showing-who-plays-whom-in-a-knockout-event-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "對戰表首輪配對到晉級，不混標點括號；C 「擬定對手」改查可能對手。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "closure:feeling-that-an-unsettled-experience-is-over",
+      "qid": "closure-feeling-that-an-unsettled-experience-is-over-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "M 已道別、停止等待；C 只寫對方可能不答覆，不能推斷是否已放下，補明確結果。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "indicator:signal-light-showing-that-a-system-is-in-a-particular-state",
+      "qid": "indicator-signal-light-showing-that-a-system-is-in-a-particular-state-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "M 面板實體燈明確；C a dark light 拗口，改 the light stays off。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "inclusion:thing-included-as-part-of-a-plan-or-package",
+      "qid": "inclusion-thing-included-as-part-of-a-plan-or-package-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "兩題皆已含在實際費用、指某一項而非納入動作；複數常見而單數可用。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "reservation:doubt-or-concern-kept-about-a-plan",
+      "qid": "reservation-doubt-or-concern-kept-about-a-plan-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "對提議的預算或時間疑慮，不是訂位；同詞解析正確。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "tariff:published-rate-for-a-service",
+      "qid": "tariff-published-rate-for-a-service-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "兩個費率場景有價格線索；「設備保用」改台灣用語「設備保固」。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "block:mark-off-a-period-of-time-in-a-schedule",
+      "qid": "block-mark-off-a-period-of-time-in-a-schedule-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": true,
+      "note": "預留行事曆時段與實物阻擋不同；保住換保留。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "accessible:easy-to-understand-for-nonspecialists",
+      "qid": "accessible-easy-to-understand-for-nonspecialists-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "白話與簡化圖示都是易懂義，有別於無障礙進出。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "competent:having-the-legal-authority-to-make-a-decision",
+      "qid": "competent-having-the-legal-authority-to-make-a-decision-20261214-1300",
+      "slot": "1300",
+      "status": "accept",
+      "amended": false,
+      "note": "兩題明示法律管轄權，不是職員能力高低。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "paint pot:small-container-for-paint",
+      "qid": "paint-pot-small-container-for-paint-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "有旋蓋的小罐及乾顏料在容器內，均與平面調色盤、海綿或擱筆架區分；順譯顏料罐。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "paper plate:disposable-plate-made-of-paper",
+      "qid": "paper-plate-disposable-plate-made-of-paper-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "可折的紙餐盤與免洗餐具盛蛋糕明確；杯、布巾或玻璃盤用途不同。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "paint smock:loose-protective-covering-for-painting",
+      "qid": "paint-smock-loose-protective-covering-for-painting-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "套在制服或毛衣外的防護衣服，非作畫器具或雨靴；中文改自然。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "rolling pin:tool-for-rolling-material-flat",
+      "qid": "rolling-pin-tool-for-rolling-material-flat-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "滾壓麵糰而非攪拌或裁形；統一例句中的「擀麵棍」，兩句分別木材／陶土用途。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "craft knife:small-sharp-knife-for-precise-cutting",
+      "qid": "craft-knife-small-sharp-knife-for-precise-cutting-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "沿尺割紙板與修掉模型一角符合美工刀，不是量長或打孔；兩例均自然。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "scrap paper:used-or-leftover-paper-for-rough-work",
+      "qid": "scrap-paper-used-or-leftover-paper-for-rough-work-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "從待回收或印錯的紙再利用來試寫，和專用包裝／描圖紙用途有別。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "air-dry clay:modeling-clay-that-hardens-without-firing",
+      "qid": "air-dry-clay-modeling-clay-that-hardens-without-firing-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "未加熱不單是黏土，調成的石膏也會自然變硬；補可揉塑的黏土及原包裝要求的線索。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "make a mess:leave-a-place-dirty-or-disordered",
+      "qid": "make-a-mess-leave-a-place-dirty-or-disordered-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "珠子散一地及餅乾屑弄髒沙發清楚；目的不是休息、記錄或作示範。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "price gun:handheld-tool-that-prints-and-sticks-price-labels",
+      "qid": "price-gun-handheld-tool-that-prints-and-sticks-price-labels-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "手壓印貼價格與補標籤捲分辨掃碼器／釘書機；短句與兩題價格功能對得上。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "cash pouch:small-secure-bag-for-carrying-money",
+      "qid": "cash-pouch-small-secure-bag-for-carrying-money-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "腰間袋與拉鍊提袋可實際裝錢，不只是收據捲或硬幣分類盤。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "packing counter:counter-provided-for-packing-purchases",
+      "qid": "packing-counter-counter-provided-for-packing-purchases-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "名稱是裝袋工作檯，與付錢及展示區有別；第二題補在付款後並給檯面用途。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "gift wrap station:area-equipped-for-wrapping-purchases-as-gifts",
+      "qid": "gift-wrap-station-area-equipped-for-wrapping-purchases-as-gifts-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "包禮物時的紙、緞帶、剪刀和膠帶均清楚，排除退貨、領貨、試衣；保留整個術語。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "scoring tool:tool-for-scratching-shallow-grooves",
+      "qid": "scoring-tool-tool-for-scratching-shallow-grooves-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "黏合前刻出淺痕與有齒邊一次多道，明確不是刷釉或磨平；詞性與陶藝語境合。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "trim a foot:cut-and-shape-the-base-ring-of-pottery",
+      "qid": "trim-a-foot-cut-and-shape-the-base-ring-of-pottery-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "腳圈修足與上釉、把手或試釉清楚有別；將學習句與同場景杯子倒扣的練習分開。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "counter display:display-set-on-a-counter-to-present-goods-or-information",
+      "qid": "counter-display-display-set-on-a-counter-to-present-goods-or-information-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "檯面陳列商品給客人看，不是收納或裝袋；用自然的「櫃檯」指店面。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "stock drawer:drawer-in-which-spare-items-for-sale-are-kept",
+      "qid": "stock-drawer-drawer-in-which-spare-items-for-sale-are-kept-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "尚未陳列的貨品補架與找另一尺寸皆在備貨抽屜；區分收銀及文件。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "barcode label:label-with-a-barcode-that-can-be-read-by-a-scanner",
+      "qid": "barcode-label-label-with-a-barcode-that-can-be-read-by-a-scanner-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "機器讀取商品資訊的是條碼標籤；警示貼紙或退貨文件也可能帶機讀碼，題幹補標籤專一用途。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "stock card:card-used-to-track-items-added-to-or-removed-from-stock",
+      "qid": "stock-card-card-used-to-track-items-added-to-or-removed-from-stock-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "備貨進出兩欄及補訂前比對入出數量，均指逐筆庫存卡，不是供應商單筆發票。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "shipment:process-of-sending-goods-to-a-destination",
+      "qid": "shipment-process-of-sending-goods-to-a-destination-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "準備包裝與運送流程、出貨前付款為過程義；同詞「一批貨物」是實際的第四選項。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "bargain:agreement-in-which-both-sides-promise-something",
+      "qid": "bargain-agreement-in-which-both-sides-promise-something-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "雙方各承諾一事與履行社團場地協議，著重協定而非價廉；舊便宜貨義仍保留實際正確格式。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "glaze brush:brush-designed-for-applying-glaze-to-pottery",
+      "qid": "glaze-brush-brush-designed-for-applying-glaze-to-pottery-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "以刷毛將釉料刷均勻或沖洗刷毛，均指刷釉專用工具；杯口不誤寫成碗口。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "ceramic glaze:coating-applied-to-ceramic-ware-and-hardened-by-firing",
+      "qid": "ceramic-glaze-coating-applied-to-ceramic-ware-and-hardened-by-firing-20261214-1330",
+      "slot": "1330",
+      "status": "hold",
+      "note": "已核對明確已審語意相同 `glaze:glasslike-pottery-coating`：舊題透明釉入窯熔成陶碗表面的玻璃質層，和新陶瓷釉無獨立作用，且舊長例也是窯燒後透過透明釉看筆觸。ceramic glaze 只宜當成舊卡的搭配註記。"
+    },
+    {
+      "senseId": "clay rib:small-rigid-or-flexible-tool-for-shaping-and-smoothing-clay",
+      "qid": "clay-rib-small-rigid-or-flexible-tool-for-shaping-and-smoothing-clay-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "刮片平邊及可貼合碗弧面都用於修形，不是塗釉；中文改用濕陶坯和可彎曲刮片。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "glaze tongs:tongs-for-holding-ceramic-ware-while-dipping-it-into-glaze",
+      "qid": "glaze-tongs-tongs-for-holding-ceramic-ware-while-dipping-it-into-glaze-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "夾具尖端夾持器皿並留下未沾到釉的小點是實際後果；不只是用刷子上釉。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "glaze test tile:small-ceramic-tile-used-to-test-the-effect-of-a-glaze",
+      "qid": "glaze-test-tile-small-ceramic-tile-used-to-test-the-effect-of-a-glaze-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "用小片試燒觀察實際效果，不等於印刷顏色色票；自然台灣用詞「一小片試釉片」。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "till discrepancy:difference-between-actual-and-expected-cash-in-a-register",
+      "qid": "till-discrepancy-difference-between-actual-and-expected-cash-in-a-register-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "帳面及實收對比確定差額，而非退款或商品標錯；幣別資訊對得上。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "stock rotation:practice-of-putting-older-stock-out-for-use-or-sale-first",
+      "qid": "stock-rotation-practice-of-putting-older-stock-out-for-use-or-sale-first-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "先進的貨擺前或優先出售，清楚和年度盤點、跟價及大量下訂區分。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "end-of-day reconciliation:process-of-checking-that-the-days-payments-match-records",
+      "qid": "end-of-day-reconciliation-process-of-checking-that-the-days-payments-match-records-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "核對實際付款方式、現金或刷卡合計與日帳，正確；第二題避免和長例都只是款項誤記成現金。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "fare:food-offered-at-a-place-or-event",
+      "qid": "fare-food-offered-at-a-place-or-event-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "食物種類的 fare 與車資同形但異義；保留食物配料線索與正確同詞第四選項。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "renewal:restoration-that-revitalizes-a-place-or-area",
+      "qid": "renewal-restoration-that-revitalizes-a-place-or-area-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "原地區修復再利用、商家回來屬於更新活化；不是搬走、拆除或契約續期。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "slip trailing:decorating-pottery-by-squeezing-out-lines-of-liquid-clay",
+      "qid": "slip-trailing-decorating-pottery-by-squeezing-out-lines-of-liquid-clay-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "note": "擠瓶加上凸出的濕泥漿線，和刻入表面的 incising 不同；不涉及上釉的方法。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "wax resist:wax-applied-to-stop-glaze-or-dye-adhering-to-selected-areas",
+      "qid": "wax-resist-wax-applied-to-stop-glaze-or-dye-adhering-to-selected-areas-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "蠟在浸釉或染色前阻擋附著，與事後封護或直接印色不同；白話翻譯說清楚動作。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "underglaze transfer:pattern-transferred-to-ceramics-before-a-top-layer-of-glaze",
+      "qid": "underglaze-transfer-pattern-transferred-to-ceramics-before-a-top-layer-of-glaze-20261214-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "note": "印好的圖樣先轉到坯體再蓋透明釉；有別於一般釉下彩手繪，更不是釉上貼花。",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "bulk bin:self-serve-container-for-goods-sold-by-weight",
+      "qid": "bulk-bin-self-serve-container-for-goods-sold-by-weight-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Bulk container weighed after self-serve distinguishes return/donation; cloze needs transparent lidded bin, not refrigeration. Use idiomatic 散裝自取桶 consistently.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "by the pound:sold-or-priced-for-each-pound-of-weight",
+      "qid": "by-the-pound-sold-or-priced-for-each-pound-of-weight-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Physical weight/lb disambiguate dozen/case/hour; second study translation incorrectly focuses on the smallest onions as individually cheaper rather than total weight.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "net weight:weight-of-contents-not-including-packaging",
+      "qid": "net-weight-weight-of-contents-not-including-packaging-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Tin and liner excluded; compare product quantity rather than package price or serving. Harmonize 包裝 and second wording.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "fruit tray:tray-holding-fruit-for-serving",
+      "qid": "fruit-tray-tray-holding-fruit-for-serving-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Fruit service is distinct from cheese board, basket, soup bowl both modes; avoid anthropomorphizing tray running out and improve dessert timing Chinese.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "melon baller:small-scoop-for-cutting-round-balls-of-melon",
+      "qid": "melon-baller-small-scoop-for-cutting-round-balls-of-melon-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Rotating to form spheres and chilled watermelon drinks exclude straining/slicing/peeling; generic 挖球器 usable with definition.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "apple corer:tool-for-removing-an-apple-core",
+      "qid": "apple-corer-tool-for-removing-an-apple-core-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Round tube/core and ring-cutting identify purpose distinct from peeling, cracking, or squeezing; smooth ring-cutting translation.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "citrus juicer:tool-for-squeezing-juice-from-citrus-fruit",
+      "qid": "citrus-juicer-tool-for-squeezing-juice-from-citrus-fruit-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Lime/grapefruit tool squeezes and catches seeds. Ridged cone should be 有凸紋的錐頭, not sharp angles.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "garden twine:string-used-to-tie-and-support-plants",
+      "qid": "garden-twine-string-used-to-tie-and-support-plants-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Tying gently and clipping soft pieces selects garden twine, not irrigation/label/screen. 網屏 is a source option label requiring coordinated translation treatment, not new stem.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "nursery pot:container-used-by-a-nursery-to-grow-young-plants",
+      "qid": "nursery-pot-container-used-by-a-nursery-to-grow-young-plants-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Younger rooted plant and transplant preserve nursery-pot sense in both; nursery-before-sale translation originally awkward.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "sheet mulching:creating-garden-cover-with-layered-organic-materials",
+      "qid": "sheet-mulching-creating-garden-cover-with-layered-organic-materials-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Cardboard layering vs tilling/seeding/irrigation clear; correct no implication every bed is vegetable, and keep layering terms natural.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "flower food:preparation-added-to-vase-water-to-keep-cut-flowers-fresh",
+      "qid": "flower-food-preparation-added-to-vase-water-to-keep-cut-flowers-fresh-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Water/cut-flower packet cues florist preservative uniquely. Longer vase life isn't necessarily flower staying open longer.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "flower spike:upright-stalk-bearing-several-flowers",
+      "qid": "flower-spike-upright-stalk-bearing-several-flowers-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "An upright flower-bearing stem and buds distinguish seed tray, roots, blade. Note not technical morphology for every plant.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "harvest:collect-material-or-data-for-use",
+      "qid": "harvest-collect-material-or-data-for-use-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "BSL figurative data collection vs older visible noun 收成; unique among collect/erase/hide/discard with data intent. Remove double punctuation and accurate explicit data anonymity context.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "pack of six:package-containing-six-items",
+      "qid": "pack-of-six-package-containing-six-items-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Both tasks quantify six, but with pack of six at blank, surrounding cloze originally duplicates the solution context ('pack of six ... six guests'); make absent quantity inferred from table groups. Common compositional packaging phrase, distinct count construct from other packs; should not multiply by count.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "produce bag:small-bag-for-loose-fruits-and-vegetables",
+      "qid": "produce-bag-small-bag-for-loose-fruits-and-vegetables-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Loose-store bag and nested onion bag fit, but a gift bag can carry onions. Add a breathable mesh specifically designed for unpackaged vegetables in cloze.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "soil scoop:hand-scoop-for-moving-soil",
+      "qid": "soil-scoop-hand-scoop-for-moving-soil-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Scooped soil and small loads distinguish thermometer/shears/wand; secondary study translation coherent and agricultural scope established.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "flower press:device-using-pressure-to-flatten-and-dry-flowers",
+      "qid": "flower-press-device-using-pressure-to-flatten-and-dry-flowers-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Petals squeezed flat/dry distinguish spray/germination/display. Long Chinese example natural; clarify boards belonging to press to avoid introductory modifier ambiguity.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "pot feet:small-supports-that-raise-a-plant-pot-off-the-ground",
+      "qid": "pot-feet-small-supports-that-raise-a-plant-pot-off-the-ground-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Position under planter is critical, but little drain covers could improvise supports absent a designed-for cue. Make conventional purpose explicit.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "bulb forcing:inducing-flower-bulbs-to-bloom-before-their-natural-season",
+      "qid": "bulb-forcing-inducing-flower-bulbs-to-bloom-before-their-natural-season-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Earlier bloom, not seed retention/division/pollination; replace unnatural 逼花 in feedback with 提早開花.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "soil crust:thin-hardened-layer-on-top-of-soil",
+      "qid": "soil-crust-thin-hardened-layer-on-top-of-soil-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Distinct hardened surface layer; naturalize 重複的硬 and remove generic rank implication for thin crust.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "squeeze bottle:flexible-bottle-dispensing-liquid-when-pressed",
+      "qid": "squeeze-bottle-flexible-bottle-dispensing-liquid-when-pressed-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Thin stream from squeezed sides and serving sauce exclude glass/bowl/spoon. Source English and context appropriate.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "jam jar:glass-jar-used-for-jam",
+      "qid": "jam-jar-glass-jar-used-for-jam-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Jam strongly identifies default container, not salt or milk; '拿到果醬' unnatural and lids need 台灣常用 '轉得太緊'.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "bottle opener:tool-for-prying-off-bottle-caps",
+      "qid": "bottle-opener-tool-for-prying-off-bottle-caps-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Metal cap pried off vs can opening, funnel, drinking. Both study examples solid; make translations precise about bottle.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "checkout divider:marker-separating-different-customers-purchases-on-a-conveyor",
+      "qid": "checkout-divider-marker-separating-different-customers-purchases-on-a-conveyor-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Conveyor property boundary clearly identifies divider; source orders otherwise sensible; no POS repairs.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "string bag:shopping-bag-made-of-interwoven-cord",
+      "qid": "string-bag-shopping-bag-made-of-interwoven-cord-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Cord contrast and stretch rule out paper, hard glass/box. '洋蔥從...看得見' is awkward Taiwanese phrasing.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "cooler bag:insulated-bag-for-carrying-cold-items",
+      "qid": "cooler-bag-insulated-bag-for-carrying-cold-items-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "note": "Insulated cold bag uniquely contrasts mesh/paper/basket on actual options; cloze precise carrying and zipper, natural.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "freezer block:reusable-rigid-pack-frozen-to-keep-things-cold",
+      "qid": "freezer-block-reusable-rigid-pack-frozen-to-keep-things-cold-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Blue refreezable ice block vs thermal measurement and ordinary paper/candle; internal substance thaws but stays contained.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "sell-by date:date-used-by-a-shop-to-manage-how-long-to-display-goods",
+      "qid": "sell-by-date-date-used-by-a-shop-to-manage-how-long-to-display-goods-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Display deadline not packing/manufacture/delivery/payment. Avoid claiming time on sale legally ended under universal rules.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "storage life:time-a-stored-product-keeps-its-intended-quality",
+      "qid": "storage-life-time-a-stored-product-keeps-its-intended-quality-20261214-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "note": "Storage quality tracked, not shelf dimensions/delivery/serving; desimplify stiff Chinese first study sentence by identifying actual items.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "balcony seat:seat-in-a-raised-upper-auditorium-area",
+      "qid": "balcony-seat-seat-in-a-raised-upper-auditorium-area-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Balcony elevation and seated viewpoint distinguish both; revise literal 樓座座位 and main-floor gloss for Taiwan.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "center aisle:main-passage-down-the-middle-of-a-seating-area",
+      "qid": "center-aisle-main-passage-down-the-middle-of-a-seating-area-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Rows on both sides and a central passage distinguish against side aisle; two sections vs 兩塊座席 unnatural, improve cloze.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "side aisle:passage-along-the-side-of-a-seating-area",
+      "qid": "side-aisle-passage-along-the-side-of-a-seating-area-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Along wall and outside seat block both clearly specify side aisle; options not competing; smooth seat phrasing.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "ticket stub:part-of-a-paper-ticket-kept-after-entry",
+      "qid": "ticket-stub-part-of-a-paper-ticket-kept-after-entry-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Used, retained portion of admission ticket distinguishes stub from receipt; cloze's apposition is clumsy and some stubs aren't whole half, revise.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "program booklet:printed-booklet-with-information-about-an-event",
+      "qid": "program-booklet-printed-booklet-with-information-about-an-event-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "Lineup, performers and choreography differentiate guide from seat map; costume/program distinction and spelling labels accurate.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "house left:left-side-of-a-theater-from-the-audience-facing-the-stage",
+      "qid": "house-left-left-side-of-a-theater-from-the-audience-facing-the-stage-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "Audience-facing left means opposite stage-left; both modes clearly give viewpoint and same side, sound.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "house right:right-side-of-a-theater-from-the-audience-facing-the-stage",
+      "qid": "house-right-right-side-of-a-theater-from-the-audience-facing-the-stage-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Audience-facing right is correct in both; study example confusingly compares sign position with pianist's seat/direction; repair viewpoint.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "wheelchair space:reserved-area-for-an-audience-member-using-a-wheelchair",
+      "qid": "wheelchair-space-reserved-area-for-an-audience-member-using-a-wheelchair-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Reserved level space no fixed chair clearly separates from ramp or aisle chair. Definition should center on guest rather than storing chair.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "removable seat:seat-designed-to-be-detached-from-where-it-is-installed",
+      "qid": "removable-seat-seat-designed-to-be-detached-from-where-it-is-installed-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "Release-from-base and whole chair distinguish an intentionally removable fixture, not folding; cloze/meaning choices clear.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "booster cushion:raised-seat-pad-that-lets-a-child-sit-higher",
+      "qid": "booster-cushion-raised-seat-pad-that-lets-a-child-sit-higher-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Elevation vs head support fits both; long example's flat/看得過 phrasing and neck pillow as makeshift cushion improved by issued firm seat-pad clue.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "late seating:arrangement-for-admitting-and-seating-late-arrivals",
+      "qid": "late-seating-arrangement-for-admitting-and-seating-late-arrivals-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Modes both show genuinely late admission rather than early entry or rehearsal. Register statement '最後一批' may imply unrelated last seating; narrow.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "captioned performance:show-with-displayed-text-of-speech-and-relevant-sounds",
+      "qid": "captioned-performance-show-with-displayed-text-of-speech-and-relevant-sounds-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Text including sound distinguishes captions from audio description; avoid equating costume rehearsal with merely trying on costumes and suggesting a silent screening lacks all sound.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "intermission bell:signal-bell-telling-audience-that-the-interval-is-ending",
+      "qid": "intermission-bell-signal-bell-telling-audience-that-the-interval-is-ending-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Public signal and returning for second half distinguish from door chime, especially with hall-wide cue in M; fix first context.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "courtesy hold:temporary-reservation-without-immediate-payment",
+      "qid": "courtesy-hold-temporary-reservation-without-immediate-payment-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Time-limited seat hold without payment uniquely contrasts wait-list and purchase. Cloze picking date when tickets are on hold is inconsistent; revise to checking availability for named show.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "rush tickets:limited-last-minute-tickets-offered-under-a-rush-policy",
+      "qid": "rush-tickets-limited-last-minute-tickets-offered-under-a-rush-policy-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Rush discount/capped same-day program differs from standby waiting list and walk-up. Don't define all rush tickets exclusively as last-minute or use 候補.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "day seats:theater-tickets-released-on-the-day-of-the-performance",
+      "qid": "day-seats-theater-tickets-released-on-the-day-of-the-performance-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "British day seats are set aside for same-day sale, distinct from venue rush program and physical sales channel. Natural Taiwan phrasing supports.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "seat filler:person-who-sits-in-empty-seats-to-keep-an-audience-looking-full",
+      "qid": "seat-filler-person-who-sits-in-empty-seats-to-keep-an-audience-looking-full-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Live broadcast role is distinctive; C temporary-role context can strengthen against other people sitting temporarily; streamline Chinese.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "spike tape:colored-stage-tape-used-to-mark-specific-positions",
+      "qid": "spike-tape-colored-stage-tape-used-to-mark-specific-positions-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Glow paint can be applied in a strip or cross and can mark positions just as readily; original rationales assumed adhesive not stated. Use peel-and-roll / press-down cues.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "retractable seating:rowed-seating-that-folds-away-or-slides-back-when-not-needed",
+      "qid": "retractable-seating-rowed-seating-that-folds-away-or-slides-back-when-not-needed-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Folding rows rather than individual chairs is correct; generic sports-hall movable stools and shoehorned same-context festival dance cloze should be sharpened.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "raked seating:rows-of-seats-progressively-higher-toward-the-back",
+      "qid": "raked-seating-rows-of-seats-progressively-higher-toward-the-back-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Tiered rising rows exact; C 'by one step at a time' implies only stepped rather than raked slope, remove; improve視線.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "thrust stage:stage-extending-into-an-audience-seated-on-three-sides",
+      "qid": "thrust-stage-stage-extending-into-an-audience-seated-on-three-sides-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Three sides distinguish framed stage/arena. C awkward 'three sides of the audience' reverses geometry; revise.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "fly loft:space-high-above-a-stage-for-storing-raised-scenery",
+      "qid": "fly-loft-space-high-above-a-stage-for-storing-raised-scenery-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Backdrop moves into high stage storage, distinct from low orchestra pit. Replace awkward 台譯 '藏到'; keep cue.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "folding seat:seat-that-folds-up-when-not-in-use",
+      "qid": "folding-seat-seat-that-folds-up-when-not-in-use-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Seat flips up rather than chair removal; examples and both contexts are coherent; better natural Taiwan literal '後面的人' vs next person.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "entry lane:marked-line-or-channel-through-which-people-enter",
+      "qid": "entry-lane-marked-line-or-channel-through-which-people-enter-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Lane is inbound to checks/doors, not exit/seating. Avoid treating ropes/paint as term requirement while keep typical setup and improve language.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "row marker:sign-displaying-the-letter-or-number-of-a-seating-row",
+      "qid": "row-marker-sign-displaying-the-letter-or-number-of-a-seating-row-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "K identifies row not seat; both modes unambiguous. Taiwan label and explanation coherent.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "seat pad:pad-placed-on-a-seat-to-make-it-softer",
+      "qid": "seat-pad-pad-placed-on-a-seat-to-make-it-softer-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Chair cushion softer vs child-elevation booster; intended object/location sufficiently clear. Long-reading translation slightly literal, adjust.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "performance slot:scheduled-time-allocated-to-a-performer-or-group",
+      "qid": "performance-slot-scheduled-time-allocated-to-a-performer-or-group-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Duration beginning time and replacement time distinguish schedule slots, not seats/equipment/poster. Explanation adds MC not in text; fix.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "visiting company:performance-troupe-that-appears-at-a-venue-away-from-its-home",
+      "qid": "visiting-company-performance-troupe-that-appears-at-a-venue-away-from-its-home-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Visiting vs resident group distinct in tour and performance settings; definition should not require formal invitation, second Chinese examples naturalize.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "aisle light:small-light-used-to-mark-a-passage-between-seats",
+      "qid": "aisle-light-small-light-used-to-mark-a-passage-between-seats-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Task is illuminating aisle floor, not exit sign; M under-specified because illuminated exit can cast light, make design purpose deliberate. C route edge and stair illumination sufficient.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "costume rack:rail-for-hanging-clothes-worn-in-a-production",
+      "qid": "costume-rack-rail-for-hanging-clothes-worn-in-a-production-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Hang garments and wheeled costume storage distinguish shoe shelf/lamp/prop table. Taiwanese explanation '一整掛' unnatural, repair.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "cue light:signal-light-telling-performers-or-crew-when-to-act",
+      "qid": "cue-light-signal-light-telling-performers-or-crew-when-to-act-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "Red/green backstage trigger and timed entrance distinguish light vs colour effects. Both appropriate.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "work lights:practical-lights-used-by-crew-when-the-stage-is-not-in-performance",
+      "qid": "work-lights-practical-lights-used-by-crew-when-the-stage-is-not-in-performance-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Crew assembly/cleanup naturally require work lights; 'not in performance' should mean typical, not rigid; strengthen uniform work-light cue vs functional decorative/spot.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "walk-up ticket:ticket-purchased-in-person-without-an-advance-booking",
+      "qid": "walk-up-ticket-ticket-purchased-in-person-without-an-advance-booking-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "note": "Purchasing at counter with no reservation is walk-up; different axis from price/day allocation. Both examples and answer accurate; C translated order vs reserve kept functional.",
+      "rootAdjudication": null
+    },
+    {
+      "senseId": "standing ticket:ticket-that-allows-entry-to-a-standing-area-but-not-a-seat",
+      "qid": "standing-ticket-ticket-that-allows-entry-to-a-standing-area-but-not-a-seat-20261214-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "note": "Standing area without an assigned seat clearly contrasts reserved seat and upgrade; Taiwanese translation replace 沒分到椅子 with 不附座位.",
+      "rootAdjudication": null
+    }
+  ],
+  "sourceProof": [
+    {
+      "id": "bracket:chart-showing-who-plays-whom-in-a-knockout-event",
+      "word": "bracket",
+      "record": 163,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "closure:feeling-that-an-unsettled-experience-is-over",
+      "word": "closure",
+      "record": 255,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "indicator:signal-light-showing-that-a-system-is-in-a-particular-state",
+      "word": "indicator",
+      "record": 792,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "inclusion:thing-included-as-part-of-a-plan-or-package",
+      "word": "inclusion",
+      "record": 783,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "reservation:doubt-or-concern-kept-about-a-plan",
+      "word": "reservation",
+      "record": 1354,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "tariff:published-rate-for-a-service",
+      "word": "tariff",
+      "record": 1570,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "block:mark-off-a-period-of-time-in-a-schedule",
+      "word": "block",
+      "fileLine": 1950,
+      "source": "EnglishCue",
+      "sha256": "c672ec076c5aa0579f0d9ea21160d4fbf7be67dabe9c26e02d94afc73e4507f5",
+      "slot": "1300"
+    },
+    {
+      "id": "accessible:easy-to-understand-for-nonspecialists",
+      "word": "accessible",
+      "record": 6,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "competent:having-the-legal-authority-to-make-a-decision",
+      "word": "competent",
+      "record": 285,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1300"
+    },
+    {
+      "id": "shipment:process-of-sending-goods-to-a-destination",
+      "word": "shipment",
+      "record": 1437,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1330"
+    },
+    {
+      "id": "bargain:agreement-in-which-both-sides-promise-something",
+      "word": "bargain",
+      "record": 130,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1330"
+    },
+    {
+      "id": "fare:food-offered-at-a-place-or-event",
+      "word": "fare",
+      "record": 650,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1330"
+    },
+    {
+      "id": "renewal:restoration-that-revitalizes-a-place-or-area",
+      "word": "renewal",
+      "record": 1338,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1330"
+    },
+    {
+      "id": "harvest:collect-material-or-data-for-use",
+      "word": "harvest",
+      "record": 736,
+      "source": "BSL",
+      "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+      "slot": "1400"
+    }
+  ],
+  "accepted": 129,
+  "held": 1,
+  "bands": [
+    44,
+    46,
+    39
+  ],
+  "phrases": 115
+}
