@@ -1,0 +1,1065 @@
+{
+  "base": "93dcda054aa00b1b227ff681142db305d4fc0ba2",
+  "counts": [
+    {
+      "slot": "1500",
+      "intake": 32,
+      "approved": 31,
+      "amended": 15,
+      "unchanged": 16,
+      "held": 1,
+      "unpaired": [
+        {
+          "senseId": "hub:central-part-of-a-wheel-around-the-axle",
+          "word": "hub",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        },
+        {
+          "senseId": "cruise:travel-at-a-comfortable-steady-speed",
+          "word": "cruise",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        },
+        {
+          "senseId": "true:make-a-wheel-turn-straight-without-sideways-wobble",
+          "word": "true",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        }
+      ],
+      "entryCommit": "495b8323f987f5320f5dfde69632aa3e51ccf3ac",
+      "questionCommit": "c67334feae17d46226c556f593fc7092faa6257b",
+      "entrySha": "3d6fc0922dfbc05dc7b498b33039c945b6f459eea44ca1c6abfa10731181b8ee",
+      "questionsSha": "b47c702b0a0a65f26c547031a18d037828fec392538989841ea00025e7adb99a"
+    },
+    {
+      "slot": "1530",
+      "intake": 40,
+      "approved": 38,
+      "amended": 38,
+      "unchanged": 0,
+      "held": 2,
+      "unpaired": [
+        {
+          "senseId": "baseline:boundary-line-at-the-end-of-a-sports-court",
+          "word": "baseline",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        },
+        {
+          "senseId": "bank:send-a-ball-off-a-hard-surface-to-reach-a-target",
+          "word": "bank",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        },
+        {
+          "senseId": "screen:legally-position-oneself-to-impede-a-defender-for-a-teammate",
+          "word": "screen",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        }
+      ],
+      "entryCommit": "af3a009c9ef73fe47d379f20a44d1ea5ffcce44b",
+      "questionCommit": "2a4bb9ab5500ed583cb1a466036da2d78248a2f6",
+      "entrySha": "027a65fb7930f5be18012f0f26d4c45131c5bb3a6b8f3e61c01d59ccbefb926e",
+      "questionsSha": "a317f2238b393f52abcad26ab0d17c123c0a4e2ff33782087d5b1823fb91cea2"
+    },
+    {
+      "slot": "1600",
+      "intake": 33,
+      "approved": 33,
+      "amended": 33,
+      "unchanged": 0,
+      "held": 0,
+      "unpaired": [
+        {
+          "senseId": "pattern repeat:group-of-knitting-stitches-or-rows-repeated-in-a-pattern",
+          "word": "pattern repeat",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        }
+      ],
+      "entryCommit": "72f9d1af116efa63e5191ecfb45faaedf2528894",
+      "questionCommit": "a33a0ba4374c4d6bfe5977ed26b78aa98faff181",
+      "entrySha": "ed878bff422c67b2d5a63e89dcea2c63c1eb3c83cee6dc5a2abbe20f5e7c70e9",
+      "questionsSha": "88f4f019e32c3bb3397225b9800d8a51db00ea6db82679a604d2b0b26c33097b"
+    },
+    {
+      "slot": "1630",
+      "intake": 29,
+      "approved": 28,
+      "amended": 28,
+      "unchanged": 0,
+      "held": 1,
+      "unpaired": [
+        {
+          "senseId": "conservation:professional-treatment-or-care-to-preserve-objects",
+          "word": "conservation",
+          "reason": "上游尚未配對，未納入本輪可玩驗收。"
+        }
+      ],
+      "entryCommit": "23771c2ef40e911a9bb4587147c82b214407bc03",
+      "questionCommit": "019b4e4d409e4dd1cd3119784c08af254e0e5975",
+      "entrySha": "b99bb32909a7d50261b32e99237ade0a967c481d74c1f676f0c38edc4ad7e619",
+      "questionsSha": "6cb1ec2652809ce493ded02b3bcde2ae01c3f639de7c636dccefcb6dbbe0811d"
+    }
+  ],
+  "decisions": [
+    {
+      "slot": "1500",
+      "senseId": "cable lock:lock-that-uses-a-flexible-metal-cable",
+      "status": "accept",
+      "amended": true,
+      "reason": "柔性鋼纜與硬式 U 鎖可判；「鋼纜鎖裡的鋼索」可簡化。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "rear light:light-on-the-back-of-a-bike-or-vehicle",
+      "status": "accept",
+      "amended": true,
+      "reason": "座墊下後向紅燈與前方白燈對照；C 中文「車後的後燈」重複。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "pannier bag:bag-mounted-on-the-side-of-a-bicycle-rack",
+      "status": "accept",
+      "amended": false,
+      "reason": "側掛在後貨架、車籃內襯與車架包區分清楚。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike trailer:small-wheeled-carrier-pulled-by-a-bicycle",
+      "status": "accept",
+      "amended": false,
+      "reason": "拖車本身有輪與前籃有清楚區別；「折好的毯子和椅子」改寫更自然。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "flat pedal:bicycle-pedal-with-a-flat-platform-and-no-shoe-lock",
+      "status": "accept",
+      "amended": true,
+      "reason": "平踏板與 clipless／扣片辨析正確；toe clip 譯為鞋頭固定套。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike corral:dedicated-outdoor-enclosure-or-area-for-parking-several-bikes",
+      "status": "accept",
+      "amended": true,
+      "reason": "停車區與單條自行車道不同；C 原句只說其他車，補正式停車區線索。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike-share dock:individual-station-fixture-for-locking-and-returning-a-shared-bicycle",
+      "status": "accept",
+      "amended": false,
+      "reason": "租還站裡一個還車位置和整個租還站對照清楚。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "gear shifter:bicycle-control-used-to-change-gears",
+      "status": "accept",
+      "amended": false,
+      "reason": "按壓或旋轉換檔與煞車、車鈴、燈光控制不同。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "chain link:one-of-the-connected-pieces-forming-a-chain",
+      "status": "accept",
+      "amended": false,
+      "reason": "兩題均是在鏈條本體上的一節；零件磨損案例合理。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "chain checker:gauge-used-to-measure-wear-on-a-bicycle-chain",
+      "status": "accept",
+      "amended": true,
+      "reason": "量測磨耗與截鏈／胎壓表對比清楚；「判斷可能是不是」用語拗口。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "coaster brake:rear-bicycle-brake-activated-by-pedaling-backward",
+      "status": "accept",
+      "amended": false,
+      "reason": "腳後踩制動與手壓拉桿區分，兩例合理。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "chain tensioner:mechanism-that-takes-up-slack-in-a-drive-chain",
+      "status": "accept",
+      "amended": true,
+      "reason": "鬆弛和用彈簧讓鏈條維持張力為線索；「吸收鬆弛量」宜改自然。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "service interval:time-or-distance-between-scheduled-maintenance-checks",
+      "status": "accept",
+      "amended": false,
+      "reason": "以時間與里程為保養間隔，兩題各自示範一種。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "test ride:short-trip-to-try-a-bicycle-or-motorcycle-before-deciding",
+      "status": "accept",
+      "amended": true,
+      "reason": "花錢前試操作與維修後短途試騎皆合適；試騎後應回店，不是只有仍不順才回去。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike room:shared-indoor-room-for-storing-bicycles",
+      "status": "accept",
+      "amended": false,
+      "reason": "整個有門的室內停車房和道路車道清楚對照。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike locker:lockable-enclosure-made-to-store-a-single-bicycle",
+      "status": "accept",
+      "amended": true,
+      "reason": "單一帶門可上鎖的小型停放櫃與共用房間不同。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike hook:wall-or-ceiling-hook-designed-for-hanging-a-bicycle",
+      "status": "accept",
+      "amended": true,
+      "reason": "牆上以車輪吊起整輛自行車與一般掛畫鉤可區分。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "wall bracket:support-fastened-to-a-wall-for-holding-something-up",
+      "status": "held",
+      "reason": "已有 bracket:support-attached-to-a-wall，其釋義、練習本來就是固定在牆上用來承重的托架；wall bracket 宜納入既有義項的搭配，不設重複卡。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "parking rail:fixed-metal-rail-for-securing-parked-bicycles",
+      "status": "accept",
+      "amended": true,
+      "reason": "用以扣鎖的專用欄桿與普通扶手相對；英文 tied 與中文上鎖宜一致。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "key tag:small-label-attached-to-a-key-for-identification",
+      "status": "accept",
+      "amended": false,
+      "reason": "鑰匙上可寫用途的小標牌與備用鑰匙、鎖芯分明。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "combination lock:lock-opened-by-entering-a-set-of-numbers-or-symbols",
+      "status": "accept",
+      "amended": false,
+      "reason": "開鎖靠數字組合而不是鑰匙，例句與測驗均清楚。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "lock code:number-or-symbol-sequence-used-to-open-a-lock",
+      "status": "accept",
+      "amended": true,
+      "reason": "開啟裝置的號碼不是房號等其他數字；中文「鎖碼」改「開鎖密碼」。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "combination dial:numbered-or-marked-dial-on-a-combination-lock",
+      "status": "accept",
+      "amended": true,
+      "reason": "旋轉刻度盤及按鍵對照清楚；凸字在弱光宜強調摸得到，不是必然更好看清。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bike multitool:compact-implement-combining-several-tools-for-bicycle-adjustments",
+      "status": "accept",
+      "amended": true,
+      "reason": "整合工具與袋內分別收納對比明確；「折疊機身」宜改為可折疊手柄／本體。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "bench vise:clamp-mounted-on-a-workbench-for-holding-an-item-still",
+      "status": "accept",
+      "amended": false,
+      "reason": "固定在工作檯上的夾具和測量用途清楚區分。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "socket set:collection-of-interchangeable-sockets-for-driving-nuts-or-bolt-heads",
+      "status": "accept",
+      "amended": false,
+      "reason": "共用棘輪扳手的可拆套筒和電鑽鑽頭分明。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "adjustable wrench:wrench-with-a-jaw-that-can-fit-several-sizes",
+      "status": "accept",
+      "amended": false,
+      "reason": "移動鉗口轉不同尺寸螺帽，正確對比固定開口。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "tool roll:wrap-with-pockets-that-rolls-up-to-hold-tools",
+      "status": "accept",
+      "amended": false,
+      "reason": "有工具口袋並可以捲起，和可穿戴的工具腰帶不同。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "reflective vest:vest-with-material-that-reflects-light-to-make-someone-visible",
+      "status": "accept",
+      "amended": true,
+      "reason": "反光條反射車燈訊號明確；「開來的駕駛」譯來車駕駛更自然。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "wheel reflector:device-on-a-wheel-that-reflects-light-back",
+      "status": "accept",
+      "amended": false,
+      "reason": "輻條上被動反光配件有別於會自行閃爍的後燈。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "saddle cover:cover-put-over-a-bicycle-saddle-for-protection",
+      "status": "accept",
+      "amended": true,
+      "reason": "防水套及取下座墊上的套均吻合，中文椅面可改座墊。"
+    },
+    {
+      "slot": "1500",
+      "senseId": "removable battery:battery-designed-to-be-taken-out-of-its-device",
+      "status": "accept",
+      "amended": false,
+      "reason": "從裝置取出電池另充，部分裝置固定電池不可這樣使用，選項可判。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "sports hall:large-indoor-room-designed-for-sports",
+      "status": "held",
+      "reason": "已審 gymnasium 的實際題目是 The school held the indoor basketball tournament in its ___.，同樣是供球類運動的大型室內場館；sports hall 為英式常見替換語，另建卡會重複，宜補舊詞的用語註記。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "indoor court:marked-sports-playing-area-inside-a-building",
+      "status": "held",
+      "reason": "已審 court:marked-area-for-a-sport 的實際 Meaning 題已說 The gym has one indoor ___ for basketball.，同一用法完整教過 indoor court；雪天改室內的新題沒有獨立新義。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "outdoor court:sports-court-open-to-the-outside",
+      "status": "accept",
+      "amended": true,
+      "reason": "明說戶外新鮮空氣與沒有屋頂，區別於室內球場；補自然的防曬乳說法。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "court booking:reservation-for-a-specified-time-on-a-sports-court",
+      "status": "accept",
+      "amended": true,
+      "reason": "週三移到週四及櫃檯指定晚間預約，均指保留時段；用「團體」改「這一組」。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "skate rental:service-of-lending-ice-or-roller-skates-for-payment",
+      "status": "accept",
+      "amended": true,
+      "reason": "票價已含租鞋和櫃檯借還鞋具，排除寄物或預約；兩個例句正確。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "skate guard:removable-cover-that-protects-an-ice-skate-blade",
+      "status": "accept",
+      "amended": true,
+      "reason": "扣在冰刀上供離開冰面後走路用，也可保護收納。原解說誤導為脫鞋時才用，細化理由但不更動選項。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "ice resurfacer:machine-that-renews-and-smooths-an-ice-rink-surface",
+      "status": "accept",
+      "amended": true,
+      "reason": "整冰機磨掉冰痕並覆薄水，和載器材或隔冰不一樣；改成無冠詞拼字提示。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "rink boards:low-walls-surrounding-the-ice-at-a-hockey-rink",
+      "status": "accept",
+      "amended": true,
+      "reason": "冰面外圍可讓冰球彈回、防止冰球漏出；和橫跨場內的分隔板不同。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "rink divider:movable-barrier-dividing-an-ice-rink-into-sections",
+      "status": "accept",
+      "amended": true,
+      "reason": "低矮可移設備在中央分場、練完移走，與外圍固定圍板分得開。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "game clock:clock-showing-time-remaining-in-a-period-or-game",
+      "status": "accept",
+      "amended": true,
+      "reason": "整節剩餘三秒與延長賽加回半秒都針對比賽時間，不是出手時限。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "shot clock:clock-counting-time-allowed-before-an-attempt-to-score",
+      "status": "accept",
+      "amended": true,
+      "reason": "單次進攻出手倒數和比賽時計分開；14秒屬題內聯盟規則，非普遍規則。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "half-court line:line-dividing-a-court-into-two-halves",
+      "status": "accept",
+      "amended": true,
+      "reason": "過中線進前場與地板中央的直線明確；和端線或圓圈區別。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "center circle:painted-circle-in-the-middle-of-a-sports-court-or-field",
+      "status": "accept",
+      "amended": true,
+      "reason": "跳球者站在圓內、足球置中點是同一圓形標線；原 halfway across 改成準確的圓心。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "net post:upright-support-holding-up-a-sports-net",
+      "status": "accept",
+      "amended": true,
+      "reason": "承托球網、可從成對底座拿起的實體立柱，和網高等器材不同。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "net height:vertical-measurement-of-the-top-of-a-sports-net",
+      "status": "accept",
+      "amended": true,
+      "reason": "由地板量到網頂及按組別調網高度，都是垂直距離而非柱。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "divider curtain:large-curtain-that-separates-an-indoor-space-into-sections",
+      "status": "accept",
+      "amended": true,
+      "reason": "簾拉開分隔或練完捲收，和冰場硬隔板、膠帶及外圍牆分得開。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "boundary tape:tape-used-to-mark-the-edge-of-an-area",
+      "status": "accept",
+      "amended": true,
+      "reason": "可撕的臨時貼條，以及在地面標出停止線，皆指用膠帶標界。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "ball cart:wheeled-container-for-moving-or-storing-sports-balls",
+      "status": "accept",
+      "amended": true,
+      "reason": "推車有輪子和把手，可載多顆球；和提在肩上的球袋及充氣設備不同。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "ball rack:rack-designed-to-hold-sports-balls",
+      "status": "accept",
+      "amended": true,
+      "reason": "固定在牆的架和低層架板可放球；與袋或立柱不同。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "ball pump:pump-designed-to-inflate-a-sports-ball",
+      "status": "accept",
+      "amended": true,
+      "reason": "要反覆壓動給排球送氣或賽前補氣；球針只是出氣的接件。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "pump needle:narrow-hollow-tip-for-inflating-sports-balls",
+      "status": "accept",
+      "amended": true,
+      "reason": "薄中空小針旋入出氣口、插球氣嘴；不是整個打氣筒。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "backboard padding:soft-protective-covering-along-the-edge-of-a-basketball-backboard",
+      "status": "accept",
+      "amended": true,
+      "reason": "明說軟墊包住籃板下緣；原次題只說檢查前換裂物，球場鋪面也可，補在籃板。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "referee whistle:whistle-used-by-an-official-to-signal-during-a-game",
+      "status": "accept",
+      "amended": true,
+      "reason": "兩個情境都是裁判吹哨發信號；刪除聽得到哨聲的是裁判的誤譯。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "practice bib:light-vest-worn-to-identify-a-team-during-training",
+      "status": "accept",
+      "amended": true,
+      "reason": "顏色不同的穿脫背心用來分隊；器材袋、冰刀套及地面標線均非穿著。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "coin locker:lockable-compartment-for-temporary-storage-operated-with-a-coin",
+      "status": "accept",
+      "amended": true,
+      "reason": "投硬幣才上鎖和有鑰匙開取回物品合乎寄物；第二題補投幣的特色。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "wet bag:water-resistant-bag-for-carrying-wet-items-separately",
+      "status": "accept",
+      "amended": true,
+      "reason": "濕泳衣和泥襪都需與乾衣分放；改口語成「把袋口封好，再跟乾衣服一起裝進包包」。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "portable bleachers:rows-of-spectator-benches-built-to-be-moved",
+      "status": "accept",
+      "amended": true,
+      "reason": "階梯式座位推到跑道旁或表演後摺起移走，不只是圍板或架子。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "court rotation:arrangement-in-which-players-or-groups-take-turns-using-courts",
+      "status": "accept",
+      "amended": true,
+      "reason": "一面羽球場排多組、二十分鐘接下一組，重點是使用時段而非材質或判球。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "line call:judgment-about-whether-a-ball-landed-in-or-out",
+      "status": "accept",
+      "amended": true,
+      "reason": "有爭議的落點及重播放大看球出界，明確是判定而非司線員。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "line judge:sports-official-who-judges-plays-near-a-boundary-line",
+      "status": "accept",
+      "amended": true,
+      "reason": "舉旗和回覆主審問落點是司線員；場務人員不負責判界。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "sports bag:bag-for-carrying-sports-clothes-or-equipment",
+      "status": "accept",
+      "amended": true,
+      "reason": "衣服、水壺或重訓裝備放進可攜帶的袋；非置球架、儲櫃或打氣器。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "ball bag:portable-bag-designed-to-carry-sports-balls",
+      "status": "accept",
+      "amended": true,
+      "reason": "能背在肩上的網袋及束口裝排球，可與球車、置球架區分。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "hard court:sports-court-with-a-firm-synthetic-or-paved-surface",
+      "status": "accept",
+      "amended": true,
+      "reason": "壓克力／漆過混凝土是硬鋪面，明確不同於草地或紅土，不是預約概念。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "clay court:tennis-court-with-a-surface-made-using-crushed-clay-or-similar-material",
+      "status": "accept",
+      "amended": true,
+      "reason": "碎磚粉與拖平鬆散紅土都是紅土場；例句及題目涵蓋質地不同，分得開。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "court surface:material-or-playing-surface-on-the-floor-of-a-sports-court",
+      "status": "accept",
+      "amended": true,
+      "reason": "整片腳下材質可重鋪、會鼓起影響反彈；標線僅作區域指示。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "floor marking:visible-line-shape-or-symbol-marked-on-a-floor",
+      "status": "accept",
+      "amended": true,
+      "reason": "綠色以地板等候標線及出口提醒都是畫或貼的標示，而非垂掛簾。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "full-court press:basketball-defense-that-pressures-opponents-across-the-whole-court",
+      "status": "accept",
+      "amended": true,
+      "reason": "對方尚未過中線就被防守，防守從對方後場壓迫，與快攻或半場防守不同；註明可人盯人也可區域壓迫。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "portable goal:goal-that-can-be-moved-between-playing-areas",
+      "status": "accept",
+      "amended": true,
+      "reason": "可搬動並練習射門，還有輪鎖收納；次題原只說有輪子，補球門用途與球網。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "equipment cart:cart-for-moving-supplies-or-equipment",
+      "status": "accept",
+      "amended": true,
+      "reason": "推車能搬跨欄、三角錐和整批墊子，區別只收球或給人坐的設備。"
+    },
+    {
+      "slot": "1530",
+      "senseId": "court attendant:person-whose-job-is-to-look-after-a-sports-court",
+      "status": "accept",
+      "amended": true,
+      "reason": "清場、報到、借網和開放資訊歸場務；不是司線員或器材。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "lane marker:sign-identifying-a-swimming-lane",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "swim a length:swim-from-one-end-of-pool-to-the-other",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "swim laps:swim-repeated-lengths-for-exercise",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "wade in:get-into-water-on-foot",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "depth marker:sign-showing-depth-of-water-at-a-location",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "cooldown lap:easy-lap-at-end-of-a-swim-workout",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "rescue tube:floating-tube-carried-by-lifeguard",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "finger paddle:small-hand-paddle-used-for-swim-practice",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "cast-on edge:starting-edge-of-knitted-fabric",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "stitch marker:small-ring-or-clip-that-marks-a-position-in-knitting",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "row counter:small-counter-used-to-track-knitted-rows",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "cable needle:short-needle-used-to-hold-knitting-stitches-while-crossing-them",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "circular needle:pair-of-knitting-needle-tips-connected-by-a-flexible-cord",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "join in the round:connect-start-and-end-to-knit-a-continuous-circle",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "knit in the round:knit-a-continuous-tube-without-turning-at-row-ends",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "work flat:knit-back-and-forth-turning-at-each-row",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "weave in the ends:hide-loose-yarn-tails-within-finished-fabric",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "tapestry needle:large-eye-blunt-needle-for-yarn-or-embroidery",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "knitting needle:long-needle-used-to-make-knitted-stitches",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "right side:side-of-fabric-intended-to-face-outward",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "hand stitch:stitch-made-manually-with-needle-and-thread",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "keep count:keep-track-of-the-number-of-things-or-actions",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "on the inside:on-the-inward-facing-side-of-something",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "fabric shears:large-sharp-scissors-for-cutting-fabric",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "fabric store:shop-that-sells-fabric-and-sewing-supplies",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "iron-on hem tape:heat-activated-tape-used-to-fix-a-folded-hem",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "knit stitch:basic-knitting-stitch-in-which-a-new-loop-is-drawn-forward",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "unravel:pull-knitted-or-woven-threads-apart",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。 同詞異義「解開；釐清（複雜情況）」指抽象釐清，不適用拆開編織物。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "lining:inner-layer-of-fabric-in-a-garment-or-bag",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "tack:temporarily-fasten-fabric-with-loose-stitches",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "embroidery:decorative-needlework-stitched-onto-fabric",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "knot:loop-in-cord-or-thread-fastened-by-pulling-tight",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1600",
+      "senseId": "shears:large-scissors-used-for-cutting-tough-material",
+      "status": "accept",
+      "amended": true,
+      "reason": "核對兩組例句、雙模式和三項錯因；已將原本只重述詞義的正解說明改成由實際題幹出發。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "gallery guide:guidebook-for-visitors-to-a-display-space",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "on long-term loan:borrowed-for-display-or-use-for-an-extended-period",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "collection database:electronic-catalog-of-items-held-by-an-institution",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "accession record:record-of-formal-addition-of-an-item-to-a-collection",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "reading room:room-set-aside-for-reading-or-consulting-materials",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "archival box:protective-box-for-storing-records-long-term",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "acid-free paper:paper-manufactured-to-avoid-acid-related-deterioration",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "glove up:put-on-protective-gloves-before-handling-something",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "collection storage:space-where-unexhibited-collection-items-are-kept",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "restricted access:access-limited-to-people-with-permission",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "public domain:status-of-material-not-covered-by-copyright-protection",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "digitize:convert-analog-material-into-digital-form",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "ticket counter:desk-where-tickets-are-sold-or-issued",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "gallery attendant:employee-who-helps-visitors-in-a-gallery",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "original manuscript:author-s-original-handwritten-or-typed-document",
+      "status": "held",
+      "reason": "與既有 manuscript（原稿）和 original（原件）直接組合，沒有可獨立教的詞義；手稿原件適合併到搭配。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "request slip:paper-form-used-to-request-a-library-or-archive-item",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "reproduction fee:charge-for-supplying-a-copy-of-material",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "folder tab:small-projecting-label-area-on-a-folder",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "artist talk:public-talk-by-an-artist-about-their-work",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "preview night:evening-event-offering-an-early-view-before-public-opening",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "restoration studio:workspace-for-repairing-or-restoring-objects",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "conservator:professional-who-preserves-and-cares-for-art-or-historic-objects",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "pocket map:small-map-designed-to-fit-in-a-pocket",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "no flash photography:instruction-forbidding-use-of-camera-flash",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "multimedia exhibit:exhibition-combining-sound-images-video-or-interaction",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "interactive station:visitor-area-with-controls-or-activities-to-try",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "travel crate:protective-crate-used-to-transport-objects",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "handling instructions:directions-for-moving-or-touching-an-object-correctly",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    },
+    {
+      "slot": "1630",
+      "senseId": "inventory check:review-comparing-physical-items-against-stock-records",
+      "status": "accept",
+      "amended": true,
+      "reason": "已核對雙語例句、題幹、實際選項和繁中錯因。依原意調整語氣、題幹線索或干擾項。"
+    }
+  ],
+  "accepted": 130,
+  "held": 4,
+  "amended": 114,
+  "unchanged": 16,
+  "upstreamHolds": 8,
+  "sourceProof": [],
+  "bands": [
+    36,
+    68,
+    26
+  ],
+  "phraseSenses": 122,
+  "totals": {
+    "senses": 22150,
+    "heads": 19081,
+    "questions": 44788
+  },
+  "actualSiblings": [
+    [
+      "unravel:pull-knitted-or-woven-threads-apart",
+      "meaning",
+      "解開；釐清（複雜情況）"
+    ]
+  ],
+  "answerRange": [
+    44529,
+    44788
+  ]
+}
