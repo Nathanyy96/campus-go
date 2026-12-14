@@ -1,0 +1,1148 @@
+{
+  "intake": 175,
+  "accepted": 162,
+  "held": 13,
+  "amended": 112,
+  "bands": [
+    47,
+    56,
+    59
+  ],
+  "phrases": 137,
+  "totals": {
+    "senses": 22443,
+    "questions": 45374,
+    "heads": 19370
+  },
+  "supplementalBSL": [
+    [
+      "tighten:make-rules-or-controls-stricter",
+      1604
+    ],
+    [
+      "viewer:small-device-for-looking-at-images",
+      1704
+    ],
+    [
+      "regulator:authority-overseeing-rules-in-an-industry",
+      1315
+    ]
+  ],
+  "sourceOnly": [
+    "reprint:new-printing-of-an-existing-publication",
+    "void:cancel-a-transaction-so-it-no-longer-counts",
+    "be on the house:provided-free-by-the-business",
+    "cue sheet:ordered-list-of-cues-or-music-used-in-a-production"
+  ],
+  "counts": [
+    {
+      "entries": "1844",
+      "questions": "1900",
+      "files": [
+        "editorial/entries/qa-approved-20261214-2100-1900.json",
+        "editorial/questions/qa-approved-20261214-2100-1900.json"
+      ],
+      "sourceInputs": {
+        "e1844": "2416e66d9eb213b68da642083a8215522d265a8e313b76523d3d2baa2b9fa7bc",
+        "q1900": "f2048b2a2634a243da911e96cb055bc7074cfdd86e3017ac1df186d0ecdbf5f0"
+      },
+      "intake": 28,
+      "accepted": 28,
+      "held": 0,
+      "unpaired": 1,
+      "review": [
+        {
+          "id": "print shop:business-that-prints-documents-or-other-materials",
+          "action": "accept",
+          "amended": false,
+          "note": "地圖和彩色海報都需印刷服務"
+        },
+        {
+          "id": "hard proof:physical-printed-sample-for-checking-before-production",
+          "action": "accept",
+          "amended": true,
+          "note": "實體打樣與螢幕預覽可區分"
+        },
+        {
+          "id": "trim line:line-indicating-the-final-cut-edge-of-a-printed-piece",
+          "action": "accept",
+          "amended": true,
+          "note": "裁切成品邊與摺線/格線不同"
+        },
+        {
+          "id": "color proof:sample-used-to-check-how-colors-will-appear-in-print",
+          "action": "accept",
+          "amended": true,
+          "note": "橘紫比色與灰階打樣區分"
+        },
+        {
+          "id": "cover stock:heavy-paper-designed-for-covers-and-sturdy-printed-pieces",
+          "action": "accept",
+          "amended": false,
+          "note": "紙材挺度與封面覆紙不同"
+        },
+        {
+          "id": "paper weight:measure-or-rating-of-a-papers-weight",
+          "action": "accept",
+          "amended": true,
+          "note": "單位面積重量不等於以磅表示"
+        },
+        {
+          "id": "page margin:blank-space-between-page-content-and-its-edge",
+          "action": "accept",
+          "amended": true,
+          "note": "留白位置與字距行距區分"
+        },
+        {
+          "id": "line break:point-or-control-that-starts-a-new-line-of-text",
+          "action": "accept",
+          "amended": false,
+          "note": "在同段另起一行排除分段"
+        },
+        {
+          "id": "actual size:original-or-full-size-without-scaling",
+          "action": "accept",
+          "amended": false,
+          "note": "原尺寸與縮放分開"
+        },
+        {
+          "id": "double-sided printing:printing-on-both-sides-of-each-sheet",
+          "action": "accept",
+          "amended": false,
+          "note": "紙張正反與色彩選項分開"
+        },
+        {
+          "id": "print queue:ordered-list-of-print-jobs-waiting-or-in-progress",
+          "action": "accept",
+          "amended": true,
+          "note": "修正等待與避免重送的因果"
+        },
+        {
+          "id": "self-service printer:printer-that-customers-can-operate-without-staff-assistance",
+          "action": "accept",
+          "amended": true,
+          "note": "櫃台關閉仍自行取印件"
+        },
+        {
+          "id": "imposition:arrangement-of-pages-on-a-sheet-for-correct-folded-order",
+          "action": "accept",
+          "amended": true,
+          "note": "精確說明拼版、首尾頁、活頁頁序，確認同詞另一義"
+        },
+        {
+          "id": "manual feed:printer-input-mode-using-paper-inserted-by-hand",
+          "action": "accept",
+          "amended": false,
+          "note": "卡紙手放，不等於選紙匣"
+        },
+        {
+          "id": "print dialog:window-where-printing-options-can-be-set",
+          "action": "accept",
+          "amended": true,
+          "note": "可由列印範圍和印表機辨識；修正帳密非線索"
+        },
+        {
+          "id": "draft mode:printer-mode-using-faster-or-lighter-output-for-review",
+          "action": "accept",
+          "amended": true,
+          "note": "試印淡字/省墨，休眠不輸出"
+        },
+        {
+          "id": "save a copy:store-an-additional-copy-of-a-file-or-document",
+          "action": "accept",
+          "amended": false,
+          "note": "留原檔再存一份"
+        },
+        {
+          "id": "press check:inspection-of-printed-sheets-at-the-press-before-a-run-continues",
+          "action": "accept",
+          "amended": true,
+          "note": "印刷現場看樣，不是交貨檢查"
+        },
+        {
+          "id": "color shift:change-in-how-a-color-appears-between-conditions-or-versions",
+          "action": "accept",
+          "amended": true,
+          "note": "色調偏移、非邊緣模糊"
+        },
+        {
+          "id": "print defect:visible-fault-produced-during-printing",
+          "action": "accept",
+          "amended": true,
+          "note": "堵住字頭及只有紙本瑕疵"
+        },
+        {
+          "id": "pixelated image:image-with-visible-blocks-or-jagged-edges-from-its-pixels",
+          "action": "accept",
+          "amended": true,
+          "note": "修正把圖像低像素誤寫為檔案容量小"
+        },
+        {
+          "id": "image compression:encoding-an-image-to-use-less-digital-storage",
+          "action": "accept",
+          "amended": true,
+          "note": "保留同樣照片、節省位元組"
+        },
+        {
+          "id": "pixel density:number-of-pixels-per-unit-of-physical-length-or-area",
+          "action": "accept",
+          "amended": true,
+          "note": "同寬像素較多、更新率另外計"
+        },
+        {
+          "id": "file format:defined-way-of-encoding-a-digital-file",
+          "action": "accept",
+          "amended": false,
+          "note": "SVG/JPEG 指向格式"
+        },
+        {
+          "id": "raster image:image-represented-as-an-arranged-grid-of-pixels",
+          "action": "accept",
+          "amended": true,
+          "note": "句子說組成單位，譯文不應另加操作"
+        },
+        {
+          "id": "flatten layers:merge-editable-image-layers-into-one-combined-image",
+          "action": "accept",
+          "amended": true,
+          "note": "合併而非提高對比，修正匯出不必破壞原檔"
+        },
+        {
+          "id": "embed fonts:include-needed-font-data-inside-a-document-file",
+          "action": "accept",
+          "amended": true,
+          "note": "字型資料隨檔案保留，非調頁邊"
+        },
+        {
+          "id": "missing font:font-referenced-by-a-document-but-unavailable-where-it-is-opened",
+          "action": "accept",
+          "amended": true,
+          "note": "指定字型未安裝，修正回報字型缺少的用字"
+        }
+      ]
+    },
+    {
+      "entries": "1914",
+      "questions": "1930",
+      "files": [
+        "editorial/entries/qa-approved-20261214-2100-1930.json",
+        "editorial/questions/qa-approved-20261214-2100-1930.json"
+      ],
+      "sourceInputs": {
+        "e1914": "dadc5f81883ad0012c49d3d7d3173d200b95d27e9c0e27e8021c837d0517290d",
+        "q1930": "fcbbf105f63f2d65a4bcea3c36e5228c097b26f822029d743e3cf6aa538fa9e7"
+      },
+      "intake": 27,
+      "accepted": 24,
+      "held": 3,
+      "unpaired": 1,
+      "review": [
+        {
+          "id": "bagging area:checkout-space-for-bagging-purchases",
+          "action": "accept",
+          "amended": true,
+          "note": "結帳機旁持袋及寬裝袋平台不同，貨物裝卸、出收據、服務台皆不能在兩處成立；長例譯成雨傘一碰秤台。"
+        },
+        {
+          "id": "cart return:designated-place-for-returning-shopping-carts",
+          "action": "accept",
+          "amended": true,
+          "note": "路邊鐵欄防空車滑走，另一情境把空車推回成列，與人行通道、公車站及繳費機明確區分。"
+        },
+        {
+          "id": "shelf label:label-displaying-product-details-on-a-store-shelf",
+          "action": "hold",
+          "note": "核准的 shelf-edge label 已教同樣前緣價格牌，兩個題幹都特指下方貨架標價，並無獨立用途可保留。"
+        },
+        {
+          "id": "produce scale:scale-for-weighing-fruit-and-vegetables",
+          "action": "accept",
+          "amended": true,
+          "note": "用秤計散賣洋蔥的價格，另一題秤南瓜印標籤，掃描條碼或取袋不提供重量；葡萄長例譯文自然化。"
+        },
+        {
+          "id": "demo table:table-for-demonstrating-or-sampling-products",
+          "action": "accept",
+          "amended": true,
+          "note": "小黃瓜現場試用成立；另一題改成桌上展示燈具和比較亮度，比在地面吸塵更直接指實際的展示桌。"
+        },
+        {
+          "id": "sample cup:small-cup-containing-a-product-for-tasting",
+          "action": "accept",
+          "amended": true,
+          "note": "一次只試一口咖啡和每人試一口優格，各自使用可盛少量食物的杯子，改短例把 cup 翻成杯而非飲品。"
+        },
+        {
+          "id": "shelf talker:small-promotional-sign-attached-to-a-shelf",
+          "action": "accept",
+          "amended": true,
+          "note": "Staff Pick 茶架牌及咖啡冰飲促銷卡獨立示範突出架邊、吸引注意，非普通售價標籤。"
+        },
+        {
+          "id": "master carton:outer-box-containing-several-smaller-packs",
+          "action": "accept",
+          "amended": true,
+          "note": "整箱十二盒零售皂與開外箱上架內盒馬克杯；修正題幹以明示紙箱，禮品袋因此不再合理。"
+        },
+        {
+          "id": "peg hook:hook-attached-to-a-perforated-display-board",
+          "action": "hold",
+          "note": "pegboard hook 已教掛在多孔板的同一種掛鉤，零售包裝用途沒有改變物品本身。"
+        },
+        {
+          "id": "blister pack:packaging-with-a-molded-clear-plastic-pocket",
+          "action": "accept",
+          "amended": true,
+          "note": "塑膠凸殼玩具與鋁箔藥錠是不同使用場景；兩例維持掛售型透明外殼並調整一般義釋，避免暗示泡殼都透明。"
+        },
+        {
+          "id": "facing:one-visible-front-row-position-for-a-product",
+          "action": "hold",
+          "note": "product facings 已教同款商品貨架正面露出的數量；本批單數是相同單位，不另加義項/同類題。"
+        },
+        {
+          "id": "item limit:maximum-number-of-items-allowed",
+          "action": "accept",
+          "amended": true,
+          "note": "停電限三支和有庫存仍限五罐，都是零售限購，不是圖書 checkout limit，也非最低購買量。"
+        },
+        {
+          "id": "price override:manual-replacement-of-a-register-price",
+          "action": "accept",
+          "amended": true,
+          "note": "兩題明示須以主管權限手動覆寫這筆待付款交易；區隔一般已收金額 price adjustment。"
+        },
+        {
+          "id": "pallet display:store-display-arranged-on-a-pallet",
+          "action": "accept",
+          "amended": true,
+          "note": "米袋直接堆棧板與氣泡水留運輸底座即可販售是兩種貨品；M 以 wooden pallet 準確自然代替 freight base。"
+        },
+        {
+          "id": "sampling spoon:small-disposable-spoon-for-tasting-a-food",
+          "action": "accept",
+          "amended": true,
+          "note": "用小匙盛卡士達及一滴橄欖油；改掉「got one drop on」與兩句重複措辭，區分大勺、量杯、攪拌棒。"
+        },
+        {
+          "id": "sign holder:stand-or-frame-that-keeps-a-sign-in-place",
+          "action": "accept",
+          "amended": true,
+          "note": "店外告示面對風與接待桌上保持牌面直立，牌架功能清楚；明示 tape dispenser 不是給紙卡立起來的支架。"
+        },
+        {
+          "id": "shelf edge:front-edge-of-a-retail-shelf",
+          "action": "accept",
+          "amended": false,
+          "note": "價格牌位置及防滑擋條突出貨架前緣本身，不是目前另有的 shelf-edge label，兩樣用途不同。"
+        },
+        {
+          "id": "sale rail:clothes-rail-holding-discounted-garments",
+          "action": "accept",
+          "amended": true,
+          "note": "折扣服飾獨立掛入口桿、半價泳裝移到出清架，改「特價服飾桿」成臺灣用語「特價衣架」並保留服飾掛桿辨義。"
+        },
+        {
+          "id": "display riser:raised-platform-for-making-displayed-products-more-visible",
+          "action": "accept",
+          "amended": true,
+          "note": "用高座墊高單個花瓶與多個模型，區別 display stand 陳放架和僅以厚度墊高後排的功能；兩種題幹改自然比例和單位。"
+        },
+        {
+          "id": "shelf-ready packaging:shipping-packaging-designed-for-direct-shelf-display",
+          "action": "accept",
+          "amended": true,
+          "note": "運輸皂托盤留架與餅乾外箱拿掉上蓋；兩例清楚說物流容器也能陳列，不是一般把成品放架。"
+        },
+        {
+          "id": "receipt spike:upright-pointed-holder-for-used-receipts",
+          "action": "accept",
+          "amended": true,
+          "note": "將紙票用直立針穿起收納，另一題以桌扇演示固定效果；和放在紙上的鎮紙不同。兩種名稱統一票據插針座。"
+        },
+        {
+          "id": "shelf pusher:spring-device-moving-products-forward-on-a-shelf",
+          "action": "accept",
+          "amended": true,
+          "note": "彈簧與盒子取走後其餘補上，正好對照靜止支架、標價條和購物車輪，補強長例自然用語。"
+        },
+        {
+          "id": "impulse rack:small-display-for-last-minute-purchases",
+          "action": "accept",
+          "amended": false,
+          "note": "結帳動線吸引加買與藥局刷卡前衛生紙情境分開；錯項正確區分領藥、藥櫃與退貨箱。"
+        },
+        {
+          "id": "tear-off coupon:coupon-printed-so-it-can-be-detached",
+          "action": "accept",
+          "amended": true,
+          "note": "明確擇定既有傳單撕線才能折價，與一般 coupon 的可撕式子類有物理特性，換作不同於 study 的傳單情境。"
+        },
+        {
+          "id": "case label:label-identifying-the-contents-of-a-shipping-case",
+          "action": "accept",
+          "amended": true,
+          "note": "外箱外的標籤從外側載明批內貨品及檯燈尺碼，改題幹補充貼在外箱外側並區隔退貨及物流文件。"
+        },
+        {
+          "id": "hanger size marker:marker-on-a-clothes-hanger-showing-garment-size",
+          "action": "accept",
+          "amended": true,
+          "note": "由衣架上的 S 和 42 讀出尺碼，配合衣架本身、不必看領口這一條，排除品牌及防盜標誌。"
+        },
+        {
+          "id": "receipt printer:small-printer-that-prints-sales-receipts",
+          "action": "accept",
+          "amended": false,
+          "note": "換紙卷和自助機清卡紙都是輸出紙本收據的設備；與較泛的 printer 或 checkout kiosk 的其他零件不同。"
+        }
+      ]
+    },
+    {
+      "entries": "1944",
+      "questions": "2000",
+      "files": [
+        "editorial/entries/qa-approved-20261214-2100-2000.json",
+        "editorial/questions/qa-approved-20261214-2100-2000.json"
+      ],
+      "sourceInputs": {
+        "e1944": "b72627d3673e8c9694e2e927ef03bdf503ff7297e163eac87edfdeddb82b4803",
+        "q2000": "f23876416da29776ef04eeeff1ff626c22ed326df5a2ed3927d0b360f239eaf0"
+      },
+      "intake": 81,
+      "accepted": 74,
+      "held": 7,
+      "unpaired": 1,
+      "review": [
+        {
+          "id": "folding screen:foldable-divider-for-privacy",
+          "action": "accept",
+          "amended": false,
+          "note": "Hinged privacy barrier explicitly contrasted with scalar hardware, not arbitrary screen with no measured subtype."
+        },
+        {
+          "id": "seat number:number-identifying-a-seat",
+          "action": "accept",
+          "amended": true,
+          "note": "Ticket seat separated from flight and booking fields; Chinese short example redundant 號碼是幾號 but natural enough when dropped."
+        },
+        {
+          "id": "aisle runner:long-carpet-laid-along-an-aisle",
+          "action": "accept",
+          "amended": false,
+          "note": "Long length along aisle separates runner from movable table textiles; wheel/leg story natural."
+        },
+        {
+          "id": "table skirt:hanging-fabric-covering-the-sides-of-a-table",
+          "action": "accept",
+          "amended": false,
+          "note": "Vertical drape rather than tabletop cover clearly chosen, both fabric uses physically coherent."
+        },
+        {
+          "id": "stage riser:platform-used-to-raise-part-of-a-stage",
+          "action": "accept",
+          "amended": true,
+          "note": "The crew can assemble modular riser units; construction wording should avoid implying the full platform is a single section."
+        },
+        {
+          "id": "gooseneck microphone:microphone-with-a-bendable-support",
+          "action": "accept",
+          "amended": false,
+          "note": "Bent stem despite fixed base distinguishes the gooseneck type; spoken contexts retained."
+        },
+        {
+          "id": "lapel microphone:small-microphone-clipped-to-clothing",
+          "action": "accept",
+          "amended": true,
+          "note": "Clothing-mounted control and hands-free reasons valid; boom size claim should distinguish technique not absolute impossibility."
+        },
+        {
+          "id": "walk-on music:music-played-as-a-performer-enters",
+          "action": "accept",
+          "amended": false,
+          "note": "Two different activity entry contexts accurately distinguish entrance track from interval/background. Address playback wording for Taiwan."
+        },
+        {
+          "id": "dais:raised-platform-for-speakers-or-officials",
+          "action": "accept",
+          "amended": true,
+          "note": "Group chairs on elevated platform distinguish dais from single standing lectern; shorten unusual Taiwan 壇台 spelling."
+        },
+        {
+          "id": "lectern:standing-desk-for-a-speakers-notes",
+          "action": "accept",
+          "amended": false,
+          "note": "Raised stage platform is not a lectern; story cues and both glosses clearly distinguish."
+        },
+        {
+          "id": "stanchion:upright-post-for-a-rope-or-belt-barrier",
+          "action": "accept",
+          "amended": false,
+          "note": "Free-standing barriers in two queue scenarios and exact three alternative roles all coherent."
+        },
+        {
+          "id": "lanyard:neck-strap-for-a-badge-or-small-item",
+          "action": "accept",
+          "amended": false,
+          "note": "Neck-worn example accommodates badge and key; exact key is not wrist loop, no duplication with clip hardware."
+        },
+        {
+          "id": "badge holder:case-for-an-id-badge",
+          "action": "hold",
+          "note": "Existing approved name badge holder:main is the same clear case. Keep as variant/gloss only, not another sense pair."
+        },
+        {
+          "id": "holding room:room-for-people-to-wait-until-called",
+          "action": "accept",
+          "amended": false,
+          "note": "Temporary waiting prior to different formal events is distinct from performance-specific green room."
+        },
+        {
+          "id": "side door:door-on-the-side-of-a-building",
+          "action": "accept",
+          "amended": false,
+          "note": "East/west walls and contrasting front entrance cue clear geometry; not interchangeable with specific backstage entrance."
+        },
+        {
+          "id": "encore:extra-performance-after-the-planned-end",
+          "action": "accept",
+          "amended": true,
+          "note": "C shows audience requested extra performance; M add explicit applause to match definition."
+        },
+        {
+          "id": "in the round:with-the-audience-on-all-sides",
+          "action": "accept",
+          "amended": false,
+          "note": "Audiences on every side control all otherwise incidental performing circumstances; TW description fits."
+        },
+        {
+          "id": "the stalls:ground-floor-seating-in-a-theatre",
+          "action": "accept",
+          "amended": true,
+          "note": "Both UK stage contexts distinguish level from upper and not orchestra pit; register and implicit circle could be localized."
+        },
+        {
+          "id": "intermission:break-between-parts-of-a-performance",
+          "action": "accept",
+          "amended": false,
+          "note": "Two-act interval is independent US performance term; not general interval or full event interruption."
+        },
+        {
+          "id": "matinee:daytime-theatre-showing",
+          "action": "accept",
+          "amended": false,
+          "note": "Sunday show and cinema early screening distinct; differentiate public show from rehearsal explicitly in M."
+        },
+        {
+          "id": "foyer:public-entrance-hall",
+          "action": "accept",
+          "amended": true,
+          "note": "Transitional entrance room physically distinct from generic lobby; M coat storage could allow other option; specify next spaces radiating from entrance."
+        },
+        {
+          "id": "seating:arrangement-or-supply-of-seats",
+          "action": "accept",
+          "amended": false,
+          "note": "Seating collective noun, charts and playground contexts both differentiate fittings; Chinese natural."
+        },
+        {
+          "id": "no-show:person-who-does-not-arrive-as-arranged",
+          "action": "accept",
+          "amended": false,
+          "note": "Attendance rather than substitute or late arrival clear; two contexts lexical."
+        },
+        {
+          "id": "green room:backstage-waiting-room-for-performers",
+          "action": "accept",
+          "amended": false,
+          "note": "Backstage space for performers rather than generic holding room; cast/singers make purpose clear."
+        },
+        {
+          "id": "unreserved:without-an-assigned-or-reserved-place",
+          "action": "accept",
+          "amended": true,
+          "note": "Numbered chairs can also be unreserved; keep labels but make absence of numbers explicit in both contexts."
+        },
+        {
+          "id": "quorum:minimum-members-needed-to-conduct-business",
+          "action": "accept",
+          "amended": true,
+          "note": "Minimum participation distinct from majority or vote result; shorthand TW final phrasing corrected."
+        },
+        {
+          "id": "adjourn:formally-stop-a-meeting-or-proceeding",
+          "action": "accept",
+          "amended": false,
+          "note": "Official session could be ended or resumed later; retain separate from temporary recess within same hearing day."
+        },
+        {
+          "id": "recess:temporary-break-in-a-formal-meeting",
+          "action": "accept",
+          "amended": false,
+          "note": "Existing old meaning is classroom recess; exact lower register legacy sibling taught intentionally and two grammatical contexts reproduce distinction."
+        },
+        {
+          "id": "nominee:person-formally-put-forward-as-a-candidate",
+          "action": "accept",
+          "amended": true,
+          "note": "Candidate not already winner; revise funder note to explain sponsor’s specific role, not merely possible financing."
+        },
+        {
+          "id": "acclamation:general-verbal-approval-without-an-individual-vote",
+          "action": "accept",
+          "amended": true,
+          "note": "Formal collective acceptance without individual ballots, not coin procedure or appointment."
+        },
+        {
+          "id": "tighten:make-rules-or-controls-stricter",
+          "action": "accept",
+          "amended": true,
+          "note": "Tighten policies well contextualized and separate from physical tightening; publish technically compatible unless the timing says it happened privately/not issued."
+        },
+        {
+          "id": "viewer:small-device-for-looking-at-images",
+          "action": "accept",
+          "amended": false,
+          "note": "Optical device clearly not a person viewing; lens slot and handheld inspection controls projector/scanner alternatives."
+        },
+        {
+          "id": "regulator:authority-overseeing-rules-in-an-industry",
+          "action": "accept",
+          "amended": false,
+          "note": "Institution supervises compliance and sector licensing; no conflict with physical-pressure regulator raw-only sense."
+        },
+        {
+          "id": "stage door:entrance-to-a-theatre-backstage",
+          "action": "accept",
+          "amended": true,
+          "note": "Entry generic English stage door not always literally side door; tighten gloss to 後台出入口 consistent with examples and distinction from side door."
+        },
+        {
+          "id": "meal ticket:voucher-for-a-meal",
+          "action": "hold",
+          "note": "Existing approved meal voucher:voucher-redeemable-for-food already covers both examples and both tasks. Hold near alias as standalone sense."
+        },
+        {
+          "id": "hand stamp:mark-on-a-hand-allowing-entry",
+          "action": "accept",
+          "amended": true,
+          "note": "Identifiable ink hand mark vs earrings/labels: clarify M specifically hand not any bare skin."
+        },
+        {
+          "id": "raffle ticket:numbered-ticket-entering-a-raffle",
+          "action": "accept",
+          "amended": true,
+          "note": "Chance to win + numbers strongest cues; C donation receipt can additionally be distributed, clarify that its itself used in draw."
+        },
+        {
+          "id": "scavenger hunt:game-of-finding-listed-objects",
+          "action": "accept",
+          "amended": false,
+          "note": "Two teams locate things using clues/items; answers and all reason alternatives contrast scoring and action."
+        },
+        {
+          "id": "surtitles:projected-words-above-a-stage",
+          "action": "accept",
+          "amended": false,
+          "note": "Stage-top translation versus captioning across screen media; venue placement and form both align."
+        },
+        {
+          "id": "captioning:display-of-written-speech-and-sounds",
+          "action": "accept",
+          "amended": false,
+          "note": "Process of displaying text, not simply captioned text itself; legit separate from static closed or open captions."
+        },
+        {
+          "id": "program note:short-commentary-about-a-performance",
+          "action": "accept",
+          "amended": false,
+          "note": "Oriented to music and dance analysis, effective creative-background definition."
+        },
+        {
+          "id": "relaxed performance:performance-adjusted-to-reduce-sensory-barriers",
+          "action": "hold",
+          "note": "正式站已有 a relaxed performance 同一種容許走動離席、降低刺激的演出；保留舊卡。"
+        },
+        {
+          "id": "guest list:list-of-invited-attendees",
+          "action": "hold",
+          "note": "舊 on the guest list:listed-to-attend 已明教 guest list＝來賓名單，且警衛核對名單確認可入場和新 M 作用相同；宜把名詞設搜尋別名，不分卡。"
+        },
+        {
+          "id": "concert hall:building-or-room-used-for-concerts",
+          "action": "accept",
+          "amended": true,
+          "note": "容納樂團且有專為現場音樂設計的聲學；修理由漏寫的否定和「把鋼琴聽得清楚」。"
+        },
+        {
+          "id": "desk fan:small-electric-fan-for-a-desk",
+          "action": "accept",
+          "amended": false,
+          "note": "鍵盤旁體積、桌面風速皆區別吊扇；長例風吹表單的用法自然。"
+        },
+        {
+          "id": "touch lamp:lamp-switched-by-touching-it",
+          "action": "accept",
+          "amended": true,
+          "note": "開與關兩種操作可辨；第一題換離開原長例同樣的觸碰底座情境，以指尖觸燈罩作線索。"
+        },
+        {
+          "id": "end seat:seat-at-the-end-of-a-row",
+          "action": "hold",
+          "note": "舊 aisle seat:seat-by-aisle 已明教讓座者不必起身讓路；新 C 與 E 長例都使用完全相同課點。end seat 若要分開須證明排末也可非靠走道。"
+        },
+        {
+          "id": "table number:number-used-to-identify-a-table",
+          "action": "accept",
+          "amended": false,
+          "note": "小桌牌供服務生找送餐位置，不是電話或價格。"
+        },
+        {
+          "id": "paper ticket:physical-ticket-printed-on-paper",
+          "action": "accept",
+          "amended": true,
+          "note": "撕實體票根與折紙放口袋為兩個不同線索。中文可用紙本票。"
+        },
+        {
+          "id": "stacking chair:chair-designed-to-stack-on-others",
+          "action": "accept",
+          "amended": true,
+          "note": "同款靠框架垂直疊放，不是折收；修掉「延高度」及模糊的折疊凳理由。"
+        },
+        {
+          "id": "pilot light:small-flame-that-ignites-a-gas-burner",
+          "action": "accept",
+          "amended": true,
+          "note": "燃燒器需小火，跨義干擾用原 power indicator；修長例「還亮著」成「還點著」。"
+        },
+        {
+          "id": "wall outlet:wall-socket-supplying-electricity",
+          "action": "hold",
+          "note": "既有 outlet 裸 ID 的正式題為 Plug the lamp into the wall ___ near the desk. 已教 wall outlet＝牆上電源插座。"
+        },
+        {
+          "id": "lampholder:fitting-that-holds-a-light-bulb",
+          "action": "accept",
+          "amended": true,
+          "note": "與燈罩及整盞燈支架清楚不同；C 原句定義重述，改成底座接合語境；需確認舊 lamp holder。"
+        },
+        {
+          "id": "wall sconce:light-fixture-attached-to-a-wall",
+          "action": "hold",
+          "note": "既有 wall light:main 釋義「壁燈；固定在牆上的燈具」，原例也用牆裝照明省下家具空間，和本批一致。"
+        },
+        {
+          "id": "toe-kick lighting:lighting-at-the-recessed-base-of-a-cabinet",
+          "action": "accept",
+          "amended": false,
+          "note": "光源在櫃體下緣內縮處，非普通櫥櫃底下照工作面的燈。"
+        },
+        {
+          "id": "light diffuser:fitting-that-spreads-light-and-softens-glare",
+          "action": "accept",
+          "amended": true,
+          "note": "霧面部件分散原本集中光束，把 cloudy 改成更貼切的 frosted 並改理由中的教學中文。"
+        },
+        {
+          "id": "brightness setting:adjustable-level-of-light-output",
+          "action": "accept",
+          "amended": true,
+          "note": "同一螢幕夜間調低、日光調高；修改原理由字體／語言混用。"
+        },
+        {
+          "id": "two-way switch:switch-used-to-control-one-light-from-two-locations",
+          "action": "accept",
+          "amended": false,
+          "note": "兩端兩開關各能控制同一盞燈，符合英式稱呼；提醒美式通常 three-way switch。"
+        },
+        {
+          "id": "weatherproof cover:cover-that-protects-an-item-from-rain-and-weather",
+          "action": "accept",
+          "amended": true,
+          "note": "護蓋針對風吹雨淋，不是只收納用品；改長例保留 sideways rain 與 gusts 因果。"
+        },
+        {
+          "id": "fuse box:enclosure-containing-fuses-for-circuits",
+          "action": "accept",
+          "amended": true,
+          "note": "兩題分別明文指定可插拔保險絲及內含小保險絲；譯文改「重設」為「復歸」。"
+        },
+        {
+          "id": "breaker panel:panel-containing-circuit-breakers",
+          "action": "accept",
+          "amended": true,
+          "note": "配電箱內排列可復歸的斷路器；M 拍照與長例過近，改為比較兩類電氣設備及查驗箱體。"
+        },
+        {
+          "id": "blanking plate:flat-cover-closing-an-unused-opening",
+          "action": "accept",
+          "amended": false,
+          "note": "實心平板封廢孔，格柵或護線套都有空隙；兩例與兩題都可辨。"
+        },
+        {
+          "id": "cord grip:fitting-that-prevents-a-cord-from-being-pulled-loose",
+          "action": "accept",
+          "amended": true,
+          "note": "固定在進線處，保護內部接點免承受拉力；長例修中文抓不到主詞。"
+        },
+        {
+          "id": "rechargeable lantern:portable-light-with-a-rechargeable-battery",
+          "action": "accept",
+          "amended": true,
+          "note": "野餐照整桌與露營照四周、可充電，排除不可充電或不能攜帶的物件；中文收「可攜式」。"
+        },
+        {
+          "id": "charging dock:base-where-a-device-rests-while-charging",
+          "action": "accept",
+          "amended": true,
+          "note": "收音機立在座上及掃描器放入合型座；battery fills 改成常用 recharges。"
+        },
+        {
+          "id": "line voltage:voltage-supplied-by-the-main-electrical-line",
+          "action": "accept",
+          "amended": false,
+          "note": "伏特與供電入口皆可區分訊號／功率；著重語用，不提供設備操作步驟。"
+        },
+        {
+          "id": "picture light:narrow-light-mounted-above-a-picture",
+          "action": "accept",
+          "amended": false,
+          "note": "兩題都測畫上方的小燈；第二題『只照畫布』是光束用途，非其它設備。"
+        },
+        {
+          "id": "uplighter:lamp-that-directs-light-upward",
+          "action": "accept",
+          "amended": true,
+          "note": "光束向上，以磚柱和屋梁分開用法；長例中文改為把光打上天花板再反射。"
+        },
+        {
+          "id": "downlight:fixture-directing-a-beam-downward",
+          "action": "accept",
+          "amended": false,
+          "note": "向下的光有正下方及天花板作線索；C 吊扇可有附燈，但主功能非光束。"
+        },
+        {
+          "id": "color rendering:how-accurately-a-light-source-shows-colors",
+          "action": "accept",
+          "amended": false,
+          "note": "比較顏色忠實度，C 排除亮度變化；英文例句和兩題精確。"
+        },
+        {
+          "id": "bulb base:part-of-a-bulb-that-fits-into-a-socket",
+          "action": "accept",
+          "amended": false,
+          "note": "主詞是燈泡一端，兩插腳或螺紋都跟燈座接合；供電插頭不等於燈泡底座。"
+        },
+        {
+          "id": "bulb guard:protective-cage-around-a-light-bulb",
+          "action": "accept",
+          "amended": true,
+          "note": "刷柄與籃球是不同撞擊來源；把冗長 gym’s bare lamp bulb 收短。"
+        },
+        {
+          "id": "pilot light:small-indicator-lamp-showing-that-a-device-is-on",
+          "action": "accept",
+          "amended": false,
+          "note": "黃燈或綠燈顯示通電，非瓦斯引火小火焰；保留精確同詞義干擾標籤。"
+        },
+        {
+          "id": "leak detector:device-alerting-users-to-unwanted-water-leaks",
+          "action": "accept",
+          "amended": true,
+          "note": "積水觸發警報，兩題場地和輸出方式不同；短例「嗶了一大聲」改成自然的響聲。"
+        },
+        {
+          "id": "water softener:device-that-reduces-the-mineral-hardness-of-water",
+          "action": "accept",
+          "amended": true,
+          "note": "減少致硬礦物質是共同線索；修改濃度與鈣化合物的中文。"
+        },
+        {
+          "id": "battery compartment:housing-that-holds-batteries-in-a-device",
+          "action": "accept",
+          "amended": true,
+          "note": "電池並排在槽內，彈簧接點失效；翻譯避免「接觸不到接點」彆扭。"
+        },
+        {
+          "id": "battery door:small-door-covering-a-battery-compartment",
+          "action": "accept",
+          "amended": false,
+          "note": "蓋片與底下槽已區分，遊戲控制器翻面留住電池是另一用途。"
+        },
+        {
+          "id": "cord reel:device-for-winding-and-storing-a-cord",
+          "action": "accept",
+          "amended": true,
+          "note": "旋轉圓筒收整條線，不是固線夾；C 換工具回收和不到一分鐘的收納情境，避免與 M 重述。"
+        },
+        {
+          "id": "shade ring:ring-holding-a-lampshade-in-place",
+          "action": "accept",
+          "amended": true,
+          "note": "燈座上的環固定燈罩，兩題抓住接合及壓緊；中文「夾在定位」改自然。"
+        },
+        {
+          "id": "water hammer arrestor:device-that-reduces-pipe-shock-from-sudden-water-stop",
+          "action": "accept",
+          "amended": true,
+          "note": "吸收關閥水錘，非阻斷水流的閥；中文改成壓力突然升高。"
+        },
+        {
+          "id": "drain cleanout:capped-access-point-for-clearing-a-drain",
+          "action": "accept",
+          "amended": false,
+          "note": "有蓋可從排水管外接近堵塞點，不是通氣管或供水止水閥。"
+        }
+      ]
+    },
+    {
+      "entries": "2014",
+      "questions": "2030",
+      "files": [
+        "editorial/entries/qa-approved-20261214-2100-2030.json",
+        "editorial/questions/qa-approved-20261214-2100-2030.json"
+      ],
+      "sourceInputs": {
+        "e2014": "edda8178c1f5044ef5a57d6617a63e89a4b00563a6f68b6d7643055326f81320",
+        "q2030": "43ec92968ca312e2653d560f5a833f2f5709b17bf75142a6e08e5cee00efda27"
+      },
+      "intake": 39,
+      "accepted": 36,
+      "held": 3,
+      "unpaired": 1,
+      "review": [
+        {
+          "id": "photo corner:small-mount-that-holds-one-corner-of-a-photo",
+          "action": "accept",
+          "amended": true,
+          "note": "三角角貼固定紙張而非整頁；英文與中譯例句改為同一事件。"
+        },
+        {
+          "id": "memory box:box-holding-personal-keepsakes",
+          "action": "accept",
+          "amended": true,
+          "note": "畢業紀念物及兒時手作給清楚線索，改成臺灣自然用語。"
+        },
+        {
+          "id": "name label:label-identifying-owner-by-name",
+          "action": "accept",
+          "amended": true,
+          "note": "人名與尺寸／洗法／價格對比清楚；原解說「辨認雨傘用途」不精確。"
+        },
+        {
+          "id": "voice memo:short-sound-recording-made-for-later-reference",
+          "action": "accept",
+          "amended": true,
+          "note": "口述門鎖號碼、存語音點子線索不同；修例句，避免把描述異音寫成直接錄下聲音。"
+        },
+        {
+          "id": "tape hiss:steady-noise-audible-on-magnetic-tape-recordings",
+          "action": "accept",
+          "amended": true,
+          "note": "持續嘶聲與削波、回音和關門聲的聽覺特徵各自區隔；修技術中文。"
+        },
+        {
+          "id": "listening station:designated-place-for-listening-to-recordings",
+          "action": "accept",
+          "amended": true,
+          "note": "唱片行試聽和圖書館聽故事皆成立；展示台、付款、錄音均不符。"
+        },
+        {
+          "id": "interview log:record-of-interviews-and-their-details",
+          "action": "accept",
+          "amended": false,
+          "note": "兩例均為訪談登錄；逐次兼記人、日期及檔案不同於來賓名單或同意書。"
+        },
+        {
+          "id": "wild track:sound-recorded-separately-from-a-filmed-take",
+          "action": "accept",
+          "amended": true,
+          "note": "溪流門聲均明示沒有同步拍攝；不是旁白、對白或文字。"
+        },
+        {
+          "id": "voice track:audio-track-containing-spoken-voice",
+          "action": "accept",
+          "amended": false,
+          "note": "旁白每字與主持人人聲均有清楚線索；不能由鼓聲、雨聲或字幕提供音量。"
+        },
+        {
+          "id": "tape leader:nonrecording-strip-at-the-start-or-end-of-a-tape",
+          "action": "accept",
+          "amended": true,
+          "note": "首尾無錄音皆支持引帶，修正技師磁頭誤解。"
+        },
+        {
+          "id": "punch in:begin-recording-over-a-selected-part-of-a-track",
+          "action": "accept",
+          "amended": true,
+          "note": "只重錄一段的例句與解說自然化；保留開頭結尾可排除從頭錄。"
+        },
+        {
+          "id": "acid-free sleeve:chemically-neutral-protective-sleeve-for-storage",
+          "action": "accept",
+          "amended": true,
+          "note": "酸性保護情境與中性標示分開檢驗；不靠冠詞 an 排除全部錯項。"
+        },
+        {
+          "id": "box list:inventory-list-of-items-stored-in-archive-boxes",
+          "action": "accept",
+          "amended": true,
+          "note": "文件夾卷宗和標箱索引兩題分別成立；改善逐字中譯。"
+        },
+        {
+          "id": "surrogate copy:replacement-copy-used-instead-of-the-original",
+          "action": "accept",
+          "amended": true,
+          "note": "重排全文／畫音質較低的完整錄音均可供替代使用，修不順中譯並維持答案。"
+        },
+        {
+          "id": "loan slip:small-record-showing-a-borrowing-transaction",
+          "action": "accept",
+          "amended": true,
+          "note": "借閱器材和圖鑑可對照；期限與身份證、消費單據皆有區別。"
+        },
+        {
+          "id": "equipment tag:label-identifying-a-piece-of-equipment",
+          "action": "accept",
+          "amended": true,
+          "note": "加相機底部附著的證據排除同樣可能帶 QR 的付款收據；腳架編號題明確。"
+        },
+        {
+          "id": "parts tray:shallow-container-for-organizing-small-components",
+          "action": "accept",
+          "amended": true,
+          "note": "墊片防滾與拆齒輪的分格功能清楚，補回為何要記放置順序。"
+        },
+        {
+          "id": "take-home kit:set-of-materials-supplied-for-use-at-home",
+          "action": "hold",
+          "note": "與核准庫 take-and-make kit:main 重疊，本批的博物館材料包和老師發給學生帶回家做的例子正是既有義項。後續若擴充，可在同一卡註記用法。"
+        },
+        {
+          "id": "day locker:locker-available-for-short-use-within-one-day",
+          "action": "accept",
+          "amended": true,
+          "note": "刪懸空的 because 因果；題目同日清空／當晚取回均清楚。"
+        },
+        {
+          "id": "padded divider:soft-partition-protecting-items-in-a-bag",
+          "action": "accept",
+          "amended": true,
+          "note": "原網袋可作墊或隔層；改成明確的泡棉兩面、插片分隔。"
+        },
+        {
+          "id": "luggage pass-through:sleeve-for-fitting-a-bag-over-a-suitcase-handle",
+          "action": "hold",
+          "note": "與核准庫 trolley sleeve:main 同義，都是讓提袋固定在行李箱拉桿上的套層；先保留別稱備查，不另建卡。"
+        },
+        {
+          "id": "garment folder:flat-organizer-keeping-clothes-folded-in-luggage",
+          "action": "accept",
+          "amended": true,
+          "note": "附硬板防皺，行李架、渡輪兩個語境成立；去掉「小金」與生硬翻譯。"
+        },
+        {
+          "id": "compression zipper:zipper-used-to-reduce-a-bags-volume",
+          "action": "accept",
+          "amended": true,
+          "note": "用另外的拉鍊縮小體積；與擴充片、姓名布章、提把區分清楚。"
+        },
+        {
+          "id": "drawstring closure:bag-opening-that-closes-with-a-cord",
+          "action": "accept",
+          "amended": true,
+          "note": "兩題拉繩關閉／鬆繩打開互補，中譯補出被考用語。"
+        },
+        {
+          "id": "luggage sleeve:soft-protective-cover-for-a-suitcase",
+          "action": "accept",
+          "amended": true,
+          "note": "原 loading onto dock 搭配生硬；雨天渡輪及透明套留把手孔各有清楚線索。"
+        },
+        {
+          "id": "cable pouch:small-bag-for-storing-cords",
+          "action": "accept",
+          "amended": true,
+          "note": "原 field recorder 可解析為人，改寫並把非線材選項各自對應。"
+        },
+        {
+          "id": "zip guard:piece-of-material-protecting-a-zip-or-the-area-next-to-it",
+          "action": "accept",
+          "amended": true,
+          "note": "避免英語 keeps my hair clear 含混；縫在拉鍊下、睡袋內裡都有清楚線索。"
+        },
+        {
+          "id": "heel strap:strap-running-behind-the-heel-to-secure-a-shoe",
+          "action": "accept",
+          "amended": true,
+          "note": "蛙鞋腳後扣帶明確；修訂不自然的鞋頭已固定和鞋後端抬起。"
+        },
+        {
+          "id": "file fastener:device-that-secures-papers-inside-a-folder",
+          "action": "accept",
+          "amended": true,
+          "note": "打孔散頁和金屬腳都是固定扣實際用法；修正 pages 量詞與中文卷宗措辭。"
+        },
+        {
+          "id": "folding crate:rigid-storage-crate-that-collapses-when-empty",
+          "action": "accept",
+          "amended": true,
+          "note": "堅硬且會摺平、可豎立側板為必要特徵；例句自然化。"
+        },
+        {
+          "id": "over-the-door organizer:storage-unit-that-hangs-over-a-door",
+          "action": "accept",
+          "amended": true,
+          "note": "改掉英文 narrow hallway table 的歧義，正確寫明掛鉤越過門上緣。"
+        },
+        {
+          "id": "museum wax:removable-wax-used-to-hold-display-objects-in-place",
+          "action": "accept",
+          "amended": true,
+          "note": "可移除材料固定陶偶與模型；泡棉、地板亮光和染色均不符合黏貼定位。"
+        },
+        {
+          "id": "cradle mount:support-that-holds-a-fragile-object-in-a-cradle-like-shape",
+          "action": "accept",
+          "amended": true,
+          "note": "客製曲面支撐與重量分散皆明確，不是遮蓋或懸掛。"
+        },
+        {
+          "id": "frame spacer:strip-holding-glazing-away-from-a-framed-object",
+          "action": "accept",
+          "amended": true,
+          "note": "玻璃和凸起作品的間距可排除掛畫線和外框護角；改善中譯。"
+        },
+        {
+          "id": "coffin case:long-rigid-case-shaped-for-protecting-an-instrument",
+          "action": "accept",
+          "amended": true,
+          "note": "只寫上寬下窄可能仍是普通琴盒；新增六邊與木棺稜角特徵。"
+        },
+        {
+          "id": "reel flange:outer-disc-on-a-reel-that-retains-wound-material",
+          "action": "accept",
+          "amended": true,
+          "note": "外側圓板防止卷材側滑；重寫消除原題附件和整個捲盤的指代含混。"
+        },
+        {
+          "id": "bump stop:small-part-that-cushions-or-limits-travel",
+          "action": "accept",
+          "amended": true,
+          "note": "限位緩衝不是潤滑或斷電，理由改為題幹中的接觸與緩衝。"
+        },
+        {
+          "id": "sleeve note:printed-information-included-with-a-record",
+          "action": "hold",
+          "note": "與核准庫 liner notes:printed-notes-accompanying-recording 為英美近同義，專輯封套內的說明、製作名單都已涵蓋；宜做別稱，不獨立建卡。"
+        },
+        {
+          "id": "fader cap:small-grip-attached-to-a-sliding-audio-control",
+          "action": "accept",
+          "amended": true,
+          "note": "推桿而非旋鈕／網罩；控制室和混音控台不混用。"
+        }
+      ]
+    }
+  ]
+}
