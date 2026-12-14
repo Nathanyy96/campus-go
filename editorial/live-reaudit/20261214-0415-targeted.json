@@ -1,0 +1,851 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "cross your legs:sit-one-leg-over-other",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4c40c21f268235a190f6da5dbea00c2573e240d661bd0273488d94426bf0e68f",
+      "after": {
+        "sentence": "For the seated pose, ___: rest your right knee on top of your left and let your right foot hang.",
+        "translation": "這個坐姿要翹腳：把右膝疊在左膝上，讓右腳自然垂下。",
+        "reason": "一邊膝蓋擱在另一邊，描述的是坐著翹腳。",
+        "reviewedOptions": [
+          [
+            "keep your feet flat",
+            "讓雙腳平放"
+          ],
+          [
+            "sit still",
+            "坐著不動"
+          ],
+          [
+            "keep your knees apart",
+            "讓兩膝分開"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "keep your feet flat",
+            "讓雙腳平放",
+            "翹腳時兩腳並未都平放在地上。"
+          ],
+          [
+            "sit still",
+            "坐著不動",
+            "「坐著不動」只說有沒有動，未描述一腿疊到另一腿的姿勢。"
+          ],
+          [
+            "keep your knees apart",
+            "讓兩膝分開",
+            "一邊膝蓋疊在另一邊，不是讓兩膝分開。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orange:color",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "53508299589e05351a9205f575119bedfdee0d4ed2055debc1855486c534f258",
+      "after": {
+        "sentence": "At sunrise the clouds turned ___, a warm color halfway between red and yellow.",
+        "translation": "日出時，雲朵變成橘色，一種介於紅與黃之間的暖色。",
+        "reason": "題幹說顏色介於紅與黃之間，指的是橘色。",
+        "reviewedOptions": [
+          [
+            "violet",
+            "紫色"
+          ],
+          [
+            "blue",
+            "藍色"
+          ],
+          [
+            "orange",
+            "柳橙；橙"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "violet",
+            "紫色",
+            "紫色不是紅黃之間的色調。"
+          ],
+          [
+            "blue",
+            "藍色",
+            "藍色不符合紅與黃之間的暖色線索。"
+          ],
+          [
+            "orange",
+            "柳橙；橙",
+            "此處說雲變成某種顏色，不是變成水果。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "order:command",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9e77f178ce9f18fe49dc27bdc20eff7be830576c3691d4a600629d877d3c5b1a",
+      "after": {
+        "sentence": "The harbor master can ___ visiting crews to return to port; the crews must obey that instruction.",
+        "translation": "港務主管可以命令到訪船隊返港；船隊必須服從這項指示。",
+        "reason": "can 後需要動詞原形；「命令某人做某事」用 order someone to do something。",
+        "reviewedOptions": [
+          [
+            "invitation",
+            "邀請"
+          ],
+          [
+            "excuse",
+            "藉口"
+          ],
+          [
+            "order",
+            "（法院等發布的）正式命令；命令書"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "invitation",
+            "邀請",
+            "邀請可自由接受或拒絕，和船隊必須服從不同。"
+          ],
+          [
+            "excuse",
+            "藉口",
+            "藉口是用來解釋或搪塞的理由，不能表示對船隊下令。"
+          ],
+          [
+            "order",
+            "（法院等發布的）正式命令；命令書",
+            "「命令書」是名詞；此處要填表示下令動作的動詞，也未提到法院。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "order:command",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "fcb4df60b35eb88f1791ee5b3670e50c32ac4ca307ffb50c53bf226fc4796911",
+      "after": {
+        "sentence": "The captain had to ___ the crew to clear the deck immediately; it was not their choice to stay.",
+        "translation": "船長必須下令船員立刻清空甲板；船員無權選擇留下。",
+        "reason": "had to 後需動詞原形。船長的指示必須遵守，符合 order 人 to 做某事。",
+        "reviewedOptions": [
+          [
+            "invitation",
+            "邀請"
+          ],
+          [
+            "excuse",
+            "藉口"
+          ],
+          [
+            "favor",
+            "幫忙"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "invitation",
+            "邀請",
+            "invitation 是名詞「邀請」，此處要填一個表示下令的動詞。"
+          ],
+          [
+            "excuse",
+            "藉口",
+            "excuse 用作動詞時是原諒或准許免做，不是要求船員立刻離開甲板。"
+          ],
+          [
+            "favor",
+            "幫忙",
+            "favor 表示偏好或支持，不表示船長指示船員必須離開。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "order:request-purchase",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5238f271c63efd383e36d43c810c37070a75cacc735d546d506c5282258af039",
+      "after": {
+        "sentence": "When the server asks what I'd like to drink, I usually ___ a cup of tea before the meal.",
+        "translation": "服務生問我想喝什麼時，我通常會在用餐前先點一杯茶。",
+        "reason": "服務生正在問想喝什麼，還沒送來飲料，所以這裡指向店家點一杯茶。",
+        "reviewedOptions": [
+          [
+            "return",
+            "退回"
+          ],
+          [
+            "repair",
+            "修理"
+          ],
+          [
+            "order",
+            "（法院等發布的）正式命令；命令書"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "return",
+            "退回",
+            "茶是向店家點的，不是把先前收到的茶退回。"
+          ],
+          [
+            "repair",
+            "修理",
+            "重點是點飲料，句中沒有要修理的物品。"
+          ],
+          [
+            "order",
+            "（法院等發布的）正式命令；命令書",
+            "這是用餐時的點單動作，不是法院發出的命令書。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "past:beyond-a-point",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9a3348d4e831dac50eb0bf13a1ed028ee7e57738cca9feaedf7ae4851fe84831",
+      "after": {
+        "sentence": "Walk ___ the fountain, leaving it behind you, and then take the first right.",
+        "translation": "走過噴水池，把它留在身後，然後在第一個路口右轉。",
+        "reason": "把噴水池留在身後，表示先越過它再轉彎。",
+        "reviewedOptions": [
+          [
+            "before",
+            "在……以前"
+          ],
+          [
+            "inside",
+            "在……裡面"
+          ],
+          [
+            "past",
+            "過去；以往"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "before",
+            "在……以前",
+            "在噴水池前方轉彎並沒有先越過它。"
+          ],
+          [
+            "inside",
+            "在……裡面",
+            "路線從噴水池旁經過，並未走進噴水池裡。"
+          ],
+          [
+            "past",
+            "過去；以往",
+            "此處連接走路動作與地點，不是指以前的時期。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "check out:prove-true-on-examination",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "56aac720214577071ededda164a0af6905c8e12c3d0a196c419f0cbb2c03c925",
+      "after": {
+        "sentence": "If the address does ___ against the official records, we'll use it and won't need the sender to confirm it again.",
+        "translation": "如果地址和正式紀錄核對無誤，我們就會採用，不必再問寄件人確認。",
+        "reason": "地址若和官方紀錄核對相符，就可以直接使用；否則還需要確認。",
+        "reviewedOptions": [
+          [
+            "turn out to be wrong",
+            "結果發現有誤"
+          ],
+          [
+            "remain doubtful",
+            "仍有疑問"
+          ],
+          [
+            "check out",
+            "辦理退房"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "turn out to be wrong",
+            "結果發現有誤",
+            "查出地址有誤，就不能直接採用。"
+          ],
+          [
+            "remain doubtful",
+            "仍有疑問",
+            "如果地址仍有疑問，就還得請寄件人核對。"
+          ],
+          [
+            "check out",
+            "辦理退房",
+            "check out 用於旅館可指退房；地址不會辦理退房。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "check out:prove-true-on-examination",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "648e603ab0780a254407693e71ef0fec5c67e45e24e2673e896441a91316748b",
+      "after": {
+        "sentence": "Both dates ___: the investigator found an independent document confirming each one.",
+        "translation": "兩個日期都查證無誤：調查員各找到了能證實其日期的獨立文件。",
+        "reason": "各有獨立文件證實，表示兩個日期都核對無誤。",
+        "reviewedOptions": [
+          [
+            "turn out to be wrong",
+            "結果發現有誤"
+          ],
+          [
+            "remain doubtful",
+            "仍有疑問"
+          ],
+          [
+            "conflict",
+            "互相矛盾"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "turn out to be wrong",
+            "結果發現有誤",
+            "有文件一一證實，不是查出日期有誤。"
+          ],
+          [
+            "remain doubtful",
+            "仍有疑問",
+            "調查員已取得證據，不是仍無法確定日期。"
+          ],
+          [
+            "conflict",
+            "互相矛盾",
+            "句子說各日期都有證據支持，未說兩個日期彼此衝突。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stand up:remain-valid-under-examination",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "39c9aa264df52936fd040e826accffb7719422d6f1c4e564f16f862dad6c133c",
+      "after": {
+        "sentence": "Her argument will ___ under scrutiny because the original records support every claim she makes.",
+        "translation": "她提出的每一點都有原始紀錄佐證，因此她的論點經得起檢驗。",
+        "reason": "原始紀錄能佐證她的每一項主張，所以經過仔細審查，論點仍成立。",
+        "reviewedOptions": [
+          [
+            "fall apart",
+            "瓦解"
+          ],
+          [
+            "break down",
+            "失效"
+          ],
+          [
+            "stand up",
+            "站起來；起立"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "fall apart",
+            "瓦解",
+            "理由指出每一個主張都受到支持，不是整套論證瓦解。"
+          ],
+          [
+            "break down",
+            "失效",
+            "審查沒有使論證失效；原始紀錄反而支持她的說法。"
+          ],
+          [
+            "stand up",
+            "站起來；起立",
+            "需要經受檢查的是論點，它不會從椅子上站起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go through:be-approved-and-take-effect",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "83dc63b5a9a93febc47cead1fe81a3f6fcfe1f0f214ec287c6f88abc4af205a7",
+      "after": {
+        "sentence": "Both parties approved the transfer, so it can now ___ and take legal effect next week.",
+        "translation": "雙方都已核准轉讓，因此轉讓現在可以順利通過，並於下週正式生效。",
+        "reason": "雙方已核准且將生效，表示手續順利完成，而不是破局。",
+        "reviewedOptions": [
+          [
+            "collapse",
+            "瓦解"
+          ],
+          [
+            "fall through",
+            "告吹"
+          ],
+          [
+            "go through",
+            "經歷；度過（一段難熬的時期）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "collapse",
+            "瓦解",
+            "雙方核准且將生效，不是讓轉讓案瓦解。"
+          ],
+          [
+            "fall through",
+            "告吹",
+            "「告吹」是事情沒有談成或未完成，與此處將生效相反。"
+          ],
+          [
+            "go through",
+            "經歷；度過（一段難熬的時期）",
+            "這裡說的是轉讓程序獲准，不是指人度過難熬時期。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "one way or another:by-some-means-regardless",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "765e2d5f9656695e77dc80d3844009c8f4a06e4ee23c8e7162e2c644910e52a8",
+      "after": {
+        "sentence": "No one has settled on a method, but we'll finish the repairs this week ___.",
+        "translation": "做法還沒有定案，但我們這週一定會想辦法把修繕做完。",
+        "reason": "不確定該怎麼修，但一定會設法完成。",
+        "reviewedOptions": [
+          [
+            "by van only",
+            "只能用貨車"
+          ],
+          [
+            "by cart only",
+            "只能用推車"
+          ],
+          [
+            "not under any circumstances",
+            "無論如何都不"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "by van only",
+            "只能用貨車",
+            "沒有確定要用貨車，更沒有說只能靠貨車。"
+          ],
+          [
+            "by cart only",
+            "只能用推車",
+            "沒有指定推車，方法仍未定。"
+          ],
+          [
+            "not under any circumstances",
+            "無論如何都不",
+            "說的是一定會想辦法，不是絕對不做。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "push through:get-officially-approved",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "731d01e9621f42ffdb8c009e3160e5648c0ec8090e321a29e74b0a3c1d3f23b2",
+      "after": {
+        "sentence": "The board wanted the proposal adopted at this meeting, but could not ___ the motion without a majority vote in favor.",
+        "translation": "董事會想在這次會議採納提案，但沒得到過半數贊成票，就不能讓動議通過。",
+        "reason": "這項動議要取得過半同意才能獲准；此處談的是設法通過。",
+        "reviewedOptions": [
+          [
+            "block",
+            "阻擋"
+          ],
+          [
+            "withdraw",
+            "撤回"
+          ],
+          [
+            "set aside",
+            "擱置"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "block",
+            "阻擋",
+            "阻擋會讓動議無法通過，和取得同意的目標相反。"
+          ],
+          [
+            "withdraw",
+            "撤回",
+            "撤回表示不再提出這項動議，而不是讓它過關。"
+          ],
+          [
+            "set aside",
+            "擱置",
+            "擱置表示先不處理，與本次表決要採納的目標相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play fast and loose:act-deceptively-or-carelessly-with-rules",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bb0a34a74589e528a50cd777fe79476ae8099fae3fc668f3040a550f4151d872",
+      "after": {
+        "sentence": "The coach refused to ___ with the eligibility rules even when the team needed more players.",
+        "translation": "即使球隊缺人，教練也不肯在資格規定上亂來。",
+        "reason": "即使球隊缺人，教練也不肯輕率扭曲參賽資格規定。",
+        "reviewedOptions": [
+          [
+            "be scrupulously careful",
+            "格外謹慎"
+          ],
+          [
+            "be completely honest",
+            "完全誠實"
+          ],
+          [
+            "be precise and consistent",
+            "保持精確一致"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "be scrupulously careful",
+            "格外謹慎",
+            "格外仔細是審慎遵守，不是為了補人而任意破例。"
+          ],
+          [
+            "be completely honest",
+            "完全誠實",
+            "坦誠和故意規避資格要求不同。"
+          ],
+          [
+            "be precise and consistent",
+            "保持精確一致",
+            "前後一致表示依同一標準辦事，而非任意改標準。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play havoc with:disrupt-severely",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0e6c00b8b78fe8d7d141996660eb2f6df33c2a1736fa36e7513b28f3645410ab",
+      "after": {
+        "sentence": "Heavy roadworks could ___ the entire delivery schedule.",
+        "translation": "大規模道路施工可能嚴重打亂整份送貨時程。",
+        "reason": "大規模道路施工可能使配送時間全面亂掉。",
+        "reviewedOptions": [
+          [
+            "have no effect on",
+            "對……毫無影響"
+          ],
+          [
+            "streamline",
+            "改善流程"
+          ],
+          [
+            "help preserve",
+            "有助維持"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "have no effect on",
+            "對……毫無影響",
+            "毫無影響與可能打亂整份時程相反。"
+          ],
+          [
+            "streamline",
+            "改善流程",
+            "施工使送貨更受干擾，並不精簡配送流程。"
+          ],
+          [
+            "help preserve",
+            "有助維持",
+            "此處說原安排可能被破壞，不是有助維持它。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pause:brief-stop",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d69c2214d9dc463f4e0f02921165770808e029730b5dbada2244e234cbe59561",
+      "after": {
+        "sentence": "She needed to ___ for a moment before she could answer the unexpected question.",
+        "translation": "這個問題出乎意料，她得先停一下才能回答。",
+        "reason": "在回覆之前短暫停一下。",
+        "reviewedOptions": [
+          [
+            "reply",
+            "回答"
+          ],
+          [
+            "signal",
+            "訊號"
+          ],
+          [
+            "rise",
+            "上升"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reply",
+            "回答",
+            "reply 指真的回答，這裡還沒開口。"
+          ],
+          [
+            "signal",
+            "訊號",
+            "signal 是傳遞訊息，題目只是說她先停一下。"
+          ],
+          [
+            "rise",
+            "上升",
+            "rise 是上升或起身，和短暫停止說話無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pause:brief-stop",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "8d549a296ee204c4e87b10b6c00a303993b88f9f3ffd0b865a0621eb0adaeb7c",
+      "after": {
+        "sentence": "The speaker had to ___ briefly to let the interpreter finish before continuing with the repairs update.",
+        "translation": "講者得先短暫停一下，等口譯員說完，再繼續報告修繕進度。",
+        "reason": "說話的人暫停，等口譯結束後再繼續講。",
+        "reviewedOptions": [
+          [
+            "reply",
+            "回答"
+          ],
+          [
+            "signal",
+            "訊號"
+          ],
+          [
+            "rise",
+            "上升"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "reply",
+            "回答",
+            "不是回覆問題，而是讓口譯員把話說完。"
+          ],
+          [
+            "signal",
+            "訊號",
+            "句子沒有指示對方行動，只是先停一下。"
+          ],
+          [
+            "rise",
+            "上升",
+            "沒有說起身或上升，下一步是繼續講話。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perceive:regard-as",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "9f17c40dbeb33696aa3e2b48461927618ef75f8828444dbbef168e4b77105a88",
+      "after": {
+        "sentence": "Without an explanation for the sudden fee, some residents may privately ___ the change as an attempt to exclude them, without saying so to anyone.",
+        "translation": "如果沒人解釋為什麼突然收費，有些居民心裡可能會認為這是想排除他們，卻沒向任何人說出這個想法。",
+        "reason": "居民心裡把收費理解成排除自己的做法，不代表對外表達。",
+        "reviewedOptions": [
+          [
+            "describe",
+            "描述"
+          ],
+          [
+            "introduce",
+            "推出"
+          ],
+          [
+            "advertise",
+            "宣傳"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "describe",
+            "描述",
+            "describe 是用語言描述；這裡明說他們未曾對外講。"
+          ],
+          [
+            "introduce",
+            "推出",
+            "introduce 是推出改動；改動已經發生，居民是在解讀它。"
+          ],
+          [
+            "advertise",
+            "宣傳",
+            "advertise 是公開宣傳，和未對外發表相反。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "performance:execution-quality",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b81d2c2e97736b484356a9983f0260478bdf30aa368cb837a2b84a500f429872",
+      "after": {
+        "sentence": "The coach praised her ___ in the final race after she took two seconds off her previous time.",
+        "translation": "她在決賽中比上一次快了兩秒，教練稱讚她的表現。",
+        "reason": "教練稱讚她在比賽中的發揮，並不是在稱讚一場供人欣賞的演出。",
+        "reviewedOptions": [
+          [
+            "appearance",
+            "外觀"
+          ],
+          [
+            "price",
+            "價格"
+          ],
+          [
+            "performance",
+            "表演；演出"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "appearance",
+            "外觀",
+            "計時縮短是競賽成績，不是外貌。"
+          ],
+          [
+            "price",
+            "價格",
+            "線索在她游得多快，不是費用。"
+          ],
+          [
+            "performance",
+            "表演；演出",
+            "這是以時間衡量的競賽表現，而非一場舞台節目。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perhaps:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "589770aeb1bfe9daa303ba515042d31176c90e022395d4ec568eabaac9feaff2",
+      "after": {
+        "sentence": "I don't know where I left the key. ___ it's upstairs, but I haven't looked yet.",
+        "translation": "我不確定鑰匙放哪裡了。也許在樓上，但我還沒去找。",
+        "reason": "只是在推測位置，說話者並不確定。",
+        "reviewedOptions": [
+          [
+            "definitely",
+            "一定"
+          ],
+          [
+            "always",
+            "總是"
+          ],
+          [
+            "never",
+            "從不"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "definitely",
+            "一定",
+            "definitely 是明確表示確定，跟說不知道相反。"
+          ],
+          [
+            "always",
+            "總是",
+            "always 描述每次一樣，題目只猜這一次的位置。"
+          ],
+          [
+            "never",
+            "從不",
+            "never 說從來沒有，不是在猜可能放在哪裡。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "phone:device",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4e86e5b43b283a19193b7c3a8aff4650823ced74d146c264972f22764f78d5a7",
+      "after": {
+        "sentence": "My ___ rang at lunch. I picked it up and heard my sister speaking on the other end.",
+        "translation": "午餐時我的電話響了。我一接起來，就聽到姊姊在另一頭說話。",
+        "reason": "能接起、聽到另一端說話的是電話。",
+        "reviewedOptions": [
+          [
+            "lamp",
+            "燈"
+          ],
+          [
+            "clock",
+            "時鐘"
+          ],
+          [
+            "phone",
+            "打電話給"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "lamp",
+            "燈",
+            "燈不供接聽來電。"
+          ],
+          [
+            "clock",
+            "時鐘",
+            "時鐘雖然可能響，但接起通話後能聽到話聲的不是時鐘。"
+          ],
+          [
+            "phone",
+            "打電話給",
+            "打電話給是動作，這裡指接起來通話的裝置。"
+          ]
+        ]
+      }
+    }
+  ]
+}
