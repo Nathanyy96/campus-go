@@ -1,0 +1,1127 @@
+{
+  "base": "c57c693d3ec2d143e0b69a3d41a47c06162f9fea",
+  "pins": {
+    "q": [
+      "6d8f28d15b6cfbe227c05dac2c118164c60dc834",
+      "83327fb43419cd25aadd314c091a4594dea43330",
+      "6b4adec1722e1adcb556a29240d882fe001c492b",
+      "7b78fdae82b5943321bbb4dc092af42260abf4cf"
+    ],
+    "e": [
+      "f50df6527b35f67068b02a44352b7eb26d478c76",
+      "9b537c360ddb823f8d3c2445a308ac91384b733d",
+      "2c7b26f05f4d90ac47a9b11dba6261792b69173c",
+      "4390b3b5100ba7da1a7d7dc44666562d7a4857ac"
+    ],
+    "qSha256": [
+      "c69efe7cf8a57b75e45f91f326ed50ea702c10ece061e4a2153d581a2cb04df0",
+      "e1b1a20697641046aec0a2bf7779f633883a9196d188576925134fc3a94055e2",
+      "3801c3ef16f888c2b13563fc97d815d577d19268e4cf27024a672415ba69d3c8",
+      "d83c1202abe0a1fd5ba1b306d6adb38e3878b623bad542460a4908377542507a"
+    ],
+    "eSha256": [
+      "7c8760c79f08c8677c7adcbf0142bd271ea92e6cf4ce868cedc2d55b4f8c0cec",
+      "9d1b83d25cf277b4edf7c9b307d290f96f2c06f88d3588572445baaf332bea69",
+      "2075f87283e7df5324cd03d4a956c417768e5341846a50b4f979751208d0306c",
+      "16cfb5bbe97c966d693e207f187cb7d77e9562a4e178d80ec13e3f8bf29d7dd7"
+    ]
+  },
+  "counts": [
+    {
+      "id": "1100",
+      "intake": 22,
+      "approved": 22,
+      "edited": 20,
+      "unchanged": 2,
+      "held": 0,
+      "source": {
+        "BSL": 12,
+        "EnglishCue": 0,
+        "Original": 10
+      }
+    },
+    {
+      "id": "1130",
+      "intake": 21,
+      "approved": 21,
+      "edited": 19,
+      "unchanged": 2,
+      "held": 0,
+      "source": {
+        "BSL": 4,
+        "EnglishCue": 0,
+        "Original": 17
+      }
+    },
+    {
+      "id": "1200",
+      "intake": 31,
+      "approved": 31,
+      "edited": 19,
+      "unchanged": 12,
+      "held": 0,
+      "source": {
+        "BSL": 1,
+        "EnglishCue": 0,
+        "Original": 30
+      }
+    },
+    {
+      "id": "1230",
+      "intake": 34,
+      "approved": 34,
+      "edited": 16,
+      "unchanged": 18,
+      "held": 0,
+      "source": {
+        "BSL": 7,
+        "EnglishCue": 0,
+        "Original": 27
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "cash tray:shallow-holder-for-notes-and-coins-at-a-counter",
+      "qid": "cash-tray-shallow-holder-for-notes-and-coins-at-a-counter-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Two distinct cash cues rule out paper roll, price label and key ring; use 美分."
+    },
+    {
+      "senseId": "spice rack:holder-for-storing-containers-of-spices",
+      "qid": "spice-rack-holder-for-storing-containers-of-spices-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Jars could plausibly sit on a cutting board; use a mounted shelf with jars in a row."
+    },
+    {
+      "senseId": "napkin holder:item-that-keeps-napkins-together-and-upright",
+      "qid": "napkin-holder-item-that-keeps-napkins-together-and-upright-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Stack/dispenser distinct; salt shaker, ladle and pitcher each fail. Smooth outdoor translation."
+    },
+    {
+      "senseId": "packing cubes:small-fabric-containers-for-organizing-luggage",
+      "qid": "packing-cubes-small-fabric-containers-for-organizing-luggage-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Zipped organizers fit both clothing contexts; tags, passes, and shoehorns do not. Translate unpacking correctly."
+    },
+    {
+      "senseId": "booking fee:extra-charge-for-reserving-a-ticket-or-service",
+      "qid": "booking-fee-extra-charge-for-reserving-a-ticket-or-service-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Rental cloze could also describe a refundable deposit; explicitly split charges and say nonrefundable."
+    },
+    {
+      "senseId": "work order:formal-instruction-authorizing-a-job",
+      "qid": "work-order-formal-instruction-authorizing-a-job-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Supervisor authorization and plumbing order rule out badge, pay slip and warranty; clarify Unit 6."
+    },
+    {
+      "senseId": "pulse check:quick-review-of-how-a-project-or-group-is-doing",
+      "qid": "pulse-check-quick-review-of-how-a-project-or-group-is-doing-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Five-minute status checks are distinct from audit, dismissal and freeze; naturalize figurative pattern."
+    },
+    {
+      "senseId": "short and sweet:brief-clear-and-pleasant",
+      "qid": "short-and-sweet-brief-clear-and-pleasant-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Brief and warm versus long/cold/unreadable; smooth toast translation."
+    },
+    {
+      "senseId": "not quite right:slightly-incorrect-or-unsatisfactory",
+      "qid": "not-quite-right-slightly-incorrect-or-unsatisfactory-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Minor address and seasoning fixes contrast correctness/unreadability/irreparability; show more idiomatic negated pattern."
+    },
+    {
+      "senseId": "in for a treat:about-to-enjoy-something-especially-pleasant",
+      "qid": "in-for-a-treat-about-to-enjoy-something-especially-pleasant-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Enjoyable music and bakery contexts are unambiguous; translate broader glad anticipation without literal calque."
+    },
+    {
+      "senseId": "assembly:group-gathered-for-a-common-event-or-purpose",
+      "qid": "assembly-group-gathered-for-a-common-event-or-purpose-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Actual sibling 組裝 is ruled out. A guest could be at a fire drill; give an explicit speaker/welcome cue in cloze."
+    },
+    {
+      "senseId": "cinema:film-as-an-art-form-or-a-body-of-movies",
+      "qid": "cinema-film-as-an-art-form-or-a-body-of-movies-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Actual sibling 電影院 ruled out by national/silent film movement; correct silence translation."
+    },
+    {
+      "senseId": "commodity:useful-thing-that-is-hard-to-get-or-valued",
+      "qid": "commodity-useful-thing-that-is-hard-to-get-or-valued-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": false,
+      "note": "Scarcity and value separate effect from booking, guarantee, punishment and actual trade sibling. Both contexts natural."
+    },
+    {
+      "senseId": "conviction:formal-judgment-that-someone-is-guilty",
+      "qid": "conviction-formal-judgment-that-someone-is-guilty-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Actual sibling 堅定信念 and alternatives distinguish legal result. Remove article giveaway by rewriting cloze."
+    },
+    {
+      "senseId": "diagram:illustrate-a-structure-or-process-using-a-drawing",
+      "qid": "diagram-illustrate-a-structure-or-process-using-a-drawing-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Verb visualizing layout and flow uniquely beats erase/recite/photocopy and actual noun sibling. Translate pipe flow naturally."
+    },
+    {
+      "senseId": "dictate:decide-how-something-must-be-done",
+      "qid": "dictate-decide-how-something-must-be-done-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Width/tide actively limit rather than follow/report/predict; actual dictation contrast valid; fix boat/channel idiom."
+    },
+    {
+      "senseId": "elastic:stretchy-material-used-to-hold-something-in-place",
+      "qid": "elastic-stretchy-material-used-to-hold-something-in-place-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": false,
+      "note": "Both material contexts require stretch-and-return; actual adjective sibling is accurately explained."
+    },
+    {
+      "senseId": "ink:sign-a-deal-or-contract-formally",
+      "qid": "ink-sign-a-deal-or-contract-formally-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Contract signed, not drafted/cancelled/disputed; actual 墨水 is valid contrast. Normalize register."
+    },
+    {
+      "senseId": "niche:shallow-recess-in-a-wall",
+      "qid": "niche-shallow-recess-in-a-wall-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Unique recessed wall space; don't assert actual brick in the meaning question where none was given."
+    },
+    {
+      "senseId": "projection:image-shown-onto-a-surface-by-light",
+      "qid": "projection-image-shown-onto-a-surface-by-light-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Projected map/photo fade/appear with light rather than paper/mirror/shadow; actual future forecast excluded. Improve map phrasing."
+    },
+    {
+      "senseId": "signature:distinctive-feature-that-something-is-known-for",
+      "qid": "signature-distinctive-feature-that-something-is-known-for-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Distinctive pastry and rhythm uniquely fit, sibling 簽名 correctly excluded. Rhythm is a style rather than timbre."
+    },
+    {
+      "senseId": "slot:assign-or-fit-something-into-a-scheduled-opening",
+      "qid": "slot-assign-or-fit-something-into-a-scheduled-opening-20261214-1100",
+      "from": "1100",
+      "status": "accept",
+      "edited": true,
+      "note": "Adding to spare scheduled time differs from cancelling/postponing/announcing; actual 時段 is a noun contrast. Smooth stem."
+    },
+    {
+      "senseId": "shower curtain rail:rail-supporting-a-shower-curtain",
+      "qid": "shower-curtain-rail-rail-supporting-a-shower-curtain-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Rail is secure from the bathtub rings clue; cloze explanations invoked two brackets and a replacement that never happened."
+    },
+    {
+      "senseId": "twist tie:short-bendable-tie-closed-by-twisting-its-ends",
+      "qid": "twist-tie-short-bendable-tie-closed-by-twisting-its-ends-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Wire ends and reusability clearly distinguish twist tie from an elastic loop in both modes; naturalize shape and bag translation."
+    },
+    {
+      "senseId": "jar opener:tool-for-loosening-tight-jar-lids",
+      "qid": "jar-opener-tool-for-loosening-tight-jar-lids-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Both contexts teach gripping a screw lid, not prying a bottle cap; clarify terminology and simplify cloze translation."
+    },
+    {
+      "senseId": "towel hook:hook-designed-for-hanging-a-towel",
+      "qid": "towel-hook-hook-designed-for-hanging-a-towel-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Hook is unique in both modes; study translation mistakenly describes reaching a towel, not the hook."
+    },
+    {
+      "senseId": "thumb latch:thumb-operated-door-latch",
+      "qid": "thumb-latch-thumb-operated-door-latch-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Thumb-actuated latch is unique; remove unsupported no-bell observation and distinguish latch from latch bolt."
+    },
+    {
+      "senseId": "shower shelf:small-shelf-for-bathing-supplies",
+      "qid": "shower-shelf-small-shelf-for-bathing-supplies-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Shelf is uniquely load-bearing and drains; naturalize feedback for soap dispenser without changing its option label."
+    },
+    {
+      "senseId": "sponge holder:container-for-draining-a-washing-sponge",
+      "qid": "sponge-holder-container-for-draining-a-washing-sponge-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Rim clip and drain holes identify the dedicated sponge holder; fix feedback that assigns exclusive dishwashing history to a tray."
+    },
+    {
+      "senseId": "ticket sleeve:protective-pocket-for-a-ticket",
+      "qid": "ticket-sleeve-protective-pocket-for-a-ticket-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Original meaning mode could physically fit a clear coin purse; add exact-width open-ended sleeve cue, and flat album insert cue in cloze. Fix corrupted translation."
+    },
+    {
+      "senseId": "drawer divider:partition-that-separates-drawer-contents",
+      "qid": "drawer-divider-partition-that-separates-drawer-contents-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Meaning stem did not actually name a drawer although translation/rationale did; name it and tidy compartment translation."
+    },
+    {
+      "senseId": "transfer hatch:small-opening-for-passing-items-between-areas",
+      "qid": "transfer-hatch-small-opening-for-passing-items-between-areas-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Wall pass-through is clear; replace only-plates claim and repair unnatural Mandarin, retaining facility register."
+    },
+    {
+      "senseId": "wear strip:replaceable-strip-protecting-a-rubbing-surface",
+      "qid": "wear-strip-replaceable-strip-protecting-a-rubbing-surface-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Wear strip is a legitimate replaceable mechanical part; explicitly distinguish protective function from sacrificial sticker."
+    },
+    {
+      "senseId": "call it a wash:judge-gains-and-losses-to-cancel-out",
+      "qid": "call-it-a-wash-judge-gains-and-losses-to-cancel-out-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Balanced costs support the American informal idiom in both modes; clarify the comparisons and remove unsupported refund intent."
+    },
+    {
+      "senseId": "reel off:say-a-list-quickly-without-pausing",
+      "qid": "reel-off-say-a-list-quickly-without-pausing-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Reel off means saying a list quickly and readily, not necessarily without thinking; both former rationales invented details."
+    },
+    {
+      "senseId": "lose the thread:stop-following-a-line-of-thought",
+      "qid": "lose-the-thread-stop-following-a-line-of-thought-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Linked ideas and sequence distinguish lose the thread from forgetting every detail; Taiwanese translation and rationale tightened."
+    },
+    {
+      "senseId": "buffer:spare-time-that-absorbs-delays",
+      "qid": "buffer-spare-time-that-absorbs-delays-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Both clarify cushion versus delay/deadline and physical sibling. Replace ambiguous late starter and correct patient perspective; verify fourth in combined runtime."
+    },
+    {
+      "senseId": "slot:put-something-into-a-narrow-opening",
+      "qid": "slot-put-something-into-a-narrow-opening-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Slot A into B appears correctly in both; improve actual motion explanation and label noun sibling's grammatical difference; verify fourth in combined runtime."
+    },
+    {
+      "senseId": "recipe stand:stand-for-holding-a-recipe-open",
+      "qid": "recipe-stand-stand-for-holding-a-recipe-open-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Oven rack or board could support a cookbook accidentally, clarify angled stand and purpose rather than absolute physical impossibility; separate scenarios."
+    },
+    {
+      "senseId": "locking tab:small-projection-that-secures-an-assembly",
+      "qid": "locking-tab-small-projection-that-secures-an-assembly-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": false,
+      "note": "Part releases cover when pressed and locks with click in other mode; sound and position ground uniquely. Existing bilingual contexts and rationales acceptable."
+    },
+    {
+      "senseId": "put a pin in it:postpone-discussion-to-return-later",
+      "qid": "put-a-pin-in-it-postpone-discussion-to-return-later-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": false,
+      "note": "Both are temporary deferrals with specific reopen points; 'it' natural reference and choices discriminated. Reporting-note context doesn't imply permanent decision."
+    },
+    {
+      "senseId": "drift:pile-of-snow-or-sand-formed-by-wind",
+      "qid": "drift-pile-of-snow-or-sand-formed-by-wind-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Wind-driven snow mound is distinctive; drop unsupported water puddle comparator, improve translation and verb sibling explanation; verify fourth in combined runtime."
+    },
+    {
+      "senseId": "probe:examine-a-matter-closely-to-discover-the-facts",
+      "qid": "probe-examine-a-matter-closely-to-discover-the-facts-20261214-1130",
+      "from": "1130",
+      "status": "accept",
+      "edited": true,
+      "note": "Probe is evidence-led active investigation, before reporting, not merely announcement. Fix unnatural Taiwan Chinese reasoning; verify instrument sibling in combined runtime."
+    },
+    {
+      "senseId": "corner piece:puzzle-piece-at-the-corner",
+      "qid": "corner-piece-puzzle-piece-at-the-corner-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "拼圖兩直邊及左下位置均唯一，較自然用「角落的拼片」，不把 corner piece 譯成各領域通用術語。"
+    },
+    {
+      "senseId": "trade places:swap-positions-with-another-person",
+      "qid": "trade-places-swap-positions-with-another-person-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "兩人交換座位或站位均明確，非共用／暫停；理由不用補長期站位。"
+    },
+    {
+      "senseId": "prize draw:event-in-which-a-winner-is-picked-at-random",
+      "qid": "prize-draw-event-in-which-a-winner-is-picked-at-random-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "隨機抽出禮籃或陶藝套組，明確排除技能、競價與互換；改順譯票號。"
+    },
+    {
+      "senseId": "puzzle mat:mat-on-which-a-puzzle-can-be-assembled-and-kept",
+      "qid": "puzzle-mat-mat-on-which-a-puzzle-can-be-assembled-and-kept-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "能連未完成拼圖一起捲起，非拆片入盒，兩種情境均可；英文 roll the mat up around a tube 較順。"
+    },
+    {
+      "senseId": "deal someone in:include-someone-in-a-card-game-by-giving-them-cards",
+      "qid": "deal-someone-in-include-someone-in-a-card-game-by-giving-them-cards-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "保留可分離代詞用法，兩題都強調實際發牌讓新玩家加入，非只介紹規則。"
+    },
+    {
+      "senseId": "endgame scoring:calculation-of-points-after-a-game-ends",
+      "qid": "endgame-scoring-calculation-of-points-after-a-game-ends-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "所有行動完成才計分，不是開局或行動順序；用桌遊常見口吻和構詞。"
+    },
+    {
+      "senseId": "rules clarification:explanation-resolving-unclear-rules",
+      "qid": "rules-clarification-explanation-resolving-unclear-rules-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "不改原條文，只解釋大字版牌或歧義；規則釋疑／釐清均合台灣語境。"
+    },
+    {
+      "senseId": "victory condition:stated-state-or-goal-required-to-win-a-game",
+      "qid": "victory-condition-stated-state-or-goal-required-to-win-a-game-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "獲勝取決於限時抵達或配送目標，不是單純分數；第二題把連用 preposition 改順。"
+    },
+    {
+      "senseId": "difficulty curve:pattern-of-how-a-task-or-game-becomes-harder-over-time",
+      "qid": "difficulty-curve-pattern-of-how-a-task-or-game-becomes-harder-over-time-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "難度升高與增加中間難度都具體，與時限或分數無關；修正翻譯「突然」重複。"
+    },
+    {
+      "senseId": "deduction:point-removed-from-an-activity-score",
+      "qid": "deduction-point-removed-from-an-activity-score-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "一分／兩分從既有分數扣除，和另記違規罰分有別；扣除額係正確同詞不同用法，保留各原選項並須跑舊題 parity。"
+    },
+    {
+      "senseId": "blank tile:unmarked-tile-used-in-a-game",
+      "qid": "blank-tile-unmarked-tile-used-in-a-game-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "未印字／圖案且可代替字母，均為空白牌片；修掉離題的「效果發生」用法。"
+    },
+    {
+      "senseId": "instruction sheet:single-sheet-explaining-how-to-do-or-use-something",
+      "qid": "instruction-sheet-single-sheet-explaining-how-to-do-or-use-something-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "兩個題目的安裝順序線索足，價格、保固及收貨文件可排除；台灣用詞自然。"
+    },
+    {
+      "senseId": "mounting tape:adhesive-tape-used-to-attach-objects-to-a-surface",
+      "qid": "mounting-tape-adhesive-tape-used-to-attach-objects-to-a-surface-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "兩題的膠帶黏住金屬標牌或溫度計，符合固定膠帶用途；不需螺絲。"
+    },
+    {
+      "senseId": "penalty point:point-given-or-deducted-for-breaking-a-rule",
+      "qid": "penalty-point-point-given-or-deducted-for-breaking-a-rule-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "違規後新增一筆罰分而不是從比賽成績扣分；調整說明讓本義和 deduction 分開。"
+    },
+    {
+      "senseId": "secret ballot:vote-in-which-individual-choices-are-private",
+      "qid": "secret-ballot-vote-in-which-individual-choices-are-private-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "不記名紙票或替代舉手保護個人選擇；將台灣常見的「連署」說法對齊。"
+    },
+    {
+      "senseId": "foam board:lightweight-rigid-sheet-with-a-foam-core",
+      "qid": "foam-board-lightweight-rigid-sheet-with-a-foam-core-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "泡棉芯的輕質硬板明確區分紙、鋼及橡膠；修正台灣中文描述板的夾層構造。"
+    },
+    {
+      "senseId": "starting player marker:marker-showing-who-takes-the-first-turn",
+      "qid": "starting-player-marker-marker-showing-who-takes-the-first-turn-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "木頭標記交接和誰先走的提示均明確，與分數、棄牌或時間無關；可稱「起始玩家標記」。"
+    },
+    {
+      "senseId": "unique solution:only-answer-that-satisfies-all-conditions",
+      "qid": "unique-solution-only-answer-that-satisfies-all-conditions-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "排除其他作答、滿足所有線索符合唯一解；英式 centre 可接受，題幹稍簡練。"
+    },
+    {
+      "senseId": "rules lawyer:person-who-insists-on-literal-rules-in-disputes",
+      "qid": "rules-lawyer-person-who-insists-on-literal-rules-in-disputes-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "對規則字眼過度較真，略帶玩笑的「規則魔人」語域正確；兩史例實際證據自然。"
+    },
+    {
+      "senseId": "protective backing:removable-layer-shielding-an-adhesive-side",
+      "qid": "protective-backing-removable-layer-shielding-an-adhesive-side-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "可撕下的覆層隔開黏膠與物品，區分結構零件；原詞與兩例適合保留。"
+    },
+    {
+      "senseId": "low-tack tape:weakly-adhesive-tape-designed-for-easy-removal",
+      "qid": "low-tack-tape-weakly-adhesive-tape-designed-for-easy-removal-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "只需要暫貼且不傷紙／漆，低黏性符合；「薄弱」改「脆弱」或「易破」。"
+    },
+    {
+      "senseId": "switch teams:move-from-one-team-to-another-in-an-activity",
+      "qid": "switch-teams-move-from-one-team-to-another-in-an-activity-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "藍隊到綠隊清楚；人數題若只給六／四人，可能跑步或重新點人，補明動作是加入另一隊。"
+    },
+    {
+      "senseId": "call heads:predict-the-heads-side-of-a-tossed-coin",
+      "qid": "call-heads-predict-the-heads-side-of-a-tossed-coin-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "兩題測預猜人頭面，不是數錢／翻硬幣；第二題要在擲出前說，非落地前可臨時改。"
+    },
+    {
+      "senseId": "fold-out table:table-with-sections-that-fold-out-for-use",
+      "qid": "fold-out-table-table-with-sections-that-fold-out-for-use-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "收合桌從下方翻放和靠牆折起是真正桌面，不是固定櫃檯；統一繁中台灣「櫃檯」。"
+    },
+    {
+      "senseId": "number pad:group-of-number-keys-on-a-device-or-keyboard",
+      "qid": "number-pad-group-of-number-keys-on-a-device-or-keyboard-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "實體數字鍵集中在一起；字母列、滑鼠滾輪、卡槽不具同功能；翻譯精確。"
+    },
+    {
+      "senseId": "sealed envelope:envelope-with-its-opening-closed-and-secured",
+      "qid": "sealed-envelope-envelope-with-its-opening-closed-and-secured-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "封口黏住才看不到票，和透明套／開放文件夾不同；區分紙本信封的封口。"
+    },
+    {
+      "senseId": "hand limit:maximum-number-of-cards-a-player-may-keep-in-hand",
+      "qid": "hand-limit-maximum-number-of-cards-a-player-may-keep-in-hand-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "四張與七張皆清楚是手上最多保留幾張，非牌堆大小或牌費；「give one up」可順譯放掉一張。"
+    },
+    {
+      "senseId": "bragging rights:informal-privilege-of-boasting-after-a-win",
+      "qid": "bragging-rights-informal-privilege-of-boasting-after-a-win-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "獲勝可以說嘴非現金或所有權；無額外獎品兩題各有足夠線索。"
+    },
+    {
+      "senseId": "on a technicality:because-of-a-narrow-formal-rule-rather-than-substance",
+      "qid": "on-a-technicality-because-of-a-narrow-formal-rule-rather-than-substance-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "只因簽名欄／適用紙本期限獲得結果；原 unanimous vote 可能和形式規則同時成立，改為唯一明示的決策程序。"
+    },
+    {
+      "senseId": "by a whisker:by-an-extremely-small-margin",
+      "qid": "by-a-whisker-by-an-extremely-small-margin-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": true,
+      "note": "船極小距離與投票一票均符合微小差距；投票數接近本身不能證明是否激烈辯論，補明反對方確實力爭。"
+    },
+    {
+      "senseId": "false bottom:hidden-compartment-made-by-a-second-interior-base",
+      "qid": "false-bottom-hidden-compartment-made-by-a-second-interior-base-20261214-1200",
+      "from": "1200",
+      "status": "accept",
+      "edited": false,
+      "note": "兩題是一層額外底板隱藏空間，非滑蓋、外袋或刮痕；誤寫為假底就是夾層時保留兩者關係。"
+    },
+    {
+      "senseId": "package room:shared-room-for-delivered-packages",
+      "qid": "package-room-shared-room-for-delivered-packages-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "配送員不是外送餐點的外送員；兩題都指公寓集中領包裹的房間。"
+    },
+    {
+      "senseId": "pickup code:code-required-to-collect-an-order",
+      "qid": "pickup-code-code-required-to-collect-an-order-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "六位碼開櫃、出示代碼取已付鞋款，均區別折扣碼。"
+    },
+    {
+      "senseId": "buzz in:unlock-a-building-door-remotely-for-someone",
+      "qid": "buzz-in-unlock-a-building-door-remotely-for-someone-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "buzz in 可分離；用大廳對講機的英文聽起來住戶在大廳，改成接對講按鈕解鎖。"
+    },
+    {
+      "senseId": "contactless delivery:delivery-without-face-to-face-contact",
+      "qid": "contactless-delivery-delivery-without-face-to-face-contact-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "門口放餐與拍照留件都吻合無當面交接。"
+    },
+    {
+      "senseId": "patio umbrella:umbrella-that-shades-outdoor-seating",
+      "qid": "patio-umbrella-umbrella-that-shades-outdoor-seating-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "戶外桌和重底座的線索完整；C 「裝到」宜改「插進」。"
+    },
+    {
+      "senseId": "flower box:long-container-for-growing-flowers",
+      "qid": "flower-box-long-container-for-growing-flowers-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "窗台長盆和欄杆花箱排水孔均精確，短長例情境不重複。"
+    },
+    {
+      "senseId": "glass door:door-made-mainly-of-glass",
+      "qid": "glass-door-door-made-mainly-of-glass-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "看過鎖著的門，是透明玻璃門；實心不等於不透明，理由應說該選項不是門，而非斷言材質不透光。"
+    },
+    {
+      "senseId": "privacy screen:panel-that-blocks-the-view-into-a-space",
+      "qid": "privacy-screen-panel-that-blocks-the-view-into-a-space-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "病床與戶外淋浴處都是實體遮蔽；修「讓樓上窗戶看不見」。"
+    },
+    {
+      "senseId": "cross breeze:breeze-flowing-through-opposite-openings",
+      "qid": "cross-breeze-breeze-flowing-through-opposite-openings-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "對側開口讓氣流橫穿；兩題可清楚排除熱浪、水及電系統。"
+    },
+    {
+      "senseId": "sliding track:channel-that-guides-a-sliding-door-or-window",
+      "qid": "sliding-track-channel-that-guides-a-sliding-door-or-window-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "地面窄槽、彎曲軌道和滾輪都指滑軌，兩例也明確。"
+    },
+    {
+      "senseId": "solar shade:window-shade-that-reduces-sun-and-glare",
+      "qid": "solar-shade-window-shade-that-reduces-sun-and-glare-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "保留日光或庭院視線排除全遮光板；兩例與題意一致。"
+    },
+    {
+      "senseId": "casement window:window-hinged-on-one-side",
+      "qid": "casement-window-window-hinged-on-one-side-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "側裝鉸鏈可區分固定窗及上下拉窗；長例原說「轉到完全打開」可改自然。"
+    },
+    {
+      "senseId": "retractable awning:awning-that-can-be-drawn-back-when-not-needed",
+      "qid": "retractable-awning-awning-that-can-be-drawn-back-when-not-needed-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "可捲回牆邊或視風勢收起，清楚區別固定屋頂。"
+    },
+    {
+      "senseId": "egress window:window-large-and-accessible-enough-for-emergency-exit",
+      "qid": "egress-window-window-large-and-accessible-enough-for-emergency-exit-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "reach 翻成打開漏原義，C 中文也需寫成「打開到讓人能通過」。"
+    },
+    {
+      "senseId": "trickle vent:small-adjustable-vent-that-allows-limited-passive-airflow",
+      "qid": "trickle-vent-small-adjustable-vent-that-allows-limited-passive-airflow-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "小窗通風孔可持續微量進氣；M 講密封住卻有孔，可用「窗關緊」；不說打開整面玻璃。"
+    },
+    {
+      "senseId": "louvered door:door-with-slats-that-let-air-pass",
+      "qid": "louvered-door-door-with-slats-that-let-air-pass-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "斜百葉透氣，不混密封、玻璃與實心防火門。"
+    },
+    {
+      "senseId": "weather seal:strip-or-fitting-that-keeps-out-water-or-drafts",
+      "qid": "weather-seal-strip-or-fitting-that-keeps-out-water-or-drafts-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "邊條密合擋風雨、開裂漏風兩題對照自然。"
+    },
+    {
+      "senseId": "pull cord:cord-pulled-by-hand-to-operate-something",
+      "qid": "pull-cord-cord-pulled-by-hand-to-operate-something-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "吊扇開關、窗簾升降都使用有控制功能的拉繩；C 解說可去「拉繩把手」誤讀。"
+    },
+    {
+      "senseId": "bay window:window-projection-outside-a-wall",
+      "qid": "bay-window-window-projection-outside-a-wall-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "凸出外牆形成可擺椅子的空間，與天窗、窗簾、架子不同。"
+    },
+    {
+      "senseId": "sheer curtains:very-thin-curtains-that-let-light-through",
+      "qid": "sheer-curtains-very-thin-curtains-that-let-light-through-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "正確區分透光紗簾與全遮光；「照進地板」改「照到地板上」。"
+    },
+    {
+      "senseId": "crank handle:handle-turned-by-hand-to-operate-a-mechanism",
+      "qid": "crank-handle-handle-turned-by-hand-to-operate-a-mechanism-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "M 英文轉一圈合理但解說說連續旋轉錯置於兩題；C 多圈才明示。"
+    },
+    {
+      "senseId": "screen latch:small-fastener-that-keeps-a-door-or-window-screen-closed",
+      "qid": "screen-latch-small-fastener-that-keeps-a-door-or-window-screen-closed-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "扣住紗門框與提扣後開門，選項與搭配妥當。"
+    },
+    {
+      "senseId": "tension rod:adjustable-rod-held-in-place-by-pressure",
+      "qid": "tension-rod-adjustable-rod-held-in-place-by-pressure-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "兩端受壓、無螺絲，正確限定伸縮撐桿。"
+    },
+    {
+      "senseId": "finger pull:recessed-pull-used-to-open-a-door-or-drawer-with-fingers",
+      "qid": "finger-pull-recessed-pull-used-to-open-a-door-or-drawer-with-fingers-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "手指伸入凹槽供拉動與無外凸零件，兩題可分辨。"
+    },
+    {
+      "senseId": "peephole cover:small-cover-blocking-the-view-through-a-door-peephole",
+      "qid": "peephole-cover-small-cover-blocking-the-view-through-a-door-peephole-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "小鏡頭與窺視孔正確，「小貓眼蓋」會斷讀為小貓，應改。"
+    },
+    {
+      "senseId": "floor-to-ceiling windows:windows-extending-from-near-the-floor-to-the-ceiling",
+      "qid": "floor-to-ceiling-windows-windows-extending-from-near-the-floor-to-the-ceiling-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "從地面附近到天花板和外景線索充分，複數搭配保留。"
+    },
+    {
+      "senseId": "threshold plate:metal-strip-covering-or-protecting-the-bottom-of-a-doorway",
+      "qid": "threshold-plate-metal-strip-covering-or-protecting-the-bottom-of-a-doorway-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "兩題明寫門口底部接縫，和門上鉸鏈及插座不同。"
+    },
+    {
+      "senseId": "credential:digital-detail-proving-identity-for-access",
+      "qid": "credential-digital-detail-proving-identity-for-access-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "身分驗證碼與有效數位資料可識別登入憑證；庫房系統例或語法無需改。"
+    },
+    {
+      "senseId": "utility:company-supplying-a-public-service",
+      "qid": "utility-company-supplying-a-public-service-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "供水與供電都有公用事業公司線索，與實用價值 sibling 不混。"
+    },
+    {
+      "senseId": "installation:artwork-arranged-within-a-space",
+      "qid": "installation-artwork-arranged-within-a-space-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "人可在空間中穿梭、作品由多種媒介組成；M walked between shapes and recordings 不自然，改。"
+    },
+    {
+      "senseId": "residential:requiring-participants-to-live-at-the-venue",
+      "qid": "residential-requiring-participants-to-live-at-the-venue-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": false,
+      "note": "課程須留宿和分配住宿皆是住宿制；保留一般住宅用 sibling。"
+    },
+    {
+      "senseId": "endorsement:signature-authorizing-handling-of-a-cheque",
+      "qid": "endorsement-signature-authorizing-handling-of-a-cheque-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "兩題支票背面簽名背書非公開支持；簽名 printed 不精確，也可能是簽名樣式，宜簡化。"
+    },
+    {
+      "senseId": "occupation:act-of-using-or-living-in-a-place",
+      "qid": "occupation-act-of-using-or-living-in-a-place-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "可入住和實際入住均符合義項；「新聞點」在解說不合語域。"
+    },
+    {
+      "senseId": "assignment:formal-transfer-of-a-right-or-claim",
+      "qid": "assignment-formal-transfer-of-a-right-or-claim-20261214-1230",
+      "from": "1230",
+      "status": "accept",
+      "edited": true,
+      "note": "權利讓與兩案有正式文件；M 著作權請求用語含混，改簡單明確的著作權歸屬。"
+    }
+  ],
+  "sourceProof": [
+    {
+      "id": "assembly:group-gathered-for-a-common-event-or-purpose",
+      "record": 94,
+      "word": "assembly",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "cinema:film-as-an-art-form-or-a-body-of-movies",
+      "record": 236,
+      "word": "cinema",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "commodity:useful-thing-that-is-hard-to-get-or-valued",
+      "record": 274,
+      "word": "commodity",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "conviction:formal-judgment-that-someone-is-guilty",
+      "record": 360,
+      "word": "conviction",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "diagram:illustrate-a-structure-or-process-using-a-drawing",
+      "record": 463,
+      "word": "diagram",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "dictate:decide-how-something-must-be-done",
+      "record": 466,
+      "word": "dictate",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "elastic:stretchy-material-used-to-hold-something-in-place",
+      "record": 565,
+      "word": "elastic",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "ink:sign-a-deal-or-contract-formally",
+      "record": 818,
+      "word": "ink",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "niche:shallow-recess-in-a-wall",
+      "record": 1029,
+      "word": "niche",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "projection:image-shown-onto-a-surface-by-light",
+      "record": 1216,
+      "word": "projection",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "signature:distinctive-feature-that-something-is-known-for",
+      "record": 1443,
+      "word": "signature",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "slot:assign-or-fit-something-into-a-scheduled-opening",
+      "record": 1456,
+      "word": "slot",
+      "source": "BSL",
+      "from": "1100"
+    },
+    {
+      "id": "buffer:spare-time-that-absorbs-delays",
+      "record": 179,
+      "word": "buffer",
+      "source": "BSL",
+      "from": "1130"
+    },
+    {
+      "id": "slot:put-something-into-a-narrow-opening",
+      "record": 1456,
+      "word": "slot",
+      "source": "BSL",
+      "from": "1130"
+    },
+    {
+      "id": "drift:pile-of-snow-or-sand-formed-by-wind",
+      "record": 545,
+      "word": "drift",
+      "source": "BSL",
+      "from": "1130"
+    },
+    {
+      "id": "probe:examine-a-matter-closely-to-discover-the-facts",
+      "record": 1204,
+      "word": "probe",
+      "source": "BSL",
+      "from": "1130"
+    },
+    {
+      "id": "deduction:point-removed-from-an-activity-score",
+      "record": 410,
+      "word": "deduction",
+      "source": "BSL",
+      "from": "1200"
+    },
+    {
+      "id": "credential:digital-detail-proving-identity-for-access",
+      "record": 385,
+      "word": "credential",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "utility:company-supplying-a-public-service",
+      "record": 1684,
+      "word": "utility",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "installation:artwork-arranged-within-a-space",
+      "record": 826,
+      "word": "installation",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "residential:requiring-participants-to-live-at-the-venue",
+      "record": 1356,
+      "word": "residential",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "endorsement:signature-authorizing-handling-of-a-cheque",
+      "record": 584,
+      "word": "endorsement",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "occupation:act-of-using-or-living-in-a-place",
+      "record": 1050,
+      "word": "occupation",
+      "source": "BSL",
+      "from": "1230"
+    },
+    {
+      "id": "assignment:formal-transfer-of-a-right-or-claim",
+      "record": 97,
+      "word": "assignment",
+      "source": "BSL",
+      "from": "1230"
+    }
+  ],
+  "accepted": 108,
+  "held": 0,
+  "bands": [
+    40,
+    37,
+    31
+  ],
+  "phrases": 84
+}
