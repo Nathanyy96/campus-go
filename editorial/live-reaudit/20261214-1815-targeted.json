@@ -1,0 +1,601 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "rosterHash": "c78eab2149ec338492499e0567177cae29b590c162e29391bf840250fa8918d0",
+  "hashRecipe": "SHA-256 over JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options}) in that order; optionFeedback is null when absent; options are the base choicesFor pairs in canonical order before shuffling",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "by a mile:by-a-very-wide-margin",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0c6d9ab44af4fcca7494e46e239147d3461cc14f9762e565faf80b3625ae1ddb",
+      "after": {
+        "sentence": "The green team won the final ___, thirteen points to one.",
+        "translation": "綠隊在決賽以十三比一大勝。",
+        "reason": "十三比一是懸殊的比分，by a mile 形容以很大的差距取勝。",
+        "optionFeedback": [
+          [
+            "by a fraction",
+            "僅以極小差距",
+            "十三比一的差距很大，不是只贏一點點。"
+          ],
+          [
+            "by a hair",
+            "只差一點點",
+            "by a hair 指險勝，和十三比一的懸殊比分相反。"
+          ],
+          [
+            "by the narrowest margin",
+            "以最微小差距",
+            "對手只拿一分，綠隊拿了十三分，並不是勉強勝出。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in a bind:in-difficult-situation",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "047f21f303423ba70a34d4799c8b46a8328030be4fb3397dab4fb7bcb78d96a4",
+      "after": {
+        "sentence": "Missing the last ferry left us ___ because we had nowhere to stay.",
+        "translation": "錯過末班渡輪後我們陷入困境，因為沒有地方可住。",
+        "reason": "他們沒搭上末班渡輪，又找不到住處，一時不知道該怎麼辦。",
+        "optionFeedback": [
+          [
+            "fully prepared",
+            "已做好充分準備",
+            "沒搭上末班船也沒找好住處，表示沒有準備妥當。"
+          ],
+          [
+            "free of difficulties",
+            "毫無困難",
+            "沒搭到渡輪又無處過夜，並不是沒遇到困難。"
+          ],
+          [
+            "in control of everything",
+            "一切盡在掌握",
+            "當事人既沒有船可搭，也沒有住處，情況並不在掌握中。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in a fog:mentally-confused-or-dazed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fd7ae6ccb3bef3a8fe8b13924647e7b364edb0491f20428369106485479a6f78",
+      "after": {
+        "sentence": "I spent the first hour after waking ___ and could barely concentrate.",
+        "translation": "起床後的第一個小時我腦袋昏沉，幾乎無法集中注意力。",
+        "reason": "剛起床後整整一小時都很難集中精神，表示腦袋昏昏沉沉。",
+        "optionFeedback": [
+          [
+            "fully alert",
+            "完全清醒地",
+            "題目說他幾乎無法集中注意力，不是精神十分清醒。"
+          ],
+          [
+            "with a clear head",
+            "頭腦清楚地",
+            "難以專注正好和思緒清楚相反。"
+          ],
+          [
+            "wide awake",
+            "清醒得很",
+            "起床不代表腦袋已經完全清醒；這裡仍然昏沉。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in effect:currently-operative",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1aba04fec6327f75e07c236b1f55c07d03bd340d7a39b5ab1aba6eb03c2c61b1",
+      "after": {
+        "sentence": "The travel restriction is still ___ and will remain legally binding until the end of the month.",
+        "translation": "旅行限制目前仍然有效，到月底以前都有法律約束力。",
+        "reason": "規定要到月底才失去約束力，所以目前仍有效。",
+        "optionFeedback": [
+          [
+            "expired",
+            "已到期",
+            "到月底以前都還適用，現在並未到期。"
+          ],
+          [
+            "revoked",
+            "已撤銷",
+            "法律約束力依然存在，限制沒有被撤銷。"
+          ],
+          [
+            "in effect",
+            "實際上；等於是",
+            "這裡是在說一項規定是否有效，不是用「實際上」引出實際結果。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in plain sight:openly-visible-yet-overlooked",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4da22dccdef4f7b6f716e7e76b5457b44eef5b2adfed77cc430b35855a8db034",
+      "after": {
+        "sentence": "The glasses had been ___ on the bare tabletop all along, where anyone walking past could see them.",
+        "translation": "眼鏡原來一直就擺在空桌面上，誰走過都看得到。",
+        "reason": "眼鏡毫無遮掩地擺在桌面上，不需要翻找就能看見。",
+        "optionFeedback": [
+          [
+            "under cover",
+            "在遮蔽物下",
+            "桌上沒有東西蓋住眼鏡。"
+          ],
+          [
+            "out of view",
+            "在視線之外",
+            "任何走過的人都能看見，並不在視線外。"
+          ],
+          [
+            "concealed",
+            "被藏起來",
+            "眼鏡就放在空桌面，沒有人把它藏起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in transit:on-the-way-in-transport",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "60453d17db319102c3ea5402ad45b71cb6dd3ddc1598e30d6f177d2c8133547e",
+      "after": {
+        "sentence": "The parcel was still ___ when the buyer called: it had left the warehouse on a truck and had yet to reach her.",
+        "translation": "買家打來時，包裹已由貨車載離倉庫，還沒送到她手上，仍在運送途中。",
+        "reason": "貨車已將包裹載離倉庫，但還沒有送達。",
+        "optionFeedback": [
+          [
+            "awaiting collection",
+            "等候收件",
+            "包裹已裝車離開，並不是還在等物流收件。"
+          ],
+          [
+            "ready for pickup",
+            "可供自取",
+            "包裹還在運送途中，題目沒有說已經能去取件。"
+          ],
+          [
+            "still at the original warehouse",
+            "仍在原本的倉庫",
+            "題目明說包裹已由貨車載離原倉庫。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on a whim:on-sudden-impulse",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "5b3b22d59e3e3ba5060936e3c1c57159f7d2360404cf44f10d33ea38ef06b7d0",
+      "after": {
+        "sentence": "We bought tickets to a puppet show ___: we noticed the poster on our walk and paid on the spot without having planned to go.",
+        "translation": "我們散步時看到海報，臨時起意買了布偶戲門票，原本根本沒計畫要去。",
+        "reason": "是散步時看到海報才臨時決定，原本並沒有安排。",
+        "optionFeedback": [
+          [
+            "after months of planning",
+            "計畫數月後",
+            "題目明說原本沒有計畫，不是籌備了幾個月。"
+          ],
+          [
+            "at someone else’s insistence",
+            "在別人堅持之下",
+            "自己看到海報就決定買，沒有人堅持要他們去。"
+          ],
+          [
+            "only after careful research",
+            "仔細研究後才",
+            "當場就買票了，沒有花時間做功課。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on edge:tense-and-anxious",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0af7868b9d176d5bcd1849e3699c97419f97bd6b5b3c4da8aff85df1cd668c22",
+      "after": {
+        "sentence": "The sudden change in plans left him ___: he kept pacing and worrying that he would miss his flight.",
+        "translation": "計畫突然變動讓他緊張不安，一直走來走去，擔心趕不上班機。",
+        "reason": "來回踱步又擔心錯過班機，明確表現出緊張。",
+        "optionFeedback": [
+          [
+            "relaxed",
+            "放鬆",
+            "他一直來回走又為班機擔心，並沒有放鬆。"
+          ],
+          [
+            "at ease",
+            "自在",
+            "擔心趕不上班機，心情並不自在。"
+          ],
+          [
+            "unworried",
+            "不擔心",
+            "他反覆擔心這件事，不是毫不在意。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "close the gap:reduce-difference",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6a52b6fa52978953860cf64316f0f767d9c0411d604b5ef2281ae6613f408a3d",
+      "after": {
+        "sentence": "The catch-up classes helped ___ between students who had already studied algebra and those who had not.",
+        "translation": "銜接課程幫忙縮小了學過代數和沒學過的學生之間的差距。",
+        "reason": "給沒學過代數的學生安排銜接課程，可以縮小他們和已學過代數的學生之間的程度差距。",
+        "optionFeedback": [
+          [
+            "widen the divide",
+            "加深差距",
+            "課程讓沒學過代數的學生跟上，並不會加深落差。"
+          ],
+          [
+            "maintain the disparity",
+            "維持差距",
+            "銜接課程能讓原本落後的學生趕上，不是讓差距原封不動。"
+          ],
+          [
+            "increase the difference",
+            "擴大差異",
+            "課輔的作用是拉近兩組程度，而不是擴大差異。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "not be a patch on:much-inferior-to",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "a1bcc7f5cdffd43a52011d03b43dcad4c7ea8c3ba67879737f511355cd7cc523",
+      "after": {
+        "sentence": "The chef says a tomato picked while green will ___ one that ripens on the vine: it will taste noticeably less sweet and less flavorful.",
+        "translation": "主廚說，還是青色就摘下的番茄，無論甜味或風味，都明顯比不上在枝頭自然成熟的番茄。",
+        "reason": "提前採收的那一顆甜味和整體風味都較差，不是單純不同。",
+        "optionFeedback": [
+          [
+            "be every bit as good as",
+            "完全不比……差",
+            "題目指出甜味和風味都比較弱，所以不是一樣好。"
+          ],
+          [
+            "set a higher standard than",
+            "比……訂下更高的標準",
+            "前者的甜味和風味都較差，沒有把標準拉高。"
+          ],
+          [
+            "be more flavorful than",
+            "比……味道更濃郁",
+            "前者的整體風味明顯較淡，不是味道更濃。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "get somewhere:make-meaningful-progress",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d5956b1dc7bc93bad1f600fcd933f6e3c4bb654e808c46ee2bebca30f0a7fcf4",
+      "after": {
+        "sentence": "Once we found the missing invoice, we began to ___ with the audit.",
+        "translation": "找到遺失的發票後，稽核總算有了進展。",
+        "reason": "找到遺失的發票後，核對帳目有了新的依據，稽核總算能繼續推進。",
+        "optionFeedback": [
+          [
+            "lose all momentum",
+            "失去所有進展動力",
+            "找到發票讓工作能繼續，不是失去推進的動力。"
+          ],
+          [
+            "run into a dead end",
+            "走進死胡同",
+            "發票提供新的核對線索，稽核並不是走到死胡同。"
+          ],
+          [
+            "make no headway",
+            "毫無進展",
+            "已取得缺少的資料，狀況不再毫無進展。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play up:emphasize-something",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f942129578fea222f733e6189064bface97eab6a0b4d7b9a0612f2b997213433",
+      "after": {
+        "sentence": "The brochure tries to ___ the apartment's views by filling the first page with large photos of the river, but it says little about the floor area.",
+        "translation": "簡介的第一頁放滿了河景大照片，刻意強調公寓的景觀，卻很少提到坪數。",
+        "reason": "大張河景照占滿第一頁，表示有意把景觀放在最顯眼的位置。",
+        "optionFeedback": [
+          [
+            "downplay",
+            "淡化",
+            "把景觀擺在第一頁強調，不是在淡化。"
+          ],
+          [
+            "conceal",
+            "隱瞞",
+            "讀者一打開簡介就會看到河景，不是把景觀藏起來。"
+          ],
+          [
+            "play up",
+            "犯毛病；開始出狀況（英式口語）",
+            "這裡是刻意強調賣點，不是設備開始出故障。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cover up:conceal-wrongdoing",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d94d201ea28d7f3f0f81eca8fd38150079a6fc0b479a54f17098c7e44393a964",
+      "after": {
+        "sentence": "The manager tried to ___ the billing error by hiding the original invoices before the auditors arrived.",
+        "translation": "主管想趕在稽核人員抵達前把原始帳單藏起來，掩蓋收費錯誤。",
+        "reason": "把原始帳單藏起來，是企圖不讓稽核人員發現錯誤。",
+        "optionFeedback": [
+          [
+            "expose",
+            "揭露",
+            "藏起帳單會讓問題更不容易被發現，不是主動揭露。"
+          ],
+          [
+            "document accurately",
+            "如實記錄",
+            "原始帳單沒有留給稽核人員查核，並不是誠實記錄。"
+          ],
+          [
+            "cover up",
+            "多穿一點遮蔽身體；把身體遮起來",
+            "題目說的是隱瞞收費錯誤，不是多穿衣物遮住身體。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "practical significance:real-world-importance-of-an-effect",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ffd34f76ffd07cb0aaf082de6dc18b491438f78a1471cc9357d40a0df16c3cb6",
+      "after": {
+        "sentence": "In a large trial, a new tool saved users just one second a week. The effect was statistically significant but had little ___ for them.",
+        "translation": "大型試驗中，新工具每週只替使用者省下一秒。效果有統計顯著性，對他們卻沒有什麼實際幫助。",
+        "reason": "這裡已經確認有統計差異，問題是每週只省一秒對使用者有沒有實際幫助。",
+        "optionFeedback": [
+          [
+            "statistical significance",
+            "統計顯著性",
+            "題目已明說結果有統計顯著性；缺少的是對使用者有感的效益。"
+          ],
+          [
+            "historical relevance",
+            "歷史關聯性",
+            "判斷的是目前使用上省多少時間，跟歷史背景無關。"
+          ],
+          [
+            "measurement precision",
+            "測量精密度",
+            "測量精密度是數值量得有多精細；這裡問的是那一秒能不能幫到使用者。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shape up:develop-progress",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "51ea37eca3fe9219e7a6ee82681e3b3090187dde0fe93c6df4e861e1079651fc",
+      "after": {
+        "sentence": "The original plan called for a small workshop, but dozens of groups have now signed up. It could ___ to be the busiest one this year.",
+        "translation": "原先只想辦一場小型工作坊，現在卻有幾十個團體報名，看來會成為今年最熱鬧的一場。",
+        "reason": "報名情況改變了活動的規模；shape up to be 表示按照目前發展，看來將成為某種樣子。",
+        "optionFeedback": [
+          [
+            "fall apart",
+            "瓦解",
+            "報名的人比預期多，活動並沒有瓦解。"
+          ],
+          [
+            "lose momentum",
+            "失去動力",
+            "大量報名表示活動持續推進，而不是失去動力。"
+          ],
+          [
+            "fade away",
+            "逐漸消失",
+            "工作坊正在吸引更多人，並不是逐漸消失。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ups and downs:good-and-bad-periods",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "da8a0fd79dc31dc9d80d22c52fad2c9d9b90a5c1054c4906ebc9a58f391a12f9",
+      "after": {
+        "sentence": "The little theater has had its ___ since opening: a sold-out first month, a summer with few visitors, and a strong recovery in September.",
+        "translation": "小劇院從開幕以來起起落落：頭一個月場場售罄，夏天沒什麼觀眾，九月才又熱鬧起來。",
+        "reason": "開幕熱賣、夏季低潮、九月恢復，表示有好有壞。",
+        "optionFeedback": [
+          [
+            "uninterrupted successes",
+            "連續不斷的成功",
+            "夏天觀眾很少，所以成功並沒有一路持續。"
+          ],
+          [
+            "steady declines",
+            "持續下滑",
+            "九月觀眾回流，並不是一直下滑。"
+          ],
+          [
+            "unbroken stability",
+            "始終穩定",
+            "觀眾人數先高、後低，再回升，並不穩定。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "knock off:finish-work-for-day",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1a5782d7da9367f3e08e1253e0f61cb0982fddf8e489d827c1e84aa452395471",
+      "after": {
+        "sentence": "What time do you ___ on Wednesdays and head home for dinner?",
+        "translation": "你星期三都幾點下班回家吃晚餐？",
+        "reason": "回家吃晚餐前做的是結束當天的工作。",
+        "optionFeedback": [
+          [
+            "clock in",
+            "打卡上班",
+            "打卡上班是開始一天的工作；題目問的是結束工作後回家。"
+          ],
+          [
+            "start work",
+            "開始工作",
+            "回家前要結束工作，不是開始工作。"
+          ],
+          [
+            "knock off",
+            "扣掉；折去（某個數量或金額）",
+            "這裡問的是什麼時候收工，沒有要從數字中扣除金額。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "make landfall:reach-land-from-sea",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4cbc76ba1c3ced84c207065bb694ccf899530235ac78a7a6b3f0a893ef55e650",
+      "after": {
+        "sentence": "After seven days at sea, the crew saw the coast and expected to ___ by sunset, then sleep on land for the first time in a week.",
+        "translation": "在海上航行了七天，船員終於看見海岸，預計日落前就能抵達陸地，這星期總算能在岸上過夜。",
+        "reason": "船員看見海岸，而且預計上岸過夜，指的是結束海上航程、抵達陸地。",
+        "optionFeedback": [
+          [
+            "remain far offshore",
+            "停留在遠海",
+            "船員要上岸過夜，不是繼續留在遠海。"
+          ],
+          [
+            "move away from the coast",
+            "遠離海岸",
+            "船員朝海岸前進，不是轉向離開海岸。"
+          ],
+          [
+            "stay over deep water",
+            "維持在深水海域上方",
+            "計畫上岸，跟停在深水區過夜不同。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "make landfall:reach-land-from-sea",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "11370453d8369551a3ebcedec00257d5b226035bc659c6459de161acb37e5a43",
+      "after": {
+        "sentence": "The storm was still offshore at dawn, but radar showed it would ___ near the bay by noon and then move inland.",
+        "translation": "黎明時風暴還在外海，但雷達顯示它會在中午前在海灣附近登陸，之後往內陸移動。",
+        "reason": "風暴預計經過海岸，再往內陸移動，所以是即將登陸。",
+        "optionFeedback": [
+          [
+            "remain far offshore",
+            "停留在遠海",
+            "會往陸地移動，風暴不是一直停留在遠海。"
+          ],
+          [
+            "move away from the coast",
+            "遠離海岸",
+            "路徑從外海進入內陸，不是離岸愈來愈遠。"
+          ],
+          [
+            "stay over deep water",
+            "維持在深水海域上方",
+            "中午前就會越過海岸線，不會始終停在深水海域上方。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "the calm before the storm:quiet-before-turmoil",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e5aeed92a489206867bf394e45954c0606f560e6ef81f2a9f637cb8bd8c860f3",
+      "after": {
+        "sentence": "The shop was quiet while customers waited outside. As soon as the doors opened, they rushed to the sale bins; those quiet minutes had been ___.",
+        "translation": "顧客在外頭排隊時，店裡很安靜。門一開，大家就衝向特賣區；那幾分鐘原來是忙亂前的片刻平靜。",
+        "reason": "顧客衝進來之前有一小段安靜時間，平靜沒有持續。",
+        "optionFeedback": [
+          [
+            "the beginning of lasting peace",
+            "長久平靜的開端",
+            "門一開顧客就湧進來，安靜沒有維持很久。"
+          ],
+          [
+            "the end of all trouble",
+            "所有麻煩的終點",
+            "人潮是在門開後才湧入，不是從此沒了麻煩。"
+          ],
+          [
+            "an uneventful ending",
+            "平淡無事的結束",
+            "句子的結尾有突然湧進來的人潮，不是平淡無事。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "backseat driver:unwanted-driving-advice",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f3c216caff289889a132b8743904f53770d2b5b7e1c46935908baf7ec958d40e",
+      "after": {
+        "sentence": "I offered a friend a ride, but he gave me directions I had not asked for at every turn. I did not expect a ___.",
+        "translation": "我順路載朋友一程，沒想到他每次轉彎都沒問就指揮我怎麼開。我沒料到會遇上這種對司機指手畫腳的乘客。",
+        "reason": "是朋友搭便車並一直主動干涉駕駛，不是正式教學或交通指揮。",
+        "optionFeedback": [
+          [
+            "driving instructor during a paid lesson",
+            "正式付費課程中的駕訓教練",
+            "朋友只是搭便車，並沒有在上付費駕訓課。"
+          ],
+          [
+            "quiet passenger",
+            "安靜的乘客",
+            "每個轉角都出聲指揮，不是安靜搭車。"
+          ],
+          [
+            "traffic officer on duty",
+            "執勤的交通警察",
+            "題目是朋友搭便車，不是警方在執勤。"
+          ]
+        ]
+      }
+    }
+  ]
+}
