@@ -1,0 +1,951 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "rosterHash": "782805ec5250e6194a3aadcb62dada3352dbf9c6053fac351027bac0f28b53a0",
+  "hashRecipe": "SHA-256 over JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options}) in that order; optionFeedback is null when absent; options are the base choicesFor pairs in canonical order before shuffling",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "draw in:daylight-start-fading-earlier",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fc4bfe6289c9479ee08a9a8ea436ccfee856577281451f4f6c9821811b573375",
+      "after": {
+        "sentence": "When the nights ___, we take our evening walk before dinner.",
+        "translation": "天黑得愈來愈早時，我們就改在晚飯前散步。",
+        "reason": "為了趁天還亮，散步排在晚飯前；draw in 指入夜時間愈來愈早。",
+        "optionFeedback": [
+          [
+            "turn colder",
+            "變冷",
+            "題目把散步提早是為了天黑的時間，並沒有提到氣溫下降。"
+          ],
+          [
+            "begin later",
+            "開始得更晚",
+            "若夜晚來得更晚，能利用的日光反而會延長，不是題目說的提早。"
+          ],
+          [
+            "draw in",
+            "吸引（顧客或觀眾）進來",
+            "這裡主詞是 nights，沒有被吸引到哪裡的人。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "turn colder",
+            "變冷"
+          ],
+          [
+            "begin later",
+            "開始得更晚"
+          ],
+          [
+            "draw in",
+            "吸引（顧客或觀眾）進來"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "draw in:daylight-start-fading-earlier",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "9c4306fecc0b7ae7bb253f7b03fcff06bcbb21c322c1d4265e4141f80366f5e1",
+      "after": {
+        "sentence": "As the nights ___ in October, the school has to switch on the playground lights earlier.",
+        "translation": "十月天黑得愈來愈早，學校也得更早打開操場的燈。",
+        "reason": "操場更早需要照明，表示入夜提早。",
+        "optionFeedback": [
+          [
+            "stay unchanged",
+            "保持不變",
+            "題目說學校得把開燈時間提前，表示天黑時間隨季節改變。"
+          ],
+          [
+            "begin later",
+            "開始得更晚",
+            "如果更晚才天黑，操場不必照題目所述提前開燈。"
+          ],
+          [
+            "turn warmer",
+            "變暖",
+            "開燈時點跟日光有關；題目沒說夜間氣溫上升。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "stay unchanged",
+            "保持不變"
+          ],
+          [
+            "begin later",
+            "開始得更晚"
+          ],
+          [
+            "turn warmer",
+            "變暖"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "live off:depend-on-someone-or-a-resource-for-support",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "07cd413c5f0339c8a4ff83a758ded8c5956c5ecbb525e8df28f11be9d8bcd5ac",
+      "after": {
+        "sentence": "While he was looking for work, he had to ___ his savings to cover rent and food.",
+        "translation": "找工作期間，他只能靠存款支付房租和餐費。",
+        "reason": "存款是他用來支付基本生活開銷的來源，所以這裡的 live off 是「靠……生活」。",
+        "optionFeedback": [
+          [
+            "donate",
+            "捐贈",
+            "錢拿來付自己的房租和吃飯，不是贈給別人。"
+          ],
+          [
+            "set aside",
+            "留作他用",
+            "他必須從現有存款中支出，不只是把一筆錢留起來以備將來使用。"
+          ],
+          [
+            "do without",
+            "在沒有……下過活",
+            "他確實用存款才能維持生活，不是沒有這筆錢也能過活。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on the basis of:using-as-evidence-or-criterion",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "93021b2ef8328043c823c48936f3b0c2149db20a3f42ea60b8f2a4f04885b482",
+      "after": {
+        "sentence": "The jury chose the winner ___ three clear criteria.",
+        "translation": "評審團根據三項明確準則選出得獎者。",
+        "reason": "三項準則是決定得獎者的依據；題目沒有列出各項準則的內容。",
+        "optionFeedback": [
+          [
+            "regardless of",
+            "不論",
+            "評審是根據三項準則決定，並非不論符不符合都可以。"
+          ],
+          [
+            "with no regard for",
+            "不考慮",
+            "語境把三項準則當作評選的依據，和完全不考慮相反。"
+          ],
+          [
+            "without considering",
+            "沒有考量",
+            "評審有採用三項準則，不能說沒有把它們納入考量。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reputation:public-opinion-of-quality",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "cf7dcc38763a98a7efb60dd824323ccde17e588ea45f4a24853b4a40bc389b6d",
+      "after": {
+        "sentence": "Neighbors keep recommending the café for its friendly service, and it has earned an excellent ___ among local diners.",
+        "translation": "鄰居常向人推薦這家咖啡館，說店員很親切。這家店在當地顧客之間有很好的口碑。",
+        "reason": "顧客一再推薦，這家店在當地累積了好口碑。",
+        "optionFeedback": [
+          [
+            "schedule",
+            "時程",
+            "不是營業或工作時段，而是顧客的評價。"
+          ],
+          [
+            "budget",
+            "預算",
+            "沒有談經費或開銷。"
+          ],
+          [
+            "recipe",
+            "食譜",
+            "居民推薦的是親切的服務，不是某道菜的做法。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "resolution:image-detail",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2111087180f962727f159bcba2a6bcc9286cc5308c978d2ccf3bb4a7975404f5",
+      "after": {
+        "sentence": "This screen has a higher ___: it can display more individual pixels across the same width.",
+        "translation": "這台螢幕的解析度比較高：在相同寬度內可以顯示更多像素。",
+        "reason": "相同畫面寬度能顯示更多像素，表示解析度更高。",
+        "optionFeedback": [
+          [
+            "volume",
+            "音量",
+            "這裡比較的是畫面像素，不是聲音大小。"
+          ],
+          [
+            "contrast",
+            "對比",
+            "對比是亮處和暗處的差異，不是像素數。"
+          ],
+          [
+            "resolution",
+            "解決；決議",
+            "不是處理爭議或做成決定，而是描述螢幕的畫面規格。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "out of the woods:past-the-most-dangerous-phase",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d35e37184c35652266f761dc70cbba5f548c622d608ed3d3f20a681b6b0b336b",
+      "after": {
+        "sentence": "The temporary repair worked, but it may fail again. Once the permanent part is fitted and the shutdown risk is gone, the company will finally be ___.",
+        "translation": "臨時維修成功了，但還可能再故障。等能永久替換的零件裝好、不再有停工風險，公司才算真正脫離險境。",
+        "reason": "設備暫時能用，但完全解除危機要等新零件裝妥。",
+        "optionFeedback": [
+          [
+            "in immediate danger",
+            "身處立即危險",
+            "零件換妥就能降低停工風險；不是到那時才有危險。"
+          ],
+          [
+            "at maximum risk",
+            "處於風險最高的階段",
+            "零件能解決持續存在的故障，不是讓風險升到最高。"
+          ],
+          [
+            "facing the worst part",
+            "正面臨最糟的階段",
+            "永久解決問題代表最難熬的部分過去了，不是那時才開始。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "out of the woods:past-the-most-dangerous-phase",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "920aee4b7a9199f48681144ee6536f2e032c87227ca6379cdadd37e788b81158",
+      "after": {
+        "sentence": "After two days of breathing without help, the patient had recovered enough for the doctors to say she was finally ___.",
+        "translation": "病人已連續兩天能自主呼吸，醫師終於可以說她脫離險境了。",
+        "reason": "醫師根據病人能連續兩天自主呼吸，判斷她已度過這次最危險的階段。",
+        "optionFeedback": [
+          [
+            "in immediate danger",
+            "身處立即危險",
+            "醫師現在判斷她已度過最危險的階段，不是仍有立即危險。"
+          ],
+          [
+            "at maximum risk",
+            "處於風險最高的階段",
+            "連續兩天能自主呼吸是復原跡象，不表示風險達到最高。"
+          ],
+          [
+            "facing the worst part",
+            "正面臨最糟的階段",
+            "題目說她已經好轉到脫險，而不是正迎來最糟的階段。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go sour:become-unpleasant-or-fail",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b6f14e81c34b8016c1df294d6ab21f1572d65de399d9ad80a840dc7d9bbfe2fd",
+      "after": {
+        "sentence": "Their agreement could ___ if neither side respects the deadline.",
+        "translation": "如果雙方都不遵守期限，協議可能變調。",
+        "reason": "雙方都不遵守約定期限，可能使原本的協議變調。",
+        "optionFeedback": [
+          [
+            "grow stronger",
+            "變得更牢固",
+            "不守約使合作更容易出問題，不會讓它更牢固。"
+          ],
+          [
+            "improve steadily",
+            "逐步改善",
+            "錯過期限是惡化的風險，並非改善的跡象。"
+          ],
+          [
+            "go sour",
+            "（食物）變酸；發酸",
+            "協議不是食物；這裡說的是合作可能變糟。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go stale:lose-freshness-of-ideas-or-activities",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "33bea8934aca898055bbc73b6de75724dfba99bf9510340e53bb30ee81a42433",
+      "after": {
+        "sentence": "Even a clever joke can ___ if the speaker repeats it every week.",
+        "translation": "再巧妙的笑話，如果每週都講，也會變得老套。",
+        "reason": "同一個笑話每週重講，再巧妙也可能失去新鮮感。",
+        "optionFeedback": [
+          [
+            "stay surprising",
+            "一直令人驚喜",
+            "一再聽到同一個笑話，聽眾不容易再感到驚喜。"
+          ],
+          [
+            "retain its novelty",
+            "維持新鮮感",
+            "每週重講會失去新鮮感，不是維持新鮮感。"
+          ],
+          [
+            "go stale",
+            "（食物）放到不新鮮；變乾硬",
+            "笑話變得老套，不是食物放久變硬或變味。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "to the brim:fill-with-a-very-large-amount-figurative",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d7a50a66205892b0e2f32b2c954ae28ea19c8dc496ba657384e2f4bed8cbe045",
+      "after": {
+        "sentence": "The week was filled ___ with meetings, rehearsals, and errands.",
+        "translation": "這一週排滿了會議、彩排和要辦的雜事。",
+        "reason": "會議、彩排和雜事把一週的行程排得滿滿的；不必真的有行程撞期。",
+        "optionFeedback": [
+          [
+            "only slightly",
+            "只有一點點",
+            "多種活動排滿了整週，不是只排了一點點。"
+          ],
+          [
+            "barely at all",
+            "幾乎沒有",
+            "列出了好多活動，不是幾乎沒排事。"
+          ],
+          [
+            "after a brief pause",
+            "短暫休息後",
+            "列出的會議、彩排和雜事說明行程有多滿，沒有交代是在休息後才開始。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "only slightly",
+            "只有一點點"
+          ],
+          [
+            "barely at all",
+            "幾乎沒有"
+          ],
+          [
+            "after a brief pause",
+            "短暫休息後"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "retirement:period-or-act-of-retiring",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "64bab479a969791a6d0edce4247a87923b166963a553f583fd91f9f5110a2339",
+      "after": {
+        "sentence": "She’s preparing for ___: next month she’ll leave her job for good after forty years at the school.",
+        "translation": "她正在準備退休：下個月就要離開她服務了四十年的學校，不再工作。",
+        "reason": "她結束長期工作後將進入退休生活。",
+        "optionFeedback": [
+          [
+            "training",
+            "培訓",
+            "沒有說她即將接受訓練，而是結束長期任職。"
+          ],
+          [
+            "employment",
+            "就業",
+            "她準備離開職場，不是開始一份工作。"
+          ],
+          [
+            "childhood",
+            "童年",
+            "童年在工作生涯之前，不是離職後的階段。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reveal:make-known-or-visible",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2b382579d2f99f8503795138ccc79dc0fdbc4206844b9a077dac37428f1507a2",
+      "after": {
+        "sentence": "The report could ___ the project’s true cost for the first time by making the previously private invoices public.",
+        "translation": "這份報告會公開原本未公開的發票，可能首度揭露專案的實際成本。",
+        "reason": "公布發票讓原本外界不知道的實際成本有機會被看見。",
+        "optionFeedback": [
+          [
+            "conceal",
+            "隱藏",
+            "公布發票是讓外界看到資料，不是把成本藏起來。"
+          ],
+          [
+            "erase",
+            "擦除",
+            "報告公布既有資料，不是刪掉成本或帳目。"
+          ],
+          [
+            "disguise",
+            "掩飾",
+            "把可核對的發票公開，不是掩飾實際成本。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reverse:opposite-or-back",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "35068253019b45e2e6146af8fde8f9d0d2c1dc20d0e2cc16ba1583ae6afa4f09",
+      "after": {
+        "sentence": "The front of the card shows a picture. Flip it over to read the instructions printed on the ___.",
+        "translation": "卡片正面是圖片。把卡片翻過來，就能看到印在背面的說明。",
+        "reason": "翻過正面之後看到的是另一面，也就是背面。",
+        "optionFeedback": [
+          [
+            "front",
+            "正面",
+            "正面已經說是印圖片的一側，必須翻面才看得到說明。"
+          ],
+          [
+            "center",
+            "中央",
+            "中央描述同一面的哪個位置，不是翻過去的那一面。"
+          ],
+          [
+            "reverse",
+            "反轉；撤銷；倒車",
+            "此處要填的是卡片的一個面，不是撤銷或倒車等動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reverse:opposite-or-back",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "594a61885fc6c81970a3f9351f79e14cb1c2f0b7281a230d9d054b8e373b0c88",
+      "after": {
+        "sentence": "There was no date anywhere on the front of the photograph, but on the ___, someone had written it in small blue letters.",
+        "translation": "照片正面找不到日期，但背面有人用小小的藍字寫了日期。",
+        "reason": "日期不在照片正面，而是寫在反面。",
+        "optionFeedback": [
+          [
+            "front",
+            "正面",
+            "前面已明說照片正面沒有日期。"
+          ],
+          [
+            "center",
+            "中央",
+            "中央是某一面的位置，不能說明日期為什麼不在正面。"
+          ],
+          [
+            "corner",
+            "角落",
+            "角落可能在任何一面；這裡重點是照片的另一面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steal the show:attract-more-attention-than-anyone-else",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e4b585098af6cc737938ee3781383b002be3b923f98616b05bda269d5f7e64d3",
+      "after": {
+        "sentence": "The little robot might ___ at the fair: in rehearsal, it drew a bigger crowd than every other exhibit.",
+        "translation": "小機器人在展覽上可能會搶盡風頭：彩排時，它吸引的人比其他展品都多。",
+        "reason": "彩排時就吸引了最多人，有機會成為展覽的焦點。",
+        "optionFeedback": [
+          [
+            "go unnoticed",
+            "沒被注意",
+            "已經有很多人聚過來，不是沒人注意。"
+          ],
+          [
+            "remain in the background",
+            "留在不受注目的位置",
+            "它比其他展品更搶眼，不是只在旁邊不起眼。"
+          ],
+          [
+            "attract the least attention",
+            "吸引最少注意",
+            "吸引的人最多，不是最少。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "revise:change-or-prepare-again",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1c05f8473295fad83489558fbe715e79397b47e4f08dffde233898633bc3fc03",
+      "after": {
+        "sentence": "We must ___ this draft so the new address appears in every section before we send it out.",
+        "translation": "寄出之前，我們得修改這份草稿，把每個段落裡的地址都更新。",
+        "reason": "要把草稿裡的地址換成新的，必須修改原稿內容。",
+        "optionFeedback": [
+          [
+            "publish",
+            "出版",
+            "還沒寄出，現在要求先更新內容，不是直接發布。"
+          ],
+          [
+            "ignore",
+            "忽略",
+            "忽略草稿不會讓各段的地址更新。"
+          ],
+          [
+            "archive",
+            "封存",
+            "封存只是保留文件，不能改掉其中的舊地址。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rich:abundant-or-intense",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d5e8e8f646cc49bb251d1ffbf7377674ce5ad71039618748eb2ef32c49d20a13",
+      "after": {
+        "sentence": "The breakfast bar is ___ in fiber.",
+        "translation": "這款早餐棒富含纖維。",
+        "reason": "rich in fiber 指這款食品含有大量纖維，和味道濃淡無關。",
+        "optionFeedback": [
+          [
+            "bland",
+            "淡而無味的",
+            "bland 描述味道淡；不表示食物有大量纖維。"
+          ],
+          [
+            "watery",
+            "水淡的",
+            "watery 是水分多或味道稀薄，沒有說纖維含量高。"
+          ],
+          [
+            "rich",
+            "富有的；有錢的",
+            "這裡說食品的成分，不是在說某人擁有很多錢。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go around in circles:make-no-progress-by-repeating-the-same-thing",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2cedf93844272f27992d6bfdd929aac42492ca4e634ca44e192184cf1e1f54e8",
+      "after": {
+        "sentence": "Without new information we will just ___, repeating the same objections.",
+        "translation": "沒有新資訊，我們只會反覆兜圈子，一再提出同樣的反對理由。",
+        "reason": "沒有新資訊，大家重複同樣的反對理由，討論就會一直繞圈、沒有進展。",
+        "optionFeedback": [
+          [
+            "make steady progress",
+            "持續有進展",
+            "反覆出現同樣的理由，不是討論穩定前進。"
+          ],
+          [
+            "resolve the issue decisively",
+            "確實解決問題",
+            "沒有找到新資訊，也沒有把爭議定案。"
+          ],
+          [
+            "go around in circles",
+            "繞圈子；反覆沿圓形路線走",
+            "這裡是討論打轉，不是有人沿著圓形路線走。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "live with:accept-an-unavoidable-situation",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7ff31c943e5d0bd9e07ea40835081b0e62e23515ffce767877b40389f8d8eddd",
+      "after": {
+        "sentence": "Since the track can't reopen any sooner, I'll have to ___ the delay, provided my ticket still works on the next train.",
+        "translation": "鐵軌沒辦法提早恢復通車，只要這張票還能搭下一班，我就只能接受這次延誤。",
+        "reason": "延誤已經無法改變，說話者只能接受。",
+        "optionFeedback": [
+          [
+            "eliminate",
+            "消除",
+            "沒辦法提早通車，所以不能消除延誤。"
+          ],
+          [
+            "seal off",
+            "封住",
+            "延誤是一段等待，不是可以封住的出入口。"
+          ],
+          [
+            "live with",
+            "和……同住",
+            "這裡得接受的是延誤，不是和誰同住。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "come alive:become-animated-or-lively",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6c029e81fce03993b866ad644386d0a064372f9097acf5e0b24c3d6e78944c0c",
+      "after": {
+        "sentence": "The town starts to ___ when the night market opens and the empty streets fill with people.",
+        "translation": "夜市一開，原本空蕩的街道擠滿了人，小鎮就開始熱鬧起來。",
+        "reason": "街道從空蕩變得人聲熱鬧，符合 come alive。",
+        "optionFeedback": [
+          [
+            "empty out",
+            "清空",
+            "街上人變多，不是人群散去。"
+          ],
+          [
+            "fall silent",
+            "安靜下來",
+            "夜市一開街上就有了人潮，不是安靜下來。"
+          ],
+          [
+            "close down",
+            "停止營業",
+            "場景是夜市開始營業後變熱鬧，不是結束營業。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pull together:assemble-from-parts",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e8b4cf0f303a6511484bef1a905ef37302e3c8d39159fd9cab699a7cef80b473",
+      "after": {
+        "sentence": "Could you ___ the sales figures scattered across these three spreadsheets and send me one combined total?",
+        "translation": "能請你把這三份試算表裡分散的銷售數字彙整起來，算出一個總數寄給我嗎？",
+        "reason": "數字散在三份表裡，需要整理起來算出一個總數。",
+        "optionFeedback": [
+          [
+            "throw away",
+            "丟棄",
+            "數字要保留，才能算出總數，不是拿去丟掉。"
+          ],
+          [
+            "scatter",
+            "打散",
+            "資料原本就很分散，題目要把它們集中起來。"
+          ],
+          [
+            "pull together",
+            "同心協力",
+            "這裡彙整的對象是銷售數字，不是形容一群人同心協力。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "point to:indicate-probable-conclusion",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "8c197c788d2a3770c4146713ee2a5efc3a8837d48766f32b891634d474ed8934",
+      "after": {
+        "sentence": "With every seat booked and dozens still on the waiting list, the latest figures ___ a shortage of space rather than a lack of interest.",
+        "translation": "座位全被訂光，候補名單上還有幾十人。最新數字顯示，問題是場地不夠大，不是大家沒興趣。",
+        "reason": "滿座和候補人數都支持場地不足的推測。",
+        "optionFeedback": [
+          [
+            "rule out",
+            "排除",
+            "現有數字支持場地不足，不是把它排除。"
+          ],
+          [
+            "cast doubt on",
+            "使受到懷疑",
+            "候補名單反而加強了場地不足的推測，並沒有讓人懷疑這個解釋。"
+          ],
+          [
+            "conceal",
+            "隱藏",
+            "這些數字把場地不足的問題顯示出來，沒有把它藏起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "count toward:contribute-to-a-required-total",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f549ae6439811fa6d7ecd8f0bddb9283c1bfeea4db0647a18a5b73947c9b869c",
+      "after": {
+        "sentence": "Does this workshop ___ my training hours, so its two hours can be added to the log?",
+        "translation": "這場工作坊會算進我的訓練時數嗎？它的兩小時可以加到紀錄上嗎？",
+        "reason": "工作坊的兩小時準備加進訓練紀錄，是計入總時數。",
+        "optionFeedback": [
+          [
+            "reduce",
+            "減少",
+            "題目要加進兩小時，不是降低既有時數。"
+          ],
+          [
+            "replace",
+            "取代",
+            "工作坊的時數會加進紀錄，不是拿來取代原來的時數。"
+          ],
+          [
+            "cancel",
+            "取消",
+            "要把活動時數記上去，不是把訓練時數取消。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "run against:compete-in-election",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4eb5576ba7c5e94001aee94ac32b1e2713e37f956c7840f451d81fc620588ca7",
+      "after": {
+        "sentence": "Who is going to ___ the current chair for the same elected seat this spring?",
+        "translation": "今年春天誰會參選，和現任主席爭奪同一個席位？",
+        "reason": "爭奪同一個選舉席位，表示是競選對手。",
+        "optionFeedback": [
+          [
+            "step aside for",
+            "讓位給",
+            "讓位給對方表示自己退出，不是競逐同一個席位。"
+          ],
+          [
+            "campaign alongside",
+            "與……並肩助選",
+            "和現任主席一起助選並不是跟他競選同一個席位。"
+          ],
+          [
+            "vote for",
+            "投票支持",
+            "投票支持現任主席的人不一定參選，題目問的是他的競爭對手。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "get across:communicate-so-others-understand",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "eb43a170f753cc9665df9fd693b1ad2d3927b29cf151c4c321dba27dcb3bd381",
+      "after": {
+        "sentence": "It's hard to ___ that idea in one sentence, but I need readers to understand it without a longer explanation.",
+        "translation": "很難用一句話把那個概念說清楚，但我得讓讀者不必看長篇解釋也能懂。",
+        "reason": "目的是讓讀者用一句話就能理解概念。",
+        "optionFeedback": [
+          [
+            "obscure",
+            "使變含糊",
+            "把概念說得含糊會讓讀者更難理解。"
+          ],
+          [
+            "hide",
+            "藏起來",
+            "讀者必須看懂這個概念，不能把它藏著不說。"
+          ],
+          [
+            "confuse",
+            "使混亂",
+            "說話者想讓讀者理解，不是讓意思更混亂。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fill in:provide-information-someone-missed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "9027d8fe7eaef1f87d736fb001b367f86226e08dca71d75e0da951b7086be8a5",
+      "after": {
+        "sentence": "Who did you ___ on the changes because they had missed the meeting and needed an accurate update?",
+        "translation": "有誰因為沒參加會議，需要你把變更內容正確告訴他們？",
+        "reason": "對方錯過會議，需要有人補充說明變更。",
+        "optionFeedback": [
+          [
+            "mislead",
+            "誤導",
+            "需要的是正確消息，不是誤導對方。"
+          ],
+          [
+            "leave out",
+            "排除",
+            "對方已經錯過會議，現在要補上資訊，不是把他們排除在外。"
+          ],
+          [
+            "fill in",
+            "填入缺少的資訊",
+            "這裡補充說明的對象是缺席的人，不是在表格填資料。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stick with:remain-in-someones-memory",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f3f6b6392019dc780ce0af2c419cd9ed85cb87d50cb42b3ebbb28bbe1ade87a4",
+      "after": {
+        "sentence": "Some details from that film still ___ me; I can picture the last scene twenty years later.",
+        "translation": "那部電影有些細節至今還留在我腦海裡；二十年後，我依然能想起最後一幕。",
+        "reason": "多年後還能想起畫面，表示電影細節一直留在記憶裡。",
+        "optionFeedback": [
+          [
+            "bore",
+            "使厭煩",
+            "二十年後仍記得畫面不代表它使人厭煩，這裡強調的是記憶。"
+          ],
+          [
+            "confuse",
+            "使困惑",
+            "說話者還能清楚想起最後一幕，重點並不是感到困惑。"
+          ],
+          [
+            "stick with",
+            "繼續使用；堅持做下去",
+            "留在記憶裡的是電影細節，不是說話者堅持做某件事。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "live for:regard-as-a-main-source-of-joy",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0efc250b075cb98ea2de1cf9f1db157ab47d5fd0dc9bf41f49a06e291861e352",
+      "after": {
+        "sentence": "Some fans ___ the start of the baseball season; they count down to opening day all winter.",
+        "translation": "有些球迷最期待棒球季開打，整個冬天都在倒數開幕日。",
+        "reason": "倒數開幕日表示新球季是他們生活中最期待的事。",
+        "optionFeedback": [
+          [
+            "dread",
+            "害怕",
+            "他們期待開幕，不是害怕球季開始。"
+          ],
+          [
+            "resent",
+            "怨恨",
+            "開心倒數的動作沒有表達怨恨。"
+          ],
+          [
+            "avoid",
+            "避開",
+            "他們積極等待開幕，不是想避開球季。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shake off:get-rid-of-a-lingering-state",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e614fc7a325a018979f9a32c9d99acdb2f3fc928441cad8eb5d6a8eff72336cf",
+      "after": {
+        "sentence": "I can't seem to ___ this tired feeling.",
+        "translation": "我似乎一直擺脫不了這股疲倦感。",
+        "reason": "說話者想擺脫持續的疲倦，但目前還做不到；can't seem to 就是在表達這個困難。",
+        "optionFeedback": [
+          [
+            "intensify",
+            "加強",
+            "說話者想把疲倦甩掉，不是讓疲勞更強。"
+          ],
+          [
+            "deepen",
+            "使加深",
+            "這裡要讓疲倦消退，不是讓它加深。"
+          ],
+          [
+            "shake off",
+            "甩掉追趕者；擺脫尾隨",
+            "要擺脫的是疲倦感，不是甩掉跟在身後的人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shake up:leave-someone-shocked-or-upset",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "a1bac6532f53e72a4f17791c2e05fc19dc307eb1ff581ac6788ce26535ad17ba",
+      "after": {
+        "sentence": "A surprise like that can ___ even a confident speaker, leaving them too rattled to finish the talk.",
+        "translation": "那樣的意外連有自信的講者都可能嚇得慌了神，沒辦法把話講完。",
+        "reason": "這個突發狀況讓講者慌亂到講不下去，表示情緒受到強烈衝擊。",
+        "optionFeedback": [
+          [
+            "reassure",
+            "使安心",
+            "講者受到驚嚇而講不完，並沒有更安心。"
+          ],
+          [
+            "calm",
+            "使冷靜",
+            "慌亂到無法完成演講，不是冷靜下來。"
+          ],
+          [
+            "shake up",
+            "徹底改造；大幅改變",
+            "這裡說的是人受驚而慌亂，不是計畫或制度被大幅改造。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go unchallenged:not-be-questioned-or-opposed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "25b0d80cda0eb99a40a9ffcb01357b643be9aba944ae8b09342b0a4a2de1d2c2",
+      "after": {
+        "sentence": "The false claim did not ___, because a student immediately showed proof that it was wrong.",
+        "translation": "那個不實說法立刻受到質疑：有位學生當場拿出證據反駁。",
+        "reason": "go unchallenged 指沒受到質疑；前面加 did not，所以整句是說有學生當場提出反證，這個說法沒有就此蒙混過關。",
+        "optionFeedback": [
+          [
+            "get formally disputed",
+            "遭到正式反駁",
+            "如果填這個選項，前面的 did not 會變成「沒有遭到正式反駁」，就無法說明後面的反證。"
+          ],
+          [
+            "come under close scrutiny",
+            "受到嚴格檢視",
+            "搭配 did not 會說主張沒受到檢視，和後面學生立刻拿出反證的意思方向不同。"
+          ],
+          [
+            "face immediate objections",
+            "立刻引來反對",
+            "did not face immediate objections 會說沒有人立刻反對，但後半句明說學生當場拿出證據反駁。"
+          ]
+        ]
+      }
+    }
+  ]
+}
