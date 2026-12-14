@@ -1,0 +1,803 @@
+{
+  "slot": "2026-12-14T23:00:00Z",
+  "parent": "1a0e44d9189d79874937aa59d6c0c2ed1821185d",
+  "baseline": {
+    "senses": 22443,
+    "questions": 45374,
+    "heads": 19370
+  },
+  "paired": 89,
+  "accepted": 87,
+  "held": 2,
+  "amended": 63,
+  "unchanged": 24,
+  "bands": [
+    30,
+    24,
+    33
+  ],
+  "phrases": 79,
+  "counts": [
+    {
+      "batch": "2100",
+      "entryStamp": "2044",
+      "entryCommit": "26eb18b9910330161b9505f9ac2be8557274c1cc",
+      "questionCommit": "9bf50ca0b3a6eaeabb8285251f99b6e7fe4bd544",
+      "rawEntries": 27,
+      "paired": 25,
+      "approved": 25,
+      "held": 0,
+      "amended": 17,
+      "unchanged": 8,
+      "previouslyUnpaired": [
+        "exempt:officially-release-from-a-requirement",
+        "caution:formal-warning-given-for-breaking-a-rule"
+      ],
+      "entrySha256": "96ce43320c0bc5517be8d139df9e3a47116099e4a056c65f021844b5b3bb34c8",
+      "questionSha256": "cca8ead9109ca2d0d1cf7ad1e80f6c18641fcb7d905bdcfd2e49fcd52863b487"
+    },
+    {
+      "batch": "2130",
+      "entryStamp": "2114",
+      "entryCommit": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1",
+      "questionCommit": "1678c74eb6cac71e6217e9f1ca86111df683a5e5",
+      "rawEntries": 28,
+      "paired": 28,
+      "approved": 28,
+      "held": 0,
+      "amended": 18,
+      "unchanged": 10,
+      "previouslyUnpaired": [],
+      "entrySha256": "ce12227b6418bc19b98c5ab36d3dd576b5e947883f9cf13fdee31d0c493b4cdf",
+      "questionSha256": "d7c556704f645ae220fed8d17ebc27f0417a1467fbbcbd44549d2ec505dd134e"
+    },
+    {
+      "batch": "2200",
+      "entryStamp": "2144",
+      "entryCommit": "ba3dd81031a077ed6c6ff54e50227a0b7e525783",
+      "questionCommit": "88e02e6ba099975eb1a9dc1018a18a5d8f8f7ce5",
+      "rawEntries": 26,
+      "paired": 26,
+      "approved": 24,
+      "held": 2,
+      "amended": 21,
+      "unchanged": 3,
+      "previouslyUnpaired": [],
+      "entrySha256": "6d122a903a2a8fbb14f8c0fb724bd076aa663bfa3aa74fd0a9431068504c7d7a",
+      "questionSha256": "cb79fc5571aa06334c908430435c3ee1737968f802c6d89dd805dad3f40a5330"
+    },
+    {
+      "batch": "2230",
+      "entryStamp": "2214",
+      "entryCommit": "744264be991c27eec1d562b6fbb7e8ea46f6ae68",
+      "questionCommit": "506771380aac9aecad21d036d690fb9c2a23d20e",
+      "rawEntries": 10,
+      "paired": 10,
+      "approved": 10,
+      "held": 0,
+      "amended": 7,
+      "unchanged": 3,
+      "previouslyUnpaired": [],
+      "entrySha256": "aa42349c53a8fdc969b111384ddcc12f0bbb356e773db4c6464e1a5c79d57808",
+      "questionSha256": "7d2639e6bbf293ab98df686c16ac8aaa4426ad128aaa0d92a539fd449ee15916"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "wash bag:bag-for-holding-toiletries",
+      "questionId": "wash-bag-bag-for-holding-toiletries-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "盥洗用品可辨，修掉盥洗包裡不明來源的麵包屑"
+    },
+    {
+      "senseId": "tumble dryer:machine-that-dries-clothes-by-rotating-them",
+      "questionId": "tumble-dryer-machine-that-dries-clothes-by-rotating-them-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "毯子暖乾也可能曬出，增添運轉線索"
+    },
+    {
+      "senseId": "clothes brush:brush-for-removing-dust-from-clothes",
+      "questionId": "clothes-brush-brush-for-removing-dust-from-clothes-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "衣物上的乾毛與西裝上的棉絮均清楚"
+    },
+    {
+      "senseId": "service wash:laundry-done-by-laundrette-staff",
+      "questionId": "service-wash-laundry-done-by-laundrette-staff-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "付費委託代洗，兩題均非送修或代燙"
+    },
+    {
+      "senseId": "testing center:facility-for-taking-supervised-exams",
+      "questionId": "testing-center-facility-for-taking-supervised-exams-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "選美式 testing center 配美式 take an exam"
+    },
+    {
+      "senseId": "large print:text-printed-at-a-larger-size-for-reading",
+      "questionId": "large-print-text-printed-at-a-larger-size-for-reading-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "怕看不清可改聽音訊；需保留紙本大字的限制"
+    },
+    {
+      "senseId": "call bell:bell-or-button-used-to-request-help",
+      "questionId": "call-bell-bell-or-button-used-to-request-help-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "病床旁呼叫護理師，照明選項不符"
+    },
+    {
+      "senseId": "service dog:dog-trained-to-perform-assistance-tasks",
+      "questionId": "service-dog-dog-trained-to-perform-assistance-tasks-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "補協助需求而不只講撿物，及臺灣用字"
+    },
+    {
+      "senseId": "white cane:light-colored-cane-for-blind-or-low-vision-travelers",
+      "questionId": "white-cane-light-colored-cane-for-blind-or-low-vision-travelers-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "中文弱視不等同一般 low vision；補助視探路用途"
+    },
+    {
+      "senseId": "unscented soap:soap-without-a-noticeable-scent",
+      "questionId": "unscented-soap-soap-without-a-noticeable-scent-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "不留花香仍可能用其他清潔用品，補中性無香皂特徵"
+    },
+    {
+      "senseId": "loading zone:marked-area-for-loading-and-unloading",
+      "questionId": "loading-zone-marked-area-for-loading-and-unloading-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "加限貨物裝卸標示以排除違規停車的合法性猜測"
+    },
+    {
+      "senseId": "automatic soap dispenser:device-dispensing-soap-without-being-pressed",
+      "questionId": "automatic-soap-dispenser-device-dispensing-soap-without-being-pressed-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "手伸下即出洗手液；把比較皆可能作裝置的錯項以動作排除"
+    },
+    {
+      "senseId": "accessible parking:parking-designed-for-people-with-disabilities",
+      "questionId": "accessible-parking-parking-designed-for-people-with-disabilities-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "空間與輪椅標誌可辨；譯斜坡板展開"
+    },
+    {
+      "senseId": "mobility aid:device-used-to-help-someone-move-around",
+      "questionId": "mobility-aid-device-used-to-help-someone-move-around-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "walking frame 可得唯一的器材類別，改少一層重複翻譯"
+    },
+    {
+      "senseId": "threshold ramp:short-ramp-over-a-doorway-step",
+      "questionId": "threshold-ramp-short-ramp-over-a-doorway-step-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "釐清跨越的是門檻，不是裝在門扇底下"
+    },
+    {
+      "senseId": "accessible seating:seating-area-designed-for-disabled-attendees",
+      "questionId": "accessible-seating-seating-area-designed-for-disabled-attendees-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "輪椅可留在座區；無階梯且有輔具空間"
+    },
+    {
+      "senseId": "fragrance-free policy:rule-asking-people-not-to-use-scented-products",
+      "questionId": "fragrance-free-policy-rule-asking-people-not-to-use-scented-products-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "規範香水等產品，非斷言該場域沒有服裝限制"
+    },
+    {
+      "senseId": "reduced-distraction room:room-with-limited-distractions-for-work-or-tests",
+      "questionId": "reduced-distraction-room-room-with-limited-distractions-for-work-or-tests-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "噪音和走動較少皆符合調整考場，補辦公室不是考場的線索"
+    },
+    {
+      "senseId": "descriptive transcript:written-record-including-audio-and-important-visual-detail",
+      "questionId": "descriptive-transcript-written-record-including-audio-and-important-visual-detail-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "圖表與對白均寫入文字，補明為文字稿"
+    },
+    {
+      "senseId": "transfer bench:bench-extending-across-a-bath-edge-for-seated-transfer",
+      "questionId": "transfer-bench-bench-extending-across-a-bath-edge-for-seated-transfer-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "按圖說跨缸橫移，勿暗示浴缸必須裝水"
+    },
+    {
+      "senseId": "panic bar:horizontal-bar-releasing-a-door-latch-when-pushed",
+      "questionId": "panic-bar-horizontal-bar-releasing-a-door-latch-when-pushed-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "內推解鎖，鉸鏈相關的閉門器功能不同"
+    },
+    {
+      "senseId": "access aisle:clear-space-beside-an-accessible-parking-space",
+      "questionId": "access-aisle-clear-space-beside-an-accessible-parking-space-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "車旁斜線位留輪椅與斜坡板，人行穿越道不同"
+    },
+    {
+      "senseId": "rollator:wheeled-walker-with-hand-brakes",
+      "questionId": "rollator-wheeled-walker-with-hand-brakes-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": true,
+      "note": "輪、座椅、手煞車對應 rollator；改用自然煞車中文"
+    },
+    {
+      "senseId": "wheel chock:wedge-for-keeping-a-wheel-from-rolling",
+      "questionId": "wheel-chock-wedge-for-keeping-a-wheel-from-rolling-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "楔形擋塊和量胎壓的用途明確分離"
+    },
+    {
+      "senseId": "word prediction:feature-suggesting-words-as-a-person-types",
+      "questionId": "word-prediction-feature-suggesting-words-as-a-person-types-20261214-2100",
+      "batch": "2100",
+      "status": "accept",
+      "amended": false,
+      "note": "預測提示可能完成的字，前綴線索清楚"
+    },
+    {
+      "senseId": "wrong side up:incorrect-side-facing-upward",
+      "questionId": "wrong-side-up-incorrect-side-facing-upward-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "電池接點、布料反面是正反朝上，不同於一般上下顛倒；四選項成立。"
+    },
+    {
+      "senseId": "ten to one:very-probably",
+      "questionId": "ten-to-one-very-probably-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "麵包排隊與雙胞胎慣例都屬強推測；改成更典型的句首搭配。"
+    },
+    {
+      "senseId": "so far as it goes:adequate-within-a-limited-scope",
+      "questionId": "so-far-as-it-goes-adequate-within-a-limited-scope-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "報告與教材確實涵蓋有限；排除「從頭到尾皆正確」也可與有限涵蓋同時成立的讀法。"
+    },
+    {
+      "senseId": "of all things:expressing-surprise-at-a-detail",
+      "questionId": "of-all-things-expressing-surprise-at-a-detail-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "雨傘和橡皮雞例清楚，補明 M 存貨出乎意料。"
+    },
+    {
+      "senseId": "be right with you:attend-to-someone-very-soon",
+      "questionId": "be-right-with-you-attend-to-someone-very-soon-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "接待電話及找簽到表情境明確；不用「理會」描述待客。"
+    },
+    {
+      "senseId": "monkey business:fooling-around-or-causing-trouble",
+      "questionId": "monkey-business-fooling-around-or-causing-trouble-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "球隊與交通惡作劇自然；修飾 fake alarms 敘述。"
+    },
+    {
+      "senseId": "in words of one syllable:in-very-simple-language",
+      "questionId": "in-words-of-one-syllable-in-very-simple-language-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "會計縮寫與小孩分類明確要求簡單字；和小聲與字母排序不同。"
+    },
+    {
+      "senseId": "over and above:in-addition-to",
+      "questionId": "over-and-above-in-addition-to-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "租金／園藝或書本及運費都明示額外加一項。"
+    },
+    {
+      "senseId": "good and ready:completely-ready-on-ones-own-terms",
+      "questionId": "good-and-ready-completely-ready-on-ones-own-terms-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "壁畫不是「開幕」，保留等自己完全準備；開車檢查清楚。"
+    },
+    {
+      "senseId": "a leg up:help-that-provides-an-advantage",
+      "questionId": "a-leg-up-help-that-provides-an-advantage-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "提早用工作室和懂兩種語言都是起步優勢；截止日沒改動。"
+    },
+    {
+      "senseId": "the right way round:in-the-correct-orientation",
+      "questionId": "the-right-way-round-in-the-correct-orientation-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "濾網及正極是安裝朝向，不只是 right side up 的一般上下；例牌箭頭方向說明廣度。"
+    },
+    {
+      "senseId": "something of a:a-person-or-thing-to-some-degree",
+      "questionId": "something-of-a-a-person-or-thing-to-some-degree-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "兼任在地嚮導與候診室有書都只是類似，不是取代。"
+    },
+    {
+      "senseId": "and such:and-other-similar-things",
+      "questionId": "and-such-and-other-similar-things-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "M 原句也能放「別的沒有」，補實際還裝了相關物品。"
+    },
+    {
+      "senseId": "built to last:constructed-to-remain-in-use-a-long-time",
+      "questionId": "built-to-last-constructed-to-remain-in-use-a-long-time-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "戶外椅和木箱長時間使用；修順鉸鏈與每日裝卸譯文。"
+    },
+    {
+      "senseId": "earn its keep:justify-cost-through-usefulness",
+      "questionId": "earn-its-keep-justify-cost-through-usefulness-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "印刷產出與廚房實用性都用工作量／空間衡量值不值得留。"
+    },
+    {
+      "senseId": "in the wrong:responsible-for-an-error-or-fault",
+      "questionId": "in-the-wrong-responsible-for-an-error-or-fault-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "通行權與擅用帳號都已證實誰有錯；不假設說話者性別。"
+    },
+    {
+      "senseId": "past caring:no-longer-concerned-because-of-fatigue-or-frustration",
+      "questionId": "past-caring-no-longer-concerned-because-of-fatigue-or-frustration-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "升等和壁紙都因疲憊而漠不關心；排除其他選項的連接不足，直接加不再想知道。"
+    },
+    {
+      "senseId": "working copy:version-used-for-ongoing-edits",
+      "questionId": "working-copy-version-used-for-ongoing-edits-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "保留簽名本，另一份可修改；空白範本或唯讀都做不到。"
+    },
+    {
+      "senseId": "read-only copy:copy-that-cannot-be-edited",
+      "questionId": "read-only-copy-copy-that-cannot-be-edited-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "地圖標記和數字都可看、不能修改，與工作用副本不同。"
+    },
+    {
+      "senseId": "blank form:form-with-no-information-filled-in",
+      "questionId": "blank-form-form-with-no-information-filled-in-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "需要沒填資料的表讓申請者自行填；M 補正替換目的。"
+    },
+    {
+      "senseId": "have had it up to here:be-completely-fed-up-with-something",
+      "questionId": "have-had-it-up-to-here-be-completely-fed-up-with-something-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "卡紙及樓上噪音到忍耐極限；M 明示不願再忍。"
+    },
+    {
+      "senseId": "all mouth:boastful-without-action",
+      "questionId": "all-mouth-boastful-without-action-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": false,
+      "note": "承包商不丈量與半年不修門，強調只講不做。"
+    },
+    {
+      "senseId": "training buddy:peer-who-helps-a-new-trainee",
+      "questionId": "training-buddy-peer-who-helps-a-new-trainee-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "咖啡店同事可能只是偶然教，補經主管安排搭班帶教。"
+    },
+    {
+      "senseId": "opening shift:work-shift-that-starts-business-for-the-day",
+      "questionId": "opening-shift-work-shift-that-starts-business-for-the-day-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "開店前準備清楚；把開店班擬人化的譯文改成上開店班的同事。"
+    },
+    {
+      "senseId": "closing shift:work-shift-that-finishes-business-for-the-day",
+      "questionId": "closing-shift-work-shift-that-finishes-business-for-the-day-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "打烊鎖門與清烤盤明確；empty the till 是取出款項而不一定清點。"
+    },
+    {
+      "senseId": "practice round:non-counting-round-to-learn-or-prepare",
+      "questionId": "practice-round-non-counting-round-to-learn-or-prepare-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "試規則與試搶答器都不計分；修「沒有平手才進行」歧義。"
+    },
+    {
+      "senseId": "sample answer:example-of-a-possible-answer",
+      "questionId": "sample-answer-example-of-a-possible-answer-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "題目旁與面試回答展示一種答法；修改「範例示範」疊字。"
+    },
+    {
+      "senseId": "staff room:room-for-staff-to-work-or-take-breaks",
+      "questionId": "staff-room-room-for-staff-to-work-or-take-breaks-20261214-2130",
+      "batch": "2130",
+      "status": "accept",
+      "amended": true,
+      "note": "學校及一般職場都有合理語境，明示休息專區排除庫房。"
+    },
+    {
+      "senseId": "bus timetable:published-list-of-bus-departure-times",
+      "questionId": "bus-timetable-published-list-of-bus-departure-times-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": false,
+      "note": "末班發車與到站各自測時刻表；與既有動作片語 check the bus schedule 有交集但不是同一名詞卡。"
+    },
+    {
+      "senseId": "driving range:place-for-practicing-golf-shots",
+      "questionId": "driving-range-place-for-practicing-golf-shots-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "揮桿與距離標記清楚；改租球及補遠距，第二題換情境免貼近例句。"
+    },
+    {
+      "senseId": "trail entrance:place-where-a-trail-begins",
+      "questionId": "trail-entrance-place-where-a-trail-begins-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "入口是路線實際開始，野餐涼亭原題也可能放地圖；補物理位置線索。"
+    },
+    {
+      "senseId": "roadside assistance:help-for-a-vehicle-breakdown-away-from-home",
+      "questionId": "roadside-assistance-help-for-a-vehicle-breakdown-away-from-home-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "拖吊與接電兩種救援；修句中的旅遊廂型車及接電設備。"
+    },
+    {
+      "senseId": "turning circle:diameter-of-smallest-circle-vehicle-can-turn-in",
+      "questionId": "turning-circle-diameter-of-smallest-circle-vehicle-can-turn-in-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "迴轉直徑不是已教迴轉半徑；改 wider 並明示直徑。"
+    },
+    {
+      "senseId": "traffic island:raised-divider-apart-from-traffic-lanes",
+      "questionId": "traffic-island-raised-divider-apart-from-traffic-lanes-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "路中央抬高停留區排除路肩；修較生硬的高起與跨越譯文。"
+    },
+    {
+      "senseId": "raised crossing:pedestrian-crossing-raised-above-road-level",
+      "questionId": "raised-crossing-pedestrian-crossing-raised-above-road-level-20261214-2200",
+      "batch": "2200",
+      "status": "hold",
+      "note": "有標線的行穿道也可能是抬升式；兩題明說實體抬高並加 only 對照概念，但選項標籤不能改。  因 painted crosswalk 可同時正確，嚴格保留選項下 hold，等待上層裁定。"
+    },
+    {
+      "senseId": "tow-away zone:area-where-improperly-parked-vehicles-may-be-towed",
+      "questionId": "tow-away-zone-area-where-improperly-parked-vehicles-may-be-towed-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "停錯地方可能被拖吊但其他車區也會拖車；第一題加告示明示。"
+    },
+    {
+      "senseId": "visitor parking permit:authorization-to-park-as-a-guest",
+      "questionId": "visitor-parking-permit-authorization-to-park-as-a-guest-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "訪友不必然停車；第一題明示訪客車位與擋風玻璃。"
+    },
+    {
+      "senseId": "passing place:roadside-widening-where-vehicles-can-pass-on-narrow-road",
+      "questionId": "passing-place-roadside-widening-where-vehicles-can-pass-on-narrow-road-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": false,
+      "note": "英式會車處，兩車相向且路面局部加寬，與超車道有清楚區辨。"
+    },
+    {
+      "senseId": "temporary speed restriction:reduced-speed-limit-applying-for-a-limited-period",
+      "questionId": "temporary-speed-restriction-reduced-speed-limit-applying-for-a-limited-period-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "施工與檢查都明示暫時，修原文推論施工完成時點及標線待乾較牽強例。"
+    },
+    {
+      "senseId": "bus gate:point-on-a-road-where-only-authorized-vehicles-may-pass",
+      "questionId": "bus-gate-point-on-a-road-where-only-authorized-vehicles-may-pass-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "公車可通過但私家車不行；第一題改成明示限制且修下一路口轉向。"
+    },
+    {
+      "senseId": "leading pedestrian interval:signal-phase-giving-pedestrians-a-head-start-before-cars",
+      "questionId": "leading-pedestrian-interval-signal-phase-giving-pedestrians-a-head-start-before-cars-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "行人先起步不是清道；譯名採臺灣可理解的早開時相，改 parallel drivers 語序。"
+    },
+    {
+      "senseId": "yield marking:road-marking-indicating-a-point-to-give-way",
+      "questionId": "yield-marking-road-marking-indicating-a-point-to-give-way-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "第一題補畫在地上的三角形，明示讓環內車流；第二題足夠。"
+    },
+    {
+      "senseId": "parklet:small-public-space-converted-from-roadside-parking",
+      "questionId": "parklet-small-public-space-converted-from-roadside-parking-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "路邊停車格改公眾座位，可排除私人露台；避免市府自己停車的誤讀。"
+    },
+    {
+      "senseId": "curb extension:sidewalk-projecting-out-into-the-road-near-a-crossing",
+      "questionId": "curb-extension-sidewalk-projecting-out-into-the-road-near-a-crossing-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": false,
+      "note": "人行道由路緣外推而非中央島；兩題區辨高差與水平延伸。"
+    },
+    {
+      "senseId": "press stud:fastener-that-closes-when-two-halves-are-pressed-together",
+      "questionId": "press-stud-fastener-that-closes-when-two-halves-are-pressed-together-20261214-2200",
+      "batch": "2200",
+      "status": "hold",
+      "note": "已核對 QA2100 實際詞庫 snap fastener:press-stud，同一按壓卡合扣件；英式詞彙適合日後作同卡別名，不新增。"
+    },
+    {
+      "senseId": "bread tie:small-tie-used-to-close-a-bread-bag",
+      "questionId": "bread-tie-small-tie-used-to-close-a-bread-bag-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "細鐵絲可扭與硬扣片不同；前題把 open the loaf 改為拆開袋口。"
+    },
+    {
+      "senseId": "reroute a bus:send-a-bus-along-a-different-route",
+      "questionId": "reroute-a-bus-send-a-bus-along-a-different-route-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "改經另一條街且保留兩端站牌，排除停駛；中文地名與公交詞稍修。"
+    },
+    {
+      "senseId": "bus bunching:buses-on-the-same-route-arriving-together-instead-of-spaced-apart",
+      "questionId": "bus-bunching-buses-on-the-same-route-arriving-together-instead-of-spaced-apart-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "同路線車擠成串非停駛；修 caught it 至 caught up with it。"
+    },
+    {
+      "senseId": "deadhead mileage:distance-traveled-by-transit-vehicles-out-of-passenger-service",
+      "questionId": "deadhead-mileage-distance-traveled-by-transit-vehicles-out-of-passenger-service-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "回車庫與開出車庫都無載客服務；修解析誤寫廂車。"
+    },
+    {
+      "senseId": "headway adherence:consistency-of-actual-spacing-with-target-spacing-between-transit-vehicles",
+      "questionId": "headway-adherence-consistency-of-actual-spacing-with-target-spacing-between-transit-vehicles-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "實際班距與目標對照，和行車時間及路線涵蓋不同；臺灣中文稍順。"
+    },
+    {
+      "senseId": "two-hour parking:parking-limited-to-two-hours",
+      "questionId": "two-hour-parking-parking-limited-to-two-hours-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "吃飯停多久原題可能不足以區辨十五分鐘，補精確期限；兩小時是組合形式，待語料別名檢查不重複則保留。"
+    },
+    {
+      "senseId": "reusable ticket:ticket-kept-for-more-than-one-use",
+      "questionId": "reusable-ticket-ticket-kept-for-more-than-one-use-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "票卡重複加值有實義，第一題把新的入場紀錄明確改為再購的入場次數。"
+    },
+    {
+      "senseId": "a case of mistaken identity:situation-where-someone-is-taken-for-another-person",
+      "questionId": "a-case-of-mistaken-identity-situation-where-someone-is-taken-for-another-person-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "認錯識別證或外套的人，選項可分；長例改成不是重複訂位歧義。"
+    },
+    {
+      "senseId": "smooth the way:remove-difficulties-before-something-happens",
+      "questionId": "smooth-the-way-remove-difficulties-before-something-happens-20261214-2200",
+      "batch": "2200",
+      "status": "accept",
+      "amended": true,
+      "note": "事前排障是實義，修不自然 helped ... for a much clearer parent meeting。"
+    },
+    {
+      "senseId": "guest towel:towel-set-out-for-visitors",
+      "questionId": "guest-towel-towel-set-out-for-visitors-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "兩例分別是為訪客備毛巾與避免同廚房布巾混用，義項與一般 hand towel 不同。理解題原只指著洗手台旁，擦碗布也可能在那裡而且能擦手；加入專屬訪客和經常替換的線索。克漏字已明說預留給訪客，不動。"
+    },
+    {
+      "senseId": "with open arms:in-a-warm-and-welcoming-manner",
+      "questionId": "with-open-arms-in-a-warm-and-welcoming-manner-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "兩例的迎接和重聚可譯為熱情接納；原題邀請入座也可能只是客套，增加明確熱情線索，兩題採不同情境動作，錯選解析隨題改。"
+    },
+    {
+      "senseId": "on your doorstep:very-near-where-you-live",
+      "questionId": "on-your-doorstep-very-near-where-you-live-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": false,
+      "note": "兩例用 on our doorstep，示範可變所有格；理解題明說隔一條街，克漏字明說走一段路，排除 at your front door 的字面位置。與位置接近的一般說法不同，不另改。"
+    },
+    {
+      "senseId": "part company:separate-and-go-different-ways",
+      "questionId": "part-company-separate-and-go-different-ways-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": false,
+      "note": "午飯後分開與橋邊改走河岸均是物理分開，非關係破裂；岔路分兩地和結束導覽後各自走都排除繼續同行、互換和和解。保留。"
+    },
+    {
+      "senseId": "the run of the house:freedom-to-use-the-whole-home",
+      "questionId": "the-run-of-the-house-freedom-to-use-the-whole-home-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": false,
+      "note": "兩例的屋主授意及借用客廳廚房說明自由使用，並不轉讓所有權；看電視和自由走各房間是兩種不同題面，排除只有一間房、門禁、購屋權。"
+    },
+    {
+      "senseId": "leave someone to it:let-someone-continue-without-interruption",
+      "questionId": "leave-someone-to-it-let-someone-continue-without-interruption-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "短例、長例皆示範變換受詞；理解題原 they 沒有明示指誰，改為明確先提有人已會操作，再考一般原則。修車的克漏字有對方可自理及不在旁干擾兩層線索。"
+    },
+    {
+      "senseId": "give something house room:allow-an-object-into-ones-home",
+      "questionId": "give-something-house-room-allow-an-object-into-ones-home-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "兩例都吻合英式否定構式。改克漏字的美式庭院拍賣搭配為英式 car boot sale，並說清楚免費小物還是不能帶回家；理解題有擺放空間與收留條件。"
+    },
+    {
+      "senseId": "keep open house:give-friends-a-standing-welcome",
+      "questionId": "keep-open-house-give-friends-a-standing-welcome-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "有別於既有 open house 看房／開放參觀；兩例分別是週日及學生時期鄰居週末不需邀請即可上門。星期五題原英文未指暑假，改中譯；兩題錯項各自區分。"
+    },
+    {
+      "senseId": "shoe tray:tray-for-catching-water-and-mud-from-shoes",
+      "questionId": "shoe-tray-tray-for-catching-water-and-mud-from-shoes-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "靴子放在承盤、雨雪泥水接住例皆對，長例的再拖一次可改成一句臺灣自然語氣；理解題加入有底有邊，可排除也放得進去的網格鞋架。克漏字已明示攔滴水。"
+    },
+    {
+      "senseId": "gift bag:bag-for-holding-and-presenting-a-gift",
+      "questionId": "gift-bag-bag-for-holding-and-presenting-a-gift-20261214-2230",
+      "batch": "2230",
+      "status": "accept",
+      "amended": true,
+      "note": "短例再利用禮品袋，長例去除盒子用薄紙包杯子；理解題實際把物品放入、克漏字把圍巾裝進帶祝福的袋內，兩題的三個干擾皆不能當容器。短譯修自然。"
+    }
+  ],
+  "deploy": false,
+  "totals": {
+    "senses": 22530,
+    "questions": 45548,
+    "heads": 19457
+  }
+}
