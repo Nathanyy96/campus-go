@@ -1,0 +1,675 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "senses": {
+    "study": [
+      {
+        "id": "normal:main",
+        "index": 0,
+        "before": [
+          "The schedule is back to normal.",
+          "時程恢復正常。"
+        ],
+        "after": [
+          "The library is open during normal hours today.",
+          "圖書館今天照平常的時間開放。"
+        ],
+        "reason": "原句 normal 是介系詞 to 的受詞；此義標為形容詞，改為直接修飾 hours。片語 back to normal 不變。"
+      },
+      {
+        "id": "negative:below-zero",
+        "index": 1,
+        "before": [
+          "The displayed value was negative because the device uses zero as the reference point at the top of the scale.",
+          "顯示值是負的，因為該裝置以刻度頂端的零作為基準。"
+        ],
+        "after": [
+          "The team recorded a negative temperature at the hilltop shelter when the sensor showed four degrees below zero.",
+          "山頂避難屋的感測器顯示零下四度，團隊因此記錄到低於零度的氣溫。"
+        ],
+        "reason": "以零下四度直接解釋負值；零點畫在刻度哪裡，本身不能證明讀值為負。"
+      }
+    ],
+    "gloss": [
+      {
+        "id": "northern:main",
+        "before": "北部的；向北的",
+        "after": "北部的；位於北方的",
+        "reason": "northern 表示地理位置、來源或關聯；向北的容易被理解為移動方向。"
+      }
+    ]
+  },
+  "out": [
+    {
+      "id": "only kidding:clarify-that-comment-was-a-joke",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "39d133cd960038e920a17fc6aca0853fd94915a5210adc91a179207b7ee2e78f",
+      "after": {
+        "sentence": "Ravi claimed he was taking over the town. When his sister frowned, he told her he was ___ and put the toy crown back in the school play's costume box.",
+        "translation": "拉維說自己要接管整座城。妹妹一皺眉，他就說自己只是在開玩笑，並把玩具皇冠放回學校話劇的服裝箱。",
+        "reason": "玩具皇冠只是話劇道具；他見妹妹當真，立刻澄清自己在開玩笑。",
+        "reviewedOptions": [
+          [
+            "completely serious",
+            "完全認真的"
+          ],
+          [
+            "making a firm promise",
+            "在做鄭重承諾"
+          ],
+          [
+            "giving official notice",
+            "正式通知"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "completely serious",
+            "完全認真的",
+            "他把皇冠放回戲服箱，並沒有真的要接管這座城。"
+          ],
+          [
+            "making a firm promise",
+            "在做鄭重承諾",
+            "他在收回玩笑話，不是在承諾履行什麼。"
+          ],
+          [
+            "giving official notice",
+            "正式通知",
+            "這是兄妹的玩笑，不是發給居民的正式公告。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "public holiday hours:adjusted-hours-for-a-holiday",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "75d12af4a4f6df6dd19e8090199772ae17a3ca42f3d16be7d0d1374eb357ba03",
+      "after": {
+        "sentence": "Monday is a national holiday. Before you head to the library that day, check its ___ to see when it will open.",
+        "translation": "星期一是國定假日。當天去圖書館之前，先查一下國定假日的開放時間，才知道幾點開門。",
+        "reason": "星期一雖是平日，但這次是國定假日，要查當天適用的假日開放時間。",
+        "reviewedOptions": [
+          [
+            "weekday hours",
+            "平日開放時間"
+          ],
+          [
+            "standard Saturday hours",
+            "一般星期六的時間"
+          ],
+          [
+            "staff break times",
+            "員工休息時間"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "weekday hours",
+            "平日開放時間",
+            "國定假日不一定按一般星期一的時段開放。"
+          ],
+          [
+            "standard Saturday hours",
+            "一般星期六的時間",
+            "要去的那一天是星期一，不是星期六。"
+          ],
+          [
+            "staff break times",
+            "員工休息時間",
+            "員工休息的時間不能告訴你圖書館當天幾點對外開放。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a change of clothes:a-spare-set-of-clothes-to-wear-instead",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0a77c696f899d47bab7095f9cb38afadb5505782583aa15345a5097be5202759",
+      "after": {
+        "sentence": "After the fun run, my shirt and shorts were both soaking wet. I was glad I had brought ___ so I could put on something dry.",
+        "translation": "趣味路跑後，我的上衣和短褲都濕透了。還好我帶了一套替換衣服，可以換上乾的。",
+        "reason": "上衣和短褲都濕了，帶備用的一套衣服才有乾衣服可換。",
+        "reviewedOptions": [
+          [
+            "a sleeping bag",
+            "睡袋"
+          ],
+          [
+            "another ticket",
+            "另一張票"
+          ],
+          [
+            "a spare towel only",
+            "只有一條備用毛巾"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "a sleeping bag",
+            "睡袋",
+            "睡袋用來睡覺，不是可換穿的乾衣物。"
+          ],
+          [
+            "another ticket",
+            "另一張票",
+            "多一張票不能讓你換掉濕透的上衣和短褲。"
+          ],
+          [
+            "a spare towel only",
+            "只有一條備用毛巾",
+            "毛巾可以擦乾身體，但不能代替換穿的上衣和短褲。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "off:away-from-duty",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "40b1deaf71fad4697ed768de2d8eedfe994130b1a9071c94af3a60c571448bbc",
+      "after": {
+        "sentence": "Jo is ___ today: she isn't scheduled for a shift, has no customers booked, and doesn't have to answer any work calls. She’ll be back tomorrow.",
+        "translation": "喬今天休假：沒有排班，沒排客人，也不用接工作電話。她明天才回來上班。",
+        "reason": "沒有排班、預約或待命責任，表示喬今天不當班。",
+        "reviewedOptions": [
+          [
+            "on duty",
+            "值勤中"
+          ],
+          [
+            "on call",
+            "待命中"
+          ],
+          [
+            "booked",
+            "預約已滿的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "on duty",
+            "值勤中",
+            "值勤表示有當班責任，但喬今天沒排班。"
+          ],
+          [
+            "on call",
+            "待命中",
+            "待命表示必須準備好接工作電話或回應召喚，喬今天不用。"
+          ],
+          [
+            "booked",
+            "預約已滿的",
+            "她今天沒有接任何客人的預約，不是行程已被約滿。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "often:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7bfd32beec3dd83e63cf558a2c2e372e486008952c63e9155bacc24b176c9cc2",
+      "after": {
+        "sentence": "I ___ water the basil in summer, usually five mornings a week.",
+        "translation": "夏天我常幫羅勒澆水，一週通常有五個早上會澆。",
+        "reason": "一週通常澆五次，表示經常做這件事。",
+        "reviewedOptions": [
+          [
+            "rarely",
+            "很少"
+          ],
+          [
+            "never",
+            "從不"
+          ],
+          [
+            "seldom",
+            "少有"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "rarely",
+            "很少",
+            "一週通常五個早上會澆，不是很少澆。"
+          ],
+          [
+            "never",
+            "從不",
+            "每週都有澆水，所以不是從不澆。"
+          ],
+          [
+            "seldom",
+            "少有",
+            "「少有」不符合一週五次的規律頻率。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "once:as-soon-as",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "6a50114a5dac0552901ff5ab9bb8383b67fa3e620acaf500c718cc56815860e1",
+      "after": {
+        "sentence": "Wait for the judge’s final ruling before opening any envelope. ___ the judge has issued the ruling, open the next envelope immediately.",
+        "translation": "裁判公布最終判定前，先別拆任何信封。一公布判定，就立刻拆下一個信封。",
+        "reason": "裁判公布判定是明確的觸發點；要在公布後立刻拆封，不能提早或在公布過程中拆。",
+        "reviewedOptions": [
+          [
+            "although",
+            "雖然"
+          ],
+          [
+            "unless",
+            "除非"
+          ],
+          [
+            "while",
+            "正在……時"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "although",
+            "雖然",
+            "兩個動作是先後關係，不是用「雖然」表示反差。"
+          ],
+          [
+            "unless",
+            "除非",
+            "公布判定正是可以拆信封的條件，並不是阻止拆封的例外。"
+          ],
+          [
+            "while",
+            "正在……時",
+            "要等判定已經公布才能拆封，不是在裁判公布的同時拆。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "follow from:be-logical-result",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "97fb6721ec8a7213d63ac2fd673c01c1b2cfababca8e5629655a9b6d90d2fb31",
+      "after": {
+        "sentence": "The conclusion must ___ the attendance records: the count rose from ten to thirty after the schedule changed.",
+        "translation": "這個結論必須能從出席紀錄推得：改了時段後，人數從十人增加到三十人。",
+        "reason": "結論是從出席紀錄的具體變化推得。",
+        "reviewedOptions": [
+          [
+            "precede",
+            "先於"
+          ],
+          [
+            "rule out",
+            "排除"
+          ],
+          [
+            "replace",
+            "取代"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "precede",
+            "先於",
+            "結論是看了紀錄才下，不是早於紀錄"
+          ],
+          [
+            "rule out",
+            "排除",
+            "結論用記錄當證據，不是排除這些紀錄"
+          ],
+          [
+            "replace",
+            "取代",
+            "結論不取代紀錄，而要根據紀錄"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "follow from:be-logical-result",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "9ade92d74a30e2220552bd8d8229e62ccd4ed6438f43ffa8ec0036762e45d064",
+      "after": {
+        "sentence": "The recommendation should ___ what people reported in the survey, rather than contradict the findings.",
+        "translation": "建議應該從大家在調查中回報的內容推得，不該與結果相牴觸。",
+        "reason": "後面強調建議不能與調查矛盾，應由資料推導。",
+        "reviewedOptions": [
+          [
+            "precede",
+            "先於"
+          ],
+          [
+            "rule out",
+            "排除"
+          ],
+          [
+            "replace",
+            "取代"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "precede",
+            "先於",
+            "建議的依據是回報結果，而不是在結果之前"
+          ],
+          [
+            "rule out",
+            "排除",
+            "句意要求根據結果，不是排除結果"
+          ],
+          [
+            "replace",
+            "取代",
+            "提出建議不代表可拿建議代替回報"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "operation:surgical-procedure",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6e01251dbe9a48e5feeea877f661fc69dd40fe58221df2d89f5bb93196ffda90",
+      "after": {
+        "sentence": "The surgeon said the ___ to remove the damaged tissue had gone as planned.",
+        "translation": "外科醫師說，移除受損組織的手術依計畫完成。",
+        "reason": "移除受損組織是要施行的外科手術。",
+        "reviewedOptions": [
+          [
+            "interview",
+            "面試"
+          ],
+          [
+            "lecture",
+            "講座"
+          ],
+          [
+            "operation",
+            "運作；作業；行動"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "interview",
+            "面試",
+            "面試不會移除組織"
+          ],
+          [
+            "lecture",
+            "講座",
+            "講座是對聽眾說明，不是外科處置"
+          ],
+          [
+            "operation",
+            "運作；作業；行動",
+            "此處具體指外科醫師進行的手術，不是泛指任何作業"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "oppose:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a2075d9c42f564d73b1ad20553723b4b49b9224e8a77d04b4c22fc8fe2cc813a",
+      "after": {
+        "sentence": "Many parents still ___ the rule; their petition explicitly asks the school to withdraw it.",
+        "translation": "許多家長仍反對這條規定；他們在請願書上明確要求學校撤回。",
+        "reason": "請願明確請校方撤回，現在仍反對規定。",
+        "reviewedOptions": [
+          [
+            "endorse",
+            "支持"
+          ],
+          [
+            "welcome",
+            "歡迎"
+          ],
+          [
+            "ignore",
+            "忽視"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "endorse",
+            "支持",
+            "要求撤回不是支持規定"
+          ],
+          [
+            "welcome",
+            "歡迎",
+            "提出請願不是歡迎新規定"
+          ],
+          [
+            "ignore",
+            "忽視",
+            "主動提出請願不是忽視"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "outline:outer-shape",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2791a4ffe545937a0a13704b54e7a00fd3a114a3d44c9708167c6f3244df6949",
+      "after": {
+        "sentence": "We could see only the ___ of the trees through the fog.",
+        "translation": "霧中我們只能看見樹木的輪廓。",
+        "reason": "霧遮住樹的細節，但還能看出樹的外形，這個外緣叫輪廓。",
+        "reviewedOptions": [
+          [
+            "texture",
+            "質地"
+          ],
+          [
+            "occupant",
+            "住戶"
+          ],
+          [
+            "outline",
+            "大綱；概要"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "texture",
+            "質地",
+            "霧中看到的是模糊外形，不是能摸到或近看辨認的質地"
+          ],
+          [
+            "occupant",
+            "住戶",
+            "樹木不是有住戶的房間，此處是外形"
+          ],
+          [
+            "outline",
+            "大綱；概要",
+            "大綱是內容重點，這裡是眼睛看到的外輪廓"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "output:produce-signal",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "92965281352fd37b91f78607a866c5e40ec921b58e095e4897e7625258937c9a",
+      "after": {
+        "sentence": "The thermometer can ___ a number every second.",
+        "translation": "溫度計每秒能輸出一個數值。",
+        "reason": "溫度計把測得的數值送出來給人或裝置讀取，所以是輸出。",
+        "reviewedOptions": [
+          [
+            "receive",
+            "接收"
+          ],
+          [
+            "erase",
+            "刪除"
+          ],
+          [
+            "output",
+            "產量；輸出"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "receive",
+            "接收",
+            "數字是從溫度計送出來，不是由外界傳進去"
+          ],
+          [
+            "erase",
+            "刪除",
+            "題目說數字每秒由溫度計送出來，不是在刪除"
+          ],
+          [
+            "output",
+            "產量；輸出",
+            "can 後面要接動詞，這裡不是產量或輸出的結果這個名詞"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "outside:beyond-scope",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "243cbd6cbd342bea09f39e95d33acecafdf21a8f1173c98b77dfe9cfc6676f9e",
+      "after": {
+        "sentence": "That request is ___ the scope of this review.",
+        "translation": "那項要求不在這次審查範圍內。",
+        "reason": "要求不涵蓋在這次要審查的事項裡，outside 是範圍之外。",
+        "reviewedOptions": [
+          [
+            "within",
+            "在……之內"
+          ],
+          [
+            "throughout",
+            "遍及"
+          ],
+          [
+            "outside",
+            "在……外面；向外"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "within",
+            "在……之內",
+            "within 是在審查範圍內，與題意相反"
+          ],
+          [
+            "throughout",
+            "遍及",
+            "throughout 是遍及各處或各部分，不是超出範圍"
+          ],
+          [
+            "outside",
+            "在……外面；向外",
+            "此處的 scope 是抽象範圍，不是人站到室外"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parallel:similarity",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "45810ac8f4b79be75bac57cd4e8bbba3a9a516c35a761ed3fa9773697b73bc39",
+      "after": {
+        "sentence": "The curator drew a ___ between two neighborhoods: in each, residents had turned an empty lot into a shared garden.",
+        "translation": "策展人指出兩個街區的相似之處：兩地居民都把一塊空地變成了共享花園。",
+        "reason": "draw a parallel between A and B 表示指出兩者的相似點。此處是兩個街區的居民都把空地改成了共享花園。",
+        "reviewedOptions": [
+          [
+            "boundary",
+            "邊界"
+          ],
+          [
+            "distinction",
+            "區別"
+          ],
+          [
+            "parallel",
+            "與……類似；走向或發展相互對應"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "boundary",
+            "邊界",
+            "boundary 是界線，這裡沒有在畫兩地的分界。"
+          ],
+          [
+            "distinction",
+            "區別",
+            "distinction 指差異，但這裡是在指出兩地都做了同樣的事。"
+          ],
+          [
+            "parallel",
+            "與……類似；走向或發展相互對應",
+            "「與……類似」是描述相似關係的用法；draw a 後面要用名詞，指一個具體的相似點。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "northern:main",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0ef32a2a4dddcc35f3dacef211ad338a10e2c4b8dcdf03fc8d46bef9586bd449",
+      "after": {
+        "sentence": "The ___ section of the trail begins at North Point, due north of the lake; the other section stays on its south side.",
+        "translation": "步道北段從湖正北方的北角開始，另一段則沿著湖的南側。",
+        "reason": "due north 指正北方，與湖的南側是同一條南北軸上的相反方向。",
+        "optionFeedback": [
+          [
+            "southern",
+            "南部的",
+            "這段從湖的正北方開始；在南側的是另一段。"
+          ],
+          [
+            "eastern",
+            "東部的",
+            "題幹說的是湖的正北方，不是日出方向的東側。"
+          ],
+          [
+            "western",
+            "西部的",
+            "起點在湖的正北方，不在西側。"
+          ]
+        ],
+        "reviewedOptions": [
+          [
+            "southern",
+            "南部的"
+          ],
+          [
+            "eastern",
+            "東部的"
+          ],
+          [
+            "western",
+            "西部的"
+          ]
+        ]
+      }
+    }
+  ]
+}
