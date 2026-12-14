@@ -1,0 +1,503 @@
+{
+  "approvedBase": "0ddeafe8532fcc74f6baacffc60f7381861d8846",
+  "sourceCommits": {
+    "Q0700": "6dc8610d33475fcd5f459b00e74b05a2a36487a9",
+    "Q0730": "42ccf4e0b5fd4ab0f2bc1d9741cb13a6ca65c5cc",
+    "Q0800": "95f9f45411120cdec2e886b8e1f6a018c88b90a7",
+    "Q0830": "03064cff0e813452a22010fb570e0680747f684c",
+    "E0744": "5d99066998433fc28db943bb31c5ef6c0dc6f33d",
+    "E0814": "49c4efb9f41d485c2da805a1f8438d0c8d587690"
+  },
+  "accepted": 57,
+  "held": 18,
+  "newSenses": 38,
+  "decisions": [
+    {
+      "batch": "0700",
+      "id": "in hand:under-control-or-already-being-handled",
+      "decision": "amended",
+      "reason": "兩題分別用司機改送與清潔團隊封區拖地，說明事已受控，並非暫停、排隊或失控；修走廊不是被掌控的實物，而是清潔工作已有人處理。"
+    },
+    {
+      "batch": "0700",
+      "id": "all present and correct:everyone-or-everything-is-there-and-as-expected",
+      "decision": "amended",
+      "reason": "鑰匙逐把核對及志工按名點到都支持齊全無誤；兩例自然；改正 C 理由的『應到』不是實際出席。"
+    },
+    {
+      "batch": "0700",
+      "id": "at the end of the day:after-considering-what-matters-most",
+      "decision": "amended",
+      "reason": "兩例與兩題均引出權衡後重要的一點；M 還明示早上十點，避免誤當傍晚，補 C 在午餐前決定也排除打烊。"
+    },
+    {
+      "batch": "0700",
+      "id": "bread",
+      "decision": "amended",
+      "reason": "麵包片夾生菜及成條出爐都能區辨；M 翻譯改善食物動作順序，不以番茄的分類當排除水果理由。"
+    },
+    {
+      "batch": "0700",
+      "id": "key",
+      "decision": "amended",
+      "reason": "鎖中轉動及備用齒形都指實體鑰匙；coins 有時用於硬幣槽但非該掣鎖；改小銀鑰匙的中文。"
+    },
+    {
+      "batch": "0700",
+      "id": "library",
+      "decision": "amended",
+      "reason": "限期借小說與閉館還書口均唯一；修正從會員借書的角色倒置。"
+    },
+    {
+      "batch": "0700",
+      "id": "forecast",
+      "decision": "amended",
+      "reason": "沿海明日風勢與霜凍都是天氣預報；going out on the water 可能搭船不是一定下水，改較自然語意。"
+    },
+    {
+      "batch": "0700",
+      "id": "describe",
+      "decision": "amended",
+      "reason": "冰箱音色和窗景都要求以言語描繪；rattle 宜譯震響或喀啦聲而非震動本身。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "temperature",
+      "decision": "accepted",
+      "reason": "溫度計與攝氏度明確排除重量、高度、長度；保持舊原題及詞條。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "confirm",
+      "decision": "accepted",
+      "reason": "實地查看包裹和電話查椅量都是核實；新情境理由與三個選項對得上。"
+    },
+    {
+      "batch": "0700",
+      "id": "instruction",
+      "decision": "amended",
+      "reason": "紙模型折角與箭頭、扣件組裝都是操作指示；台灣中文去『步驟指示』、改夾扣用詞。"
+    },
+    {
+      "batch": "0700",
+      "id": "terminal",
+      "decision": "amended",
+      "reason": "已核對 legacy terminal 為形容詞『末端的』，非交通名詞；M 終點、C 線段末端明確，將 drawn line 改 line segment 以免數學的 line 無終點。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "only just:happened-or-achieved-by-a-very-small-margin",
+      "decision": "amended",
+      "reason": "成功但只差一秒／踮腳才能碰到，與 almost 的未達成差異清楚；短例補終究趕上以免只譯成快錯過。"
+    },
+    {
+      "batch": "0730",
+      "id": "going spare:available-because-no-one-else-needs-it",
+      "decision": "amended",
+      "reason": "兩個例句都沒人在用，測試選項故障或預留；M 換新不排除舊帽損壞，補明確完好且無人留用；英式標籤置於語域。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "for a start:give-the-first-of-several-reasons",
+      "decision": "accepted",
+      "reason": "理由排序與後面省墨線索明確；固定用語可用在口語列出第一點，例譯自然。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "the other day:on-a-recent-unspecified-day",
+      "decision": "accepted",
+      "reason": "兩題 past tense 配不確定但近期日期皆唯一；本週較早不能誤說天天發生，保留。"
+    },
+    {
+      "batch": "0730",
+      "id": "likely",
+      "decision": "amended",
+      "reason": "列車長隊與店內庫存是機率而非必然，將 first train line 改成排隊候車的自然寫法。"
+    },
+    {
+      "batch": "0730",
+      "id": "share",
+      "decision": "amended",
+      "reason": "輪流共用充電器和廚房合義；keep 亦可共管充電器，理由以『輪流使用』核心而不是武斷所有權。"
+    },
+    {
+      "batch": "0730",
+      "id": "compromise",
+      "decision": "amended",
+      "reason": "兩組同意中午，以及花可固定價配送另計，均為折衷；原只說一方想固定價、另一方不確定要配送，不清楚原主張衝突，補條件。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "ingenious",
+      "decision": "accepted",
+      "reason": "改用舊內胎做墊圈、簡單快門模型有意外創意；clumsy/impractical 錯因要依成效和可實作，不是單憑材料。"
+    },
+    {
+      "batch": "0730",
+      "id": "impeccable",
+      "decision": "amended",
+      "reason": "線縫無瑕、庫存全吻合，對應無可挑剔；車縫改『縫工』，兩題理由皆與選項吻合。"
+    },
+    {
+      "batch": "0730",
+      "id": "unequivocal",
+      "decision": "amended",
+      "reason": "規則清楚可以同時只試行，M 補確定已生效，C no further approval 已排除 tentative。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "ambivalent",
+      "decision": "accepted",
+      "reason": "安全與眷戀的拉扯、薪水與陪家人的取捨，均非漠視或一致；對搭配有幫助。"
+    },
+    {
+      "batch": "0730",
+      "id": "superfluous",
+      "decision": "amended",
+      "reason": "重複欄位與箭頭重述構成不必要；C 僅箭頭在下不足以證明文字沒誤導，明說同方向。"
+    },
+    {
+      "batch": "0730",
+      "id": "adept",
+      "decision": "amended",
+      "reason": "安撫學生、穿細孔不散線都是實際掌握的技巧，不等於已知教學年資；M 修『安靜』與『緊張』證據認定。"
+    },
+    {
+      "batch": "0700/0730",
+      "id": "perceptive",
+      "decision": "accepted",
+      "reason": "孩子反應在父親走開、表演停頓帶出疏離；oblivious 通常形容人，舊選項可保留但理由區分觀察者與其評論。"
+    },
+    {
+      "batch": "0800",
+      "id": "just the ticket:exactly-what-is-needed",
+      "decision": "accepted-amended",
+      "reason": "M 的『矮到能放上臺面』不合理，調成可放在低層架下，說明恰合需求而非超乎預期；C 恰符合所有條件。兩句展示取暖與閱讀。"
+    },
+    {
+      "batch": "0800",
+      "id": "no great shakes:not-particularly-impressive",
+      "decision": "accepted-amended",
+      "reason": "保齡球及耳機覆蓋人的能力和產品表現。兩題有練習但表現差，不等於生疏，修改解析的錯誤推論。"
+    },
+    {
+      "batch": "0800",
+      "id": "off the back of:resulting-from-recent-success-or-event",
+      "decision": "accepted-amended",
+      "reason": "之前的成績帶來後續機會，兩題明示邀請方／飯店說法，排除相反因果；保持英式口語註記，避免把首演票房說成售罄。"
+    },
+    {
+      "batch": "0800",
+      "id": "make a beeline for:go-directly-toward-a-desired-place-or-thing",
+      "decision": "accepted-amended",
+      "reason": "貓走向有陽光的地毯與逛市集例自然；題目有不停下與立即轉向線索，去除凱性別假設。"
+    },
+    {
+      "batch": "0800",
+      "id": "under duress:because-of-coercion-or-threat",
+      "decision": "accepted-unchanged",
+      "reason": "簽名與被迫接受交易都有威脅及理解內容，明確排除誤簽和自願；英中均未把脅迫誤譯成單純緊張。"
+    },
+    {
+      "batch": "0800",
+      "id": "handful:person-or-task-difficult-to-manage",
+      "decision": "accepted-amended",
+      "reason": "幼兒追著跑和新班級爭執都符合難應付，也不是幫手；把『每次來』改回 the whole visit 的描述。"
+    },
+    {
+      "batch": "0800",
+      "id": "remedy:take-action-to-correct-a-problem",
+      "decision": "held",
+      "reason": "報表改正和止漏都切合動詞義；會改動舊 remedy:main 的第 4 項，這組一律保留不納入。"
+    },
+    {
+      "batch": "0800",
+      "id": "scrap:abandon-a-plan-or-project",
+      "decision": "accepted-amended",
+      "reason": "真的整案取消而非調整；C 不是具體說所有場次，而是方案撤掉，修解釋。"
+    },
+    {
+      "batch": "0800",
+      "id": "sheer:thin-enough-for-light-to-pass-through",
+      "decision": "held",
+      "reason": "三個同形義線索本來可辨，但 C 的 opaque 理由寫門廊，題面是桌上地圖，M 又誤寫陽光。新增時舊 sheer:main 第 4 項會改，這組擱置；重新審核時要對準尼龍下標籤和絲布下地圖。"
+    },
+    {
+      "batch": "0800",
+      "id": "tide:general-direction-of-public-feeling-or-events",
+      "decision": "held",
+      "reason": "民意數周轉向與支持率變化符合趨勢比喻；會改舊 tide:main 第四項，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "vest:give-someone-formal-power-or-responsibility",
+      "decision": "held",
+      "reason": "是章程正式授權，不是背心；signed vote 譯『由簽署的表決』不自然，建議後續改成『經簽署的表決決議』或另給明確表決情境。舊 vest 背心題第 4 項會改，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "payoff:secret-payment-to-obtain-favor",
+      "decision": "held",
+      "reason": "檢查員私下拿錢與承包商塞現金皆是賄賂，非合法規費。會改舊 payoff:main 第四項，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "convertible:able-to-be-changed-into-another-form",
+      "decision": "held",
+      "reason": "椅背放下和鉸鏈轉桌都是真實用途切換，不是一次性；會改敞篷車舊題第 4 項，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "restraint:device-that-secures-a-person-or-object",
+      "decision": "held",
+      "reason": "腰帶扣與固定設備推車指實體限制裝置，非克制情緒；會改自制舊題第 4 項，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "sheer:complete-emphasis-on-the-only-cause-or-extent",
+      "decision": "held",
+      "reason": "sheer luck / persistence 指單一原因或強度。即便只加入這個義項也會讓 sheer:main 新出現同形第四項，獨立擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "steep:price-or-fee-that-seems-unreasonably-high",
+      "decision": "held",
+      "reason": "比市價高三倍及 400 對 60 都足以指出過高；『通行費率』易讀成道路通行費，可改『一般行情』。會改陡坡及泡茶兩個舊題第 4 項且讓現有解析對不上，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "operative:person-who-works-as-an-agent-in-an-organization",
+      "decision": "held",
+      "reason": "競選幕僚及情報人員適用 agent 義，但用廣播劇中的『避開鏡頭』可理解是虛構情節而非真有鏡頭，仍建議重寫成場內事件。會改生效義舊題第 4 項，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "out front:outside-in-front-of-building",
+      "decision": "accepted-amended",
+      "reason": "門口的人行道、消防車在訪客入口外都給地點。原譯前後倒裝且『正對街必是正門』推論不成立，修正。"
+    },
+    {
+      "batch": "0800",
+      "id": "almost there:nearly-finished-with-a-task",
+      "decision": "held",
+      "reason": "畢業紀念冊及表演衣服都差最後一件事，與快到地點不同；原 yearbook 可依場景譯紀念冊。會改『接近目的地』舊題第 4 項而讓已有解析錯配，擱置。"
+    },
+    {
+      "batch": "0800",
+      "id": "beyond me:impossible-for-speaker-to-understand",
+      "decision": "accepted-amended",
+      "reason": "錄音重播仍不明白及試按鈕看圖，都是無法理解，不是同意或決定權。錄音應說『聽了』而非『重看』。"
+    },
+    {
+      "batch": "0830",
+      "id": "right side up:with-the-top-facing-up",
+      "decision": "accepted-amended",
+      "reason": "上蓋或 UP 標誌朝上、底部平放清楚區分顛倒／側放／傾斜；修正托盤題對 UP 標誌位置的口語說法。"
+    },
+    {
+      "batch": "0830",
+      "id": "leave blank:not-write-anything-in-a-space",
+      "decision": "accepted-amended",
+      "reason": "兩個表單情境都明確要求不留任何記號；保留可分離的 leave … blank，例句改掉櫃檯自己填寫的擬人用法。"
+    },
+    {
+      "batch": "0830",
+      "id": "down the middle:through-the-center-lengthwise",
+      "decision": "accepted-amended",
+      "reason": "等寬長條與全長中線清楚限定沿中心縱向；兩個題目的三個方向選項皆可排除；布面的劃線用「畫」。"
+    },
+    {
+      "batch": "0830",
+      "id": "fold over:bend-one-part-over-another-part",
+      "decision": "accepted-amended",
+      "reason": "兩題要求翻摺覆住印字或貼到背面，非抬高／單純壓平／剪去；將術語式中文改成自然的「沿著虛線把紙摺過去」。"
+    },
+    {
+      "batch": "0830",
+      "id": "stick down:fasten-by-attaching-with-adhesive",
+      "decision": "accepted-amended",
+      "reason": "翹角壓平、鬆脫邊緣上膠都是黏回去；撕／掀／剪都與動作相反，中文順譯。"
+    },
+    {
+      "batch": "0830",
+      "id": "feel for:try-to-find-something-by-touch",
+      "decision": "accepted-amended",
+      "reason": "走廊黑暗與視線停留在螢幕皆只能靠手觸摸；修正誤加第三人稱及「線纜」生硬用法。"
+    },
+    {
+      "batch": "0830",
+      "id": "tape up:seal-cover-or-join-with-tape",
+      "decision": "accepted-amended",
+      "reason": "箱蓋與資料夾裂口並非同用途；用膠帶固定有唯一可選；改正灰塵與煙塵混用、紙條量詞及膠帶的一段。"
+    },
+    {
+      "batch": "0830",
+      "id": "inside and out:both-inside-and-outside",
+      "decision": "accepted-amended",
+      "reason": "洗到所有角落和櫃門內隔板提供內外範圍；把誤稱盒子的櫃子和未提及上下之說修掉。"
+    },
+    {
+      "batch": "0830",
+      "id": "out of place:not-fitting-the-surroundings",
+      "decision": "accepted-amended",
+      "reason": "衣著不搭不是所在地錯誤且原兩題同樣禮服／戶外裝備，改做待客場合的言語風格對比，出現實體位置作錯項仍可辨認。"
+    },
+    {
+      "batch": "0830",
+      "id": "out of place:not-in-the-usual-correct-position",
+      "decision": "accepted-amended",
+      "reason": "第一題沿用長例句的墊片跑位，改作物理托盤／槽位；第二題磁鐵位置保持，區分不合場合。"
+    },
+    {
+      "batch": "0830",
+      "id": "level with:speak-honestly-about-something-difficult",
+      "decision": "accepted-amended",
+      "reason": "軟體錯誤與合約失誤都要說實話不是卸責；原回饋增添未出現的會計，修回實際情境。"
+    },
+    {
+      "batch": "0830",
+      "id": "square off:take-up-opposing-positions",
+      "decision": "accepted-amended",
+      "reason": "競賽決賽及公開交通辯論都是對立雙方直接交鋒；各錯項的務實理由獨立，修少量自然中文。"
+    },
+    {
+      "batch": "0830",
+      "id": "get a grip on:begin-to-understand-or-control-something",
+      "decision": "accepted-amended",
+      "reason": "帳單逐筆核對及以等候紀錄找延誤均要求了解／處理；與不管、失去掌握或猜測明確分開，改短例中文。"
+    },
+    {
+      "batch": "0830",
+      "id": "keep your feet on the ground:stay-practical-and-realistic",
+      "decision": "accepted-amended",
+      "reason": "得獎／關注無需得意忘形，兩題都是照條件和成本作務實決定；修正人物及沒有明說的「悄悄」。"
+    },
+    {
+      "batch": "0830",
+      "id": "not lift a finger:make-no-effort-to-help",
+      "decision": "accepted-amended",
+      "reason": "不出手協助義在搬箱及排椅兩例皆清楚；不添加題幹未說的志工要求和被請求情節。"
+    },
+    {
+      "batch": "0830",
+      "id": "act up:malfunction-or-work-unreliably",
+      "decision": "accepted-amended",
+      "reason": "售票機亂關及顯示器反覆黑畫面是原設備故障；兩個新義彼此從實際設備／人物線索區分。"
+    },
+    {
+      "batch": "0830",
+      "id": "act up:behave-badly-or-disrupt-an-activity",
+      "decision": "accepted-amended",
+      "reason": "兩題主詞皆為人物，亂丟紙團和吵鬧提示搗蛋；將第一題未出現的「不聽指示」和其他過度推論移除。"
+    },
+    {
+      "batch": "0830",
+      "id": "mold:fungus-growing-on-damp-food-or-surfaces",
+      "decision": "accepted-amended",
+      "reason": "食物／濕木條實長毛斑才是黴菌，不是粉屑沉積或鑄模；刪除未提到的冷藏資訊。BSL row 999。"
+    },
+    {
+      "batch": "0830",
+      "id": "sole:only-one-or-only-source",
+      "decision": "held",
+      "reason": "鞋底原題最後項 `collar／鞋口` 會替換為唯一的；保留舊題可視選項，不做釋義或結構補救。"
+    },
+    {
+      "batch": "0830",
+      "id": "trim:decorative-edge-or-border",
+      "decision": "held",
+      "reason": "舊修剪義最後項 `tear apart／撕成碎片` 會換成飾邊；保持舊題選項未變前，暫緩新名詞義。"
+    },
+    {
+      "batch": "0830",
+      "id": "rig:manipulate-a-process-to-produce-an-unfair-result",
+      "decision": "held",
+      "reason": "舊架設義最後項 `label／貼標籤` 會換成暗中操弄；舊答題選項穩定前暫緩。"
+    },
+    {
+      "batch": "0830",
+      "id": "bulk:size-or-mass-taking-up-space",
+      "decision": "accepted-amended",
+      "reason": "輕包裹卡洞和枕頭填滿抽屜同時排除重量及大部分義；後者說明不應宣稱塞不進對象。BSL row 182。"
+    },
+    {
+      "batch": "0830",
+      "id": "dip:a-small-brief-drop-in-an-amount",
+      "decision": "held",
+      "reason": "舊沾醬義最後項 `soak／浸泡` 會換成短暫小幅下降；保持過往題目實際可選意義前暫緩。"
+    },
+    {
+      "batch": "0830",
+      "id": "pin:small-pointed-piece-used-to-hold-or-fasten",
+      "decision": "held",
+      "reason": "舊固定義和歸責義的最後項都會被名詞新義替換，其原有解釋因此對不上實際選項。物件例句還須統一區分大頭針／圖釘／別針。"
+    },
+    {
+      "batch": "0830",
+      "id": "bracket:age-or-income-range-as-a-category",
+      "decision": "accepted-amended",
+      "reason": "年齡分組與訂單金額級距指同一數值區間義；修正年齡題拿金額解釋、以及訂單分類被誤寫顧客。BSL row 163。"
+    },
+    {
+      "batch": "0830",
+      "id": "beam:transmit-a-signal-or-program-to-a-place",
+      "decision": "accepted-amended",
+      "reason": "即時傳送辯論和無線節目前不是本地錄音、不是阻擋或橫樑；去除未出現的演出／小鎮。BSL row 137。"
+    },
+    {
+      "batch": "0830",
+      "id": "grip:handle-cover-designed-to-improve-holding",
+      "decision": "held",
+      "reason": "舊抓牢和抓地力至少兩題最後項改為握把，原題仍解釋抓地力／緊握；隨候選產生明確回饋錯配，暫緩。"
+    },
+    {
+      "batch": "0830",
+      "id": "plug:brief-public-promotion-for-something",
+      "decision": "held",
+      "reason": "會改舊 plug 四個意義的最後項；對宣傳動詞舊題，正解 `宣傳；打廣告` 和新錯項 `短暫宣傳；順帶幫某事打個廣告` 幾乎同義且錯項回饋仍描述塞子。真實桌面／觸控均重現，產品穩定選項映射前不得合併。"
+    },
+    {
+      "batch": "0830",
+      "id": "clip:a-steady-or-brisk-rate-of-progress",
+      "decision": "accepted-amended",
+      "reason": "以每小時件數和每分鐘一位顧客明示進行速率，不可能是停頓或影片；補自然收銀用語。BSL row 253。"
+    }
+  ],
+  "sourceChecks": [
+    [
+      "handful:person-or-task-difficult-to-manage",
+      732,
+      "handful"
+    ],
+    [
+      "scrap:abandon-a-plan-or-project",
+      1407,
+      "scrap"
+    ],
+    [
+      "mold:fungus-growing-on-damp-food-or-surfaces",
+      999,
+      "mold"
+    ],
+    [
+      "bulk:size-or-mass-taking-up-space",
+      182,
+      "bulk"
+    ],
+    [
+      "bracket:age-or-income-range-as-a-category",
+      163,
+      "bracket"
+    ],
+    [
+      "beam:transmit-a-signal-or-program-to-a-place",
+      137,
+      "beam"
+    ],
+    [
+      "clip:a-steady-or-brisk-rate-of-progress",
+      253,
+      "clip"
+    ]
+  ]
+}
