@@ -9,6 +9,8 @@ import {server} from './server.mjs';
 const html=await readFile(new URL('./index.html',import.meta.url),'utf8');
 const qaDec14=JSON.parse(await readFile(new URL('./editorial/reviews/20261214-0100.json',import.meta.url)));
 const qaDec14Accepted=qaDec14.filter(x=>x.status!=='held').length;
+const qaDec14Second=JSON.parse(await readFile(new URL('./editorial/reviews/20261214-0300.json',import.meta.url)));
+const qaDec14SecondAccepted=qaDec14Second.filter(x=>x.status!=='held').length;
 const script=html.split('<script type="module">')[1].split('</script>')[0].replace(/^import .*;$/gm,'');
 function run(extra, prior=null, scopedMath=Math){
   const nodes={app:{innerHTML:''},nav:{innerHTML:''}},handlers={};
@@ -18,7 +20,7 @@ function run(extra, prior=null, scopedMath=Math){
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
     (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
-test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted}&&groups.size===18551&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
+test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted+qaDec14SecondAccepted}&&groups.size===18589&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
 test('correct answers persist and unlock initial character',()=>assert.equal(run('go("practice");const w=words[0];for(const t of ["meaning","cloze"]){q={w,t,opts:[[w.word,w.zh],...w.other],chosen:null};answered=false;handlers.click({target:{closest:()=>({dataset:{answer:"0"}})}});}return state.correct===2&&mastered(w)&&state.unlocked.includes("S001-base")&&validate(JSON.parse(JSON.stringify(state))).correct===2;'),true));
 test('collection counts only existing index entries',()=>assert.equal(run('return roster.length===49&&roster.flatMap(c=>c.looks).length===75;'),true));
@@ -121,7 +123,7 @@ test('all audited questions render and grade both incorrect and correct selectio
     }
     return count;
   `);
-  assert.equal(n,42830+qaDec14Accepted*2);
+  assert.equal(n,42830+(qaDec14Accepted+qaDec14SecondAccepted)*2);
 });
 test('a second sense stays ungraded when answering, skipping or bookmarking the first',()=>{
   const result=run(`
@@ -1048,7 +1050,7 @@ test('2026-12-13 21:00 approved pairs explain the three visible distractors and 
     assert.deepEqual(opts[0],[w.word,w.zh],oldID);
   }
   assert.equal(rows.length,60);
-  assert.equal(questionCount-2*(49+qaDec14Accepted),42614+2*rows.filter(r=>r.status!=='held').length);
+  assert.equal(questionCount-2*(49+qaDec14Accepted+qaDec14SecondAccepted),42614+2*rows.filter(r=>r.status!=='held').length);
 });
 
 test('2026-12-13 23:00 every approved new mode has a unique answer and reasons for the visible options',async()=>{
@@ -1076,7 +1078,7 @@ test('2026-12-13 23:00 every approved new mode has a unique answer and reasons f
     const w=all.get(id),c=contexts(w)[0],opts=choicesFor(w,'meaning',c);
     assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'),id);
   }
-  assert.equal(questionCount,42732+2*(decisions.length+qaDec14Accepted));
+  assert.equal(questionCount-2*qaDec14SecondAccepted,42732+2*(decisions.length+qaDec14Accepted));
 });
 
 test('2026-12-14 01:00 audit adds only independently reviewed pairs and explains displayed choices',()=>{
@@ -1098,5 +1100,38 @@ test('2026-12-14 01:00 audit adds only independently reviewed pairs and explains
       assert.doesNotMatch(feedback,/若顯示|如果保留/,r.qid+' '+mode);
     }
   }
-  assert.equal(questionCount,42830+2*qaDec14Accepted);
+  assert.equal(questionCount-2*qaDec14SecondAccepted,42830+2*qaDec14Accepted);
+});
+
+test('2026-12-14 03:00 review admits only vetted pairs and explains displayed distractors',async()=>{
+  const all=new Map(words.map(w=>[senseKey(w),w]));
+  assert.equal(qaDec14Second.length,84);
+  assert.equal(qaDec14SecondAccepted,83);
+  assert.equal(questionCount,43410);
+  for(const r of qaDec14Second){
+    if(r.status==='held'){assert.ok(!all.has(r.senseId),r.senseId);continue;}
+    const w=all.get(r.senseId),c=w&&contexts(w).find(x=>x.pairId===r.qid);
+    assert.ok(c,r.qid);assert.equal(w.studyExamples.length,2,r.qid);
+    for(const mode of ['meaning','cloze']){
+      const o=choicesFor(w,mode,c), col=mode==='meaning'?1:0, item=c.quiz[mode];
+      assert.equal(item.sentence.split('___').length,2,r.qid);
+      assert.equal(new Set(o.map(x=>x[col])).size,4,r.qid);
+      assert.deepEqual(o.filter(x=>x[0]===w.word),[[w.word,w.zh]],r.qid);
+      for(let i=1;i<4;i++){
+        const replacement=mode==='meaning'&&o[i][1]!==c.other[i-1][1];
+        const label=replacement?'同詞另一義（'+o[i][1]+'）：':c.other[i-1][0]+'：';
+        assert.ok(item.reason.includes(label),r.qid+' '+mode+' '+label);
+      }
+    }
+  }
+  const guarded=JSON.parse(await readFile(new URL('./editorial/reviews/20261214-0300-older-visible-feedback.json',import.meta.url)));
+  assert.equal(guarded.length,7);
+  const expected=new Map(guarded.map(x=>[x.pairId,x.reason]));
+  for(const w of words)for(const c of contexts(w))if(expected.has(c.pairId)){
+    const opts=choicesFor(w,'meaning',c);
+    assert.equal(c.quiz.meaning.reason,expected.get(c.pairId));
+    assert.ok(c.quiz.meaning.reason.includes('同詞另一義（'+opts[3][1]+'）：'));
+    expected.delete(c.pairId);
+  }
+  assert.equal(expected.size,0);
 });

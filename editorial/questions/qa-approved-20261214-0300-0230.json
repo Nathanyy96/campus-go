@@ -1,0 +1,770 @@
+[
+  {
+    "id": "carry-transfer-a-digit-to-the-next-column-in-arithmetic-20261214-0230",
+    "senseId": "carry:transfer-a-digit-to-the-next-column-in-arithmetic",
+    "meaning": {
+      "sentence": "For this addition problem, seven plus five makes twelve. Write the two in the ones column and ___ the one, adding it once to the tens column.",
+      "translation": "這道加法題，七加五等於十二。先把二寫在個位，再把一進到十位，只加一次。",
+      "reason": "把個位相加超過十的部分帶到十位，這個動作叫 carry；其他選項：erase：一要移到十位納入計算，不是擦掉；leave：沒有把一留在個位，題幹要把它帶到下一欄；同詞另一義（搬運；提拿）：進位是把數值帶到較高位數，沒有提起或搬動實體物品。"
+    },
+    "cloze": {
+      "sentence": "If the tens add up to fourteen, write a four in that column and ___ the one, counting it once in the hundreds column.",
+      "translation": "如果十位相加得到十四，就在那欄寫四，再進一到百位；進上去的一只算一次。",
+      "reason": "十四個十可拆成一個百和四個十，因此要把一進到百位；其他選項：erase：一代表一個百，還要計入，不能擦掉；leave：把一留在十位欄會算錯，題幹要求在百位算進去；double：進位的一只在百位算一次，不能乘二。"
+    },
+    "other": [
+      [
+        "erase",
+        "擦掉"
+      ],
+      [
+        "leave",
+        "留下"
+      ],
+      [
+        "double",
+        "加倍；乘以二"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "clear-make-a-net-amount-of-money-after-costs-20261214-0230",
+    "senseId": "clear:make-a-net-amount-of-money-after-costs",
+    "meaning": {
+      "sentence": "Ticket sales have exceeded every expense for the concert, so the organizers expect to ___ about six hundred dollars in profit.",
+      "translation": "這場音樂會的門票收入超過了全部支出，所以主辦方估計會淨賺大約六百美元。",
+      "reason": "門票已付掉全部支出仍有餘額，空格指淨賺；其他選項：lose：收入已高於支出，不是虧損；owe：六百美元是支付費用後留下的利潤，不是還欠人的款項；同詞另一義（清除）：此處是在算扣除開銷後能賺到的金額，不是移除或清理物品。"
+    },
+    "cloze": {
+      "sentence": "The stall took in nine hundred dollars and paid two hundred for supplies, so it should ___ seven hundred dollars for the weekend after all expenses.",
+      "translation": "攤位週末收到九百美元，材料花了兩百美元，所以扣掉所有開銷應該淨賺七百美元。",
+      "reason": "九百收入扣掉兩百開銷，剩下七百淨收入；其他選項：lose：收入高於開銷，最後不是虧七百；owe：七百是扣除支出後留下的錢，不是欠別人的款項；borrow：不用另外借錢就有這七百，來源是營收扣掉開銷。"
+    },
+    "other": [
+      [
+        "lose",
+        "虧損"
+      ],
+      [
+        "owe",
+        "欠款"
+      ],
+      [
+        "borrow",
+        "借入"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "mark-stay-close-to-an-opponent-in-a-sport-20261214-0230",
+    "senseId": "mark:stay-close-to-an-opponent-in-a-sport",
+    "meaning": {
+      "sentence": "As long as the tall striker is near the goal, our tallest defender has to ___ her and deny her space to receive the ball.",
+      "translation": "只要那名高個子的前鋒靠近球門，我們最高的後衛就得盯防她，不讓她有空間接球。",
+      "reason": "後衛緊跟對手、不讓她接球，這是盯防；其他選項：substitute for：兩人仍在場上對抗，沒有人換下前鋒；pass to：後衛是在阻止對方接球，不會把球傳給她；同詞另一義（批改並評分（英式常用））：場上後衛要守住前鋒，不是在批改或給那名球員打分數。"
+    },
+    "cloze": {
+      "sentence": "After half-time, the coach told Jun to ___ their number nine so closely that the striker could barely turn when the ball came near.",
+      "translation": "中場休息後，教練叫俊緊盯對方九號，不讓那名前鋒在球靠近時有空間轉身。",
+      "reason": "要求近距離守住對方球員，這是貼身防守；其他選項：substitute for：俊要跟著對手防守，不是接替對方上場；pass to：盯住九號是防守，傳球給對手反而有利於他；cheer for：緊貼、限制對方轉身和替他加油相反。"
+    },
+    "other": [
+      [
+        "substitute for",
+        "替補"
+      ],
+      [
+        "pass to",
+        "傳球給"
+      ],
+      [
+        "cheer for",
+        "為……加油"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "print-printed-pattern-on-fabric-20261214-0230",
+    "senseId": "print:printed-pattern-on-fabric",
+    "meaning": {
+      "sentence": "The yellow ___ on this cotton scarf repeats a little bicycle from one end of the fabric to the other.",
+      "translation": "這條棉質圍巾上的黃色印花，是從布料一端到另一端反覆出現的小腳踏車圖案。",
+      "reason": "印在整片布上的重複圖樣，指布料印花；其他選項：seam：接縫是布片縫起來的線，不會是滿布的小腳踏車；button：鈕扣是五金或塑膠扣件，不是整片布上印出的圖樣；同詞另一義（印刷文字；版畫；沖印照片）：題目特別說棉質圍巾上的整片布反覆印著圖樣，不是單獨的印刷文字、紙上版畫或沖印照片。"
+    },
+    "cloze": {
+      "sentence": "We picked a fern ___ for the cotton cushion covers, with dark green leaves patterned across the outer fabric.",
+      "translation": "我們挑了蕨葉印花做棉質抱枕套，外面的布料上印著深綠色葉子。",
+      "reason": "fern 說明印在布面上的葉子圖樣；其他選項：seam：深綠色葉子是圖樣，不是縫合邊緣的線；button：抱枕套表面的葉子不是拿來扣住布料的東西；lining：題幹指出花樣在外層布料，不是藏在裡面的襯布。"
+    },
+    "other": [
+      [
+        "seam",
+        "接縫"
+      ],
+      [
+        "button",
+        "鈕扣"
+      ],
+      [
+        "lining",
+        "內裡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "queue-line-up-to-wait-for-something-20261214-0230",
+    "senseId": "queue:line-up-to-wait-for-something",
+    "meaning": {
+      "sentence": "Visitors must ___ at the only ticket window, forming a single line until the clerk calls each person forward.",
+      "translation": "訪客得在唯一的售票窗口排成一列等候，由售票員依序叫下一位。",
+      "reason": "must 後須填動詞，題幹說明大家排成一列等候；其他選項：rush past：大家留在窗口依序等，不是匆匆走過；walk away：要買票的人沒有離開窗口；同詞另一義（排隊人龍；等待的隊伍）：排隊人龍是形成的隊伍、屬名詞；這裡 must 後面要填的是訪客排隊等候的動作。"
+    },
+    "cloze": {
+      "sentence": "People were asked to ___ outside in order of arrival, then show their passes one by one when the doors opened.",
+      "translation": "工作人員請大家在外面按抵達順序排隊，等門開了再一個一個出示通行證。",
+      "reason": "依抵達先後排列等待，正是排隊；其他選項：rush past：必須等開門並依序出示通行證，不是直接走過；walk away：隊伍得留在門外，沒有請大家走開；sit down：出示通行證前要排成一列，不是找座位坐下。"
+    },
+    "other": [
+      [
+        "rush past",
+        "匆匆走過"
+      ],
+      [
+        "walk away",
+        "走開"
+      ],
+      [
+        "sit down",
+        "坐下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "smooth-polished-and-persuasive-in-a-sometimes-insincere-way-20261214-0230",
+    "senseId": "smooth:polished-and-persuasive-in-a-sometimes-insincere-way",
+    "meaning": {
+      "sentence": "The sales rep sounded ___ and effortlessly charming as she dodged our questions about extra fees and kept us smiling.",
+      "translation": "業務一邊迴避我們對額外費用的提問，一邊若無其事地把我們哄得直笑，說話十分圓滑。",
+      "reason": "她很會討好顧客，卻迴避關鍵，帶有不夠坦誠的意味；其他選項：blunt：她沒有直截了當回答，反而巧妙迴避；awkward：effortlessly charming 暗示說話自然討喜，不顯得笨拙；同詞另一義（順暢的；沒有波折的）：此處形容業務說話很討喜卻故意避答，不是在說流程順利、沒有遇到波折。"
+    },
+    "cloze": {
+      "sentence": "The spokesman gave a ___ reply with polished jokes and flattery, but he carefully avoided answering a single question.",
+      "translation": "發言人的回答很圓滑，笑話和恭維都說得漂亮，卻刻意不回答任何一個問題。",
+      "reason": "笑話和恭維都說得順，卻刻意避開問題，形容說話圓滑；其他選項：blunt：他沒有把話說得直接，反而巧妙避開問題；awkward：他把現場氣氛帶得很順，不是笨拙詞窮；nervous：題目關注漂亮話的技巧，不是在形容慌張。"
+    },
+    "other": [
+      [
+        "blunt",
+        "直率得不留情面的"
+      ],
+      [
+        "awkward",
+        "笨拙的；不自在的"
+      ],
+      [
+        "nervous",
+        "緊張的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "sign-communicate-using-sign-language-20261214-0230",
+    "senseId": "sign:communicate-using-sign-language",
+    "meaning": {
+      "sentence": "When the interpreter was asked whether the lift was working, she used her hands to ___ the question for the person beside her without speaking or writing.",
+      "translation": "有人問電梯能不能用時，口譯員不出聲也不寫字，只用雙手把問題以手語比給身旁的人看。",
+      "reason": "用雙手、不說話也不寫字，指以手語表達；其他選項：write：題幹明說沒有寫字；whisper：她全程沒有出聲，不是低聲說話；同詞另一義（標誌；告示；跡象）：此空是口譯員用雙手表達問題的動作，並不是告示、標誌或跡象這些名詞。"
+    },
+    "cloze": {
+      "sentence": "At the noisy rally, Jo caught her friend’s eye across the crowd, then used only her hands to ___ a greeting in the language they both knew.",
+      "translation": "集會現場很吵，喬和人群另一頭的朋友對上眼，就只用雙手，以她們都懂的手語打招呼。",
+      "reason": "喬用兩人在學校都會用的手語打招呼，不是靠聲音或文字；其他選項：write：喬沒有用筆寫訊息，是直接用手語表達；whisper：她沒有靠聲音打招呼，而是用手語；type：她沒用鍵盤或手機輸入文字。"
+    },
+    "other": [
+      [
+        "write",
+        "用筆寫"
+      ],
+      [
+        "whisper",
+        "小聲說"
+      ],
+      [
+        "type",
+        "打字"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "tape-record-sound-or-video-for-later-use-20261214-0230",
+    "senseId": "tape:record-sound-or-video-for-later-use",
+    "meaning": {
+      "sentence": "The radio producer asked if we could ___ the interview rather than just take notes, so the editor could play it back tomorrow.",
+      "translation": "廣播製作人問我們能不能把訪談錄下來，不要只做筆記，好讓編輯明天回放。",
+      "reason": "能讓編輯隔天回放，表示事先錄音；其他選項：rehearse：排練本身不會留下可回放的聲音；cancel：取消訪談就沒有內容可聽；同詞另一義（膠帶；磁帶）：錄下訪談才能回放；此處 tape 是錄製動作，不是膠帶或磁帶本身。"
+    },
+    "cloze": {
+      "sentence": "Please ___ the demonstration with the camera so anyone who misses it can watch it on Friday.",
+      "translation": "請用攝影機把示範錄下來，沒看到的人星期五就能補看。",
+      "reason": "攝影機把示範留下來供之後觀看，指錄影；其他選項：rehearse：排練不等於把示範錄下來；cancel：取消示範就沒有可以補看的畫面；silence：題意要留下影像，不是讓示範者閉嘴。"
+    },
+    "other": [
+      [
+        "rehearse",
+        "排練"
+      ],
+      [
+        "cancel",
+        "取消"
+      ],
+      [
+        "silence",
+        "讓……安靜"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "pot-place-a-plant-in-a-growing-container-20261214-0230",
+    "senseId": "pot:place-a-plant-in-a-growing-container",
+    "meaning": {
+      "sentence": "Leave the seedlings in the flat until they have two new leaves. Then ___ each one by lifting it out and covering its roots with soil in its own clay container.",
+      "translation": "幼苗先留在育苗盤裡，等多長出兩片葉子後，再一株一株移到各自的陶盆，蓋上土把根埋好。",
+      "reason": "把幼苗從育苗盤移出來，再用土把它的根埋在個別陶盆中，就是把植物種進盆；其他選項：prune：修剪枝葉不能把幼苗從育苗盤移種到陶盆；harvest：幼苗正要移盆繼續長，不是採收；同詞另一義（鍋；罐；盆）：此處要填把幼苗種入容器的動作，不是陶盆本身。"
+    },
+    "cloze": {
+      "sentence": "The basil cuttings are still in a glass of water. On Wednesday we'll ___ them, moving each to a separate container and covering its roots with soil.",
+      "translation": "羅勒插枝現在還泡在水杯裡。星期三我們會一枝一枝移到各自的盆裡，再用土把根蓋好。",
+      "reason": "從水杯把插枝移到個別的盆裡，埋上根部，這個動作叫種進盆；其他選項：prune：題幹沒有剪掉枝葉，而是把插枝移植到盆裡；harvest：這些插枝正要栽種，不是在採下成熟的葉子；label：貼標籤是加上名稱，不會把根移到土裡。"
+    },
+    "other": [
+      [
+        "prune",
+        "修剪"
+      ],
+      [
+        "harvest",
+        "採收"
+      ],
+      [
+        "label",
+        "貼標籤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "pan-criticize-a-performance-or-work-harshly-20261214-0230",
+    "senseId": "pan:criticize-a-performance-or-work-harshly",
+    "meaning": {
+      "sentence": "The reviewer went on to ___ the film in print, calling its plot a mess and its dialogue the worst she'd heard all year.",
+      "translation": "那位評論者接著在文章裡嚴厲批評這部電影，說劇情一團亂，對白更是她這一年聽過最糟的。",
+      "reason": "公開批成劇情混亂、對白糟透，是嚴厲批評作品；其他選項：praise：她用的都是尖銳的負面評語，不是稱讚；recommend：她沒有說值得看，反而狠狠批評；同詞另一義（平底鍋）：空格要填評論者狠批電影的動作，不是做料理用的平底鍋。"
+    },
+    "cloze": {
+      "sentence": "The music critic chose to ___ the concert, describing the performance as clumsy from the opening note to the encore.",
+      "translation": "樂評人狠狠批評這場音樂會，說從第一個音到安可曲都演得很糟。",
+      "reason": "從開頭到安可都很差，是對整場演出的嚴厲批評；其他選項：praise：沒有任何讚賞，整則評論都是批評；recommend：說演出自始至終很糟，不是在推薦；ignore：她認真寫出負面觀感，不是對表演不予理會。"
+    },
+    "other": [
+      [
+        "praise",
+        "稱讚"
+      ],
+      [
+        "recommend",
+        "推薦"
+      ],
+      [
+        "ignore",
+        "忽略"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "card-ask-to-see-identification-to-check-age-20261214-0230",
+    "senseId": "card:ask-to-see-identification-to-check-age",
+    "meaning": {
+      "sentence": "The bouncer will ___ guests at the door, checking the date of birth on each ID before letting anyone in.",
+      "translation": "門口的保全會查驗客人的證件，看過每張證件上的出生日期才放人進去。",
+      "reason": "看證件上的出生日期來確認年齡，是 card 的美式口語用法；其他選項：interview：保全查看證件而不是詢問一系列問題；photograph：保全沒有替訪客照相，只核對出生日期；同詞另一義（（紙牌遊戲中的）牌；一張紙牌）：這裡用作動詞，指門口保全查驗證件；不是在說玩紙牌用的一張牌。"
+    },
+    "cloze": {
+      "sentence": "Since this screening is for adults only, staff may ___ anyone who looks under twenty-five and ask for a photo ID.",
+      "translation": "這場放映只限成人，工作人員可能會請看起來不到二十五歲的人出示附照片的證件。",
+      "reason": "索取有照片的證件是用來確認對方達到年齡門檻；其他選項：interview：工作人員要的是證件，不是在做訪談；photograph：證件上已有照片，不是請人再拍一張；wave through：沒確認年齡之前，不會不查就讓人進去。"
+    },
+    "other": [
+      [
+        "interview",
+        "訪問"
+      ],
+      [
+        "photograph",
+        "拍照"
+      ],
+      [
+        "wave through",
+        "揮手放行"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "spot-small-amount-of-something-in-british-english-20261214-0230",
+    "senseId": "spot:small-amount-of-something-in-british-english",
+    "meaning": {
+      "sentence": "There's a ___ of jam left in the jar, hardly enough for one bite of toast.",
+      "translation": "果醬罐裡還剩一點點，抹一口吐司都不太夠。",
+      "reason": "hardly enough for one bite 明確提示量很少；其他選項：bucketful：只剩一口都不太夠，不是滿桶果醬；flood：題目說的份量極少，沒有大量果醬湧出來；同詞另一義（發現；認出）：這裡的 a spot of jam 指果醬只剩一點點，不是「發現」「認出」的動詞。"
+    },
+    "cloze": {
+      "sentence": "The forecaster says there'll be a ___ of rain before dawn, just enough to dampen the pavement without making puddles.",
+      "translation": "氣象預報說天亮前會下點雨，大概只會把路面弄濕，不至於積水。",
+      "reason": "地面只有稍微濕掉，連水窪都沒有，表示雨只下了一點；其他選項：bucketful：只夠弄濕地面，不是整桶水的量；flood：題幹明說連水窪都不會形成，更不是淹水；constant supply：只預報天亮前會下點雨，沒有說雨會持續不停。"
+    },
+    "other": [
+      [
+        "bucketful",
+        "滿滿一桶"
+      ],
+      [
+        "flood",
+        "大量湧流"
+      ],
+      [
+        "constant supply",
+        "持續供應"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "part-line-where-hair-is-divided-in-styling-20261214-0230",
+    "senseId": "part:line-where-hair-is-divided-in-styling",
+    "meaning": {
+      "sentence": "Before braiding her hair into pigtails, she made a center ___ with a comb to divide it into two equal sections.",
+      "translation": "她要綁雙辮子前，用梳子把頭髮從中間分線，均分成左右兩邊。",
+      "reason": "用梳子把頭髮從正中間分成兩邊，分出的線就是髮線；其他選項：braid：辮子是分完頭髮後才編的；ribbon：絲帶可用來綁頭髮，不是用梳子分出來的線；同詞另一義（部分；零件）：題目指分開左右兩側頭髮的那條線，不是在說其中一束頭髮或任何零件。"
+    },
+    "cloze": {
+      "sentence": "She used the point of a comb to draw a straight ___ from her forehead toward the crown of her head.",
+      "translation": "她用梳子的尖端從額頭往頭頂畫出一條筆直的髮線。",
+      "reason": "用梳尖分開頭髮形成一條線，不是在編髮束或裝髮飾。其他選項：braid：這裡用梳尖畫出髮線，沒有將髮束交錯編成辮子。；ribbon：用的是梳子的尖端，不是拿條絲帶做裝飾。；barrette：用梳子畫出分線，未提到用髮夾夾住頭髮。"
+    },
+    "other": [
+      [
+        "braid",
+        "辮子"
+      ],
+      [
+        "ribbon",
+        "絲帶"
+      ],
+      [
+        "barrette",
+        "髮夾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "lock-fix-a-moving-part-in-one-position-20261214-0230",
+    "senseId": "lock:fix-a-moving-part-in-one-position",
+    "meaning": {
+      "sentence": "Once the latch catches, the round plate will ___ in that position and will not turn again until you release the latch.",
+      "translation": "扣爪一扣住，圓盤就會固定在那個位置，直到你鬆開扣爪才轉得動。",
+      "reason": "扣爪扣住後，不鬆開就不能再轉，說的是圓盤已卡進定位。其他選項：shake loose：扣爪扣住後圓盤更牢，不是晃到鬆脫；rattle：圓盤固定不動，不是在描述鬆動引起的喀啦聲；同詞另一義（鎖；鎖具）：固定的是可動圓盤在裝置裡的位置，不是用來鎖門或上鎖的鎖具。"
+    },
+    "cloze": {
+      "sentence": "When the two tabs slide fully into their slots, the lid will ___ into place with a click and will not lift off.",
+      "translation": "兩個卡榫完全滑進槽裡時，蓋子會喀一聲卡進定位，就拿不起來了。",
+      "reason": "卡榫完全扣住後，蓋子會固定在定位，關鍵是拿不起來。其他選項：shake loose：蓋子扣緊後拿不起來，與鬆脫剛好相反；rattle：卡榫扣住時只發出一聲喀響，後續不是因為鬆動而發出連續的喀啦聲；slide out：滑進去的是卡榫，蓋子本身並沒有滑出。"
+    },
+    "other": [
+      [
+        "shake loose",
+        "晃到鬆脫"
+      ],
+      [
+        "rattle",
+        "喀啦喀啦響"
+      ],
+      [
+        "slide out",
+        "滑出"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "say-when-invite-someone-to-signal-when-an-amount-is-enough-20261214-0230",
+    "senseId": "say when:invite-someone-to-signal-when-an-amount-is-enough",
+    "meaning": {
+      "sentence": "“___,” said Bo, tipping the jug over my bowl. “I will keep pouring until you tell me to stop.”",
+      "translation": "博把壺傾向我的碗說：「夠了就說一聲，我會倒到你叫我停為止。」",
+      "reason": "倒的人請對方在份量夠時出聲，不問開始時間，也不請人自己倒。其他選項：serve yourself：博已拿著壺在倒，不是讓對方自己盛。；not yet：博會持續倒，沒有要求先不要開始。；it is all gone：壺裡還有東西可以倒，不是已經倒光。"
+    },
+    "cloze": {
+      "sentence": "“I only want a little gravy.” “All right, ___ and I will put down the spoon.”",
+      "translation": "「我只想要一點肉汁。」「好，夠了你就說，我會把湯匙放下。」",
+      "reason": "對方正在盛肉汁，要的是提醒他何時停止。其他選項：serve yourself：說話者自己拿著湯匙，沒有請對方自行取用。；not yet：這句需要請對方在足量時出聲，並不是指現在不能開始。；it is all gone：有肉汁可以盛，沒有說肉汁取完了。"
+    },
+    "other": [
+      [
+        "serve yourself",
+        "你自己盛吧"
+      ],
+      [
+        "not yet",
+        "還沒；先不要"
+      ],
+      [
+        "it is all gone",
+        "全都沒了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "take-your-pick-choose-freely-from-the-available-options-20261214-0230",
+    "senseId": "take your pick:choose-freely-from-the-available-options",
+    "meaning": {
+      "sentence": "“You can have the striped one, the plain one, or the one with pockets. ___; each is the same price.”",
+      "translation": "「你可以選條紋、素面，或有口袋的。隨你挑，價格都一樣。」",
+      "reason": "列出三款並說價格一致，是把挑選權交給對方。其他選項：take them all：三款讓你挑一款，不是整批帶走。；leave them here：說話者提供款式，不是在交代如何收放它們。；wait your turn：選項已經交給對方，沒有輪候的安排。"
+    },
+    "cloze": {
+      "sentence": "The guide set out three stools by the window. “___ of the seats,” she said. “None is reserved.”",
+      "translation": "導覽員在窗邊擺了三張凳子。「座位自己挑。」她說，「沒有人預訂。」",
+      "reason": "沒有預訂且三個座位都可選，這個用語正好表示自由挑一個。其他選項：take them all：可以選座位，但不是同一個人佔所有凳子。；leave them here：談的是坐哪裡，不是把凳子留在哪裡。；wait your turn：座位不限誰先坐，沒有叫人排隊等。"
+    },
+    "other": [
+      [
+        "take them all",
+        "全部拿走"
+      ],
+      [
+        "leave them here",
+        "把它們留在這裡"
+      ],
+      [
+        "wait your turn",
+        "等輪到你"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "you-first-offer-someone-the-next-turn-or-priority-20261214-0230",
+    "senseId": "you first:offer-someone-the-next-turn-or-priority",
+    "meaning": {
+      "sentence": "We both reached for the only microphone. I moved my hand back and said, “___; I can speak after you.”",
+      "translation": "我們同時伸手去拿唯一一支麥克風。我收回手說：「你先吧，我可以接在你後面說。」",
+      "reason": "收回手而且願意之後才說，表示主動讓對方先用。其他選項：I will go first：說話者退讓並明說要後說，不是自己先講。；all together：只有一支麥克風，而且說話者打算一個一個來。；after me：說話者表示自己會在對方之後說，不是要求對方跟在自己後面。"
+    },
+    "cloze": {
+      "sentence": "“There is room for just one of us on the narrow path. ___; I will follow behind.”",
+      "translation": "「這條小路一次只容得下一個人。你先，我跟在後面。」",
+      "reason": "說話者要跟在對方後面，因此先通過的是對方。其他選項：I will go first：說話者明說跟在後面，不是自己走在前面。；all together：小路一次只能讓一個人過，兩人不能並排一起走。；after me：後面的是說話者，不是對方。"
+    },
+    "other": [
+      [
+        "I will go first",
+        "我先來"
+      ],
+      [
+        "all together",
+        "大家一起"
+      ],
+      [
+        "after me",
+        "跟在我後面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "nice-and-emphasize-that-a-quality-is-pleasant-or-suitable-20261214-0230",
+    "senseId": "nice and:emphasize-that-a-quality-is-pleasant-or-suitable",
+    "meaning": {
+      "sentence": "The coat kept me ___ warm all the way to the station: I never felt cold or too hot.",
+      "translation": "這件外套讓我一路到車站都暖得剛剛好：不覺得冷，也不會太熱。",
+      "reason": "說話者明說不冷也不過熱，nice and warm 表示暖得舒服。其他選項：not quite：後面說完全不覺得冷，不是還欠一點暖意；nowhere near：若遠遠不夠暖，就不會一路都沒覺得冷；uncomfortably：說話者不覺得過熱，不是暖到不舒服。"
+    },
+    "cloze": {
+      "sentence": "Once the desk was beside the window, my corner stayed ___ bright for reading without feeling harsh on my eyes.",
+      "translation": "桌子移到窗邊後，我的閱讀角一直亮得剛剛好，看書不費力，光線也不刺眼。",
+      "reason": "窗邊的亮度剛好適合閱讀，後面又排除了刺眼。其他選項：not quite：自然光已夠閱讀，不是差一點才夠亮；nowhere near：題幹說光線適合閱讀，不表示遠遠不夠亮；uncomfortably：光線不刺眼，沒有亮得不舒服。"
+    },
+    "other": [
+      [
+        "not quite",
+        "還不太；並不完全"
+      ],
+      [
+        "nowhere near",
+        "遠遠不到"
+      ],
+      [
+        "uncomfortably",
+        "不舒服地"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "safe-and-sound-unharmed-after-a-journey-or-risk-20261214-0230",
+    "senseId": "safe and sound:unharmed-after-a-journey-or-risk",
+    "meaning": {
+      "sentence": "We worried when the hikers missed the first bus back, but both arrived home ___, without a scratch.",
+      "translation": "健行的人錯過第一班回程公車時，我們很擔心；但兩人最後毫髮無傷，平安到家。",
+      "reason": "一開始擔心，最後卻毫髮無傷，表示平安到家。其他選項：badly hurt：兩人一點傷也沒有，和重傷相反。；in worse shape：回到家時沒有傷勢，不是情況惡化。；still missing：兩人已經到家，不是仍下落不明。"
+    },
+    "cloze": {
+      "sentence": "Nadia was relieved to find the escaped rabbit ___ behind the garden shed, with no cuts or injuries.",
+      "translation": "娜迪亞在花園的儲藏棚後找到跑掉的兔子。看到牠平安無事、身上沒有傷，她才鬆了一口氣。",
+      "reason": "兔子一度跑丟，但找到時沒有受傷，符合「平安無事」。其他選項：badly hurt：題幹明說兔子沒有割傷或受傷。；in worse shape：找到兔子後是鬆了口氣，沒有發現更差的狀況。；still missing：兔子已被找到，並不是還沒找著。"
+    },
+    "other": [
+      [
+        "badly hurt",
+        "傷得很重"
+      ],
+      [
+        "in worse shape",
+        "情況更糟"
+      ],
+      [
+        "still missing",
+        "仍然下落不明"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "first-off-introduce-the-first-point-in-an-informal-sequence-20261214-0230",
+    "senseId": "first off:introduce-the-first-point-in-an-informal-sequence",
+    "meaning": {
+      "sentence": "I have two things to say. ___, I want to thank everyone who set up the chairs. Then I will explain how we plan to use the room.",
+      "translation": "我有兩件事要說。首先，我想謝謝所有幫忙排椅子的人。接著，我會說明我們打算怎麼使用這個房間。",
+      "reason": "先致謝再說明，這句引出第一件想說的事。其他選項：in closing：說話者還要解說房間用途，致謝不是結語。；secondly：致謝是第一點，第二點才說明怎麼使用房間。；all in all：還沒解說房間用途，這不是把已經講完的內容做總結。"
+    },
+    "cloze": {
+      "sentence": "The tutor opened the orientation by saying, “___, keep your copy of the schedule. We will go over the other instructions after that.”",
+      "translation": "導師一開始就說：「首先，把各自的時程表留好。其他事項待會兒再說明。」",
+      "reason": "導師在說明會開頭提出第一個指示，其他事項才接著說。其他選項：in closing：指示才剛開始，其他事項還要說，不是在收尾。；secondly：這是說明會一開始提出的第一個指示，還沒有前一項指示。；all in all：後續指示還沒開始，不可能已經在做整體總結。"
+    },
+    "other": [
+      [
+        "in closing",
+        "最後要說的是"
+      ],
+      [
+        "secondly",
+        "第二點；其次"
+      ],
+      [
+        "all in all",
+        "總的來說"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "hold-it-tell-someone-to-stop-for-a-moment-20261214-0230",
+    "senseId": "hold it:tell-someone-to-stop-for-a-moment",
+    "meaning": {
+      "sentence": "“___!” the librarian called as I started to move my chair. “Your bag is still hooked around the leg.”",
+      "translation": "我正要搬椅子時，圖書館員喊：「先別動！你的包包還勾在椅腳上。」",
+      "reason": "包包還勾著椅腳，館員要對方先停止搬動。其他選項：keep going：再搬下去會扯住包包，所以不能繼續。；carry on as usual：包包勾住了，不能假裝沒事照原計畫搬。；go ahead：館員不是允許搬椅子，而是要先停。"
+    },
+    "cloze": {
+      "sentence": "“___,” said Ben just before we dropped the bag into the bin. “I left my key in the side pocket.”",
+      "translation": "我們正要把袋子丟進桶子時，班說：「等等，我把鑰匙放在側邊口袋了。」",
+      "reason": "鑰匙還在包包裡，所以先別把包丟下去。其他選項：keep going：繼續把袋子丟掉會連鑰匙一起丟下去。；carry on as usual：鑰匙還沒拿出來，不能照常完成丟垃圾的動作。；go ahead：班不是同意丟下去，而是要先取出鑰匙。"
+    },
+    "other": [
+      [
+        "keep going",
+        "繼續"
+      ],
+      [
+        "carry on as usual",
+        "照常繼續"
+      ],
+      [
+        "go ahead",
+        "繼續吧；可以開始"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "as-you-were-tell-others-to-resume-their-previous-position-or-activity-20261214-0230",
+    "senseId": "as you were:tell-others-to-resume-their-previous-position-or-activity",
+    "meaning": {
+      "sentence": "The rehearsal stopped for a microphone check. “___,” the director said once it was working, and the singers took their original places.",
+      "translation": "排練暫停檢查麥克風。麥克風恢復正常後，導演說：「回到原位。」歌手於是回到原本的位置。",
+      "reason": "檢查結束後回到原本的位置，指恢復暫停前的狀態。其他選項：switch places：歌手回到各自原位，沒有互換位置。；start from scratch：中斷原因已處理，只回原位接續，不是整場排練從頭來。；take the rest of the day off：歌手已回原位排練，沒有提早收工。"
+    },
+    "cloze": {
+      "sentence": "The photographer paused the group to straighten the backdrop, then said, “___,” so everyone resumed the pose they had just held.",
+      "translation": "攝影師請大家先停一下，好把背景布拉正，之後說：「照剛才那樣。」大家便恢復剛剛的姿勢。",
+      "reason": "大家回到暫停前的姿勢，而非重新排列或長時間休息。其他選項：switch places：大家重做原來的姿勢，並未互換站位。；start from scratch：只恢復剛拍到一半的姿勢，沒有重做整套準備。；take the rest of the day off：攝影師把背景布拉好後繼續拍，不是讓大家散場。"
+    },
+    "other": [
+      [
+        "switch places",
+        "互換位置"
+      ],
+      [
+        "start from scratch",
+        "從頭重來"
+      ],
+      [
+        "take the rest of the day off",
+        "今天剩下的時間休息"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "dictatorship-political-system-with-no-meaningful-checks-on-ruler-20261214-0230",
+    "senseId": "dictatorship:political-system-with-no-meaningful-checks-on-ruler",
+    "meaning": {
+      "sentence": "The book describes a ___ in which one ruler held almost all political power and citizens had no meaningful way to replace him.",
+      "translation": "書中描述一種獨裁政體：政治權力幾乎全由一人掌握，公民沒有實際途徑更換領導人。",
+      "reason": "關鍵是權力集中且缺乏有效制衡，指的是一種政體，不是任何單一政策。其他選項：coalition government：聯合政府由多方共同組成，不符合權力幾乎全在一人手上的描述。；constitutional democracy：人民沒有有效途徑更換統治者，與民主的關鍵不符。；local council：句中談整體政治權力的分配，不是在描述地方議事機關。"
+    },
+    "cloze": {
+      "sentence": "The new constitution introduced free elections and independent courts for the first time after decades under a ___.",
+      "translation": "經過幾十年的獨裁統治後，新憲法首度引進自由選舉和獨立法院。",
+      "reason": "自由選舉與獨立法院都是首次設立，對比過去權力不受制衡的獨裁統治。其他選項：coalition government：聯合政府是指多方組成政府，無法說明先前為何沒有自由選舉和獨立法院；constitutional democracy：憲政民主不符合先前數十年沒有這些基本制衡的描述；local council：地方議會不是掌握整國政權的制度，也不是新憲法要取代的治理體制。"
+    },
+    "other": [
+      [
+        "coalition government",
+        "聯合政府"
+      ],
+      [
+        "constitutional democracy",
+        "憲政民主"
+      ],
+      [
+        "local council",
+        "地方議會"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  },
+  {
+    "id": "nationalist-supporter-of-strong-national-identity-or-self-rule-20261214-0230",
+    "senseId": "nationalist:supporter-of-strong-national-identity-or-self-rule",
+    "meaning": {
+      "sentence": "The political ___ in the memoir argued that his people should have their own independent state instead of being governed from abroad.",
+      "translation": "回憶錄中的那位民族主義者主張，他的民族應當擁有自己的獨立國家，不應由外部政權統治。",
+      "reason": "他把本民族建立國家和自行治理放在首位，這是民族主義立場。其他選項：internationalist：他優先主張本民族獨立建國，不是主張跨國合作或淡化國界。；tour guide：人物提出政治主張，不是帶訪客認識地方或景點。；language teacher：他要談的是本民族建國，沒有在授課。"
+    },
+    "cloze": {
+      "sentence": "In the radio play, a ___ celebrates his country's separate language and insists that it should make its own laws rather than share a government across the region.",
+      "translation": "在廣播劇中，一位民族主義者肯定自己國家獨有的語言，並堅持國家應自行制定法律，而不該和整個地區共用一個政府。",
+      "reason": "角色強調民族認同和自主治理；不是僅對語言有興趣或在不同文化間工作。其他選項：internationalist：角色拒絕共享區域政府，重點在本國自主，不是強調國家間的聯合。；tour guide：稱讚本地語言不代表帶團；這裡他要求本國自行立法。；language teacher：語言是他主張本國認同的象徵，未描述他在教語言。"
+    },
+    "other": [
+      [
+        "internationalist",
+        "國際主義者"
+      ],
+      [
+        "tour guide",
+        "導遊"
+      ],
+      [
+        "language teacher",
+        "語言老師"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1164651adb5c3be5d0a86e7a78ab6b2a5edcb72e"
+    }
+  }
+]
