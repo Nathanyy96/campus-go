@@ -1,0 +1,898 @@
+[
+  {
+    "id": "wrong-side-up-incorrect-side-facing-upward-20261214-2130",
+    "senseId": "wrong side up:incorrect-side-facing-upward",
+    "meaning": {
+      "sentence": "The screen stayed black because I put the battery in ___, with both contacts facing away from the metal pins.",
+      "translation": "螢幕一直黑著，因為我把電池反面朝上裝進去，兩個接點都背對金屬針。",
+      "reason": "線索是電池用錯的一面朝上，不能和金屬針接觸。其他選項：right side up：接點背對金屬針，並沒有朝正確的一面；side by side：只有一顆電池的朝向被放錯，沒有另一顆可並排；on a diagonal：不是斜插，而是接點所在的一面朝錯方向。"
+    },
+    "cloze": {
+      "sentence": "You ironed the fabric ___, so the side meant to be underneath was on top.",
+      "translation": "你把布料反面朝上燙了，本來要朝下的一面反而朝上。",
+      "reason": "是正面和反面放反，不是位置、時間或角度的問題。其他選項：right side up：題目明說本來應該朝下的那一面被放到上面；side by side：題目在說同一塊布的兩面，不是把兩塊布並排放；on a diagonal：斜著放說的是角度，不是布料的正反面。"
+    },
+    "other": [
+      [
+        "right side up",
+        "正面朝上；上下方向正確"
+      ],
+      [
+        "side by side",
+        "並排；肩並肩"
+      ],
+      [
+        "on a diagonal",
+        "沿對角線；斜著"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "ten-to-one-very-probably-20261214-2130",
+    "senseId": "ten to one:very-probably",
+    "meaning": {
+      "sentence": "The line reached the corner before the bakery opened, so it's ___ they've sold out by now.",
+      "translation": "那家麵包店現在十之八九已經賣光了，店還沒開時隊伍就排到街角了。",
+      "reason": "排隊的情況讓說話者覺得很可能賣光，不等於已確認。其他選項：on second thought：句子沒有先前說法要收回；for the record：不知道麵包店的即時庫存，不宜當作正式確認；against all odds：開店前就排長隊，賣光不會出人意料。"
+    },
+    "cloze": {
+      "sentence": "It's ___ the twins are in the tree house, since that's where they almost always spend sunny afternoons.",
+      "translation": "那對雙胞胎十之八九在樹屋裡，因為有太陽的午後他們幾乎都在那裡。",
+      "reason": "根據平常的習慣作高把握的猜測。其他選項：on second thought：沒有先提出另一個結論再改口；for the record：語氣是根據習慣推測，不是在留下正式說明；against all odds：雙胞胎平常就常去樹屋，這不是低機率的事。"
+    },
+    "other": [
+      [
+        "on second thought",
+        "轉念一想；再想想"
+      ],
+      [
+        "for the record",
+        "正式說明；特此說明"
+      ],
+      [
+        "against all odds",
+        "儘管機會渺茫；出乎意料地"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "so-far-as-it-goes-adequate-within-a-limited-scope-20261214-2130",
+    "senseId": "so far as it goes:adequate-within-a-limited-scope",
+    "meaning": {
+      "sentence": "The report is helpful ___, but its authors never looked at what happens after the first month.",
+      "translation": "報告就它談到的範圍而言滿有用的，只是研究者從未查看第一個月之後的情況。",
+      "reason": "先肯定報告涵蓋的部分，再指出它沒談到的限制。其他選項：from start to finish：作者沒看第一個月之後，不能把這句當作完整的全期評估；beyond all doubt：重點是肯定有限的資料，並沒有排除所有疑問；in the long run：報告短期有用，不能把語意改成長期有用。"
+    },
+    "cloze": {
+      "sentence": "The training video is accurate ___; it covers setup but leaves out every error message we see in practice.",
+      "translation": "訓練影片在涵蓋的部分都講得沒錯，但只有設定步驟，沒講實際會看到的任何錯誤訊息。",
+      "reason": "肯定已涵蓋的資訊，不代表完整。其他選項：from start to finish：這裡刻意把評論限在影片已涵蓋的範圍，而非強調它從頭到尾；beyond all doubt：句子並未主張絕對確定，而是在說內容有缺漏；in the long run：這裡在談涵蓋哪些說明，不是在比較現在與以後。"
+    },
+    "other": [
+      [
+        "from start to finish",
+        "從頭到尾"
+      ],
+      [
+        "beyond all doubt",
+        "毫無疑問"
+      ],
+      [
+        "in the long run",
+        "從長遠來看"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "of-all-things-expressing-surprise-at-a-detail-20261214-2130",
+    "senseId": "of all things:expressing-surprise-at-a-detail",
+    "meaning": {
+      "sentence": "The shop was sold out of umbrellas, but it still had a stack of beach balls, ___.",
+      "translation": "店裡雨傘都賣完了，居然還有一大疊海灘球。",
+      "reason": "插在句尾，強調海灘球出現在這種情況很令人意外。其他選項：as usual：海灘球存貨在這段話裡是出乎意料，不是例行現象；as planned：沒有說店家按計畫留海灘球；for good reason：沒有解釋為什麼還有海灘球。"
+    },
+    "cloze": {
+      "sentence": "Everyone expected a serious farewell gift, so we laughed when the box turned out to contain, ___, a rubber chicken.",
+      "translation": "大家以為道別禮物會很正式，沒想到盒子裡竟然是一隻橡皮雞，我們都笑了。",
+      "reason": "說話者要凸顯物品完全出乎預料。其他選項：as usual：大家沒想到會是橡皮雞，並非按平常的情形；as planned：原本預期正式的禮物，句中沒有說這是事先安排的效果；for good reason：句子沒在交代為什麼選這份禮物，而是在表達驚訝。"
+    },
+    "other": [
+      [
+        "as usual",
+        "像往常一樣"
+      ],
+      [
+        "as planned",
+        "按計畫"
+      ],
+      [
+        "for good reason",
+        "事出有因；有充分理由"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "be-right-with-you-attend-to-someone-very-soon-20261214-2130",
+    "senseId": "be right with you:attend-to-someone-very-soon",
+    "meaning": {
+      "sentence": "The receptionist looked up from a call and said, “I'll ___.”",
+      "translation": "接待人員講電話時抬起頭說：「我馬上就來招呼你。」",
+      "reason": "忙完眼前的事，很快就會來理會這位來客。其他選項：leave without you：接待人員在處理電話，並沒有要撇下對方；meet you next week：來客已經到場，正在等當下接待；give up on you：接待人員只是忙著講電話，不是在否定別人。"
+    },
+    "cloze": {
+      "sentence": "“Please wait here while I find the sign-in sheet. I'll ___,” Jo told the visitors.",
+      "translation": "喬對訪客說：「請在這裡稍等，我去找簽到表，馬上回來招呼你們。」",
+      "reason": "請訪客原地等一下，強調很快會來招呼他們。其他選項：leave without you：她請訪客留在此處，只是短暫離開找簽到表；meet you next week：訪客現在就在這裡，不是約下週；give up on you：找簽到表和對人失去信心無關。"
+    },
+    "other": [
+      [
+        "leave without you",
+        "不等你就先走"
+      ],
+      [
+        "meet you next week",
+        "下週和你見面"
+      ],
+      [
+        "give up on you",
+        "對你不抱希望；放棄你"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "monkey-business-fooling-around-or-causing-trouble-20261214-2130",
+    "senseId": "monkey business:fooling-around-or-causing-trouble",
+    "meaning": {
+      "sentence": "We got tired of the ___ once people started hiding each other's water bottles instead of rehearsing.",
+      "translation": "有人開始把彼此的水瓶藏起來，不好好排練，我們就對這些胡鬧感到厭煩了。",
+      "reason": "藏水瓶妨礙排練，指搗亂或惡作劇。其他選項：quiet reading：把別人的水瓶藏起來和安靜看書不同；class discussion：大家原本該排練，不是在辯論或討論；routine cleaning：故意藏別人的水瓶不是整理或清潔。"
+    },
+    "cloze": {
+      "sentence": "The teacher said there would be no ___ on the bus: no fake alarms and no tossing hats down the aisle.",
+      "translation": "老師說在公車上別胡鬧，不准亂喊有狀況，也不准把帽子往走道丟。",
+      "reason": "後面列出的行為都是調皮搗亂，不是正常的車上活動。其他選項：quiet reading：安靜閱讀不會鬧出假警報或在走道扔帽子；class discussion：老師不是禁止討論功課，而是在制止惡作劇；routine cleaning：清潔車廂與亂丟帽子、假裝有警報不同。"
+    },
+    "other": [
+      [
+        "quiet reading",
+        "安靜閱讀"
+      ],
+      [
+        "class discussion",
+        "課堂討論"
+      ],
+      [
+        "routine cleaning",
+        "例行清潔"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "in-words-of-one-syllable-in-very-simple-language-20261214-2130",
+    "senseId": "in words of one syllable:in-very-simple-language",
+    "meaning": {
+      "sentence": "Lee asked the accountant to explain the fee ___ after all the acronyms left him confused.",
+      "translation": "縮寫太多，李先生聽不懂，只好請會計師用最淺白的話解釋這筆費用。",
+      "reason": "重點是不用專門術語，並非每個單字都真的只有一個音節。其他選項：in technical terms：會計縮寫已讓他困惑，他想要省掉術語；in a whisper：沒有嫌聲音太大，問題是聽不懂用詞；in strict alphabetical order：想理解費用用途，不是要把詞彙排序。"
+    },
+    "cloze": {
+      "sentence": "Could you explain the recycling rule ___ so my seven-year-old can tell which bin to use?",
+      "translation": "你能用很淺白的話解釋回收規定，讓我七歲的小孩也知道該丟哪一桶嗎？",
+      "reason": "讓孩子聽得懂的是簡明的用詞。其他選項：in technical terms：專門術語反而會提高孩子理解的難度；in a whisper：聲量小並不會讓回收規定更容易理解；in strict alphabetical order：字母排序對是否能聽懂怎麼分類沒有幫助。"
+    },
+    "other": [
+      [
+        "in technical terms",
+        "用專門術語"
+      ],
+      [
+        "in a whisper",
+        "低聲說"
+      ],
+      [
+        "in strict alphabetical order",
+        "嚴格按字母順序"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "over-and-above-in-addition-to-20261214-2130",
+    "senseId": "over and above:in-addition-to",
+    "meaning": {
+      "sentence": "The vendor adds a small delivery fee ___ the quoted price of the chairs.",
+      "translation": "商家除了椅子的報價之外，還會加收一筆小額運費。",
+      "reason": "費用是額外加在原本的椅子報價之上，不是報價的一部分。其他選項：instead of：椅子報價依然要付，運費沒有取代它；included in：商家另外加收運費，報價裡還沒包含它；deducted from：加收運費不是從報價裡扣錢。"
+    },
+    "cloze": {
+      "sentence": "Each student receives a separate book allowance ___ the standard tuition grant, with both payments listed on the receipt.",
+      "translation": "每位學生除了基本的學費補助，還會另外領到一筆書本費，收據上兩筆分開列。",
+      "reason": "書本費是額外的給付，原有的學費補助保留。其他選項：instead of：原有學費仍在，書本給付沒有取代它；included in：收據把兩筆款項分開列，明白說書本費不是包在學費補助內；deducted from：題目要表達額外增加，不是從學費補助扣掉。"
+    },
+    "other": [
+      [
+        "instead of",
+        "而不是；取代"
+      ],
+      [
+        "included in",
+        "已包含在……內"
+      ],
+      [
+        "deducted from",
+        "從……扣除"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "good-and-ready-completely-ready-on-ones-own-terms-20261214-2130",
+    "senseId": "good and ready:completely-ready-on-ones-own-terms",
+    "meaning": {
+      "sentence": "We expected the painter to rush, but she said she'd unveil the mural when she was ___.",
+      "translation": "本來以為畫家會趕著開幕，但她說要等自己完全準備好才會公開壁畫。",
+      "reason": "時間由畫家按照準備程度決定，而不是被別人催。其他選項：half awake：畫家強調準備完整，不是在談精神恍惚；pressed for time：她不想被外界催促，並非等到時間緊迫；running on empty：她沒提油料或體力不足。"
+    },
+    "cloze": {
+      "sentence": "“I won't drive until I'm ___,” said Luca. “I need to check the mirrors and make sure the trailer is secure first.”",
+      "translation": "路卡說：「等我完全準備好才會開車。我得先檢查後視鏡，確認拖車有固定好。」",
+      "reason": "檢查完才肯出發，表示完全準備妥當。其他選項：half awake：檢查完車況才出發，不是在等自己只有一半清醒；pressed for time：他不肯因為趕時間而略過檢查；running on empty：他說的是動身前的準備，不是想等到油用光或累垮。"
+    },
+    "other": [
+      [
+        "half awake",
+        "半清醒的"
+      ],
+      [
+        "pressed for time",
+        "時間很趕"
+      ],
+      [
+        "running on empty",
+        "快沒油；精疲力盡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "a-leg-up-help-that-provides-an-advantage-20261214-2130",
+    "senseId": "a leg up:help-that-provides-an-advantage",
+    "meaning": {
+      "sentence": "Getting access to the workshop a day early gave our team ___ over the other applicants.",
+      "translation": "我們比別人早一天能用工作室，因此比其他申請者占了先機。",
+      "reason": "提早使用工作室讓團隊取得起步優勢。其他選項：a setback：先獲准使用場地讓團隊獲益，不是受阻；an extra chore：能提早改進作品才是利多，不是額外雜務；a deadline extension：提早取得資源與延後截止日是兩回事。"
+    },
+    "cloze": {
+      "sentence": "Growing up around two languages gave Ina ___ when she started interpreting, because she already knew how quickly people switch between them.",
+      "translation": "從小接觸兩種語言，讓伊娜剛開始做口譯時占了先機，因為她早知道人們切換語言可以有多快。",
+      "reason": "背景經驗讓她在學習新工作時比較容易起步。其他選項：a setback：雙語經驗在這裡幫她起步，沒有拖慢她；an extra chore：背景經驗帶來的是優勢，不是多分派一件事給她；a deadline extension：句中沒有調整任何截止時間。"
+    },
+    "other": [
+      [
+        "a setback",
+        "挫折；阻礙"
+      ],
+      [
+        "an extra chore",
+        "多一件雜事"
+      ],
+      [
+        "a deadline extension",
+        "延長期限"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "the-right-way-round-in-the-correct-orientation-20261214-2130",
+    "senseId": "the right way round:in-the-correct-orientation",
+    "meaning": {
+      "sentence": "Check that the filter is ___, with the rubber rim facing the fan rather than the wall.",
+      "translation": "確認濾網沒有裝反，有橡膠邊的那一面朝風扇，不要朝牆。",
+      "reason": "橡膠邊要朝特定方向，重點是沒有裝反。其他選項：the wrong way round：題目指定朝風扇的一面，不是要把該面反過來朝牆；at an angle：橡膠邊朝哪一方與濾網傾斜的角度不同；against the grain：描述安裝哪面朝哪裡，不涉及材料紋理。"
+    },
+    "cloze": {
+      "sentence": "Turn the battery ___ before you slide it in again; the plus sign has to face the red contact.",
+      "translation": "重新把電池裝進去前，先把方向轉正，正極要朝紅色的接點。",
+      "reason": "句子指定正極朝向，重點是讓電池方向正確。其他選項：the wrong way round：題中要把正極對準紅色接點，並不是故意裝反；at an angle：正負極要對準，沒有要求把電池斜放；against the grain：電池沒有需要順著或逆著加工的紋路。"
+    },
+    "other": [
+      [
+        "the wrong way round",
+        "方向不對；裝反"
+      ],
+      [
+        "at an angle",
+        "斜著"
+      ],
+      [
+        "against the grain",
+        "逆著紋路"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "something-of-a-a-person-or-thing-to-some-degree-20261214-2130",
+    "senseId": "something of a:a-person-or-thing-to-some-degree",
+    "meaning": {
+      "sentence": "The neighbor has become ___ local guide; she knows the best walks but doesn't do it for a living.",
+      "translation": "那位鄰居也算是半個在地導覽員，她知道哪裡最好走，但不靠這個維生。",
+      "reason": "某人的行為有點像某種角色，卻不是完整或正式的身分。其他選項：an extension of a：鄰居不隸屬某個導覽員，是她自己有點像導覽員；the opposite of a：她熟悉路線，並不是完全不具備導覽員的特質；a replacement for a：沒有說她接替了哪一位導覽員。"
+    },
+    "cloze": {
+      "sentence": "The waiting room became ___ library: people left spare novels there, but it was still a clinic, and the town library kept its usual hours.",
+      "translation": "候診室變得有點像圖書館：有人把讀完的小說放在那裡，不過那裡還是診所，鎮上的圖書館也照常開放。",
+      "reason": "候診室具備部分圖書館功能，卻不是正式的圖書館。其他選項：an extension of a：句中沒說這裡隸屬或連接任何既有圖書館；the opposite of a：放著小說可以閱讀，跟圖書館有相似之處而非相反；a replacement for a：簡單陳列小說不能代替整所圖書館，題目只描述看起來有點像。"
+    },
+    "other": [
+      [
+        "an extension of a",
+        "……的延伸部分"
+      ],
+      [
+        "the opposite of a",
+        "與……相反的東西"
+      ],
+      [
+        "a replacement for a",
+        "可以取代……的東西"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "and-such-and-other-similar-things-20261214-2130",
+    "senseId": "and such:and-other-similar-things",
+    "meaning": {
+      "sentence": "We packed tape, labels, ___ in a small box under the desk.",
+      "translation": "我們把膠帶、標籤之類的小東西一起裝進桌下的小盒子裡。",
+      "reason": "只列幾樣代表性的物品，還有類似東西沒有一一點名。其他選項：and nothing else：膠帶和標籤是例子，不是說盒中只有這兩樣；just in case：句中沒說這些是為了應付突發狀況才裝盒；by themselves：這些東西是一起放進盒子，不是分開處理。"
+    },
+    "cloze": {
+      "sentence": "Bring pliers, screwdrivers, ___; wrenches and other small hand tools are welcome too.",
+      "translation": "帶鉗子、螺絲起子之類的；有扳手或其他手工具也可以帶來。",
+      "reason": "在工具的例子之後，概括同類尚未列出的物品。其他選項：and nothing else：鉗子和螺絲起子只是例子，不是完整清單；just in case：插語的位置延續物品清單，不是說備用小工具的原因；by themselves：工具被列成同一類，沒有規定每件工具必須單獨帶。"
+    },
+    "other": [
+      [
+        "and nothing else",
+        "除此之外沒有別的"
+      ],
+      [
+        "just in case",
+        "以防萬一"
+      ],
+      [
+        "by themselves",
+        "單獨；獨自"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "built-to-last-constructed-to-remain-in-use-a-long-time-20261214-2130",
+    "senseId": "built to last:constructed-to-remain-in-use-a-long-time",
+    "meaning": {
+      "sentence": "The shop's slogan says the benches are ___, and the same model has stood outside the library for decades.",
+      "translation": "店家的廣告詞說長椅做得耐用，同款長椅確實在圖書館門外放了數十年。",
+      "reason": "用了幾十年還在使用，說明原本就做得耐用。其他選項：made to be disposable：門外長椅用了數十年，不是用完就丟；designed for display：長椅長期放在戶外使用，廣告強調的不是展示；ready for pickup：廣告只談使用年限，沒有說何時可取貨。"
+    },
+    "cloze": {
+      "sentence": "These crates are ___: they're made of thick wood and can handle years of daily loading and unloading.",
+      "translation": "這些貨箱做得很耐用，用的是厚木板，可以承受多年的每日裝卸。",
+      "reason": "選材和使用年限都表明設計上可長期使用。其他選項：made to be disposable：厚木板貨箱可每天重複使用多年，不是一次性用品；designed for display：裝卸是長期實際用途，不是只拿來展示；ready for pickup：句子在講耐用程度，不是在通知取貨。"
+    },
+    "other": [
+      [
+        "made to be disposable",
+        "設計成用完即丟"
+      ],
+      [
+        "designed for display",
+        "為展示而設計"
+      ],
+      [
+        "ready for pickup",
+        "已可取貨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "earn-its-keep-justify-cost-through-usefulness-20261214-2130",
+    "senseId": "earn its keep:justify-cost-through-usefulness",
+    "meaning": {
+      "sentence": "The press must ___ by producing enough signs each month to justify its service costs.",
+      "translation": "這台印刷機每個月得做出夠多招牌，才對得起花在它身上的保養費。",
+      "reason": "要有足夠產出證明機器值得維護。其他選項：gather dust：能夠印出足夠招牌，才不是放著積灰塵；take up space：題目談的是產出值不值得花維護費，而非印刷機占多少地方；run out of power：沒有說機器會沒電，而是問機器能不能做出夠多東西。"
+    },
+    "cloze": {
+      "sentence": "In a tiny kitchen, a gadget has to ___; if we rarely use it, the counter space is more valuable.",
+      "translation": "在小廚房，每件器具都得夠實用才值得留下；如果很少用，檯面空間還比較寶貴。",
+      "reason": "小物必須派得上用場，才值得占空間。其他選項：gather dust：正因閒置會浪費空間，器具才必須有用；take up space：重點不是器具必須占多少空間，而是占了位置就必須實用；run out of power：是否還有電與這件器具值不值得留不是同一件事。"
+    },
+    "other": [
+      [
+        "gather dust",
+        "積灰塵；閒置不用"
+      ],
+      [
+        "take up space",
+        "占空間"
+      ],
+      [
+        "run out of power",
+        "耗盡電力"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "in-the-wrong-responsible-for-an-error-or-fault-20261214-2130",
+    "senseId": "in the wrong:responsible-for-an-error-or-fault",
+    "meaning": {
+      "sentence": "I told the cyclist he had broken the rule, then saw the sign and realized I was ___; he had the right of way.",
+      "translation": "我以為那位騎士違規，看了標誌才發現自己弄錯了，他才有優先通行權。",
+      "reason": "標誌顯示說話者原先怪錯人，所以承認自己不對。其他選項：in charge：她不是在宣布騎士歸自己管理；in the clear：看過標誌後發現自己判斷錯了，不是得到免責；under review：當下是看見證據而認錯，不是進入待審狀態。"
+    },
+    "cloze": {
+      "sentence": "After the review, Ada admitted she had been ___ for using her teammate's account without permission, and apologized for her mistake.",
+      "translation": "檢討後，艾達承認未經許可使用隊友的帳號是她不對，也為自己的錯誤道了歉。",
+      "reason": "事情檢討清楚後，艾達承認自己有錯。其他選項：in charge：重點在未經許可造成的錯誤，不是在說她負責團隊；in the clear：她明確承認出錯，而不是事後證明沒責任；under review：檢討已經完成，句子描述她對自己過錯的承認。"
+    },
+    "other": [
+      [
+        "in charge",
+        "負責；掌管"
+      ],
+      [
+        "in the clear",
+        "已排除嫌疑；沒事了"
+      ],
+      [
+        "under review",
+        "正在接受審查"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "past-caring-no-longer-concerned-because-of-fatigue-or-frustration-20261214-2130",
+    "senseId": "past caring:no-longer-concerned-because-of-fatigue-or-frustration",
+    "meaning": {
+      "sentence": "After four hours of delays, Dale was ___ about the seat upgrade; he only wanted the train to start moving.",
+      "translation": "列車誤點四小時後，戴爾早就不在乎能不能升等，只想趕快發車。",
+      "reason": "等太久讓他不再在乎原本關心的座位問題。其他選項：still deciding：已把注意力移到快點發車，不是在考慮哪個升等位子；deeply worried about：誤點後不想再管升等，不是更擔心升等；still keen to know：現在只想出發，不是積極去挑座位。"
+    },
+    "cloze": {
+      "sentence": "We were ___ which wallpaper the hotel chose; after a sleepless night, all we asked for was a quiet room.",
+      "translation": "旅館選哪款壁紙，我們早就不在乎了；一整晚沒睡後，我們只求房間安靜。",
+      "reason": "原先可能介意細節，現在累得懶得管。其他選項：still deciding：只想要安靜，並非還在比較壁紙；deeply worried about：句子強調連選什麼都不想管了，和十分擔心相反；still keen to know：等了一整晚後，他們已經不想知道壁紙最後選哪款了。"
+    },
+    "other": [
+      [
+        "still deciding",
+        "仍在考慮"
+      ],
+      [
+        "deeply worried about",
+        "非常擔心"
+      ],
+      [
+        "still keen to know",
+        "仍很想知道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "working-copy-version-used-for-ongoing-edits-20261214-2130",
+    "senseId": "working copy:version-used-for-ongoing-edits",
+    "meaning": {
+      "sentence": "I underlined undecided items in the ___ so the signed version stayed clean.",
+      "translation": "我在工作用副本上把還沒決定的項目畫線，讓簽過名的版本保持原樣。",
+      "reason": "可先行標註、修改的副本和不能動的簽署本分開。其他選項：signed original：畫線是為了不弄髒已簽署的版本，所以標註的是不同副本；blank template：待定項目已在文件內，空白範本沒有這些項目；read-only copy：題目要直接把待定項目標出來，並非只查看。"
+    },
+    "cloze": {
+      "sentence": "Make your edits in the ___; the signed agreement in the filing cabinet must not change.",
+      "translation": "到工作用副本修改；檔案櫃裡簽過名的協議不能動。",
+      "reason": "拿來編修的那一份才是工作用副本。其他選項：signed original：題目明確要求不能動正本；blank template：現在需要修改一份已有內容的協議，不是重新從空白套版開始；read-only copy：唯讀檔不能直接編輯，題目說要在該檔編修。"
+    },
+    "other": [
+      [
+        "signed original",
+        "已簽署的正本"
+      ],
+      [
+        "blank template",
+        "空白範本"
+      ],
+      [
+        "read-only copy",
+        "唯讀副本"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "read-only-copy-copy-that-cannot-be-edited-20261214-2130",
+    "senseId": "read-only copy:copy-that-cannot-be-edited",
+    "meaning": {
+      "sentence": "We sent a ___ of the map so parents could see the bus stops without moving any of the pins.",
+      "translation": "我們寄了一份唯讀版地圖，家長能看各個公車站，但不能移動標記。",
+      "reason": "對方可以查看資料，不可以改動地圖內容。其他選項：shared editing copy：如果能共同編輯，就可以動地圖標記；blank worksheet：副本上已標出公車站，並非空白表；printed receipt：收據不會提供地圖上的站點標記。"
+    },
+    "cloze": {
+      "sentence": "I can open the ___ and check the numbers, but the cells are locked and I can't type over them.",
+      "translation": "我可以打開唯讀副本看數字，但儲存格是鎖著的，不能打字修改。",
+      "reason": "可讀內容但無法編改，屬於唯讀副本。其他選項：shared editing copy：題目明說看得到但不能改，並未開放共同編輯；blank worksheet：這份檔案有現成數字，不是空的；printed receipt：題中是可開啟並鎖定儲存格的檔案，不是紙上列印的收據。"
+    },
+    "other": [
+      [
+        "shared editing copy",
+        "可共同編輯的副本"
+      ],
+      [
+        "blank worksheet",
+        "空白工作表"
+      ],
+      [
+        "printed receipt",
+        "紙本收據"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "blank-form-form-with-no-information-filled-in-20261214-2130",
+    "senseId": "blank form:form-with-no-information-filled-in",
+    "meaning": {
+      "sentence": "I asked for another ___ because the first one already had someone else's address on it.",
+      "translation": "我另外要了一張空白表格，因為第一張已經寫上別人的地址。",
+      "reason": "說話者需要還沒有個人資料、可以自己填的表格。其他選項：completed application：不想用寫有別人地址的那張，需要未填寫的版本；attendance list：他需要能填自己地址的表，不是在點名；sample answer：需要沒寫答案的表，不是拿一個現成答案來看。"
+    },
+    "cloze": {
+      "sentence": "Please hand each applicant a ___ they can fill in themselves, with none of the personal details already written in.",
+      "translation": "請發給每位申請人一張空白表格，讓他們自己填，上面不要先寫任何個人資料。",
+      "reason": "表格尚未填寫，不是範例或完成文件。其他選項：completed application：已填好的申請表上本來就有資料，不能直接當空白表發給申請人；attendance list：出席名單用來記錄誰到場，題目是每位申請人需要自己填一張表；sample answer：範例已經有示範文字，不是留給申請人自行填資料的空白表格。"
+    },
+    "other": [
+      [
+        "completed application",
+        "已填好的申請表"
+      ],
+      [
+        "attendance list",
+        "出席名單"
+      ],
+      [
+        "sample answer",
+        "回答範例"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "have-had-it-up-to-here-be-completely-fed-up-with-something-20261214-2130",
+    "senseId": "have had it up to here:be-completely-fed-up-with-something",
+    "meaning": {
+      "sentence": "“We ___ with the printer,” said the team after it jammed during every single training session that week.",
+      "translation": "那台印表機一整個星期每次訓練都卡紙，組員終於說：「我們真的受夠了。」",
+      "reason": "問題一再發生，大家忍到極限。其他選項：are fairly happy：一再卡紙讓大家對印表機很不滿，不是相當滿意；are still putting up：談的是已經忍到極限，不是還願意忍下去；have learned to live：大家因機器卡紙發牢騷，並非已經習慣這個問題。"
+    },
+    "cloze": {
+      "sentence": "“We ___ with the music upstairs,” my roommates said. “We're going to ask the building manager to make it stop tonight.”",
+      "translation": "室友說：「我們已經受夠樓上的音樂了。我們今晚就找管理員處理，不能再讓他們一直放。」",
+      "reason": "屢次受音樂干擾，語氣是忍無可忍，不是還在容忍。其他選項：are fairly happy：室友已經忍到要找管理員，不是覺得這樣很滿意；are still putting up：室友打算今晚要求停止，而不是繼續忍著不處理；have learned to live：他們要求樓上停下來，不是逐漸習慣或接受噪音。"
+    },
+    "other": [
+      [
+        "are fairly happy",
+        "相當滿意"
+      ],
+      [
+        "are still putting up",
+        "仍在忍受"
+      ],
+      [
+        "have learned to live",
+        "已經學會接受"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "all-mouth-boastful-without-action-20261214-2130",
+    "senseId": "all mouth:boastful-without-action",
+    "meaning": {
+      "sentence": "Mo said the contractor was ___ after three big promises and not one visit to measure the kitchen.",
+      "translation": "承包商誇口三次，卻一次都沒來量廚房，莫就說他只會說大話。",
+      "reason": "嘴上講得厲害，但始終沒有實際行動。其他選項：a person of action：連丈量都沒做，不能說是講求行動的人；true to his word：三次承諾都沒履行，並非說到做到；ready on time：題目沒有顯示他按時備妥任何東西。"
+    },
+    "cloze": {
+      "sentence": "He kept promising he'd fix the gate, but after six months of doing nothing we figured he was ___.",
+      "translation": "他一直說會修大門，半年都沒動，我們才覺得他只會說大話。",
+      "reason": "時間過去卻沒兌現承諾，所以說他光說不做。其他選項：a person of action：半年都沒開始，與積極行動相反；true to his word：他沒做承諾要做的事，不能說守信；ready on time：這裡沒有完成或準時，重點是不動手。"
+    },
+    "other": [
+      [
+        "a person of action",
+        "說到做到、立即行動的人"
+      ],
+      [
+        "true to his word",
+        "信守承諾；說到做到"
+      ],
+      [
+        "ready on time",
+        "準時準備好"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "training-buddy-peer-who-helps-a-new-trainee-20261214-2130",
+    "senseId": "training buddy:peer-who-helps-a-new-trainee",
+    "meaning": {
+      "sentence": "On my first afternoon in the cafe, my ___ showed me how to use the coffee grinder.",
+      "translation": "到咖啡店上班的第一天下午，帶我的同事教我怎麼用磨豆機。",
+      "reason": "新人旁邊有同事實際帶著熟悉工作。其他選項：payroll clerk：工作內容是示範磨豆機，不是在交代薪資；delivery driver：他在店內帶新人熟悉器具，不是去外面送貨；regular customer：示範工作的是同事，而非來買咖啡的顧客。"
+    },
+    "cloze": {
+      "sentence": "Each new cashier is paired with a ___ who works beside them, answers their questions, and shows them how to do a refund.",
+      "translation": "每位新來的收銀員都會配一位帶他的同事，同班工作、回答問題，並示範怎麼辦退費。",
+      "reason": "這位同事在訓練期間陪新人一起熟悉工作。其他選項：payroll clerk：薪資承辦人處理工資與紀錄，不是題目描述的帶新人收銀工作；delivery driver：送貨司機負責運送貨品，不是陪著教櫃檯操作；regular customer：常客是來消費的人，不會受安排與新收銀員搭班。"
+    },
+    "other": [
+      [
+        "payroll clerk",
+        "薪資承辦人員"
+      ],
+      [
+        "delivery driver",
+        "送貨司機"
+      ],
+      [
+        "regular customer",
+        "常客"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "opening-shift-work-shift-that-starts-business-for-the-day-20261214-2130",
+    "senseId": "opening shift:work-shift-that-starts-business-for-the-day",
+    "meaning": {
+      "sentence": "The ___ had already turned on the lights and prepared the tills when the first customers arrived.",
+      "translation": "第一批客人到的時候，開店班已經開燈並把收銀機準備好了。",
+      "reason": "開門前先把店裡的設備和櫃檯準備好，是開店班的工作。其他選項：closing shift：才剛接第一批客人，不是結束一天的營業；night patrol：開燈和準備收銀機是店務，不是夜間保全工作；rest break：同事正在準備營業，不是在休息。"
+    },
+    "cloze": {
+      "sentence": "I'm on the ___ tomorrow, so I'll get there before customers to unlock the doors and put the day's bread out.",
+      "translation": "我明天上開店班，所以會在客人來之前到，先開門再把當天的麵包上架。",
+      "reason": "工作在開始營業前就要到店準備。其他選項：closing shift：收店要等營業結束，不是清晨開門和擺貨；night patrol：夜間巡邏是安全巡查，不是為開門營業做準備；rest break：休息時不必提早到店安排營業工作。"
+    },
+    "other": [
+      [
+        "closing shift",
+        "打烊班；負責收店的班次"
+      ],
+      [
+        "night patrol",
+        "夜間巡邏"
+      ],
+      [
+        "rest break",
+        "休息時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "closing-shift-work-shift-that-finishes-business-for-the-day-20261214-2130",
+    "senseId": "closing shift:work-shift-that-finishes-business-for-the-day",
+    "meaning": {
+      "sentence": "The ___ counted the cash and locked up after the last table had paid.",
+      "translation": "最後一桌結完帳後，打烊班點完現金、把店門鎖上。",
+      "reason": "是營業結束後要把店收好的班次。其他選項：opening shift：最後一桌已離開，要鎖門而不是打開店門；morning delivery：完成營業後結帳鎖門，不是把東西送到別處；break rotation：班末清算與門鎖不是安排員工輪流休息。"
+    },
+    "cloze": {
+      "sentence": "Mina took the ___: she'll clean the grill after the last order, empty the till, and set the alarm before going home.",
+      "translation": "米娜接了打烊班：她會在最後一筆訂單做完後清烤盤、清點收銀機裡的錢，離開前設好警報。",
+      "reason": "工作一路做到最後一筆訂單與關店，屬於打烊班。其他選項：opening shift：要求等最後一筆訂單結束，並不是開始營業前的準備；morning delivery：配送與清烤盤、關店設警報不同；break rotation：分配休息時間不代表負責打烊。"
+    },
+    "other": [
+      [
+        "opening shift",
+        "開店班；負責開店的班次"
+      ],
+      [
+        "morning delivery",
+        "早上的配送"
+      ],
+      [
+        "break rotation",
+        "輪流休息的安排"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "practice-round-non-counting-round-to-learn-or-prepare-20261214-2130",
+    "senseId": "practice round:non-counting-round-to-learn-or-prepare",
+    "meaning": {
+      "sentence": "The players got a ___ to learn the new rule, and nobody wrote down a score.",
+      "translation": "玩家先玩了一輪練習來熟悉新規則，沒有記任何人的分數。",
+      "reason": "這一回合是先練習，不列入成績。其他選項：tie breaker：沒有平手才進行，這是先學新規則；final round：這輪本來用於學習規則，不是最後的決賽；score review：沒有人記分，沒有分數可檢討。"
+    },
+    "cloze": {
+      "sentence": "Before the timed quiz starts, we'll do a ___ with no points so everyone can test their buzzers.",
+      "translation": "計時測驗開始前，大家先來一輪不計分的練習，確認搶答鈴都能用。",
+      "reason": "正式前既測設備又不計分，是練習回合。其他選項：tie breaker：題目尚未開賽，更沒有需要分高下的平手；final round：還沒開始計時測驗，這不是正式賽的最後一輪；score review：這輪要試設備和題型，沒有既有分數可複核。"
+    },
+    "other": [
+      [
+        "tie breaker",
+        "決勝加賽"
+      ],
+      [
+        "final round",
+        "最後一輪"
+      ],
+      [
+        "score review",
+        "分數檢討；複核分數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "sample-answer-example-of-a-possible-answer-20261214-2130",
+    "senseId": "sample answer:example-of-a-possible-answer",
+    "meaning": {
+      "sentence": "The tutor showed a ___ next to the question to illustrate how an explanation might start.",
+      "translation": "家教在問題旁放了一個回答範例，示範解釋可以怎麼開頭。",
+      "reason": "讓學生參考一種回答方式，不等於每個人都得原封不動照寫。其他選項：list of questions：問題已在上面，旁邊放的是示範說法；blank template：空白範本沒有解釋的開頭可供參考；scoring rubric：家教在示範怎麼答，不是列出給分標準。"
+    },
+    "cloze": {
+      "sentence": "Below the interview prompt, a ___ gives one complete example of what an applicant might say, not words that everyone must repeat.",
+      "translation": "面試題目下方有一個完整的回答範例，示範應徵者可以怎麼說，不是要每個人跟著背。",
+      "reason": "成品示範實際回答的樣子，不是逐字規定。其他選項：list of questions：問題清單列要問什麼，不會呈現應徵者的完整回答；blank template：空白範本還沒填內容，題目要一個完整例子；scoring rubric：評分規準說明怎麼給分，不一定寫出整段回答。"
+    },
+    "other": [
+      [
+        "list of questions",
+        "問題清單"
+      ],
+      [
+        "blank template",
+        "空白範本"
+      ],
+      [
+        "scoring rubric",
+        "評分規準"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  },
+  {
+    "id": "staff-room-room-for-staff-to-work-or-take-breaks-20261214-2130",
+    "senseId": "staff room:room-for-staff-to-work-or-take-breaks",
+    "meaning": {
+      "sentence": "The teachers ate lunch in the ___, which isn't open to students.",
+      "translation": "老師們在教職員休息室吃午餐，學生不能進去。",
+      "reason": "這是教職員專用的休息空間。其他選項：customer lounge：題目明講學生不能進，是給教職員的休息室；stockroom：老師吃午餐，不是在整理貨物或領用品；entrance hall：這裡不是大家進出的門廳。"
+    },
+    "cloze": {
+      "sentence": "Employees can use the fridge in the ___ on breaks, but the public should stay in the waiting area.",
+      "translation": "員工休息時可以使用員工休息室的冰箱；一般民眾請留在等候區。",
+      "reason": "房間給員工休息，不是開放給訪客等候。其他選項：customer lounge：顧客休息區是給外來客人，題目明確區隔員工與一般民眾；stockroom：庫房是存放貨物，情境中的員工是休息和用冰箱；entrance hall：大廳是進出大樓的空間，通常不會指定給員工在休息時使用冰箱。"
+    },
+    "other": [
+      [
+        "customer lounge",
+        "顧客休息區"
+      ],
+      [
+        "stockroom",
+        "庫房"
+      ],
+      [
+        "entrance hall",
+        "入口大廳"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f676b73d6d15da7aaf5fd7031bc58df9b6b009c1"
+    }
+  }
+]
