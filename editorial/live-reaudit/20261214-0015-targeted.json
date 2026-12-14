@@ -1,0 +1,721 @@
+{
+  "version": 2,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "8b9e67811b1b5c5a91ccbdb06b067f2ce4f8ba8210ef2a52e646673814743760",
+  "out": [
+    {
+      "id": "make room:create-space-for-someone-or-something",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "20116ecde423ef7c0b31cab9d28129f2b4e943919b850397b9bf9a6e65ec964a",
+      "after": {
+        "sentence": "Before the carpet installers arrive, could you slide the cabinet toward the window to ___ for their equipment?",
+        "translation": "鋪地毯的師傅來之前，可以把櫃子往窗邊挪一點，騰出空間放他們的設備嗎？",
+        "reason": "把櫃子往旁邊移，是要空出地方放設備；make room for 指為人或物騰出地方。",
+        "reviewedOptions": [
+          [
+            "take up space",
+            "佔空間"
+          ],
+          [
+            "put up a barrier",
+            "設障礙"
+          ],
+          [
+            "get in the way",
+            "擋住去路"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "take up space",
+            "佔空間",
+            "佔空間是把地方用掉，這裡是空出地方放設備。"
+          ],
+          [
+            "put up a barrier",
+            "設障礙",
+            "設障礙會妨礙設備搬進來，與挪開櫃子的目的相反。"
+          ],
+          [
+            "get in the way",
+            "擋住去路",
+            "擋住去路不是把原先被櫃子占用的地方讓出來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modern:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8fd75d984c021acc4a75083b2cc4aa72995569ba410c07ab0d083b034c44efb2",
+      "after": {
+        "sentence": "The old furnace had no thermostat, so they replaced it with a ___ heating system controlled by a new digital panel.",
+        "translation": "舊暖爐沒有恆溫控制器，他們因此換上一套可用新數位面板控制的現代暖氣系統。",
+        "reason": "用新的數位面板控制暖氣，指出換裝較新的現代設備，不是再換成舊技術。",
+        "reviewedOptions": [
+          [
+            "prehistoric",
+            "史前的"
+          ],
+          [
+            "outdated",
+            "過時的"
+          ],
+          [
+            "medieval",
+            "中世紀的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "prehistoric",
+            "史前的",
+            "史前指還沒有文字記載的年代，不可能使用數位面板。"
+          ],
+          [
+            "outdated",
+            "過時的",
+            "過時的設備與這裡改用較新的數位控制方式相反。"
+          ],
+          [
+            "medieval",
+            "中世紀的",
+            "中世紀指較早的歷史時期，不是使用數位面板的時代。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mostly:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b8080c3ddbab0d93db451f9ffb675148f5461ee5a147ad25b16fca080b220aa5",
+      "after": {
+        "sentence": "Only two people were still inside the hall, so it was ___ empty, but not completely deserted.",
+        "translation": "禮堂裡只剩兩個人，裡頭大致都空了，但還不是完全沒人。",
+        "reason": "人只剩兩位，但並非完全沒人；mostly empty 是大致空了，不是全空。",
+        "reviewedOptions": [
+          [
+            "exclusively",
+            "完全只"
+          ],
+          [
+            "rarely",
+            "很少"
+          ],
+          [
+            "briefly",
+            "短暫地"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "exclusively",
+            "完全只",
+            "完全只會把情況說成毫無例外，但裡面仍有兩個人。"
+          ],
+          [
+            "rarely",
+            "很少",
+            "很少是頻率，本句描述現在的空置程度。"
+          ],
+          [
+            "briefly",
+            "短暫地",
+            "短暫地是在說空了多久；本句比較人多或人少。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "northern:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "37ad70c2b6711ac5f5c48e8e5f8a9b1f5b09a71f7c53a3cab12266be45f65405",
+      "after": {
+        "sentence": "Their village is on the ___ coast, the only shore shown along the top of this north-up map.",
+        "translation": "他們的村子在北部海岸，也就是這張以北方為上方的地圖最上邊那段海岸。",
+        "reason": "這張圖的上方是北邊，因此最上緣的海岸是北部海岸。",
+        "reviewedOptions": [
+          [
+            "southern",
+            "南部的"
+          ],
+          [
+            "eastern",
+            "東部的"
+          ],
+          [
+            "western",
+            "西部的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "southern",
+            "南部的",
+            "南部在這張地圖的下方，不是上邊。"
+          ],
+          [
+            "eastern",
+            "東部的",
+            "東部在北方朝上的地圖右側，不是頂端。"
+          ],
+          [
+            "western",
+            "西部的",
+            "西部在北方朝上的地圖左側，不是頂端。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stand for:tolerate-objectionable-behavior",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3e8587726b47553d2970ba58856acb97df50c108a461bb2ea927cc1da810daab",
+      "after": {
+        "sentence": "I openly condemn and criticize anyone who mocks new students. I won't ___ that behavior in my class; it needs to stop.",
+        "translation": "我公開譴責、也直接批評取笑新生的人。我不會容忍班上有人這樣做，這種行為必須停止。",
+        "reason": "說話者已明說自己會批評這種行為；第二句是說自己不會容許這種行為繼續。",
+        "reviewedOptions": [
+          [
+            "criticize",
+            "批評"
+          ],
+          [
+            "condemn",
+            "譴責"
+          ],
+          [
+            "stand for",
+            "代表；是……的縮寫"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "criticize",
+            "批評",
+            "第一句已明說會批評，不能把第二句讀成不批評。"
+          ],
+          [
+            "condemn",
+            "譴責",
+            "第一句已明說會譴責，不能把第二句讀成不譴責。"
+          ],
+          [
+            "stand for",
+            "代表；是……的縮寫",
+            "這裡談的是是否允許行為繼續，不是詞或符號所代表的含義。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stand for:tolerate-objectionable-behavior",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0af6bf36591ae8eb139705a59d4244484dbe04d46fc92763ec586751ec9e1bed",
+      "after": {
+        "sentence": "The supervisor had already criticized, condemned, and reported the insults. She told the team, 'I will not ___ this behavior here. It stops now.'",
+        "translation": "主管早已經批評、譴責並通報這些侮辱言論。她告訴團隊：「我不會容忍這種行為，現在就要停止。」",
+        "reason": "前句已交代批評、譴責與通報都做了；引語指出她不會容許這種行為繼續。",
+        "reviewedOptions": [
+          [
+            "criticize",
+            "批評"
+          ],
+          [
+            "condemn",
+            "譴責"
+          ],
+          [
+            "report",
+            "通報"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "criticize",
+            "批評",
+            "她已批評那些侮辱，這裡不是在說自己不批評。"
+          ],
+          [
+            "condemn",
+            "譴責",
+            "她已譴責那些侮辱，這裡不是在說自己不譴責。"
+          ],
+          [
+            "report",
+            "通報",
+            "她已通報那些侮辱，這裡不是拒絕通報。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "single parent:parent-raising-child-alone",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3fb849c2ff8b46a82658be691b116a0a43429ac6ddc190f2f1800b75790ee126",
+      "after": {
+        "sentence": "Mia raises her two children without another parent at home. As a ___, she plans her shifts around school pickup.",
+        "translation": "米雅家裡沒有另一位家長一起帶孩子，兩個孩子都由她獨自照顧。身為單親家長，她依放學接孩子的時間排班。",
+        "reason": "題目說家裡沒有另一位家長一起照顧，單親不是從排班或接孩子推論的。",
+        "reviewedOptions": [
+          [
+            "school principal",
+            "校長"
+          ],
+          [
+            "family friend",
+            "與家人熟識的朋友"
+          ],
+          [
+            "parent in a two-parent household",
+            "雙親家庭中的一位家長"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "school principal",
+            "校長",
+            "接送小孩不表示她經營學校；題目說她是孩子的家長。"
+          ],
+          [
+            "family friend",
+            "與家人熟識的朋友",
+            "米雅照顧的是自己的孩子，不只是親友幫忙。"
+          ],
+          [
+            "parent in a two-parent household",
+            "雙親家庭中的一位家長",
+            "題目明說家裡沒有另一位家長一起照顧。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "not:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f465be7c611f69e56ba951a32ed3dbbea94d474c4c34d3876b19261a02dedfd2",
+      "after": {
+        "sentence": "The neighbor could open the gate without a key because it was ___ locked.",
+        "translation": "鄰居不用鑰匙就能打開大門，因為門並沒有上鎖。",
+        "reason": "不需要鑰匙就能打開的原因是沒有鎖上；not 否定 locked。",
+        "reviewedOptions": [
+          [
+            "always",
+            "一律"
+          ],
+          [
+            "also",
+            "也"
+          ],
+          [
+            "only",
+            "只"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "always",
+            "一律",
+            "always locked 表示一直上鎖，無法解釋為何不用鑰匙。"
+          ],
+          [
+            "also",
+            "也",
+            "also locked 仍表示鎖上，且題目沒列另一個也鎖上的物件。"
+          ],
+          [
+            "only",
+            "只",
+            "only locked 仍然承認有上鎖，不等於沒鎖。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "note:short-message",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "e41775deb7d5e09e519bcc75dc4c1b250d4e6416348436cf4254e2f49c6cf676",
+      "after": {
+        "sentence": "I found a ___ on my desk. Someone had written just two words on the slip of paper: Call Lin.",
+        "translation": "我在桌上發現一張便條。那張小紙片上只寫著「打給小林」。",
+        "reason": "小紙片上的短短留言提醒收件人打電話，所以這裡是便條。",
+        "reviewedOptions": [
+          [
+            "parcel",
+            "包裹"
+          ],
+          [
+            "calendar",
+            "日曆"
+          ],
+          [
+            "note",
+            "注意；記下"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "parcel",
+            "包裹",
+            "包裹是裝物品的郵件；這裡只有寫了短訊的一小張紙。"
+          ],
+          [
+            "calendar",
+            "日曆",
+            "日曆以日期為主，不是只寫一項提醒給對方的紙條。"
+          ],
+          [
+            "note",
+            "注意；記下",
+            "注意、記下是動詞義；這裡 a 後面要接名詞，指桌上一張便條。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "occasionally:main",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "056edea2b9891fd5c1b6c3e5077151a273240491a5b746cfbd26a42a9fe7745d",
+      "after": {
+        "sentence": "She goes into the office on most weekdays but ___ works from home, perhaps once or twice a month.",
+        "translation": "她平日大多到辦公室上班，但偶爾也在家工作，大概一個月一兩次。",
+        "reason": "大多數工作日到公司，一個月才在家一兩次，明顯不是每天或從不。",
+        "reviewedOptions": [
+          [
+            "always",
+            "總是"
+          ],
+          [
+            "never",
+            "從不"
+          ],
+          [
+            "daily",
+            "每日"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "always",
+            "總是",
+            "總是在家工作與大部分工作日到公司矛盾。"
+          ],
+          [
+            "never",
+            "從不",
+            "從不表示一次都沒有，但題目說每月有一兩次。"
+          ],
+          [
+            "daily",
+            "每日",
+            "每日指天天，不是一個月才一兩次。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "major:field-of-study",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a45af51b9f79eb50f21078c58cb14c5079fe361cdc8cd81252ca56a911003320",
+      "after": {
+        "sentence": "At her university, chemistry is her ___, the subject that counts toward most of the credits for her degree.",
+        "translation": "在她就讀的大學，化學是她的主修，佔她學位所需學分的大部分。",
+        "reason": "化學佔學位所需學分的大部分，是她主要修讀的科目。",
+        "reviewedOptions": [
+          [
+            "elective",
+            "選修課"
+          ],
+          [
+            "hobby",
+            "嗜好"
+          ],
+          [
+            "major",
+            "重大的；主要的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "elective",
+            "選修課",
+            "選修課是自行選修的課，通常不是取得學位所需大部分學分的主要科目。"
+          ],
+          [
+            "hobby",
+            "嗜好",
+            "興趣是休閒活動，不是學位的主要修讀領域。"
+          ],
+          [
+            "major",
+            "重大的；主要的",
+            "這裡 her 後的空格是名詞；重大的、主要的是形容詞，指不了主修科目。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disclose:make-information-known",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "afeb695a2f7cdbac716e8350becebf2ac8cee8071627e7370549dac1f1536f02",
+      "after": {
+        "sentence": "During the inquiry, the manager agreed to ___ the details of an earlier complaint by reading the confidential notes aloud.",
+        "translation": "調查期間，經理同意當眾讀出保密筆記，透露先前那起申訴的詳情。",
+        "reason": "經理把原本保密的申訴細節讀出來，所以是透露資訊。",
+        "reviewedOptions": [
+          [
+            "conceal",
+            "隱瞞"
+          ],
+          [
+            "fabricate",
+            "捏造"
+          ],
+          [
+            "withhold",
+            "扣住不提供"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "conceal",
+            "隱瞞",
+            "conceal 是把細節藏起來不讓人知道，不是當眾讀出來。"
+          ],
+          [
+            "fabricate",
+            "捏造",
+            "fabricate 是捏造；經理讀出的是已經記錄的內容，而不是編造新的情節。"
+          ],
+          [
+            "withhold",
+            "扣住不提供",
+            "withhold 是扣住不提供；經理既然答應讀出筆記，就不是選擇保留資訊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "set apart:make-distinct",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "a8262757815ffd165816022aaa6aa2ada8e2561375ecdea962598b5fa43ec46a",
+      "after": {
+        "sentence": "Most lamps in the catalog look alike. A frame made entirely of reclaimed oak could ___ even an otherwise ordinary model.",
+        "translation": "型錄上的燈看起來大多很像。即使是原本很普通的款式，裝上全用回收橡木做的框架也能變得與眾不同。",
+        "reason": "框架的材質與別款不同，讓普通的燈也容易被認出來。",
+        "reviewedOptions": [
+          [
+            "blend in",
+            "融入"
+          ],
+          [
+            "combine",
+            "結合"
+          ],
+          [
+            "copy",
+            "仿造"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "blend in",
+            "融入",
+            "blend in 是融入、變得不顯眼；用不同木材反而是要突出這款燈。"
+          ],
+          [
+            "combine",
+            "結合",
+            "combine 是把不同東西結合；題幹的重點是木框讓這款燈有辨識度，不是合併多款燈。"
+          ],
+          [
+            "copy",
+            "仿造",
+            "copy 是仿造；這個特別的木框讓它不像其他款式，而不是去模仿。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "let out:make-clothing-looser",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "de635c380b7ccec830c85b8f7a48e15f1e83186b27c703603140e02b7d2ddc76",
+      "after": {
+        "sentence": "There is extra fabric at the waist, so could the tailor ___ these trousers to give me an inch more room?",
+        "translation": "褲腰還留有一些布料，裁縫能幫我放寬一英吋嗎？",
+        "reason": "題幹說腰部布料有餘，要挪出一英吋讓褲子穿得更寬鬆。",
+        "reviewedOptions": [
+          [
+            "take in",
+            "收窄"
+          ],
+          [
+            "tighten up",
+            "收緊"
+          ],
+          [
+            "let out",
+            "開門讓人或動物出去"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "take in",
+            "收窄",
+            "take in 是收窄衣服，這裡反而想讓腰圍變寬。"
+          ],
+          [
+            "tighten up",
+            "收緊",
+            "tighten up 是收緊，不能提供題幹要的一英吋額外空間。"
+          ],
+          [
+            "let out",
+            "開門讓人或動物出去",
+            "同詞另一義是讓人或動物出去，這裡的受詞是褲子，要改的是衣服尺寸。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "meter:unit-of-length",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "7fe602ba0d909ee526c0291b1552146f188919ee92ae88e355cf1c84c8efd619",
+      "after": {
+        "sentence": "The gap is just over a ___ wide: the tape measure shows 106 centimeters from one edge to the other.",
+        "translation": "這道空隙比一公尺寬一點：捲尺量出兩邊相隔一百零六公分。",
+        "reason": "一百公分等於一公尺；一百零六公分略超過一公尺。",
+        "reviewedOptions": [
+          [
+            "kilometer",
+            "公里"
+          ],
+          [
+            "centimeter",
+            "公分"
+          ],
+          [
+            "liter",
+            "公升"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "kilometer",
+            "公里",
+            "一百零六公分遠不到一公里。"
+          ],
+          [
+            "centimeter",
+            "公分",
+            "題目只比空格的一個單位大一點，不是比一公分大一點。"
+          ],
+          [
+            "liter",
+            "公升",
+            "公升量體積，不量空隙有多寬。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mouse:computer-device",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "2a0327d5894e4578f3c9fe045a036f82c02b98f32f310ddfea9714217722406f",
+      "after": {
+        "sentence": "My wireless ___ stopped moving the pointer, so I flipped it over and changed the battery.",
+        "translation": "我的無線滑鼠突然移不動畫面上的游標，所以我把它翻過來換電池。",
+        "reason": "手移動裝置時控制畫面指標的是滑鼠。",
+        "reviewedOptions": [
+          [
+            "monitor",
+            "顯示器"
+          ],
+          [
+            "keyboard",
+            "鍵盤"
+          ],
+          [
+            "mouse",
+            "老鼠（通常指小型鼠類）"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "monitor",
+            "顯示器",
+            "顯示器呈現畫面，不是這裡拿來移動游標的手持裝置。"
+          ],
+          [
+            "keyboard",
+            "鍵盤",
+            "無線鍵盤也裝電池，但通常用來輸入文字，題目說裝置失去了移動游標的功能。"
+          ],
+          [
+            "mouse",
+            "老鼠（通常指小型鼠類）",
+            "這裡說的是無線裝置、游標和換電池，不是動物。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "negative:below-zero",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "66e33cfbb5b1f8668b7822bb47f7e193651ae1597f432d2fbb4d95e23b0659eb",
+      "after": {
+        "sentence": "The display showed five below zero, so the technician recorded the value as ___ five.",
+        "translation": "顯示器顯示數值比零低五個單位，所以技師記下的讀數是負五。",
+        "reason": "five below zero 表示比零小五個單位，因此讀作負五。",
+        "reviewedOptions": [
+          [
+            "positive",
+            "正的"
+          ],
+          [
+            "above",
+            "高於"
+          ],
+          [
+            "negative",
+            "負面的；不利的；否定的"
+          ]
+        ],
+        "optionFeedback": [
+          [
+            "positive",
+            "正的",
+            "正五在零以上，題幹說低於零。"
+          ],
+          [
+            "above",
+            "高於",
+            "above five 是超過五，不是低於零五個單位。"
+          ],
+          [
+            "negative",
+            "負面的；不利的；否定的",
+            "這裡讀的是有正負號的數值，不是事物的好壞。"
+          ]
+        ]
+      }
+    }
+  ]
+}
