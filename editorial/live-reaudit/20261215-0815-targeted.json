@@ -1,0 +1,798 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "67869c2de41b9496953d63cf8760479cb5e24d95a8d1e1aad639998a30b0c53e",
+  "rosterHash": "1f7082d7773e3576094d4e8f70505257d5ba90948ade6fa7c2cc6c6861b8aa25",
+  "previousAuditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "hashRecipe": "SHA-256 of ordered JSON {context,mode,questionId,sentence,translation,reason,optionFeedback,options}; null for absent optionFeedback. Choices kept canonical and fully unchanged.",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "run the risk of:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "33da862bf2b3b9f38a080bbe9ae68d7a6af8eccd870a604d2177bb561327735f",
+      "after": {
+        "sentence": "If you rush, you ___ making a mistake.",
+        "translation": "如果你趕著做，就有犯錯的風險。",
+        "reason": "run the risk of 接可能發生的不良結果；趕著做會有犯錯的風險。",
+        "optionFeedback": [
+          [
+            "lose the chance of",
+            "失去……的機會",
+            "這裡擔心的是犯錯，不是把犯錯當作會錯過的機會。"
+          ],
+          [
+            "rule out",
+            "排除",
+            "趕工會提高犯錯的可能，不是消除它。"
+          ],
+          [
+            "prevent",
+            "防止",
+            "趕著做不一定能阻止錯誤，反而有可能犯錯。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "team:group-working-together",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b4990c9b8e77c20076c748d09247f87b67af2c72cd187be2b27dc7dcc5967627",
+      "after": {
+        "sentence": "Our ___ has six members who practice together every week and compete under the same club name.",
+        "translation": "我們的隊伍有六名成員，每週一起練習，也以同一個社團的名義參賽。",
+        "reason": "一起練習、代表同一社團參賽的是同一支隊伍。",
+        "optionFeedback": [
+          [
+            "audience",
+            "聽眾",
+            "觀眾是看比賽的人，不是一起練習參賽的六名隊員。"
+          ],
+          [
+            "venue",
+            "場地",
+            "場地是舉辦練習或比賽的地方，不會由隊員組成。"
+          ],
+          [
+            "deadline",
+            "期限",
+            "截止期限是日期或時間，沒有成員，也不參賽。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "when it comes to:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f55f850ee2ca14a8827650ae0c8a0a0ffaefb81d1f79cbf8392ce6121b19d254",
+      "after": {
+        "sentence": "Sam complains about most chores, but ___ cleaning up, he always says he actually enjoys it.",
+        "translation": "山姆對大部分家事都有意見，但說到打掃，他總說自己其實很喜歡。",
+        "reason": "片語把話題由大部分家事轉到打掃這一項。",
+        "optionFeedback": [
+          [
+            "in the absence of",
+            "在沒有……時",
+            "他說自己喜歡打掃，並不是在沒有打掃時才開心。"
+          ],
+          [
+            "regardless of",
+            "不論",
+            "題目把打掃和其他家事分開，重點不是不管打不打掃都一樣。"
+          ],
+          [
+            "rather than",
+            "而非",
+            "他是在談對打掃的看法，不是選擇另一件事取代打掃。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "let the cat out of the bag:reveal-a-secret-too-soon",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "9154aee503ef723768481fc94b355451b99a4f8a327e0ded5ac13ddae17d136e",
+      "after": {
+        "sentence": "Our surprise party is still secret, but Anton could ___ if he posts a picture of the cake with “Happy Birthday, Mia!” written on it in Mia’s group chat.",
+        "translation": "驚喜派對還沒公開。如果安東把寫著「蜜雅，生日快樂！」的蛋糕照片貼到有蜜雅在的群組，就可能提前洩密。",
+        "reason": "計畫仍保密；如果 Anton 在群組裡貼出蛋糕照片，看到照片的人可能就會猜到驚喜安排。",
+        "optionFeedback": [
+          [
+            "keep it a secret",
+            "繼續保密",
+            "貼出蛋糕照片會露出線索，不能保住祕密。"
+          ],
+          [
+            "say nothing about the surprise",
+            "對驚喜隻字不提",
+            "即使沒明說，傳蛋糕照片也可能讓人知道。"
+          ],
+          [
+            "hide every clue",
+            "藏起所有線索",
+            "把照片貼到群組是留下可見線索，不是藏起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go under the knife:undergo-surgery",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "951daf7856927488ec69baf217d65bc3e275dd8c3168d79749940370544f278a",
+      "after": {
+        "sentence": "She signed the surgical consent form on Tuesday. She would ___ the next morning, when a surgeon would repair the injury in the operating room.",
+        "translation": "她星期二簽了手術同意書。隔天早上她將動手術，由外科醫師在手術室處理傷處。",
+        "reason": "手術同意書、外科醫師和手術室指出她要接受手術。",
+        "optionFeedback": [
+          [
+            "avoid surgery",
+            "不用動手術",
+            "她已簽手術同意書，並安排外科醫師處理傷勢，不是避開手術。"
+          ],
+          [
+            "have a routine checkup",
+            "做例行檢查",
+            "這是修復傷勢的手術，不只是做例行檢查。"
+          ],
+          [
+            "receive only a phone consultation",
+            "只接受電話諮詢",
+            "電話諮詢不能代替在手術室修復傷勢。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tension:strain-or-tightness",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "00099b7838c0784c784559519530da52101f6a146be4fdcf97126e6eccc40a5d",
+      "after": {
+        "sentence": "You can feel the ___ in the room: the two organizers have stopped speaking to each other after the argument.",
+        "translation": "你感覺得到屋裡氣氛很緊張：兩位主辦人吵完架後，誰也不理誰。",
+        "reason": "吵架後彼此不說話，帶出人際之間的緊張。",
+        "optionFeedback": [
+          [
+            "trust",
+            "信任",
+            "吵架後冷戰不是互相信任的表現。"
+          ],
+          [
+            "relief",
+            "寬慰",
+            "兩人還不肯交談，看不出鬆一口氣。"
+          ],
+          [
+            "agreement",
+            "共識",
+            "爭執後不說話並不表示雙方已有共識。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "thank:express-gratitude",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3504134f7400b069411e2a6c07db2175098f4ff117303f86641d41ff28f9c297",
+      "after": {
+        "sentence": "The host carried my bags upstairs. Please ___ her for me; I really appreciated the help.",
+        "translation": "主人幫我把行李搬上樓。請代我向她道謝，我真的很感激她幫忙。",
+        "reason": "appreciated the help 表示感謝對方；for me 在這裡是「代我」。",
+        "optionFeedback": [
+          [
+            "blame",
+            "責怪",
+            "blame 是責怪女主人，與「道謝」相反。"
+          ],
+          [
+            "ask",
+            "詢問",
+            "ask 是問女主人問題或提出請求，不是代人道謝。"
+          ],
+          [
+            "warn",
+            "警告",
+            "warn 是提醒女主人留意危險，與向主人道謝無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "therapy:treatment-or-rehabilitation",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "bfc7717d4d864a9305b345860ad41b5fb28625e9af47a86dfce42cf5df979506",
+      "after": {
+        "sentence": "At the rehabilitation clinic, a licensed physical therapist gently moved Hana’s injured shoulder by hand. The appointment was recorded as physical ___.",
+        "translation": "在復健診所，持照物理治療師用手輕柔地活動花奈受傷的肩膀。這次約診登記的是物理治療。",
+        "reason": "由物理治療師提供徒手復健治療，英文是 physical therapy。",
+        "optionFeedback": [
+          [
+            "training",
+            "訓練",
+            "training 是練習或訓練，題目描述的是為傷勢安排的治療。"
+          ],
+          [
+            "marketing",
+            "行銷",
+            "marketing 是行銷，不能指恢復受傷部位活動能力的治療。"
+          ],
+          [
+            "transport",
+            "運輸",
+            "transport 是運送或交通，這次的約診內容是復健治療。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "there:introduce-existence",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c08b6b882647e67d865bf6f9f56503aff32f15f5058ca50fcd60a3f8a5750615",
+      "after": {
+        "sentence": "According to the inventory, ___ is a spare towel in the drawer, though nobody has opened it yet.",
+        "translation": "清單上寫著抽屜裡有一條備用毛巾，不過還沒有人打開抽屜。",
+        "reason": "there is 表示「有」；單數 a spare towel 搭配 is，真正的位置是 in the drawer。",
+        "optionFeedback": [
+          [
+            "here",
+            "這裡",
+            "毛巾在還沒有打開的抽屜裡，不是在說眼前這個地方。"
+          ],
+          [
+            "they",
+            "他們",
+            "這裡不是用代名詞指人或物，而且 they 不搭配單數 is。"
+          ],
+          [
+            "there",
+            "在那裡；到那裡",
+            "句型是在說「有一條毛巾」；位置由 in the drawer 說明，不是用 there 指「那裡」。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "thick:large-depth-or-density",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "0dd8d190ec2afa5a29fa63826541c3f359f4dc48214e8fb3074db590c55d580c",
+      "after": {
+        "sentence": "After years of repairs, the varnish had built up several millimeters above the wood, so the painter scraped off a ___ layer.",
+        "translation": "多年來反覆補漆，清漆在木面上累積了好幾毫米，油漆工於是刮掉那層厚厚的清漆。",
+        "reason": "多次補漆讓覆層向上累積了好幾毫米；這裡說的是厚度大。",
+        "optionFeedback": [
+          [
+            "thin",
+            "薄的",
+            "thin 是薄的，與多次補漆累積的厚度相反。"
+          ],
+          [
+            "minor",
+            "輕微的",
+            "minor 是不嚴重的，並不描述清漆層有多厚。"
+          ],
+          [
+            "loose",
+            "鬆動的",
+            "loose 表示鬆動，題目沒有說漆層鬆脫。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "though:although-or-however",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "13f452e6b090ddbf78bab861a2ad1de925e96d00d9ef34d83a41c4520761a290",
+      "after": {
+        "sentence": "The guide explained that the dishes were made from different kinds of clay ___ they looked identical.",
+        "translation": "導覽員說，儘管這些盤子看起來一模一樣，其實是用不同種類的黏土做的。",
+        "reason": "外觀看起來相同，但實際使用的材料不同，兩件事形成對比。",
+        "optionFeedback": [
+          [
+            "because",
+            "因為",
+            "because 表示原因，盤子看起來相同不是原本使用不同黏土的原因。"
+          ],
+          [
+            "unless",
+            "除非",
+            "unless 表示「除非」，但材料不同不是取決於盤子看起來是否相同。"
+          ],
+          [
+            "until",
+            "直到",
+            "until 表示「直到」，材料不會等盤子外觀看來相同時才變得不同。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jacket:protective-book-cover",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "8e96f71ca03e687b2fc017a8885385ad679ea7a1eda81567fa596bcf845df9a0",
+      "after": {
+        "sentence": "The hardback came wrapped in a glossy removable ___ that folded inside the cover.",
+        "translation": "這本精裝書外面包了一層可取下的亮面護封，邊緣摺進封面內側。",
+        "reason": "指包在精裝書外、可以拆下來的護封。",
+        "optionFeedback": [
+          [
+            "bookmark",
+            "書籤",
+            "書籤夾在頁間標記進度，不包在整本書外。"
+          ],
+          [
+            "appendix",
+            "附錄",
+            "附錄屬於書的內頁，不是可取下的外包層。"
+          ],
+          [
+            "jacket",
+            "夾克；短外套",
+            "這是包在書外的紙護封，不是人穿的外套。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spur of the moment:without-advance-planning",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0a9e6c097f53f749364e7f75fefa7eec9d93ebd1bd9eaafcbb50807b5f080049",
+      "after": {
+        "sentence": "They had made no weekend plans. Seeing the clear sky, they decided to camp on the ___.",
+        "translation": "他們原本沒有週末計畫，一看天空晴朗，就一時興起決定去露營。",
+        "reason": "先前沒安排，看到晴天才當場決定。",
+        "optionFeedback": [
+          [
+            "advice of a travel agent",
+            "旅行社的建議",
+            "決定出自眼前天氣，沒有人在場給旅行建議。"
+          ],
+          [
+            "basis of months of planning",
+            "好幾個月的規劃",
+            "原文明說沒週末計畫，並非事前籌畫幾個月。"
+          ],
+          [
+            "strength of a prior agreement",
+            "先前的約定",
+            "事情是看到晴空才臨時決定，不是照先前約定。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "leg:supporting-part-of-furniture",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2f80324b982eae1b1838d5f7d81f1fdf98172cb9a509a3e8a8133f9e33bd5fcf",
+      "after": {
+        "sentence": "The stool tips sideways because one ___ is loose and no longer supports the seat.",
+        "translation": "凳子因為一隻腳鬆了、撐不住椅面，而往一側歪。",
+        "reason": "凳腳支撐椅面；失去支撐才造成凳子歪斜。",
+        "optionFeedback": [
+          [
+            "handle",
+            "把手",
+            "把手可供拉握，不支撐椅面。"
+          ],
+          [
+            "drawer",
+            "抽屜",
+            "抽屜是收納空間，不是讓凳子站穩的部分。"
+          ],
+          [
+            "leg",
+            "腿；腿部",
+            "這裡說的是家具支腳，不是人或動物的腿。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "light:lamp-or-device-producing-light",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "39dbbfc91002aa683eabdf69e217ff8265dc8d88d7f248fb844103d1cbda4ce2",
+      "after": {
+        "sentence": "Clip a ___ to the desk edge so you can shine its beam directly on your drawing.",
+        "translation": "把一盞燈夾在桌沿，讓光束直接照在你的畫上。",
+        "reason": "能裝在桌邊並發出光束的是照明裝置。",
+        "optionFeedback": [
+          [
+            "switch",
+            "開關",
+            "開關控制電路，自己不發光束。"
+          ],
+          [
+            "timer",
+            "計時器",
+            "計時器量時間，不能照亮畫紙。"
+          ],
+          [
+            "light",
+            "光；照明",
+            "這裡夾在桌邊的是會發光的燈具；光本身不能用夾子固定。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "low:point-of-minimum-level",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b48cca9731018210473f3b78fcf71d873aedcc6994163b5096fe5a7ab267c58c",
+      "after": {
+        "sentence": "Just six people came to the monthly meeting, fewer than ever before. Attendance hit a new ___.",
+        "translation": "月會只有六個人到場，比以往都少；出席人數創新低。",
+        "reason": "比以往任何一次都少，表示新的最低點。",
+        "optionFeedback": [
+          [
+            "surplus",
+            "過剩量",
+            "六人是減少而非過剩。"
+          ],
+          [
+            "average",
+            "平均值",
+            "比較歷次出席人數是找最低，不是算平均。"
+          ],
+          [
+            "low",
+            "低的；低於平常水準的",
+            "hit a new 要接代表最低點的名詞，不是在形容人數偏低。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mass:gather-people-or-things-together",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "83a7f291def47baac209ea17b32a7f8c0d99862b11b09eb28da0df412bc28fd7",
+      "after": {
+        "sentence": "Thousands of marchers left the side streets and began to ___ into one dense group outside city hall.",
+        "translation": "數千名遊行者走出各條小街，開始在市政廳外集結成密集的一群。",
+        "reason": "很多人從不同街道聚攏，在同一地點集中。",
+        "optionFeedback": [
+          [
+            "scatter",
+            "散開",
+            "分散與合成一群方向相反。"
+          ],
+          [
+            "vanish",
+            "消失",
+            "遊行者沒有消失，而是在市政廳外聚集。"
+          ],
+          [
+            "mass",
+            "質量",
+            "此處 begin to 後要接動作，不是指物理上的質量或一大群人的名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hit it out of the park:perform-extremely-well",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b9175a6f9323c45f7d38975e06b6f78c2048b8cde434779f13c6bb19344119ed",
+      "after": {
+        "sentence": "With a clear demonstration and enthusiastic applause from the whole room, you could ___ during the talk.",
+        "translation": "如果示範清楚，又贏得全場熱烈的掌聲，你這場簡報就會表現得非常出色。",
+        "reason": "清楚的示範贏得全場熱烈掌聲，表示表現大成功。",
+        "optionFeedback": [
+          [
+            "fall far short",
+            "表現遠低於預期",
+            "熱烈掌聲和明白的示範表示表現好，不是遠低於預期。"
+          ],
+          [
+            "lose the audience",
+            "讓觀眾失去興趣",
+            "觀眾熱烈鼓掌，並沒有失去興趣。"
+          ],
+          [
+            "disappoint every judge",
+            "讓每位評審都失望",
+            "全場熱烈肯定，不是在描述令評審失望。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lost in translation:meaning-or-effect-not-carried-across-languages",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "74480c2e710c50bc419a2074885eb0ca5c564149f34752595484317fb52efa54",
+      "after": {
+        "sentence": "The subtitles got the facts right, but their stiff wording made the original friendly greeting sound cold. Its warmth was ___.",
+        "translation": "字幕把事實譯對了，但措辭太生硬，原本親切的問候變得冷淡。那份親切感沒有翻出來。",
+        "reason": "翻譯傳達了事實，卻沒有保留原來的親切感。",
+        "optionFeedback": [
+          [
+            "faithfully preserved",
+            "忠實保留",
+            "原本親切的語氣變得冷淡，沒有忠實保留。"
+          ],
+          [
+            "made even clearer",
+            "變得更清楚",
+            "親切感在譯文中消失，不是變得更明顯。"
+          ],
+          [
+            "kept intact",
+            "完整保存",
+            "譯文的口吻已變了，效果並未完整保留。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pull the plug:stop-support-and-end-operation",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c0d4a2ee4129d1b288356860e247758a56db0861e8db14d63677efc891b1366a",
+      "after": {
+        "sentence": "With funding gone, the station decided to ___ on the radio series and record no more episodes.",
+        "translation": "經費沒了，電台決定停掉這個廣播系列，不再錄製新集數。",
+        "reason": "不再錄製新一集，表示電台終止原來的節目計畫。",
+        "optionFeedback": [
+          [
+            "double down",
+            "加碼支持",
+            "經費用完且不再製作，並未加碼支持。"
+          ],
+          [
+            "press ahead",
+            "繼續推進",
+            "已決定不再錄製，不是繼續推進。"
+          ],
+          [
+            "keep a close watch",
+            "密切留意",
+            "電台已經要停製，不只是密切留意節目狀況。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "feel like a million dollars:feel-excellent-or-full-of-energy",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7cbbdc5bdb8058a32d37674c669dcfc888fc97b9379d3a69ec523e597a795b54",
+      "after": {
+        "sentence": "After a long weekend outdoors, Niko woke up cheerful and full of energy. He said he was beginning to ___.",
+        "translation": "在戶外過了個長週末後，尼可一覺醒來心情愉快、精力充沛，說自己開始覺得棒極了。",
+        "reason": "既有精神又心情好，符合「感覺棒極了」。",
+        "optionFeedback": [
+          [
+            "feel worn out",
+            "覺得累壞了",
+            "他精力充沛，不是累壞了。"
+          ],
+          [
+            "feel under the weather",
+            "覺得不舒服",
+            "他醒來心情很好、精神十足，不像身體不舒服。"
+          ],
+          [
+            "feel uncertain",
+            "感到不確定",
+            "他說的是好心情和活力，不是在拿不定主意。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "close reading:careful-analysis-of-wording-and-details",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1bd30ad670156a1b860e3f4348010d2af226f328db490e4ae15c86b54fe93f81",
+      "after": {
+        "sentence": "A line-by-line ___ of the letter revealed that the writer used the word “might” without ever promising to return.",
+        "translation": "逐句細讀那封信後才發現，寫信的人只用了 might，從來沒承諾會回來。",
+        "reason": "分析 might 的語氣，而不是只看大意，屬於細讀。",
+        "optionFeedback": [
+          [
+            "brief summary",
+            "簡短摘要",
+            "摘要重述大意；這題分析了 might 的含意。"
+          ],
+          [
+            "quick skim",
+            "快速瀏覽",
+            "逐句看用字，不是在快速瀏覽。"
+          ],
+          [
+            "word count",
+            "字數統計",
+            "不是算字數，而是分析某個字有沒有作出承諾。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dress:coat-food-with-dressing",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e4e196525f0644661a6c3d92446c66617f278b0a36e3c4eacff0ce246cd13403",
+      "after": {
+        "sentence": "To keep the lettuce crisp, ___ it with the vinaigrette just before serving.",
+        "translation": "為了讓生菜保持爽脆，等到上桌前再拌上油醋醬。",
+        "reason": "dress 在料理中指加沙拉醬拌生菜。",
+        "optionFeedback": [
+          [
+            "roast",
+            "烘烤",
+            "油醋醬是要拌進生菜，不是進烤箱烘烤。"
+          ],
+          [
+            "weigh",
+            "秤重",
+            "這裡要加入沙拉醬，沒有計量生菜重量。"
+          ],
+          [
+            "dress",
+            "洋裝；連身裙",
+            "句子要用動詞表示拌醬，不是指衣物。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "room:share-lodging",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "04a6622b72f2edb9dc1909b45f7d93c83dea8abee674ff0f8f14dddd7284650f",
+      "after": {
+        "sentence": "Pat and I will share one bedroom at summer camp: I’ll ___ with Pat for the whole week.",
+        "translation": "夏令營期間，我和帕特會共用一間臥室；整週我們都會住同一間。",
+        "reason": "兩人共用臥室，英文可說 room with。",
+        "optionFeedback": [
+          [
+            "compete",
+            "競爭",
+            "句子說的是共用住宿，不是比賽。"
+          ],
+          [
+            "argue",
+            "爭執",
+            "共住一週並不表示兩人有爭執。"
+          ],
+          [
+            "room",
+            "房間；室",
+            "這裡缺的是表示同住的動詞，不是房間這個名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ticket:official-penalty-notice",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bd4960674715ff30782fb941e8149c068f4bb41bc3e72105b8be6d0c4c555e28",
+      "after": {
+        "sentence": "I got a parking ___ downtown for leaving my car in a marked no-parking zone.",
+        "translation": "我把車停在市中心明確標示的禁止停車區，因此收到一張停車罰單。",
+        "reason": "違停後收到的是通知違規的罰單。",
+        "optionFeedback": [
+          [
+            "permit",
+            "許可證",
+            "停車許可證授權停車，並不處理違停。"
+          ],
+          [
+            "receipt",
+            "收據",
+            "收據證明已付費，題目說的是違規通知。"
+          ],
+          [
+            "ticket",
+            "票；票券；入場券",
+            "票券供搭乘交通工具或入場，不是因違停收到的罰單。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "come down in sheets:rain-extremely-hard",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "698f35290231571a2ed0f9aa6a813ea359cfba32dd56d6c2acc8cb474dc130e5",
+      "after": {
+        "sentence": "We were halfway to the station when rain began to ___, so heavy that we could barely see the pavement.",
+        "translation": "我們走到車站一半時下起傾盆大雨，大到幾乎看不見人行道。",
+        "reason": "雨密到擋住視線，形容雨勢極強。",
+        "optionFeedback": [
+          [
+            "fall in light drops",
+            "輕輕地滴落",
+            "輕輕滴落的雨不符合大到遮住視線。"
+          ],
+          [
+            "stop altogether",
+            "完全停下",
+            "雨勢剛變得很大，沒有完全停雨。"
+          ],
+          [
+            "thin to a drizzle",
+            "變成毛毛雨",
+            "題目說大到幾乎看不見路面，不是變成毛毛雨。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tiny:very-small",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f9f12122e05252736b91b3e70511570dd1147192106721ca09f64f11f2c94280",
+      "after": {
+        "sentence": "The parcel was ___: it was smaller than a matchbox.",
+        "translation": "那個包裹非常小，比火柴盒還小。",
+        "reason": "比火柴盒還小，形容的是體積。",
+        "optionFeedback": [
+          [
+            "huge",
+            "巨大的",
+            "比火柴盒還小，與巨大相反。"
+          ],
+          [
+            "bright",
+            "明亮的",
+            "題目比較體積，沒說明亮程度。"
+          ],
+          [
+            "sharp",
+            "尖銳的",
+            "題目比較大小，並沒有提到尖端。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tip:tilt-or-overturn",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fd0cf524e257b53b39d3cbd707ce8aa3e09f94ba068aa745b5f1b44d11031559",
+      "after": {
+        "sentence": "Don’t ___ the full paint bucket: keep it upright so the paint won’t spill.",
+        "translation": "別把裝滿油漆的桶子弄傾斜；要放正，油漆才不會灑出來。",
+        "reason": "把油漆桶弄斜會使油漆灑出。",
+        "optionFeedback": [
+          [
+            "weigh",
+            "秤重",
+            "秤重是量重量，沒有要求不去秤。"
+          ],
+          [
+            "lift",
+            "抬起",
+            "題目要求保持直立；抬起來不必然傾斜。"
+          ],
+          [
+            "tip",
+            "尖端；頂端",
+            "這裡是使桶子傾斜的動作，不是物件的尖端。"
+          ]
+        ]
+      }
+    }
+  ]
+}
