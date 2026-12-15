@@ -1,0 +1,713 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "rosterHash": "dc5ac18da2429d6c273edb4c6f2598afa9f266c7418ee5ff2638f38dd226e1ac",
+  "hashRecipe": "SHA-256 over JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options}) in that order; optionFeedback is null when absent; options are the base choicesFor pairs in canonical order before shuffling",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "cross:object-or-mark-with-crossing-lines",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "8ce2fd475650d57ac0c7ed7241fe368f3f3a57e161adfa8be88d461b0cc7eb02",
+      "after": {
+        "sentence": "Draw two intersecting strokes to put a ___ beside each wrong answer.",
+        "translation": "在每個錯誤的答案旁畫兩條交叉的線，做一個叉記。",
+        "reason": "兩條線相交形成叉記。",
+        "optionFeedback": [
+          [
+            "circle",
+            "圓形",
+            "圓圈是閉合曲線，不是兩條相交的線。"
+          ],
+          [
+            "dot",
+            "圓點",
+            "一個圓點並不由兩條交叉線構成。"
+          ],
+          [
+            "cross",
+            "穿越",
+            "題目問畫出的記號，不是從一邊穿到另一邊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "do the math:calculate-or-infer-the-obvious",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "e266f8498999d672055a27774fb55494018c937034ace8073c8b31491ecb9820",
+      "after": {
+        "sentence": "We should ___ using the unit price and the quantity before making an offer.",
+        "translation": "出價前，我們應該先用單價和數量算一算。",
+        "reason": "依單價及數量計算，而不是憑感覺。",
+        "optionFeedback": [
+          [
+            "guess",
+            "猜測",
+            "單價與數量已知，題目要計算，不是猜測。"
+          ],
+          [
+            "skip the calculation",
+            "略過計算",
+            "出價前要先用兩項數字算，不能跳過計算。"
+          ],
+          [
+            "pick a random number",
+            "隨機選個數字",
+            "選任意數字不會反映單價乘數量。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pitch:put-up-a-tent",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ad648fd26e0baa06dd994ea92abf02ba3f14905f00095464dac07248c99a5324",
+      "after": {
+        "sentence": "The tent is still rolled up, so let’s ___ it behind the trees before it gets dark.",
+        "translation": "帳篷還捲著，我們趁天黑前到樹後把它搭好吧。",
+        "reason": "把尚未搭起的帳篷立起來，就是 pitch a tent。",
+        "optionFeedback": [
+          [
+            "dismantle",
+            "拆卸",
+            "帳篷還捲著，並不是要拆下已搭好的帳篷。"
+          ],
+          [
+            "fold",
+            "摺疊",
+            "題目要搭帳篷，不是把它摺回去。"
+          ],
+          [
+            "pitch",
+            "音高",
+            "這裡是搭帳篷的動作，和聲音的高低無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "work:do-a-job-or-effort",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "db57e2a0d319df6fefb27953a671fb44a4f124f8ce04d187ed6669c4cfbac69c",
+      "after": {
+        "sentence": "The clinic employs both of us, so we both ___ there.",
+        "translation": "診所雇了我們兩個，所以我們都在那裡工作。",
+        "reason": "診所雇用兩人，表示兩人都在那裡工作。",
+        "optionFeedback": [
+          [
+            "wait",
+            "等待",
+            "受雇在診所不是待在那裡等候。"
+          ],
+          [
+            "comment",
+            "評論",
+            "句子說工作地點，不是在發表評論。"
+          ],
+          [
+            "work",
+            "（主動與在場者互動以）帶動或攏絡現場",
+            "受雇在這裡是描述工作地點，沒說帶動現場氣氛。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "to a certain extent:partly-but-not-fully",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d902b5889c1820442ef0d2dc91dc602f439ceb295bd847d1002e071975c4f8f3",
+      "after": {
+        "sentence": "The added light helped ___, though the far corner was still dim.",
+        "translation": "加了燈多少有幫助，不過最遠的角落還是昏暗。",
+        "reason": "新增照明改善一部分，沒有完全補足光線。",
+        "optionFeedback": [
+          [
+            "completely",
+            "完全地",
+            "仍有角落昏暗，表示沒有完全改善。"
+          ],
+          [
+            "without reservation",
+            "毫無保留地",
+            "毫無保留通常描述態度，這裡在說照明的實際效果。"
+          ],
+          [
+            "not at all",
+            "一點也不",
+            "新增燈光確實有一些效果，並非一點用也沒有。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "track:mark-left-by-foot-or-wheel",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "81f46ec93ebf6a2c5fbd7f16031588ec7042ee9a49b320111d7eca6c8d131a3d",
+      "after": {
+        "sentence": "We found a deer ___ in the mud.",
+        "translation": "我們在泥裡發現一個鹿的足跡。",
+        "reason": "鹿踩過泥地留下腳印。",
+        "optionFeedback": [
+          [
+            "pump",
+            "打氣筒",
+            "打氣筒是器材，不是鹿腳印。"
+          ],
+          [
+            "valve",
+            "氣嘴",
+            "氣嘴是輪胎的部件，不是動物留下的痕跡。"
+          ],
+          [
+            "track",
+            "（活動部件）沿既定路線平順移動、對準",
+            "句子談留下的痕跡，不是在描述機件沿路徑移動。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fall:loss-of-power-or-status",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7b11a008044beda829320318cafd7e16eb6054b339b25238a753b49648ee8603",
+      "after": {
+        "sentence": "The book describes the empire’s ___, from the ruler’s defeat to the end of its control over the region.",
+        "translation": "書中描述帝國如何在統治者戰敗後垮台，最終失去對該地區的控制。",
+        "reason": "戰敗後失去統治權，指帝國的垮台。",
+        "optionFeedback": [
+          [
+            "growth",
+            "成長",
+            "喪失統治權與勢力成長相反。"
+          ],
+          [
+            "origin",
+            "起源",
+            "題幹說統治告終，不是帝國的起源。"
+          ],
+          [
+            "fall",
+            "一次跌倒；摔落",
+            "這裡說政權衰亡，不是某人摔倒或某物掉落。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cut to size:cut-to-the-required-dimensions",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3f8712f126c27b793a808b1e1d57bacb779a3e88b8bd9f477bffb181247eea7a",
+      "after": {
+        "sentence": "The foam insert was ___ yesterday so that it would fit snugly inside the case.",
+        "translation": "泡棉內襯昨天裁成了合適的尺寸，放進盒子時剛好貼合。",
+        "reason": "調整泡棉的長寬，讓它正好放進盒內。",
+        "optionFeedback": [
+          [
+            "painted by hand",
+            "手工上漆",
+            "手工上漆不會把內襯改成盒子需要的尺寸。"
+          ],
+          [
+            "left unfinished",
+            "未做完工處理",
+            "未完工不能表達已按盒內尺寸完成裁切。"
+          ],
+          [
+            "wrapped for shipping",
+            "包裝待運",
+            "包裝待運不會改變泡棉的尺寸。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wear:have-on-body",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "1f984eb96ebba7b61bbd2c08748b721c89de6af6f35a43e3cbd8fb125593aec7",
+      "after": {
+        "sentence": "During rehearsal, everyone must ___ the indoor shoes on their feet; leaving them in a bag does not count.",
+        "translation": "排練時，每個人都得把室內鞋穿在腳上，只放在包包裡不算。",
+        "reason": "鞋子必須在腳上，所以是「穿」。",
+        "optionFeedback": [
+          [
+            "pack",
+            "打包",
+            "放進包包不夠，不能只打包。"
+          ],
+          [
+            "wash",
+            "清洗",
+            "把鞋洗乾淨也不等於穿在腳上。"
+          ],
+          [
+            "borrow",
+            "借用",
+            "鞋可以是借的，但題目要求的是穿在腳上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trick:deceive",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c7f0bc9eaa0f5453919c22201f78ae9f3778079792e893314ee69f1e2fff72d6",
+      "after": {
+        "sentence": "Don't let the false message ___ you.",
+        "translation": "別被那則假訊息騙了。",
+        "reason": "訊息內容不實，讓人信以為真，就是欺騙。",
+        "optionFeedback": [
+          [
+            "warn",
+            "警告",
+            "題目說訊息不實，重點是騙你，不是提醒你有危險。"
+          ],
+          [
+            "thank",
+            "感謝",
+            "訊息在誤導人，不是在表示感謝。"
+          ],
+          [
+            "trick",
+            "詭計；技巧；把戲",
+            "空格位在 let 後，要用對人做某事的動詞，不是指詭計這個名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hold:stay-valid-or-true",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "df967ac7d38226963441b5f52749bf348427332a06366665cb98e66d69da7265",
+      "after": {
+        "sentence": "That assumption doesn't ___ here.",
+        "translation": "那個假設在這裡不成立。",
+        "reason": "這個假設在此情況下不再成立，不是描述物體如何移動。",
+        "optionFeedback": [
+          [
+            "fold",
+            "摺疊",
+            "假設不是可摺疊的物品。"
+          ],
+          [
+            "fall",
+            "落下",
+            "重點是推論有效與否，不是物體掉下來。"
+          ],
+          [
+            "hold",
+            "握住；拿著",
+            "沒有誰用手拿東西；主詞是抽象假設。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "such:of-that-kind-or-degree",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f1e54279760716925145835752eea36bdcb8a25d9c218674abc6d1a96aa8965e",
+      "after": {
+        "sentence": "I've never heard ___ a loud hum.",
+        "translation": "我沒聽過這麼大聲的嗡嗡聲。",
+        "reason": "「such a + 形容詞 + 單數名詞」強調這種聲音的程度；本句沒有接 that 子句。",
+        "optionFeedback": [
+          [
+            "so",
+            "如此（該處語序不合）",
+            "若用 so，常見順序是 so loud a hum，不是 so a loud hum。"
+          ],
+          [
+            "very",
+            "非常",
+            "very 可放在 loud 前面，但不能放在此處的 a 前面。"
+          ],
+          [
+            "too",
+            "太",
+            "too 常和形容詞連用；本句不是說聲音過大而造成不便。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "missing data:values-not-recorded-for-some-observations",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "06e92f8e94cdc5e4d836d1038e97172e09d9799cb4030b88e252845cd2cbcfee",
+      "after": {
+        "sentence": "The form never saved street addresses, so the address field in every row represents ___.",
+        "translation": "表單沒有把街道地址存下來，所以每一列的地址欄都代表缺漏的資料。",
+        "reason": "這些地址本來應該被記錄，但實際上沒有任何值。",
+        "optionFeedback": [
+          [
+            "duplicate names",
+            "重複姓名",
+            "未存地址不表示姓名重複。"
+          ],
+          [
+            "incorrect units",
+            "錯誤的單位",
+            "地址沒留下來，並不是單位寫錯。"
+          ],
+          [
+            "conflicting answers",
+            "彼此矛盾的答案",
+            "題中沒有兩個互相矛盾的答案，而是根本沒值。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "for the most part:generally-with-some-exceptions",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "efa8b36519d2e3741944cdb1b162869d6f73a48ba843a2d5795600aefb6a8ab8",
+      "after": {
+        "sentence": "Our stay was quiet ___, although one evening was noisy.",
+        "translation": "我們住的大部分時間都很安靜，但有一個晚上很吵。",
+        "reason": "只有一個晚上吵，其餘時間大致安靜，所以說 for the most part。",
+        "optionFeedback": [
+          [
+            "without exception",
+            "毫無例外",
+            "明說有一個晚上吵，並非毫無例外。"
+          ],
+          [
+            "hardly ever",
+            "幾乎從不",
+            "大部分時間安靜，不是幾乎從不安靜。"
+          ],
+          [
+            "only once",
+            "僅一次",
+            "只有一次的是吵鬧，不是安靜。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "list:lean-to-one-side",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "84f1bd60407782ef70255b78af9d1e0f84d02bf425a9b3e152f62c7cd1958fe2",
+      "after": {
+        "sentence": "After the collision, the vessel began to ___, leaning lower on its left side.",
+        "translation": "碰撞後，船開始側傾，左側沉得比右側低。",
+        "reason": "一側比另一側低，表示船身側傾。",
+        "optionFeedback": [
+          [
+            "accelerate",
+            "加速",
+            "加速指速度變快，題目描述的是左側比右側低。"
+          ],
+          [
+            "unload",
+            "卸貨",
+            "卸貨不是船身往一側傾斜。"
+          ],
+          [
+            "float upward",
+            "向上浮起",
+            "船浮得更高不表示一側偏低。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "load:make-content-ready-on-a-device",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b957a778a7f1a37f0d9ae4fe03a04c9c05ec19a6c88dd808d21082e4f75f89c9",
+      "after": {
+        "sentence": "The app took several seconds to ___ the photographs before they appeared on the screen.",
+        "translation": "應用程式花了幾秒載入照片，照片才顯示在畫面上。",
+        "reason": "先讀取照片檔案，之後畫面才顯示照片。",
+        "optionFeedback": [
+          [
+            "delete",
+            "刪除",
+            "刪除照片不會讓原照片出現在畫面上。"
+          ],
+          [
+            "rename",
+            "重新命名",
+            "改檔名不是讀取檔案並顯示照片的步驟。"
+          ],
+          [
+            "print",
+            "列印",
+            "列印輸出到紙張，題目說照片顯示在螢幕上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "check:restaurant-bill",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3626e944df7a07cd5b2c38e70ed2f88a3a5041b4800986e1cf205c6814cccaad",
+      "after": {
+        "sentence": "We asked our server for the ___ after dessert so we could see how much we owed.",
+        "translation": "吃完甜點後，我們請服務生拿帳單，好確認總共要付多少錢。",
+        "reason": "餐廳帳單列出應付金額；美式英文常用 check。",
+        "optionFeedback": [
+          [
+            "menu",
+            "菜單",
+            "菜單列出可點的餐點與價格，不是這桌的應付總額。"
+          ],
+          [
+            "recipe",
+            "食譜",
+            "食譜說明做法，不會列出這餐的應付金額。"
+          ],
+          [
+            "tip",
+            "小費",
+            "小費是另外給服務人員的錢，不是列出應付餐費的單據。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pack:fill-a-place-with-people",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "27e3df3ac64222fc2a457d09ff92711ac579ffd775e905017c5003bacc99db43",
+      "after": {
+        "sentence": "Once the gates open, fans will ___ the stadium for the first home game of the season.",
+        "translation": "大門一開，球迷就會擠滿體育場，觀看本季第一場主場比賽。",
+        "reason": "球迷進場觀看主場首戰，把整座體育場擠得滿滿的。",
+        "optionFeedback": [
+          [
+            "evacuate",
+            "撤離",
+            "球迷是要進場觀賽，不是被撤離。"
+          ],
+          [
+            "renovate",
+            "翻修",
+            "看比賽的球迷不是來整修球場。"
+          ],
+          [
+            "lock",
+            "鎖上",
+            "大門已打開供球迷進入，不是要鎖上球場。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trigger:cause-to-start",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "735c1e1e6b116d26ada732b7334926cd14711549d431a0bf33f7c9c3407cc53f",
+      "after": {
+        "sentence": "The change could ___ delays: switching to a new system without a trial would disrupt two days of deliveries.",
+        "translation": "這項變更可能造成延誤：沒試用就換新系統，會打亂兩天的配送。",
+        "reason": "突然切換系統使配送延誤，意思是造成延誤。",
+        "optionFeedback": [
+          [
+            "prevent",
+            "阻止",
+            "配送會被打亂，不是避免延誤。"
+          ],
+          [
+            "clear",
+            "清除",
+            "這項變更帶來新的延誤，不是把既有延誤排除。"
+          ],
+          [
+            "ignore",
+            "忽略",
+            "句子解釋延誤的成因，不是在說有人不理會延誤。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "map out:plan-in-detail",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "9d725f59b8d0459b1050ee55621ea8dcadba502e880dbfc0208c07aee43c87f3",
+      "after": {
+        "sentence": "Before we moved a single display case, the architect helped us ___ a route through the exhibit, tracing every turn on the floor plan.",
+        "translation": "我們連一座展示櫃都還沒搬，建築師就先在平面圖上標出每個轉彎，幫我們規劃展覽動線。",
+        "reason": "先在平面圖逐一標出各個轉彎，意思是仔細規劃。",
+        "optionFeedback": [
+          [
+            "throw out",
+            "丟棄",
+            "建築師是在畫出完整路線，不是把這條路線捨棄。"
+          ],
+          [
+            "hide",
+            "隱藏",
+            "在圖上標出轉彎，是把動線畫清楚，不是把它藏起來。"
+          ],
+          [
+            "put off",
+            "延後",
+            "布展尚未開始就先把路線畫好，沒有將規劃往後延。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "under the circumstances:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c364b55814b354d4135d34ad65a2a6aec4623559f61cc2368ed8ca6620dfe03f",
+      "after": {
+        "sentence": "The last bus leaves in ten minutes and the rain is getting heavier; leaving early seems sensible ___.",
+        "translation": "末班公車再過十分鐘就開，雨勢也越來越大；在這種情況下，早點離開比較明智。",
+        "reason": "雨變大、末班車快開，是此時提早離開的理由。",
+        "optionFeedback": [
+          [
+            "on second thought",
+            "轉念一想",
+            "句子沒有說改變原先的想法，而是根據眼前狀況做決定。"
+          ],
+          [
+            "in the meantime",
+            "在這段期間",
+            "提早離開是因應目前的情況，不是在等待另一件事時暫做某事。"
+          ],
+          [
+            "from time to time",
+            "偶爾",
+            "決定只針對今晚，不是在說偶爾早走是個習慣。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "minimum order quantity:smallest-quantity-a-supplier-will-sell",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "41ea213a32d3fd8f3fc912bf4aa144c796fa444b9b3576afcaaec27979121dbc",
+      "after": {
+        "sentence": "Can we start with ten bottles, or is the ___ higher than that, so the supplier won't accept an order of just ten?",
+        "translation": "我們能先訂十瓶嗎？還是最低訂購量比十瓶多，供應商不會接只訂十瓶的單？",
+        "reason": "供應商若不接只有十瓶的訂單，問題是訂購數量低於下限。",
+        "optionFeedback": [
+          [
+            "maximum capacity",
+            "最大容量",
+            "上限若高於十瓶，十瓶不會因為超出上限而被拒絕。"
+          ],
+          [
+            "delivery deadline",
+            "交貨期限",
+            "題目問能不能訂十瓶，不是要在哪一天送到。"
+          ],
+          [
+            "unit price",
+            "單價",
+            "題目問的是最低要買幾瓶，沒有在問每瓶價格。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "young:not-old",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ec6faf956ecb5eaf57c6310b5c2e31ee748331c671fe9b935e6475c1db71e80d",
+      "after": {
+        "sentence": "A ___ tree that sprouted from seed just this spring needs regular watering while its roots are still developing.",
+        "translation": "今年春天才從種子長出來的小樹，根還在發育，需要定期澆水。",
+        "reason": "今年春天才發芽的樹還很年幼。",
+        "optionFeedback": [
+          [
+            "old",
+            "年老的",
+            "都才剛發芽，不是生長了很多年的老樹。"
+          ],
+          [
+            "stray",
+            "流浪的",
+            "stray 常說走失或流浪的動物，題目說的是樹齡。"
+          ],
+          [
+            "healthy",
+            "健康的",
+            "根正在發育說明樹很年輕，不是在判斷它健不健康。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suggest:propose-or-indicate",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1ab18d8067984eb312c8af3516532dbfafe8e565562b3ec2bef7cec7230ae98f",
+      "after": {
+        "sentence": "We all need more time to prepare. My recommendation is simple: I ___ asking for a later appointment.",
+        "translation": "我們都需要更多時間準備。我的建議很簡單：問問看能不能約晚一點。",
+        "reason": "前句說要多一點時間，接著提出把約期往後挪的做法。",
+        "optionFeedback": [
+          [
+            "oppose",
+            "反對",
+            "說話者支持改期，而不是反對詢問改期。"
+          ],
+          [
+            "avoid",
+            "避免",
+            "提出去問改期，並不是避免開口。"
+          ],
+          [
+            "reject",
+            "拒絕",
+            "說話者把延後約期當成可行方案，沒有否決它。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "get marked down:receive-lower-score",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6efc80dc76895aee902952d16e919fefa819a43a0ef7b31b28bb887034b35010",
+      "after": {
+        "sentence": "You may ___ if you forget to include a title on your diagram.",
+        "translation": "圖表忘了加標題，可能會被扣分。",
+        "reason": "圖表少了標題，可能被扣分；題目沒有說會扣幾分。",
+        "optionFeedback": [
+          [
+            "receive bonus points",
+            "拿到額外分數",
+            "忘了寫圖表標題是漏寫要求，不是拿加分。"
+          ],
+          [
+            "get full marks",
+            "拿到滿分",
+            "少了題目要求的標題，重點是分數可能減少，不是獲得滿分。"
+          ],
+          [
+            "be asked to retake the test",
+            "被要求重考",
+            "題目講的是這次作業被扣分，沒有要求再考一次。"
+          ]
+        ]
+      }
+    }
+  ]
+}
