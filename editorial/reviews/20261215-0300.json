@@ -1,0 +1,860 @@
+{
+  "scheduled": "2026-12-15T03:00:00Z",
+  "base": "eaeca46c04d717db9e71cbb3fcd5aedb25c94deb",
+  "intake": 96,
+  "accepted": 93,
+  "amended": 46,
+  "hold": 3,
+  "counts": [
+    {
+      "entrySlot": "0044",
+      "questionSlot": "0100",
+      "entryCommit": "08777d3624837396e893900380b8f47e6a726ff1",
+      "questionCommit": "47105044238a3988b32050517d83920df17922ae",
+      "entrySHA256": "3f2d48147ade18b2673892806e40419c6dc9ee93660084c06b724ff3b3a809d8",
+      "questionSHA256": "964b9197dfaaf3a2bbd85d061f643fe53f25beae35ca19b1115fad91d35d7b43",
+      "intake": 20,
+      "accepted": 19,
+      "amended": 7,
+      "unchanged": 12,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0300-0100.json",
+        "editorial/questions/qa-approved-20261215-0300-0100.json"
+      ]
+    },
+    {
+      "entrySlot": "0114",
+      "questionSlot": "0130",
+      "entryCommit": "9f5ff7f89e53af50c88fb6e0eaaab0bbadb535e2",
+      "questionCommit": "7d34a9af6d580ed42a522d284f71f74c2a80170a",
+      "entrySHA256": "4806255cb145e843cafb04d682138746c21b6a6377999bb383ba64a2ae99f988",
+      "questionSHA256": "36ffc430b2198f10efbcd8b2b75b1815ba4e6048d1a6551a46a0e598aa652482",
+      "intake": 29,
+      "accepted": 29,
+      "amended": 21,
+      "unchanged": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0300-0130.json",
+        "editorial/questions/qa-approved-20261215-0300-0130.json"
+      ]
+    },
+    {
+      "entrySlot": "0144",
+      "questionSlot": "0200",
+      "entryCommit": "b2954ecc740274806db5e8f76564f660b7bec351",
+      "questionCommit": "b1a4a37c022f30a5f7c8a3f5ff906b3b052dadf9",
+      "entrySHA256": "5966a78c01927cb35da56a17bfdbee6ee72a85c8b84aabcaa8074f08d9c7792e",
+      "questionSHA256": "674dcdd84a988ecd851f99afa2a1be5fab1bd8e9a5cb49fcc364cbdb04c89143",
+      "intake": 26,
+      "accepted": 24,
+      "amended": 9,
+      "unchanged": 15,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0300-0200.json",
+        "editorial/questions/qa-approved-20261215-0300-0200.json"
+      ]
+    },
+    {
+      "entrySlot": "0214",
+      "questionSlot": "0230",
+      "entryCommit": "559fa813049869fe9fdabc08cf36fb903d80a3b7",
+      "questionCommit": "975b86e14e3911cfe4e88c40d0ccd20db60675c7",
+      "entrySHA256": "d07960c5c8f85cdc77d1eaf4d3ce1786f82caa403ac2b22fdf1f616e2187426c",
+      "questionSHA256": "a7bac38b22d0f451efc1a3a0e76f9a03c5fa0244c0120cd864a4a80c32de25f9",
+      "intake": 21,
+      "accepted": 21,
+      "amended": 9,
+      "unchanged": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0300-0230.json",
+        "editorial/questions/qa-approved-20261215-0300-0230.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "take a tuck:main",
+      "qid": "take-a-tuck-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "兩題皆用縫摺改尺寸，不除布",
+      "slot": "0100"
+    },
+    {
+      "senseId": "come up small:main",
+      "qid": "come-up-small-main-20261215-0100",
+      "status": "hold",
+      "note": "核准 run small 同一尺碼義，英式別名宜留原卡",
+      "slot": "0100"
+    },
+    {
+      "senseId": "down at heel:main",
+      "qid": "down-at-heel-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "將破舊衣物語境轉到穿衣者，更符合 down at heel 常見用法",
+      "slot": "0100"
+    },
+    {
+      "senseId": "have a good mind to:main",
+      "qid": "have-a-good-mind-to-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "保留第一人稱直接引語以消除過去敘事配現在式的疑慮，給想做但未做線索",
+      "slot": "0100"
+    },
+    {
+      "senseId": "all too often:main",
+      "qid": "all-too-often-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "加常常出事的明確頻率，低頻副詞原也能造句",
+      "slot": "0100"
+    },
+    {
+      "senseId": "famous last words:main",
+      "qid": "famous-last-words-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "兩題都在笑樂觀話立刻落空",
+      "slot": "0100"
+    },
+    {
+      "senseId": "that's rich:main",
+      "qid": "thats-rich-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "加說話語氣，在兩個原情境中認錯或同意也可能",
+      "slot": "0100"
+    },
+    {
+      "senseId": "put the kibosh on:main",
+      "qid": "put-the-kibosh-on-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "兩題需明說計畫取消，原文只說事有變；保留原選項",
+      "slot": "0100"
+    },
+    {
+      "senseId": "laundry detergent:main",
+      "qid": "laundry-detergent-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "用量杯蓋及洗汗味可辨衣物清潔劑",
+      "slot": "0100"
+    },
+    {
+      "senseId": "wash with similar colors:main",
+      "qid": "wash-with-similar-colors-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "明示同色衣物，不讓手洗也同樣合理；整合時改寫紅圍巾例題，排除歷史題的連續八詞重合。",
+      "slot": "0100"
+    },
+    {
+      "senseId": "dry cleaning:main",
+      "qid": "dry-cleaning-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "溶劑清潔與熨燙分離；送洗例可辨",
+      "slot": "0100"
+    },
+    {
+      "senseId": "air dry:main",
+      "qid": "air-dry-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "不用機器、靠架上空氣乾",
+      "slot": "0100"
+    },
+    {
+      "senseId": "dress shirt:main",
+      "qid": "dress-shirt-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "面試西裝與有領配領帶各指正式襯衫",
+      "slot": "0100"
+    },
+    {
+      "senseId": "work apron:main",
+      "qid": "work-apron-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "核准母版未見 apron 為詞頭；工作防護圍裙在木工防塵與陶藝防濺皆具體",
+      "slot": "0100"
+    },
+    {
+      "senseId": "hanging loop:main",
+      "qid": "hanging-loop-main-20261215-0100",
+      "status": "accept",
+      "amended": true,
+      "note": "套掛鉤與從領內吊掛皆可辨，修正尷尬材質環",
+      "slot": "0100"
+    },
+    {
+      "senseId": "shirt tail:main",
+      "qid": "shirt-tail-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "紮進褲腰語境充足",
+      "slot": "0100"
+    },
+    {
+      "senseId": "pocket lining:main",
+      "qid": "pocket-lining-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "修補的是漏錢幣的口袋布，非袖口或拉片",
+      "slot": "0100"
+    },
+    {
+      "senseId": "two-way zipper:main",
+      "qid": "two-way-zipper-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "可從下端打開而上端保持，兩題皆清楚",
+      "slot": "0100"
+    },
+    {
+      "senseId": "underarm seam:main",
+      "qid": "underarm-seam-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "腋下脫線和抬手皆可辨",
+      "slot": "0100"
+    },
+    {
+      "senseId": "buttonhole stitch:main",
+      "qid": "buttonhole-stitch-main-20261215-0100",
+      "status": "accept",
+      "amended": false,
+      "note": "線圈包覆剪口功能清楚",
+      "slot": "0100"
+    },
+    {
+      "senseId": "there's more where that came from:main",
+      "qid": "theres-more-where-that-came-from-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "貼紙與餃子皆有補充庫存；只表示同類還有，不是任意取用。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "get it over with:main",
+      "qid": "get-it-over-with-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "難打電話貼近長例，換成開口承認錯誤；抽血場景自然。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "think on your feet:main",
+      "qid": "think-on-your-feet-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "導覽不看稿清楚；投影片故障接近長例，換不同的臨時應變情境。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "crack on:main",
+      "qid": "crack-on-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "打包與架子明示續做且有時間限制；上下文和語域合。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "get off lightly:main",
+      "qid": "get-off-lightly-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "罰款不等於警告，M 的 get no warning 可同時成立，修改為明說書面警告與小額罰款。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "know the drill:main",
+      "qid": "know-the-drill-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "程序明確且固定；臺灣用語補「清點收銀機現金」。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "hurry up and wait:main",
+      "qid": "hurry-up-and-wait-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "急趕又空等清楚；宜補安排不尋常，排除 business as usual。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "in the same vein:main",
+      "qid": "in-the-same-vein-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "公園財源／使用權與柑橘增加蔬菜甜味表相似角度。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "go down like a lead balloon:main",
+      "qid": "go-down-like-a-lead-balloon-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "無笑的笑話有明確反應；C 減假又像現有午休例，可改政策不同。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "go spare:main",
+      "qid": "go-spare-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "僅門開或鑰匙遺失不證明暴怒；在兩題補具體氣急線索。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "not have a prayer:main",
+      "qid": "not-have-a-prayer-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "耳語無擴音和帆船無動力均已說明機會近零。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "mind how you go:main",
+      "qid": "mind-how-you-go-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "M 冰面與長例近似，改車流路口；C 道別濃霧明確。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "if it's all the same to you:main",
+      "qid": "if-its-all-the-same-to-you-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "看板及留收據是有禮貌的個人希望；C 譯文直接寫想保留。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "no prizes for guessing:main",
+      "qid": "no-prizes-for-guessing-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "鑰匙圍巾及鬆餅氣味都把答案指向一個人或攤位。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "you're telling me:main",
+      "qid": "youre-telling-me-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "親身排隊與採訪受打斷皆在強烈附和。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "more fool you:main",
+      "qid": "more-fool-you-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "M 解析稱退款不成而原句只說要退款；修成抱怨付錯支出。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "put your skates on:main",
+      "qid": "put-your-skates-on-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "C 搬行李倒數自然；M 電梯說法改為末班車。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "push the boat out:main",
+      "qid": "push-the-boat-out-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "訂位生日太近長例；換獨立的慶祝籌辦情境。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "take the rough with the smooth:main",
+      "qid": "take-the-rough-with-the-smooth-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "C 赴海外結友和長例極近；改田野旅行的好壞並列。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "time will tell:main",
+      "qid": "time-will-tell-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "樹萌芽與收統計資料皆需等待；沒定論。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "every which way:main",
+      "qid": "every-which-way-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "彈珠方向要明載散開；C 鴿子和長例過近，換成散場人群。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "not really:main",
+      "qid": "not-really-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "辣度偏好清楚；C 仍反光不表示完全未改善，明說不減輕。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "see how it goes:main",
+      "qid": "see-how-it-goes-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "先上一堂課或試辦維修各自降低承諾，理解不因範例重疊受影響。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "out and about:main",
+      "qid": "out-and-about-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "傷癒活動及上街辦事清楚；長例「上午過了一半」宜寫「上午稍晚」。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "in that case:main",
+      "qid": "in-that-case-main-20261215-0130",
+      "status": "accept",
+      "amended": false,
+      "note": "圖書館早關與改東門皆有明確原因。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "not a clue:main",
+      "qid": "not-a-clue-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "完全不識開關與不知太陽能板位置；no comment 在題首欠排除「不願說」，明示坦承不知道。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "as you wish:main",
+      "qid": "as-you-wish-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "保留原框或門廊燈確實照辦；修「做想請你」。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "a bit much:main",
+      "qid": "a-bit-much-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "M felt like a bit much 不夠自然，改 felt a bit much；C 難以接受的規模清楚。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "less is more:main",
+      "qid": "less-is-more-main-20261215-0130",
+      "status": "accept",
+      "amended": true,
+      "note": "圖示和留白用法準確，但 M/C 均與長例排版近似，M 改成音樂製作。",
+      "slot": "0130"
+    },
+    {
+      "senseId": "coming right up:main",
+      "qid": "coming-right-up-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "接要求即拿安全帽或端飯",
+      "slot": "0200"
+    },
+    {
+      "senseId": "how do you take your coffee:main",
+      "qid": "how-do-you-take-your-coffee-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "問喝法補明咖啡已在倒，非找沖煮者",
+      "slot": "0200"
+    },
+    {
+      "senseId": "would you mind if:main",
+      "qid": "would-you-mind-if-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "對方同意才坐，避免點頭回 Would you mind 的語意混淆",
+      "slot": "0200"
+    },
+    {
+      "senseId": "let it sit:main",
+      "qid": "let-it-sit-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "清漆和麵團靜置，非棄掉或攪拌",
+      "slot": "0200"
+    },
+    {
+      "senseId": "bring it on:main",
+      "qid": "bring-it-on-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "加英語線索表最後難題，預賽仍願挑戰",
+      "slot": "0200"
+    },
+    {
+      "senseId": "make a meal of it:main",
+      "qid": "make-a-meal-of-it-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "一根釘書針與座位表表現過度複雜",
+      "slot": "0200"
+    },
+    {
+      "senseId": "the shape of things to come:main",
+      "qid": "the-shape-of-things-to-come-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "試營無收銀隊伍與電動公車提示新趨勢，非倒退",
+      "slot": "0200"
+    },
+    {
+      "senseId": "have a job on your hands:main",
+      "qid": "have-a-job-on-your-hands-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "檔案與雪兩件難事，第二題修你們而非我們",
+      "slot": "0200"
+    },
+    {
+      "senseId": "not know the half of it:main",
+      "qid": "not-know-the-half-of-it-main-20261215-0200",
+      "status": "hold",
+      "note": "固定錯項 haven't missed a thing 無法置於 You may 之後；要保留可防禦的文法對照需移除或改選項。",
+      "slot": "0200"
+    },
+    {
+      "senseId": "not all it's cracked up to be:main",
+      "qid": "not-all-its-cracked-up-to-be-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "明說易找以排除 hard to find",
+      "slot": "0200"
+    },
+    {
+      "senseId": "that's the least of my worries:main",
+      "qid": "thats-the-least-of-my-worries-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "貨品遺失比標籤、鎖門比冷咖啡更急",
+      "slot": "0200"
+    },
+    {
+      "senseId": "know which way the wind is blowing:main",
+      "qid": "know-which-way-the-wind-is-blowing-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "改第一人稱配合 my name 原錯項，觀察立場不是點名",
+      "slot": "0200"
+    },
+    {
+      "senseId": "without rhyme or reason:main",
+      "qid": "without-rhyme-or-reason-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "變更長例避免預約系統與 C 重疊太近",
+      "slot": "0200"
+    },
+    {
+      "senseId": "a hostage to fortune:main",
+      "qid": "a-hostage-to-fortune-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "明確承諾遇外在變化成自身負擔",
+      "slot": "0200"
+    },
+    {
+      "senseId": "lose no sleep over:main",
+      "qid": "lose-no-sleep-over-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "備苗與窗簾小事可釋懷",
+      "slot": "0200"
+    },
+    {
+      "senseId": "it's no use:main",
+      "qid": "its-no-use-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "鎖鍊及斷發條都凸顯徒勞",
+      "slot": "0200"
+    },
+    {
+      "senseId": "do you happen to know:main",
+      "qid": "do-you-happen-to-know-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "有禮貌確認時間和人員，不質疑對方",
+      "slot": "0200"
+    },
+    {
+      "senseId": "take it easy on:main",
+      "qid": "take-it-easy-on-main-20261215-0200",
+      "status": "hold",
+      "note": "近義重疊，go easy on 已教對新人寬容義；建議保留作同義註記，而不是獨立義項。",
+      "slot": "0200"
+    },
+    {
+      "senseId": "my hands are tied:main",
+      "qid": "my-hands-are-tied-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "缺鑰匙及權限限制，不是不願意",
+      "slot": "0200"
+    },
+    {
+      "senseId": "is there a catch:main",
+      "qid": "is-there-a-catch-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "改備用投影機理由，非另一座位",
+      "slot": "0200"
+    },
+    {
+      "senseId": "it's no trouble:main",
+      "qid": "its-no-trouble-main-20261215-0200",
+      "status": "accept",
+      "amended": true,
+      "note": "順便送到本就要去樓層，非電梯單純經過",
+      "slot": "0200"
+    },
+    {
+      "senseId": "will that be all:main",
+      "qid": "will-that-be-all-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "記下現有訂單後才確認加點",
+      "slot": "0200"
+    },
+    {
+      "senseId": "have we met:main",
+      "qid": "have-we-met-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "舊面孔像曾遇見的人，非邀約",
+      "slot": "0200"
+    },
+    {
+      "senseId": "look who's here:main",
+      "qid": "look-whos-here-main-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "熟人驚喜抵達，非打烊或沒認出",
+      "slot": "0200"
+    },
+    {
+      "senseId": "incumbent:incumbent-on",
+      "qid": "incumbent-incumbent-on-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "it is incumbent on 表義務，和現任者區分",
+      "slot": "0200"
+    },
+    {
+      "senseId": "endorsement:insurance-policy-amendment",
+      "qid": "endorsement-insurance-policy-amendment-20261215-0200",
+      "status": "accept",
+      "amended": false,
+      "note": "增列保單條件，和公開支持或解約區分",
+      "slot": "0200"
+    },
+    {
+      "senseId": "key cabinet:cabinet-for-organizing-and-holding-keys",
+      "qid": "key-cabinet-cabinet-for-organizing-and-holding-keys-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "數字掛鉤及壁掛有鎖櫃門定位；修工友掛鑰匙語序",
+      "slot": "0230"
+    },
+    {
+      "senseId": "key blank:uncut-key-ready-to-be-cut",
+      "qid": "key-blank-uncut-key-ready-to-be-cut-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "兩例比鑰匙胚長度及選相符規格；未開齒與刻至吻合，排除三項現成零件／成品",
+      "slot": "0230"
+    },
+    {
+      "senseId": "lock cylinder:lock-core-containing-key-mechanism",
+      "qid": "lock-cylinder-lock-core-containing-key-mechanism-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "樣品磨損及更換單合理；實際插孔與只換內芯、保留門把均充分",
+      "slot": "0230"
+    },
+    {
+      "senseId": "damage waiver:contractual-limitation-of-liability-for-damage",
+      "qid": "damage-waiver-contractual-limitation-of-liability-for-damage-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "租借喇叭意外減免且雨損除外；兩題分別少付與輪框賠償上限，非估價",
+      "slot": "0230"
+    },
+    {
+      "senseId": "staffed hours:hours-when-staff-are-on-site",
+      "qid": "staffed-hours-hours-when-staff-are-on-site-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "設備可用與有人值班有清楚分別；借相機、九點第一人到作不同線索",
+      "slot": "0230"
+    },
+    {
+      "senseId": "check-in window:specified-span-of-time-for-checking-in",
+      "qid": "check-in-window-specified-span-of-time-for-checking-in-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "班車延誤與截止時段例合理；兩題指定報到和延時，修主辦方中譯",
+      "slot": "0230"
+    },
+    {
+      "senseId": "guest register:record-of-guests-who-check-in",
+      "qid": "guest-register-record-of-guests-who-check-in-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "guest book 可泛指簽名簿；兩題新增「正式」登記與自願留言明確區別，保留 visible labels",
+      "slot": "0230"
+    },
+    {
+      "senseId": "walk-through inspection:inspection-by-walking-through-a-space",
+      "qid": "walk-through-inspection-inspection-by-walking-through-a-space-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "逐一查看及照片沒拍到把手；現地走查和閣樓到地下室都排除遠距方式",
+      "slot": "0230"
+    },
+    {
+      "senseId": "condition checklist:list-for-recording-the-state-of-an-item-or-place",
+      "qid": "condition-checklist-list-for-recording-the-state-of-an-item-or-place-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "標註失落腳墊與現況表吻合；兩題勾裂痕、輪胎凹痕車燈，修車況中譯",
+      "slot": "0230"
+    },
+    {
+      "senseId": "proof of return:evidence-that-an-item-was-returned",
+      "qid": "proof-of-return-evidence-that-an-item-was-returned-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "簽單若無租賃脈絡也可能是購買或配送；補當面交還租借品，另一題修違約金中文語氣",
+      "slot": "0230"
+    },
+    {
+      "senseId": "entry pass:document-that-permits-entry",
+      "qid": "entry-pass-document-that-permits-entry-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "出示證件和後台不附觀眾席；側門和警衛臨時發證都問入內權限",
+      "slot": "0230"
+    },
+    {
+      "senseId": "bag hook:hook-where-a-bag-can-be-hung",
+      "qid": "bag-hook-hook-where-a-bag-can-be-hung-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "桌下和咖啡店例清楚；掛包離地、掛背包不占走道；三錯項各不具備",
+      "slot": "0230"
+    },
+    {
+      "senseId": "guest book:book-in-which-visitors-leave-names-or-messages",
+      "qid": "guest-book-book-in-which-visitors-leave-names-or-messages-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "留言簿可以自願簽名；藝廊留感謝與婚禮祝福分別排除正式登記",
+      "slot": "0230"
+    },
+    {
+      "senseId": "rubber tip:rubber-piece-covering-the-end-of-an-object",
+      "qid": "rubber-tip-rubber-piece-covering-the-end-of-an-object-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "手杖及椅腳各可套橡膠；用助行器和譜架情境，後者加包覆金屬腳尖形狀排除螺絲",
+      "slot": "0230"
+    },
+    {
+      "senseId": "fob reader:device-that-reads-an-electronic-key-fob",
+      "qid": "fob-reader-device-that-reads-an-electronic-key-fob-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "感應燈與裝低可及；靠近解鎖和燈綠開閂，非響鈴或插機械鎖",
+      "slot": "0230"
+    },
+    {
+      "senseId": "access log:record-of-entry-or-use",
+      "qid": "access-log-record-of-entry-or-use-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "兩例記門禁，不補只有中譯才有的時間；時間戳本身不能顯示人名，改分別查卡號與時間",
+      "slot": "0230"
+    },
+    {
+      "senseId": "on-call cover:staff-available-to-respond-when-needed",
+      "qid": "on-call-cover-staff-available-to-respond-when-needed-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "短、長例均為人員待命；現場無電工及護士在家後到班都非整班常駐或休假",
+      "slot": "0230"
+    },
+    {
+      "senseId": "same-day pickup:pickup-on-the-day-of-order-or-request",
+      "qid": "same-day-pickup-pickup-on-the-day-of-order-or-request-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "下單前說可當天取與尖峰前申請自然；午餐至晚餐與十到四同日排除隔天、快遞和查詢",
+      "slot": "0230"
+    },
+    {
+      "senseId": "lockout call:request-for-help-after-being-locked-out",
+      "qid": "lockout-call-request-for-help-after-being-locked-out-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "管理員與房客忘鑰匙例自然；兩題均是打電話求重進而非例行保養；理解題中譯順句",
+      "slot": "0230"
+    },
+    {
+      "senseId": "outstanding loan:borrowed-item-or-loan-still-due",
+      "qid": "outstanding-loan-borrowed-item-or-loan-still-due-20261215-0230",
+      "status": "accept",
+      "amended": true,
+      "note": "借用到未登記歸還兩例很好；圖冊與麥克風皆為已借非預約，修書面語",
+      "slot": "0230"
+    },
+    {
+      "senseId": "property receipt:document-recording-receipt-of-personal-property",
+      "qid": "property-receipt-document-recording-receipt-of-personal-property-20261215-0230",
+      "status": "accept",
+      "amended": false,
+      "note": "收據與箱子可待演後領取；兩題均證明保管而不表示買賣、報價、門禁通行",
+      "slot": "0230"
+    }
+  ],
+  "sourceProof": {
+    "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+    "rows": {
+      "584": "endorsement",
+      "789": "incumbent"
+    }
+  },
+  "upstreamHeld": [
+    "redeem:restore-ones-reputation-after-a-mistake"
+  ],
+  "totals": {
+    "senses": 22713,
+    "heads": 19638,
+    "questions": 45914
+  }
+}
