@@ -1,0 +1,910 @@
+{
+  "slot": "2026-12-15T17:00:00Z",
+  "parent": "d6d269774ae1b7dc7d8101af2f1b45e84c0babc0",
+  "intake": 75,
+  "accepted": 68,
+  "hold": 7,
+  "counts": [
+    {
+      "slot": "1530",
+      "intake": 29,
+      "accepted": 27,
+      "amended": 25,
+      "unchanged": 2,
+      "hold": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1700-1530.json",
+        "editorial/questions/qa-approved-20261215-1700-1530.json"
+      ],
+      "entry": "58c122f70d8a8a10d1701ab3f3a8e48354f2e8c0",
+      "questions": "7ddd17c9ca57b9bd4c219f57f0cef61b4e0faaa4"
+    },
+    {
+      "slot": "1600",
+      "intake": 22,
+      "accepted": 18,
+      "amended": 17,
+      "unchanged": 1,
+      "hold": 4,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1700-1600.json",
+        "editorial/questions/qa-approved-20261215-1700-1600.json"
+      ],
+      "entry": "3724fcb4b840dfaf7eb0490004a2f5cde5faa4a0",
+      "questions": "afe2d25ef2733bf7c51d0c2c01e702029d0ed0e6"
+    },
+    {
+      "slot": "1630",
+      "intake": 17,
+      "accepted": 16,
+      "amended": 16,
+      "unchanged": 0,
+      "hold": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1700-1630.json",
+        "editorial/questions/qa-approved-20261215-1700-1630.json"
+      ],
+      "entry": "7d1ccb00701861faf0dfadc5978f0a1003d6540a",
+      "questions": "687e19836f1c76e04fd8d40e4d8c4c633c7c4c5c"
+    },
+    {
+      "slot": "1700",
+      "intake": 7,
+      "accepted": 7,
+      "amended": 7,
+      "unchanged": 0,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1700-1700.json",
+        "editorial/questions/qa-approved-20261215-1700-1700.json"
+      ],
+      "entry": "3dcecb14b025b17020d607e70e8aacf5306c1f6d",
+      "questions": "d31e68aa86d827eded6f926857fae17f3395d930"
+    }
+  ],
+  "totals": {
+    "senses": 23268,
+    "heads": 20147,
+    "questions": 47024
+  },
+  "decisions": [
+    {
+      "senseId": "recycling bin:container-for-materials-to-be-recycled",
+      "pairId": "recycling-bin-container-for-materials-to-be-recycled-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "bin day:scheduled-day-for-collecting-household-waste",
+      "pairId": "bin-day-scheduled-day-for-collecting-household-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": []
+    },
+    {
+      "senseId": "collection calendar:schedule-showing-waste-or-recycling-pickup-dates",
+      "pairId": "collection-calendar-schedule-showing-waste-or-recycling-pickup-dates-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "m",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "food scraps:bits-of-leftover-food-or-food-preparation-waste",
+      "pairId": "food-scraps-bits-of-leftover-food-or-food-preparation-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "yard waste bag:bag-used-to-set-out-leaves-and-other-yard-waste",
+      "pairId": "yard-waste-bag-bag-used-to-set-out-leaves-and-other-yard-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e2",
+        "m",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "returnable bottle:bottle-designed-or-accepted-for-return-after-use",
+      "pairId": "returnable-bottle-bottle-designed-or-accepted-for-return-after-use-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c"
+      ]
+    },
+    {
+      "senseId": "reuse shop:store-that-sells-or-gives-away-items-diverted-from-disposal",
+      "pairId": "reuse-shop-store-that-sells-or-gives-away-items-diverted-from-disposal-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "hold",
+      "changes": [],
+      "reason": "二手再利用店的用途與既有二手商店可能重疊；第二題未寫物件繼續使用，仍可送到分類設施，先保留不納入。"
+    },
+    {
+      "senseId": "second-hand goods:items-sold-after-being-owned-by-someone-else",
+      "pairId": "second-hand-goods-items-sold-after-being-owned-by-someone-else-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "m",
+        "o.0",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "general waste bin:container-for-ordinary-residual-waste",
+      "pairId": "general-waste-bin-container-for-ordinary-residual-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "hold",
+      "changes": [],
+      "reason": "general waste bin 與同語域 trash bin／rubbish bin 高度重疊；需決定既有垃圾桶義是否足夠，避免另製同義卡。"
+    },
+    {
+      "senseId": "missed bin collection:scheduled-pickup-that-did-not-empty-the-bin",
+      "pairId": "missed-bin-collection-scheduled-pickup-that-did-not-empty-the-bin-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "curbside recycling:collection-of-recyclables-at-the-roadside-outside-homes",
+      "pairId": "curbside-recycling-collection-of-recyclables-at-the-roadside-outside-homes-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": []
+    },
+    {
+      "senseId": "rigid plastic:plastic-material-that-retains-its-shape",
+      "pairId": "rigid-plastic-plastic-material-that-retains-its-shape-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c",
+        "o.1",
+        "ms",
+        "m",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "plastic film:thin-flexible-layer-or-sheet-of-plastic",
+      "pairId": "plastic-film-thin-flexible-layer-or-sheet-of-plastic-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "ms",
+        "m",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "e-waste:discarded-electrical-or-electronic-equipment",
+      "pairId": "e-waste-discarded-electrical-or-electronic-equipment-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c",
+        "o.1",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "clothing donation bin:public-container-for-donating-used-clothes",
+      "pairId": "clothing-donation-bin-public-container-for-donating-used-clothes-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c",
+        "o.2",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "compostable packaging:packaging-designed-to-break-down-in-specified-composting-conditions",
+      "pairId": "compostable-packaging-packaging-designed-to-break-down-in-specified-composting-conditions-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "ms",
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "green waste:plant-waste-from-gardens-and-landscaping",
+      "pairId": "green-waste-plant-waste-from-gardens-and-landscaping-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c"
+      ]
+    },
+    {
+      "senseId": "food caddy:small-kitchen-container-for-collecting-food-waste",
+      "pairId": "food-caddy-small-kitchen-container-for-collecting-food-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c"
+      ]
+    },
+    {
+      "senseId": "leaf collection:scheduled-gathering-of-fallen-leaves-by-a-service",
+      "pairId": "leaf-collection-scheduled-gathering-of-fallen-leaves-by-a-service-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "single-stream recycling:collection-of-accepted-recyclables-together-for-later-sorting",
+      "pairId": "single-stream-recycling-collection-of-accepted-recyclables-together-for-later-sorting-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "material recovery facility:plant-that-sorts-and-prepares-collected-recyclables",
+      "pairId": "material-recovery-facility-plant-that-sorts-and-prepares-collected-recyclables-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "m",
+        "c",
+        "r",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "reverse vending machine:machine-that-accepts-used-containers-and-records-a-return",
+      "pairId": "reverse-vending-machine-machine-that-accepts-used-containers-and-records-a-return-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "industrial composting:managed-large-scale-composting-at-an-industrial-site",
+      "pairId": "industrial-composting-managed-large-scale-composting-at-an-industrial-site-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "fly-tipping:illegal-dumping-of-waste-in-a-public-or-private-place",
+      "pairId": "fly-tipping-illegal-dumping-of-waste-in-a-public-or-private-place-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "m",
+        "o.1",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "tipping fee:charge-to-unload-waste-at-a-disposal-or-processing-site",
+      "pairId": "tipping-fee-charge-to-unload-waste-at-a-disposal-or-processing-site-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "waste audit:systematic-check-of-the-types-and-amounts-of-waste",
+      "pairId": "waste-audit-systematic-check-of-the-types-and-amounts-of-waste-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "e2"
+      ]
+    },
+    {
+      "senseId": "recycling contamination:unwanted-material-mixed-into-a-recycling-stream",
+      "pairId": "recycling-contamination-unwanted-material-mixed-into-a-recycling-stream-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e2",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "post-consumer recycled content:share-of-material-recovered-after-use-by-consumers",
+      "pairId": "post-consumer-recycled-content-share-of-material-recovered-after-use-by-consumers-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "m",
+        "o.2",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "downcycling:reprocessing-material-into-an-output-with-lower-grade-or-value",
+      "pairId": "downcycling-reprocessing-material-into-an-output-with-lower-grade-or-value-20261215-1530",
+      "sourceSlot": "1530",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "top up the tank:refill-after-evaporation",
+      "pairId": "top-up-the-tank-refill-after-evaporation-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "change the tank water:replace-aquarium-water",
+      "pairId": "change-the-tank-water-replace-aquarium-water-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "o.0"
+      ]
+    },
+    {
+      "senseId": "float to the surface:rise-to-the-water-surface",
+      "pairId": "float-to-the-surface-rise-to-the-water-surface-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "e1",
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "settle to the bottom:particles-sink-and-collect",
+      "pairId": "settle-to-the-bottom-particles-sink-and-collect-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "hold",
+      "changes": [],
+      "reason": "settle to the bottom 與 settle 單字的沉澱義、本批 float to the surface 可作搭配；先檢查既有沉澱義收錄與命題漂移，不因加介系詞另開卡。"
+    },
+    {
+      "senseId": "leave room at the top:leave-space-below-rim",
+      "pairId": "leave-room-at-the-top-leave-space-below-rim-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "fish food flakes:thin-floating-fish-feed",
+      "pairId": "fish-food-flakes-thin-floating-fish-feed-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "scrape algae off:remove-attached-algae",
+      "pairId": "scrape-algae-off-remove-attached-algae-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "hold",
+      "changes": [],
+      "reason": "scrape algae off 是 scrape ... off 加特定受詞。本例與第二題未明說刮的是藻，塑膠刮刀也可能撕貼紙；先留在原詞搭配審查。"
+    },
+    {
+      "senseId": "keep an aquarium:keep-a-fish-tank",
+      "pairId": "keep-an-aquarium-keep-a-fish-tank-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e2",
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "test the water quality:measure-condition-of-water",
+      "pairId": "test-the-water-quality-measure-condition-of-water-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "hold",
+      "changes": [],
+      "reason": "test the water quality 與既有 test、水質義合成，不用另立重複卡；比對 water quality 索引後再決定。"
+    },
+    {
+      "senseId": "lose its prime:pump-loses-initial-liquid-fill",
+      "pairId": "lose-its-prime-pump-loses-initial-liquid-fill-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e2",
+        "m",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "siphon off:remove-liquid-by-siphoning",
+      "pairId": "siphon-off-remove-liquid-by-siphoning-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "filter intake:inlet-of-water-filter",
+      "pairId": "filter-intake-inlet-of-water-filter-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "c"
+      ]
+    },
+    {
+      "senseId": "biofilter:microbial-water-treatment",
+      "pairId": "biofilter-microbial-water-treatment-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "buffering capacity:resistance-to-ph-change",
+      "pairId": "buffering-capacity-resistance-to-ph-change-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "straight up:raise-vertically",
+      "pairId": "straight-up-raise-vertically-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "keep the water level steady:keep-height-of-water-constant",
+      "pairId": "keep-the-water-level-steady-keep-height-of-water-constant-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "hold",
+      "changes": [],
+      "reason": "keep the water level steady 可由 keep + 名詞 + steady 正常組合；優先作 water level 搭配，不加入同義變體卡。"
+    },
+    {
+      "senseId": "filter sponge:porous-filter-pad",
+      "pairId": "filter-sponge-porous-filter-pad-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "c"
+      ]
+    },
+    {
+      "senseId": "filter outlet:exit-of-filtered-water",
+      "pairId": "filter-outlet-exit-of-filtered-water-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m"
+      ]
+    },
+    {
+      "senseId": "powerhead:submersible-circulation-pump",
+      "pairId": "powerhead-submersible-circulation-pump-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "m",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "specific gravity:density-ratio-to-reference",
+      "pairId": "specific-gravity-density-ratio-to-reference-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": []
+    },
+    {
+      "senseId": "salinity gradient:spatial-change-in-salt-concentration",
+      "pairId": "salinity-gradient-spatial-change-in-salt-concentration-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "c"
+      ]
+    },
+    {
+      "senseId": "aquarium:container-for-aquatic-animals",
+      "pairId": "aquarium-container-for-aquatic-animals-20261215-1600",
+      "sourceSlot": "1600",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "hang a picture:mount-a-picture-on-a-wall",
+      "pairId": "hang-a-picture-mount-a-picture-on-a-wall-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "leave a gap between:leave-space-separating-two-things",
+      "pairId": "leave-a-gap-between-leave-space-separating-two-things-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "mark the spot:indicate-exact-location-with-a-mark",
+      "pairId": "mark-the-spot-indicate-exact-location-with-a-mark-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e2"
+      ]
+    },
+    {
+      "senseId": "picture wire:wire-used-to-hang-a-frame",
+      "pairId": "picture-wire-wire-used-to-hang-a-frame-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "e2",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "hang at eye level:mount-at-a-comfortable-viewing-height",
+      "pairId": "hang-at-eye-level-mount-at-a-comfortable-viewing-height-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "hold",
+      "changes": [],
+      "reason": "hang at eye level 值得放進 at eye level／eye level 的例句和搭配，hang 本身不改變片語意思；不重複拆卡。"
+    },
+    {
+      "senseId": "out of square:corners-no-longer-right-angled",
+      "pairId": "out-of-square-corners-no-longer-right-angled-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e1",
+        "o.0"
+      ]
+    },
+    {
+      "senseId": "shadow box:deep-display-frame-for-three-dimensional-objects",
+      "pairId": "shadow-box-deep-display-frame-for-three-dimensional-objects-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "mat opening:cutout-in-picture-mat",
+      "pairId": "mat-opening-cutout-in-picture-mat-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "z",
+        "m",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "glazing:transparent-front-of-picture-frame",
+      "pairId": "glazing-transparent-front-of-picture-frame-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "spacer strip:narrow-strip-to-create-a-gap",
+      "pairId": "spacer-strip-narrow-strip-to-create-a-gap-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e1",
+        "c"
+      ]
+    },
+    {
+      "senseId": "rabbet depth:depth-of-recess-in-frame",
+      "pairId": "rabbet-depth-depth-of-recess-in-frame-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "c",
+        "meaning.reasonHead",
+        "cloze.reasonHead"
+      ]
+    },
+    {
+      "senseId": "beveled edge:edge-cut-on-a-slant",
+      "pairId": "beveled-edge-edge-cut-on-a-slant-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "float mount:mount-artwork-with-paper-edges-visible",
+      "pairId": "float-mount-mount-artwork-with-paper-edges-visible-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e1",
+        "c"
+      ]
+    },
+    {
+      "senseId": "conservation framing:framing-to-reduce-risk-of-damage",
+      "pairId": "conservation-framing-framing-to-reduce-risk-of-damage-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "m"
+      ]
+    },
+    {
+      "senseId": "acid-free backing:acid-free-support-behind-an-object",
+      "pairId": "acid-free-backing-acid-free-support-behind-an-object-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "z",
+        "e1",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "leave it as it is:not-change-present-condition",
+      "pairId": "leave-it-as-it-is-not-change-present-condition-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "m"
+      ]
+    },
+    {
+      "senseId": "retaining clip:clip-that-holds-a-panel-in-place",
+      "pairId": "retaining-clip-clip-that-holds-a-panel-in-place-20261215-1630",
+      "sourceSlot": "1630",
+      "status": "accept",
+      "changes": [
+        "e2",
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "text me when you get there:send-a-message-after-arriving",
+      "pairId": "text-me-when-you-get-there-send-a-message-after-arriving-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "m",
+        "cs",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "stay a little longer:remain-for-a-little-more-time",
+      "pairId": "stay-a-little-longer-remain-for-a-little-more-time-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "m",
+        "c"
+      ]
+    },
+    {
+      "senseId": "not much longer:only-a-little-time-left",
+      "pairId": "not-much-longer-only-a-little-time-left-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "p",
+        "cs",
+        "c",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "on a tight turnaround:within-a-short-time-to-deliver-work",
+      "pairId": "on-a-tight-turnaround-within-a-short-time-to-deliver-work-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "m",
+        "o.0",
+        "meaning.reason",
+        "cloze.reason"
+      ]
+    },
+    {
+      "senseId": "play it close to the vest:keep-plans-and-intentions-private",
+      "pairId": "play-it-close-to-the-vest-keep-plans-and-intentions-private-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "o.2"
+      ]
+    },
+    {
+      "senseId": "get the timing right:choose-the-right-moment-or-interval",
+      "pairId": "get-the-timing-right-choose-the-right-moment-or-interval-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "m"
+      ]
+    },
+    {
+      "senseId": "squeeze in a visit:find-time-for-a-short-visit",
+      "pairId": "squeeze-in-a-visit-find-time-for-a-short-visit-20261215-1700",
+      "sourceSlot": "1700",
+      "status": "accept",
+      "changes": [
+        "m"
+      ]
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "send someone on their way:help-someone-leave-and-continue",
+      "word": "send someone on their way",
+      "sourceSlot": "1644",
+      "entry": "3dcecb14b025b17020d607e70e8aacf5306c1f6d"
+    }
+  ],
+  "oldPlayablePreserved": 46888
+}
