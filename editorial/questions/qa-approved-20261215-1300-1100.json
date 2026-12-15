@@ -1,0 +1,514 @@
+[
+  {
+    "id": "all-door-boarding-board-using-any-passenger-door-20261215-1100",
+    "senseId": "all-door boarding:board-using-any-passenger-door",
+    "meaning": {
+      "sentence": "With ___, each rider can enter the bus through the nearest passenger door.",
+      "translation": "採用這種方式時，乘客可以從離自己最近的車門上車。",
+      "reason": "題目強調乘客可選任何一道車門上車。 其他選項：front-door boarding：這種做法不允許乘客從後門上車；timed transfers：處理的是兩班車銜接，不是從哪一道門上車；off-peak fares：處理的是收費時段，不是車門使用。"
+    },
+    "cloze": {
+      "sentence": "The operator introduced ___ so that riders using the back entrance would not have to move to the front.",
+      "translation": "業者開始開放全車門上車，從後門上車的乘客不必再走到前門。",
+      "reason": "後門也能上車，直接點出不是只開放前門。 其他選項：front-door boarding：這種做法不允許乘客從後門上車；timed transfers：處理的是兩班車銜接，不是從哪一道門上車；off-peak fares：處理的是收費時段，不是車門使用。"
+    },
+    "other": [
+      [
+        "front-door boarding",
+        "限前門上車"
+      ],
+      [
+        "timed transfers",
+        "定時轉乘"
+      ],
+      [
+        "off-peak fares",
+        "離峰票價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "bus-bulb-curb-extension-for-in-lane-bus-boarding-20261215-1100",
+    "senseId": "bus bulb:curb-extension-for-in-lane-bus-boarding",
+    "meaning": {
+      "sentence": "The sidewalk extends across a parking lane at the ___, letting riders reach a bus stopped in its own lane.",
+      "translation": "人行道在這座外凸式公車站台往外延伸，乘客可以上到停在原車道的公車。",
+      "reason": "人行道往外延伸，車輛不必切出行車道。 其他選項：bus bay：停靠灣讓公車切進凹入區，和延伸路緣的做法相反；bus shelter：遮風避雨，不表示路緣延伸至行車道；ticket booth：用來買票，不能說明路緣為何向外延伸。"
+    },
+    "cloze": {
+      "sentence": "Council staff chose to build a ___ where the curb could be extended out to the lane used by buses.",
+      "translation": "市府人員選擇在路緣可向公車行車道延伸的地方設置外凸式公車站台。",
+      "reason": "關鍵是延伸路緣，不是把公車停靠處往內挖。 其他選項：bus bay：停靠灣讓公車切進凹入區，和延伸路緣的做法相反；bus shelter：遮風避雨，不表示路緣延伸至行車道；ticket booth：用來買票，不能說明路緣為何向外延伸。"
+    },
+    "other": [
+      [
+        "bus bay",
+        "公車停靠灣"
+      ],
+      [
+        "bus shelter",
+        "候車亭"
+      ],
+      [
+        "ticket booth",
+        "售票亭"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "service-alert-notice-of-transit-interruption-or-change-20261215-1100",
+    "senseId": "service alert:notice-of-transit-interruption-or-change",
+    "meaning": {
+      "sentence": "The agency posted a ___ to tell riders that the flooded underpass was forcing buses to skip two stops.",
+      "translation": "公車業者發布行駛異動通知，告知乘客地下道淹水，公車將不停靠兩站。",
+      "reason": "因臨時狀況改變停靠站，發布的是行駛異動通知。 其他選項：fare receipt：證明付款，不會通知公車有沒有改停或接駁；seat reservation：保留座位，不能查路線臨時營運狀況；tour brochure：介紹景點或行程，不會更新臨時停站或接駁資訊。"
+    },
+    "cloze": {
+      "sentence": "Before leaving for work, Kai opened the ___ to see whether the replacement shuttle was still running.",
+      "translation": "凱出門上班前先打開行駛異動通知，確認替代接駁車是否還有營運。",
+      "reason": "用來核對暫時的接駁安排及目前狀況。 其他選項：fare receipt：證明付款，不會通知公車有沒有改停或接駁；seat reservation：保留座位，不能查路線臨時營運狀況；tour brochure：介紹景點或行程，不會更新臨時停站或接駁資訊。"
+    },
+    "other": [
+      [
+        "fare receipt",
+        "車資收據"
+      ],
+      [
+        "seat reservation",
+        "座位預約"
+      ],
+      [
+        "tour brochure",
+        "旅遊手冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "miss-a-connection-fail-to-catch-the-next-train-flight-or-bus-20261215-1100",
+    "senseId": "miss a connection:fail-to-catch-the-next-train-flight-or-bus",
+    "meaning": {
+      "sentence": "If the first train arrives too late, we may ___ and have to wait for a later departure.",
+      "translation": "第一班火車如果到得太晚，我們可能會錯過轉乘班次，只好等下一班。",
+      "reason": "第一段行程晚到，沒能搭到原本要接的下一班。 其他選項：book a return：題目不是買回程票，而是來不及搭接續班次。；change platforms：換月台不表示原定的下一班車已開走。；clear customs：題目是火車銜接，沒有提到入境查驗。"
+    },
+    "cloze": {
+      "sentence": "I could ___ if my flight lands after the last ferry leaves.",
+      "translation": "如果我的飛機在最後一班渡輪開走後才落地，我可能會趕不上要轉搭的船班。",
+      "reason": "飛機抵達時下一段的渡輪已開走。 其他選項：book a return：題目不是購買回程，而是來不及搭下一段；change platforms：換位置不等於錯過下一班，這裡是船已開走；clear customs：關鍵是下一段是否已開走，不是入境手續。"
+    },
+    "other": [
+      [
+        "book a return",
+        "訂回程票"
+      ],
+      [
+        "change platforms",
+        "換月台"
+      ],
+      [
+        "clear customs",
+        "通過海關"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "get-caught-in-traffic-be-delayed-by-road-congestion-20261215-1100",
+    "senseId": "get caught in traffic:be-delayed-by-road-congestion",
+    "meaning": {
+      "sentence": "I might ___ on the bridge because cars are moving only a few metres each minute.",
+      "translation": "橋上的車每分鐘只前進幾公尺，我可能會在橋上塞車。",
+      "reason": "車流極慢，說明道路壅塞。 其他選項：lose my keys：車陣前進緩慢不是弄丟鑰匙。；miss a turn：車還在橋上慢慢前進，沒有錯過轉彎的線索。；run out of gas：題目交代的是整體車流速度，不是說車子沒油。"
+    },
+    "cloze": {
+      "sentence": "I left early so I would not ___ during the morning rush and arrive late for my checkup.",
+      "translation": "我提早出門，免得早上尖峰時段遇上塞車，看診遲到。",
+      "reason": "morning rush 和晚到的風險都指向車多塞車。 其他選項：lose my keys：尖峰時段車多和弄丟鑰匙無關；miss a turn：題目沒有轉錯路，說的是道路上的車流變慢；run out of gas：沒有油量線索，晚到是因為交通尖峰。"
+    },
+    "other": [
+      [
+        "lose my keys",
+        "弄丟鑰匙"
+      ],
+      [
+        "miss a turn",
+        "錯過轉彎處"
+      ],
+      [
+        "run out of gas",
+        "汽油用完"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "leave-enough-time-allow-sufficient-time-for-a-task-20261215-1100",
+    "senseId": "leave enough time:allow-sufficient-time-for-a-task",
+    "meaning": {
+      "sentence": "We should ___ for the forms, since filling them out takes at least twenty minutes.",
+      "translation": "填完那些表格至少要二十分鐘，我們應該預留足夠時間。",
+      "reason": "事先把事情需要的時間排進計畫。 其他選項：skip a step：表格至少要二十分鐘，題目沒有要省掉填寫步驟。；set a deadline：只設截止時間，不代表已排出填表的二十分鐘。；take a break：填表需要實際作業時間，不是停下來休息。"
+    },
+    "cloze": {
+      "sentence": "When you book your pickup, ___ to walk from the ticket office to the meeting point.",
+      "translation": "預約接送時，要留夠時間從售票處走到會合地點。",
+      "reason": "在約時間時把走路所需的時間也算進去。 其他選項：skip a step：題目是把所需時間算進去，不是少做一個步驟；set a deadline：截止只是最後期限，不等於替途中步行留時間；take a break：行程安排要納入走路時間，並沒有要求停下休息。"
+    },
+    "other": [
+      [
+        "skip a step",
+        "省略一個步驟"
+      ],
+      [
+        "set a deadline",
+        "設截止時間"
+      ],
+      [
+        "take a break",
+        "休息一下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "by-the-sound-of-it-judging-by-what-someone-said-20261215-1100",
+    "senseId": "by the sound of it:judging-by-what-someone-said",
+    "meaning": {
+      "sentence": "Nora said the neighbours had already asked for the recipe. ___, they enjoyed dinner.",
+      "translation": "諾拉說鄰居已經開口要食譜。聽起來大家很喜歡這頓晚餐。",
+      "reason": "根據聽到的訊息推斷大家喜歡這道料理。 其他選項：at first glance：是諾拉口頭告知，不是自己看一眼後下判斷。；on purpose：題目是根據消息判斷，不是在說有人故意做什麼。；in writing：諾拉是開口告知，題目沒提到書面內容。"
+    },
+    "cloze": {
+      "sentence": "The clerk said the line went all the way outside, so ___ we should try another branch.",
+      "translation": "店員說人龍一路排到外面，聽起來我們應該改去別家分店。",
+      "reason": "從店員描述的狀況判斷，而不是說自己在現場看到。 其他選項：at first glance：指從看到的第一印象判斷，不符合由他人轉述得知；on purpose：交代行為是否刻意，不表示根據消息下判斷；in writing：題目是聽店員說，不是提到有書面記錄。"
+    },
+    "other": [
+      [
+        "at first glance",
+        "乍看之下"
+      ],
+      [
+        "on purpose",
+        "故意地"
+      ],
+      [
+        "in writing",
+        "以書面方式"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "not-quite-there-yet-still-short-of-being-ready-or-good-enough-20261215-1100",
+    "senseId": "not quite there yet:still-short-of-being-ready-or-good-enough",
+    "meaning": {
+      "sentence": "Your draft is ___: the main idea is clear, but the conclusion still needs work.",
+      "translation": "你的草稿還差一點：重點寫得很清楚，但結尾還得再改。",
+      "reason": "主要部分已有成果，但還沒有達到理想狀態。 其他選項：past its best：草稿是還沒寫到理想程度，不是以前比較好。；ready to serve：此處正在修改文章，不是準備端出食物。；a complete failure：主旨已經清楚，只剩結尾要修改，並非徹底失敗。"
+    },
+    "cloze": {
+      "sentence": "The test batch of jam is ___ because it still runs off the spoon instead of holding its shape.",
+      "translation": "這批試做果醬還差一點，因為它還是會從湯匙流下來，沒有成形。",
+      "reason": "果醬已試做出來，只是稠度還沒到位。 其他選項：past its best：表示以前比較好，題目是目前還沒做到理想狀態；ready to serve：稠度還要調整，並非已完成；a complete failure：結論仍可完善或果醬仍可調整，不是毫無進展。"
+    },
+    "other": [
+      [
+        "past its best",
+        "已過最佳狀態"
+      ],
+      [
+        "ready to serve",
+        "可以上桌"
+      ],
+      [
+        "a complete failure",
+        "徹底失敗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "go-past-your-stop-remain-on-board-after-intended-stop-20261215-1100",
+    "senseId": "go past your stop:remain-on-board-after-intended-stop",
+    "meaning": {
+      "sentence": "On an unfamiliar route, you can ___ by not getting off until the stop after yours.",
+      "translation": "在不熟的路線上，如果到下一站才下車，就會坐過站。",
+      "reason": "人還在車上，已超過原先打算下車的站。 其他選項：get off one stop early：是在目的站之前下車，與坐到目的站之後相反；take a different route：題目仍搭目前這條路線，沒有換路線；miss your ride：人已在車上，不是沒搭上車。"
+    },
+    "cloze": {
+      "sentence": "Keep an eye on the station display so you do not ___ and then have to walk back from the next station.",
+      "translation": "記得看看車上的到站顯示，免得坐過站，還得從下一站走回來。",
+      "reason": "看顯示是為了在原本那站下車，不要搭過頭。 其他選項：get off one stop early：是在目的站之前下車，與坐到目的站之後相反；take a different route：題目仍搭目前這條路線，沒有換路線；miss your ride：人已在車上，不是沒搭上車。"
+    },
+    "other": [
+      [
+        "get off one stop early",
+        "提早一站下車"
+      ],
+      [
+        "take a different route",
+        "改走別條路線"
+      ],
+      [
+        "miss your ride",
+        "沒趕上要搭的車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "there-and-back-to-a-place-and-back-again-20261215-1100",
+    "senseId": "there and back:to-a-place-and-back-again",
+    "meaning": {
+      "sentence": "Our total travel time includes a ride to the museum and another ride back. We can make the trip ___ in under an hour.",
+      "translation": "交通時間包括搭車去博物館，再搭車回來。這趟來回不到一小時。",
+      "reason": "計算的是去程加回程。 其他選項：one way：單程不包括回程，題目兩段都算。；without stopping：途中不停沒有表示去完還要回來。；on foot：題目明說兩段都搭車，且重點是去程與回程合計。"
+    },
+    "cloze": {
+      "sentence": "Getting ___ takes two separate ferry tickets: one to the island and one to return.",
+      "translation": "來回要買兩張船票：一張去島上，一張回程。",
+      "reason": "有去和回兩段，各用一張票。 其他選項：one way：只算一個方向，不包括回來；without stopping：表示中途未停，不代表有回程；on foot：說明交通方式，不能表示來回；也不符合搭船。"
+    },
+    "other": [
+      [
+        "one way",
+        "單程"
+      ],
+      [
+        "without stopping",
+        "途中不停"
+      ],
+      [
+        "on foot",
+        "步行"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "a-few-stops-away-a-short-transit-ride-away-20261215-1100",
+    "senseId": "a few stops away:a-short-transit-ride-away",
+    "meaning": {
+      "sentence": "The shop is only ___: stay on this train and get off at the third station.",
+      "translation": "那家店離這裡只有幾站，繼續搭這班車，在第三站下車。",
+      "reason": "用只差幾個車站說明目的地不遠。 其他選項：on the last train：說的是搭哪班車，不表示離目的地幾站；a full day away：不符合短程車程；within walking distance：題目給的是車站數，沒有說步行就能到。"
+    },
+    "cloze": {
+      "sentence": "The room is too far from campus to walk to, but it is only ___ on the tram.",
+      "translation": "房間離學校太遠，沒辦法走路去，不過搭路面電車只要幾站。",
+      "reason": "用車站數表達距離，反映實際通勤比想像近。 其他選項：on the last train：末班車是班次資訊，不表示目的地離這裡幾站。；a full day away：題目用 only 強調搭電車只要幾站，不是要花一整天。；within walking distance：題目明說步行太遠，並非走路可到。"
+    },
+    "other": [
+      [
+        "on the last train",
+        "在末班列車上"
+      ],
+      [
+        "a full day away",
+        "遠到要花整天"
+      ],
+      [
+        "within walking distance",
+        "走路可到"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "fare-do-well-or-poorly-20261215-1100",
+    "senseId": "fare:do-well-or-poorly",
+    "meaning": {
+      "sentence": "It was hard to predict how the young company would ___ against larger rivals.",
+      "translation": "很難預測這家新公司和規模更大的對手競爭時會有什麼表現。",
+      "reason": "how ... would 搭配對手，問的是競爭結果如何。 其他選項：concede：題目尚未定輸贏，關心的是整體表現；retire：題目談的是參賽時的結果，不是退出；同詞另一義（車資；票價）：這裡問的是與對手競爭時表現如何，不是搭車的票價。"
+    },
+    "cloze": {
+      "sentence": "Despite the short preparation time, our team should ___ well in the final round.",
+      "translation": "雖然準備時間不長，我們這一隊在最後一輪應該會表現不錯。",
+      "reason": "fare well 表示在某個處境或比賽中表現不錯。 其他選項：concede：題目尚未定輸贏，關心的是整體表現；retire：題目談的是參賽時的結果，不是退出；reimburse：沒有墊付款或補償款項。"
+    },
+    "other": [
+      [
+        "concede",
+        "認輸；承認失敗"
+      ],
+      [
+        "retire",
+        "退休；退出"
+      ],
+      [
+        "reimburse",
+        "報銷；償還"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "terminal-of-incurable-life-ending-illness-20261215-1100",
+    "senseId": "terminal:of-incurable-life-ending-illness",
+    "meaning": {
+      "sentence": "Doctors can still ease her pain even though her cancer is ___ and is expected to end her life.",
+      "translation": "即使她的癌症已到末期，預期會奪走她的生命，醫師仍能緩解她的疼痛。",
+      "reason": "此處談預期會致命的末期病情，治療重點仍可放在舒緩。 其他選項：contagious：說的是能否傳給別人，沒有說疾病會到末期；preventable：說的是發病前能否避免，不是末期病況；同詞另一義（末端的）：這裡談的是預期會致命的癌症，不是在說某物的位置位於末端。"
+    },
+    "cloze": {
+      "sentence": "The hospice offers comfort care to people with a ___ illness when doctors say the illness cannot be cured and will cause death.",
+      "translation": "醫師判定疾病已無法治癒，且最終會致命時，安寧療護機構會為末期病人提供舒適照護。",
+      "reason": "cannot be cured and will cause death 強調無法治癒且預期致命。 其他選項：contagious：說的是能否傳給別人，沒有說疾病會到末期；preventable：說的是發病前能否避免，不是末期病況；temporary：表示病況短暫，不合末期照護語境。"
+    },
+    "other": [
+      [
+        "contagious",
+        "會傳染的"
+      ],
+      [
+        "preventable",
+        "可預防的"
+      ],
+      [
+        "temporary",
+        "暫時的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "charter-privately-hired-vehicle-service-20261215-1100",
+    "senseId": "charter:privately-hired-vehicle-service",
+    "meaning": {
+      "sentence": "They booked a private ___ so only their own group would be aboard the vessel.",
+      "translation": "他們訂了私人包船，船上只會有自己這一團的人。",
+      "reason": "整艘船由同一團體包租，並非各自買一般船票。 其他選項：day pass：買通票可搭大眾交通，不能讓團體獨用整艘船；refund：把錢退回，不能安排獨用船隻；同詞另一義（章程；組織的正式權責文件）：題目租用的是交通工具，不是組織的正式規章。"
+    },
+    "cloze": {
+      "sentence": "The film crew paid for a ___ to bring its equipment straight to the island without sharing the boat.",
+      "translation": "攝影團隊付費包船，直接把器材運上島，不必和其他人共用船隻。",
+      "reason": "付費獨用交通工具，關鍵是包船服務。 其他選項：day pass：買通票可搭大眾交通，不能讓團體獨用整艘船；refund：把錢退回，不能安排獨用船隻；boarding pass：證明個人有資格登乘，不代表包下交通工具。"
+    },
+    "other": [
+      [
+        "day pass",
+        "一日通票"
+      ],
+      [
+        "refund",
+        "退款"
+      ],
+      [
+        "boarding pass",
+        "登機證；登船證"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "departure-change-from-what-is-usual-20261215-1100",
+    "senseId": "departure:change-from-what-is-usual",
+    "meaning": {
+      "sentence": "Serving only meals without meat was a ___ from the dining hall’s usual menu.",
+      "translation": "餐廳只供應無肉餐點，這有別於它平常的菜單。",
+      "reason": "新做法跟平時不同，表示偏離慣例。 其他選項：confirmation：只是核實，不說明有所變動；repetition：照舊或再做一次，與題目所說不同於先前相反；同詞另一義（出發；離境）：題目比較現在與以往的做法；不是人或車離開某地。"
+    },
+    "cloze": {
+      "sentence": "This year’s decision to accept late applications was a ___ from the rules followed in previous years.",
+      "translation": "今年決定接受逾期申請，和往年遵循的規定不同。",
+      "reason": "把今年跟往年比較，指做法的改變。 其他選項：confirmation：只是核實，不說明有所變動；repetition：照舊或再做一次，與題目所說不同於先前相反；endorsement：是否支持一項做法，不能表示它偏離既有規則。"
+    },
+    "other": [
+      [
+        "confirmation",
+        "確認"
+      ],
+      [
+        "repetition",
+        "重複"
+      ],
+      [
+        "endorsement",
+        "支持；背書"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  },
+  {
+    "id": "reservation-land-set-aside-for-an-indigenous-community-20261215-1100",
+    "senseId": "reservation:land-set-aside-for-an-indigenous-community",
+    "meaning": {
+      "sentence": "The project documents describe a school built on a tribal ___ in the United States.",
+      "translation": "計畫文件提到一所建在美國原住民族保留地上的學校。",
+      "reason": "tribal 和建在某塊地上說明這裡是原住民族保留地。 其他選項：time slot：時段是時間範圍，不是用來蓋學校的土地。；appointment：預約是事先安排會面等事項，不能指學校所在地。；同詞另一義（預約；訂位）：學校蓋在部落使用的土地上，不是預先訂位。"
+    },
+    "cloze": {
+      "sentence": "The tribe’s health department operates a clinic on the ___ for people who live there.",
+      "translation": "部落的衛生部門在保留地上經營一間診所，服務住在那裡的居民。",
+      "reason": "這裡談部落所服務的地區，不是私人預約或入場保留名額。 其他選項：time slot：指時間，不是診所所在的土地；appointment：是安排會面的時間，不是居民生活的地方；passport：證明身分，不能指一片部落使用的土地。"
+    },
+    "other": [
+      [
+        "time slot",
+        "時段"
+      ],
+      [
+        "appointment",
+        "預約；約診"
+      ],
+      [
+        "passport",
+        "護照"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82"
+    }
+  }
+]

@@ -1,0 +1,1076 @@
+{
+  "base": "30188359176377c3c96237daf005c9668bb3e779",
+  "intake": 104,
+  "accepted": 101,
+  "hold": 3,
+  "revised": 74,
+  "counts": [
+    {
+      "batch": "1100",
+      "intake": 16,
+      "accepted": 16,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1300-1100.json",
+        "editorial/questions/qa-approved-20261215-1300-1100.json"
+      ],
+      "entrySHA256": "248589296bb410e025cac1f7d611bdb1e905c0fce7a4956b4e3efbed5a09a36f",
+      "questionSHA256": "87083d7671fd78d5612123ace23abcd0f879d9ca16e48468ff703734c90032e7",
+      "entryCommit": "4707ae7837e4cd7a7dfa50b3337f35497b13ff82",
+      "questionCommit": "965dc016666229bc7f4c10867e621f183c7a2805"
+    },
+    {
+      "batch": "1130",
+      "intake": 19,
+      "accepted": 19,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1300-1130.json",
+        "editorial/questions/qa-approved-20261215-1300-1130.json"
+      ],
+      "entrySHA256": "9f2ae4aacefdfb716411874b17c153316c705de46b7dce6873d6370e17f603f2",
+      "questionSHA256": "3e4534bf05d499b9c78360a74220bf942e022193a4336076cc297877b1dc6c66",
+      "entryCommit": "5cf169996b13cbd7dcba769b5f7f26292aec8884",
+      "questionCommit": "d2a79fedde7ec8c96f51000a420f5c192fb65389"
+    },
+    {
+      "batch": "1200",
+      "intake": 24,
+      "accepted": 23,
+      "hold": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1300-1200.json",
+        "editorial/questions/qa-approved-20261215-1300-1200.json"
+      ],
+      "entrySHA256": "d94514071e0ffeffa52cc414bf44522b88b53bf62251488ed0ffda99c902661e",
+      "questionSHA256": "62bf368d61ed5d2468af250fae8b810da41dce44ce9825d1c4e4ff56391e3aec",
+      "entryCommit": "17d1d394ce88b6dfb83de869757e3a697401b066",
+      "questionCommit": "00884e91fdbab691aa276bda2bc664faa1cc5437"
+    },
+    {
+      "batch": "1230",
+      "intake": 21,
+      "accepted": 21,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1300-1230.json",
+        "editorial/questions/qa-approved-20261215-1300-1230.json"
+      ],
+      "entrySHA256": "b5e59b56dd45e0076dad4e66ecd6eb9b424d5eb506db035f19d7ebd81211841c",
+      "questionSHA256": "05fe3f28b6af0ce932662b30c58848217be51875792b5ccc6d0793c5ce71aa39",
+      "entryCommit": "2fa48bb9cb91747d9316625ef4527b976b71b858",
+      "questionCommit": "0ddf3cb12b5890d3e6dbbc1b4a8c7b8d515a923b"
+    },
+    {
+      "batch": "1300",
+      "intake": 24,
+      "accepted": 22,
+      "hold": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1300-1300.json",
+        "editorial/questions/qa-approved-20261215-1300-1300.json"
+      ],
+      "entrySHA256": "084acf7b62eeca22500e4a13ddec77be4933a0d0073c467162dda9148a703e64",
+      "questionSHA256": "da2c73b59272ab796b9f5eaa2dae83d1ccd91b84dd5ddd647ade9ed16a91ed45",
+      "entryCommit": "7e72e8ee8bb332f075be0deac4c155582c81736e",
+      "questionCommit": "c12adca61ec7a810a0c2e4d4fdd06d3f98c97e4e"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "all-door boarding:board-using-any-passenger-door",
+      "questionId": "all-door-boarding-board-using-any-passenger-door-20261215-1100",
+      "status": "accept",
+      "revised": false,
+      "note": "前後車門與前門限定是清楚反差；兩例原文自然，長句刷卡是特定情境而非制度必要條件。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "bus bulb:curb-extension-for-in-lane-bus-boarding",
+      "questionId": "bus-bulb-curb-extension-for-in-lane-bus-boarding-20261215-1100",
+      "status": "accept",
+      "revised": false,
+      "note": "擴張路緣和停在原車道的概念與停靠灣相反；北美交通工程標記適當。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "service alert:notice-of-transit-interruption-or-change",
+      "questionId": "service-alert-notice-of-transit-interruption-or-change-20261215-1100",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題分別以跳站、替代接駁為線索，並非一般旅遊資訊。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "miss a connection:fail-to-catch-the-next-train-flight-or-bus",
+      "questionId": "miss-a-connection-fail-to-catch-the-next-train-flight-or-bus-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "火車題的干擾說明誤用渡輪情境；修為火車晚到後未趕上接續班次。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "get caught in traffic:be-delayed-by-road-congestion",
+      "questionId": "get-caught-in-traffic-be-delayed-by-road-congestion-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "選項 my keys 與原 we 主詞不合且原釋因提到未出現的尖峰；讓句子和釋因各自成立。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "leave enough time:allow-sufficient-time-for-a-task",
+      "questionId": "leave-enough-time-allow-sufficient-time-for-a-task-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "表格題的干擾說明混用了去會合地點的步行時間。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "by the sound of it:judging-by-what-someone-said",
+      "questionId": "by-the-sound-of-it-judging-by-what-someone-said-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "食譜題的書面干擾誤指店員；修正為諾拉口頭告知。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "not quite there yet:still-short-of-being-ready-or-good-enough",
+      "questionId": "not-quite-there-yet-still-short-of-being-ready-or-good-enough-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "草稿題混入果醬稠度；分開寫就緒和仍需調整的依據。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "go past your stop:remain-on-board-after-intended-stop",
+      "questionId": "go-past-your-stop-remain-on-board-after-intended-stop-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "給顯示器題加上超過目的站的後果，排除提早下車或改路線。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "there and back:to-a-place-and-back-again",
+      "questionId": "there-and-back-to-a-place-and-back-again-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "原博物館題可填 on foot，另有不存在的搭船解釋。改為明示回到起點，並以自然中文更新長例。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "a few stops away:a-short-transit-ride-away",
+      "questionId": "a-few-stops-away-a-short-transit-ride-away-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "第三站和不能步行兩種線索都指短程搭車，但第二題回饋應明示已排除步行。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "fare:do-well-or-poorly",
+      "questionId": "fare-do-well-or-poorly-20261215-1100",
+      "status": "accept",
+      "revised": false,
+      "note": "與對手競爭時需要整體表現而非退出；詞性及票價同詞義區辨到位。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "terminal:of-incurable-life-ending-illness",
+      "questionId": "terminal-of-incurable-life-ending-illness-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "安寧照護題可能涵蓋非末期病人，加入醫師已確定病終將致命以排除其他情形。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "charter:privately-hired-vehicle-service",
+      "questionId": "charter-privately-hired-vehicle-service-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "包船與登船證的差別明確；長例譯文自行加了「隔天」，改回早班渡輪。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "departure:change-from-what-is-usual",
+      "questionId": "departure-change-from-what-is-usual-20261215-1100",
+      "status": "accept",
+      "revised": false,
+      "note": "與過去菜單及規則的對照清晰；都確立偏離慣例，不是航班離開。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "reservation:land-set-aside-for-an-indigenous-community",
+      "questionId": "reservation-land-set-aside-for-an-indigenous-community-20261215-1100",
+      "status": "accept",
+      "revised": true,
+      "note": "學校題的干擾說明誤指診所；保留預約同詞選項，改為與學校所在地的對比。",
+      "questionBatch": "1100"
+    },
+    {
+      "senseId": "repeat after me:say-the-words-back-after-hearing-the-speaker",
+      "questionId": "repeat-after-me-say-the-words-back-after-hearing-the-speaker-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "跟念動作和重音模仿充分但「舉手不會跟念出」不通順，兩題分別描述。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "before you go:introduce-a-last-request-before-listener-leaves",
+      "questionId": "before-you-go-introduce-a-last-request-before-listener-leaves-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "道別前的話早於離開，補充話題題不宜以關燈說明。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "pass the phone to:hand-the-phone-to-another-person-during-a-call",
+      "questionId": "pass-the-phone-to-hand-the-phone-to-another-person-during-a-call-20261215-1130",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題均明示同一通電話，另撥號、留言與傳簡訊不是移交聽筒。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "it was nice talking to you:politely-close-a-conversation",
+      "questionId": "it-was-nice-talking-to-you-politely-close-a-conversation-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "書展長例原文只說賣書活動，沒有二手或義賣；結尾語用自然。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "put into words:express-a-feeling-or-thought-in-language",
+      "questionId": "put-into-words-express-a-feeling-or-thought-in-language-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "keep out of sight 可比喻隱藏感情，但原教學問題明示試圖用語言描述；將題幹聚焦表達後更新干擾說明。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "mic bleed:unwanted-sound-from-another-source-picked-up-by-a-microphone",
+      "questionId": "mic-bleed-unwanted-sound-from-another-source-picked-up-by-a-microphone-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "主唱與旁白是不同題；移開實際發聲的小提琴手，不是抽象移動樂器。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "voice projection:speaking-clearly-and-audibly-to-distant-listeners",
+      "questionId": "voice-projection-speaking-clearly-and-audibly-to-distant-listeners-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "不是大吼的聲音傳達和遠端座席線索合適；改成台灣習見的「樓上看台」表達。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "check the levels:inspect-audio-signal-strength-before-or-during-recording",
+      "questionId": "check-the-levels-inspect-audio-signal-strength-before-or-during-recording-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "正確概念是輸入訊號大小，非播放音量；將電平中文及輸入表用詞統一。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "there's a time and a place:some-things-are-right-only-in-the-right-situation",
+      "questionId": "theres-a-time-and-a-place-some-things-are-right-only-in-the-right-situation-20261215-1130",
+      "status": "accept",
+      "revised": false,
+      "note": "默哀和考試兩個對比都指場合不合；語域及教學程度合理。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "worth mentioning:deserves-to-be-brought-to-attention",
+      "questionId": "worth-mentioning-deserves-to-be-brought-to-attention-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "修門題干擾解釋誤談購票；將解釋對回修繕方式。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "get the gist:understand-the-main-idea-without-every-detail",
+      "questionId": "get-the-gist-understand-the-main-idea-without-every-detail-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "文章題不存在投影片，改對應只讀首尾段；講座仍保留圖解。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "a lot to take in:much-new-information-or-news-to-absorb-at-once",
+      "questionId": "a-lot-to-take-in-much-new-information-or-news-to-absorb-at-once-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "教練題與壞消息題都可有很多資訊，原干擾說明誤把易忘等同不值得記，並誤把指示當消息。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "speak into the microphone:direct-the-voice-toward-a-microphone",
+      "questionId": "speak-into-the-microphone-direct-the-voice-toward-a-microphone-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "直播收音方向明確，否定題應明說沒關音訊不會讓收音減弱。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "static:crackling-noise-in-audio-or-radio",
+      "questionId": "static-crackling-noise-in-audio-or-radio-20261215-1130",
+      "status": "accept",
+      "revised": false,
+      "note": "天線和 crackle 明確是雜訊，不是形容詞靜態或已錄好的人聲。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "transmission:vehicle-system-that-transmits-power-and-changes-gears",
+      "questionId": "transmission-vehicle-system-that-transmits-power-and-changes-gears-20261215-1130",
+      "status": "accept",
+      "revised": false,
+      "note": "檔位動力和機件釋義合理；滑檔情境不可能是玻璃、排氣或傳輸資料。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "neutral:subdued-color-that-pairs-with-many-others",
+      "questionId": "neutral-subdued-color-that-pairs-with-many-others-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "灰色題原回饋誤提米色；中性色也不宜僅以「容易搭配」概括，整理台灣常見色彩用詞。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "admission:acceptance-into-an-educational-institution",
+      "questionId": "admission-acceptance-into-an-educational-institution-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "錄取、入場的區分清楚，改掉不自然的「獲准入課」與冗贅例句。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "assembly:formal-body-of-elected-representatives",
+      "questionId": "assembly-formal-body-of-elected-representatives-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "核對議會對比組裝保持不動，地方提案題的 workshop 說明不可從第二題搬來預算。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "reproduce:produce-offspring-or-new-individuals",
+      "questionId": "reproduce-produce-offspring-or-new-individuals-20261215-1130",
+      "status": "accept",
+      "revised": true,
+      "note": "原 species of this plant 表意失準，改為觀察發芽的物種繁殖線索。",
+      "questionBatch": "1130"
+    },
+    {
+      "senseId": "work in batches:process-a-group-at-a-time-instead-of-all-at-once",
+      "questionId": "work-in-batches-process-a-group-at-a-time-instead-of-all-at-once-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "分煎餃子與托盤裝罐清楚，理解題錯項原借用鍋非托盤，分開說明。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "lightly coat:cover-with-a-thin-layer",
+      "questionId": "lightly-coat-cover-with-a-thin-layer-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "鍋抹薄油、豆腐裹澱粉都自然；裹麵粉題的解說原混用薄油，改回麵粉。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "whisk until smooth:stir-with-a-whisk-until-no-lumps-remain",
+      "questionId": "whisk-until-smooth-stir-with-a-whisk-until-no-lumps-remain-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "醬汁及牛奶都攪至無結塊。理解題未提乳酪，去掉從克漏字帶進來的材料。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "wrap tightly:wrap-snugly-without-leaving-gaps",
+      "questionId": "wrap-tightly-wrap-snugly-without-leaving-gaps-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "麵包包好可少接觸冷空氣。改三明治英文與錯選理由，避免空泛 parcel 和從另一題帶來的麵包切面。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "store upright:keep-in-a-vertical-position-for-storage",
+      "questionId": "store-upright-keep-in-a-vertical-position-for-storage-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "直立讓液體不貼蓋，原長例「直立可立即看出蓋漏」因果不佳。也統一 jar/bottle。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "let the steam escape:allow-steam-to-flow-out",
+      "questionId": "let-the-steam-escape-allow-steam-to-flow-out-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "蓋子留縫、糕點盒先不關都指蒸氣散出；現有理由對兩題都適用。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "leave the skin on:prepare-without-removing-the-outer-skin",
+      "questionId": "leave-the-skin-on-prepare-without-removing-the-outer-skin-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "兩題保留食材表皮而非去皮、切尾或去籽。修 new potato 的臺灣譯文，注意不是泛指口感嫩。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "save some for later:keep-part-for-another-time",
+      "questionId": "save-some-for-later-keep-part-for-another-time-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "晚餐配湯與出發後吃水果各自是暫留。原麵包題錯項談「這包」承襲葡萄題。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "reserve the cooking water:keep-some-of-the-liquid-used-to-cook-ingredients",
+      "questionId": "reserve-the-cooking-water-keep-some-of-the-liquid-used-to-cook-ingredients-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "蔬菜題英文改成煮菜水供醬汁，理由不再假設煮麵；另一題保留瀝麵語境。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "cook off:make-some-liquid-evaporate-during-cooking",
+      "questionId": "cook-off-make-some-liquid-evaporate-during-cooking-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "兩例清楚為加熱蒸掉部分水，不是把鍋汁倒掉。兩題醬汁／櫛瓜對比吸收、結冰與瀝掉均能成立。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "toss to coat:turn-ingredients-to-cover-them-with-a-layer",
+      "questionId": "toss-to-coat-turn-ingredients-to-cover-them-with-a-layer-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "把碗底醬汁翻拌到葉片題，原解析引用第二題的香料油；改成碗底醬的情境。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "chill until set:keep-cold-until-the-mixture-holds-its-shape",
+      "questionId": "chill-until-set-keep-cold-until-the-mixture-holds-its-shape-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "等布丁與奶油餡都能定形，防未凝固就端上桌；首題理由不再擅自指杯中餡。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "pour off the excess:remove-unneeded-liquid-by-pouring-it-away",
+      "questionId": "pour-off-the-excess-remove-unneeded-liquid-by-pouring-it-away-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "都是倒去多出來的液體。第一題只說液體和留一匙，非第二題的烤盤積油。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "bring back to the boil:heat-until-boiling-again",
+      "questionId": "bring-back-to-the-boil-heat-until-boiling-again-20261215-1200",
+      "status": "hold",
+      "revised": false,
+      "note": "先滾、加冷料止滾再煮的語境可修，但正解 bring back to the boil 是及物構式，兩題都把它直接填成沒有受詞的標準祈使句。詞條使用例有 bring the soup back to the boil；另長例用 come back 是不及物，並未展示目標。建議正解呈現改成含受詞的可教形式；在允許改選項標籤前，暫緩該組。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "turn out onto a rack:remove-from-a-tin-onto-a-cooling-rack",
+      "questionId": "turn-out-onto-a-rack-remove-from-a-tin-onto-a-cooling-rack-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題冷卻需要底下通風，對比留模具或再入烤箱清楚；烤麵包與蛋糕兩例不互相挪用。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "zap in the microwave:heat-briefly-in-a-microwave",
+      "questionId": "zap-in-the-microwave-heat-briefly-in-a-microwave-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "原只說暖一下、不預熱烤箱，仍可用爐蒸；補不用爐且用可微波盤做線索，維持口語用法。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "overwork the dough:mix-or-knead-dough-more-than-is-needed",
+      "questionId": "overwork-the-dough-mix-or-knead-dough-more-than-is-needed-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題控制揉拌避免成品變硬、變韌；烘焙廠範例只作使用情境參考，非據此轉載文字。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "laminated dough:dough-made-in-many-thin-layers-by-folding-and-rolling",
+      "questionId": "laminated-dough-dough-made-in-many-thin-layers-by-folding-and-rolling-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "層壓是麵糰和油脂交錯，不是油脂和「麵粉」薄層；例句改讓中譯的成層失敗更清楚。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "crimp the edges:pinch-or-press-edges-into-a-sealed-pattern",
+      "questionId": "crimp-the-edges-pinch-or-press-edges-into-a-sealed-pattern-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "叉壓和用手捏各有語境。確為封合、留下壓紋而非刷表面、修掉角或加餡。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "score the loaf:slash-the-surface-of-shaped-bread-dough-before-baking",
+      "questionId": "score-the-loaf-slash-the-surface-of-shaped-bread-dough-before-baking-20261215-1200",
+      "status": "accept",
+      "revised": false,
+      "note": "有清楚割淺口、整形後入爐兩條線索，避免誤作分麵糰或劃分成品份數。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "let the flavours meld:let-different-flavours-combine-over-time",
+      "questionId": "let-the-flavours-meld-let-different-flavours-combine-over-time-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "第一題沒有說只冷藏一小時，錯理由改為提早製作靜置；第二題有冰箱一小時提示。",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "bubble:speculative-rise-in-price-detached-from-value",
+      "questionId": "bubble-speculative-rise-in-price-detached-from-value-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "房價泡沫不是抵押貸款或折扣；理解題補 raw inspection 及實際同形義選項理由，仍需根多義選項測試。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "defect:leave-one-side-and-join-another",
+      "questionId": "defect-leave-one-side-and-join-another-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "去敵營不是只離開或棄權；首題原 return 可能有歧義，指定從未加入對立黨。保留名詞同形與原選項的解釋供整合。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "aggregate:total-from-combining-several-parts",
+      "questionId": "aggregate-total-from-combining-several-parts-20261215-1200",
+      "status": "accept",
+      "revised": true,
+      "note": "第一題談十二間門市，原解釋卻寫四路線；修銷售加總語境，涵蓋原 forecast 與可能同形彙總選項。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1200"
+    },
+    {
+      "senseId": "beat the heat:avoid-or-relieve-hot-conditions",
+      "questionId": "beat-the-heat-avoid-or-relieve-hot-conditions-20261215-1230",
+      "status": "accept",
+      "revised": false,
+      "note": "游泳池與冷氣店均明確為了避暑，不是取暖、弄乾或避開噪音。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a lull in the wind:brief-decrease-in-wind-strength",
+      "questionId": "a-lull-in-the-wind-brief-decrease-in-wind-strength-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "傘的 M 與抬板 C 各自使用自己的線索；末句避開語意繞口。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "on the sheltered side:on-the-side-protected-from-wind-or-weather",
+      "questionId": "on-the-sheltered-side-on-the-side-protected-from-wind-or-weather-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "C 原句只有 away from the wind，陽面也可能剛好背風；加岩石擋風線索。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "blow the door shut:cause-the-door-to-close-by-wind",
+      "questionId": "blow-the-door-shut-cause-the-door-to-close-by-wind-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "門擋同樣可以用來避免吹開；C 明寫門要維持開著。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "rattle the windows:make-window-panes-shake-and-clatter",
+      "questionId": "rattle-the-windows-make-window-panes-shake-and-clatter-20261215-1230",
+      "status": "accept",
+      "revised": false,
+      "note": "兩種聲音來源都以窗玻璃碰撞聲排除起霧、卡住與玻璃破裂。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "bring a layer:bring-an-extra-item-of-clothing-for-warmth",
+      "questionId": "bring-a-layer-bring-an-extra-item-of-clothing-for-warmth-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "日落後無陽光，in the shade 為不必要且不自然的設定。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a few spots of rain:a-small-number-of-raindrops",
+      "questionId": "a-few-spots-of-rain-a-small-number-of-raindrops-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "袖口不是皮膚；C 信號是車頂四個小雨斑，且兩題可更精準獨立。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a layer of frost:a-thin-covering-of-surface-ice-crystals",
+      "questionId": "a-layer-of-frost-a-thin-covering-of-surface-ice-crystals-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "M 舊理由聲稱題幹排除下雪，實際未提；加表面凝結而非落雪條件。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "an icy patch:small-surface-area-covered-with-ice",
+      "questionId": "an-icy-patch-small-surface-area-covered-with-ice-20261215-1230",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題皆由凍住的積水和滑倒線索清楚區分。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "rain shadow:drier-region-on-the-leeward-side-of-high-ground",
+      "questionId": "rain-shadow-drier-region-on-the-leeward-side-of-high-ground-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "直譯 storms drop rain 不夠自然；明確表達背風側少雨與 precipitation 差異。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "as thick as pea soup:describes-very-dense-fog",
+      "questionId": "as-thick-as-pea-soup-describes-very-dense-fog-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "M 明確駕駛停車，避免誤把司機停腳步；兩句英漢比喻保留。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a drift of snow:pile-of-snow-formed-by-wind",
+      "questionId": "a-drift-of-snow-pile-of-snow-formed-by-wind-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "M a fresh snowfall 有時也可指剛落下的雪量；加局部堆高，繁中改順。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a weather window:brief-period-when-weather-permits-planned-work",
+      "questionId": "a-weather-window-brief-period-when-weather-permits-planned-work-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "M 沒說幾小時，理由不應借用 C；C 的 a weather window of three calm hours 可理解但不自然，改放同位補述。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "go from bad to worse:get-even-worse-after-already-being-bad",
+      "questionId": "go-from-bad-to-worse-get-even-worse-after-already-being-bad-20261215-1230",
+      "status": "accept",
+      "revised": false,
+      "note": "網路與備援連續失效、落後與設備可能再壞，有明確惡化而非改善或持平。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "covered in dew:coated-with-droplets-that-formed-on-a-cool-surface",
+      "questionId": "covered-in-dew-coated-with-droplets-that-formed-on-a-cool-surface-20261215-1230",
+      "status": "accept",
+      "revised": false,
+      "note": "兩題皆有液態水珠及沒有下雨，排除霜、灰塵、雨。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "windswept coast:coastline-exposed-to-strong-or-frequent-wind",
+      "questionId": "windswept-coast-coastline-exposed-to-strong-or-frequent-wind-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "windswept 語意為曝露、常受強風吹，而不只是一般吹拂；修整較累贅翻譯及 C 句。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "the leading edge of a storm:frontmost-part-of-a-moving-storm",
+      "questionId": "the-leading-edge-of-a-storm-frontmost-part-of-a-moving-storm-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "C canonical a storm 用作抵達城鎮的主語語法成立；M 漢語風暴前緣抵達需更口語，乾期結束是泛稱，原選項留存。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "put the hood up:pull-attached-head-covering-over-ones-head",
+      "questionId": "put-the-hood-up-pull-attached-head-covering-over-ones-head-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "中文說『把連帽外套的帽子戴上』最自然；騎車處境非必要，換普通走路且保留原 C 線索目的。",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "outlook:general-attitude-or-way-of-seeing-things",
+      "questionId": "outlook-general-attitude-or-way-of-seeing-things-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "希望未來發展的 M 與 outlook 前景近；寫明同一人一貫看事情的角度並與他的實際前景對照。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "partial:particularly-fond-of-something",
+      "questionId": "partial-particularly-fond-of-something-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "M 理由誤稱每次都選，題幹只說天天點茶；C 理由誤說兩人，應講本人選招牌。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "projection:part-that-sticks-out-from-a-surface",
+      "questionId": "projection-part-that-sticks-out-from-a-surface-20261215-1230",
+      "status": "accept",
+      "revised": true,
+      "note": "兩題都能以實體凸部排除猜測；理由依各自遇到的包包與磨平線索，不互借。；解析只保留實際顯示的選項，並統一選項標籤格式",
+      "questionBatch": "1230"
+    },
+    {
+      "senseId": "a false ending:apparent-conclusion-followed-by-more-of-the-piece",
+      "questionId": "a-false-ending-apparent-conclusion-followed-by-more-of-the-piece-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Music resumes; improve translated phrase for instrumental music.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "a set list:ordered-list-of-songs-for-one-performance",
+      "questionId": "a-set-list-ordered-list-of-songs-for-one-performance-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Both stems demand order, including which number is next, not equipment, lyrics, or seats. Check standalone 'set list' lemma merge.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "lead sheet:score-with-melody-and-chord-symbols-rather-than-full-arrangement",
+      "questionId": "lead-sheet-score-with-melody-and-chord-symbols-rather-than-full-arrangement-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Full score satisfies original sending request; make exclusions explicit.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "a change of pace:break-from-what-is-usual-by-doing-something-different",
+      "questionId": "a-change-of-pace-break-from-what-is-usual-by-doing-something-different-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Contrasting activities distinguish the idiom; C add deliberate choice.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "interval:difference-in-pitch-between-two-musical-notes",
+      "questionId": "interval-difference-in-pitch-between-two-musical-notes-20261215-1300",
+      "status": "hold",
+      "revised": false,
+      "note": "Semitone cue needed in M; C names pitches, distinguishes tempo or volume.；字義題實際顯示的舊同詞義「間隔」同樣可指用半音測量的音高距離；先暫緩，不把同樣成立的答案標成錯。",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "interval:scheduled-break-between-parts-of-a-performance",
+      "questionId": "interval-scheduled-break-between-parts-of-a-performance-20261215-1300",
+      "status": "hold",
+      "revised": false,
+      "note": "Exact same-head visible 間隔 remains a defensible generic definition of the theater pause. Do not mark it factually wrong merely for being less specific; hold unless the rebuilt display already has a disjoint alternative.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "collective:organized-group-whose-members-share-work-or-decisions",
+      "questionId": "collective-organized-group-whose-members-share-work-or-decisions-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Joint ownership/vote and rent-sharing both identify a member-run organization; noun vs established adjective distinction.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "spectrum:range-of-frequencies-present-in-a-signal",
+      "questionId": "spectrum-range-of-frequencies-present-in-a-signal-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "M signal can be an optical signal, so light spectrum is defensible unless audio named; C revise peak causality.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "lyric sheet:page-containing-the-words-of-a-song",
+      "questionId": "lyric-sheet-page-containing-the-words-of-a-song-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "M reason mentions verse two from only C; narrow feedback to missing lyrics.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "black box theater:simple-flexible-performance-room-with-configurable-seating",
+      "questionId": "black-box-theater-simple-flexible-performance-room-with-configurable-seating-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "C outside amphitheater may also allow movable furniture; make enclosed space explicit.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "tempo marking:written-indication-of-how-fast-music-should-be-played",
+      "questionId": "tempo-marking-written-indication-of-how-fast-music-should-be-played-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Tempo vs strength/notation; C needs customary marking translation.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "ear protection:equipment-that-reduces-noise-reaching-the-ears",
+      "questionId": "ear-protection-equipment-that-reduces-noise-reaching-the-ears-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Meaning invokes foam plugs only in cloze; update mode-specific rationale.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "come as you are:attend-without-dressing-up-or-preparing-anything-special",
+      "questionId": "come-as-you-are-attend-without-dressing-up-or-preparing-anything-special-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "No changing clothes and classroom clothes permitted; direct invite, not generic self-acceptance.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "have a front-row seat:get-a-direct-close-view-of-events-as-they-happen",
+      "questionId": "have-a-front-row-seat-get-a-direct-close-view-of-events-as-they-happen-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Original outside 'to' leaves all three distractors ill formed. Use syntactically complete distractor insertions via a shared punctuation boundary.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "room for one more:there-is-space-to-add-one-more-person",
+      "questionId": "room-for-one-more-there-is-space-to-add-one-more-person-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "C originally permits space for two; specify one vacant spot by known numbers and feedback specific to modes.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "in the cheap seats:in-the-lowest-priced-section-of-a-venue",
+      "questionId": "in-the-cheap-seats-in-the-lowest-priced-section-of-a-venue-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Remove awkward 便宜票區 in entry but preserve existing visible glossary if label-gated; seating contrasted to prices and standing alternatives.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "give someone a hand:show-approval-by-clapping-for-someone",
+      "questionId": "give-someone-a-hand-show-approval-by-clapping-for-someone-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Placeholder someone should be actual recipient in finished sentence; preserve labels and test conceptual examples with direct phrase-part boundary; no misleading bows in reasons.；其中一題使用冠詞或泛指人稱時保留自然用法；另一題用引號引述片語，避免角色應對中生硬使用 someone。",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "a rehearsal room:room-designated-for-practicing-a-performance",
+      "questionId": "a-rehearsal-room-room-designated-for-practicing-a-performance-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Auditorium can be booked for rehearsal too; disambiguate practice room separate from performance hall.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "two seats together:two-adjacent-seats-in-a-ticketed-venue",
+      "questionId": "two-seats-together-two-adjacent-seats-in-a-ticketed-venue-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Both prompts could purchase two non-adjacent same-row seats; explicitly require no seat between them.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "spotlight operator:person-who-controls-a-spotlight-during-a-show",
+      "questionId": "spotlight-operator-person-who-controls-a-spotlight-during-a-show-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Tracks dancer/singer with light; study Chinese could imply person walking onstage.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "a lighting cue:planned-signal-or-moment-for-a-lighting-change",
+      "questionId": "a-lighting-cue-planned-signal-or-moment-for-a-lighting-change-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Lamp color change and dialogue line trigger identify cue, distinct from console or tech person.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "lighting desk:control-console-for-stage-lighting",
+      "questionId": "lighting-desk-control-console-for-stage-lighting-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Physical control console vs sound desk, props or box office, no competing equipment given.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "prop table:table-backstage-arranged-for-actors-to-collect-props",
+      "questionId": "prop-table-table-backstage-arranged-for-actors-to-collect-props-20261215-1300",
+      "status": "accept",
+      "revised": true,
+      "note": "Marked dropoff/pickup surface reserved for scene props; C specify assigned prop spot not random console surface.",
+      "questionBatch": "1300"
+    },
+    {
+      "senseId": "in costume:wearing-the-clothing-of-a-character-or-performer",
+      "questionId": "in-costume-wearing-the-clothing-of-a-character-or-performer-20261215-1300",
+      "status": "accept",
+      "revised": false,
+      "note": "Actual garments rather than performance behavior; out of character possible as simultaneous state but does not explain participial clothing clause.",
+      "questionBatch": "1300"
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "frontier:international-border",
+      "questionBatch": "1100",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "shed:get-rid-of-unwanted-burden-or-image",
+      "questionBatch": "1100",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "spill:reveal-confidential-information",
+      "questionBatch": "1100",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "put on hold:make-a-caller-wait-without-disconnecting",
+      "questionBatch": "1130",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "script:writing-system-for-a-language",
+      "questionBatch": "1130",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "placement:temporary-work-experience-arranged-during-study",
+      "questionBatch": "1130",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "testimony:something-that-demonstrates-a-quality",
+      "questionBatch": "1130",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "shake out the crumbs:remove-loose-crumbs-by-shaking",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "consistency:degree-of-thickness-or-firmness",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "blend:mixture-of-materials-or-varieties",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "rigid:not-allowing-flexibility-or-change",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "shield:protective-barrier-against-splashes-or-fragments",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "modest:not-boastful-about-achievements",
+      "questionBatch": "1200",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "wait out the storm:remain-somewhere-until-storm-passes",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "brush away the snow:remove-snow-by-a-brushing-motion",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "the sky is clearing:clouds-are-moving-away-and-the-sky-is-brightening",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "stay warm:keep-body-warm-in-cool-conditions",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "blow over:of-a-storm-move-away-or-end",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "breach:physical-opening-in-a-barrier-or-wall",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "volatile:tending-to-evaporate-easily",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "impact:strike-a-surface-with-physical-force",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "gauge:distance-between-rails-on-a-railway-track",
+      "questionBatch": "1230",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "a false start:attempted-beginning-abandoned-and-started-again",
+      "questionBatch": "1300",
+      "status": "no producer pair in exact batch"
+    }
+  ],
+  "levels": {
+    "1": 0,
+    "2": 3,
+    "3": 16,
+    "4": 19,
+    "5": 14,
+    "6": 17,
+    "7": 17,
+    "8": 15,
+    "9": 0
+  },
+  "totals": {
+    "senses": 23111,
+    "heads": 19996,
+    "questions": 46710
+  },
+  "checkedPriorModes": 46508,
+  "olderModesChanged": 0,
+  "duplicateScope": {
+    "exactRawRefsAtStart": 703,
+    "editedEnglishStrings": 39,
+    "normalizedForms": 77,
+    "exactAndEightTokenHits": 0
+  },
+  "bslSourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+  "bslRecords": [
+    650,
+    1584,
+    230,
+    436,
+    1354,
+    1495,
+    1626,
+    1026,
+    30,
+    94,
+    1349,
+    178,
+    414,
+    39,
+    1084,
+    1113,
+    1216,
+    265,
+    1475
+  ]
+}
