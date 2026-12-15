@@ -1,0 +1,854 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "9d96f15500576f6dadfe6a7c5d91f4c2c8e9f972b27c102d6492925d45800c9c",
+  "rosterHash": "b945da322ed7388e4890dd11db70aab796e319ecf5f048875ebff8f1761de140",
+  "previousAuditHash": "67869c2de41b9496953d63cf8760479cb5e24d95a8d1e1aad639998a30b0c53e",
+  "hashRecipe": "sha256(JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options})); inventory serialization v3.1 regenerated; unchanged five exact public assets, stable IDs preserved.",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "to:infinitive-marker",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "29eb4f814960347fdb5bb9a1dc13ac0dfdbc87a92a6a3c6f331c17c3b333d64f",
+      "after": {
+        "sentence": "We hope ___ finish before noon.",
+        "translation": "我們希望中午前做完。",
+        "reason": "hope to finish 表示「希望做完」。to 是不定詞標記，讓 finish 接在 hope 後面；這裡不是說明做某事的目的。",
+        "optionFeedback": [
+          [
+            "at",
+            "在",
+            "at 不會把原形動詞接到動詞 hope 後面。"
+          ],
+          [
+            "by",
+            "藉由",
+            "by 可說明如何達成某事，但不能在這裡接原形 finish。"
+          ],
+          [
+            "to",
+            "往；到；給；對",
+            "這個選項的 to 是往某地或給某人的介系詞；這裡要的是接原形動詞的不定詞標記。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tongue:language",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5e7f6ae88ef7f2fd7f4590ed6fcb0ffa56665cdfd96fb1dd2f197e98b3da0e53",
+      "after": {
+        "sentence": "They speak more than one ___ at home.",
+        "translation": "他們在家說不只一種語言。",
+        "reason": "這裡的 tongue 是 language 的意思，表示他們在家會說不只一種語言，不一定都是自己的母語。",
+        "optionFeedback": [
+          [
+            "accent",
+            "口音",
+            "口音是說話的發音方式；題目在數會說幾種語言。"
+          ],
+          [
+            "voice",
+            "聲音",
+            "voice 是嗓音，不是所使用的語言。"
+          ],
+          [
+            "tongue",
+            "舌頭",
+            "題目問的是家裡說的語言，不是口腔裡的舌頭。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tooth:hard-structure-for-chewing",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5a6c3c123f3f0f133d20ada01454952184f4039fa3ad05ed5b8ca75927bccf89",
+      "after": {
+        "sentence": "This ___ hurts when I chew; the dentist says there’s a cavity in it.",
+        "translation": "我咀嚼時這顆牙會痛；牙醫說它有蛀洞。",
+        "reason": "蛀洞出在會咀嚼的牙齒上，指牙齒而不是其他口腔部位。",
+        "optionFeedback": [
+          [
+            "tongue",
+            "舌頭",
+            "舌頭會痛，但牙醫說的蛀洞不是在舌頭上。"
+          ],
+          [
+            "jaw",
+            "下顎",
+            "下顎可能在咀嚼時會痛，但不會長蛀洞。"
+          ],
+          [
+            "gum",
+            "牙齦",
+            "牙齦可能發炎，但蛀洞長在牙齒上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch:contact-or-connection",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bf1682e74fa710534f7735c3856a72b63d6bae63840d605fed01e949b9332ad5",
+      "after": {
+        "sentence": "They stayed in ___ after leaving school.",
+        "translation": "離開學校後他們仍保持聯絡。",
+        "reason": "stay in touch 是「保持聯絡」；這兩人離開學校後仍有往來。",
+        "optionFeedback": [
+          [
+            "patience",
+            "耐心",
+            "patience 是耐心，不是維持彼此聯絡。"
+          ],
+          [
+            "balance",
+            "平衡",
+            "balance 是平衡，不表示兩人仍有消息往來。"
+          ],
+          [
+            "touch",
+            "觸摸；碰觸；感動",
+            "這裡的固定搭配 stay in touch 指維持聯絡，不是觸摸或讓人感動。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch:make-contact",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6c6c5b92390b1369a8b2c9fe3668eaa82a870c5206dda9404e770090bb01dc1b",
+      "after": {
+        "sentence": "Her letter managed to ___ people who had never met her.",
+        "translation": "她的信感動了從未見過她的人。",
+        "reason": "這裡的 touch 是「感動」：讀到她的信，即使從沒見過她，也能受到打動。",
+        "optionFeedback": [
+          [
+            "carry",
+            "搬運",
+            "信件打動讀信的人，並不是把人搬到別處。"
+          ],
+          [
+            "buy",
+            "購買",
+            "不是購買任何東西，也不是花錢請人做事。"
+          ],
+          [
+            "touch",
+            "觸碰；接觸；聯絡",
+            "同字 touch 這裡不是實際碰到對方或和對方保持聯絡；重點是這封信讓人感動。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tournament:series-of-matches",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "808f2617d4cd799e6f7080e02da89da4a745532ce6ab572e744426bbe382c4d4",
+      "after": {
+        "sentence": "The chess ___ begins Friday with sixteen players and ends when the last two face each other in the final.",
+        "translation": "西洋棋錦標賽週五開打，十六位選手參賽，最後由剩下的兩位爭冠。",
+        "reason": "十六人透過比賽淘汰，最後兩人爭冠，指的是錦標賽。",
+        "optionFeedback": [
+          [
+            "lesson",
+            "課程",
+            "課程是教人下棋，不會靠一路淘汰選出冠軍。"
+          ],
+          [
+            "rehearsal",
+            "彩排",
+            "彩排是正式活動前練習，題目說最後兩位要在決賽交手。"
+          ],
+          [
+            "exhibition",
+            "展覽",
+            "展覽以展示為主，不是靠多輪對戰決定冠軍。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "track:monitor-or-follow",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "90b7b4ce421e1398e0898bca905825a4b889162b8c989ee0563a2d835d6dc923",
+      "after": {
+        "sentence": "This app helps us ___ our spending.",
+        "translation": "這個應用程式能幫我們追蹤支出。",
+        "reason": "App 持續記錄支出，讓我們追蹤錢花在哪裡。",
+        "optionFeedback": [
+          [
+            "hide",
+            "隱藏",
+            "hide 是隱藏支出，不是持續記錄。"
+          ],
+          [
+            "shift",
+            "挪動",
+            "shift 指挪動、轉移，題中沒說把支出改到別處。"
+          ],
+          [
+            "track",
+            "（活動部件）沿既定路線平順移動、對準",
+            "另一個 track 描述零件沿路線運行；此處是追蹤支出資料。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trap:catch-or-confine",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "58f68c21ab2e7c2d22c5fa6589c6b957f9df2c2c817bb680f01ae4536e32ea50",
+      "after": {
+        "sentence": "The mesh will ___ crumbs before they reach the drain.",
+        "translation": "網子會在碎屑掉入排水口前將它們攔住。",
+        "reason": "網子先把碎屑攔住，以免它們掉入排水口。",
+        "optionFeedback": [
+          [
+            "release",
+            "放出",
+            "release 是放掉碎屑，與攔住相反。"
+          ],
+          [
+            "guide",
+            "引導",
+            "guide 是引導方向，不表示截住碎屑。"
+          ],
+          [
+            "trap",
+            "陷阱；圈套；難以脫身的處境",
+            "另一個 trap 是名詞「陷阱」，但 will 後需要表示攔住的動詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "treat:behave-toward-or-handle",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b516e4b5ff6ab07bfe1b606ebf2a239fa064ee3d8a681d9664cc4a1ad2a83f1b",
+      "after": {
+        "sentence": "Please ___ the equipment carefully; the controls are delicate and easy to damage.",
+        "translation": "請小心對待這些器材；控制零件很精細，容易損壞。",
+        "reason": "treat something carefully 指小心對待某物，以免造成損傷。",
+        "optionFeedback": [
+          [
+            "count",
+            "計數",
+            "count 是清點數目，不是小心使用。"
+          ],
+          [
+            "discard",
+            "丟棄",
+            "discard 是丟掉，題目是避免弄壞留用的器材。"
+          ],
+          [
+            "treat",
+            "享受；款待；特別的點心",
+            "另一個 treat 是名詞，指犒賞或享受，不表示對待器材的方式。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tree:woody-plant",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "4f7b661663c233b50e362a35e893e77738a147dde6b2e87a1066c6ddb36d7af4",
+      "after": {
+        "sentence": "The gardener planted a ___ with a woody trunk beside the bench, hoping its broad canopy would eventually provide shade.",
+        "translation": "園丁在長椅旁種了一棵樹，希望它長出寬大的樹冠，替長椅遮陽。",
+        "reason": "有木質樹幹和成形樹冠的是樹，能替鄰近長椅遮蔭。",
+        "optionFeedback": [
+          [
+            "vine",
+            "藤蔓",
+            "vine 靠攀爬或蔓生伸展，不是長成一棵有單一樹幹的樹。"
+          ],
+          [
+            "flower",
+            "花",
+            "flower 指花或開花植株，不符合可撐起大片樹冠的木質樹幹。"
+          ],
+          [
+            "fern",
+            "蕨類",
+            "fern 是蕨類，題中用一般生活語境指有明顯樹幹與樹冠的樹。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trouble:cause-worry-or-inconvenience",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "5a8df32d5c1b5d139a171ff64e85ff43d732e339185c6beaf0d0a327d60cbfac",
+      "after": {
+        "sentence": "I didn't want to ___ you at work.",
+        "translation": "我不想在你上班時打擾你。",
+        "reason": "不想在對方上班時造成不便，就是不想打擾對方。",
+        "optionFeedback": [
+          [
+            "reassure",
+            "使安心",
+            "reassure 是使對方安心，不是打擾。"
+          ],
+          [
+            "amuse",
+            "逗樂",
+            "amuse 指逗人開心，與不想造成不便不同。"
+          ],
+          [
+            "trouble",
+            "麻煩；困難；問題",
+            "另一個 trouble 指困難或麻煩本身；此處要用及物動詞表示打擾人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "try:make-an-effort-or-test",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c0e1548a6b76095ab0acf77e791ee32d3083441f6f5dd444496aa99f20c07872",
+      "after": {
+        "sentence": "The main entrance is locked. Let's ___ the side door and see if we can get in there.",
+        "translation": "正門鎖住了，我們試試側門，看能不能從那裡進去。",
+        "reason": "正門不能用，於是試另一個入口能不能進去。",
+        "optionFeedback": [
+          [
+            "avoid",
+            "避免",
+            "avoid 是避開，這裡反而要用側門看看。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "forget 是忘記；說話者正主動提到側門。"
+          ],
+          [
+            "stop",
+            "停止",
+            "stop 是停止某件事，這裡是試用側門，不是叫側門停下。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "twice:two-times",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "fe3ed21cca15840c23204c7c83d01bafba33a9875ae4fcf6e82c0e74a06a143c",
+      "after": {
+        "sentence": "I called ___ this morning: once before breakfast and once just before noon.",
+        "translation": "我今天早上打了兩次電話：早餐前一次，快到中午時又一次。",
+        "reason": "先打一次、後來又打一次，合計兩次。",
+        "optionFeedback": [
+          [
+            "once",
+            "一次",
+            "早餐前和近中午各打一次，不是只打一次。"
+          ],
+          [
+            "half",
+            "一半",
+            "題目在數完整的通話次數，不能用一半形容兩通。"
+          ],
+          [
+            "three times",
+            "三倍",
+            "這裡是兩次通話，不是三次，也不是在比較三倍。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ugly:unpleasant-to-see-or-experience",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "06474206bfe41d6b5a117ae10e7727221b74168c7c5c19d5c1407fd2febe8e9c",
+      "after": {
+        "sentence": "Some readers found the cover ___ because the drawing looked hideous to them, although they liked the story.",
+        "translation": "有些讀者喜歡故事，卻覺得封面上的圖很醜。",
+        "reason": "讀者嫌封面的圖很難看；對故事的評價是另一回事。",
+        "optionFeedback": [
+          [
+            "bright",
+            "明亮的",
+            "讀者抱怨畫面醜，不是在說色調亮。"
+          ],
+          [
+            "elegant",
+            "優雅的",
+            "嫌圖不好看不等於稱讚封面優雅。"
+          ],
+          [
+            "plain",
+            "樸素的",
+            "樸素是裝飾較少，不等於讀者覺得醜得難看。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "uncle:male-sibling-of-parent-or-aunts-spouse",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7eaa0d9f984b119e59086e21661232768b919414a6c43e1f4be0abb33fb921a2",
+      "after": {
+        "sentence": "Dad's younger brother is my ___; he brought a few photos of Dad as a child.",
+        "translation": "爸爸的弟弟是我叔叔；他帶來幾張爸爸小時候的照片。",
+        "reason": "爸爸的弟弟就是叔叔，英語用 uncle。",
+        "optionFeedback": [
+          [
+            "nephew",
+            "姪子",
+            "姪子比說話者晚一輩，不是爸爸的弟弟。"
+          ],
+          [
+            "grandson",
+            "孫子",
+            "孫子是兒女的兒子，不是爸爸的弟弟。"
+          ],
+          [
+            "cousin",
+            "堂表兄弟姊妹",
+            "堂表親和說話者同輩，不是爸爸的手足。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "university:higher-education-institution",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4b596a83aa5ffcbbc68ddc42c225c626a2bc0e9d725b5772236b370db0e0179f",
+      "after": {
+        "sentence": "My older sister works at a ___ in the south, where she teaches students studying for their degrees.",
+        "translation": "我姊姊在南部一所大學工作，教的是正在修讀學位的學生。",
+        "reason": "提供學位課程的高等教育機構是大學。",
+        "optionFeedback": [
+          [
+            "clinic",
+            "診所",
+            "診所主要提供醫療服務，題目說的是學位課程。"
+          ],
+          [
+            "library",
+            "圖書館",
+            "圖書館提供資料與借閱，一般不頒授學位。"
+          ],
+          [
+            "factory",
+            "工廠",
+            "工廠主要製造產品，不是題中教學與修讀學位的機構。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "unusual:not-usual-or-expected",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ab476e271a3495d6bb75697f2ce5e723e3a13d1dec3cac272326bd4d9c1fce45",
+      "after": {
+        "sentence": "The river is normally much higher in May, so it is ___ to see it this low now.",
+        "translation": "這條河五月通常水位高很多，現在降到這麼低並不尋常。",
+        "reason": "把現在低水位和五月平常較高的水位相比，明顯不尋常。",
+        "optionFeedback": [
+          [
+            "typical",
+            "典型的",
+            "一般五月水位高，所以這次不是典型狀況。"
+          ],
+          [
+            "necessary",
+            "必要的",
+            "題目比較往年和現在，沒有說低水位是必要條件。"
+          ],
+          [
+            "harmful",
+            "有害的",
+            "水位少見不等於造成危害；題目沒有提供任何傷害線索。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "urban:relating-to-a-city",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9a31476b88ffdfa65eca3a968ab7925ba05dada657519e28a731057fd11ab3a0",
+      "after": {
+        "sentence": "The report focuses on ___ transport in densely built-up city centers, rather than travel between villages.",
+        "translation": "報告著重討論建物密集的市中心交通，而不是村落之間的往來。",
+        "reason": "地點是建物密集的市中心，所以是都市交通。",
+        "optionFeedback": [
+          [
+            "rural",
+            "鄉村的",
+            "題目明白排除村落之間的交通。"
+          ],
+          [
+            "coastal",
+            "沿海的",
+            "市中心不一定臨海；沒有以海岸位置區分。"
+          ],
+          [
+            "private",
+            "私人的",
+            "報告用市中心和村落區分，沒有說交通歸私人所有。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "valley:low-area-between-hills",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ab0c3da819d377615485ec1131c4e764114b723027d7eee9c7c72973c0f9607a",
+      "after": {
+        "sentence": "Fog filled the low ___ between two steep slopes below the farms.",
+        "translation": "農場下方，兩側陡坡之間的低窪山谷霧氣瀰漫。",
+        "reason": "兩面斜坡之間的低地就是山谷。",
+        "optionFeedback": [
+          [
+            "plateau",
+            "高原",
+            "高原是高處較平坦的地形，這裡是兩坡之間的低地。"
+          ],
+          [
+            "ridge",
+            "山脊",
+            "山脊在高處，並不是兩坡之間的下凹地帶。"
+          ],
+          [
+            "glacier",
+            "冰河",
+            "冰河指流動的大塊冰體，不是兩面山坡之間的低地。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "valuable:worth-money-or-important",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ca3353c8e62394f54efb171819b7a4d5639d33acfe000fff322caf25cb5c68e3",
+      "after": {
+        "sentence": "The workshop gave me ___ feedback that helped me fix the main gap in my draft.",
+        "translation": "工作坊給了我很寶貴的回饋，讓我補齊草稿最大的缺漏。",
+        "reason": "回饋直接幫助作者修好重要缺漏，所以很有價值。",
+        "optionFeedback": [
+          [
+            "confusing",
+            "令人困惑的",
+            "回饋讓作者知道怎麼補好缺漏，而不是越聽越不懂。"
+          ],
+          [
+            "irrelevant",
+            "不相關的",
+            "回饋直接針對草稿缺漏，不是題外話。"
+          ],
+          [
+            "outdated",
+            "過時的",
+            "題意強調這份回饋現在就派得上用場，而非已過時。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "van:enclosed-road-vehicle",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0e68322e79120a48bb763b3a484cb66c2fc9f25829dfdac69fb7b7600cad21fd",
+      "after": {
+        "sentence": "A white ___ with an enclosed cargo area and sliding side doors carried the chairs to the hall.",
+        "translation": "一輛貨艙封閉、有側滑門的白色廂型車把椅子載到會場。",
+        "reason": "有封閉式貨艙與側滑門的完整車輛，符合這裡的廂型車。",
+        "optionFeedback": [
+          [
+            "trailer",
+            "拖車",
+            "題目描述的是一輛具側滑門的廂型車，不是由另一輛車拖曳的車斗。"
+          ],
+          [
+            "scooter",
+            "機車",
+            "機車沒有用來裝椅子的封閉貨艙。"
+          ],
+          [
+            "cart",
+            "推車",
+            "推車不具題中廂型車一樣的車體與側滑門。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "violent:involving-violence-or-intense-force",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6bc23e68e1f1a8de2eaab662735d7ced133ffac1a3e3d787d5b38c6429e437c5",
+      "after": {
+        "sentence": "The witness called it a ___ incident after seeing one man punch another.",
+        "translation": "目擊者看到一名男子揮拳打另一人，因此說那是一起暴力事件。",
+        "reason": "出手打人是肢體暴力，這裡的 violent 指涉及暴力的。",
+        "optionFeedback": [
+          [
+            "comic",
+            "滑稽的",
+            "題目描述揮拳打人，不是在描寫滑稽的表演。"
+          ],
+          [
+            "silent",
+            "無聲的",
+            "目擊者描述的是出手打人，題目沒有交代有沒有聲音。"
+          ],
+          [
+            "peaceful",
+            "和平的",
+            "有人出手打人，不能說是和平的事件。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "visual:relating-to-sight",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b5331bc08557fe58af217a00accfa473327acf62c3925859c0d8d28737a2dbee",
+      "after": {
+        "sentence": "The silent guide uses no words and shows a small drawing at every step as a ___ reminder.",
+        "translation": "這份指南沒有聲音，也沒有文字，每個步驟都用一張小圖當作視覺提示。",
+        "reason": "小圖靠眼睛看懂，不靠文字或聲音。",
+        "optionFeedback": [
+          [
+            "verbal",
+            "口語的",
+            "沒有任何口頭說明，提示是小圖。"
+          ],
+          [
+            "auditory",
+            "聽覺的",
+            "指南沒有聲音，小圖不是靠耳朵聽到的提示。"
+          ],
+          [
+            "written",
+            "書面的",
+            "題目特別說沒有文字，這裡的提示是圖像。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm:make-warmer",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "266e40bb5969c577c5ff44c70ca33d1c036499c41bd0c15275bcbeb78d8ab822",
+      "after": {
+        "sentence": "I'll ___ the bread in the oven until it's pleasantly hot before dinner.",
+        "translation": "晚餐前我會把麵包放進烤箱加熱，等它熱得剛剛好。",
+        "reason": "這裡指提高麵包的溫度，不是對某人或某事產生好感。",
+        "optionFeedback": [
+          [
+            "cool",
+            "使變涼",
+            "放在烤箱裡要讓麵包變熱，不是讓它變涼。"
+          ],
+          [
+            "paint",
+            "上漆",
+            "烤箱用來加熱，題目不涉及替麵包上漆。"
+          ],
+          [
+            "warm",
+            "逐漸開始對人或事物有好感",
+            "這格說的是實際加熱食物，不是逐漸對某人或某事有好感。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "watch:look-at-for-a-time",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "f6815b8858ca411c1f3bd76e9adf33eae96f13c2ee62254e0df810920e0a77cb",
+      "after": {
+        "sentence": "Come ___ the boats glide past us from the dock.",
+        "translation": "來碼頭跟我們一起看船慢慢駛過吧。",
+        "reason": "句子要持續注視正在駛過的船。",
+        "optionFeedback": [
+          [
+            "launch",
+            "放出",
+            "船已在航行，沒要人把船放下水。"
+          ],
+          [
+            "count",
+            "計數",
+            "碼頭看船駛過，沒有數它們的數量。"
+          ],
+          [
+            "watch",
+            "巡守人員；被指派警戒的一班人",
+            "這裡需要觀看的動作，不是安排人員巡守。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "water:give-water-to-plants",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "e6ce1b3ea54b66c0ab549a04f911b7d97341af779bba0b4c18d8550bfd7cfe38",
+      "after": {
+        "sentence": "Please ___ the basil tomorrow: pour a little from the watering can directly onto the dry soil.",
+        "translation": "明天請替羅勒澆水，從澆水壺倒一點水到乾燥的土上。",
+        "reason": "把水倒進乾土，是為植物補水。",
+        "optionFeedback": [
+          [
+            "prune",
+            "修剪",
+            "修剪是剪除枝葉，不是補水。"
+          ],
+          [
+            "weed",
+            "除草",
+            "除草是拔掉雜草，不是澆濕土壤。"
+          ],
+          [
+            "water",
+            "水",
+            "此處需要表示澆水的動詞，不是液體名稱。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wave:moving-ridge-of-water",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d13537fa24b118613d548e0abb88b8c8dfde31c06cca58f1fcfa2996589e7822",
+      "after": {
+        "sentence": "A small ___ rose and broke against the side of the boat, rocking it gently.",
+        "translation": "一道小浪拍在船側，碎成浪花，讓船輕輕晃了一下。",
+        "reason": "水面隆起並拍打船側，指一道水波。",
+        "optionFeedback": [
+          [
+            "current",
+            "水流",
+            "水流是水往某方向移動，不是題中隆起後拍碎的浪。"
+          ],
+          [
+            "whirlpool",
+            "漩渦",
+            "漩渦會旋轉，題目說是水面隆起後拍向船身。"
+          ],
+          [
+            "wave",
+            "揮動（手持物）",
+            "這裡沒有用手揮動物件，說的是海面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "weigh:measure-or-have-weight",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "a4361ac0e5d8951dddee9e83081ad703d643fc6348681fbb391f2edce5f572c0",
+      "after": {
+        "sentence": "Can you ___ this parcel on the scale so I know how many kilograms it is?",
+        "translation": "你可以把這個包裹放上秤，幫我量一下有幾公斤嗎？",
+        "reason": "放到秤上測公斤數，是秤重量。",
+        "optionFeedback": [
+          [
+            "label",
+            "貼標籤",
+            "貼標籤不會測出包裹有幾公斤。"
+          ],
+          [
+            "count",
+            "計數",
+            "計數回答有幾件，不回答有多重。"
+          ],
+          [
+            "weigh",
+            "使心情沉重；讓人感到壓力",
+            "這裡量的是實物重量，不是說讓人感到壓力。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "well:deep-hole-for-water",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "cc8a20e3cef7159b26bfbc2e32c31a73b817e9a83f5848e62d1fafa54c6d4155",
+      "after": {
+        "sentence": "The farm gets water from a deep ___ sunk into the ground to reach groundwater.",
+        "translation": "農場從一口挖到地下水層的井取水。",
+        "reason": "向下挖到地下水，再從該處取水，就是井。",
+        "optionFeedback": [
+          [
+            "ditch",
+            "溝渠",
+            "溝渠在地表引水，不是向下伸進地下水層的深井。"
+          ],
+          [
+            "fountain",
+            "噴泉",
+            "噴泉把水往上噴，題目說從地下水層取水。"
+          ],
+          [
+            "well",
+            "大大地；明顯超過某個程度",
+            "這裡需要取水處的名詞，不是程度副詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "win:come-first-or-gain-victory",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1eb5eb57e13af70b5dde852d929b0c4f0507c017f48e2425db45ce965122d327",
+      "after": {
+        "sentence": "We’re tied with two minutes left. One more goal would give us a chance to ___.",
+        "translation": "還剩兩分鐘，現在是平手。再進一球，我們就有機會贏。",
+        "reason": "比賽得分領先可取得勝利。",
+        "optionFeedback": [
+          [
+            "host",
+            "主辦",
+            "球賽已經在進行，進球不關主辦。"
+          ],
+          [
+            "lose",
+            "落敗",
+            "再進一球可望獲勝，不是加大落敗機會。"
+          ],
+          [
+            "win",
+            "贏得支持、信任或認可",
+            "此處是在比賽中取勝，並非取得支持或信任。"
+          ]
+        ]
+      }
+    }
+  ]
+}
