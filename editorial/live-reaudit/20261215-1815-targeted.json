@@ -1,0 +1,1048 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "537b5f1fc5f3eb472b8f57dbc0906de25c2f933bae1e2b916ac5dabd73e5b15a",
+  "rosterHash": "a0169f21230f6b89c689561d95a48c1478c9f97563f9dfbe327246bfc0d828ce",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "cut in half:reduce-to-fifty-percent",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "002ee808849eb8db13d200fdae4ca19e478a01fa8d10f994c53544d244c48569",
+      "after": {
+        "sentence": "The fee dropped from eighty dollars to forty after the subsidy. It was ___.",
+        "translation": "補助後，費用從八十美元降到四十美元，正好減半。",
+        "reason": "四十是八十的一半，所以費用減半。",
+        "optionFeedback": [
+          [
+            "doubled",
+            "加倍",
+            "加倍會變成一百六十美元，不是四十美元。"
+          ],
+          [
+            "kept unchanged",
+            "維持不變",
+            "維持不變會仍收八十美元。"
+          ],
+          [
+            "cut in half",
+            "切成兩半；對半切",
+            "題目說的是費用減少，不是物品切成兩塊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "go flat:lose-air-pressure",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "35691addd64f8b2dd12802001125d49d3fa2ee0ed7982d326b71b288a06a6066",
+      "after": {
+        "sentence": "A slow leak could make the rear tire ___ again.",
+        "translation": "慢慢漏氣可能會讓後輪輪胎再次變扁。",
+        "reason": "後輪因慢慢漏氣而變扁，所以用 go flat。",
+        "optionFeedback": [
+          [
+            "stay firm",
+            "保持硬挺",
+            "輪胎如果還撐得住，就沒有因漏氣而扁掉。"
+          ],
+          [
+            "retain its air pressure",
+            "保持氣壓",
+            "題目說有慢漏，胎壓不是維持原狀。"
+          ],
+          [
+            "go flat",
+            "（氣泡飲料）沒氣；消泡",
+            "同樣的片語也能說汽水消泡；這一題說的是後輪輪胎。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "roughly chopped:cut-into-coarse-uneven-pieces",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "4e95233e2f4fae947bc88ca9b0d98e0c8638c34681079eed3e2b2b5fdcd12d75",
+      "after": {
+        "sentence": "The topping used ___ nuts so there would be chunky, uneven pieces rather than a uniform powder.",
+        "translation": "表層撒的是粗切堅果，吃得到大小不一的顆粒，不是磨得均勻的細粉。",
+        "reason": "roughly chopped 指粗切後仍留有大小不一的塊狀。",
+        "optionFeedback": [
+          [
+            "finely ground",
+            "細磨的",
+            "磨得很細，不會留下題目說的粗塊。"
+          ],
+          [
+            "powdered",
+            "粉末狀的",
+            "磨成粉就不是粗切後的不規則小塊。"
+          ],
+          [
+            "whole uncut",
+            "完整未切的",
+            "完整未切也不是已經切成大小不一的塊。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "to spare:more-than-currently-needed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "df480712b3189a893553bf3ac165d65ee93ef8352f7ef035625b724c35720afe",
+      "after": {
+        "sentence": "We finished the assignment with ten minutes ___ before class ended.",
+        "translation": "我們在下課前就寫完作業，還剩十分鐘。",
+        "reason": "作業已經做完，距離下課還有十分鐘，表示時間有剩。",
+        "optionFeedback": [
+          [
+            "still owed",
+            "仍欠著",
+            "這十分鐘是多出來的，不是還欠著的。"
+          ],
+          [
+            "short of the total",
+            "離總數還差",
+            "距離下課還早，時間沒有不夠。"
+          ],
+          [
+            "past the limit",
+            "超過限額",
+            "鈴還沒響，並未超過時間限制。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "to the brim:make-a-container-completely-full",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d229334d259ec2c904eacf88623ee2392d9f889fae0244c48af18a6bb9eb5622",
+      "after": {
+        "sentence": "The glass was filled ___, with no space left for ice.",
+        "translation": "杯子裝得滿到杯緣，一點放冰塊的空間都沒有。",
+        "reason": "杯子裝得跟杯緣一樣高，沒有空間放冰塊。",
+        "optionFeedback": [
+          [
+            "only halfway",
+            "只裝一半",
+            "只裝一半還有空間可放冰。"
+          ],
+          [
+            "to a quarter of its capacity",
+            "裝到容量四分之一",
+            "四分之一的液面遠低於杯緣。"
+          ],
+          [
+            "to the brim",
+            "充滿到極點；塞得滿滿的",
+            "也可比喻感受或空間塞滿；這一題說的是玻璃杯的液面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "set aside:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "acadff300cbb5a0025585841b799963ea5f01c2998771eed433020c894d0fd57",
+      "after": {
+        "sentence": "Let’s ___ that question for now and come back to it tomorrow.",
+        "translation": "我們先把那個問題擱一旁，明天再談。",
+        "reason": "問題先擱著，隔天再處理；這裡不是在編列時間或經費。",
+        "optionFeedback": [
+          [
+            "give away",
+            "贈送",
+            "問題是等明天討論，不是把物品送人。"
+          ],
+          [
+            "count up",
+            "加總",
+            "沒有要算出總數，而是暫停討論。"
+          ],
+          [
+            "set aside",
+            "撤銷；使（裁定或決定）失效",
+            "撤銷裁定是另一義；題目沒有取消這個問題，只是晚點再談。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "take turns:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "dc2606058ebef6b02e0edda14f7409bf88558de8f3dfb7611377c91f2cd6c6c0",
+      "after": {
+        "sentence": "The children ___ reading aloud: Mia read one paragraph, then Sam, then Roberto.",
+        "translation": "孩子們輪流朗讀：米雅先念一段，接著換山姆，再換羅伯托。",
+        "reason": "每個人念完就換下一位，這就是輪流。",
+        "optionFeedback": [
+          [
+            "compete",
+            "競爭",
+            "不是比誰念得好，而是一個接一個念。"
+          ],
+          [
+            "move ahead",
+            "往前進",
+            "不是往前搶話或提早往下念，是等前一個人念完才換。"
+          ],
+          [
+            "give up",
+            "放棄",
+            "沒有人放棄朗讀，大家都依序參加。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cover ground:travel-across-an-area",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "90ed635041c082c443bf0356d46a8d03510186aad3b6083d685ad9f2ff97b342",
+      "after": {
+        "sentence": "The hikers had another six miles to walk, so they hoped to ___ before dark.",
+        "translation": "健行者還有六英里要走，希望天黑前能多走一段。",
+        "reason": "後面還有六英里的路，這裡指實際走過一段距離。",
+        "optionFeedback": [
+          [
+            "stay put",
+            "留在原地",
+            "留在原地不會縮短剩下的路程。"
+          ],
+          [
+            "rest in place",
+            "原地休息",
+            "在原地休息並不能向目的地前進。"
+          ],
+          [
+            "cover ground",
+            "談到不少內容；處理不少事項",
+            "另一義是談到不少內容；題目說的是步行距離。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pick up speed:start-moving-faster",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f3ba8db8df9cb14920da20a0e2e47bba9f4fceb94a9a2466202ee6cbef64c468",
+      "after": {
+        "sentence": "When the shuttle left the narrow streets, it began to ___, moving faster and faster along the empty bypass.",
+        "translation": "接駁車離開狹窄街道後，在空曠的外環道上愈開愈快。",
+        "reason": "接駁車在外環道上逐漸加速。",
+        "optionFeedback": [
+          [
+            "lose momentum",
+            "失去動力",
+            "失去動能會變慢，不是愈開愈快。"
+          ],
+          [
+            "slow to a crawl",
+            "慢到極點",
+            "文中說速度提高，不是慢到幾乎不動。"
+          ],
+          [
+            "come to a complete stop",
+            "完全停下來",
+            "接駁車仍向前開，沒有停在路上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "by way of:via-a-place",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "395dea85e7e5340e28e1214a45ef62001c0f17738b1a4850aef9233abc141722",
+      "after": {
+        "sentence": "The eastern bridge was the only crossing we used; we reached the village ___ that bridge.",
+        "translation": "我們只走了東邊那座橋，經由那座橋到了村子。",
+        "reason": "實際穿過東邊這座橋，表示經由它抵達。",
+        "optionFeedback": [
+          [
+            "without passing through",
+            "不經過",
+            "題目明說我們有穿過那座橋。"
+          ],
+          [
+            "by avoiding",
+            "藉由避開",
+            "那座橋是我們採用的路線，不是避開的路線。"
+          ],
+          [
+            "by way of",
+            "作為……；以……的方式",
+            "by way of 也可說作為某種方式；本題是實際路程經過的地點。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "week after week:repeated-for-several-weeks",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "cca12373a1bc6773175b81e56cd2c36cce6a629120af0b7e210bf56c80349107",
+      "after": {
+        "sentence": "He visited the art market ___ all summer, never missing a Saturday.",
+        "translation": "他整個夏天每週都去藝術市集，沒錯過任何一個星期六。",
+        "reason": "他整個夏天每個星期六都去，表示連續好幾週。",
+        "optionFeedback": [
+          [
+            "for only a few hours",
+            "只等了幾個小時",
+            "不是只去或等了幾個小時，而是每週都有去。"
+          ],
+          [
+            "on a single day",
+            "只在一天內",
+            "有好幾個星期六，不是只有一天。"
+          ],
+          [
+            "for one weekend only",
+            "只等了一個週末",
+            "沒錯過整個夏天的任何星期六，不是只去一次週末。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "up in the air:main",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "2d088fb030c26ef9ec10b2cce024f2803d421947ce897849f2fc71134c5513ef",
+      "after": {
+        "sentence": "We are still waiting to hear which of two dates everyone can make. The date for the picnic is ___.",
+        "translation": "我們還在等大家回覆兩個日期哪天有空，野餐日期還沒定案。",
+        "reason": "團體還在比較兩個可能的日期，沒做最後決定。",
+        "optionFeedback": [
+          [
+            "in full swing",
+            "正在熱烈進行",
+            "日期還沒定，不是野餐活動已經熱烈進行。"
+          ],
+          [
+            "behind schedule",
+            "進度落後",
+            "題目沒說比預定日期晚，只說還在等回覆。"
+          ],
+          [
+            "off the table",
+            "不再考慮",
+            "兩個日期都還在考慮，不是已經放棄排定野餐。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at a profit:selling-for-more-than-cost",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "a51f056d4b68df518fc356edd48216aea9da7a95e3927924b0da7eeb2f3b8a05",
+      "after": {
+        "sentence": "Nina bought the lamp for $10, spent $5 fixing it, and sold it for $30; she sold it ___.",
+        "translation": "妮娜花十美元買燈、五美元修理，再以三十美元賣出，因此這筆交易有獲利。",
+        "reason": "買燈與修理一共花十五美元，賣了三十美元，所以賺了十五美元。",
+        "optionFeedback": [
+          [
+            "at a loss",
+            "以虧損的價格",
+            "收到三十美元，高於成本十五美元，沒有賠錢。"
+          ],
+          [
+            "at cost",
+            "以成本價",
+            "若以成本價賣出，只會收到十五美元。"
+          ],
+          [
+            "for free",
+            "免費",
+            "買主付了三十美元，不是免費拿走。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cut costs:reduce-expenses",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fdd28b77fb8e5347040664943f5539a32bbcd432da526b2de4c06a6f205ba3c0",
+      "after": {
+        "sentence": "The bakery hopes to ___ by buying flour in larger bags at a lower price per kilo.",
+        "translation": "麵包店希望購買大包麵粉，以較低的每公斤單價降低成本。",
+        "reason": "大包裝的麵粉每公斤較便宜，可以降低材料支出。",
+        "optionFeedback": [
+          [
+            "raise prices",
+            "調高價格",
+            "題目在說降低麵粉的採購價，不是提高商品售價。"
+          ],
+          [
+            "increase expenses",
+            "增加開支",
+            "每公斤花的錢變少，支出不會因此增加。"
+          ],
+          [
+            "sell more tickets",
+            "賣出更多票",
+            "本題是少花材料費，沒有靠多賣票增加收入。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proof of purchase:evidence-item-was-bought",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "12d4fa8b4461f61eec94b4ab07a6c8cae06b53444214f01dbb2a5558471a19e7",
+      "after": {
+        "sentence": "The shop asked for a receipt or a copy of the original payment record as ___ before it would refund me.",
+        "translation": "店家要我拿收據或原始付款紀錄當作購買證明，才會退款。",
+        "reason": "收據或付款紀錄都能證明商品是在這家店買的。",
+        "optionFeedback": [
+          [
+            "proof of identity",
+            "身分證明",
+            "核對身分不等於證明自己買過這件商品。"
+          ],
+          [
+            "an advertisement",
+            "廣告",
+            "廣告介紹商品，不能證明有完成某筆交易。"
+          ],
+          [
+            "a shipping estimate",
+            "運費估價",
+            "運費估價是預估費用，不是實際付款紀錄。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ace a test:do-extremely-well-on-a-test",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "aafcb7e2289148b4c82783cfe0edc3def9fdd9e2c8b312db6d7c814eaf4b811d",
+      "after": {
+        "sentence": "I wanted to ___ for once, not just get the minimum score.",
+        "translation": "我想至少有一次考得非常好，不只是拿到最低分。",
+        "reason": "他想考得很好，不是只拿到勉強及格的分數。",
+        "optionFeedback": [
+          [
+            "fail an exam",
+            "考試不及格",
+            "不及格和考出高分相反。"
+          ],
+          [
+            "barely scrape by",
+            "勉強過關",
+            "他說不要只是達到最低分，勉強過關並不夠。"
+          ],
+          [
+            "skip a test",
+            "不參加測驗",
+            "他要在考試中拿高分，不是乾脆不考。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on paper:in-plan-but-not-proven-in-practice",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6a5e0182b5f16587c29ef01302375077c2c1a0071ba141336c5b02442051d03e",
+      "after": {
+        "sentence": "The bus plan looked easy ___, but none of us had checked whether the buses ran on holidays.",
+        "translation": "照行程規劃看起來很簡單，但我們都還沒確認假日有沒有公車。",
+        "reason": "看起來能走這個行程，不代表已經核對過假日班次。",
+        "optionFeedback": [
+          [
+            "in actual use",
+            "實際使用時",
+            "還沒查公車假日是否營運，不能說是實際試過。"
+          ],
+          [
+            "with proven results",
+            "有實證成果支持",
+            "沒有查過班次，還不能說有結果支持。"
+          ],
+          [
+            "on paper",
+            "寫在紙上；以紙本形式",
+            "不是在強調行程有沒有印在紙上，而是區分計畫與實際可行性。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sit an exam:take-an-examination-uk",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "32e9719f0412bf745c534a39d000bc6b32f6aa72401108a9c77db390631d31b6",
+      "after": {
+        "sentence": "In the UK, pupils may ___ in a large hall, where they receive question papers and write their own answers.",
+        "translation": "在英國，學生可能在大禮堂應考；他們會拿到考卷，自己作答。",
+        "reason": "這些學生是作答的考生；sit an exam 是英式說法。",
+        "optionFeedback": [
+          [
+            "mark a test",
+            "批改考卷",
+            "拿到考卷是為了自己作答，不是替別人批改。"
+          ],
+          [
+            "supervise an exam",
+            "監考",
+            "監考的人負責看考場，不是題目中拿考卷的學生。"
+          ],
+          [
+            "attend a regular lecture",
+            "上一堂普通講課",
+            "題目有發考卷和寫答案，不是在聽一般課程。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at high tide:when-sea-is-high",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "46bebc6eab76e805a8fbe47973e775b156bd8f0dbe35ac5327a2ae25b4992560",
+      "after": {
+        "sentence": "The waves reach the stone wall ___, but at low tide there is a wide beach.",
+        "translation": "滿潮時，浪會打到石牆；低潮時那裡卻有很寬的沙灘。",
+        "reason": "滿潮是該次潮汐週期的高點，不一定是當天唯一的最高水位。",
+        "optionFeedback": [
+          [
+            "at low tide",
+            "在低潮時",
+            "題目用 but 來對照低潮時水退後露出的大片沙灘。"
+          ],
+          [
+            "when the water is at its lowest",
+            "海水處在最低時",
+            "水位最低時沙灘露出，與水漲到石牆的情形相反。"
+          ],
+          [
+            "after the sandbar is exposed",
+            "沙洲露出後",
+            "沙洲露出代表水位已降，不是水漲到石牆的時段。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "late checkout:leaving-room-after-standard-time",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "26545084ff0a4b5816db5fbb2bdaf35c7d374fc2feca2db5d6f18901eb101c29",
+      "after": {
+        "sentence": "Jake requested ___ so he could stay in the room past the standard eleven o'clock deadline.",
+        "translation": "傑克申請延後退房，這樣就能在通常的退房時間十一點過後繼續使用房間。",
+        "reason": "他想在原定十一點的退房時間之後繼續使用房間，所以申請延後退房。",
+        "optionFeedback": [
+          [
+            "early check-in",
+            "提早入住",
+            "提早入住是在住宿開始時進房較早，不是離開較晚。"
+          ],
+          [
+            "early checkout",
+            "提早退房",
+            "他希望住得超過十一點，和提早退房相反。"
+          ],
+          [
+            "late arrival",
+            "延後抵達",
+            "題目在說最後離開房間的時間，不是旅客何時抵達。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "over the horizon:beyond-visible-line",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "380890ad411a5f4c2e49a5aea655f811e4a42046da05fac8f3035e181ecd21de",
+      "after": {
+        "sentence": "The sailboat kept going east until only its mast was visible where the sea met the sky. Then it disappeared ___.",
+        "translation": "帆船一直朝東航行，到海天交界處只剩桅杆看得見，接著就消失在地平線那頭。",
+        "reason": "最後可見的位置在海天交界，表示船已開到地平線以外。",
+        "optionFeedback": [
+          [
+            "just past the pier",
+            "剛過碼頭",
+            "船到了遠方海天交界，不是剛過近處碼頭。"
+          ],
+          [
+            "only a few meters from shore",
+            "只離岸幾公尺",
+            "只離岸幾公尺的船還在近處，不符合遠處天際線。"
+          ],
+          [
+            "into the nearby harbor",
+            "駛入附近的港口",
+            "船一直往東，末段在海平線消失，不是轉進附近港口。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "road closure:road-shut-to-traffic",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "450a23ea615f18c54071eeb6162663454b4c418a834ad57327aa690335250244",
+      "after": {
+        "sentence": "Signs barred vehicles from crossing the original bridge, so the ___ forced us to use a different bridge.",
+        "translation": "路牌禁止車輛走原本那座橋。道路封閉，我們只好改走另一座橋。",
+        "reason": "車輛被禁止通行，因此只能改道。",
+        "optionFeedback": [
+          [
+            "speed limit",
+            "速限",
+            "限制速度不等於禁止車輛過橋。"
+          ],
+          [
+            "morning rush hour",
+            "早上交通尖峰",
+            "尖峰可能比較慢，但本題明說車輛不能通行。"
+          ],
+          [
+            "parking charge",
+            "停車費",
+            "停車收費不會把原本的橋封起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "come rain or shine:regardless-of-weather-or-difficulty",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "575c9a7fd834f9e77d8697fcc5c8ce7f1bfb22f0b76e158408d7b93954f7ccbb",
+      "after": {
+        "sentence": "The outdoor concert will go ahead whether it stays dry or pours. We will be there, ___.",
+        "translation": "不論天氣晴朗還是下大雨，戶外音樂會都照常，我們也一定會到。",
+        "reason": "句中承諾會照常到場，不論晴雨。",
+        "optionFeedback": [
+          [
+            "when it suits her",
+            "她方便時",
+            "沒有說要等到某個人方便才會去。"
+          ],
+          [
+            "as weather permits",
+            "天氣許可時",
+            "即使下大雨也會照常，不取決於天氣是否許可。"
+          ],
+          [
+            "on rare occasions",
+            "偶爾",
+            "這裡是承諾一定會到，不是說偶爾去一次。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "have mixed feelings:feel-both-positive-and-negative",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d1030931eb61a6abe86d4569f3e7470444f51a52711d46031794faf434bc1f9c",
+      "after": {
+        "sentence": "I ___ about taking the offer: the pay is better, but I'd have to move far from my family.",
+        "translation": "我對要不要接受這個邀請心情複雜：薪水比較高，但得搬到離家人很遠的地方。",
+        "reason": "較好的薪水吸引人，離家則讓人猶豫，所以感受有好有壞。",
+        "optionFeedback": [
+          [
+            "feel entirely sure",
+            "完全確定",
+            "兩個互相拉扯的考量不等於完全確定。"
+          ],
+          [
+            "know very little",
+            "所知甚少",
+            "說話者知道兩項具體條件，不是在描述自己資訊不足。"
+          ],
+          [
+            "agree without hesitation",
+            "毫不猶豫地同意",
+            "題目說有吸引人的地方也有顧慮，不是毫不猶豫地答應。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in no time:very-quickly",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "732870982166d11655943869c8c6fccd13a576187e4c22aaf44492edff80b0e3",
+      "after": {
+        "sentence": "After staff replaced the broken lock, it took only a few minutes for the shop to reopen. It was open again ___.",
+        "translation": "店員換好壞掉的鎖，才過幾分鐘就重新開門營業。",
+        "reason": "前後只隔幾分鐘，表示事情很快完成。",
+        "optionFeedback": [
+          [
+            "after a long delay",
+            "延誤很久後",
+            "幾分鐘就恢復營業，不是耽擱很久。"
+          ],
+          [
+            "at regular intervals",
+            "每隔固定時間",
+            "文中只說重新開門一次，沒有定期重複。"
+          ],
+          [
+            "from then on",
+            "從那時起",
+            "從那之後著重持續的狀態，本題在說重新營業有多快。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "step down:leave-role-voluntarily",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0e50d3ad480de6923b121c6e686f2b92b0a4245b28b57895661932e76b0c25a6",
+      "after": {
+        "sentence": "After twelve years in charge, the director announced she will ___ next month and let the deputy lead the department.",
+        "translation": "這位主任當了十二年，宣布下個月卸任，由副主任接手。",
+        "reason": "原本的主任要離開職位，權責交給副手。",
+        "optionFeedback": [
+          [
+            "take over",
+            "接手",
+            "接手的人是副主任，原主任是在卸任。"
+          ],
+          [
+            "sign in",
+            "登入或簽到",
+            "簽到或登入不會把職務交給副主任。"
+          ],
+          [
+            "step down",
+            "分段降低；逐步調降",
+            "分段調低的是數值或規格，本句說的是辭去職務。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "at odds with:in-conflict-with",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4f7e7486cf32585297973136e1e586b7b4e90443a4ed4b0043891ab89f3db5b2",
+      "after": {
+        "sentence": "Last year 400 people attended and this year 350 did. Those figures are ___ the claim that attendance has doubled.",
+        "translation": "去年有四百人參加，今年有三百五十人。這和「參加人數翻倍」的說法不符。",
+        "reason": "人數從四百降到三百五十，並不是翻倍。",
+        "optionFeedback": [
+          [
+            "consistent with",
+            "與……一致",
+            "數字顯示減少，不能支持加倍的說法。"
+          ],
+          [
+            "irrelevant to",
+            "與……無關",
+            "兩筆數字正是用來檢查參加人數的證據，並非無關。"
+          ],
+          [
+            "based on",
+            "以……為根據",
+            "數字用來反駁說法，而不是依照那項說法推算。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "on the verge of:very-close-to-happening",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "8b11025099369f3c7e4a6534316616c2b026cf1e39bd589f2a2a49cd91d0cfa1",
+      "after": {
+        "sentence": "The hikers were ___ turning back when someone spotted the trail sign.",
+        "translation": "就在健行者快要折返時，有人看見了步道標誌。",
+        "reason": "原本已經快要折返了，這時才有人看見步道標誌。",
+        "optionFeedback": [
+          [
+            "in charge of",
+            "負責",
+            "小組就要開始折返，不是在指派誰負責轉身。"
+          ],
+          [
+            "opposed to",
+            "反對",
+            "他們原本幾乎要折返，不是在反對折返。"
+          ],
+          [
+            "a long way from",
+            "離……還差很遠",
+            "看到路標前已很接近行動，並不是離折返還早。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "phase in:introduce-gradually",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "5a98616fafe4562820fb73af4e8e0718835b951e5a43f9cf59ed4aca85401c61",
+      "after": {
+        "sentence": "The city will ___ a brand-new permit system district by district until every area is using it.",
+        "translation": "市府會一區一區導入全新的許可制度，直到所有地區都開始使用。",
+        "reason": "新制度先從部分地區開始，再逐步擴展。",
+        "optionFeedback": [
+          [
+            "phase out",
+            "逐步停用",
+            "這套制度是全新的，要擴大使用，不是分階段停用。"
+          ],
+          [
+            "call off",
+            "取消",
+            "最後所有地區都要使用，表示沒有取消實施。"
+          ],
+          [
+            "put off",
+            "延後",
+            "分區開始是在落實制度，不是把實施往後延。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "extra time:additional-period-to-settle-tie",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b7101fcec4ec59695ffd5d7bfe1d382539f5fbc990d71b133ccda0135e6373db",
+      "after": {
+        "sentence": "The cup match was level after 90 minutes. The referee added two fifteen-minute periods of play before any shoot-out, so we stayed to watch ___.",
+        "translation": "盃賽踢完九十分鐘仍是平手，裁判宣布先加踢兩節各十五分鐘，再看是否需要互射點球；我們留下來看延長賽。",
+        "reason": "比賽打平後還要再踢兩節，這段加打時間就是延長賽。",
+        "optionFeedback": [
+          [
+            "a halftime break",
+            "中場休息",
+            "中場休息是在正常比賽的上下半場之間，不是九十分鐘後再加踢。"
+          ],
+          [
+            "a penalty shoot-out",
+            "互射點球決勝",
+            "裁判先安排繼續比賽，還沒開始互射點球。"
+          ],
+          [
+            "the opening half",
+            "上半場",
+            "上半場已踢完，本題是打平後額外加踢的時間。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in bounds:within-legal-area-of-play",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "527f1acf93dc59718c7cc8bdac8d30f39ab306a7ac3231dab31ed57c13995b4c",
+      "after": {
+        "sentence": "The line judge said the ball was ___ because it landed inside the marked area.",
+        "translation": "司線員說球落在標記範圍內，因此在界內。",
+        "reason": "球落在場地畫線的有效範圍內，所以判為界內。",
+        "optionFeedback": [
+          [
+            "out of bounds",
+            "在界外",
+            "要在界線外才會判出界；司線員看見球落在線內。"
+          ],
+          [
+            "past the boundary",
+            "越過邊界",
+            "球沒有越過標出的邊界。"
+          ],
+          [
+            "outside the playing area",
+            "在比賽區外",
+            "落點在場內，不在比賽區以外。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "keep up the pace:maintain-usual-or-set-speed",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "02534a0ddfd49117271fddde213119c18e527bd894086c02b4ee71997dab5381",
+      "after": {
+        "sentence": "The last pages took longer, but I tried to ___ and read the same number of pages each night.",
+        "translation": "後幾頁讀起來比較花時間，但我試著維持步調，每晚讀一樣多頁。",
+        "reason": "後面幾頁較難讀，他仍試著每晚讀同樣多頁，維持自己的進度。",
+        "optionFeedback": [
+          [
+            "slow to a crawl",
+            "慢到像爬行",
+            "他維持每晚的閱讀量，沒有把每天讀的頁數大幅減少。"
+          ],
+          [
+            "pick up speed",
+            "加快速度",
+            "他沒有增加每晚的頁數，不是在加快進度。"
+          ],
+          [
+            "stop completely",
+            "完全停下來",
+            "他還是每天繼續讀，並沒有完全停下來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "piece of cake:something-very-easy",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3bdcbb70c5af93052a37fffa0f41d83b509675b7a2262453a09b35b54d2d4e72",
+      "after": {
+        "sentence": "That first puzzle was a ___; I solved it in ten seconds.",
+        "translation": "第一道謎題小菜一碟，我十秒就解出來了。",
+        "reason": "第一題只花十秒就解出來，表示非常簡單。",
+        "optionFeedback": [
+          [
+            "major obstacle",
+            "重大障礙",
+            "一下就解出來，不是難以跨過的障礙。"
+          ],
+          [
+            "long struggle",
+            "漫長的奮鬥",
+            "十秒解完，不是花很長時間反覆嘗試。"
+          ],
+          [
+            "nearly impossible undertaking",
+            "幾乎不可能完成的任務",
+            "說話者已經把題目解出來，而且解得很快。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "take something in stride:stay-calm-about-difficulty",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c0748a3e9f0ffe645a5103b606390bda646d14f9174893e02896ce59418d24b8",
+      "after": {
+        "sentence": "When the room booking was canceled, Lee stayed calm, moved the rehearsal outside, and carried on. Which idiom fits that reaction: “___”?",
+        "translation": "排練室的預約取消後，李沒有慌亂，改到室外照常排練。哪個慣用語最符合這種反應？",
+        "reason": "遇到變動仍沉著調整，沒有被挫折打亂。",
+        "optionFeedback": [
+          [
+            "make a fuss",
+            "大驚小怪",
+            "李沒有大驚小怪，而是冷靜想了一個替代辦法。"
+          ],
+          [
+            "take it personally",
+            "認為是針對自己",
+            "李沒有把取消當成針對自己，只是改到室外。"
+          ],
+          [
+            "throw in the towel",
+            "認輸放棄",
+            "他沒有放棄，仍然照常排練。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "in excess of:greater-than-an-amount",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0566f7db3c587ee6a64e0e479d546b585b2bf56a19d4fd942fa9b2f291164566",
+      "after": {
+        "sentence": "The original estimate was two hundred dollars, but the final cost was three hundred. It was ___ the original estimate.",
+        "translation": "原估算兩百美元，最後卻花了三百美元，超過原本的估算。",
+        "reason": "最後三百美元比估算的兩百美元更多。",
+        "optionFeedback": [
+          [
+            "equal to",
+            "等於",
+            "三百美元不等於兩百美元。"
+          ],
+          [
+            "below",
+            "低於",
+            "最後的費用不是比估算低，而是更高。"
+          ],
+          [
+            "no more than",
+            "至多",
+            "至多兩百美元會在兩百以下或正好兩百，不會到三百。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "live up to:meet-expectations",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b9b904a71451596c12e9daad9d3805bcc902b23813f5ba4c59af55354c18022a",
+      "after": {
+        "sentence": "Critics praised the sequel for matching the first film's quality. It managed to ___ our high expectations.",
+        "translation": "影評人稱讚續集和第一集水準相當，實際表現沒有辜負我們原本的高期待。",
+        "reason": "續集達到了觀眾原本期待的水準。",
+        "optionFeedback": [
+          [
+            "fall short of",
+            "未達到",
+            "題目說品質達標，不是比期待差。"
+          ],
+          [
+            "conflict with",
+            "與……衝突",
+            "續集的水準符合期待，和期待並不衝突。"
+          ],
+          [
+            "call into question",
+            "使人質疑",
+            "影評在肯定表現，沒有質疑原本的期待。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "live up to:meet-expectations",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "aefe2b8cf48b55a53a378d53ec8945450fa3233086aaba79ff5aa7b996bbb763",
+      "after": {
+        "sentence": "The tablet was advertised as lasting six hours, but it died after only three. It did not ___ that promise.",
+        "translation": "平板標榜電池可以用六小時，實測卻只撐了三小時，沒有達到原先承諾。",
+        "reason": "平板沒有達到標榜的六小時續航，所以用 did not live up to。",
+        "optionFeedback": [
+          [
+            "fall short of",
+            "未達到",
+            "若說沒有低於承諾，就變成達到或超過六小時，和實測相反。"
+          ],
+          [
+            "conflict with",
+            "與……衝突",
+            "實測確實跟承諾不符，不能說沒有衝突。"
+          ],
+          [
+            "call into question",
+            "使人質疑",
+            "三小時的結果確實讓人質疑六小時的承諾，與 did not 不合。"
+          ]
+        ]
+      }
+    }
+  ]
+}
