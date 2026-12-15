@@ -1,0 +1,482 @@
+[
+  {
+    "id": "hold-music-music-played-while-a-caller-is-waiting-on-hold-20261215-0430",
+    "senseId": "hold music:music-played-while-a-caller-is-waiting-on-hold",
+    "meaning": {
+      "sentence": "While I waited for the pharmacy to answer, I heard ___ instead of a person's voice.",
+      "translation": "我等藥局接電話時，聽到的是電話等候音樂，不是人的聲音。",
+      "reason": "電話接通前播的是讓來電者等候的音樂。其他選項：a menu prompt：聽到的是音樂，不是教人操作選單的語音；a ringtone：電話鈴聲不是打電話等接聽時聽到的背景音樂；a busy signal：沒有忙線音，而是播音樂等藥局接起來。"
+    },
+    "cloze": {
+      "sentence": "I pressed zero to speak to an agent, and the system played ___ until one was free.",
+      "translation": "我按零想找客服，系統一路播放電話等候音樂，直到有空的客服接聽。",
+      "reason": "按零後還沒接到客服，這段音樂是讓來電者等待的。其他選項：a menu prompt：系統沒有再請來電者選按鍵，而是播音樂讓他等待；a ringtone：按零後已在電話系統裡等真人接聽，不是在聽手機的來電鈴聲；a busy signal：電話沒被忙線擋掉，系統仍把來電者留在等待隊列。"
+    },
+    "other": [
+      [
+        "a menu prompt",
+        "選單語音提示"
+      ],
+      [
+        "a ringtone",
+        "來電鈴聲"
+      ],
+      [
+        "a busy signal",
+        "電話忙線音"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "service-visit-scheduled-visit-to-inspect-or-repair-equipment-20261215-0430",
+    "senseId": "service visit:scheduled-visit-to-inspect-or-repair-equipment",
+    "meaning": {
+      "sentence": "We booked a ___ so a plumber could come to the café and inspect the leaking tap.",
+      "translation": "我們預約了到場檢修，請水電師傅來咖啡店檢查漏水的水龍頭。",
+      "reason": "師傅本人要到咖啡店檢查設備。其他選項：remote consultation：水電師傅要到咖啡店，並非遠端提供意見；replacement delivery：漏水狀況還待檢查，沒有提到新品送貨；parts pickup：預約的是師傅到店檢查，不是去取零件。"
+    },
+    "cloze": {
+      "sentence": "I stayed home from work for a ___ because the boiler technician needed to inspect the unit in person.",
+      "translation": "我特地請假在家等人到場檢修，因為鍋爐技師需要親自檢查設備。",
+      "reason": "技師得親自到家裡，而不是隔著電話處理。其他選項：remote consultation：技師需要到現場查看鍋爐，不是用電話或視訊諮詢；replacement delivery：題目只說檢查原有設備，沒有說送來替換品；parts pickup：人在家等技師進門，並不是出門領零件。"
+    },
+    "other": [
+      [
+        "remote consultation",
+        "遠端諮詢"
+      ],
+      [
+        "replacement delivery",
+        "替換品送貨"
+      ],
+      [
+        "parts pickup",
+        "領取零件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "missed-appointment-scheduled-appointment-that-someone-did-not-attend-20261215-0430",
+    "senseId": "missed appointment:scheduled-appointment-that-someone-did-not-attend",
+    "meaning": {
+      "sentence": "The dentist kept the room free for Sam, but he did not show up; the receptionist recorded a ___.",
+      "translation": "牙醫為山姆保留診間，但他沒有出現，櫃檯就記下他預約未到。",
+      "reason": "預約沒有事先取消，到了時間人卻沒出現。其他選項：canceled booking：櫃檯有保留診間，沒有說預約事先取消；late arrival：山姆沒出現，不只是晚到；walk-in visit：山姆原本就約好時間，不是臨時到診。"
+    },
+    "cloze": {
+      "sentence": "Nora never arrived for her eye exam or called to change it, so the clinic sent a reminder about her ___.",
+      "translation": "諾拉沒來做眼睛檢查，也沒打電話改期，因此診所傳訊息提醒她先前有一次預約未到。",
+      "reason": "沒來也沒改期，這是預約未到。其他選項：canceled booking：諾拉沒有事前聯絡取消，是她未到診，不是已取消；late arrival：諾拉根本沒到，不是晚一點出現；walk-in visit：諾拉本來有預約，也沒有直接到診。"
+    },
+    "other": [
+      [
+        "canceled booking",
+        "已取消的預約"
+      ],
+      [
+        "late arrival",
+        "遲到"
+      ],
+      [
+        "walk-in visit",
+        "未預約直接到診"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "appointment-slot-specific-time-available-for-a-booking-20261215-0430",
+    "senseId": "appointment slot:specific-time-available-for-a-booking",
+    "meaning": {
+      "sentence": "The salon had a free half hour on Friday, so I reserved that ___ for a haircut.",
+      "translation": "髮廊星期五有空半小時，我就把那個預約時段訂下來剪頭髮。",
+      "reason": "可供預約的是那一段確切的空檔。其他選項：waiting period：那半小時可以直接預約，不是在算要等多久；service counter：訂下來的是時間，不是櫃檯；booking reference：半小時是理髮用的時段，不是預約代碼。"
+    },
+    "cloze": {
+      "sentence": "When the clerk offered me the 9:20 ___, I asked her to book it for my passport renewal.",
+      "translation": "櫃檯有九點二十分的預約時段，我就請她幫我訂下來換護照。",
+      "reason": "九點二十分是可以訂下的辦理時間。其他選項：waiting period：九點二十分是預約時間點，不是一段等待期；service counter：可以預約的是辦理時段，不是實體櫃檯；booking reference：九點二十分是時刻，不是用來查預約的編號。"
+    },
+    "other": [
+      [
+        "waiting period",
+        "等待期間"
+      ],
+      [
+        "service counter",
+        "服務櫃檯"
+      ],
+      [
+        "booking reference",
+        "預約編號"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "cancellation-notice-message-informing-recipients-that-something-is-canceled-20261215-0430",
+    "senseId": "cancellation notice:message-informing-recipients-that-something-is-canceled",
+    "meaning": {
+      "sentence": "The email said tomorrow's choir rehearsal would not happen at all; it was a ___.",
+      "translation": "電子郵件說明天的合唱團排練不會舉行，那是一則取消通知。",
+      "reason": "信裡直接告知排練取消，不只是調時間。其他選項：booking confirmation：信中不是確認排練照常，而是告知取消；payment reminder：信裡談的是排練是否舉行，不是付款；change-of-time notice：郵件明說隔天不練，也沒列新的時間。"
+    },
+    "cloze": {
+      "sentence": "The pool sent lesson holders a ___ stating that Saturday's session would not take place and no replacement session had been scheduled.",
+      "translation": "泳池發取消通知給有報課的人，說星期六的課不會上，也還沒安排補課。",
+      "reason": "通知說明原訂課程不舉行，且沒有安排新時段。其他選項：booking confirmation：原訂課程不會舉行，這不是確認預約照常；payment reminder：訊息在通知停課，沒有催繳費用；change-of-time notice：沒有排新的上課時間，不能算改期通知。"
+    },
+    "other": [
+      [
+        "booking confirmation",
+        "預約確認通知"
+      ],
+      [
+        "payment reminder",
+        "付款提醒"
+      ],
+      [
+        "change-of-time notice",
+        "改期通知"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "diagnostic-fee-charge-for-identifying-the-cause-of-a-problem-20261215-0430",
+    "senseId": "diagnostic fee:charge-for-identifying-the-cause-of-a-problem",
+    "meaning": {
+      "sentence": "The garage charged a ___ for finding the source of the brake noise before quoting the repair.",
+      "translation": "修車廠先收檢測費找出煞車異音的原因，之後才報修理的價。",
+      "reason": "這筆錢是付給查找故障原因的工作，不是修理費。其他選項：replacement cost：修車廠還沒報換零件的價，這筆錢先用來找原因；delivery fee：車廠收費的工作是找出異音來源，不是送貨；installation fee：題中也沒有要安裝新設備。"
+    },
+    "cloze": {
+      "sentence": "The invoice listed a separate ___ for testing the washing machine and identifying the faulty pump; replacing it would cost extra.",
+      "translation": "帳單另外列有一筆檢測費，包含測試洗衣機並查出是幫浦故障；更換幫浦要另外付錢。",
+      "reason": "檢測費是用來找出哪裡壞了，更換零件另外計價。其他選項：replacement cost：這一欄只算測試，還沒更換幫浦；delivery fee：題中沒有運送商品，而是在檢查洗衣機；installation fee：這筆錢不是裝新設備，而是找出原設備的故障。"
+    },
+    "other": [
+      [
+        "replacement cost",
+        "更換費用"
+      ],
+      [
+        "delivery fee",
+        "配送費"
+      ],
+      [
+        "installation fee",
+        "安裝費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "rescheduling-fee-fee-for-changing-an-existing-booking-time-20261215-0430",
+    "senseId": "rescheduling fee:fee-for-changing-an-existing-booking-time",
+    "meaning": {
+      "sentence": "The portrait studio charged a ___ when I moved the same booking from Monday to Wednesday.",
+      "translation": "我把同一筆寫真預約從星期一改到星期三，攝影工作室就收了一筆改期費。",
+      "reason": "原有預約還在，只把日期往後改。其他選項：cancellation fee：攝影預約沒有取消，只是換一天；luggage fee：題目沒有涉及行李；seat upgrade fee：換的是日期，不是提高服務等級。"
+    },
+    "cloze": {
+      "sentence": "The rail company kept my route and seat class, but added a ___ because I switched my ticket to the following morning.",
+      "translation": "鐵路公司保留原路線和座艙等級，不過因為我把車票改到隔天早上，所以加收改期費。",
+      "reason": "加收的款項只因乘車時間改變，其他條件維持。其他選項：cancellation fee：旅程仍會進行，只是改到隔天；luggage fee：費用跟時段更動有關，題中沒增加行李；seat upgrade fee：座艙等級維持不變，沒有升等。"
+    },
+    "other": [
+      [
+        "cancellation fee",
+        "取消費"
+      ],
+      [
+        "luggage fee",
+        "行李費"
+      ],
+      [
+        "seat upgrade fee",
+        "升等費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "scheduled-maintenance-maintenance-planned-for-a-specified-time-20261215-0430",
+    "senseId": "scheduled maintenance:maintenance-planned-for-a-specified-time",
+    "meaning": {
+      "sentence": "The mill blocked off Tuesday morning on its calendar to inspect the rollers; this was ___, not a response to a breakdown.",
+      "translation": "工廠週二上午事先排好要檢查滾輪，是預定維護，不是故障後才趕修。",
+      "reason": "工廠先定了維護時段，設備並非突然壞掉。其他選項：emergency repairs：題目直接說不是故障後的應變；an unplanned outage：星期二上午早就在行事曆上排好，不是突然中斷；routine use：該時段專門檢查滾輪，而不是照常運轉。"
+    },
+    "cloze": {
+      "sentence": "The library posted next week's hours in advance because the book scanner will be offline during ___.",
+      "translation": "圖書館提前公布下週開放時間，因為圖書掃描機會在預定維護期間暫停使用。",
+      "reason": "機器何時維護、何時停用是事先排好的。其他選項：emergency repairs：停用時間事先對外公告，題中沒有突發故障；an unplanned outage：圖書館知道下週哪段時間會停用，並非沒預料到；routine use：掃描機維護期間會停用，不是在照常使用。"
+    },
+    "other": [
+      [
+        "emergency repairs",
+        "緊急搶修"
+      ],
+      [
+        "an unplanned outage",
+        "非預期中斷"
+      ],
+      [
+        "routine use",
+        "日常使用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "duplicate-charge-second-charge-for-the-same-transaction-20261215-0430",
+    "senseId": "duplicate charge:second-charge-for-the-same-transaction",
+    "meaning": {
+      "sentence": "The lunch receipt listed one meal, but my card app posted two completed payments for it; the second entry was a ___.",
+      "translation": "午餐收據只有一份餐點，但信用卡 App 顯示這餐已入帳兩筆款項，後一筆就是重複扣款。",
+      "reason": "同一份餐只該付一次，第二筆已入帳款項是重複的。其他選項：pending authorization：兩筆都已完成，不是仍待入帳的授權；partial refund：第二筆是收錢，不是退錢；separate purchase：只有一份餐點、一張收據，不是另一筆購買。"
+    },
+    "cloze": {
+      "sentence": "The venue confirmed there was just one rental reservation and promised to reverse the ___ that had posted for that same booking a second time.",
+      "translation": "場地方確認只有一筆租借預約，並承諾撤銷同一筆預約第二次入帳的重複扣款。",
+      "reason": "同一筆租借預約再次被扣款，場地方要撤銷多收的那筆。其他選項：pending authorization：第二筆已入帳，不只是暫時保留可用額度；partial refund：要撤銷的是多扣的款項，不是已退回的錢；separate purchase：場地方確認只成立一筆租借預約。"
+    },
+    "other": [
+      [
+        "pending authorization",
+        "未入帳的預先授權"
+      ],
+      [
+        "partial refund",
+        "部分退款"
+      ],
+      [
+        "separate purchase",
+        "另一筆消費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "waitlist-notification-message-that-updates-someone-on-a-waitlist-20261215-0430",
+    "senseId": "waitlist notification:message-that-updates-someone-on-a-waitlist",
+    "meaning": {
+      "sentence": "I was fifth in line for the workshop, and a ___ told me my place had moved up to third.",
+      "translation": "我原本是工作坊候補第五位，候補通知告訴我已經往前到第三位。",
+      "reason": "這則通知更新的是候補順位。其他選項：payment receipt：順位變動不是付款紀錄；attendance alert：候補還沒錄取，不是在通知出勤問題；course cancellation notice：工作坊還照辦，訊息只更新順位。"
+    },
+    "cloze": {
+      "sentence": "The ceramics class had no space when I applied, but yesterday a ___ offered me the opening left by a student who withdrew.",
+      "translation": "我報名時陶藝課已額滿，昨天收到候補通知，說有位學生退出了，我可以遞補。",
+      "reason": "退課留下名額，通知的是原本在候補的人。其他選項：payment receipt：訊息宣布出缺釋出，不是證明已付費；attendance alert：通知說有名額，並沒有說本人上課缺席；course cancellation notice：課程沒取消，是其中一位學生退出。"
+    },
+    "other": [
+      [
+        "payment receipt",
+        "付款收據"
+      ],
+      [
+        "attendance alert",
+        "出席警示"
+      ],
+      [
+        "course cancellation notice",
+        "課程取消通知"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "remote-diagnostics-identification-of-equipment-problems-from-another-location-20261215-0430",
+    "senseId": "remote diagnostics:identification-of-equipment-problems-from-another-location",
+    "meaning": {
+      "sentence": "From another city, the engineer checked the router logs and identified a failed port using ___.",
+      "translation": "工程師人在另一座城市，利用遠端診斷查看路由器紀錄，找出哪個連接埠故障。",
+      "reason": "人不在設備旁，仍查資料找出了問題。其他選項：an on-site inspection：工程師在另一座城市，沒有到路由器旁檢查；a hardware replacement：只有定位故障的連接埠，沒有更換硬體；a firmware update：查的是紀錄，沒有安裝新版韌體。"
+    },
+    "cloze": {
+      "sentence": "Instead of traveling to the site, the support team used ___ to trace the refrigeration alarm to a faulty temperature probe.",
+      "translation": "支援團隊沒有到現場，而是用遠端診斷查出冷藏設備警報是溫度探針故障引起的。",
+      "reason": "團隊沒出差，從別處查出了故障來源。其他選項：an on-site inspection：題中明說支援團隊沒有到現場；a hardware replacement：團隊找到警報原因，還沒說有更換探針；a firmware update：做的是找故障，不是換上新版程式。"
+    },
+    "other": [
+      [
+        "an on-site inspection",
+        "到場檢查"
+      ],
+      [
+        "a hardware replacement",
+        "硬體更換"
+      ],
+      [
+        "a firmware update",
+        "韌體更新"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "service-credit-credit-applied-to-a-bill-for-a-service-problem-20261215-0430",
+    "senseId": "service credit:credit-applied-to-a-bill-for-a-service-problem",
+    "meaning": {
+      "sentence": "After our hosted website was unavailable for a day, the provider applied a ___ to reduce next month's invoice.",
+      "translation": "我們託管的網站有一天無法使用，業者就在下個月的帳單列了一筆服務費用抵扣。",
+      "reason": "業者因服務中斷而減少下期應繳的金額。其他選項：cash reimbursement：金額直接扣下月帳單，不是拿到現金；late fee waiver：網站停用不是客戶逾期付款；refundable deposit：抵扣是對故障的補償，不是交出去的押金。"
+    },
+    "cloze": {
+      "sentence": "The hosting company acknowledged the outage and issued a ___ that can only be used against future hosting bills.",
+      "translation": "網站代管公司承認服務曾中斷，提供了一筆只能折抵未來代管帳單的服務費用抵扣。",
+      "reason": "補償只能拿來折抵後續的服務帳單。其他選項：cash reimbursement：公司沒有發現金，補償只能抵帳；late fee waiver：問題是服務中斷，不是客戶晚繳費被免罰；refundable deposit：這筆是業者提供的帳單折抵，不是客戶先交的押金。"
+    },
+    "other": [
+      [
+        "cash reimbursement",
+        "現金補償"
+      ],
+      [
+        "late fee waiver",
+        "免收逾期費"
+      ],
+      [
+        "refundable deposit",
+        "可退還的押金"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "past-due-balance-total-amount-that-remains-unpaid-after-its-deadline-20261215-0430",
+    "senseId": "past-due balance:total-amount-that-remains-unpaid-after-its-deadline",
+    "meaning": {
+      "sentence": "When I missed the gas bill deadline, the next statement carried my unpaid amount forward as a ___.",
+      "translation": "我錯過瓦斯費繳費期限，下一期帳單就把還沒繳的金額列為逾期未繳款項。",
+      "reason": "繳費期限已過，舊款仍沒付，才叫逾期未繳。其他選項：current charge：帳單帶過去的是上期未付金額，不是本期新收費；credit balance：仍須繳費，不是多繳後的可抵用款；late payment penalty：題目說原來沒繳的那筆，不是逾期另加的費用。"
+    },
+    "cloze": {
+      "sentence": "The accounts clerk asked us to clear the ___ on two invoices that were due last month before paying any new charges.",
+      "translation": "會計請我們先付清兩張上個月到期的發票所剩的逾期未繳款項，再付新費用。",
+      "reason": "空格是已過期仍沒付完的舊帳，不是下期費用。其他選項：current charge：空格指上個月就到期的欠款，新費用排在後面；credit balance：這是還欠款，不是可以拿來折抵的金額；late payment penalty：題目問的是原本欠著的帳款，不是另加的罰金。"
+    },
+    "other": [
+      [
+        "current charge",
+        "本期費用"
+      ],
+      [
+        "credit balance",
+        "可折抵的餘額"
+      ],
+      [
+        "late payment penalty",
+        "逾期繳款罰金"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "service-level-agreement-agreement-that-specifies-measurable-service-standards-20261215-0430",
+    "senseId": "service-level agreement:agreement-that-specifies-measurable-service-standards",
+    "meaning": {
+      "sentence": "Both companies signed a ___ promising 99.9 percent monthly uptime and a response within four hours of a critical report.",
+      "translation": "兩家公司簽了服務水準協議，承諾每月可用率達 99.9%，並在收到重大故障通報後四小時內回應。",
+      "reason": "雙方簽下可衡量的可用率與回應時間標準。其他選項：price quote：協議列服務承諾，並未報價格；purchase order：題目問的是長期提供服務要達到什麼標準，不是下單；privacy policy：可用率和回應時間不是隱私條款。"
+    },
+    "cloze": {
+      "sentence": "The vendor and its client put the minimum availability and maximum recovery time into a signed ___.",
+      "translation": "供應商和客戶把最低可用率和最長恢復時間寫進簽署的服務水準協議。",
+      "reason": "雙方在文件中訂出能量化的服務底線。其他選項：price quote：文件的核心是可用率與恢復時間，不是估價；purchase order：雙方訂服務標準，不是在列要買的貨品；privacy policy：題目談的是系統營運指標，不是個人資料用途。"
+    },
+    "other": [
+      [
+        "price quote",
+        "報價單"
+      ],
+      [
+        "purchase order",
+        "採購單"
+      ],
+      [
+        "privacy policy",
+        "隱私權政策"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  },
+  {
+    "id": "disputed-charge-charge-that-the-customer-formally-contests-20261215-0430",
+    "senseId": "disputed charge:charge-that-the-customer-formally-contests",
+    "meaning": {
+      "sentence": "Mina formally told the bank that she had not authorized the card payment, so it became a ___ while the bank investigated.",
+      "translation": "米娜正式向銀行反映那筆信用卡付款不是她授權的，銀行調查期間先視為有爭議的扣款。",
+      "reason": "她正式對款項提出異議，銀行還在查。其他選項：confirmed refund：銀行仍在調查，沒有確認退款；routine installment：她不是照常付分期，而是在否認曾授權付款；accepted surcharge：她正式提出異議，並沒有接受這筆費用。"
+    },
+    "cloze": {
+      "sentence": "The card issuer opened a case for the ___ after the customer challenged a hotel fee she said was never agreed to.",
+      "translation": "持卡人主張她從未同意那筆飯店費用，發卡機構因此對這筆有爭議的扣款立案。",
+      "reason": "持卡人對收費提出異議，發卡機構才開始查。其他選項：confirmed refund：剛立案，不代表退款已確認；routine installment：題目沒有分期，而且持卡人對收費有異議；accepted surcharge：持卡人主張沒同意這筆費用，與「已接受」相反。"
+    },
+    "other": [
+      [
+        "confirmed refund",
+        "已確認退款"
+      ],
+      [
+        "routine installment",
+        "一般分期款"
+      ],
+      [
+        "accepted surcharge",
+        "已接受的附加費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd85e4881863543863273046527d095b44ac05cd"
+    }
+  }
+]
