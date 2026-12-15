@@ -1,0 +1,1022 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "537b5f1fc5f3eb472b8f57dbc0906de25c2f933bae1e2b916ac5dabd73e5b15a",
+  "rosterHash": "a0169f21230f6b89c689561d95a48c1478c9f97563f9dfbe327246bfc0d828ce",
+  "previousAuditHash": "9d96f15500576f6dadfe6a7c5d91f4c2c8e9f972b27c102d6492925d45800c9c",
+  "hashRecipe": "sha256(JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options})); identical five public assets and continuity by stable IDs; inventory reserialized as v3.2.",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "winner:person-or-team-that-wins",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "6068449fbac1c56e817e13141fc162404cdd4fb7431c25a534dbe6bb260685a8",
+      "after": {
+        "sentence": "The ___ thanked the other finalists after receiving first prize.",
+        "translation": "冠軍領了第一名的獎後，向其他決賽選手致謝。",
+        "reason": "領到第一名的獎，這裡指比賽的冠軍。",
+        "optionFeedback": [
+          [
+            "runner-up",
+            "亞軍",
+            "亞軍是第二名，不是領取第一名的人。"
+          ],
+          [
+            "spectator",
+            "觀眾",
+            "觀眾是來看比賽的人，不是獲得第一名的選手。"
+          ],
+          [
+            "sponsor",
+            "贊助者",
+            "贊助者提供資源給賽事，並非因此獲得第一名。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "withdraw:take-out-or-leave",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7c280fdb5ad2e147cd06dc6de9e073cef7695d958e49e59ec021231285c13d28",
+      "after": {
+        "sentence": "May I ___ fifty dollars from my account in cash at this ATM?",
+        "translation": "我可以用這台提款機從帳戶領五十美元現金嗎？",
+        "reason": "from my account 明示從自己的帳戶取出現金。",
+        "optionFeedback": [
+          [
+            "deposit",
+            "存入",
+            "存入是把現金放進帳戶，方向和題意相反。"
+          ],
+          [
+            "lend",
+            "借出",
+            "借出是把錢借給別人，不是拿自己帳戶裡的現金。"
+          ],
+          [
+            "withdraw",
+            "變得退縮；減少和別人接觸",
+            "此義是社交上退縮，不能指從提款機領出一筆錢。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "within:inside-a-limit",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "03e72d8582a894d1daf211a1c3007faf8dcdddeaaeffcf21e9ebfd33df9b117d",
+      "after": {
+        "sentence": "Finish the form ___ three days of receiving it; a fourth day is too late.",
+        "translation": "收到表格後三天內要填完，第四天就太遲了。",
+        "reason": "這裡限定最晚期限，收到後不得超過三天。",
+        "optionFeedback": [
+          [
+            "after",
+            "在…之後",
+            "在三天之後才完成會超過最晚期限。"
+          ],
+          [
+            "outside",
+            "超出",
+            "題目要在三天的範圍內完成，不是超出這個範圍。"
+          ],
+          [
+            "throughout",
+            "在整段時間內",
+            "throughout 指整段時間持續做某事，題目只要求在期限內填完。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wood:material-from-trees",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3e68567ccd9a904b540aec94acc0bbb512c1d172b2433fac2b3b9fc69d7fecc6",
+      "after": {
+        "sentence": "The toy was carved from a piece of ___ cut from a fallen pine branch.",
+        "translation": "這個玩具是用一塊木頭雕成的，木頭是從掉落的松樹枝上切下來的。",
+        "reason": "原料直接從松樹枝切下，因此是木材。",
+        "optionFeedback": [
+          [
+            "clay",
+            "黏土",
+            "黏土不是從松樹枝切下來的材料。"
+          ],
+          [
+            "steel",
+            "鋼",
+            "鋼可以製成玩具，但樹枝不是鋼材的來源。"
+          ],
+          [
+            "wax",
+            "蠟",
+            "蠟可以雕刻，但直接從松枝切下來的這一塊是木頭。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "would:conditional-or-polite-modal",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "fff2aa9f8323f4d33c8297fa3fb04481f6676078d22d10250004fc8a788a3189",
+      "after": {
+        "sentence": "___ you open the door for me now, please? My hands are full.",
+        "translation": "我兩手都拿著東西，可以請你現在幫我開門嗎？",
+        "reason": "Would you ...? 可用來提出委婉的當下請求。",
+        "optionFeedback": [
+          [
+            "did",
+            "過去做了",
+            "Did you ...? 是在確認過去是否做過，不是在請對方現在開門。"
+          ],
+          [
+            "has",
+            "有；已經",
+            "主詞是 you，且此處要提出請求，不能用 Has you open。"
+          ],
+          [
+            "were",
+            "是（過去式）",
+            "Were you 後不能直接接原形 open，也不是此處的委婉請求句型。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wrong:in-an-incorrect-way",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ac6cab4fa61b57d747a1e703a8f11f14b27ff58ca3007566887170b63e951979",
+      "after": {
+        "sentence": "I spelled your name ___: I left out the final letter.",
+        "translation": "我把你的名字拼錯了，漏掉了最後一個字母。",
+        "reason": "漏掉最後一個字母，表示拼寫不正確；wrong 在這裡作副詞，修飾 spelled。",
+        "optionFeedback": [
+          [
+            "clearly",
+            "清楚地",
+            "字寫得清不清楚無關，問題是拼法少了一個字母。"
+          ],
+          [
+            "correctly",
+            "正確地",
+            "漏了一個字母，不是拼得正確。"
+          ],
+          [
+            "wrong",
+            "不公的事；錯待他人的事",
+            "此義是不公的事，是名詞；空格要填修飾 spelled 的副詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "draw:take-money-from-an-account",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "bff385f8d9d7fd48fe17e655560a3a34768344a2ca42c9d94274c913c1005baf",
+      "after": {
+        "sentence": "You can ___ cash from your account at this branch; just show the teller your debit card and say how much you need.",
+        "translation": "你可以在這間分行從帳戶提領現金，只要出示簽帳金融卡，再跟櫃員說要領多少。",
+        "reason": "現金是從帳戶裡領出來。",
+        "optionFeedback": [
+          [
+            "deposit",
+            "存入",
+            "存款是把錢放進帳戶，不是把現金領出來。"
+          ],
+          [
+            "owe",
+            "欠",
+            "owe 指欠錢，題目說的是向櫃員提領。"
+          ],
+          [
+            "draw",
+            "畫；描繪",
+            "draw 也能表示畫圖，但這裡是從銀行帳戶取出現金。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "drop:stop-participating-or-remove",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "deeb59cbce46e8bdda44fc1a28d299fe339a67c457664971eb513eace94a216c",
+      "after": {
+        "sentence": "I might ___ algebra this term and take it next year instead; I'll ask the adviser to remove it from my schedule.",
+        "translation": "我這學期可能會先退選代數，留到明年再修。我會請指導老師把這門課從課表移除。",
+        "reason": "把本學期的代數從課表移掉，等明年再修，就是退選。",
+        "optionFeedback": [
+          [
+            "audit",
+            "旁聽",
+            "旁聽仍會到課堂聽講，不等於請人移除本學期的課。"
+          ],
+          [
+            "teach",
+            "教授",
+            "說話者把代數留到明年再修，不是擔任代數老師。"
+          ],
+          [
+            "drop",
+            "落下；下降；使掉落",
+            "不是有東西落下；說話者要取消當學期的修課。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "press:device-for-compressing-or-printing",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4e6629a2b5eb91824e88ba5fb25bfef0ded41a94f497350f71fd8d9c1d7cb1c0",
+      "after": {
+        "sentence": "This cast-iron ___ squeezes juice from pears.",
+        "translation": "這台鑄鐵壓榨機能從梨子榨汁。",
+        "reason": "這台鑄鐵器具用壓力把梨子榨成汁，是壓榨機，不是印刷用途。",
+        "optionFeedback": [
+          [
+            "kiln",
+            "窯",
+            "窯爐靠加熱，不是靠壓力榨汁。"
+          ],
+          [
+            "winch",
+            "絞盤",
+            "絞盤用來拉動重物，不會擠出梨汁。"
+          ],
+          [
+            "press",
+            "新聞媒體；新聞界",
+            "這裡不是新聞媒體，題幹在說一台會壓出果汁的機器。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "run:flows-or-extends",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "1f0605b499e9f792b53aadcbb3a4b1edd463e61f9413e04778018d28fd9d8e84",
+      "after": {
+        "sentence": "We watched the water ___ through the canals beside the footpath, flowing steadily toward the harbor.",
+        "translation": "我們看著水流經步道旁的運河，緩緩朝港口流去。",
+        "reason": "水沿運河朝港口流動，run 在這裡是流動，不是營運。",
+        "optionFeedback": [
+          [
+            "evaporate",
+            "蒸發",
+            "蒸發表示水變水氣，這裡的水沿運河流向港口。"
+          ],
+          [
+            "freeze",
+            "結冰",
+            "結冰會使水變成固體；題目說它一直朝港口流。"
+          ],
+          [
+            "run",
+            "經營；運行；運作",
+            "題目主詞是流動的水，不是有人經營運河或機器在運作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "watch:guard-duty-or-duty-period",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "73fa45a9f0813ddfd0fd060b96e665edb075695434aecc8dd061c4123133cdf4",
+      "after": {
+        "sentence": "I was on ___ at the gate, looking out for anyone approaching, when the bell rang.",
+        "translation": "鐘響時我正在大門口值勤，留意有沒有人靠近。",
+        "reason": "留意有沒有人接近大門，指正在值勤守望。",
+        "optionFeedback": [
+          [
+            "leave",
+            "休假",
+            "leave 是放假，不必在大門口值勤。"
+          ],
+          [
+            "parade",
+            "遊行",
+            "parade 是遊行，題目說一個人在門口警戒。"
+          ],
+          [
+            "watch",
+            "巡守人員；被指派警戒的一班人",
+            "on watch 指正在執行守望勤務，不是指警戒的一班人。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "board:get-on-transport",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "7885286054fe701840279033d00556831306830b19476d55bfd5c1c2f03dd808",
+      "after": {
+        "sentence": "Passengers waiting at the harbor may ___ the ferry now; please have your tickets ready.",
+        "translation": "在港口等候的旅客現在可以登船了，請備妥船票。",
+        "reason": "旅客持船票登上渡輪；board 在這裡是登上交通工具。",
+        "optionFeedback": [
+          [
+            "pilot",
+            "駕駛",
+            "pilot 指駕駛或領航；旅客只是在登船。"
+          ],
+          [
+            "unload",
+            "卸貨",
+            "unload 指卸下物品，不是持票上船。"
+          ],
+          [
+            "board",
+            "委員會；董事會",
+            "這裡是登上渡輪的動作，不是召開董事會或委員會。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "face:flat-surface-of-an-object",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "66f89e45325b362fda4dd1d1c9a7946170cc738b1b47cb5c7630ec724e2346e4",
+      "after": {
+        "sentence": "A scratch runs across the numbered ___ of the clock, from the twelve down to the six.",
+        "translation": "時鐘上有刻度的鐘面被刮了一道，刮痕從十二一路延伸到六。",
+        "reason": "刮痕經過有數字刻度的整個正面；face 在這裡指鐘面。",
+        "optionFeedback": [
+          [
+            "edge",
+            "邊線",
+            "edge 是鐘面的邊緣，而不指整個顯示時間的正面。"
+          ],
+          [
+            "corner",
+            "角",
+            "corner 指角落；題中說的是鐘面本身。"
+          ],
+          [
+            "face",
+            "臉；面孔",
+            "另一個 face 指臉孔，不是時鐘上有刻度的表面。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fair:light-colored",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "82eebe0c01cc889c003e5b763a6dc9fc42cf8fae8d9435d6559504db99e33c34",
+      "after": {
+        "sentence": "The boy had ___ hair, almost blond, as a toddler.",
+        "translation": "男孩幼時的頭髮顏色很淺，接近金色。",
+        "reason": "almost blond 表示接近金髮，所以這裡形容頭髮的顏色淺。",
+        "optionFeedback": [
+          [
+            "rough",
+            "粗糙的",
+            "rough 指髮絲粗糙，不說顏色。"
+          ],
+          [
+            "dry",
+            "乾燥的",
+            "dry 指髮絲乾燥，不說髮色。"
+          ],
+          [
+            "fair",
+            "公平的；合理的",
+            "另一個 fair 指處事公平，無法形容頭髮接近金色。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lead:scoring-advantage",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "c52775f6325aaa7f4101b02d8278208e8b01c8b15ef25228c89f1a4bf5823f68",
+      "after": {
+        "sentence": "We had been ahead by six points, but two quick goals cost us the ___.",
+        "translation": "我們原本領先六分，但對方很快連續進球，我們就失去了領先。",
+        "reason": "原本分數比較高，後來不再領先；lead 指這項分數優勢。",
+        "optionFeedback": [
+          [
+            "tie",
+            "平手",
+            "tie 指兩隊同分，不是本來比對手多分。"
+          ],
+          [
+            "deficit",
+            "落後分差",
+            "deficit 是落後的分差，和原本領先相反。"
+          ],
+          [
+            "lead",
+            "引導；帶領",
+            "另一個 lead 是帶領的動詞，此處 the 後要填一個比分狀態。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "match:equally-capable-person",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "fcbbe5e05eddda338b2d0a735d4cf4d75cbce9ec489dda10c310a5686200eb90",
+      "after": {
+        "sentence": "Our novice was no ___ for the champion.",
+        "translation": "我們的新手不是冠軍的對手。",
+        "reason": "no match for 表示實力差距大，新手不能與冠軍抗衡。",
+        "optionFeedback": [
+          [
+            "referee",
+            "裁判",
+            "referee 是裁判，並不是用來說新手的實力比不上冠軍。"
+          ],
+          [
+            "spectator",
+            "觀眾",
+            "spectator 指觀看比賽的人，此處比較的是新手與冠軍的實力。"
+          ],
+          [
+            "match",
+            "比賽；一場競賽",
+            "另一個 match 指一場比賽；no match for 說某人無法匹敵，不是說沒有舉辦比賽。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "root:mathematical-value",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "db69b7fe42010e64a97d1356b73da41c891a7f9977d7dd60af3be50bb399d14a",
+      "after": {
+        "sentence": "The square ___ of twenty-five is five.",
+        "translation": "二十五的平方根是五。",
+        "reason": "五乘五等於二十五，從二次方反推的正數五就是二十五的平方根。",
+        "optionFeedback": [
+          [
+            "divisor",
+            "因數",
+            "divisor 可以指因數，雖然五也能整除二十五，但不是 square ___ 所指的方根。"
+          ],
+          [
+            "power",
+            "冪",
+            "power 指乘方；五的二次方是二十五，而題目是從二十五反推五。"
+          ],
+          [
+            "root",
+            "字根；詞根",
+            "另一個 root 指構詞的字根，不用於數學上的平方根。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slip:pass-or-move-quietly",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8d47c9447f7951c59acf09e12d283d68983b79b99d7b978672fbb48a7a6069c6",
+      "after": {
+        "sentence": "Not wanting anyone to notice, he tried to ___ out of the room without making a sound.",
+        "translation": "他不想引起注意，試著安靜地溜出房間。",
+        "reason": "slip out 指悄悄離開；題目強調不發出聲音、不讓人注意。",
+        "optionFeedback": [
+          [
+            "march",
+            "踏步前進",
+            "march 是有節奏地踏步前進，沒有不驚動他人的意思。"
+          ],
+          [
+            "stomp",
+            "重踩",
+            "stomp 指重重踩踏，與悄悄離開相反。"
+          ],
+          [
+            "slip",
+            "滑倒；打滑；滑落",
+            "另一個 slip 指滑倒或滑落；題目說人想離開，不是失足。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bond:join-or-develop-a-connection",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "d63e0d6fae970e2e41ccb4c5a353362b4cf5b1fa975613f748c33e8ca49757fd",
+      "after": {
+        "sentence": "During orientation, the new students began to ___ by sharing personal stories and discovering interests they had in common.",
+        "translation": "迎新活動中，新生分享彼此的故事，也發現大家有共同的興趣，於是慢慢熟絡起來。",
+        "reason": "分享經歷、發現共同興趣，讓彼此建立感情。",
+        "optionFeedback": [
+          [
+            "quarrel",
+            "吵架",
+            "題目描述互相了解，不是發生爭吵"
+          ],
+          [
+            "compete",
+            "競爭",
+            "新生沒有爭取名次或任何有限的資源"
+          ],
+          [
+            "withdraw",
+            "退出",
+            "大家主動交流，不是離開小組"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cast:hard-support-for-a-broken-bone",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "18878913a8a2da8cc9e60c55cbd01540ed929a42f19f1265ed9053ba252f5623",
+      "after": {
+        "sentence": "After the fracture, the doctor molded a hard ___ around his forearm to keep the broken bone still.",
+        "translation": "手臂骨折後，醫師在他的前臂打上硬式石膏，把斷骨固定住。",
+        "reason": "硬式固定具沿前臂塑形，讓骨折處保持不動。",
+        "optionFeedback": [
+          [
+            "sling",
+            "吊帶",
+            "吊帶托住手臂，並不是沿著前臂塑形的硬式固定具"
+          ],
+          [
+            "blanket",
+            "毯子",
+            "毯子保暖，不能固定斷骨"
+          ],
+          [
+            "glove",
+            "手套",
+            "手套穿在手上，不會沿著前臂塑形固定骨折"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cash:exchange-a-check-for-money",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "82834ac7e3f99797763829803609692c059efd0bca7af8085b06f0b737780b3e",
+      "after": {
+        "sentence": "At the counter I asked the teller to ___ this check and give me the full amount in banknotes.",
+        "translation": "我在櫃檯請行員把這張支票兌現，全部換成紙鈔給我。",
+        "reason": "將支票換成手上可用的現金，就是兌現。",
+        "optionFeedback": [
+          [
+            "deposit",
+            "存入",
+            "存入帳戶不等於當場拿到紙鈔"
+          ],
+          [
+            "cancel",
+            "取消",
+            "取消支票不會領到票面金額"
+          ],
+          [
+            "mail",
+            "郵寄",
+            "郵寄支票不是在櫃檯換成現金"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bill:send-a-request-for-payment",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "45e4504e415e43a9014e7ad1ed6b6cf1a3616d1c3e2d036fa0a60db775a87f02",
+      "after": {
+        "sentence": "The plumber will ___ me for parts and labor by sending an invoice after the job is done.",
+        "translation": "水管工完工後會寄帳單給我，向我請款，內容包括零件和工資。",
+        "reason": "水管工寄帳單要求顧客付款，是向顧客請款。",
+        "optionFeedback": [
+          [
+            "pay",
+            "支付",
+            "支付是工人把錢給我；題目是工人向我收錢"
+          ],
+          [
+            "reimburse",
+            "補償費用給",
+            "補償是把先前支出的錢補給我；題目沒說我代墊費用"
+          ],
+          [
+            "thank",
+            "道謝",
+            "道謝不會向顧客要求支付零件費或工資"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "check:mark-a-box",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b3dfedae65bdce64da262d50724eeb9ca6d870f488d9ea5e721efc7df07f8adb",
+      "after": {
+        "sentence": "To select a date, ___ one box by putting a small tick inside it.",
+        "translation": "要選日期，請在一個方格裡打勾。",
+        "reason": "用小勾標記方格，表示選定該日期。",
+        "optionFeedback": [
+          [
+            "erase",
+            "擦除",
+            "擦除是去掉標記，不是新增勾號"
+          ],
+          [
+            "highlight",
+            "用色彩標亮",
+            "用顏色標記方格不等於在格內打勾"
+          ],
+          [
+            "cross out",
+            "劃掉",
+            "劃掉表示刪除選項，題目要標示選中的日期"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "balance:physical-stability",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "880393f416e3799489a82787c002dcc3b088602ca24b52545012bc977f7d1326",
+      "after": {
+        "sentence": "When the bus braked sharply, I nearly lost my ___ and grabbed the rail before I fell.",
+        "translation": "公車突然煞車，我差點失去平衡，跌倒前趕緊抓住扶手。",
+        "reason": "抓扶手以免跌倒，描述的是身體的平衡。",
+        "optionFeedback": [
+          [
+            "seat",
+            "座位",
+            "線索是快要跌倒，不是座位被人占走"
+          ],
+          [
+            "ticket",
+            "票券",
+            "抓扶手避免摔倒，沒有遺失票券"
+          ],
+          [
+            "pace",
+            "步調",
+            "煞車讓人差點站不穩，不是在描述走路的速度"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compound:enclosed-group-of-buildings",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "42ad17a3ef2493c757676ba9cbf4c93e8f88a932c15b3eb73bee81bb7dd8f426",
+      "after": {
+        "sentence": "At the gate of the embassy ___, guards checked our passes before letting us into the walled grounds that housed its offices and staff apartments.",
+        "translation": "大使館的辦公室和員工宿舍都在同一座有圍牆的院區內。警衛在大門口查驗我們的通行證後，才放我們進去。",
+        "reason": "有圍牆的同一塊地上包含辦公樓與宿舍，因此這裡指大使館院區。",
+        "optionFeedback": [
+          [
+            "corridor",
+            "走廊",
+            "走廊是建物內的通道，不能指辦公室與宿舍共用的整座圍地。"
+          ],
+          [
+            "shelf",
+            "架子",
+            "架子用來放物品，並不是警衛在大門管制的建築群。"
+          ],
+          [
+            "attic",
+            "閣樓",
+            "閣樓在一棟建物的屋頂下，不包括圍牆內的多棟辦公室和宿舍。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cover:report-on-an-event",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "0e8e4531143951d39d87673382dadff25df105676376e2dc3f924dc5d1f53f96",
+      "after": {
+        "sentence": "A local journalist will ___ the opening of the new theater by interviewing audience members and filing a story for the evening paper.",
+        "translation": "當地記者會訪問觀眾，並為晚報交稿，報導新劇院開幕。",
+        "reason": "訪問觀眾並為晚報交稿是在採訪報導，不是負責開幕活動本身。",
+        "optionFeedback": [
+          [
+            "chair",
+            "主持",
+            "主持開幕要帶領活動流程，但這裡記者的工作是訪談和交稿。"
+          ],
+          [
+            "cancel",
+            "取消",
+            "取消會讓開幕不舉行；這位記者要到場採訪開幕。"
+          ],
+          [
+            "postpone",
+            "延期",
+            "延期是改到較晚日期；句子在說如何把開幕採訪寫成晚報報導。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cut:reduce-an-amount",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "3349477726766d27fa019006976da3bcf1af8eb9c12ff57facb326e0aeb426ed",
+      "after": {
+        "sentence": "To lower its electricity bill this winter, the school had to ___ energy use by turning off lights in empty rooms.",
+        "translation": "為了降低今年冬天的電費，學校得關掉空教室的燈，減少用電。",
+        "reason": "關掉沒人在用的燈是為了讓用電量降低。",
+        "optionFeedback": [
+          [
+            "double",
+            "加倍",
+            "用電量加倍會讓原來的用電更多，與關燈節省電費相反。"
+          ],
+          [
+            "increase",
+            "增加",
+            "增加用電與空教室關燈的措施及省錢目的不符。"
+          ],
+          [
+            "extend",
+            "延長",
+            "延長用來描述時間；這裡要減少的是用掉的電量。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deposit:put-money-into-an-account",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "4e923f942ef20c94113a27b3a24eb833ab0ba2d324ee4f35d190261cd941cde5",
+      "after": {
+        "sentence": "To add the cash to your account balance, you can ___ it at the branch near the station.",
+        "translation": "如果要讓這筆現金進到你的帳戶，可以到車站附近的分行存入。",
+        "reason": "要讓現金進到帳戶並提高餘額，應使用 deposit。",
+        "optionFeedback": [
+          [
+            "withdraw",
+            "提領",
+            "提領會把款項從帳戶領出，餘額反而減少。"
+          ],
+          [
+            "spend",
+            "花費",
+            "花掉現金不會把這筆錢加進自己的帳戶。"
+          ],
+          [
+            "hide",
+            "藏起",
+            "把現金藏起來不會讓分行把錢記入帳戶。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "back:support-a-person-or-proposal",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "ec642cdc4041ae36b21c442794c0ba53106665e629523041cf7ccb6537d594ae",
+      "after": {
+        "sentence": "The association agreed to ___ our plan for a safer crossing by signing a letter of support and helping pay for the signs.",
+        "translation": "協會同意簽署支持信並分攤告示牌費用，支持我們改善行人穿越道安全的計畫。",
+        "reason": "協會用支持信與分攤費用表明站在計畫這一邊。",
+        "optionFeedback": [
+          [
+            "oppose",
+            "反對",
+            "反對是站在計畫的對立面；簽支持信正好相反。"
+          ],
+          [
+            "reject",
+            "否決",
+            "否決會使計畫無法通過，並不是同意出錢協助。"
+          ],
+          [
+            "block",
+            "阻擋",
+            "阻擋是設法不讓計畫推動；分擔告示牌費用是在促成計畫。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "head:leading-position-or-top",
+      "context": 0,
+      "mode": "cloze",
+      "beforeHash": "0a5bbb75ae868db1efb845017de275f88e73b331cec06fb86cc0c6ec89de15ef",
+      "after": {
+        "sentence": "At the ___ of the long dinner table, the host sat alone at the end facing all the guests and raised a glass to welcome them.",
+        "translation": "主人獨自坐在長餐桌一端的主位，面向所有賓客，舉杯歡迎大家。",
+        "reason": "主人面向賓客坐在長桌一端的主位，就是 at the head of the table。",
+        "optionFeedback": [
+          [
+            "foot",
+            "底部",
+            "餐桌的底部不是在桌的一端面向賓客的主位。"
+          ],
+          [
+            "middle",
+            "中間",
+            "中間是桌子的中段；主人明確坐在長桌的一端。"
+          ],
+          [
+            "back",
+            "後面",
+            "桌後方不是餐桌主位的說法；句子指出主人是面對所有賓客坐在長桌的一端。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lift:ride-in-someone-elses-car",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "cee95cff905993fbc1978169f4e675b38e3a7bc70c505b97c3069b17d056a3ad",
+      "after": {
+        "sentence": "I’m driving to campus after lunch and have an empty seat. I can give you a ___ if you want to come along.",
+        "translation": "午餐後我要開車去學校，車上還有空位。你想一起去的話，我可以載你一程。",
+        "reason": "說話的人要開車前往，並願意讓對方上車同行。",
+        "optionFeedback": [
+          [
+            "fare",
+            "車資",
+            "車資是搭乘費用，題目說的是讓對方搭自己的車。"
+          ],
+          [
+            "ticket",
+            "車票",
+            "車票是乘車憑證，不是把空位讓對方坐。"
+          ],
+          [
+            "map",
+            "地圖",
+            "地圖可以指路，但這裡是說親自開車載對方。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "abstract:short-summary-of-a-research-paper",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "9788bc1a04995f92b17a6bc23292f26928df083aa21ec7ebbcb9228829e733c8",
+      "after": {
+        "sentence": "Before each article, the journal prints an ___ that sums up the study’s purpose, methods, and findings in one paragraph.",
+        "translation": "期刊在每篇文章前刊登一段摘要，簡述研究的目的、方法和結果。",
+        "reason": "一段文字概述整篇研究的重點，就是摘要。",
+        "optionFeedback": [
+          [
+            "bibliography",
+            "參考文獻表",
+            "參考文獻表列出引用的資料，不概述本研究的方法與結果。"
+          ],
+          [
+            "appendix",
+            "附錄",
+            "附錄提供補充材料，不是篇首的整體概述。"
+          ],
+          [
+            "footnote",
+            "註腳",
+            "註腳針對個別內容作補充，不概述整項研究。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "atmosphere:gases-around-a-planet",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "8fea5fa8ea2c45767258876816b7a9d336a88a16218dbf5ad7195b9f5584552a",
+      "after": {
+        "sentence": "Mars has a thin ___ compared with Earth: it is surrounded by a much less dense layer of gas.",
+        "translation": "跟地球比起來，火星的大氣層很稀薄：包圍火星的氣體層密度低得多。",
+        "reason": "包圍行星的一層氣體稱為大氣層。",
+        "optionFeedback": [
+          [
+            "surface",
+            "表面",
+            "表面是行星外側的界面，不是它周圍的氣體層。"
+          ],
+          [
+            "crust",
+            "地殼",
+            "地殼是行星的固態外層，不是氣體。"
+          ],
+          [
+            "mountain range",
+            "山脈",
+            "山脈是一連串山地，不會包覆整顆行星。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "boot:start-a-computer",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "b6dc6cbb19b1ef869c46c6acb88614eb9a5fae450ff43e4cf7eee9709218a3a3",
+      "after": {
+        "sentence": "The laptop won’t ___ after the update. It is off, and pressing the power button never gets the system to start.",
+        "translation": "更新後筆電無法開機。電腦目前是關著的，按開機鍵也沒辦法啟動系統。",
+        "reason": "電腦已關機，問題是按開機鍵也無法啟動。",
+        "optionFeedback": [
+          [
+            "shut down",
+            "關機",
+            "電腦本來就關著，不是無法關機。"
+          ],
+          [
+            "unplug",
+            "拔電源",
+            "拔掉電源不會把目前關著的系統啟動。"
+          ],
+          [
+            "lock",
+            "鎖定",
+            "鎖定是限制存取，題目是連系統都沒辦法啟動。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hear:listen-to-legal-case",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "17bb9550a7e40cbf6233c4e46473030e9ad2fcaa00c7d0b81f0e2038246e8d23",
+      "after": {
+        "sentence": "The court will ___ the appeal next month, letting lawyers for both sides present their arguments before any ruling is made.",
+        "translation": "法院下個月會開庭審理上訴，讓雙方律師在裁決前陳述理由。",
+        "reason": "法院先聽取雙方律師陳述，再作裁決；此處 hear 指審理。",
+        "optionFeedback": [
+          [
+            "overrule",
+            "否決",
+            "否決已是作出決定，題目說的是裁決前先聽雙方說法。"
+          ],
+          [
+            "appoint",
+            "指派",
+            "指派通常是指定人員或職務，不是法院審理上訴。"
+          ],
+          [
+            "adjourn",
+            "休庭",
+            "休庭或延後與安排雙方律師當庭陳述不同。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "joint:piece-of-meat-for-roasting",
+      "context": 0,
+      "mode": "meaning",
+      "beforeHash": "516c66bbd59cf8fbd2c5a2f3486ae9dc2011752f57a05a07aef39b9075c70ba5",
+      "after": {
+        "sentence": "He bought a whole ___ of pork to roast and carve into portions for six guests.",
+        "translation": "他買了一大整塊豬肉，準備烤好再切分給六位客人。",
+        "reason": "要整塊烤熟後再切分，是英式用法 a joint of pork。",
+        "optionFeedback": [
+          [
+            "slice",
+            "薄片",
+            "薄片已切好，不是一大整塊烤熟後才切。"
+          ],
+          [
+            "drop",
+            "一滴",
+            "一滴用於液體，不是供六人吃的整塊肉。"
+          ],
+          [
+            "crumb",
+            "小碎屑",
+            "小碎屑不是可以整塊烤熟再切分的豬肉。"
+          ]
+        ]
+      }
+    }
+  ]
+}
