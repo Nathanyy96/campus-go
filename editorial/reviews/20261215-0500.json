@@ -1,0 +1,791 @@
+{
+  "scheduled": "2026-12-15T05:00:00Z",
+  "base": "a7022dc0f406be4e1e675da96be085694b2b2c98",
+  "intake": 87,
+  "accepted": 84,
+  "amended": 53,
+  "hold": 3,
+  "counts": [
+    {
+      "entrySlot": "0244",
+      "questionSlot": "0300",
+      "entryCommit": "0f2705c0112954098c3f7560b469155b2a878228",
+      "questionCommit": "d0d6e4f2d81d60cf8105fade977b4eb517f9375f",
+      "entrySHA256": "17471d67f60be2936912eef6fe5ae6dd4f5edee2087c4857b49c8ffc685a9b2e",
+      "questionSHA256": "13f065bb01517bf7ed2e1230042f3217df99b545e8a38ca2f7d4f36fc368a412",
+      "intake": 25,
+      "accepted": 23,
+      "held": 2,
+      "amended": 11,
+      "unchanged": 12,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0500-0300.json",
+        "editorial/questions/qa-approved-20261215-0500-0300.json"
+      ]
+    },
+    {
+      "entrySlot": "0314",
+      "questionSlot": "0330",
+      "entryCommit": "db78e577dbe64b9049c19894013f89c3d4f05796",
+      "questionCommit": "73cfedb289ecc7bb24d23e62c0d93641e5d1edab",
+      "entrySHA256": "745d70adb803529b47792921295d409d9671e8f389dd2df737cce2b6f14e4072",
+      "questionSHA256": "3f7175e008d2e595a17ab720a3b4da9caae940ae483b9325e633f7a7998d8201",
+      "intake": 19,
+      "accepted": 19,
+      "held": 0,
+      "amended": 12,
+      "unchanged": 7,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0500-0330.json",
+        "editorial/questions/qa-approved-20261215-0500-0330.json"
+      ]
+    },
+    {
+      "entrySlot": "0344",
+      "questionSlot": "0400",
+      "entryCommit": "591ea2ab6f1f9c2a8249b2537350048e907bfdf6",
+      "questionCommit": "5e29ad71c18dfa4e0ed24c002652c2f3e5d74d31",
+      "entrySHA256": "e893d702932106491d1a0817fe054b57118849dbc35ff4715c64cd22028b4bfe",
+      "questionSHA256": "86f9b4a76509da5321e577672204e6d4ba83a259d7baccba21389a9834d8cf38",
+      "intake": 28,
+      "accepted": 28,
+      "held": 0,
+      "amended": 19,
+      "unchanged": 9,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0500-0400.json",
+        "editorial/questions/qa-approved-20261215-0500-0400.json"
+      ]
+    },
+    {
+      "entrySlot": "0414",
+      "questionSlot": "0430",
+      "entryCommit": "cd85e4881863543863273046527d095b44ac05cd",
+      "questionCommit": "ba38788c3689ff43edf162f0289dddfa60c004ec",
+      "entrySHA256": "ef5d8c765e4eed76af6e730e6a6537beeb4536e28c21eba788e7f3778ec1d015",
+      "questionSHA256": "b22fae8c63e471a47a4935984f280e185f3466c28da2d513370d386147c9f205",
+      "intake": 15,
+      "accepted": 14,
+      "held": 1,
+      "amended": 11,
+      "unchanged": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0500-0430.json",
+        "editorial/questions/qa-approved-20261215-0500-0430.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "paper towel holder:stand-or-mount-for-roll-of-paper-towels",
+      "pairId": "paper-towel-holder-stand-or-mount-for-roll-of-paper-towels-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "中心桿與紙捲用途明確；阿公中文自然"
+    },
+    {
+      "senseId": "blocking rehearsal:rehearsal-for-planning-actor-movement",
+      "pairId": "blocking-rehearsal-rehearsal-for-planning-actor-movement-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "補明走位專用排練，避免帶妝彩排也會走位"
+    },
+    {
+      "senseId": "script supervisor:film-crew-member-tracking-continuity",
+      "pairId": "script-supervisor-film-crew-member-tracking-continuity-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "花瓶原本位置不能自相矛盾；另一題雨傘手別保留"
+    },
+    {
+      "senseId": "hair and makeup:styling-service-for-performers-before-show-or-filming",
+      "pairId": "hair-and-makeup-styling-service-for-performers-before-show-or-filming-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "短例以正在梳化自然；臉頰畫疤與瀏海補妝各清楚"
+    },
+    {
+      "senseId": "walk-on role:very-small-acting-role-usually-with-no-dialogue",
+      "pairId": "walk-on-role-very-small-acting-role-usually-with-no-dialogue-20261215-0300",
+      "source": "0300",
+      "status": "hold",
+      "decision": "hold",
+      "reason": "既有 bit part 訓練相同短角色；walk-on 的無台詞例宜補入同卡區分"
+    },
+    {
+      "senseId": "off mic:away-from-a-live-microphone",
+      "pairId": "off-mic-away-from-a-live-microphone-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "修正發音與姓名的解說落差；兩題都排除透過麥克風"
+    },
+    {
+      "senseId": "throw your voice:make-voice-seem-to-come-from-elsewhere",
+      "pairId": "throw-your-voice-make-voice-seem-to-come-from-elsewhere-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "現場發聲改變聽感而非播放錄音；補強現場線索"
+    },
+    {
+      "senseId": "cup sleeve:insulating-cardboard-band-around-cup",
+      "pairId": "cup-sleeve-insulating-cardboard-band-around-cup-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "熱飲杯身隔熱與杯口、杯底區別明確"
+    },
+    {
+      "senseId": "napkin dispenser:container-that-dispenses-paper-napkins",
+      "pairId": "napkin-dispenser-container-that-dispenses-paper-napkins-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "用餐擦下巴及抽出一張足以指餐巾紙盒"
+    },
+    {
+      "senseId": "soap dish:tray-for-bar-soap",
+      "pairId": "soap-dish-tray-for-bar-soap-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "整塊肥皂排除按壓給皂，兩題均有實物提示"
+    },
+    {
+      "senseId": "chair leg:one-of-the-supports-under-a-chair",
+      "pairId": "chair-leg-one-of-the-supports-under-a-chair-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "短腳墊硬紙板及裂痕近地板，各自清楚"
+    },
+    {
+      "senseId": "cord organizer:device-that-keeps-cables-neatly-grouped",
+      "pairId": "cord-organizer-device-that-keeps-cables-neatly-grouped-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "理線槽與防纏繞都不是供電"
+    },
+    {
+      "senseId": "hand dryer:machine-that-blows-air-to-dry-hands",
+      "pairId": "hand-dryer-machine-that-blows-air-to-dry-hands-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "紙巾替代及暖風供乾手皆清楚"
+    },
+    {
+      "senseId": "rubber spatula:flexible-kitchen-scraper-for-mixing-or-scraping",
+      "pairId": "rubber-spatula-flexible-kitchen-scraper-for-mixing-or-scraping-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "先刮起麵糊再覆回藍莓，原譯翻拌過不自然"
+    },
+    {
+      "senseId": "drain plug:removable-piece-that-blocks-a-drain",
+      "pairId": "drain-plug-removable-piece-that-blocks-a-drain-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "容器孔塞拔出就排水；範圍較既有 sink plug 廣，桶槽並列"
+    },
+    {
+      "senseId": "thread spool:cylinder-that-holds-sewing-thread",
+      "pairId": "thread-spool-cylinder-that-holds-sewing-thread-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "線軸是本體；舊 spool of thread 是含線的一卷，保留線軸桿的功能區分"
+    },
+    {
+      "senseId": "muted colors:soft-colors-with-low-intensity",
+      "pairId": "muted-colors-soft-colors-with-low-intensity-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "改灰藍色更近 dusty blues；低彩度不一定高亮"
+    },
+    {
+      "senseId": "picture lock:stage-when-film-edit-no-longer-changes",
+      "pairId": "picture-lock-stage-when-film-edit-no-longer-changes-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "定剪後的配樂與字幕時間，各示剪接不得再變"
+    },
+    {
+      "senseId": "sugar packet:small-paper-packet-containing-one-serving-of-sugar",
+      "pairId": "sugar-packet-small-paper-packet-containing-one-serving-of-sugar-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "不用糖不足以排除旁放茶包或紙巾；兩模式需糖粒線索"
+    },
+    {
+      "senseId": "spice jar:small-jar-for-storing-a-spice",
+      "pairId": "spice-jar-small-jar-for-storing-a-spice-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "肉桂丁香粉與紅椒，均是少量調味收納"
+    },
+    {
+      "senseId": "tissue box cover:decorative-cover-that-fits-over-a-tissue-box",
+      "pairId": "tissue-box-cover-decorative-cover-that-fits-over-a-tissue-box-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "加真正抽面紙用途，避免普通木盒也裝得下；中文改重複"
+    },
+    {
+      "senseId": "do a lap:make-one-complete-circuit-of-a-course-or-area",
+      "pairId": "do-a-lap-make-one-complete-circuit-of-a-course-or-area-20261215-0300",
+      "source": "0300",
+      "status": "hold",
+      "decision": "hold",
+      "reason": "核准已有 run a lap；跑道場景同核心，繞湖可加原卡"
+    },
+    {
+      "senseId": "morning rush:busy-period-in-the-morning",
+      "pairId": "morning-rush-busy-period-in-the-morning-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "此義涵蓋店內尖峰，不是既有 rush hour 的交通專義；修中文冗詞"
+    },
+    {
+      "senseId": "have two left feet:be-clumsy-when-dancing",
+      "pairId": "have-two-left-feet-be-clumsy-when-dancing-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "指出無法掌握舞步，不是怯場、音感差"
+    },
+    {
+      "senseId": "cast photo:group-photograph-of-the-cast",
+      "pairId": "cast-photo-group-photograph-of-the-cast-20261215-0300",
+      "source": "0300",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "補共同合照必要線索，集合也能做試裝或打光"
+    },
+    {
+      "senseId": "pointed tip:narrow-sharp-end-of-an-object",
+      "pairId": "pointed-tip-narrow-sharp-end-of-an-object-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "細線語境可用一般筆尖；改為更自然表達，避免 fine hairlines 疊義及不自然的詞。"
+    },
+    {
+      "senseId": "tool belt:belt-with-pockets-for-carrying-tools",
+      "pairId": "tool-belt-belt-with-pockets-for-carrying-tools-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘逐扇門工作’及‘隨身就手’不是自然台灣表達。"
+    },
+    {
+      "senseId": "paper offcuts:small-pieces-left-after-paper-is-cut",
+      "pairId": "paper-offcuts-small-pieces-left-after-paper-is-cut-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "棄用生硬的‘裁紙剩料’當主要中文。offcuts 在此指裁剩紙片。"
+    },
+    {
+      "senseId": "patch kit:kit-of-materials-for-repairing-a-hole",
+      "pairId": "patch-kit-kit-of-materials-for-repairing-a-hole-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "錨定漏氣破洞與橡膠補片；與幫浦、氣嘴蓋、托盤分工明確。"
+    },
+    {
+      "senseId": "dust mask:mask-worn-to-reduce-breathing-in-dust",
+      "pairId": "dust-mask-mask-worn-to-reduce-breathing-in-dust-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "遮住口鼻也可能用毛巾，原意義題理由假定題幹未明說的專用裝備。"
+    },
+    {
+      "senseId": "rubber mallet:rubber-headed-tool-for-tapping-without-marring",
+      "pairId": "rubber-mallet-rubber-headed-tool-for-tapping-without-marring-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "鋼沖以敲擊沖件留下印記，不是 ‘以金屬尖頭壓印’ 的定義；題中重點是具柔軟槌頭。"
+    },
+    {
+      "senseId": "miter box:slotted-guide-for-sawing-at-set-angles",
+      "pairId": "miter-box-slotted-guide-for-sawing-at-set-angles-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "補美式 miter 與英式 mitre 的拼字別名；修正鋸切方向的譯文。"
+    },
+    {
+      "senseId": "corner clamp:clamp-that-holds-two-pieces-at-a-corner",
+      "pairId": "corner-clamp-clamp-that-holds-two-pieces-at-a-corner-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "鎖緊夾具令木料保持直角；兩題不把量測工具和固定工具混為一談。"
+    },
+    {
+      "senseId": "sanding sponge:flexible-abrasive-sponge-used-for-sanding",
+      "pairId": "sanding-sponge-flexible-abrasive-sponge-used-for-sanding-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘磨淡光澤’較生硬；改成台灣用語，保留柔軟貼合且表面有磨料的線索。"
+    },
+    {
+      "senseId": "drilling jig:fixture-that-positions-a-drill-for-repeatable-holes",
+      "pairId": "drilling-jig-fixture-that-positions-a-drill-for-repeatable-holes-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘定位鑽頭、方便重複鑽同樣孔位’可更自然。"
+    },
+    {
+      "senseId": "crosscut saw:saw-designed-to-cut-across-wood-grain",
+      "pairId": "crosscut-saw-saw-designed-to-cut-across-wood-grain-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "垂直木紋是明確線索，縱切鋸是有效且可排除的近義干擾。"
+    },
+    {
+      "senseId": "edge guide:adjustable-tool-guide-that-follows-an-edge",
+      "pairId": "edge-guide-adjustable-tool-guide-that-follows-an-edge-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "刀具等距沿板邊前進，是定位導具而非供電或集塵；兩題獨立。"
+    },
+    {
+      "senseId": "bench hook:workbench-aid-with-stops-that-holds-material-for-sawing",
+      "pairId": "bench-hook-workbench-aid-with-stops-that-holds-material-for-sawing-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘工作檯桌緣’重複，改為檯緣，保留兩道擋條與固定工件的概念。"
+    },
+    {
+      "senseId": "sacrificial board:extra-board-intentionally-cut-or-drilled-to-protect-work",
+      "pairId": "sacrificial-board-extra-board-intentionally-cut-or-drilled-to-protect-work-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "英文 below the work 指工件下方；用機台工作面，不將鋸槽誤作磨耗。"
+    },
+    {
+      "senseId": "glue squeeze-out:glue-forced-out-of-a-joint-when-pieces-are-pressed",
+      "pairId": "glue-squeeze-out-glue-forced-out-of-a-joint-when-pieces-are-pressed-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘新膠’及‘夾壓膠合板’不自然，後者又誤將一般已上膠板材限制成夾板。"
+    },
+    {
+      "senseId": "flush-cut saw:thin-saw-designed-to-trim-at-surface-level",
+      "pairId": "flush-cut-saw-thin-saw-designed-to-trim-at-surface-level-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "貼齊表面鋸去凸出的木料，與曲線鋸、銼、鑽頭功能可區分。"
+    },
+    {
+      "senseId": "dowel center:pointed-insert-that-transfers-dowel-hole-positions",
+      "pairId": "dowel-center-pointed-insert-that-transfers-dowel-hole-positions-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "‘hinge pin’ 理由中的‘對合鉸鏈’語意生硬；配件和鉸鏈插銷的功能不同。"
+    },
+    {
+      "senseId": "center punch:pointed-tool-making-an-indent-before-drilling",
+      "pairId": "center-punch-pointed-tool-making-an-indent-before-drilling-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "先敲小凹點再鑽，兩題與畫記、軟槌和直接鑽孔可分。"
+    },
+    {
+      "senseId": "dust port:connection-opening-for-dust-extraction",
+      "pairId": "dust-port-connection-opening-for-dust-extraction-20261215-0330",
+      "source": "0330",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "吸塵管接機器開口有足夠線索；散熱孔雖也是開口但不是抽塵接管。"
+    },
+    {
+      "senseId": "excused absence:absence-approved-under-attendance-policy",
+      "pairId": "excused-absence-absence-approved-under-attendance-policy-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "請假經正式記錄，不是全勤；兩題皆保有學校批准線索，修准假用語。"
+    },
+    {
+      "senseId": "unexcused absence:absence-not-approved-under-attendance-policy",
+      "pairId": "unexcused-absence-absence-not-approved-under-attendance-policy-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "無准假和理由被駁回構成同一標準；修「獲接受的理由」生硬並區分 attendance award。"
+    },
+    {
+      "senseId": "grade appeal:formal-request-to-reconsider-an-assigned-grade",
+      "pairId": "grade-appeal-formal-request-to-reconsider-an-assigned-grade-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "收件紀錄與評分標準是申訴材料；漏算與限期正式複查各自明確，改善中譯語序。"
+    },
+    {
+      "senseId": "grade breakdown:details-of-how-a-grade-is-calculated",
+      "pairId": "grade-breakdown-details-of-how-a-grade-is-calculated-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "大綱有預計占比，但不會列此次實際分數；改第一題讓個人成績可見，第二題查各專題得分已明確。"
+    },
+    {
+      "senseId": "grading period:part-of-school-year-covered-by-one-grading-cycle",
+      "pairId": "grading-period-part-of-school-year-covered-by-one-grading-cycle-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "六週與跨週成績歸期都不是出席活動；修一輪評分易誤作批改截止的譯法。"
+    },
+    {
+      "senseId": "assignment brief:written-outline-of-assignment-requirements",
+      "pairId": "assignment-brief-written-outline-of-assignment-requirements-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "三項來源及影片格式分別是作業要求；中譯用「作業說明」。"
+    },
+    {
+      "senseId": "bubble sheet:answer-sheet-marked-by-filling-in-circles",
+      "pairId": "bubble-sheet-answer-sheet-marked-by-filling-in-circles-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "畫錯列與畫一格都是劃卡，修「畫卡答案卡」及華語自然度；保留所有對比。"
+    },
+    {
+      "senseId": "binder clip:foldback-metal-clip-for-holding-a-stack-of-paper",
+      "pairId": "binder-clip-foldback-metal-clip-for-holding-a-stack-of-paper-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "金屬柄夾紙和普通迴紋針容量不足的情境清楚；不是拔釘、膠帶或束橡皮筋。"
+    },
+    {
+      "senseId": "pencil grip:small-fitting-that-guides-finger-position-on-pencil",
+      "pairId": "pencil-grip-small-fitting-that-guides-finger-position-on-pencil-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "握筆器靠筆尖及留在筆桿的例句自然；改 farther down 消除移動方向不明。"
+    },
+    {
+      "senseId": "graphing calculator:calculator-that-displays-graphs-of-functions",
+      "pairId": "graphing-calculator-calculator-that-displays-graphs-of-functions-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "計算機畫拋物線及自動繪函數唯一定解；交點譯法比「比較交會位置」自然。"
+    },
+    {
+      "senseId": "book cradle:shaped-support-for-an-open-fragile-book",
+      "pairId": "book-cradle-shaped-support-for-an-open-fragile-book-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "托開老書及保護書脊的兩題成立；修「脆弱書籍」。"
+    },
+    {
+      "senseId": "book sleeve:protective-covering-pouch-for-carrying-one-book",
+      "pairId": "book-sleeve-protective-covering-pouch-for-carrying-one-book-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "護書袋有布套及裝整本書；與支架是不同功能，替代品均不成。"
+    },
+    {
+      "senseId": "page flags:small-sticky-tabs-used-to-mark-pages",
+      "pairId": "page-flags-small-sticky-tabs-used-to-mark-pages-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "顏色能分頁但地址貼也能標，新增伸出頁緣的小索引條；第二題已有伸出可撕的線索。"
+    },
+    {
+      "senseId": "press proof:trial-print-used-to-check-press-output",
+      "pairId": "press-proof-trial-print-used-to-check-press-output-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "正式印機打出金屬墨及實際壓印分開比對數位稿、空白樣書、請款單；保留。"
+    },
+    {
+      "senseId": "errata slip:loose-slip-listing-corrections-in-printed-book",
+      "pairId": "errata-slip-loose-slip-listing-corrections-in-printed-book-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "成書驗畢後出現錯誤，單張勘誤能補救且不用重印；兩模式能分清。"
+    },
+    {
+      "senseId": "case binding:bookbinding-with-a-separately-built-hard-cover",
+      "pairId": "case-binding-bookbinding-with-a-separately-built-hard-cover-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "外殼先製再接完整書芯排除其他裝訂；修「集好的內頁」「頁塊」。"
+    },
+    {
+      "senseId": "advisory period:scheduled-school-period-for-checking-in-with-an-adviser",
+      "pairId": "advisory-period-scheduled-school-period-for-checking-in-with-an-adviser-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "導師時間用於目標及近況，家族 homeroom 概念相關但不等同；兩題定義清楚。"
+    },
+    {
+      "senseId": "locker combination:sequence-used-to-open-a-locker-lock",
+      "pairId": "locker-combination-sequence-used-to-open-a-locker-lock-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "置物櫃數字序列與沒有鑰匙孔都能排除物理鑰匙，例句用途自然。"
+    },
+    {
+      "senseId": "name tent:folded-name-card-standing-on-table",
+      "pairId": "name-tent-folded-name-card-standing-on-table-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "折起名牌放桌面，和既有作穿戴用 name tag 不同；修重複的中文。"
+    },
+    {
+      "senseId": "whiteboard eraser:tool-used-to-wipe-writing-off-a-whiteboard",
+      "pairId": "whiteboard-eraser-tool-used-to-wipe-writing-off-a-whiteboard-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "乾擦白板筆不是粉筆，白板擦聯用拗口中譯修順，「white board」改具體 dry-erase marker。"
+    },
+    {
+      "senseId": "poster board:thick-stiff-sheet-used-for-making-posters",
+      "pairId": "poster-board-thick-stiff-sheet-used-for-making-posters-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "挺立可裁的展示用卡紙，非描圖紙、封箱膠帶或筆記本封面；兩例自然。"
+    },
+    {
+      "senseId": "term paper:substantial-assignment-written-for-a-course-term",
+      "pairId": "term-paper-substantial-assignment-written-for-a-course-term-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "研究型書面期末報告不是突襲小考或上課時程；長例研究比資料蒐集貼切。"
+    },
+    {
+      "senseId": "library binding:durable-binding-intended-for-repeated-library-use",
+      "pairId": "library-binding-durable-binding-intended-for-repeated-library-use-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "長期借閱要求裝訂耐用，和僅指硬殼工法的 case binding 區隔；兩題沒有重複定位。"
+    },
+    {
+      "senseId": "text block:assembled-book-pages-excluding-cover",
+      "pairId": "text-block-assembled-book-pages-excluding-cover-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "書芯是整疊裝好的內頁；封面已離脫與裁邊接新殼分開考，非外層部件。"
+    },
+    {
+      "senseId": "dust-jacket flap:folded-in-end-of-a-book-dust-jacket",
+      "pairId": "dust-jacket-flap-folded-in-end-of-a-book-dust-jacket-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "折口原可被想像為一張獨立夾紙，明示連在書衣；另一題修單複數相對每邊一折。"
+    },
+    {
+      "senseId": "ribbon marker:thin-ribbon-attached-to-a-book-for-marking-a-page",
+      "pairId": "ribbon-marker-thin-ribbon-attached-to-a-book-for-marking-a-page-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "縫入裝訂且夾書頁保進度；修 looped 的不自然動作，保留絕對線索。"
+    },
+    {
+      "senseId": "chapter opener:designed-opening-page-or-spread-of-a-chapter",
+      "pairId": "chapter-opener-designed-opening-page-or-spread-of-a-chapter-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "跨版心不等於滿版出血；兩題都指章首頁，不是索引、版權或頁尾。"
+    },
+    {
+      "senseId": "index card box:box-for-organizing-index-cards",
+      "pairId": "index-card-box-box-for-organizing-index-cards-20261215-0400",
+      "source": "0400",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "字母分隔與按主題兩線索原欠銜接，補按主題首字母立放；另一題盒蓋和單字卡無歧義。"
+    },
+    {
+      "senseId": "hold music:music-played-while-a-caller-is-waiting-on-hold",
+      "pairId": "hold-music-music-played-while-a-caller-is-waiting-on-hold-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "原題的電話中也能播放選單或發忙線聲；分別補上旋律與歌曲線索。保留實際來電聲音的三項對比。"
+    },
+    {
+      "senseId": "service visit:scheduled-visit-to-inspect-or-repair-equipment",
+      "pairId": "service-visit-scheduled-visit-to-inspect-or-repair-equipment-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "兩道題都明說技師親自到場，遠端諮詢、送貨、領零件都不成立；台灣較常說「約師傅到店檢查」。"
+    },
+    {
+      "senseId": "missed appointment:scheduled-appointment-that-someone-did-not-attend",
+      "pairId": "missed-appointment-scheduled-appointment-that-someone-did-not-attend-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "診間保留、本人沒出現，和取消、晚到或沒預約直接去不同；短例改用口語。"
+    },
+    {
+      "senseId": "appointment slot:specific-time-available-for-a-booking",
+      "pairId": "appointment-slot-specific-time-available-for-a-booking-20261215-0430",
+      "source": "0430",
+      "status": "hold",
+      "decision": "hold",
+      "reason": "同義：既有 slot 的 scheduled time period 義已教特定可安排時間；若要保留可把 appointment slot 放在該卡搭配，不再獨立分卡。請合併端確認舊卡實際搭配。"
+    },
+    {
+      "senseId": "cancellation notice:message-informing-recipients-that-something-is-canceled",
+      "pairId": "cancellation-notice-message-informing-recipients-that-something-is-canceled-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "郵件告知原本活動不舉行，和預約確認、付款或另訂時段分得清楚；修正「有報課的人」。"
+    },
+    {
+      "senseId": "diagnostic fee:charge-for-identifying-the-cause-of-a-problem",
+      "pairId": "diagnostic-fee-charge-for-identifying-the-cause-of-a-problem-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "查故障和日後換零件另計在兩題均清楚；修飾報價中文，不動選項。"
+    },
+    {
+      "senseId": "rescheduling fee:fee-for-changing-an-existing-booking-time",
+      "pairId": "rescheduling-fee-fee-for-changing-an-existing-booking-time-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "原路線和等級未變而日期變動，非行李或升等；火車使用「座位等級」更自然。"
+    },
+    {
+      "senseId": "scheduled maintenance:maintenance-planned-for-a-specified-time",
+      "pairId": "scheduled-maintenance-maintenance-planned-for-a-specified-time-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "原第二題「公布開放時間」不直接說機器停用時段，且 could 預先安排 emergency repairs；改為例行保養預告的明確線索。"
+    },
+    {
+      "senseId": "duplicate charge:second-charge-for-the-same-transaction",
+      "pairId": "duplicate-charge-second-charge-for-the-same-transaction-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "已入帳兩筆只對應一份餐，第二道題一筆預約卻重複被扣；三個干擾各自解釋精確。"
+    },
+    {
+      "senseId": "waitlist notification:message-that-updates-someone-on-a-waitlist",
+      "pairId": "waitlist-notification-message-that-updates-someone-on-a-waitlist-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "候補順位和候補有名額各為實際用途；修「出缺釋出」成「有名額空出來」。"
+    },
+    {
+      "senseId": "remote diagnostics:identification-of-equipment-problems-from-another-location",
+      "pairId": "remote-diagnostics-identification-of-equipment-problems-from-another-location-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "路由器與冷藏系統以不同案例說明不用到場查故障；無任何攻防或維修操作步驟，選項與理由一致。"
+    },
+    {
+      "senseId": "service credit:credit-applied-to-a-bill-for-a-service-problem",
+      "pairId": "service-credit-credit-applied-to-a-bill-for-a-service-problem-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "業者提供下期折抵而非現金；換一個非網站代管的題境，避免兩道上下文只改寫同案例。"
+    },
+    {
+      "senseId": "past-due balance:total-amount-that-remains-unpaid-after-its-deadline",
+      "pairId": "past-due-balance-total-amount-that-remains-unpaid-after-its-deadline-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "前期舊款未繳而非罰金、新費用或可折抵款；用台灣商務自然說法「上月就到期的兩筆欠款」。"
+    },
+    {
+      "senseId": "service-level agreement:agreement-that-specifies-measurable-service-standards",
+      "pairId": "service-level-agreement-agreement-that-specifies-measurable-service-standards-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "可用率與回應／恢復時間是雙方簽署的量化標準；修短例避免台灣中文「先讀協議」生硬。"
+    },
+    {
+      "senseId": "disputed charge:charge-that-the-customer-formally-contests",
+      "pairId": "disputed-charge-charge-that-the-customer-formally-contests-20261215-0430",
+      "source": "0430",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "回報未授權與飯店收了未同意費用都進入異議流程，非退款已確認或一般費用，兩例和理由正確。"
+    }
+  ],
+  "bands": [
+    31,
+    29,
+    24
+  ],
+  "phraseSenses": 84,
+  "changedEnglish": 22,
+  "pendingUnpaired": [
+    "7639f4328cdfa37d5cd4d5b23bcb1d4d8a7d328a"
+  ],
+  "totals": {
+    "senses": 22797,
+    "heads": 19722,
+    "questions": 46082
+  }
+}
