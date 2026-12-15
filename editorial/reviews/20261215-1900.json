@@ -1,0 +1,598 @@
+{
+  "utc": "2026-12-15T19:00:00Z",
+  "baseline": "a0157a403a38f866d4ab6a6a0e27e493b9554111",
+  "intake": 56,
+  "accepted": 55,
+  "hold": 1,
+  "newSenses": 55,
+  "questionModesAdded": 110,
+  "levelBands": [
+    19,
+    20,
+    16
+  ],
+  "counts": [
+    {
+      "batch": "1730",
+      "intake": 9,
+      "accepted": 9,
+      "hold": 0,
+      "amended": 9,
+      "unchanged": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1900-1730.json",
+        "editorial/questions/qa-approved-20261215-1900-1730.json"
+      ],
+      "e": "e479608dbbd012f60069113916862f7fd45bb88e",
+      "q": "db686c823694eadf8e0573e65c2c9fb85aba4f0b",
+      "eBlob": "f7a021b2f365acd9a83a37f2ec98c07bd6af9298",
+      "qBlob": "84bcfdfc28c98c9415a7bd5a226fe3c3a1d1f204"
+    },
+    {
+      "batch": "1800",
+      "intake": 14,
+      "accepted": 14,
+      "hold": 0,
+      "amended": 12,
+      "unchanged": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1900-1800.json",
+        "editorial/questions/qa-approved-20261215-1900-1800.json"
+      ],
+      "e": "f5ebacef74179df9bb88e910aa369293bfa087ce",
+      "q": "5616108da7097d2eeeb920cd5c2eaaea5169c6b4",
+      "eBlob": "f7fee7295aa0a1da6280d2e32db56f25e77100c8",
+      "qBlob": "dc8d0e9a675f127f40edc6115db6d9db60326aa7"
+    },
+    {
+      "batch": "1830",
+      "intake": 14,
+      "accepted": 13,
+      "hold": 1,
+      "amended": 13,
+      "unchanged": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1900-1830.json",
+        "editorial/questions/qa-approved-20261215-1900-1830.json"
+      ],
+      "e": "5ea2721fd9f335807fd4a0694debcf7f00fabfca",
+      "q": "eddf28e02a9e3abfec89dc1a8df57b8957bee3aa",
+      "eBlob": "3daf640ee3403c8fb547337a688b209a7d2164f7",
+      "qBlob": "65ed5ca6f2cdb52d209491f07439d992680df93f"
+    },
+    {
+      "batch": "1900",
+      "intake": 19,
+      "accepted": 19,
+      "hold": 0,
+      "amended": 14,
+      "unchanged": 5,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1900-1900.json",
+        "editorial/questions/qa-approved-20261215-1900-1900.json"
+      ],
+      "e": "ed68a3eaea34692bdafca8f95a0a1694b902b970",
+      "q": "cf571bb7a8b057180fa2b31bc52a33b1d437e3dc",
+      "eBlob": "01578484b43df936a01207ac84fd6ed3da896a97",
+      "qBlob": "2b3aa976da5475c827aa11629a79df084ae28d72"
+    }
+  ],
+  "prior": {
+    "senses": 23268,
+    "heads": 20147,
+    "questions": 47024
+  },
+  "totals": {
+    "senses": 23323,
+    "heads": 20200,
+    "questions": 47134
+  },
+  "decisions": [
+    {
+      "batch": "1730",
+      "senseId": "turn on the captions:enable-the-captions-for-video",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "明確區分靜音、字幕與播放控制；修順繁中。",
+      "sourceQuestionId": "turn-on-the-captions-enable-the-captions-for-video-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "leave the sound off:keep-device-audio-disabled",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "克漏字明示需保持播放，錯項「暫停畫面」不再也能滿足題幹。",
+      "sourceQuestionId": "leave-the-sound-off-keep-device-audio-disabled-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "read lips:identify-words-from-lip-movements",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "克漏字明示無字幕；題意與錯因一致。",
+      "sourceQuestionId": "read-lips-identify-words-from-lip-movements-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "over the noise:audible-despite-background-noise",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "補清楚『即使周圍吵』的用法，繁中避免硬譯。",
+      "sourceQuestionId": "over-the-noise-audible-despite-background-noise-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "caption track:one-timed-caption-option-for-a-video",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "說清楚時間同步與聲響文字；西語標名一致。",
+      "sourceQuestionId": "caption-track-one-timed-caption-option-for-a-video-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "caption lag:captions-appear-after-the-audio",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "改掉「錄音變形」，兩題錯因對準『晚出現』而非缺字幕。",
+      "sourceQuestionId": "caption-lag-captions-appear-after-the-audio-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "speaker identification:identifying-speakers-in-captions-or-transcripts",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "英文改用 person/line，避免把聲線擬成說話的人；繁中更順。",
+      "sourceQuestionId": "speaker-identification-identifying-speakers-in-captions-or-transcripts-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "bleed:be-picked-up-unintentionally-by-another-microphone",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "以 monitor 播出的聲音為主詞；義項與出血分開，實際呈現舊同詞錯項時另有理由。",
+      "sourceQuestionId": "bleed-be-picked-up-unintentionally-by-another-microphone-20261215-1730"
+    },
+    {
+      "batch": "1730",
+      "senseId": "speech intelligibility:how-easily-spoken-words-can-be-understood",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "使用『語音可懂度』區分音量／清晰度與理解程度，翻譯不生硬。",
+      "sourceQuestionId": "speech-intelligibility-how-easily-spoken-words-can-be-understood-20261215-1730"
+    },
+    {
+      "batch": "1800",
+      "senseId": "turn to your partner:face-the-person-working-with-you",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M unspecified person; C 'their' acquires referent from correct answer, defensible; improve M identification.",
+      "sourceQuestionId": "turn-to-your-partner-face-the-person-working-with-you-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "hands down:instruction-to-lower-raised-hands",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C can also mean keep hands up until picture appears; supply explicit already-lowered hands and prevent an unrelated instruction.",
+      "sourceQuestionId": "hands-down-instruction-to-lower-raised-hands-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "mark your own work:check-and-grade-your-own-work",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Both sums and spelling give clear self-grading context; slight unnatural study translation.",
+      "sourceQuestionId": "mark-your-own-work-check-and-grade-your-own-work-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "put someone on the spot:make-someone-answer-without-preparation",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Public unprepared response vs private/time to think; It can ___ to demand semantically clear but awkward extraposition.",
+      "sourceQuestionId": "put-someone-on-the-spot-make-someone-answer-without-preparation-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "come up for air:take-a-brief-break-from-busy-work",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C rest only inferred; let's pick up the pace before another round also makes sense. Clarify purpose.",
+      "sourceQuestionId": "come-up-for-air-take-a-brief-break-from-busy-work-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "wait time:thinking-time-given-after-a-classroom-question",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Post-question silence intended; 'longer wait time' is valid; soften excessive curriculum jargon.",
+      "sourceQuestionId": "wait-time-thinking-time-given-after-a-classroom-question-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "sentence starter:opening-words-provided-to-help-begin-a-response",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Quoted openers discriminate, but C repeats the E disagreement teaching scenario; replace with another speech function.",
+      "sourceQuestionId": "sentence-starter-opening-words-provided-to-help-begin-a-response-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "peer feedback:suggestions-on-work-from-classmates-or-colleagues",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Comments on draft and mutual design strengths; distinct, useful contexts. Preserve peer-group nuance.",
+      "sourceQuestionId": "peer-feedback-suggestions-on-work-from-classmates-or-colleagues-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "think-pair-share:individual-thinking-pair-discussion-then-group-sharing",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Both prompts correctly establish the ordered three phases; grouping labels remain distinct.",
+      "sourceQuestionId": "think-pair-share-individual-thinking-pair-discussion-then-group-sharing-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "exit ticket:brief-learning-check-submitted-when-class-ends",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C original translation counts concepts as 一件; use natural event terms and specify in-class handoff.",
+      "sourceQuestionId": "exit-ticket-brief-learning-check-submitted-when-class-ends-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "fishbowl discussion:inner-circle-discusses-while-outer-circle-observes",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Inner debate/outer notes M; C switching alone could be any activity; specify participants discussing while observers swap in.",
+      "sourceQuestionId": "fishbowl-discussion-inner-circle-discusses-while-outer-circle-observes-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "face the front:turn-your-attention-toward-the-front",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M and C door can be near the whiteboard/clock; specify physical direction; potential pedagogic mismatch with target 'turn your attention' ID but examples teach literal face direction.",
+      "sourceQuestionId": "face-the-front-turn-your-attention-toward-the-front-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "keep your hands to yourself:not-touch-other-people-with-your-hands",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M hands should not touch others; C highlights objects, also natural when referring to no touching; E gloss unduly narrow.",
+      "sourceQuestionId": "keep-your-hands-to-yourself-not-touch-other-people-with-your-hands-20261215-1800"
+    },
+    {
+      "batch": "1800",
+      "senseId": "share with the class:tell-the-whole-class-your-ideas-or-work",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M could raise a hand to present question or show readiness, but among visible options shares most sensible; add whole-class audience explicitly.",
+      "sourceQuestionId": "share-with-the-class-tell-the-whole-class-your-ideas-or-work-20261215-1800"
+    },
+    {
+      "batch": "1830",
+      "senseId": "pack it to go:package-something-to-take-away",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "打包搭車與沒吃完要帶回家兩情境均成立；改自然的外帶說法，並讓吃剩餐點的時點明確。",
+      "sourceQuestionId": "pack-it-to-go-package-something-to-take-away-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "fresh out of the oven:only-just-baked",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "蒸氣可能來自回烤或蒸煮；題幹補上剛取出烤箱且待放涼，不靠錯誤熱物推論。",
+      "sourceQuestionId": "fresh-out-of-the-oven-only-just-baked-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "get soggy:become-unpleasantly-wet-and-soft",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "融冰的紙托盤及沾裹醬汁的炸麵均支持濕軟；刪去「不在炸麵上色」的翻譯腔。",
+      "sourceQuestionId": "get-soggy-become-unpleasantly-wet-and-soft-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "keep the crunch:preserve-a-crisp-texture",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "保存酥脆口感的搭配可教；酥皮不是 topping，改理由緊扣餅皮與內餡，並避免跟舊例句同一分裝場景。",
+      "sourceQuestionId": "keep-the-crunch-preserve-a-crisp-texture-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "resealable bag:bag-that-can-be-closed-again-after-opening",
+      "status": "held",
+      "edition": null,
+      "reason": "QA1700 已有 resealable package（可重封包裝，既有題同樣用拉鍊袋）及 resealable pouch（可重封小袋）；新卡只將包裝改為 bag，夾鏈與重複封口的教學相同。",
+      "sourceQuestionId": "resealable-bag-bag-that-can-be-closed-again-after-opening-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "vacuum seal:remove-air-and-seal-the-package",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "起司封裝及壓縮寢具分別示範密封與壓縮的用法；把紙套與貼住寢具的中文寫自然。",
+      "sourceQuestionId": "vacuum-seal-remove-air-and-seal-the-package-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "freezer burn:dry-surface-changes-in-stored-frozen-food",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "乾白斑及漏氣處失水支持品質變化，不暗示食物安全；修生硬用語。",
+      "sourceQuestionId": "freezer-burn-dry-surface-changes-in-stored-frozen-food-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "ambient temperature:temperature-of-the-surroundings",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "兩題皆以周遭空氣與內部／表面做對照；不宜在中文重複「空氣的環境溫度」。",
+      "sourceQuestionId": "ambient-temperature-temperature-of-the-surroundings-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "just a little:ask-for-only-a-small-quantity",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "少量辣油及試糖漿皆可教；少量不一定是請求，限縮模式提示而非詞義，改掉試喝糖漿。",
+      "sourceQuestionId": "just-a-little-ask-for-only-a-small-quantity-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "go back for more:return-to-get-another-serving",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "試吃後再拿及自助餐再盛一盤都有線索；補上兩題確實返回原地的語意。",
+      "sourceQuestionId": "go-back-for-more-return-to-get-another-serving-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "eat it while it's hot:eat-it-before-it-cools",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "「趁熱吃」用法自然，但 Q 意義題並未說餃子煎過；加上鍋貼剛煎好並修家人關係過譯。",
+      "sourceQuestionId": "eat-it-while-it-s-hot-eat-it-before-it-cools-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "pick at your food:eat-small-bits-with-little-appetite",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "沒胃口撥弄食物與身體不適都可示範；填空只有 rather than 時仍可選 eat as fast as you can，補幾乎沒吃。",
+      "sourceQuestionId": "pick-at-your-food-eat-small-bits-with-little-appetite-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "get your fill of:have-as-much-as-you-want-of",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "橄欖原題「主菜前有時間」也可拍照；改成吃到滿足才離桌，並修「採取自己想吃的量」。",
+      "sourceQuestionId": "get-your-fill-of-have-as-much-as-you-want-of-20261215-1830"
+    },
+    {
+      "batch": "1830",
+      "senseId": "take the last of:take-everything-that-remains",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "餅乾用空罐及牛奶記得列清單區分取光最後剩餘物；修更自然的台灣中文及「廚房」主體。",
+      "sourceQuestionId": "take-the-last-of-take-everything-that-remains-20261215-1830"
+    },
+    {
+      "batch": "1900",
+      "senseId": "plug it back in:reconnect-an-unplugged-device",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Unpowered fan and disconnected scanner individually establish reconnecting rather than cleaning or moving.",
+      "sourceQuestionId": "plug-it-back-in-reconnect-an-unplugged-device-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "clear the hallway:remove-things-blocking-the-hallway",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Clear means remove blocking objects, not wash. C wording can explicitly say 走廊籃子挪開.",
+      "sourceQuestionId": "clear-the-hallway-remove-things-blocking-the-hallway-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "label the boxes:write-the-contents-or-room-on-boxes",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Both marking age and identifying contents before opening provide independent label cues; M 貼紙 awkward.",
+      "sourceQuestionId": "label-the-boxes-write-the-contents-or-room-on-boxes-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "hang it straight:hang-an-object-so-it-is-level",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M level establishes orientation; C merely checking corners could lead to take-down, cue horizontal top edge.",
+      "sourceQuestionId": "hang-it-straight-hang-an-object-so-it-is-level-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "leave it by the door:put-something-next-to-the-door-and-leave-it-there",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M wait or leave with umbrella are both possible if no location requirement. Add explicit instruction for retrieval at entrance. 組合查重後改成門旁傘架的明確情境，避免與同義項另一題共用完成後的連續八詞。",
+      "sourceQuestionId": "leave-it-by-the-door-put-something-next-to-the-door-and-leave-it-there-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "meet the movers:be-present-to-greet-the-moving-crew",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Parking by loading bay may be meant to clear access; require greeting and showing the loading route.",
+      "sourceQuestionId": "meet-the-movers-be-present-to-greet-the-moving-crew-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "go in the same box:belong-in-a-shared-packing-box",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Chess same set and textiles retrieved from one carton both reject separation; transparent phrase but conventional packing instruction.",
+      "sourceQuestionId": "go-in-the-same-box-belong-in-a-shared-packing-box-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "get it in writing:obtain-written-confirmation",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M email establishes written confirmation; C plausible keep it secret absent record cue, add dispute evidence.",
+      "sourceQuestionId": "get-it-in-writing-obtain-written-confirmation-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "line the shelves:cover-shelf-surfaces-with-lining",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Mat placed over wood and paper laid inside distinguish lining from removing or moving.",
+      "sourceQuestionId": "line-the-shelves-cover-shelf-surfaces-with-lining-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "put the finishing touches on:make-the-final-small-improvements",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Two near-final small additions decisive, word order of distractor strip paint off fits. Smooth E unnatural 展示做最後的收尾.",
+      "sourceQuestionId": "put-the-finishing-touches-on-make-the-final-small-improvements-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "not fit for use:not-suitable-to-be-used",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Function under weight and disposal exclude all good alternatives; 台灣 Chinese 標為不適用 sounds like application scope.",
+      "sourceQuestionId": "not-fit-for-use-not-suitable-to-be-used-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "itemize the charges:list-each-charge-separately",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Multiple distinct fees and one unexplained total support breakdown; C Chinese avoid 同一筆數字.",
+      "sourceQuestionId": "itemize-the-charges-list-each-charge-separately-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "take a meter reading:read-and-record-the-value-shown-on-a-meter",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Fuel gauge usually read the gauge, not take a meter reading; keep meter semantics and distinguish water from second electricity prompt.",
+      "sourceQuestionId": "take-a-meter-reading-read-and-record-the-value-shown-on-a-meter-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "leave the place tidy:leave-an-area-neat-after-using-it",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Possible near semantic with leave it as you found it, but tidiness not restoration of original arrangement; C could require big table absent context. Make tidiness explicit.",
+      "sourceQuestionId": "leave-the-place-tidy-leave-an-area-neat-after-using-it-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "take possession of:formally-come-into-control-of-property",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Keys and checked receipt establish actual handover; C can simply look after handover, specify successful custody and owning without equating legal title.",
+      "sourceQuestionId": "take-possession-of-formally-come-into-control-of-property-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "flag a discrepancy:call-attention-to-a-mismatch",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Both count mismatch and contradictory times require calling out difference; schedule translated neutrally as 表 given packing context.",
+      "sourceQuestionId": "flag-a-discrepancy-call-attention-to-a-mismatch-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "a like-for-like replacement:a-replacement-of-the-same-kind-and-quality",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Exact same specifications and compatible installation exclude upgrades; C same bolts alone not same pump dimensions, add same size.",
+      "sourceQuestionId": "a-like-for-like-replacement-a-replacement-of-the-same-kind-and-quality-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "make good the damage:repair-or-compensate-for-damage",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Changing a tile could also hide evidence. State reported damage, restoration at own expense to remove motive overlap.",
+      "sourceQuestionId": "make-good-the-damage-repair-or-compensate-for-damage-20261215-1900"
+    },
+    {
+      "batch": "1900",
+      "senseId": "furnish:supply-information-or-documents-formally",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Explicit furnish A with B frames and formal records prevent ambiguity with 添置家具. C charge us with is grammatically possible but dates cannot be charges. Preserve exact sibling label.",
+      "sourceQuestionId": "furnish-supply-information-or-documents-formally-20261215-1900"
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "i can't hear you:unable-to-hear-the-person-speaking",
+      "batch": "1730",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "duck:temporarily-reduce-background-audio-level",
+      "batch": "1730",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "cold call:ask-someone-to-answer-without-advance-notice",
+      "batch": "1800",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "round robin:activity-in-which-people-take-turns-in-order",
+      "batch": "1800",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "scaffold:support-learning-in-steps-then-gradually-remove-help",
+      "batch": "1800",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "count off:say-numbers-in-order-to-organize-people",
+      "batch": "1800",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "do a final sweep:check-a-place-once-more-before-leaving",
+      "batch": "1900",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "outgoing:about-to-leave-a-role-or-position",
+      "batch": "1900",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "contingent:delegation-or-group-sent-to-represent-others",
+      "batch": "1900",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "deductible:permitted-to-be-subtracted-in-a-calculation",
+      "batch": "1900",
+      "reason": "來源批次未配對；這一輪不納入。"
+    },
+    {
+      "id": "removal:household-move-to-a-new-address",
+      "batch": "1900",
+      "reason": "來源批次未配對；這一輪不納入。"
+    }
+  ],
+  "scope": "Independent editorial review only; no production changes."
+}
