@@ -1,0 +1,966 @@
+{
+  "slot": "2026-12-15T15:00:00Z",
+  "parent": "4fa4b73dc531679835aa16985f0c79c0db864009",
+  "intake": 93,
+  "accepted": 89,
+  "hold": 4,
+  "counts": [
+    {
+      "slot": "1330",
+      "intake": 14,
+      "accepted": 14,
+      "amended": 13,
+      "unchanged": 1,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1500-1330.json",
+        "editorial/questions/qa-approved-20261215-1500-1330.json"
+      ],
+      "entry": "2e19c07adcde0db86f2e8e827dcf760d8511bd67",
+      "questions": "3e351a7d93c4509d44666d8ce5b06b735562b8b2"
+    },
+    {
+      "slot": "1400",
+      "intake": 21,
+      "accepted": 21,
+      "amended": 11,
+      "unchanged": 10,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1500-1400.json",
+        "editorial/questions/qa-approved-20261215-1500-1400.json"
+      ],
+      "entry": "54033762bbd2cde2376e4d6ce2fa4bd705c464d0",
+      "questions": "e479972bc74b94e55e79e8a529e580ba2f490c5a"
+    },
+    {
+      "slot": "1430",
+      "intake": 30,
+      "accepted": 30,
+      "amended": 29,
+      "unchanged": 1,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1500-1430.json",
+        "editorial/questions/qa-approved-20261215-1500-1430.json"
+      ],
+      "entry": "63b6bf4a737f2abdfdde249bf5ac9542bee25c0a",
+      "questions": "8947b24667904f5c6e8088438253555bea2456e0"
+    },
+    {
+      "slot": "1500",
+      "intake": 28,
+      "accepted": 24,
+      "amended": 18,
+      "unchanged": 6,
+      "hold": 4,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1500-1500.json",
+        "editorial/questions/qa-approved-20261215-1500-1500.json"
+      ],
+      "entry": "617c5d15d14a5fc6dba80985036934c48c3a38b7",
+      "questions": "3a95b97faae9fed77106af790a04f83d8f2d5b82"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "go for a swim:go-somewhere-in-order-to-swim",
+      "qid": "go-for-a-swim-go-somewhere-in-order-to-swim-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "C originally permits going for a walk away from shore; specify swimming.",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "underwater camera housing:waterproof-enclosure-allowing-use-of-a-camera-underwater",
+      "qid": "underwater-camera-housing-waterproof-enclosure-allowing-use-of-a-camera-underwater-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Sealed buttons and camera case keep water out; only correct container. Remove grammar giveaway caused by an before a consonant-initial distractor.",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "take a dip:go-into-water-for-a-short-swim",
+      "qid": "take-a-dip-go-into-water-for-a-short-swim-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "C short duration and pool location alone still permit shower/walk. Need an actual swimming cue.",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "a pool party:party-where-swimming-or-spending-time-by-a-pool-is-part-of-the-event",
+      "qid": "a-pool-party-party-where-swimming-or-spending-time-by-a-pool-is-part-of-the-event-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Water games and refreshments or birthday swimmers distinguish all alternatives. Second study use 陰涼處, not 遮蔭桌子.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "an inflatable ring:ring-filled-with-air-for-floating-or-water-play",
+      "qid": "an-inflatable-ring-ring-filled-with-air-for-floating-or-water-play-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Deflation and round inflatable identify key in both modes. Smooth unnatural second study Chinese.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "momentum:forward-progress-that-gains-strength-and-helps-something-continue",
+      "qid": "momentum-forward-progress-that-gains-strength-and-helps-something-continue-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Physical 動量 sibling disjoint; checks genuine prior overlap with metaphorical sense. M sounds translated; make phrasing natural.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "circuit:series-of-regular-events-at-different-locations",
+      "qid": "circuit-series-of-regular-events-at-different-locations-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Touring and competitive senses both distinct from 電路; C regular series of venues slightly awkward, while meaning literal glossary comparison works.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "drain:burden-that-uses-up-resources-steadily",
+      "qid": "drain-burden-that-uses-up-resources-steadily-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Expense/time burden not physical drain; M Chinese repetitive and less idiomatic.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "outlet:organization-that-publishes-or-broadcasts-news",
+      "qid": "outlet-organization-that-publishes-or-broadcasts-news-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "News organization distinct from electrical outlet; C explanations incorrectly imply dispatching reporters not in stem.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a zero-depth entry:sloped-pool-entry-beginning-flush-with-the-waterline",
+      "qid": "a-zero-depth-entry-sloped-pool-entry-beginning-flush-with-the-waterline-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Two continuous-grade cues, genuine distinction from ladder/platform/drain; US Access Board cited for terminology only. 中文一律緩坡入水.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "watch from the sidelines:observe-without-taking-an-active-part",
+      "qid": "watch-from-the-sidelines-observe-without-taking-an-active-part-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Watching uniquely fits if leave early explicitly excluded by keeping eyes on play or debate; existing rationale says 兩題.",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "sit this one out:choose-not-to-take-part-in-one-particular-activity",
+      "qid": "sit-this-one-out-choose-not-to-take-part-in-one-particular-activity-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": false,
+      "reason": "Keeping score vs playing and following game attendance distinguish a one-round opt-out from full withdrawal.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "slip-on sandals:sandals-designed-to-be-put-on-without-fastening-straps",
+      "qid": "slip-on-sandals-sandals-designed-to-be-put-on-without-fastening-straps-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "M socks can also slip on at pool; require soles and open toe. Replace awkward first E translation.",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "a wraparound towel:towel-designed-to-wrap-around-and-fasten-on-the-body",
+      "qid": "a-wraparound-towel-towel-designed-to-wrap-around-and-fasten-on-the-body-20261215-1330",
+      "slot": "1330",
+      "status": "accept",
+      "amended": true,
+      "reason": "Hands-free built-in fastening rules out mat/towel/cap; C improve translation of continuing hands-free use.",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "over-the-glasses sunglasses:tinted-eyewear-designed-to-fit-over-existing-glasses",
+      "qid": "over-the-glasses-sunglasses-tinted-eyewear-designed-to-fit-over-existing-glasses-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "套住原有眼鏡是明確線索；遠洋導覽與戶外試戴獨立，兩例皆展示外層墨鏡。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "low bridge fit:frame-design-made-to-sit-on-faces-with-lower-nasal-bridges",
+      "qid": "low-bridge-fit-frame-design-made-to-sit-on-faces-with-lower-nasal-bridges-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "低鼻樑適配與鬆鉸鏈區分；商品資料僅核對搭配，不是例句來源。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "an eye chart:chart-with-letters-or-symbols-of-varying-size-for-checking-vision",
+      "qid": "an-eye-chart-chart-with-letters-or-symbols-of-varying-size-for-checking-vision-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "C 原可填 timetable 或 seating plan；需要視力檢查專屬線索。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "my eyes are playing tricks on me:believe-one-may-be-mistaking-what-one-sees",
+      "qid": "my-eyes-are-playing-tricks-on-me-believe-one-may-be-mistaking-what-one-sees-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "外套影子是假辨識、紙點看似在動是視錯覺；均不表示忘記思路。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a magnifying glass:handheld-lens-for-enlarging-the-view-of-small-details",
+      "qid": "a-magnifying-glass-handheld-lens-for-enlarging-the-view-of-small-details-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "手錶與郵票分開場景；修『鏡子不能放大』未限定一般平面鏡、C 理由混進手錶。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "take the shine off:make-an-achievement-or-event-feel-less-enjoyable",
+      "qid": "take-the-shine-off-make-an-achievement-or-event-feel-less-enjoyable-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "取消活動和教練離隊都讓值得高興的事減色；兩例比喻用法清楚。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a second look:another-look-to-check-or-reconsider-something",
+      "qid": "a-second-look-another-look-to-check-or-reconsider-something-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "M 鎖完又忘了轉鑰匙前後稍打架，改收門後複查招牌；C 已看過帳單才核對。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "stance:way-someone-positions-their-feet-and-body-while-standing",
+      "qid": "stance-way-someone-positions-their-feet-and-body-while-standing-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "BSL 第 1493 筆、SHA 完全一致。站姿與立場不同，需保留實際舊同詞 ZH 選項及舊題第四選項。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "get a good look at:manage-to-see-something-clearly-or-in-detail",
+      "qid": "get-a-good-look-at-manage-to-see-something-clearly-or-in-detail-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "公車路線與器皿款識須用眼辨識；兩例都是取得可看清的機會，不意指凝視。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "look straight ahead:direct-ones-gaze-forward-without-turning-aside",
+      "qid": "look-straight-ahead-direct-ones-gaze-forward-without-turning-aside-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "M 閉眼也能拍到整張臉，C look down at blue dot 在點較低時也成立；修目標與眼睛高度。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "a faraway look:expression-suggesting-someone-is-absorbed-in-thought",
+      "qid": "a-faraway-look-expression-suggesting-someone-is-absorbed-in-thought-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "M 原本想起故鄉會露出自豪笑容也可能，明示視線停在遠處但沒有在看眼前景物。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a lens wipe:small-disposable-cleaning-wipe-for-optical-lenses",
+      "qid": "a-lens-wipe-small-disposable-cleaning-wipe-for-optical-lenses-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "M 從包裝拿出的東西也可是清潔刷或擦鏡布；加一次性薄片及丟棄線索。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "an adjustable nose bridge:central-lens-connector-with-adjustable-width-or-position",
+      "qid": "an-adjustable-nose-bridge-central-lens-connector-with-adjustable-width-or-position-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "鼻橋與後方頭帶、鏡片顏色不同；M 本體接鏡片位置明確，C 要調的是間距而不是伸縮一整塊零件。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "rub your eyes:move-your-fingers-or-hands-over-your-closed-eyes",
+      "qid": "rub-your-eyes-move-your-fingers-or-hands-over-your-closed-eyes-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "疲倦也會眨眼，手髒也能拍手；兩題各補手指與眼睛接觸的關鍵動作。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "blink back tears:blink-to-hold-back-tears-instead-of-crying",
+      "qid": "blink-back-tears-blink-to-hold-back-tears-instead-of-crying-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "同版 M 將 I 的 hold my breath 放進 Jo 的句子；不改選項，改為第一人稱。C 改明示眨眼和眼淚未落下。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a double take:brief-second-look-because-of-surprise-or-disbelief",
+      "qid": "a-double-take-brief-second-look-because-of-surprise-or-disbelief-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "獨輪車與撞臉明示意外；與主動檢查型 second look 有真實語用差異，保留各自詞義。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "plain text:text-without-rich-formatting-or-embedded-media",
+      "qid": "plain-text-text-without-rich-formatting-or-embedded-media-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "純文字與格式化標題、螢幕截圖或附件清楚有別；前者考貼上時和既有字體一致，後者明寫輸入限制。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "bump up the font size:increase-how-large-text-appears-on-a-screen-or-page",
+      "qid": "bump-up-the-font-size-increase-how-large-text-appears-on-a-screen-or-page-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "原 M 的 one step 在數位介面仍通順但不夠自然，明示正在平板讀菜單、調大讓字變清楚；C 電子書與掉眼鏡不同。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "read over someone's shoulder:look-at-what-someone-else-is-reading-from-behind-them",
+      "qid": "read-over-someone-s-shoulder-look-at-what-someone-else-is-reading-from-behind-them-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "crowded elevator 與低手機可意會，由肩膀從後方讀內容；C 已有明確方位和訊息。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "spell it out:explain-information-explicitly-rather-than-leaving-it-implied",
+      "qid": "spell-it-out-explain-information-explicitly-rather-than-leaving-it-implied-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": false,
+      "reason": "M 金額與 C 牛仔褲都需要說明原本未講清楚的細節。非逐字拼寫。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "eye black:dark-mark-worn-under-the-eyes-in-some-sports",
+      "qid": "eye-black-dark-mark-worn-under-the-eyes-in-some-sports-20261215-1400",
+      "slot": "1400",
+      "status": "accept",
+      "amended": true,
+      "reason": "拍合照原例中文冗贅且未指出塗抹或黏貼；簡化。兩題一撕貼條、一畫黑條，跟蜜粉護齒區隔。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "opening scene:first-scene-of-a-play-film-or-story",
+      "qid": "opening-scene-first-scene-of-a-play-film-or-story-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "開場戲與片頭字幕不同；M 若在片尾字幕前也可為最後一場戲，補電影才開始。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "first draft:initial-written-version-before-revision",
+      "qid": "first-draft-initial-written-version-before-revision-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "M 也可先寫大綱再請老師看，明寫完成全篇初稿；C 已明說全文。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "happy ending:conclusion-where-events-turn-out-well",
+      "qid": "happy-ending-conclusion-where-events-turn-out-well-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "分別補走失犬返家與店家得救的對應理由，不能一題引用另一題。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "read on:continue-reading-the-same-text",
+      "qid": "read-on-continue-reading-the-same-text-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "朗讀也能一路讀到底，兩題加明示默讀／不要出聲，修 M 說下一段但題說頁尾。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "supporting character:character-with-a-substantial-secondary-role",
+      "qid": "supporting-character-character-with-a-substantial-secondary-role-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "雙題都有主角與協助者的對照；改人名為自然台譯，也避免英文無法判斷是弟或兄。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "first-person narrator:storyteller-who-speaks-as-i",
+      "qid": "first-person-narrator-storyteller-who-speaks-as-i-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "用「我」說自己故事，與旁白身分可辨；中文統一馬拉，兩題角色都是敘事者。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "end on a high note:finish-something-in-a-successful-or-positive-way",
+      "qid": "end-on-a-high-note-finish-something-in-a-successful-or-positive-way-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "call it a day 也可在成功後停下；補不是單純停止而是以最好的表現／達標畫下句點。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "the stakes are high:the-outcome-could-have-serious-consequences",
+      "qid": "the-stakes-are-high-the-outcome-could-have-serious-consequences-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "不同關鍵後果各自對應，不混用另一題例子；「這一票」改「這次表決」。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "build suspense:gradually-create-uncertainty-and-anticipation",
+      "qid": "build-suspense-gradually-create-uncertainty-and-anticipation-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "留著來電者身分到最後與逐步揭露線索兩種懸念技巧；長例把「沒人應答」調整為先不揭曉敲門的人。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "break the tension:interrupt-and-relieve-a-tense-mood",
+      "qid": "break-the-tension-interrupt-and-relieve-a-tense-mood-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "轉移話題同樣可能透過笑話完成；明示仍繼續談同一爭執，笑話只為放鬆。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "character motivation:reason-a-fictional-person-acts-as-they-do",
+      "qid": "character-motivation-reason-a-fictional-person-acts-as-they-do-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "將中文漏掉的角色動機與人物名補寫，兩題有行動背後的原因。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "character flaw:personal-weakness-that-shapes-fictional-action",
+      "qid": "character-flaw-personal-weakness-that-shapes-fictional-action-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "不肯認錯與不願聽勸分別是性格弱點；按題調整 hidden talent 的說明。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "moral dilemma:choice-between-conflicting-ethical-duties",
+      "qid": "moral-dilemma-choice-between-conflicting-ethical-duties-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": false,
+      "reason": "病人風險與揭發朋友是兩種倫理兩難。兩語自然，干擾有差異。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "comic relief:humour-that-eases-tension-in-a-serious-work",
+      "qid": "comic-relief-humour-that-eases-tension-in-a-serious-work-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "滑稽的錯認可能本身就是戲劇反諷，改為大家同時看到的滑稽跌倒，不依資訊差。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "open ending:conclusion-that-leaves-the-final-outcome-unsettled",
+      "qid": "open-ending-conclusion-that-leaves-the-final-outcome-unsettled-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "沒有展示最後決定是開放式結局，與替代或延長結局區分；修「切黑」及「信上簽名」的台譯語序。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "bittersweet ending:conclusion-that-combines-joy-and-sadness",
+      "qid": "bittersweet-ending-conclusion-that-combines-joy-and-sadness-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "兩種情境各拆出具體線索、避免把兩題混在同一則回饋。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "narrative voice:recognizable-style-or-perspective-of-a-storytelling-voice",
+      "qid": "narrative-voice-recognizable-style-or-perspective-of-a-storytelling-voice-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "比較續作的口吻與敘事者的同理心，不把兩題共用的泛用理由當情境解說。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "nonlinear narrative:story-presented-outside-chronological-order",
+      "qid": "nonlinear-narrative-story-presented-outside-chronological-order-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "兩題各自說清楚時間線；「角色的學生時期／落在」改自然。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "second-person narration:storytelling-that-addresses-the-main-character-as-you",
+      "qid": "second-person-narration-storytelling-that-addresses-the-main-character-as-you-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "明確分開敘事對象和語句轉述，口語台灣繁中微調。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "omniscient narrator:storyteller-who-can-know-several-characters-inner-experiences",
+      "qid": "omniscient-narrator-storyteller-who-can-know-several-characters-inner-experiences-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "避免 an 洩漏選項答案，並讓兩題分別說明敘事者的視野；不把不可靠定義成只是記不得。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "frame narrative:outer-story-that-sets-up-one-or-more-inner-stories",
+      "qid": "frame-narrative-outer-story-that-sets-up-one-or-more-inner-stories-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "把「包住」改為敘事結構用法；用車廂與母子情境分開說明。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "parallel narrative:separate-storyline-developed-alongside-another",
+      "qid": "parallel-narrative-separate-storyline-developed-alongside-another-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "平行情節不必發生在同時；把時間同步改成交錯敘述。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "in medias res:beginning-in-the-middle-of-ongoing-action",
+      "qid": "in-medias-res-beginning-in-the-middle-of-ongoing-action-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "中途切入不等於故事不能依時間順序，也可能出現在序章；題幹改為沒有序章、後補背景且不暗示慢動作。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "dynamic character:fictional-person-who-changes-significantly-through-the-story",
+      "qid": "dynamic-character-fictional-person-who-changes-significantly-through-the-story-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "把團隊優先譯順；讓動態／靜態理由分別對應警官和敢發聲的角色。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "static character:fictional-person-whose-core-traits-do-not-change",
+      "qid": "static-character-fictional-person-whose-core-traits-do-not-change-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "意義題未交代外在經歷變化；填空則明列失業、搬家。保留靜態／扁平的不同判準。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "flat character:fictional-person-with-little-personality-depth",
+      "qid": "flat-character-fictional-person-with-little-personality-depth-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "把角色深度與是否改變分開；修順第二例並用衛兵、房東各自說明。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "round character:fictional-person-with-complex-or-contradictory-traits",
+      "qid": "round-character-fictional-person-with-complex-or-contradictory-traits-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "meaning 的大方和嫉妒並非必然矛盾；改具體回饋，不謊稱互相牴觸。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "stock character:fictional-person-based-on-a-familiar-conventional-type",
+      "qid": "stock-character-fictional-person-based-on-a-familiar-conventional-type-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "導師也可能被當作 plot device，改問熟悉類型的名稱，而非故事如何使用他。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "dramatic irony:audience-knows-an-important-fact-a-character-does-not",
+      "qid": "dramatic-irony-audience-knows-an-important-fact-a-character-does-not-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "讓短例句直接交代觀眾與人物的資訊落差；兩題的反諷以不知情者為據。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "free indirect discourse:third-person-narration-coloured-by-a-characters-own-thoughts-or-words",
+      "qid": "free-indirect-discourse-third-person-narration-coloured-by-a-characters-own-thoughts-or-words-20261215-1430",
+      "slot": "1430",
+      "status": "accept",
+      "amended": true,
+      "reason": "實際展示無引號、無『她心想』的敘述句；避免題面引用標點讓學習者以為原文有直接引述。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "get a trim:get-a-small-amount-of-hair-cut-off",
+      "qid": "get-a-trim-get-a-small-amount-of-hair-cut-off-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "小修髮型的慣用名詞搭配和廣義 haircut 有區別；兩題皆明示不大改樣式。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "take a little off:cut-away-only-a-small-amount-of-hair",
+      "qid": "take-a-little-off-cut-away-only-a-small-amount-of-hair-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "只要求移除少量，和指定部位 trim the ends 有區別；修掉題幹未提到的髮尾部位。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "keep the length:leave-the-overall-hair-length-unchanged",
+      "qid": "keep-the-length-leave-the-overall-hair-length-unchanged-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "第二題才提綁髮，第一題回饋改為保留髮長與整修輪廓。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "tuck your hair behind your ears:put-ones-front-hair-behind-ones-ears",
+      "qid": "tuck-your-hair-behind-your-ears-put-ones-front-hair-behind-ones-ears-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "分開拍照與戴耳機的回饋；原本不同題彼此引用不存在的鏡頭或耳罩。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "wear your hair down:leave-ones-hair-loose-instead-of-tying-it-up",
+      "qid": "wear-your-hair-down-leave-ones-hair-loose-instead-of-tying-it-up-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "兩題明確對比髮圈與不綁；第二題應明示不以髮夾替代，以排除同樣不必另找髮圈的選項。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "part your hair down the middle:divide-ones-hair-along-the-center-of-the-head",
+      "qid": "part-your-hair-down-the-middle-divide-ones-hair-along-the-center-of-the-head-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "辮子對稱與中央分線相符；教練題中文調為台灣口吻。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "rinse out the conditioner:wash-off-remaining-hair-conditioner-with-water",
+      "qid": "rinse-out-the-conditioner-wash-off-remaining-hair-conditioner-with-water-20261215-1500",
+      "slot": "1500",
+      "status": "hold",
+      "reason": "同一可自由代換受詞的 rinse out 已有題庫用法 rinse out:wash-the-inside-quickly-with-water。潤髮乳可補洗掉殘留物的義項或情境練習，而非另立完整頭詞。"
+    },
+    {
+      "senseId": "wrap your hair in a towel:cover-wet-hair-with-a-towel",
+      "qid": "wrap-your-hair-in-a-towel-cover-wet-hair-with-a-towel-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "濕髮包毛巾與用毛巾擦髮在動作上有別，確認 cloze 中文不可自行把 washing up 限定成洗頭。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "towel-dry:dry-something-by-using-a-towel",
+      "qid": "towel-dry-dry-something-by-using-a-towel-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "填空原可用吹風或晾乾，原解析還誤提第一題；加入吸水毛巾線索。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "shoulder-length hair:hair-that-reaches-about-the-shoulders",
+      "qid": "shoulder-length-hair-hair-that-reaches-about-the-shoulders-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "原本外套上方可能是衣領而非肩側；在題幹明確指定肩膀落點和髮尾長度。",
+      "rootAdjustment": "保留知識點及選項，另寫不重複且答案唯一的語境。"
+    },
+    {
+      "senseId": "chin-length bob:a-short-bob-haircut-ending-around-the-chin",
+      "qid": "chin-length-bob-a-short-bob-haircut-ending-around-the-chin-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "下巴附近可說「長度到下巴的鮑伯頭」，保留髮型和長度的精確對比。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "grow out your bangs:let-ones-bangs-grow-longer-without-trimming-them",
+      "qid": "grow-out-your-bangs-let-ones-bangs-grow-longer-without-trimming-them-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "瀏海暫時夾住不等於留長；修正不自然的 take a while to grow ... until 問法。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "thin out thick hair:remove-some-bulk-from-dense-hair",
+      "qid": "thin-out-thick-hair-remove-some-bulk-from-dense-hair-20261215-1500",
+      "slot": "1500",
+      "status": "hold",
+      "reason": "thin out 的美髮義值得作新義，但 thick hair 是可換的受詞，不能把義項鎖到字面片語；整合時按既有 thin out 群組新增美髮義，再配題。"
+    },
+    {
+      "senseId": "blend the sides:make-different-lengths-at-the-sides-join-smoothly",
+      "qid": "blend-the-sides-make-different-lengths-at-the-sides-join-smoothly-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "與減少髮量不同，本項是連接兩側和頂部的長度；修自然中文。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "touch up the roots:redo-hair-colour-close-to-the-scalp-after-regrowth",
+      "qid": "touch-up-the-roots-redo-hair-colour-close-to-the-scalp-after-regrowth-20261215-1500",
+      "slot": "1500",
+      "status": "hold",
+      "reason": "同義已在 E20261211-2014 touch up your roots:main，the/your 不足以形成新義；兩題可移到既有義項重新審核。"
+    },
+    {
+      "senseId": "heat protectant:hair-product-used-before-hot-styling-tools",
+      "qid": "heat-protectant-hair-product-used-before-hot-styling-tools-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "用途是造型前抗熱保護；改用台灣常見的「熱造型工具」，不過度宣稱效用。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "finish with a cool shot:end-a-blow-dry-with-a-short-burst-of-cool-air",
+      "qid": "finish-with-a-cool-shot-end-a-blow-dry-with-a-short-burst-of-cool-air-20261215-1500",
+      "slot": "1500",
+      "status": "hold",
+      "reason": "cool shot 才是可獨立遷移的吹風機術語；finish with a ... 是自由句型，現有答案僅考整句。建議把 cool shot 建詞條，另配題。"
+    },
+    {
+      "senseId": "flyaway hairs:fine-loose-hairs-that-stick-up-or-away",
+      "qid": "flyaway-hairs-fine-loose-hairs-that-stick-up-or-away-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "原 cloze 幾乎重複短例帽子讓細髮翹起，更換自然獨立題境。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "face-framing layers:layers-cut-to-follow-and-accent-the-sides-of-the-face",
+      "qid": "face-framing-layers-layers-cut-to-follow-and-accent-the-sides-of-the-face-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "精準區分臉側分層、後頸髮線與頭頂分線；修中文避免逐字翻。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "blunt bangs:bangs-cut-to-form-a-straight-defined-edge",
+      "qid": "blunt-bangs-bangs-cut-to-form-a-straight-defined-edge-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "用「不要把髮尾修得太薄或太碎」解釋 feathering，避免生硬的羽毛直譯。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "side-swept bangs:bangs-styled-across-the-forehead-to-one-side",
+      "qid": "side-swept-bangs-bangs-styled-across-the-forehead-to-one-side-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "往一側梳是核心，不一定必從另一側開始；釋義改自然並修兩例譯句。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "curtain bangs:bangs-parted-at-the-center-and-swept-to-both-sides",
+      "qid": "curtain-bangs-bangs-parted-at-the-center-and-swept-to-both-sides-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "與中分只描述分線不同，這裡是瀏海往兩邊展開；錨定兩側而非單側。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "long layers:lengths-cut-in-spaced-levels-while-keeping-a-long-overall-shape",
+      "qid": "long-layers-lengths-cut-in-spaced-levels-while-keeping-a-long-overall-shape-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "long layers 是保留各層較長的剪法，不是所有髮束只要長短不同；修較長層次的教法。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a pixie cut:very-short-haircut-often-longer-on-top",
+      "qid": "a-pixie-cut-very-short-haircut-often-longer-on-top-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "露耳、後頸很短與頭頂較長確立剪髮類別；不把單一分線當作完整髮型。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a shadow root:intentionally-darker-root-colour-gradually-blended-into-lighter-hair",
+      "qid": "a-shadow-root-intentionally-darker-root-colour-gradually-blended-into-lighter-hair-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "染深髮根連接亮髮段與補染自然長出髮根不是同一作法，例題都在教漸層。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a patch test:small-local-test-for-a-skin-reaction-before-broader-use",
+      "qid": "a-patch-test-small-local-test-for-a-skin-reaction-before-broader-use-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": true,
+      "reason": "皮膚測試不等於試染髮束；不涉及安全保證。中文明示是皮膚局部測試。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a strand test:test-on-a-small-section-of-hair-to-check-a-treatment-result",
+      "qid": "a-strand-test-test-on-a-small-section-of-hair-to-check-a-treatment-result-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "兩題以單撮髮絲試染觀察效果，未暗示皮膚測試，也未指示化學配方。",
+      "rootAdjustment": null
+    },
+    {
+      "senseId": "a nape undercut:hair-closely-cut-at-the-nape-under-longer-hair",
+      "qid": "a-nape-undercut-hair-closely-cut-at-the-nape-under-longer-hair-20261215-1500",
+      "slot": "1500",
+      "status": "accept",
+      "amended": false,
+      "reason": "短髮限定在後頸內層，外層長髮仍可遮住，和側剃、全頭平頭清楚區分。",
+      "rootAdjustment": null
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "stay afloat:keep-floating-without-sinking",
+      "word": "stay afloat",
+      "batch": "1314"
+    },
+    {
+      "id": "tread water:maintain-current-position-without-making-progress",
+      "word": "tread water",
+      "batch": "1314"
+    },
+    {
+      "id": "flotation:ability-or-process-of-remaining-on-the-water-surface",
+      "word": "flotation",
+      "batch": "1314"
+    },
+    {
+      "id": "temple tips:end-pieces-of-the-arms-of-glasses-resting-near-the-ears",
+      "word": "temple tips",
+      "batch": "1344"
+    },
+    {
+      "id": "catch someone's eye:make-eye-contact-to-signal-or-get-attention",
+      "word": "catch someone's eye",
+      "batch": "1344"
+    },
+    {
+      "id": "can't see the forest for the trees:miss-overall-picture-because-of-too-much-focus-on-details",
+      "word": "can't see the forest for the trees",
+      "batch": "1344"
+    },
+    {
+      "id": "take your eyes off something:stop-looking-at-something-one-has-been-watching-continuously",
+      "word": "take your eyes off something",
+      "batch": "1344"
+    },
+    {
+      "id": "prescription:record-of-the-lens-powers-needed-for-a-persons-glasses",
+      "word": "prescription",
+      "batch": "1344"
+    },
+    {
+      "id": "scratch:thin-mark-caused-by-something-sharp-rubbing-a-surface",
+      "word": "scratch",
+      "batch": "1344"
+    },
+    {
+      "id": "clarity:sharpness-with-which-visual-details-can-be-seen",
+      "word": "clarity",
+      "batch": "1344"
+    }
+  ],
+  "totals": {
+    "senses": 23200,
+    "heads": 20080,
+    "questions": 46888
+  },
+  "bands": [
+    32,
+    26,
+    31
+  ],
+  "exactBsl": [
+    1001,
+    237,
+    543,
+    1083,
+    1493
+  ],
+  "oldQuestionCount": 46710
+}
