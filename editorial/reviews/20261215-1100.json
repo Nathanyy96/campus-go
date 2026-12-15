@@ -1,0 +1,1019 @@
+{
+  "base": "27e763e068c090942e4fb051ac2cf52fc2a8960e",
+  "intake": 98,
+  "accepted": 90,
+  "hold": 8,
+  "revised": 72,
+  "counts": [
+    {
+      "batch": "0900",
+      "intake": 26,
+      "accepted": 24,
+      "hold": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1100-0900.json",
+        "editorial/questions/qa-approved-20261215-1100-0900.json"
+      ],
+      "entrySHA256": "35084ec6351ab5db09d9ebcd7f24ed17ad023813ea04ad3eccae6fca6a7c7217",
+      "questionSHA256": "cdfe12a9e7e3abac2a5fa6be28f5a57d750a8241b735f7405044c8d53c06bd8a",
+      "entryCommit": "757fb9fc8a113982469905b8df091744cf8c4dca",
+      "questionCommit": "95f51deae5f949cd25c372a8f4079c25a19fe52a"
+    },
+    {
+      "batch": "0930",
+      "intake": 23,
+      "accepted": 20,
+      "hold": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1100-0930.json",
+        "editorial/questions/qa-approved-20261215-1100-0930.json"
+      ],
+      "entrySHA256": "fd50bd881c9dfed4555de781a58f835c3599216ebc3faa748b60acaf1c51c874",
+      "questionSHA256": "bec9f847616dbc95872793eabc3f0e5d90d62b3ada41b93c9d2c681dd1ada3a5",
+      "entryCommit": "1b48968b8fd2f342370ad06c6ef61558be7825f7",
+      "questionCommit": "a7e721594b96976cea85bc677bb07b14f5f64260"
+    },
+    {
+      "batch": "1000",
+      "intake": 22,
+      "accepted": 21,
+      "hold": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1100-1000.json",
+        "editorial/questions/qa-approved-20261215-1100-1000.json"
+      ],
+      "entrySHA256": "92fc7450208b98e1f0872301f075eb933f11b5316358e3faffcf45f212bb82bd",
+      "questionSHA256": "cf4c49237d7e8ce8385ffb3a58d24ba712b4114dde9365176d995593ee1f2480",
+      "entryCommit": "b220a5cb65264eb353c851b6342be44f08e7e088",
+      "questionCommit": "2c4f217734f777d71ef76d227f3c7a68155c837a"
+    },
+    {
+      "batch": "1030",
+      "intake": 27,
+      "accepted": 25,
+      "hold": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-1100-1030.json",
+        "editorial/questions/qa-approved-20261215-1100-1030.json"
+      ],
+      "entrySHA256": "6c91e46163f52a2f484ce984e3ccb8383fdd9c29c2962a14994332e860c7b058",
+      "questionSHA256": "9eff1c48957fb646dee816d0f25fe8b0e435bda213306872195310824db54a38",
+      "entryCommit": "5badcaa6a607863ace3527e56bcc26e594d61d2a",
+      "questionCommit": "6e5df5f1cd655033a3c4ca839832feeb654233ed"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "pack light:bring-only-a-small-amount-of-luggage",
+      "questionId": "pack-light-bring-only-a-small-amount-of-luggage-20261215-0900",
+      "status": "hold",
+      "revised": false,
+      "note": "已核准 travel light 正是出門旅行時少帶行李；本組兩題都只教旅行同義，合併為別名而不拆卡",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "get sidetracked:lose-focus-because-of-another-activity",
+      "questionId": "get-sidetracked-lose-focus-because-of-another-activity-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "報告轉看舊訊息及找收據轉做別事；修兩種情境的回饋",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "blend in:look-or-act-similar-enough-not-to-stand-out",
+      "questionId": "blend-in-look-or-act-similar-enough-not-to-stand-out-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "修復磚塊、素面資料夾均能融入；第二題補明不想突出",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "pickup shot:extra-shot-filmed-to-supplement-existing-footage",
+      "questionId": "pickup-shot-extra-shot-filmed-to-supplement-existing-footage-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "鐘面與提把是局部補拍；把「回去拍一個補拍鏡頭」的英語組合簡化",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "proof of concept:early-demonstration-that-an-idea-can-work",
+      "questionId": "proof-of-concept-early-demonstration-that-an-idea-can-work-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "試做成果不等於最終成品；燈泡與紙槓桿分別可驗證",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "correction notice:formal-published-statement-rectifying-an-error",
+      "questionId": "correction-notice-formal-published-statement-rectifying-an-error-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "發表後的日期或圖片說明誤植，屬正式更正通知",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "sound bridge:audio-carrying-across-a-change-of-scene",
+      "questionId": "sound-bridge-audio-carrying-across-a-change-of-scene-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "兩例分別是新場聲音先入和上一場聲音延續，用詞正確",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "markup language:system-of-tags-that-describes-document-structure",
+      "questionId": "markup-language-system-of-tags-that-describes-document-structure-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "HTML 與檔案結構均符合；中文標籤用標示較自然",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "speak up for:openly-defend-or-support-someone",
+      "questionId": "speak-up-for-openly-defend-or-support-someone-20261215-0900",
+      "status": "hold",
+      "revised": false,
+      "note": "已核准 stand up for 已教同樣的替人辯護與會議發聲場景；這組沒有教出足夠區別",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "soft launch:release-on-a-limited-scale-before-a-wider-launch",
+      "questionId": "soft-launch-release-on-a-limited-scale-before-a-wider-launch-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "新客群與新地區各先試運行；改掉走進店內才能試營運的窄想像",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "time code:coded-time-position-in-a-recording",
+      "questionId": "time-code-coded-time-position-in-a-recording-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "補具體時間碼可定位畫格，字幕提前應調開始時間",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "go quiet:stop-making-noise-or-stop-speaking-suddenly",
+      "questionId": "go-quiet-stop-making-noise-or-stop-speaking-suddenly-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "聲音淡去後房內靜下來；補孩子不再說話",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "reference track:audio-recording-used-for-comparison-during-production",
+      "questionId": "reference-track-audio-recording-used-for-comparison-during-production-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "音軌當聽感基準，修比較低音及 next to our mix",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "crowd out:leave-too-little-space-or-attention-for-something-else",
+      "questionId": "crowd-out-leave-too-little-space-or-attention-for-something-else-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "標語擠掉可見位置與會議擠掉練習時間均合理",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "clip-on light:small-lamp-fastened-with-a-clip",
+      "questionId": "clip-on-light-small-lamp-fastened-with-a-clip-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "書桌邊也可固定其他物；補明照亮書桌",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "phone grip:device-attached-to-a-phone-to-help-hold-it",
+      "questionId": "phone-grip-device-attached-to-a-phone-to-help-hold-it-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "背面握持而非保護螢幕；兩例清楚",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "stove knob:rotating-control-on-a-stove",
+      "questionId": "stove-knob-rotating-control-on-a-stove-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "調整爐火而非計時；第二題不要直接以錯項當首句",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "drafting table:slanted-or-adjustable-table-for-technical-drawing",
+      "questionId": "drafting-table-slanted-or-adjustable-table-for-technical-drawing-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "可傾斜的是桌面不是整張桌；改第一例",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "screen glare:reflected-light-that-makes-a-screen-hard-to-read",
+      "questionId": "screen-glare-reflected-light-that-makes-a-screen-hard-to-read-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "直射光與反射清楚，首題原回饋說未出現的換位置",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "device pairing:process-of-linking-two-devices-for-communication",
+      "questionId": "device-pairing-process-of-linking-two-devices-for-communication-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "鍵盤題回饋誤稱耳機；耳機題保留",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "memory card reader:device-that-reads-data-from-a-memory-card",
+      "questionId": "memory-card-reader-device-that-reads-data-from-a-memory-card-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "卡片實體插入 USB 讀卡裝置，兩題明白",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "clip:cut-off-peaks-of-an-audio-signal",
+      "questionId": "clip-cut-off-peaks-of-an-audio-signal-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "削波通常是訊號在轉換端被截頂，而非振盪器本身開始削波",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "blank:erase-or-hide-what-is-shown-on-a-display",
+      "questionId": "blank-erase-or-hide-what-is-shown-on-a-display-20261215-0900",
+      "status": "accept",
+      "revised": true,
+      "note": "清空顯示不是關閉程式；顧客交接改自然中文",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "partition:divide-storage-into-logically-separate-sections",
+      "questionId": "partition-divide-storage-into-logically-separate-sections-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "分割磁碟區非壓縮、複製或形體隔板；兩組例清楚",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "feedback:undesired-sustained-sound-caused-by-audio-reentering-a-microphone",
+      "questionId": "feedback-undesired-sustained-sound-caused-by-audio-reentering-a-microphone-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "放大後被重收形成音訊回授，與一般殘響不同",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "matrix:material-surrounding-and-binding-other-components-in-a-composite",
+      "questionId": "matrix-material-surrounding-and-binding-other-components-in-a-composite-20261215-0900",
+      "status": "accept",
+      "revised": false,
+      "note": "樹脂或金屬包覆纖維或顆粒屬基材，與補強物有別",
+      "questionBatch": "0900"
+    },
+    {
+      "senseId": "notice board:board-used-to-display-notices",
+      "questionId": "notice-board-board-used-to-display-notices-20261215-0930",
+      "status": "hold",
+      "revised": false,
+      "note": "與已核對舊庫 bulletin board:board-for-public-notices 是英美常見等義式；不另開卡，可等受控別名欄。兩題的公告／海報線索本可各唯一。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "book stand:support-that-holds-a-book-upright",
+      "questionId": "book-stand-support-that-holds-a-book-upright-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "食譜架例題和帳簿支架可由用途唯一辨識；修正 atlas 指步道的臺灣譯文。recipe stand 是已知較窄用途別名，僅限讀書支架通用義，不重覆另開 cookbook stand。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "hose reel:spool-for-winding-and-storing-a-hose",
+      "questionId": "hose-reel-spool-for-winding-and-storing-a-hose-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "M 搖柄唯一；原 C 收水管清走道與長例句太近，改成花園參觀辨認收好的輪盤。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "bottle brush:long-handled-brush-for-cleaning-inside-bottles",
+      "questionId": "bottle-brush-long-handled-brush-for-cleaning-inside-bottles-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "細口長刷唯一；改寫原 C 幾乎平行的乾果汁刷瓶底，中文長例句不誤稱瓶子本身泡軟。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "roll-up banner:retractable-freestanding-display-banner",
+      "questionId": "roll-up-banner-retractable-freestanding-display-banner-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "底座捲收可區別公告板；原 C 和長例句同是結束後縮回底座，換與收納袋連結的句型並修理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "floor cushion:large-pad-for-sitting-on-the-floor",
+      "questionId": "floor-cushion-large-pad-for-sitting-on-the-floor-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "軟墊、桌邊低座、孩子席地兩處都能區分；改 C 逐項說明而非重複 M。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "plaster cast:hardened-plaster-copy-made-from-a-mold",
+      "questionId": "plaster-cast-hardened-plaster-copy-made-from-a-mold-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "殼模澆石膏與取鳥雕為獨立線索；兩例完整，C 匹配雕塑而非混用貝殼工序。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "make a pass:move-across-a-surface-once-while-working",
+      "questionId": "make-a-pass-move-across-a-surface-once-while-working-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "保留工作時工具走過一次，非求偶 make a pass at；修 M 誤說再刷以及 C 各項理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "mock up:build-a-provisional-model-to-show-form-or-layout",
+      "questionId": "mock-up-build-a-provisional-model-to-show-form-or-layout-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "設計樣稿與模型為同一動作；修暫代文字、樣版用語以及 M 三個理由誤套攤位場景。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "manual override:control-that-allows-a-person-to-bypass-automatic-operation",
+      "questionId": "manual-override-control-that-allows-a-person-to-bypass-automatic-operation-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "手動越過排程或感測器兩幕清楚；修 C 理由不直接複製 M 定時排程場景。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "pet gate:portable-barrier-used-to-keep-pets-in-or-out",
+      "questionId": "pet-gate-portable-barrier-used-to-keep-pets-in-or-out-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "柵欄隔開寵物進出；詞義不必要限制為可攜式，C 針對帶欄杆入口理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "collapsible bucket:bucket-that-folds-down-for-storage",
+      "questionId": "collapsible-bucket-bucket-that-folds-down-for-storage-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "折疊收納和打開盛水線索充分；C 各理由以壓扁後車廂情境為基礎。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "dust extraction:removing-airborne-dust-using-an-extraction-system",
+      "questionId": "dust-extraction-removing-airborne-dust-using-an-extraction-system-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "集塵涵蓋鑽孔與鋸切；電鑽而非鑽頭連著集塵設備，鑽孔不是裁切。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "registration desk:counter-where-people-check-in-for-an-event",
+      "questionId": "registration-desk-counter-where-people-check-in-for-an-event-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "報到處通用義，不等同僅攤商版；補簽到題獨立理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "blind copy:send-a-copy-of-an-email-without-showing-that-recipient-to-others",
+      "questionId": "blind-copy-send-a-copy-of-an-email-without-showing-that-recipient-to-others-20261215-0930",
+      "status": "hold",
+      "revised": false,
+      "note": "詞條學的是動詞 blind-copy（pattern/兩例均如此），固定答案 blind copy 填入兩題則與教學拼法不一致；保留 ID/選項約束下不核准，需受控拼法及 BCC 別名審查。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "letterpress printing:printing-by-pressing-raised-inked-type-onto-paper",
+      "questionId": "letterpress-printing-printing-by-pressing-raised-inked-type-onto-paper-20261215-0930",
+      "status": "hold",
+      "revised": false,
+      "note": "已存在舊 letterpress:main（有凸版印刷相同程序解釋）；letterpress printing 是同製程的全名形式。兩題實際在考同一製程，保留既有項目，不另開。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "self-closing hinge:hinge-that-pulls-a-door-shut-after-release",
+      "questionId": "self-closing-hinge-hinge-that-pulls-a-door-shut-after-release-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "回位鉸鏈有別於舊 soft-close hinge 只放慢關門；修入口柵門 C 逐項理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "kerning pair:pair-of-letters-whose-spacing-is-individually-adjusted",
+      "questionId": "kerning-pair-pair-of-letters-whose-spacing-is-individually-adjusted-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "kerning 舊項是間距調整作業，pair 是該次調整的特定字偶；保留可區分名詞，C 以 V/A 實際情境解釋。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "spot varnish:clear-coating-applied-to-selected-parts-of-a-print",
+      "questionId": "spot-varnish-clear-coating-applied-to-selected-parts-of-a-print-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "透明局部塗層與整張覆膜對比清楚；M 原理由誤套 C 的標誌，已分開。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "dilute:weaken-an-effect-by-adding-less-relevant-content",
+      "questionId": "dilute-weaken-an-effect-by-adding-less-relevant-content-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "BSL 475 精確；比喻沖淡訊息可與舊稀釋義區隔，保留 M 舊同詞明示，修 C 五個訴求的理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "mold:strongly-influence-the-development-of-a-persons-character",
+      "questionId": "mold-strongly-influence-the-development-of-a-persons-character-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "BSL 999 精確；塑造性格與模具／黴菌／用模具塑形為分開義。修 C 互助態度三理由；M 第四項需由根實測（舊庫有兩個候選義）。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "ink:cover-a-printing-surface-with-ink-before-printing",
+      "questionId": "ink-cover-a-printing-surface-with-ink-before-printing-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "BSL 818 精確；上墨與墨水名詞／簽下合約不同。排除 C 重複 block，而不破壞重複印刷因缺墨色淡線索；M 動態舊義交由根核對。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "integral:part-of-an-assembly-that-cannot-be-detached-as-a-separate-piece",
+      "questionId": "integral-part-of-an-assembly-that-cannot-be-detached-as-a-separate-piece-20261215-0930",
+      "status": "accept",
+      "revised": true,
+      "note": "BSL 838 精確；一體成形與舊不可或缺義可由同一片塑膠與外殼辨識，補 C 維修實景的逐項理由。",
+      "questionBatch": "0930"
+    },
+    {
+      "senseId": "camp chair:portable-folding-chair-used-outdoors",
+      "questionId": "camp-chair-portable-folding-chair-used-outdoors-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Folds for camp / unfolds to sit; other objects don't serve as chair.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "travel mug:portable-lidded-cup-for-holding-hot-drinks",
+      "questionId": "travel-mug-portable-lidded-cup-for-holding-hot-drinks-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Portable lidded hot drinks, not pitcher or bowl.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "water pouch:flexible-bag-for-storing-or-carrying-water",
+      "questionId": "water-pouch-flexible-bag-for-storing-or-carrying-water-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Soft collapsible water carrier; E incorrectly suggests folding a full pouch.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "guy line:rope-holding-a-tent-or-pole-steady",
+      "questionId": "guy-line-rope-holding-a-tent-or-pole-steady-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Tensioned rope to ground stake; M wind direction unnecessarily wrong.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "trash grabber:long-handled-tool-for-picking-up-litter",
+      "questionId": "trash-grabber-long-handled-tool-for-picking-up-litter-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "M wrappers mislabeled bottles; C squeezed means pressed not merely held.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "bike shed:small-covered-structure-for-storing-bicycles",
+      "questionId": "bike-shed-small-covered-structure-for-storing-bicycles-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Bus shelter is in fact covered and can hold a bicycle temporarily; C currently ambiguous.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "helmet liner:inner-layer-of-a-helmet-against-the-head",
+      "questionId": "helmet-liner-inner-layer-of-a-helmet-against-the-head-20261215-1000",
+      "status": "accept",
+      "revised": false,
+      "note": "Replacement internal padding and damp removable layer, all alternatives external.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "road verge:strip-of-land-along-side-of-road",
+      "questionId": "road-verge-strip-of-land-along-side-of-road-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Distinct roadside strip outside traffic lanes; wording closer to definition than shoulder.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "bus bay:pull-in-area-off-main-lane-for-buses",
+      "questionId": "bus-bay-pull-in-area-off-main-lane-for-buses-20261215-1000",
+      "status": "accept",
+      "revised": false,
+      "note": "Recess on roadside allowing buses to exit traffic for pickup; no plausible alternate.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "water stop:planned-place-to-get-drinking-water-during-an-event",
+      "questionId": "water-stop-planned-place-to-get-drinking-water-during-an-event-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Refill cups and bottles halfway into route; better avoid literal stop using cups.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "cord lock:sliding-fastener-that-holds-a-drawcord-in-place",
+      "questionId": "cord-lock-sliding-fastener-that-holds-a-drawcord-in-place-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Spring clamps drawstrings; adjustable by sliding away from bag rather than arbitrary up/down.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "runoff channel:channel-that-directs-away-water-flowing-across-ground",
+      "questionId": "runoff-channel-channel-that-directs-away-water-flowing-across-ground-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "A shallow channel moves rain and a cleared channel drains stormwater. C translation overstates pooling as submerged path.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "modal filter:barrier-allowing-some-travel-modes-to-pass-but-not-others",
+      "questionId": "modal-filter-barrier-allowing-some-travel-modes-to-pass-but-not-others-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Unique selective restriction; use less literal Taiwan gloss.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "setback line:boundary-marking-how-far-building-must-stay-back",
+      "questionId": "setback-line-boundary-marking-how-far-building-must-stay-back-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Architecture survey and required street clearance; M only locates line and could mark arbitrary setback.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "wet room:bathroom-designed-to-have-its-entire-floor-get-wet",
+      "questionId": "wet-room-bathroom-designed-to-have-its-entire-floor-get-wet-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Whole floor waterproofing and slope toward drain establish the term; E wheelchair-use Mandarin.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "leave it as you found it:restore-a-place-or-item-to-its-original-condition",
+      "questionId": "leave-it-as-you-found-it-restore-a-place-or-item-to-its-original-condition-20261215-1000",
+      "status": "accept",
+      "revised": false,
+      "note": "Both contexts restore things rather than leave unlocked or remove; variant example retains same meaning.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "hitch rack:bicycle-or-cargo-rack-mounted-on-a-vehicle-tow-hitch",
+      "questionId": "hitch-rack-bicycle-or-cargo-rack-mounted-on-a-vehicle-tow-hitch-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Receiver fit and loading differ from roof rack or jack; add conventional terminology.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "pinch point:narrow-position-that-restricts-movement-or-flow",
+      "questionId": "pinch-point-narrow-position-that-restricts-movement-or-flow-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Gap and single person clues establish bottleneck; correct reason should not reference a nonexistent check-in distractor.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "wheeling ramp:narrow-track-used-to-roll-a-bicycle-along-steps",
+      "questionId": "wheeling-ramp-narrow-track-used-to-roll-a-bicycle-along-steps-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Narrow wheel track aside stairs not handrail; Chinese double 用 typo.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "curb reveal:height-of-the-curb-face-visible-above-the-road-surface",
+      "questionId": "curb-reveal-height-of-the-curb-face-visible-above-the-road-surface-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Vertical height from roadway to top distinct from other dimensions; zh should denote a measured height not segment.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "circulation:movement-of-people-through-a-building-or-place",
+      "questionId": "circulation-movement-of-people-through-a-building-or-place-20261215-1000",
+      "status": "hold",
+      "revised": false,
+      "note": "HOLD if 循環；流通 appears as visible gloss without subtype: pedestrian flow is a direct broader meaning, not negated by mentioning blood. Exact duplicate QA/E circulation people should be checked before retaining anyway.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "retreat:shrink-back-in-extent-or-move-away-from-a-former-position",
+      "questionId": "retreat-shrink-back-in-extent-or-move-away-from-a-former-position-20261215-1000",
+      "status": "accept",
+      "revised": true,
+      "note": "Directional clues needed in C to rule out advance; old nominal gloss valid distractor only if exact display; M awkward away phrasing.",
+      "questionBatch": "1000"
+    },
+    {
+      "senseId": "swap table:table-where-people-leave-and-exchange-items",
+      "questionId": "swap-table-table-where-people-leave-and-exchange-items-20261215-1030",
+      "status": "accept",
+      "revised": false,
+      "note": "活動和固定交換據點不同；C 舊桌遊換拼圖與長例接近但未重複句子，兩題的選項都唯一。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "seed library:collection-that-shares-seeds-for-people-to-grow",
+      "questionId": "seed-library-collection-that-shares-seeds-for-people-to-grow-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "正式館可長期免費取種及回捐種子，與單次種子交換活動、育苗或存工具有別；把「種成後」改自然。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "craft table:table-provided-for-making-handicrafts",
+      "questionId": "craft-table-table-provided-for-making-handicrafts-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "兩道題用餐桌也可能成立，改成明示這是專供手作而非用餐的桌子。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "counter bell:bell-on-a-counter-used-to-call-attention",
+      "questionId": "counter-bell-bell-on-a-counter-used-to-call-attention-20261215-1030",
+      "status": "hold",
+      "revised": false,
+      "note": "既有 service bell:bell-used-to-summon-staff 的正式長例就是麵包店櫃檯按鈴叫後方店員；同義名可放同一卡的使用方式。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "push plate:flat-plate-on-a-door-intended-to-be-pushed",
+      "questionId": "push-plate-flat-plate-on-a-door-intended-to-be-pushed-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "手掌施力推門的五金推板，非拉把或標號；改搭配及兩例台灣中文。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "ticket wallet:folded-holder-for-carrying-paper-tickets",
+      "questionId": "ticket-wallet-folded-holder-for-carrying-paper-tickets-20261215-1030",
+      "status": "hold",
+      "revised": false,
+      "note": "舊 ticket sleeve:protective-pocket-for-a-ticket 已正式教小套子收紙票與車票；本批未限定不同結構，宜別名歸組。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "fabric bin:soft-sided-storage-bin-made-from-fabric",
+      "questionId": "fabric-bin-soft-sided-storage-bin-made-from-fabric-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "短長例區分尺寸與折收，M 錯誤回饋不應提 C 才出現的圍巾。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "donation box:box-for-collecting-voluntary-donations",
+      "questionId": "donation-box-box-for-collecting-voluntary-donations-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "M 回饋提到 C 的社區廚房，改說免費演出募款。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "tip jar:jar-for-collecting-tips",
+      "questionId": "tip-jar-jar-for-collecting-tips-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "餐費與小費提供給不同對象，兩題與例句語意完整，修改「那一班上工」。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "cutaway drawing:illustration-showing-the-inside-by-removing-part-of-the-outside",
+      "questionId": "cutaway-drawing-illustration-showing-the-inside-by-removing-part-of-the-outside-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "M 說鍋爐，不應在 street map 理由引入鎖。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "binder pocket:pocket-inside-a-ring-binder-for-loose-sheets",
+      "questionId": "binder-pocket-pocket-inside-a-ring-binder-for-loose-sheets-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "位置與功能都是活頁夾內袋，理由改成活頁環而非環扣物理上一定需打孔。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "community pantry:accessible-local-stock-of-food-for-people-to-take-or-contribute",
+      "questionId": "community-pantry-accessible-local-stock-of-food-for-people-to-take-or-contribute-20261215-1030",
+      "status": "accept",
+      "revised": false,
+      "note": "常溫共享櫃有別於已教 community fridge 和 mobile food pantry；短長例以及募捐語境一致。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "tape off:mark-off-or-cover-an-area-with-tape",
+      "questionId": "tape-off-mark-off-or-cover-an-area-with-tape-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "遮漆義已近舊 mask off an area；兩題改以膠帶封住區域為主，例句也不再拆教近義。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "wrap party:celebration-after-production-finishes",
+      "questionId": "wrap-party-celebration-after-production-finishes-20261215-1030",
+      "status": "accept",
+      "revised": false,
+      "note": "電影收工大家相聚，兩題排除試裝、排演及媒體訪問，場景正確。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "handling mount:support-kept-under-an-object-to-allow-safe-movement",
+      "questionId": "handling-mount-support-kept-under-an-object-to-allow-safe-movement-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "貼合單件玻璃或雕像避免碰本體，不等於托盤攤開多個小物；調整「薄玻璃器」措辭。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "provenance gap:period-in-object-ownership-history-without-documentation",
+      "questionId": "provenance-gap-period-in-object-ownership-history-without-documentation-20261215-1030",
+      "status": "accept",
+      "revised": false,
+      "note": "物主資料缺口不是表面裂痕或在途耽擱，C 的收據補足舊年分，自然精確。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "acid-free tissue:thin-paper-without-acid-used-to-protect-delicate-objects",
+      "questionId": "acid-free-tissue-thin-paper-without-acid-used-to-protect-delicate-objects-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "C 氣泡布也能包柔軟物，題沒寫紙或無酸；補保存用薄紙及酸性線索。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "reversible treatment:conservation-work-designed-to-be-removable-or-retreatable",
+      "questionId": "reversible-treatment-conservation-work-designed-to-be-removable-or-retreatable-20261215-1030",
+      "status": "accept",
+      "revised": false,
+      "note": "可逆處理強調有方法後續移除且盡量不改原件，背景不同，無需改選項。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "poster frame:narrow-frame-that-holds-a-poster-flat",
+      "questionId": "poster-frame-narrow-frame-that-holds-a-poster-flat-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "海報框是抽換公告的可開框；C 補上透明面板又能扣回，防止 wall pocket 成替代答案。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "mounting strip:long-strip-used-to-attach-an-object-to-a-surface",
+      "questionId": "mounting-strip-long-strip-used-to-attach-an-object-to-a-surface-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "固定條支撐物件而非只作記號，螺絲固定不必稱永久。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "pack down:take-apart-and-pack-away-equipment-after-use",
+      "questionId": "pack-down-take-apart-and-pack-away-equipment-after-use-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "stage pack down 包括拆裝箱，但和已教 strike the set:take-apart-and-remove-stage-scenery 接近；重寫 C 用可拆展攤／市集，避舞臺義。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "handling tray:tray-used-to-move-or-examine-delicate-objects",
+      "questionId": "handling-tray-tray-used-to-move-or-examine-delicate-objects-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "有墊、凸邊防散的小件托盤異於保護單件的塑形支座；長例珠寶用「散放的寶石」。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "exhibition rotation:schedule-for-replacing-displayed-items-periodically",
+      "questionId": "exhibition-rotation-schedule-for-replacing-displayed-items-periodically-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "定期輪替可讓部分展品避長期照光，非一次開幕，M 的「整年在外面」改自然。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "archive:package-containing-one-or-more-digital-files",
+      "questionId": "archive-package-containing-one-or-more-digital-files-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "數位打包檔和動詞封存、既有歷史檔案集合不同；修「各自附上」。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "engagement:state-of-mechanical-parts-locking-or-meshing-in-operation",
+      "questionId": "engagement-state-of-mechanical-parts-locking-or-meshing-in-operation-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "機械嚙合對比行程約會；踏板本身不一定滑動，改解釋踏板踩空／傳動打滑。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "withdrawal:formal-removal-from-a-course-or-participation",
+      "questionId": "withdrawal-formal-removal-from-a-course-or-participation-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "退選與提款完全不同；用「加選」對比「退選」。",
+      "questionBatch": "1030"
+    },
+    {
+      "senseId": "sponsorship:supporting-someones-access-to-an-opportunity-as-an-advocate",
+      "questionId": "sponsorship-supporting-someones-access-to-an-opportunity-as-an-advocate-20261215-1030",
+      "status": "accept",
+      "revised": true,
+      "note": "替她向評審引薦屬職涯背書，非經費提供；M 改成正確人稱「她」。",
+      "questionBatch": "1030"
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "hold harmless:agree-to-protect-against-specified-loss-or-liability",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "duck under:lower-your-body-to-pass-below-an-obstacle",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "bounce:render-audio-tracks-into-a-new-audio-file",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "patch:route-a-signal-by-connecting-equipment",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "leverage:mechanical-advantage-provided-by-a-lever",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "distortion:unwanted-alteration-of-a-waveform-in-an-audio-system",
+      "questionBatch": "0900",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "bump into:hit-someone-or-something-while-moving",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "rubber stamp:approve-something-automatically-without-real-review",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "knock into shape:improve-something-rough-until-it-is-usable-or-organized",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "hold up:stay-in-good-condition-despite-use-or-time",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "offset:position-something-a-short-distance-away-from-a-main-line-or-center",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "interference:unwanted-effect-of-one-moving-part-contacting-another",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "shrink:draw-back-physically-as-a-reaction-to-fear-or-discomfort",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "grip:crew-member-who-supports-camera-rigs-and-lighting-equipment",
+      "questionBatch": "0930",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "lane marker:painted-or-raised-mark-showing-the-boundary-of-a-traffic-lane",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "pull through:drive-forward-through-an-area-without-reversing",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "drip line:hose-with-small-outlets-used-for-slow-irrigation",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "median:strip-separating-opposite-directions-of-road-traffic",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "tunnel:dig-a-passage-through-something",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "spur:short-branch-track-or-route-off-a-main-line",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "tier:arrange-in-several-levels-or-stepped-layers",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "allowance:extra-space-left-for-movement-or-material-changes",
+      "questionBatch": "1000",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "endorse:sign-the-back-of-a-cheque-for-deposit-or-transfer",
+      "questionBatch": "1030",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "collateral:printed-or-digital-materials-used-to-support-marketing",
+      "questionBatch": "1030",
+      "status": "no producer pair in exact batch"
+    },
+    {
+      "id": "reconstruction:reasoned-recreation-of-a-past-event-from-evidence",
+      "questionBatch": "1030",
+      "status": "no producer pair in exact batch"
+    }
+  ],
+  "levels": {
+    "1": 0,
+    "2": 0,
+    "3": 13,
+    "4": 13,
+    "5": 22,
+    "6": 10,
+    "7": 20,
+    "8": 12,
+    "9": 0
+  },
+  "totals": {
+    "senses": 23010,
+    "heads": 19914,
+    "questions": 46508
+  },
+  "checkedPriorModes": 46328,
+  "olderModesChanged": 0,
+  "duplicateScope": {
+    "exactRawRefsAtStart": 694,
+    "editedEnglishStrings": 27,
+    "normalizedForms": 51,
+    "exactAndEightTokenHits": 0
+  },
+  "bslSourceSHA256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+  "bslRecords": [
+    253,
+    150,
+    1116,
+    655,
+    957,
+    475,
+    999,
+    818,
+    838,
+    1369,
+    87,
+    590,
+    1731,
+    1483
+  ]
+}
