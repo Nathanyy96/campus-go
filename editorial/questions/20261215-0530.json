@@ -1,0 +1,578 @@
+[
+  {
+    "id": "crossing-button-button-for-requesting-a-pedestrian-signal-20261215-0530",
+    "senseId": "crossing button:button-for-requesting-a-pedestrian-signal",
+    "meaning": {
+      "sentence": "Someone waiting to cross had already requested the pedestrian phase by pressing the ___ on the pole.",
+      "translation": "有人在等過馬路時，已經按下柱子上的行人穿越按鈕，向號誌申請通行。",
+      "reason": "按這顆按鈕是向號誌提出行人通行需求。其他選項：bus stop button：按鈕接在路口號誌上，不是在車上通知司機；walk signal：題目指提出通行需求的按鈕，不是顯示結果的燈號；call box：行人是在請號誌安排通行，沒有呼叫人員。"
+    },
+    "cloze": {
+      "sentence": "The clerk told us that at this junction we must press the ___ to ask for the next pedestrian phase.",
+      "translation": "店員告訴我們，在這個路口要按行人穿越按鈕，才會在接下來的號誌週期安排讓行人過街。",
+      "reason": "要讓這個路口的號誌排入行人通行階段，就得按這個按鈕。其他選項：bus stop button：下車鈴是提醒司機有人要下車，不控制路口號誌；walk signal：那是顯示何時可過街的燈號，不是拿來按的裝置；call box：通話箱是用來聯絡人員，不是向號誌申請過街。"
+    },
+    "other": [
+      [
+        "bus stop button",
+        "公車下車鈴"
+      ],
+      [
+        "walk signal",
+        "行人通行號誌"
+      ],
+      [
+        "call box",
+        "求助通話箱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "walk-signal-signal-showing-when-pedestrians-may-start-crossing-20261215-0530",
+    "senseId": "walk signal:signal-showing-when-pedestrians-may-start-crossing",
+    "meaning": {
+      "sentence": "A white walking figure lit up for pedestrians, and the guide pointed to the ___ as permission to start crossing.",
+      "translation": "白色行走人形燈亮起，導遊指著行人通行號誌，表示現在可以開始過馬路。",
+      "reason": "亮起的行走人形表示可以開始過街。其他選項：green turn arrow：白色行走人形是給行人看的，不是車輛的綠箭頭；crossing button：導遊指的是已亮起的通行燈，不是給行人按的按鈕；street name sign：路名牌只能告訴你路的名稱。"
+    },
+    "cloze": {
+      "sentence": "We stayed at the curb until the ___ changed from a raised hand to a walking figure.",
+      "translation": "我們站在路緣等，直到行人通行號誌從手掌圖案切成行走人形。",
+      "reason": "從手掌變成人形的是控制行人的號誌。其他選項：green turn arrow：綠箭頭引導車輛轉彎，不會顯示手掌和行走人形；crossing button：按鈕用來申請通行，不是會切換圖案的燈號；street name sign：路名牌不會變換圖案告知通行時間。"
+    },
+    "other": [
+      [
+        "green turn arrow",
+        "轉彎綠箭頭"
+      ],
+      [
+        "crossing button",
+        "行人穿越按鈕"
+      ],
+      [
+        "street name sign",
+        "路名牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "street-name-sign-sign-identifying-the-name-of-a-street-20261215-0530",
+    "senseId": "street name sign:sign-identifying-the-name-of-a-street",
+    "meaning": {
+      "sentence": "To make sure we had reached Maple Avenue, I checked the ___ attached to the corner pole.",
+      "translation": "為了確認我們到了楓樹大道，我看了街角柱子上的路名牌。",
+      "reason": "查的是街道名稱，不是規定或方位。其他選項：parking sign：讀的是叫不叫楓樹大道，不是在找停車規定；route map：街角柱子上一面牌就標出路名，沒有看整張路線圖；crossing signal：號誌不會告訴你這條街叫什麼。"
+    },
+    "cloze": {
+      "sentence": "A worker replaced the ___ because the lettering on Cedar Street's corner plate had faded and no one could read the road's name.",
+      "translation": "雪松街街角那塊牌子的字退色了，大家看不清路名，所以工人換了一面路名牌。",
+      "reason": "更換的是載明街道名稱的牌子。其他選項：parking sign：不是在確認停車時間或限制；route map：題目是一面載明單一路名的牌子，不是一張地圖；crossing signal：那是控制能否通行的燈號，不是寫路名的牌子。"
+    },
+    "other": [
+      [
+        "parking sign",
+        "停車規定牌"
+      ],
+      [
+        "route map",
+        "路線圖"
+      ],
+      [
+        "crossing signal",
+        "穿越號誌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "bike-box-marked-waiting-area-for-bicycles-ahead-of-cars-at-a-signal-20261215-0530",
+    "senseId": "bike box:marked-waiting-area-for-bicycles-ahead-of-cars-at-a-signal",
+    "meaning": {
+      "sentence": "The red light stopped the cars at the first line, leaving a marked ___ for cyclists just ahead of them.",
+      "translation": "紅燈時，汽車在第一道停止線前停下，前面留出一個劃線的自行車停等區。",
+      "reason": "自行車在紅燈時可在比汽車更靠前的區域停等。其他選項：bike rack：這是路面上的等待區，不是固定車架；turn lane：題幹描述紅燈停等，不是轉向路線；bus bay：區域是留給自行車騎士，而不是等公車靠站。"
+    },
+    "cloze": {
+      "sentence": "At the junction, Lea rode past the waiting car along the bike lane and stopped inside the painted ___ in front of its stop line.",
+      "translation": "在路口，莉亞沿自行車道騎過等候的汽車，停在汽車停止線前劃設的自行車停等區內。",
+      "reason": "空格是在汽車停止線前、讓自行車停等的方格。其他選項：bike rack：她是在騎車等號誌，不是下車把車鎖起來；turn lane：劃出的是前方等候區，不是給車輛轉彎的車道；bus bay：位置在汽車停止線前，不是公車停靠接送乘客的凹入處。"
+    },
+    "other": [
+      [
+        "bike rack",
+        "自行車停車架"
+      ],
+      [
+        "turn lane",
+        "轉彎車道"
+      ],
+      [
+        "bus bay",
+        "公車停靠港灣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "street-sweeper-vehicle-that-cleans-road-surfaces-20261215-0530",
+    "senseId": "street sweeper:vehicle-that-cleans-road-surfaces",
+    "meaning": {
+      "sentence": "The town sent a ___ down the avenue, and its rotating brushes picked up sand from the road surface.",
+      "translation": "鎮公所派了一台道路清掃車沿大道行駛，用旋轉刷把路面的沙子掃起來。",
+      "reason": "有刷具清除路面沙土的車是道路清掃車。其他選項：garbage truck：車上的旋轉刷是用來打掃路面，不是收垃圾桶；snowplow：掃的是沙土，不是用鏟板推雪；tow truck：沒有受困或需移走的車，只有路面砂土。"
+    },
+    "cloze": {
+      "sentence": "After the parade, a ___ made two slow passes and swept confetti into its collection hopper.",
+      "translation": "遊行結束後，一台道路清掃車慢慢開過兩趟，把彩紙屑掃進集塵箱。",
+      "reason": "設備不是領走垃圾桶，而是一路把散在路面的紙屑掃進車內。其他選項：garbage truck：垃圾車常收集袋裝或桶裝垃圾，這台是把紙屑直接從地面掃起來；snowplow：題目不是推開積雪，而是把紙屑收進箱內；tow truck：沒有要移動車輛，清理的是地上的紙屑。"
+    },
+    "other": [
+      [
+        "garbage truck",
+        "垃圾車"
+      ],
+      [
+        "snowplow",
+        "除雪車"
+      ],
+      [
+        "tow truck",
+        "拖吊車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "median-strip-strip-dividing-traffic-going-in-opposite-directions-20261215-0530",
+    "senseId": "median strip:strip-dividing-traffic-going-in-opposite-directions",
+    "meaning": {
+      "sentence": "A long grassy ___ kept eastbound traffic apart from the cars going west.",
+      "translation": "一條長長的草地中央分隔帶，把東向車流與西向汽車分開。",
+      "reason": "帶狀區域處在道路中央，隔開相反方向的車。其他選項：road shoulder：路肩在靠路邊的位置，不會把東西向分開；traffic lane：草帶不供汽車在上面行駛；guardrail：長條草地是分隔用的區域，不是一排護欄。"
+    },
+    "cloze": {
+      "sentence": "Before the avenue was divided, cars going opposite ways had only a painted line between them; now a long band of raised ground, the ___, keeps the two streams apart.",
+      "translation": "大道以前沒有實體分隔，兩個方向的車之間只有一道標線；現在則有一長條抬高的中央分隔帶把兩股車流隔開。",
+      "reason": "所指是分開兩個方向車流的實體帶狀區，而不只是線。其他選項：road shoulder：路肩在行車道外側，不在兩個方向車流之間；traffic lane：行車道是供車走的空間，不是隔開兩側的抬高區；guardrail：在這裡新增的是一條抬高的分隔帶，不是特指欄杆構件。"
+    },
+    "other": [
+      [
+        "road shoulder",
+        "路肩"
+      ],
+      [
+        "traffic lane",
+        "行車道"
+      ],
+      [
+        "guardrail",
+        "護欄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "tactile-arrow-raised-direction-indicator-on-an-accessible-control-20261215-0530",
+    "senseId": "tactile arrow:raised-direction-indicator-on-an-accessible-control",
+    "meaning": {
+      "sentence": "The control had a raised ___ that let a pedestrian tell which way it pointed without looking.",
+      "translation": "控制裝置上有個凸起的觸覺箭頭，行人不用看也能摸出它指向哪裡。",
+      "reason": "可以靠摸辨認箭頭的指向。其他選項：braille number：題幹重點在箭頭朝向，不是摸出數字；painted stripe：題目特別說符號有凸起，並非只漆出一條線；push button：能指出方向的是箭頭；如果只按按鈕，不能據此知道它指哪邊。"
+    },
+    "cloze": {
+      "sentence": "At the crossing panel, Mei confirmed the direction by touching its pointed ___ instead of trying to read a printed label.",
+      "translation": "美不是用眼睛讀面板上的標籤，而是摸著尖頭的觸覺箭頭確認過街方向。",
+      "reason": "線索是摸得到箭頭的形狀和方向。其他選項：braille number：讀出編號不等於摸出箭頭朝哪邊指；painted stripe：平面的標線不會給手指一個凸起的箭頭尖端；push button：按鈕可以輸入要求，題目指的是提供方向資訊的符號。"
+    },
+    "other": [
+      [
+        "braille number",
+        "點字數字"
+      ],
+      [
+        "painted stripe",
+        "油漆條紋"
+      ],
+      [
+        "push button",
+        "按鈕"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "tree-grate-metal-or-stone-grid-covering-soil-around-street-tree-20261215-0530",
+    "senseId": "tree grate:metal-or-stone-grid-covering-soil-around-street-tree",
+    "meaning": {
+      "sentence": "The city laid a slotted ___ around the base of the elm to cover the soil without filling the opening against the trunk.",
+      "translation": "市府在榆樹樹幹底部周圍裝了有縫隙的樹穴格柵，蓋住土面，又不把樹幹旁的開口填死。",
+      "reason": "它蓋的是街樹周圍的土，不是排水井。其他選項：storm drain grate：對象是榆樹底部的土壤，不是路面雨水入口；tree guard：題幹說覆蓋土面，不是在樹旁直立防撞；plant label：名牌不會是用來覆蓋樹根周圍土面的格柵。"
+    },
+    "cloze": {
+      "sentence": "The arborist lifted a section of the metal ___ to inspect the soil directly around the maple trunk.",
+      "translation": "樹藝師掀開一段金屬樹穴格柵，檢查楓樹樹幹四周的土壤。",
+      "reason": "格柵安在樹幹周圍的土面上，掀開後可直接看土。其他選項：storm drain grate：它蓋集水口，不是圍住楓樹的土；tree guard：護樹欄通常立在四周防碰撞，不是鋪在土面上的蓋子；plant label：名牌用來辨認植物，掀開也看不到一片原本被覆蓋的土面。"
+    },
+    "other": [
+      [
+        "storm drain grate",
+        "雨水排水格柵"
+      ],
+      [
+        "tree guard",
+        "護樹欄"
+      ],
+      [
+        "plant label",
+        "植物名牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "curb-inlet-opening-in-the-curb-that-drains-surface-water-20261215-0530",
+    "senseId": "curb inlet:opening-in-the-curb-that-drains-surface-water",
+    "meaning": {
+      "sentence": "Runoff entered the drainage system through a horizontal opening cut into the side of the raised curb, a ___.",
+      "translation": "積水從凸起的路緣側面一道橫向開口流進排水系統，那道開口就是路緣排水口。",
+      "reason": "這是開在路緣側面的排水口，功能是讓水流入。其他選項：storm drain grate：不是覆蓋格條，而是刻在側面的進水開口；curb ramp：所述開口要接收路面排水，不是供行人或車輪通過的坡面；utility cover：重點是水流進排水系統，不是開蓋檢修設備。"
+    },
+    "cloze": {
+      "sentence": "The crew removed a bottle wedged in the ___, the side opening where rainwater is supposed to flow off the gutter.",
+      "translation": "工班把卡在路緣排水口裡的瓶子取出來；雨水原本應該沿著側溝從這個側面開口流進去。",
+      "reason": "瓶子卡住的是側面進水開口，不是路面上方的蓋板。其他選項：storm drain grate：格柵是覆住集水口的格條，題目指路緣側面的開口本身；curb ramp：坡道讓人或輪椅高低轉接，不是側溝進水用的孔；utility cover：蓋板可開啟以維護管線，題目指一般降雨時水會流入的開口。"
+    },
+    "other": [
+      [
+        "storm drain grate",
+        "雨水排水格柵"
+      ],
+      [
+        "curb ramp",
+        "路緣坡道"
+      ],
+      [
+        "utility cover",
+        "管線設施蓋板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "street-furniture-fixtures-installed-in-public-street-spaces-20261215-0530",
+    "senseId": "street furniture:fixtures-installed-in-public-street-spaces",
+    "meaning": {
+      "sentence": "The planner used ___ as the collective term for the benches, bins, and bicycle racks installed along the pavement.",
+      "translation": "規劃人員用「街道家具」統稱人行道旁設置的長椅、垃圾桶及自行車停車架。",
+      "reason": "空格要能合稱多種街道設施，不是其中一個器材。其他選項：road markings：所列的三樣都是實體設備，不是在路面畫的記號；shop inventory：這些設備已設在公共空間，不是打算賣的貨；street trees：自行車架和垃圾桶都是設施，不是樹。"
+    },
+    "cloze": {
+      "sentence": "The accessible route needed more room, so the city moved the ___, including the bench and waste bin, away from the middle of the footway.",
+      "translation": "無障礙通道需要更多空間，市府就把長椅和垃圾桶等街道家具從人行道中間移開。",
+      "reason": "長椅和垃圾桶一起算作設置在街道上的公共設施。其他選項：road markings：要搬的是實物長椅和垃圾桶，不是路面線條；shop inventory：這些是沿公共步道設置的設施，不是店家存貨；street trees：題幹列的是長椅和垃圾桶，而非種植的樹。"
+    },
+    "other": [
+      [
+        "road markings",
+        "道路標線"
+      ],
+      [
+        "shop inventory",
+        "商店庫存"
+      ],
+      [
+        "street trees",
+        "街樹"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "utility-cover-removable-cover-allowing-access-to-underground-services-20261215-0530",
+    "senseId": "utility cover:removable-cover-allowing-access-to-underground-services",
+    "meaning": {
+      "sentence": "The inspector lifted the solid ___ in the pavement to reach the communication cables below.",
+      "translation": "檢查員掀開人行道上的實心管線設施蓋板，去查看底下的通訊纜線。",
+      "reason": "掀開蓋板才能接觸地下通訊管線。其他選項：tree grate：下面是纜線，不是樹木的根部與泥土；storm drain grate：蓋板是實心，用於管線維護，並非讓雨水穿過；road plate：這是專用檢修蓋，不是施工期間鋪來遮大坑的鋼板。"
+    },
+    "cloze": {
+      "sentence": "The crew closed the ___ again after checking the gas valve through the small access opening in the sidewalk.",
+      "translation": "工班從人行道上的小型檢修口查完瓦斯閥門後，把管線設施蓋板重新蓋好。",
+      "reason": "這個蓋板覆住可檢修地下設施的小開口。其他選項：tree grate：樹穴格柵是鋪在街樹根部的土面，下面不是瓦斯閥門；storm drain grate：排水格柵保持可進水，題目是查瓦斯閥門的檢修開口；road plate：臨時鋪路鋼板多跨在工地或路面開挖處，題目是正常可重新蓋合的固定檢修口。"
+    },
+    "other": [
+      [
+        "tree grate",
+        "樹穴格柵"
+      ],
+      [
+        "storm drain grate",
+        "雨水排水格柵"
+      ],
+      [
+        "road plate",
+        "臨時鋪路鋼板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "storm-drain-grate-grid-covering-an-opening-that-collects-rainwater-20261215-0530",
+    "senseId": "storm drain grate:grid-covering-an-opening-that-collects-rainwater",
+    "meaning": {
+      "sentence": "The metal bars of the ___ let rainwater fall into the street's inlet while keeping larger debris out.",
+      "translation": "雨水排水格柵的金屬條讓雨水落進街道的集水口，同時攔下較大的雜物。",
+      "reason": "題目所需的是有格條、蓋住集水口的平台。其他選項：utility cover：題目要雨水穿過金屬條，並非掀開蓋子檢查管線；curb inlet：題目指的是裝在開口上的有孔蓋件，不是入口本身；tree grate：判斷線索是直接下方有街道集水口，沒有樹。"
+    },
+    "cloze": {
+      "sentence": "The city replaced a damaged ___ after one of its bars snapped over the rectangular rainwater inlet.",
+      "translation": "長方形的雨水集水口上有一根格條斷了，市府便把受損的雨水排水格柵換掉。",
+      "reason": "損壞的是集水口上方的格條構件，不是開口本身。其他選項：utility cover：管線蓋板通常是實心的，題目有金屬格條和雨水入口；curb inlet：排水口是供水流入的開口，題目是在更換開口上方的格條；tree grate：樹穴格柵蓋的是樹幹周圍的土面，不是雨水集水口。"
+    },
+    "other": [
+      [
+        "utility cover",
+        "管線設施蓋板"
+      ],
+      [
+        "curb inlet",
+        "路緣排水口"
+      ],
+      [
+        "tree grate",
+        "樹穴格柵"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "channelizing-island-raised-island-that-guides-vehicles-into-specific-paths-20261215-0530",
+    "senseId": "channelizing island:raised-island-that-guides-vehicles-into-specific-paths",
+    "meaning": {
+      "sentence": "A raised ___ at the fork guides drivers into separate turning paths before they reach the next signal.",
+      "translation": "岔路口有一座抬高的導流島，車輛尚未到下一組號誌就先被導入不同的轉向路線。",
+      "reason": "道路小島把同一方向接近路口的車流分到不同動線。其他選項：pedestrian refuge island：沒有提到行人停留，作用是引導車輛轉向；median strip：是同向車流依不同去向分開，不是隔開對向車；turn lane marking：提示明白寫是凸起的島，不是畫線。"
+    },
+    "cloze": {
+      "sentence": "The new ___ makes right-turning cars follow a curved path around the small concrete island instead of cutting across the through lane.",
+      "translation": "新設的導流島讓右轉車依小型混凝土島的外緣走弧線，不會直接切過直行車道。",
+      "reason": "設置混凝土島是為了分開並引導轉彎動線。其他選項：pedestrian refuge island：行人庇護島是讓行人分段過街時停留；題目的用途是改變右轉車的行進路線；median strip：分隔帶隔開相反方向車流，題目是將同向車分到直行和右轉；turn lane marking：題目描述的是有實體的小島，不是只畫在路面的線。"
+    },
+    "other": [
+      [
+        "pedestrian refuge island",
+        "行人庇護島"
+      ],
+      [
+        "median strip",
+        "中央分隔帶"
+      ],
+      [
+        "turn lane marking",
+        "轉彎車道標線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "sight-triangle-triangular-clear-area-maintaining-driver-visibility-at-intersection-20261215-0530",
+    "senseId": "sight triangle:triangular-clear-area-maintaining-driver-visibility-at-intersection",
+    "meaning": {
+      "sentence": "The planner drew a clear zone with three corners across the two approaching roads so drivers could see each other; that zone is the ___.",
+      "translation": "規劃人員在通往路口的兩條道路之間畫出一塊三角形淨空區，使駕駛互相看得見；這就是交叉口視距三角區。",
+      "reason": "這塊三角區必須保持淨空，讓兩側駕駛在入路口前看清。其他選項：crosswalk：這區是為了駕駛視線，不是給行人通過的帶狀路面；setback line：題目要三角形的區域，並非一條退縮界線；turning radius：談的是看得見，不是車轉得過去。"
+    },
+    "cloze": {
+      "sentence": "At the T-junction, we moved the tall shrubs outside the ___ marked on the plan so drivers could see down both approaching roads.",
+      "translation": "丁字路口的高灌木被移到圖面標示的交叉口視距三角區之外，駕駛就能看清兩個來車方向。",
+      "reason": "移開的是會遮視線的植物，目的在維持路口視距。其他選項：crosswalk：穿越道標示行人走的位置，題目指因汽車視線而淨空的三角地帶；setback line：那是一條限制建築位置的線，不是由路口視線需要劃出的三角區；turning radius：半徑描述車走的彎有多大，不描述相互看見的範圍。"
+    },
+    "other": [
+      [
+        "crosswalk",
+        "行人穿越道"
+      ],
+      [
+        "setback line",
+        "建築退縮線"
+      ],
+      [
+        "turning radius",
+        "轉彎半徑"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "signal-priority-preferential-signal-timing-for-selected-vehicles-20261215-0530",
+    "senseId": "signal priority:preferential-signal-timing-for-selected-vehicles",
+    "meaning": {
+      "sentence": "The controller extended the green phase specifically for an approaching tram, an example of ___.",
+      "translation": "控制器特別延長綠燈讓即將進站的電車通過，這是號誌優先的一例。",
+      "reason": "延長號誌時間來優先放行指定車輛。其他選項：fixed-cycle timing：號誌因電車到場臨時給優先，不是照固定週期一律放行；parking enforcement：這些線索都跟綠燈時間有關，不是停車執法；dedicated bus lane：電車用得到的是多幾秒綠燈，題目沒變更車道。"
+    },
+    "cloze": {
+      "sentence": "Since introducing ___, the city lets the signal shorten the wait at red when a bus running late approaches.",
+      "translation": "實施號誌優先之後，誤點公車一接近，市府的號誌就能縮短它等紅燈的時間。",
+      "reason": "依公車是否誤點調整燈號，而非一律固定運作。其他選項：fixed-cycle timing：固定週期不會依特定誤點車輛接近來調整等候時間；parking enforcement：這是路口燈號安排，不是在處理違規停車；dedicated bus lane：專用道分配道路空間；本題調整的是交通燈的時間。"
+    },
+    "other": [
+      [
+        "fixed-cycle timing",
+        "固定週期號誌"
+      ],
+      [
+        "parking enforcement",
+        "停車取締"
+      ],
+      [
+        "dedicated bus lane",
+        "公車專用道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "mountable-curb-low-sloped-curb-which-vehicles-can-cross-when-needed-20261215-0530",
+    "senseId": "mountable curb:low-sloped-curb-which-vehicles-can-cross-when-needed",
+    "meaning": {
+      "sentence": "The service entrance used a ___ with a low sloping face so a truck could cross its edge without an abrupt bump.",
+      "translation": "服務出入口設有低矮帶斜面的可跨越式路緣，讓卡車能平順地駛過邊緣。",
+      "reason": "低矮斜邊特意讓車輪可以跨過。其他選項：barrier curb：並不阻擋卡車，而是讓卡車平順通過；speed hump：題目指服務口旁的邊緣斜面，而不是整條車道上的減速設施；curb inlet：線索是車輪上得去，並沒有在說集水。"
+    },
+    "cloze": {
+      "sentence": "The fire crew could drive a large vehicle up over the ___ when necessary because the curb edge rose gradually instead of forming a tall step.",
+      "translation": "必要時，消防人員能把大型車駛上可跨越式路緣，因為路緣逐漸抬高，不是高高的直角階。",
+      "reason": "路緣設計體現在緩升的斜面，供車輛必要時跨越。其他選項：barrier curb：阻隔式路緣的作用是防止車輪越過，題目恰好要能開上去；speed hump：減速丘橫跨行車道讓車減速，本題是可越過的路緣邊；curb inlet：排水口讓水流入側溝，並非提供車輪緩坡。"
+    },
+    "other": [
+      [
+        "barrier curb",
+        "阻隔式路緣"
+      ],
+      [
+        "speed hump",
+        "減速丘"
+      ],
+      [
+        "curb inlet",
+        "路緣排水口"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "dead-end-sign-road-sign-indicating-no-through-road-20261215-0530",
+    "senseId": "dead-end sign:road-sign-indicating-no-through-road",
+    "meaning": {
+      "sentence": "The ___ warned us that this road stopped at a fence and gave no route through to the next block.",
+      "translation": "死路告示提醒我們，這條路到圍籬就結束，不能通到下一個街區。",
+      "reason": "牌子是警告道路無法繼續通行。其他選項：one-way sign：告示重點不是只能往哪個方向開，而是圍籬處就走不通；no-entry sign：警告沒有通往下一街區，並不代表不能把車開進現有路段；parking sign：通行問題和是否准停車不同。"
+    },
+    "cloze": {
+      "sentence": "A ___ at the start of the lane warned drivers that there was no connection at the far end, so we chose the next street instead.",
+      "translation": "巷口的死路告示提醒駕駛巷底不通，所以我們改走下一條街。",
+      "reason": "牌子說近端可進，遠端沒有出口，是死路。其他選項：one-way sign：單行道限制方向，不等於遠端沒有出口；no-entry sign：巷子可以開進去，只是不能開通到底，不是禁止進入；parking sign：題目給的是道路通不通的訊息，不是停車規定。"
+    },
+    "other": [
+      [
+        "one-way sign",
+        "單行道告示"
+      ],
+      [
+        "no-entry sign",
+        "禁止進入標誌"
+      ],
+      [
+        "parking sign",
+        "停車規定牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  },
+  {
+    "id": "speed-display-roadside-display-showing-a-driver-their-current-speed-20261215-0530",
+    "senseId": "speed display:roadside-display-showing-a-driver-their-current-speed",
+    "meaning": {
+      "sentence": "As my car approached, the roadside ___ showed my current speed rather than the legal limit.",
+      "translation": "我開車接近時，路邊的車速顯示牌顯示我當下的速度，而不是法定速限。",
+      "reason": "顯示的是量到的車速，不是道路的規定上限。其他選項：speed limit sign：題目已說不是法定上限，而是目前的實際速度；traffic counter：路牌顯示當下車速，不是在記錄多少輛車通過；route number sign：數字依這輛車的速度顯示，跟公路編號無關。"
+    },
+    "cloze": {
+      "sentence": "When I slowed from 39 to 30, the number on the roadside ___ changed immediately to match.",
+      "translation": "我從 39 減速到 30，路邊車速顯示牌上的數字馬上跟著變了。",
+      "reason": "看板數字隨這輛車的速度改變，屬實測回饋。其他選項：speed limit sign：速限不會因為某輛車減速就改變；traffic counter：計數器記錄經過的車數，而不是即時顯示某輛車的車速；route number sign：公路編號與個別行車速度無關。"
+    },
+    "other": [
+      [
+        "speed limit sign",
+        "速限標誌"
+      ],
+      [
+        "traffic counter",
+        "車流計數器"
+      ],
+      [
+        "route number sign",
+        "公路編號牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "807d8cfab2ea7df435172f531aafb65bb4b1d732"
+    }
+  }
+]
