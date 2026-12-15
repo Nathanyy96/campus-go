@@ -1,0 +1,622 @@
+{
+  "scheduled": "2026-12-15T09:00:00Z",
+  "base": "4795a33d41b635e02cbf17b4cba6eaf5e38ae8cd",
+  "counts": [
+    {
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "entryCommit": "605007bcf90794f44f751e5291b1c1a1a7feb4a6",
+      "questionCommit": "b56f81e9272bea00dc9ea3443c2797db4963f073",
+      "entrySHA256": "211a8dc92c75ac295418abdf634ab260993fa6cd46ed312fd69a48ce56613f7c",
+      "questionSHA256": "ad93d316bfcf73dff803c7945a74dd1c264c11256d1967daf50076d9f6acdbc1",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "amended": 9,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0900-0700.json",
+        "editorial/questions/qa-approved-20261215-0900-0700.json"
+      ]
+    },
+    {
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "entryCommit": "e0846d4321e889ae787895161916be6fdba91dbf",
+      "questionCommit": "7c6c98378017cb3f6f414d17d14b5987b9c45581",
+      "entrySHA256": "e08bc4be83079406da6ea745fd15dd9e8b8121ca88e93a54198ccef6910ae058",
+      "questionSHA256": "dbd37bedb5ddf1ddd0c47e55836f6e76ee8ee21b86527c5d77262e12015ae93b",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "amended": 8,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0900-0730.json",
+        "editorial/questions/qa-approved-20261215-0900-0730.json"
+      ]
+    },
+    {
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "entryCommit": "fc63e51f6b0930e3193692d80aa12ebbdd81bc2f",
+      "questionCommit": "937b73e1cde2f9302148c4943a9ea1ad06c7e1fe",
+      "entrySHA256": "1d1db66a114882207f841ad1054452f5337affcccbbbfa5ba47e9a9de3ee6b7d",
+      "questionSHA256": "f785df95b9cc3abae665358815c6df0df6f8c830e982e112300d7be2d83f11db",
+      "intake": 18,
+      "accepted": 16,
+      "held": 2,
+      "amended": 16,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0900-0800.json",
+        "editorial/questions/qa-approved-20261215-0900-0800.json"
+      ]
+    },
+    {
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "entryCommit": "522d89eb0a679f8b97dc7059af6070afb163c1d6",
+      "questionCommit": "e1aa17646b3dd669e855c2dcba063abb826ab013",
+      "entrySHA256": "962fb1c9af4fffe1ee8ba43309dad7d8abcb2e4d4922b18323ec78cddb573466",
+      "questionSHA256": "834129572e78a3d87e5ee0168e9c35443b03457dd4cdc0be7e2733061f01c00c",
+      "intake": 25,
+      "accepted": 25,
+      "held": 0,
+      "amended": 20,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0900-0830.json",
+        "editorial/questions/qa-approved-20261215-0900-0830.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "what's the word:ask-for-a-word-that-one-cannot-recall",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "知道概念卻在找用詞，creak 問句修順",
+      "amended": true
+    },
+    {
+      "senseId": "how do you mean:ask-someone-to-explain-what-they-mean",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "對方前後矛盾，需要澄清，不問時間來源",
+      "amended": true
+    },
+    {
+      "senseId": "if that makes sense:check-whether-an-explanation-is-clear",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "空間和味道都是確認聽者理解",
+      "amended": true
+    },
+    {
+      "senseId": "not to put too fine a point on it:introduce-an-unusually-direct-comment",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "直說批評而非摘要或稱讚",
+      "amended": true
+    },
+    {
+      "senseId": "while we're on the subject:introduce-another-point-closely-related-to-the-current-topic",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "避免另外三項都因 of 不能填入，改由同一議題判斷",
+      "amended": true
+    },
+    {
+      "senseId": "that's the one:confirm-that-the-other-person-found-the-right-one",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "收據標籤與檔名均指特定一個",
+      "amended": true
+    },
+    {
+      "senseId": "sorry to keep you waiting:apologize-for-making-someone-wait",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "約診與回電均超過原定時間，配鑰匙中譯修順",
+      "amended": true
+    },
+    {
+      "senseId": "jump ahead:getting-to-a-later-point-before-the-current-one-is-finished",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "第三段仍在後面，補明要跳過未完成的第一段",
+      "amended": true
+    },
+    {
+      "senseId": "that's a different story:signal-that-a-different-case-should-be-judged-differently",
+      "entrySlot": "0644",
+      "questionSlot": "0700",
+      "status": "accept",
+      "reason": "短借長借、白天午夜分別需要不同判斷",
+      "amended": true
+    },
+    {
+      "senseId": "hard to tell:difficult-to-determine",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "標籤和霧阻礙判斷，兩題清楚，例句與分辨義相符。",
+      "amended": false
+    },
+    {
+      "senseId": "get mixed up:become-confused-between-similar-items",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "同名及同門號易搞混，調中文時態與補區辨線索。",
+      "amended": true
+    },
+    {
+      "senseId": "give the wrong impression:cause-a-mistaken-understanding",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "明示入口空卻讓人誤以為沒人，與漏頁兩種誤判分開。",
+      "amended": true
+    },
+    {
+      "senseId": "as far as that goes:limit-what-was-said-to-that-point",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "檯燈題補限制只確認亮了，不代表整條電路正常；草稿限及上午。",
+      "amended": true
+    },
+    {
+      "senseId": "jump to conclusions:decide-before-having-enough-evidence",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "把否定式改為具體提前指責，避免『不要先查證』等錯讀。",
+      "amended": true
+    },
+    {
+      "senseId": "sounds about right:agree-that-an-estimate-seems-reasonable",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "十四張已確認，另有一張只是預期；保留大約合理的語氣。",
+      "amended": true
+    },
+    {
+      "senseId": "against that backdrop:in-light-of-the-situation-just-described",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "改物流因果讓車站搬移確有先前背景，譯文不再擅自把 missed 解成不準時。",
+      "amended": true
+    },
+    {
+      "senseId": "give the lie to:show-that-a-claim-is-false",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "雕像不再只證明兩個日期，連續影像能反駁自週日起就失蹤；簽收題補全批與範圍。",
+      "amended": true
+    },
+    {
+      "senseId": "hardly the point:not-the-real-issue-in-the-discussion",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "地板與寄送名單是當務之急，油漆與標誌均其次。",
+      "amended": false
+    },
+    {
+      "senseId": "make much of:attach-importance-or-attention-to-something",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "修暖身前延誤的語境，特別突顯不將小問題當回事。",
+      "amended": true
+    },
+    {
+      "senseId": "at your fingertips:available-to-use-or-look-up-immediately",
+      "entrySlot": "0714",
+      "questionSlot": "0730",
+      "status": "accept",
+      "reason": "螢幕及分機表隨時可查，兩題排除收起來或不好找。",
+      "amended": false
+    },
+    {
+      "senseId": "tray liner:removable-layer-protecting-a-tray-surface",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "拋棄式托盤墊與托盤或桌旗可區分；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "pour off:remove-liquid-by-pouring-while-leaving-what-remains",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "更換 C 食材，原先沉澱後倒清液過度貼近例句；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "loose fitting:connection-piece-that-is-not-securely-fastened",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "hold",
+      "reason": "術語可拆成 loose ＋ fitting，宜補入 fitting 的技術義／搭配；暫不另立片語卡。"
+    },
+    {
+      "senseId": "working clearance:space-needed-to-reach-and-operate-safely",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "空間是操作扳手及向上取電池，不是收納容量；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "leave a residue:cause-some-material-to-remain-on-a-surface",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "C 原和膠帶例句過近，改鏡面噴霧保留表面殘留義；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "cut to fit:trim-material-to-the-dimensions-needed",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "原 M 可想成把泡棉拉伸到袋內；明說多出部分需裁掉；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "transfer tape:temporary-adhesive-film-used-to-position-cut-decals",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "轉貼膜保間距，和遮蔽用途／底紙有別；聚氯乙烯字面譯詞不必要；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "scrape clean:remove-a-coating-or-debris-by-scraping-until-clean",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "hold",
+      "reason": "與 scrape off 教同一刮除場景；受詞＋clean 適合補在動詞搭配。"
+    },
+    {
+      "senseId": "wet-sand:smooth-a-surface-with-sandpaper-while-using-water",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "濕砂紙磨平非拋亮，與乾拋或刮刀不同；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "blind hole:drilled-hole-that-does-not-go-through-the-material",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "孔停在板材內、另一面無孔，與通孔對照正確；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "paint stirrer:stick-or-tool-used-to-mix-paint",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "攪勻罐底顏料及混合基底漆，非滾筒上漆；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "brush guard:protective-cover-that-keeps-brush-bristles-in-shape",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "保護筆尖在畫具盒與晾乾時不變形，長例修動作主詞；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "witness mark:mark-showing-alignment-position-or-previous-movement",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "螺絲轉後比對線鬆脫，不是序號或深度；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "interference fit:fit-with-tight-assembly-caused-by-overlapping-part-dimensions",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "用直徑／孔徑比寬更準確，設計牢固不用另外螺絲；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "burnish the edge:polish-or-compress-an-edge-by-rubbing-it",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "皮革纖維靠磨壓伏貼，不是折邊；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "paint scraper:hand-tool-for-removing-paint-from-a-surface",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "刀片剷舊漆而不磨木材；putty brush 雖不是最典型詞，保留選項；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "raised grain:wood-fibers-that-have-lifted-and-made-a-surface-rough",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "遇水木纖維翹起非膠、砂痕或補土；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "cold joint:weak-interface-where-material-does-not-bond-to-an-earlier-layer",
+      "entrySlot": "0744",
+      "questionSlot": "0800",
+      "status": "accept",
+      "reason": "冷接縫主因是先澆層已凝結、兩層結合不良，不能只由數小時間隔確診；整理錯項說明的雙重標點。",
+      "amended": true
+    },
+    {
+      "senseId": "bill holder:small-folder-holding-a-restaurant-check",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "夾帳單／收小費是不同情境；M 餐巾理由不能跨用 C 的收據。",
+      "amended": true
+    },
+    {
+      "senseId": "desk pad:flat-protective-mat-on-a-desktop",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "鋪在書桌防墨污，非地墊或墊高螢幕；拭灰例與防墨污題可區別。",
+      "amended": false
+    },
+    {
+      "senseId": "drawer liner:removable-layer-protecting-the-bottom-of-a-drawer",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "可清洗內襯防漏；長例應說挖缺口避開凸起的螺絲頭。",
+      "amended": true
+    },
+    {
+      "senseId": "wall hook:hook-fastened-to-a-wall",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "兩例說固定牆面的可掛物鉤，修不自然的掛到鉤子。",
+      "amended": true
+    },
+    {
+      "senseId": "bag strap:length-of-material-used-to-carry-a-bag",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "背帶承重、可調高低；長例滑下的是整條帶子，而非「一端」。",
+      "amended": true
+    },
+    {
+      "senseId": "plate rack:holder-for-storing-plates-upright",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "插槽可直立分隔盤子；長例「拿盤子不用把手伸過熱水壺」更自然。",
+      "amended": true
+    },
+    {
+      "senseId": "paper sleeve:folded-paper-cover-fitting-around-an-item",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "M 未提供材質線索，plastic wrap 也能只包麵包中段，補紙製可滑套線索。",
+      "amended": true
+    },
+    {
+      "senseId": "window film:thin-sheet-applied-to-window-glass-for-privacy-or-light-control",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "霧面遮擋視線及刮平有色膜都明確；M 的理由不應借刮板線索。",
+      "amended": true
+    },
+    {
+      "senseId": "sample card:card-showing-examples-of-colors-materials-or-designs",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "M 印刷色票與 C 實際布樣是兩種樣品；M 三項回饋改成色樣語境。",
+      "amended": true
+    },
+    {
+      "senseId": "break the seal:open-or-rupture-a-closure-that-shows-an-item-was-unopened",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "拆封不是看標籤或回蓋；M 補抽去封條後蓋子才可開，使選項更唯一。",
+      "amended": true
+    },
+    {
+      "senseId": "tap test:test-that-uses-the-sound-of-tapping-to-assess-an-object",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "藉敲擊聲辨別不同表面狀況，與其他測試精確區別。",
+      "amended": false
+    },
+    {
+      "senseId": "over-the-door rack:storage-rack-that-hangs-from-the-top-of-a-door",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "門板上緣是必要搭配；M 理由原先提了題面沒出現的衣鉤。",
+      "amended": true
+    },
+    {
+      "senseId": "broom closet:small-cupboard-for-brooms-and-cleaning-equipment",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "掃具櫃靠拖把、畚箕等線索；將「高個」改正成「高的」。",
+      "amended": true
+    },
+    {
+      "senseId": "shear strength:resistance-to-forces-that-slide-layers-past-one-another",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "平行於黏接面施力，不是垂直拉開或測硬度；精確。",
+      "amended": false
+    },
+    {
+      "senseId": "backer rod:flexible-rod-inserted-behind-joint-sealant",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "填縫膠下面控制深度的柔軟棒與玻璃壓條不同；說明保留。",
+      "amended": false
+    },
+    {
+      "senseId": "bond line:thin-layer-or-boundary-where-two-materials-are-bonded",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "木板剖面與磁磚背板都表示膠層，中文「一層膠合線」改膠合層。",
+      "amended": true
+    },
+    {
+      "senseId": "hard stop:fixed-limit-that-prevents-further-movement",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "實體擋板與警示、標記或導向不同，M 不應偷用 C 的抽屜。",
+      "amended": true
+    },
+    {
+      "senseId": "spall off:break-away-in-small-fragments-from-a-surface",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "受凍及反覆受熱的表層剝落兩個例境成立；不需要動選項。",
+      "amended": false
+    },
+    {
+      "senseId": "breakaway tab:small-part-designed-to-snap-off-when-removed-or-opened",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "首次扭開即折斷的封籤，是零件而非 break the seal 動作；C 翻成自然拆封痕跡。",
+      "amended": true
+    },
+    {
+      "senseId": "threshold:sill-at-the-bottom-of-a-doorway",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "保留實體門檻，M 同形義需明說數值門檻不同，第四照舊介面。",
+      "amended": true
+    },
+    {
+      "senseId": "quotation:words-repeated-exactly-from-someone-else",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "對原始錄音與引號日記皆為逐字引用，非報價；中文自然。",
+      "amended": true
+    },
+    {
+      "senseId": "appraisal:formal-assessment-of-a-persons-work-performance",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "工作目標與員工紀錄皆為績效評核，非估價；統一台灣詞。",
+      "amended": true
+    },
+    {
+      "senseId": "reconciliation:process-of-making-financial-records-agree",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "對帳與財務差異說明精確，但 invoice 不是付款證據；改請款文件。",
+      "amended": true
+    },
+    {
+      "senseId": "charter:grant-official-status-or-authority-by-a-formal-document",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "屬授權設立的動詞義，第四正式文件是名詞，不可互換；保持原介面標籤。",
+      "amended": true
+    },
+    {
+      "senseId": "subscription:commitment-to-take-newly-issued-shares",
+      "entrySlot": "0814",
+      "questionSlot": "0830",
+      "status": "accept",
+      "reason": "新股認購非訂閱或配股，修 C 的中文主詞與「辦公室開幕」。",
+      "amended": true
+    }
+  ],
+  "totals": {
+    "senses": 22920,
+    "heads": 19838,
+    "questions": 46328
+  },
+  "unpairedUpstream": [
+    {
+      "id": "i didn't catch that:polite-request-to-repeat-something-not-heard",
+      "entrySlot": "0644",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "i don't follow:say-that-one-does-not-understand-an-explanation",
+      "entrySlot": "0644",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "did i get that right:ask-whether-one-heard-or-understood-correctly",
+      "entrySlot": "0644",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "i spoke too soon:admit-that-a-claim-was-made-before-the-outcome-was-known",
+      "entrySlot": "0644",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "that's not what i meant:correct-a-misunderstanding-of-ones-intention",
+      "entrySlot": "0644",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "discretion:care-in-what-one-reveals-or-says",
+      "entrySlot": "0814",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    },
+    {
+      "id": "redemption:repayment-of-the-principal-of-a-bond-or-other-security",
+      "entrySlot": "0814",
+      "why": "此輪未配題，詞庫保留候選，不納入整合。"
+    }
+  ],
+  "intake": 63,
+  "accepted": 61,
+  "amended": 53,
+  "hold": 2,
+  "rawHistoryRefs": 686,
+  "changedEnglish": 20
+}
