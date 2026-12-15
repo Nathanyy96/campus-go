@@ -1,0 +1,851 @@
+{
+  "intake": 93,
+  "approvedParent": "909dc70ee92ff53dc6a233f0c5f8b7cce7cc6bd9",
+  "accepted": 90,
+  "held": 3,
+  "amended": 57,
+  "unchanged": 33,
+  "bands": {
+    "beginner": 28,
+    "intermediate": 32,
+    "advanced": 30
+  },
+  "phrases": 89,
+  "decisions": [
+    {
+      "batch": "2300",
+      "senseId": "due date:library-or-work-deadline",
+      "pairId": "due-date-library-or-work-deadline-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "最晚交件／免逾期費，與開始或交貨日區分"
+    },
+    {
+      "batch": "2300",
+      "senseId": "library fine:fee-for-breaking-borrowing-rules",
+      "pairId": "library-fine-fee-for-breaking-borrowing-rules-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "逾期三週及還書箱上鎖是兩種合理情境；免罰款條件未斷言通用"
+    },
+    {
+      "batch": "2300",
+      "senseId": "reserved copy:copy-set-aside-for-someone",
+      "pairId": "reserved-copy-copy-set-aside-for-someone-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "櫃台姓名及來領本書是保留的線索"
+    },
+    {
+      "batch": "2300",
+      "senseId": "thumb through:browse-by-quickly-turning-pages",
+      "pairId": "thumb-through-browse-by-quickly-turning-pages-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "等預約和找特定圖的快速翻頁，不是背誦"
+    },
+    {
+      "batch": "2300",
+      "senseId": "legal deposit:statutory-delivery-of-published-copies",
+      "pairId": "legal-deposit-statutory-delivery-of-published-copies-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "法定送存不是支付款項；修正解析斷句"
+    },
+    {
+      "batch": "2300",
+      "senseId": "special collections:rare-distinct-or-archival-research-holdings",
+      "pairId": "special-collections-rare-distinct-or-archival-research-holdings-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "稀有手稿與受管理地圖獨立例題；補可指部門"
+    },
+    {
+      "batch": "2300",
+      "senseId": "open access:research-available-without-payment",
+      "pairId": "open-access-research-available-without-payment-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "讀全文、無登入或付費限制；修正逐字譯購買訂閱"
+    },
+    {
+      "batch": "2300",
+      "senseId": "dust jacket:removable-paper-cover-around-a-book",
+      "pairId": "dust-jacket-removable-paper-cover-around-a-book-20261214-2300",
+      "status": "hold",
+      "note": "核准母版已有 book jacket：書衣；套在書本外、可取下的封套。dust jacket 是同一實物的常用別名，應在原卡標註，不獨立再計。"
+    },
+    {
+      "batch": "2300",
+      "senseId": "front matter:preliminary-pages-before-main-text",
+      "pairId": "front-matter-preliminary-pages-before-main-text-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "第一章前的譯者附註、謝辭，非正文或封面"
+    },
+    {
+      "batch": "2300",
+      "senseId": "back matter:material-following-main-text",
+      "pairId": "back-matter-material-following-main-text-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "索引與縮寫表為正文後內頁而非封底；改用自然中文標籤說明"
+    },
+    {
+      "batch": "2300",
+      "senseId": "paperback edition:edition-in-a-flexible-cover",
+      "pairId": "paperback-edition-edition-in-a-flexible-cover-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "用可彎紙封面而非硬板辨識平裝版，移除不自然的背包假設"
+    },
+    {
+      "batch": "2300",
+      "senseId": "book fair:event-for-buying-or-discovering-books",
+      "pairId": "book-fair-event-for-buying-or-discovering-books-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "出版社售書和作者擺攤，食譜書譯清楚"
+    },
+    {
+      "batch": "2300",
+      "senseId": "picture book:book-that-tells-story-with-illustrations",
+      "pairId": "picture-book-book-that-tells-story-with-illustrations-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "故事由圖畫敘述，與文字益智用途不同"
+    },
+    {
+      "batch": "2300",
+      "senseId": "chapter book:childrens-book-divided-into-chapters",
+      "pairId": "chapter-book-childrens-book-divided-into-chapters-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "兒童由簡短圖畫故事轉入章節，讓章節線索更直接"
+    },
+    {
+      "batch": "2300",
+      "senseId": "board book:book-with-thick-rigid-pages",
+      "pairId": "board-book-book-with-thick-rigid-pages-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "厚紙板書頁與剛開始自行翻書的幼兒用途相符"
+    },
+    {
+      "batch": "2300",
+      "senseId": "book cover:outer-protective-front-or-back-of-book",
+      "pairId": "book-cover-outer-protective-front-or-back-of-book-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "大字外露與防住雨水，皆非內頁"
+    },
+    {
+      "batch": "2300",
+      "senseId": "book swap:event-where-people-exchange-books",
+      "pairId": "book-swap-event-where-people-exchange-books-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "放一本拿一本，不靠買書、簽名或比賽"
+    },
+    {
+      "batch": "2300",
+      "senseId": "circulation desk:library-desk-handling-loans-and-returns",
+      "pairId": "circulation-desk-library-desk-handling-loans-and-returns-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "協助館藏借還與參考查詢不同"
+    },
+    {
+      "batch": "2300",
+      "senseId": "advance copy:copy-distributed-before-general-publication",
+      "pairId": "advance-copy-copy-distributed-before-general-publication-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "寄的是小說不是收據，並非重印；補收到實體書的線索"
+    },
+    {
+      "batch": "2300",
+      "senseId": "desk copy:instructors-copy-for-adopted-course-book",
+      "pairId": "desk-copy-instructors-copy-for-adopted-course-book-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "正式採用後免費給老師備課，補出 book copy 線索"
+    },
+    {
+      "batch": "2300",
+      "senseId": "digital edition:edition-formatted-for-electronic-reading",
+      "pairId": "digital-edition-edition-formatted-for-electronic-reading-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "手機下載或放大文字對照紙本，改掉整本書都可放大的模糊說法"
+    },
+    {
+      "batch": "2300",
+      "senseId": "library catalog:searchable-list-of-library-holdings",
+      "pairId": "library-catalog-searchable-list-of-library-holdings-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "分館所在與可借狀態，改掉疊寫圖書館分館"
+    },
+    {
+      "batch": "2300",
+      "senseId": "print on demand:printing-only-when-orders-come-in",
+      "pairId": "print-on-demand-printing-only-when-orders-come-in-20261214-2300",
+      "status": "accept",
+      "amended": false,
+      "note": "接單才印和大量預印、純電子發行不同"
+    },
+    {
+      "batch": "2300",
+      "senseId": "library patron:person-who-uses-a-library",
+      "pairId": "library-patron-person-who-uses-a-library-20261214-2300",
+      "status": "accept",
+      "amended": true,
+      "note": "以訪客使用服務而不是讀者捐款作線索；避免店員本身也可能使用電腦的模糊"
+    },
+    {
+      "batch": "2330",
+      "senseId": "speaker stand:support-that-raises-a-speaker",
+      "pairId": "speaker-stand-support-that-raises-a-speaker-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "露台架高擴音器及可調支架各有線索，改長例避免把 hear above 譯成只聽到聊天。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "microphone stand:support-that-holds-a-microphone",
+      "pairId": "microphone-stand-support-that-holds-a-microphone-20261214-2330",
+      "status": "accept",
+      "amended": false,
+      "note": "兩手彈琴對照講台上的收音位置，器材用途都明確；長例同樣免手持但另有照片展示。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "volume knob:rotary-control-for-speaker-loudness",
+      "pairId": "volume-knob-rotary-control-for-speaker-loudness-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "轉旋鈕不換頻道也不關機，下一題重播同片段降低音量；修長例把大小聲與硬體動作分開。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "voice recorder:device-or-app-for-recording-sound",
+      "pairId": "voice-recorder-device-or-app-for-recording-sound-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "口述歷史與只留音訊的目的清楚；分接器只接聽音，並非保存；修「訪談聲音」為「訪談錄音」。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "playback speed:rate-at-which-a-recording-is-played",
+      "pairId": "playback-speed-rate-at-which-a-recording-is-played-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "0.75× 與 1.5× 建立速度兩個方向，播放同內容不等於音量改變；修正 M 的音量解析以免說所有倍率只代表速度。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "subtitle track:separate-set-of-subtitles-in-a-video",
+      "pairId": "subtitle-track-separate-set-of-subtitles-in-a-video-20261214-2330",
+      "status": "accept",
+      "amended": false,
+      "note": "字幕語言與日語配音、法文字和原聲各自區隔；不同於 closed captions，題目不暗示一定標示音效。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "recording booth:small-enclosed-space-for-recording-audio",
+      "pairId": "recording-booth-small-enclosed-space-for-recording-audio-20261214-2330",
+      "status": "accept",
+      "amended": false,
+      "note": "電台隔音公告與咖啡店噪音之旁白均需要隔音錄製，排除售票與放映。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "cutaway shot:brief-shot-away-from-the-main-action",
+      "pairId": "cutaway-shot-brief-shot-away-from-the-main-action-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "同一訪談聲音下切到窗外風雪，另一題切到觀眾再切回；改短例避免又用等候觀眾。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "go in cold:start-without-preparation",
+      "pairId": "go-in-cold-start-without-preparation-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "一題無議程進會議，但另一題與研究例都是沒有材料硬上訪談，改測工作坊零準備。"
+    },
+    {
+      "batch": "2330",
+      "senseId": "straight to camera:speak-directly-to-the-camera",
+      "pairId": "straight-to-camera-speak-directly-to-the-camera-20261214-2330",
+      "status": "accept",
+      "amended": true,
+      "note": "面向居家觀眾、明確看鏡頭錄公告都符合；在 M 補看入鏡頭線索並去掉 C 無指涉性別。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "extension cord:extra-cord-for-reaching-a-power-outlet",
+      "pairId": "extension-cord-extra-cord-for-reaching-a-power-outlet-20261215-0000",
+      "status": "hold",
+      "note": "檯燈接不及插座、短線加長兩題均成立；核准庫 an extension cord:main 同詞同義。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "battery charger:device-for-recharging-a-battery",
+      "pairId": "battery-charger-device-for-recharging-a-battery-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "彩排為相機備電、桌上有充電器皆自然；理解題明確限定可充電，修兩顆空電池直譯，克漏題插槽提供線索。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "low battery warning:notification-that-a-battery-is-nearly-empty",
+      "pairId": "low-battery-warning-notification-that-a-battery-is-nearly-empty-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "手錶和課堂平板例自然；原 five percent 未明說剩餘電量，添電量語境；接線提示題能排除行事曆等。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "dead battery:battery-that-no-longer-provides-enough-power",
+      "pairId": "dead-battery-battery-that-no-longer-provides-enough-power-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "遙控器沒電和時鐘停在六點皆自然；兩題都因換新電池才恢復，沒有按鈕、外殼及螺絲歧義。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "rechargeable battery:battery-designed-to-be-charged-again",
+      "pairId": "rechargeable-battery-battery-designed-to-be-charged-again-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "玩具可充電、計時器拋棄舊電池例已核；修 refill it with electricity 和 throwing away a new one，保留充電器題。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "standby power:energy-drawn-while-equipment-awaits-use",
+      "pairId": "standby-power-energy-drawn-while-equipment-awaits-use-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "螢幕及印表機等命令時的耗電良好；遙控線索也會誤導為訊號強度，修功率計語境，印表機消耗一詞已清楚。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "draw power:take-electrical-energy-from-a-source",
+      "pairId": "draw-power-take-electrical-energy-from-a-source-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "喇叭接螢幕和面板改用備援來源皆合理；電池及集線器作來源均不能被警示、散熱、儲存替代。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "trip a breaker:cause-a-circuit-breaker-to-open",
+      "pairId": "trip-a-breaker-cause-a-circuit-breaker-to-open-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "暖氣機及壞電器跳電清楚；風扇故障和展示故障都是造成保護裝置動作，與物理斷路器名詞不是同詞。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "power cycle:turn-a-device-off-and-back-on",
+      "pairId": "power-cycle-turn-a-device-off-and-back-on-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "從無回應到關電再開；中譯明確交代切電，兩題先關後開都可唯一作答。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "screen timeout:delay-before-an-idle-screen-turns-off",
+      "pairId": "screen-timeout-delay-before-an-idle-screen-turns-off-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "30 秒與看食譜延長例正確；兩題都測閒置時間而非更新率，調順平板句。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "charging port:socket-on-a-device-used-for-charging",
+      "pairId": "charging-port-socket-on-a-device-used-for-charging-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "防灰塵和底面接線皆可；兩題都靠插線充電而非 SIM 卡槽，與 port 大類區分。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "wireless charger:device-that-charges-without-a-cable-connected-to-the-phone",
+      "pairId": "wireless-charger-device-that-charges-without-a-cable-connected-to-the-phone-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "桌上充電與床邊充電同屬用法，無接到手機的電線是線索；修 battery started filling 不自然搭配。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "backup generator:generator-used-when-normal-power-fails",
+      "pairId": "backup-generator-generator-used-when-normal-power-fails-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "半夜啟動及暴風雨搶修可用；替診所冰箱供電及燃料維持冷藏不同場合，修「吃燃料」。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "uninterruptible power supply:device-that-briefly-keeps-power-running-during-an-interruption",
+      "pairId": "uninterruptible-power-supply-device-that-briefly-keeps-power-running-during-an-interruption-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "伺服器和錄音電腦例都有不間斷的目的；補短暫供電不中斷的線索，另一題電池交接長效備援已明確。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "power indicator:light-or-symbol-showing-power-status",
+      "pairId": "power-indicator-light-or-symbol-showing-power-status-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "燈轉綠及插電尚未啟動即可亮；兩題通電狀態能排除型號與紙匣等。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "power brick:block-shaped-external-power-adapter",
+      "pairId": "power-brick-block-shaped-external-power-adapter-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "重量及機場外袋的外接方塊用法自然；兩題同時談轉換供電與外接造型；修找線題中譯。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "power cord:cord-that-carries-electricity-to-a-device",
+      "pairId": "power-cord-cord-that-carries-electricity-to-a-device-20261215-0000",
+      "status": "hold",
+      "note": "檯燈供電和拉印表機電線兩題成立，但核准庫 cord:cable 已教 power cord，且既有題也是拔檯燈電線、牆上插座供電；不另開。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "battery life:period-a-device-runs-on-a-battery",
+      "pairId": "battery-life-period-a-device-runs-on-a-battery-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "耳機續航和手環需要一週例吻合；兩題測單次充電可用區間，修週末行程譯法。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "grounded plug:electrical-plug-with-a-grounding-connection",
+      "pairId": "grounded-plug-electrical-plug-with-a-grounding-connection-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "冰箱接地及場地插座用途吻合；兩題接地腳明確，未將第三腳或黃綠線當全球唯一規格。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "button battery:small-round-flat-battery",
+      "pairId": "button-battery-small-round-flat-battery-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "時鐘和手錶更換鈕扣電池皆合理；原扁圓外形也符合墊圈，補正極座與供電；克漏原本已明說正極。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "cutoff switch:switch-used-to-stop-the-supply-of-power-or-fuel",
+      "pairId": "cutoff-switch-switch-used-to-stop-the-supply-of-power-or-fuel-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "紅色標示與啟動前指出切斷方式合理；燃氣多用 shutoff valve，改成器材斷電；克漏幫浦題不變。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "power bank:portable-battery-for-charging-other-devices",
+      "pairId": "power-bank-portable-battery-for-charging-other-devices-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "放口袋和火車上借用吻合；車上先充好電的用法正確，修 filled up，無插座替平板供電題合理。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "circuit breaker:automatic-switch-that-disconnects-an-overloaded-or-faulty-circuit",
+      "pairId": "circuit-breaker-automatic-switch-that-disconnects-an-overloaded-or-faulty-circuit-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "斷路和故障部分不繼續通電清楚；電流過大跳脫、檢查後復位均精確，後者台灣技術詞調整。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "run out of charge:use-up-all-the-stored-charge-in-a-device",
+      "pairId": "run-out-of-charge-use-up-all-the-stored-charge-in-a-device-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "耳機及收音機沒電自然；雙複數裝置撞上選項其「its」變文法送分，改為單數，另題讀本插電保留。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "at full power:operating-at-maximum-level",
+      "pairId": "at-full-power-operating-at-maximum-level-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "風扇和投影機運轉最大功率的例子自然；反轉與最大功率可並存，兩題加正常方向，讓反轉不通。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "cut the power:shut-off-the-supply-of-electricity-to-something",
+      "pairId": "cut-the-power-shut-off-the-supply-of-electricity-to-something-20261215-0000",
+      "status": "accept",
+      "amended": true,
+      "note": "暴風雨和暫時檢查停電兩義皆通；控制箱、拆燈先斷電而非開門；修控制箱用詞。"
+    },
+    {
+      "batch": "0000",
+      "senseId": "toggle switch:switch-with-a-lever-for-changing-between-positions",
+      "pairId": "toggle-switch-switch-with-a-lever-for-changing-between-positions-20261215-0000",
+      "status": "accept",
+      "amended": false,
+      "note": "撥桿靠刻度轉盤和舊收音機切輸入正確；兩題可固定機械桿排除觸控、指示燈和連接孔。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "leave to cool:cooking-leave-to-cool",
+      "pairId": "leave-to-cool-cooking-leave-to-cool-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "放涼兩種情境可區辨；M 引用省略受詞的指令可更自然。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "stir in:cooking-stir-in",
+      "pairId": "stir-in-cooking-stir-in-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "木匙拌香草與用飯拌豌豆，均非撒表面。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "serve on the side:cooking-serve-on-the-side",
+      "pairId": "serve-on-the-side-cooking-serve-on-the-side-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "醬汁倒小壺、肉汁另附，與直接拌入或完全不附有清楚區分。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "cut lengthwise:cooking-cut-lengthwise",
+      "pairId": "cut-lengthwise-cooking-cut-lengthwise-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "兩處長軸線索正確；第一題中文「兩長半」不自然。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "cut into wedges:cooking-cut-into-wedges",
+      "pairId": "cut-into-wedges-cooking-cut-into-wedges-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "檸檬收尖及披薩比喻明確；兩題非切圓片或切丁。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "make ahead:cooking-make-ahead",
+      "pairId": "make-ahead-cooking-make-ahead-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "週五做好和前一天備湯，均明確指事先完成。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "meal prep:cooking-meal-prep",
+      "pairId": "meal-prep-cooking-meal-prep-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "兩題正解理由誤貼蛋白，改為實際備餐情境。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "egg white:cooking-egg-white",
+      "pairId": "egg-white-cooking-egg-white-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "兩題正解理由誤貼烘焙刷；譯文 Crack the egg 改敲開。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "pastry brush:cooking-pastry-brush",
+      "pairId": "pastry-brush-cooking-pastry-brush-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "烘焙刷用途明確；兩情境是蛋液薄刷與奶油角落。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "skin side down:cooking-skin-side-down",
+      "pairId": "skin-side-down-cooking-skin-side-down-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "皮面貼鍋及肉面朝上皆有辨識度。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "lightly grease:cooking-lightly-grease",
+      "pairId": "lightly-grease-cooking-lightly-grease-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "薄薄抹油是 adverb + grease 用法，保留既有資料形態；兩題有量與目的。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "parchment paper:cooking-parchment-paper",
+      "pairId": "parchment-paper-cooking-parchment-paper-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "烘焙紙與其他紙清楚區分；crackers 宜譯脆餅。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "roll into a log:cooking-roll-into-a-log",
+      "pairId": "roll-into-a-log-cooking-roll-into-a-log-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "只有圓切面不足以排除球狀；第一題加長筒。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "cut on the diagonal:cooking-cut-on-the-diagonal",
+      "pairId": "cut-on-the-diagonal-cooking-cut-on-the-diagonal-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "切面斜角明確，修例句比對動作含混。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "a knob of butter:cooking-a-knob-of-butter",
+      "pairId": "a-knob-of-butter-cooking-a-knob-of-butter-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "奶油尺寸大致而非固定重量；鍋底收尾情境清楚。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "a dollop of:cooking-a-dollop-of",
+      "pairId": "a-dollop-of-cooking-a-dollop-of-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "稠質小團與整罐或幾滴區別；換 M 理由避免把大匙當精確定義。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "season to taste:cooking-season-to-taste",
+      "pairId": "season-to-taste-cooking-season-to-taste-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "按個人口味調味；改翻譯避免指只能餐桌上調整。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "refrigerate after opening:cooking-refrigerate-after-opening",
+      "pairId": "refrigerate-after-opening-cooking-refrigerate-after-opening-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "M 的密封前可常溫不足以判定開封後須冷藏；增明示線索。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "whisk in:cooking-whisk-in",
+      "pairId": "whisk-in-cooking-whisk-in-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "打蛋器持續攪打區分 fold in；改「打拌」及「細細倒入」。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "slice against the grain:cooking-slice-against-the-grain",
+      "pairId": "slice-against-the-grain-cooking-slice-against-the-grain-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "逆紋與順紋區分清楚；改 blade perpendicular 描寫切割方向以減少物理歧義。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "use-by date:cooking-use-by-date",
+      "pairId": "use-by-date-cooking-use-by-date-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "用包裝標示詮釋字義；用語避免宣稱任何保存情況都安全。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "cut into rounds:cooking-cut-into-rounds",
+      "pairId": "cut-into-rounds-cooking-cut-into-rounds-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "橫切圓面清楚；避免 M 重複 cut crosswise 結構及詞義。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "toast until fragrant:cooking-toast-until-fragrant",
+      "pairId": "toast-until-fragrant-cooking-toast-until-fragrant-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "乾鍋烘到出香，無需冷藏或浸泡。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "freeze flat:cooking-freeze-flat",
+      "pairId": "freeze-flat-cooking-freeze-flat-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "平放冷凍後可直立收納；例句及兩題均以薄層為線索。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "blind bake:cooking-blind-bake",
+      "pairId": "blind-bake-cooking-blind-bake-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "空烤不一定烤熟，M 解析應只說無內餡先烤。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "proof the dough:cooking-proof-the-dough",
+      "pairId": "proof-the-dough-cooking-proof-the-dough-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "整形後最後發酵，題目不把麵糰發酵等同於烘烤。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "a bain-marie:cooking-a-bain-marie",
+      "pairId": "a-bain-marie-cooking-a-bain-marie-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "隔水加熱的裝置與既有 bain-marie insert 內盤不同；甜點中文統一卡士達。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "cook en papillote:cooking-cook-en-papillote",
+      "pairId": "cook-en-papillote-cooking-cook-en-papillote-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "密封烘焙紙內蒸氣是關鍵，與水煮或油炸不同；修「熟成」。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "plate up:cooking-plate-up",
+      "pairId": "plate-up-cooking-plate-up-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "裝盤，不等於秤重或加熱。M 刪去「計秤」。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "deglaze the pan:cooking-deglaze-the-pan",
+      "pairId": "deglaze-the-pan-cooking-deglaze-the-pan-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "把鍋洗乾淨而非把鍋洗掉；焦香碎屑是煎到褐色，不指燒焦。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "at the ribbon stage:cooking-at-the-ribbon-stage",
+      "pairId": "at-the-ribbon-stage-cooking-at-the-ribbon-stage-20261215-0030",
+      "status": "accept",
+      "amended": true,
+      "note": "描述痕跡不是硬性發泡；長例「融回碗裡」過於直譯。"
+    },
+    {
+      "batch": "0030",
+      "senseId": "temper chocolate:cooking-temper-chocolate",
+      "pairId": "temper-chocolate-cooking-temper-chocolate-20261215-0030",
+      "status": "accept",
+      "amended": false,
+      "note": "調溫的控溫意圖和良好定型清楚；和冷凍差異已說明。"
+    }
+  ],
+  "counts": [
+    {
+      "batch": "2300",
+      "reviewed": 24,
+      "approved": 23,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0100-2300.json",
+        "editorial/questions/qa-approved-20261215-0100-2300.json"
+      ]
+    },
+    {
+      "batch": "2330",
+      "reviewed": 10,
+      "approved": 10,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0100-2330.json",
+        "editorial/questions/qa-approved-20261215-0100-2330.json"
+      ]
+    },
+    {
+      "batch": "0000",
+      "reviewed": 27,
+      "approved": 25,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0100-0000.json",
+        "editorial/questions/qa-approved-20261215-0100-0000.json"
+      ]
+    },
+    {
+      "batch": "0030",
+      "reviewed": 32,
+      "approved": 32,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0100-0030.json",
+        "editorial/questions/qa-approved-20261215-0100-0030.json"
+      ]
+    }
+  ],
+  "sourcePins": {
+    "2300": {
+      "E": [
+        "4d6ffc863db70bfe2ff92795b89e44b6b49c52cd",
+        "20261214-2244",
+        "20e675ef22faefce2b3010bc50605176761a0b82a2420f76458b8a5da9990141"
+      ],
+      "Q": [
+        "a2ba0ea6fa6d82209296c779cff6764f028e4390",
+        "20261214-2300",
+        "3fd19f2c8f404cd1ca23a350522599a74396359554b4094262d9c6afe5d62d81"
+      ]
+    },
+    "2330": {
+      "E": [
+        "ebd787d339d0a22317f9cbd8d1c388a7ee147396",
+        "20261214-2314",
+        "1124c4725ef7ccd6a30ed842689b14802f273e5dad94ce9a54d69871df1e6caf"
+      ],
+      "Q": [
+        "fb12153d4463207215d28e103363b3b310360e6d",
+        "20261214-2330",
+        "de01b8dfa9bd23274716bf57376aa38c88e22c01f1934cf1ec69ef9c5dee55b9"
+      ]
+    },
+    "0000": {
+      "E": [
+        "07275804b030f341dca715a77c8f5a48bea13c51",
+        "20261214-2344",
+        "a01d73f4259b08404e77d5ce9249cb50005a0842e879712b73ef4e2cc2285f5a"
+      ],
+      "Q": [
+        "0f842a9e1b7621a98c60104354274705574e1119",
+        "20261215-0000",
+        "38a1f6a061ef4ce3513da64194369a0a07374ae5f5cb7f8a1292c71501a3d9a3"
+      ]
+    },
+    "0030": {
+      "E": [
+        "33fb1d87f9de8f2d1d62597649c6d9e777e6c216",
+        "20261215-0014",
+        "e0958c76b05ce5bb10a0fc1bfaf2766f934a98c6a446b07ef9ce7df95b11a994"
+      ],
+      "Q": [
+        "6424080a9ea0665d391203cfc2006d15b0ea254f",
+        "20261215-0030",
+        "19840a1162618139129c91316882a02e08a0fa0cb417b66452074b0e59281e34"
+      ]
+    }
+  },
+  "upstreamUnpaired": 6,
+  "totals": {
+    "senses": 22620,
+    "heads": 19547,
+    "questions": 45728
+  }
+}
