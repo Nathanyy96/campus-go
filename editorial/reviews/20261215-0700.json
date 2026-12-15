@@ -1,0 +1,597 @@
+{
+  "scheduled": "2026-12-15T07:00:00Z",
+  "base": "677e4469fbbbd62b281119cc2e07f1eb9a3046b8",
+  "intake": 62,
+  "accepted": 62,
+  "amended": 36,
+  "hold": 0,
+  "counts": [
+    {
+      "entrySlot": "0444",
+      "questionSlot": "0500",
+      "entryCommit": "7639f4328cdfa37d5cd4d5b23bcb1d4d8a7d328a",
+      "questionCommit": "e23ea1a1d110a0128d9181a46d235efa184741d1",
+      "entrySHA256": "aa66f28d223dc38e393d8b9188eba11e87a214c542ae441b81b2f31f01a82d6e",
+      "questionSHA256": "72b403814100a040d66b8aceee8c3f186a78f871ad10d42d8ab5ca0c1cf33f36",
+      "intake": 16,
+      "accepted": 16,
+      "held": 0,
+      "amended": 11,
+      "unchanged": 5,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0700-0500.json",
+        "editorial/questions/qa-approved-20261215-0700-0500.json"
+      ]
+    },
+    {
+      "entrySlot": "0514",
+      "questionSlot": "0530",
+      "entryCommit": "807d8cfab2ea7df435172f531aafb65bb4b1d732",
+      "questionCommit": "d3d90861b4cc29e22413bcda85d3924d6a20e714",
+      "entrySHA256": "3d655238805577ed940c20bd9b4a2a49882be279ff89a83fa1cb538db8a0b2ab",
+      "questionSHA256": "c1f968e824119258f126888b545d4ee036fd67e1a717bc160f943eb0c82eede4",
+      "intake": 18,
+      "accepted": 18,
+      "held": 0,
+      "amended": 12,
+      "unchanged": 6,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0700-0530.json",
+        "editorial/questions/qa-approved-20261215-0700-0530.json"
+      ]
+    },
+    {
+      "entrySlot": "0544",
+      "questionSlot": "0600",
+      "entryCommit": "b0ff94a3bdcabe12c0eedbcf3a2702255fde0fbb",
+      "questionCommit": "24557832b86c17f905179d068d2f18bf22e7ff8e",
+      "entrySHA256": "c8642e83a1f0bf516cd1769ef3234604ce726b5e84afb3f142b51c2a78df4c8a",
+      "questionSHA256": "250be251011ea8d39610050f256c151fabaee084cedcda0930a79cc6682aa2ef",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "amended": 9,
+      "unchanged": 6,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0700-0600.json",
+        "editorial/questions/qa-approved-20261215-0700-0600.json"
+      ]
+    },
+    {
+      "entrySlot": "0614",
+      "questionSlot": "0630",
+      "entryCommit": "1466165c6e61457e4bdf71dbaa3d5b5f1dad5c5a",
+      "questionCommit": "c74abac80b530d352dcce3a246e008df96c24165",
+      "entrySHA256": "46a11897a27177eb81534437c42c34f6a287d5a22998a838f66566b28c9effbf",
+      "questionSHA256": "060316d4659f0533c910927624b0dce71d66713a7d590891136288962b3a1ebb",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "amended": 4,
+      "unchanged": 9,
+      "files": [
+        "editorial/entries/qa-approved-20261215-0700-0630.json",
+        "editorial/questions/qa-approved-20261215-0700-0630.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "block:shape-a-knitted-garment-to-size-by-dampening-or-steaming",
+      "pairId": "block-shape-a-knitted-garment-to-size-by-dampening-or-steaming-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "濕織物依尺寸固定，絕非阻擋通道；兩例及 C 正確，M 用實際第四同詞義的理由。"
+    },
+    {
+      "senseId": "camp stove:portable-stove-used-for-cooking-outdoors",
+      "pairId": "camp-stove-portable-stove-used-for-cooking-outdoors-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "加熱湯和煮晚餐都是露營爐用途；使用可攜式而非便攜式。"
+    },
+    {
+      "senseId": "drive-in campsite:campsite-accessible-by-vehicle",
+      "pairId": "drive-in-campsite-campsite-accessible-by-vehicle-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "M 車在帳篷旁免搬運，C 卸裝備在帳篷地點；更新 M 台灣中文。"
+    },
+    {
+      "senseId": "water hookup:connection-point-for-supplying-water-to-a-vehicle-or-site",
+      "pairId": "water-hookup-connection-point-for-supplying-water-to-a-vehicle-or-site-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "拖車接外來清水，與電或排污無關；中文用附設水管接頭。"
+    },
+    {
+      "senseId": "dump station:facility-for-emptying-rv-wastewater-tanks",
+      "pairId": "dump-station-facility-for-emptying-rv-wastewater-tanks-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "排污水而非加油喝水投回收；修兩例及 C 中文避免誤以為是家用水槽。"
+    },
+    {
+      "senseId": "bear locker:secure-food-storage-box-designed-to-keep-bears-out",
+      "pairId": "bear-locker-secure-food-storage-box-designed-to-keep-bears-out-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "固定金屬防熊櫃明確排除隨身硬罐；兩例都符合。"
+    },
+    {
+      "senseId": "campfire ring:ring-around-a-designated-fire-area-at-a-campsite",
+      "pairId": "campfire-ring-ring-around-a-designated-fire-area-at-a-campsite-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "圈定營火邊界和搭帳篷／坐椅不同；比對 fire ring 應歸別名，如既有正式卡已教同義則合併。"
+    },
+    {
+      "senseId": "fire ban:rule-temporarily-forbidding-outdoor-fires",
+      "pairId": "fire-ban-rule-temporarily-forbidding-outdoor-fires-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "全園暫時禁柴火，不是天氣提醒或安靜管制；譯句的「吹乾風」改口語。"
+    },
+    {
+      "senseId": "ridge walk:walk-that-follows-a-ridge",
+      "pairId": "ridge-walk-walk-that-follows-a-ridge-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "山稜高處兩側下坡，以及峰到峰未下谷地，分別有效。"
+    },
+    {
+      "senseId": "shower token:token-used-to-pay-for-a-timed-shower",
+      "pairId": "shower-token-token-used-to-pay-for-a-timed-shower-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "代幣投幣啟動定時淋浴，跟停車證與房間鑰匙不同；小銅製語序修正。"
+    },
+    {
+      "senseId": "honor box:unattended-box-for-honest-payment",
+      "pairId": "honor-box-unattended-box-for-honest-payment-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "依標價付款、無人顧攤，跟小費及意見箱不同；長例「當天的費用」明指單日費用。"
+    },
+    {
+      "senseId": "group campsite:camping-site-designed-for-a-larger-party",
+      "pairId": "group-campsite-camping-site-designed-for-a-larger-party-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "多人多頂帳篷共用一區而非一帳篷營位或日間遮棚；C 和長例相似但帳篷數不同；用不同情境加強。"
+    },
+    {
+      "senseId": "overflow camping:temporary-camping-space-used-when-regular-sites-fill",
+      "pairId": "overflow-camping-temporary-camping-space-used-when-regular-sites-fill-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "一般額滿才加開草地，不是常設制；英文所指是加開露營這種安排，中文也保留場所義。"
+    },
+    {
+      "senseId": "pull-through site:vehicle-campsite-with-a-driveway-that-allows-entry-and-exit-without-reversing",
+      "pairId": "pull-through-site-vehicle-campsite-with-a-driveway-that-allows-entry-and-exit-without-reversing-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "一端進另一端出是和僅可開車到帳篷旁不同功能；短例應提到兩端而非只有免倒車進去。"
+    },
+    {
+      "senseId": "vault toilet:waterless-toilet-with-a-sealed-waste-tank-below",
+      "pairId": "vault-toilet-waterless-toilet-with-a-sealed-waste-tank-below-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "旱廁下方儲存定期清除而非堆肥；兩題的無沖水及密閉儲槽線索夠。"
+    },
+    {
+      "senseId": "bear canister:portable-hard-sided-food-container-that-resists-bears",
+      "pairId": "bear-canister-portable-hard-sided-food-container-that-resists-bears-20261215-0500",
+      "source": "0500",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "可背走的防熊硬容器和固定防熊櫃有清楚區隔；C 不用假定所有罐子都有扣件。"
+    },
+    {
+      "senseId": "crossing button:button-for-requesting-a-pedestrian-signal",
+      "pairId": "crossing-button-button-for-requesting-a-pedestrian-signal-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "要求行人通行階段和燈已亮是兩回事；調整「向號誌申請通行」。"
+    },
+    {
+      "senseId": "walk signal:signal-showing-when-pedestrians-may-start-crossing",
+      "pairId": "walk-signal-signal-showing-when-pedestrians-may-start-crossing-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "美式白色行走人形和手掌圖示有地區性；補長例中文「就算這時沒有車」。"
+    },
+    {
+      "senseId": "street name sign:sign-identifying-the-name-of-a-street",
+      "pairId": "street-name-sign-sign-identifying-the-name-of-a-street-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "看路牌確認街名，與讀路線圖或行車號誌無關；兩句不必譯專名為一般樹種。"
+    },
+    {
+      "senseId": "bike box:marked-waiting-area-for-bicycles-ahead-of-cars-at-a-signal",
+      "pairId": "bike-box-marked-waiting-area-for-bicycles-ahead-of-cars-at-a-signal-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "自行車先於汽車停等，兩題及兩例一致，Bus bay 台灣可稱港灣式公車停靠區但保留選項。"
+    },
+    {
+      "senseId": "street sweeper:vehicle-that-cleans-road-surfaces",
+      "pairId": "street-sweeper-vehicle-that-cleans-road-surfaces-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "旋轉刷和紙屑收集區分垃圾車、除雪車和拖吊車；不用把 collection hopper 誤縮為集塵箱。"
+    },
+    {
+      "senseId": "median strip:strip-dividing-traffic-going-in-opposite-directions",
+      "pairId": "median-strip-strip-dividing-traffic-going-in-opposite-directions-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "隔絕西向東向車流的長條草地才是中央分隔帶，不是護欄；M 中文可更自然。"
+    },
+    {
+      "senseId": "tactile arrow:raised-direction-indicator-on-an-accessible-control",
+      "pairId": "tactile-arrow-raised-direction-indicator-on-an-accessible-control-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "用手摸凸起的方向線索，不是點字、漆紋或按按鈕；中文「尖頭的觸覺箭頭」可更順。"
+    },
+    {
+      "senseId": "tree grate:metal-or-stone-grid-covering-soil-around-street-tree",
+      "pairId": "tree-grate-metal-or-stone-grid-covering-soil-around-street-tree-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "格柵蓋土面而雨水格柵蓋集水口；兩題不誤指護樹欄。"
+    },
+    {
+      "senseId": "curb inlet:opening-in-the-curb-that-drains-surface-water",
+      "pairId": "curb-inlet-opening-in-the-curb-that-drains-surface-water-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "側面進水孔與上方雨水格柵不同；M 不是在路緣「刻」一個圖樣。"
+    },
+    {
+      "senseId": "street furniture:fixtures-installed-in-public-street-spaces",
+      "pairId": "street-furniture-fixtures-installed-in-public-street-spaces-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "多種街道設施集合用語；M 列實物而 C 寫挪動清出無障礙通道。"
+    },
+    {
+      "senseId": "utility cover:removable-cover-allowing-access-to-underground-services",
+      "pairId": "utility-cover-removable-cover-allowing-access-to-underground-services-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "實心可掀蓋用於看地下通訊線及瓦斯閥，不是臨時施工鋼板。"
+    },
+    {
+      "senseId": "storm drain grate:grid-covering-an-opening-that-collects-rainwater",
+      "pairId": "storm-drain-grate-grid-covering-an-opening-that-collects-rainwater-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "有格條且讓雨水通過，和開口本身不同；修正理由用詞為格柵非平台。"
+    },
+    {
+      "senseId": "channelizing island:raised-island-that-guides-vehicles-into-specific-paths",
+      "pairId": "channelizing-island-raised-island-that-guides-vehicles-into-specific-paths-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "同向分流而非隔開對向車及行人過街；M 可讓方向動線更自然。"
+    },
+    {
+      "senseId": "sight triangle:triangular-clear-area-maintaining-driver-visibility-at-intersection",
+      "pairId": "sight-triangle-triangular-clear-area-maintaining-driver-visibility-at-intersection-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "三角淨空為維持互見視距，不是轉彎半徑或一條建築線；中文講「較高的植物」。"
+    },
+    {
+      "senseId": "signal priority:preferential-signal-timing-for-selected-vehicles",
+      "pairId": "signal-priority-preferential-signal-timing-for-selected-vehicles-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "延長綠燈或縮短紅燈以讓指定車輛優先，無需補車輛進站。"
+    },
+    {
+      "senseId": "mountable curb:low-sloped-curb-which-vehicles-can-cross-when-needed",
+      "pairId": "mountable-curb-low-sloped-curb-which-vehicles-can-cross-when-needed-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "車輪可跨越低斜路緣，不是橫跨車道的減速丘；C 中文避免直角階。"
+    },
+    {
+      "senseId": "dead-end sign:road-sign-indicating-no-through-road",
+      "pairId": "dead-end-sign-road-sign-indicating-no-through-road-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "可以進去但遠端沒出口，非禁止進入；短例台灣用「此路不通」合適。"
+    },
+    {
+      "senseId": "speed display:roadside-display-showing-a-driver-their-current-speed",
+      "pairId": "speed-display-roadside-display-showing-a-driver-their-current-speed-20261215-0530",
+      "source": "0530",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "駕駛減速時牌面立即跟著變，顯示實測非速限或路線號碼。"
+    },
+    {
+      "senseId": "catch-up drill:freestyle-drill-in-which-one-hand-waits-for-the-other-in-front",
+      "pairId": "catch-up-drill-freestyle-drill-in-which-one-hand-waits-for-the-other-in-front-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "兩手前方碰到才換手，C 說清水面上的回臂動作。"
+    },
+    {
+      "senseId": "wall calendar:calendar-intended-to-hang-on-a-wall",
+      "pairId": "wall-calendar-calendar-intended-to-hang-on-a-wall-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "翻整月與牆上三月頁，非週本或鐘。"
+    },
+    {
+      "senseId": "folding tray table:small-table-with-a-tray-top-and-folding-legs",
+      "pairId": "folding-tray-table-small-table-with-a-tray-top-and-folding-legs-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "C 補明可摺桌腳，和理由一致。"
+    },
+    {
+      "senseId": "bedside caddy:organizer-that-hangs-beside-a-bed",
+      "pairId": "bedside-caddy-organizer-that-hangs-beside-a-bed-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "掛床側收小物，M 中文要寫清楚隔袋。"
+    },
+    {
+      "senseId": "bookcase anchor:fitting-that-secures-a-bookcase-to-a-wall",
+      "pairId": "bookcase-anchor-fitting-that-secures-a-bookcase-to-a-wall-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "固定書櫃與牆面不是托層板；兩題成立。"
+    },
+    {
+      "senseId": "dovetail joint:wood-joint-with-interlocking-flared-pins-and-tails",
+      "pairId": "dovetail-joint-wood-joint-with-interlocking-flared-pins-and-tails-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "互扣的外寬內窄木榫有明確形狀；舊長例不把 dried out 當成裂開。"
+    },
+    {
+      "senseId": "blind corner cabinet:corner-cabinet-with-a-section-hard-to-access-from-the-door",
+      "pairId": "blind-corner-cabinet-corner-cabinet-with-a-section-hard-to-access-from-the-door-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "轉角門窄且伸手困難，非掛櫃或開放層架。"
+    },
+    {
+      "senseId": "any time now:expected-to-happen-very-soon",
+      "pairId": "any-time-now-expected-to-happen-very-soon-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "燈暗和維修員已在近處，時間即將但不定。"
+    },
+    {
+      "senseId": "one step closer:nearer-to-reaching-a-goal-after-progress",
+      "pairId": "one-step-closer-nearer-to-reaching-a-goal-after-progress-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "推薦確定／圖書館已驗收都是進展；M 補成直接感嘆。"
+    },
+    {
+      "senseId": "nothing like it:used-to-say-an-experience-is-unusually-good",
+      "pairId": "nothing-like-it-used-to-say-an-experience-is-unusually-good-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "特別喜歡的體驗無可比；M 換掉難以聽見落雪的情境。"
+    },
+    {
+      "senseId": "no further along:not-any-nearer-to-finishing-than-before",
+      "pairId": "no-further-along-not-any-nearer-to-finishing-than-before-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "改封面不等於預算有進度；日期、場地未定，不比星期五前進。"
+    },
+    {
+      "senseId": "all things being equal:assuming-no-relevant-differences-in-other-factors",
+      "pairId": "all-things-being-equal-assuming-no-relevant-differences-in-other-factors-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "條件同等才用景色決定；M 調查尚未完成，和因果選項區分。"
+    },
+    {
+      "senseId": "room key:key-for-opening-a-particular-room",
+      "pairId": "room-key-key-for-opening-a-particular-room-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "飯店房門可解鎖的實體鑰匙，非票根收據。"
+    },
+    {
+      "senseId": "table for two:restaurant-table-with-space-for-two-diners",
+      "pairId": "table-for-two-restaurant-table-with-space-for-two-diners-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "兩菜單兩椅及訂餐廳兩人座，和兩道菜不同。"
+    },
+    {
+      "senseId": "see you then:parting-expression-referring-to-an-agreed-meeting-time",
+      "pairId": "see-you-then-parting-expression-referring-to-an-agreed-meeting-time-20261215-0600",
+      "source": "0600",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "下次見的日期明確；長例加入時間，避免 then 無前文。"
+    },
+    {
+      "senseId": "pin back:fix-back-with-pin",
+      "pairId": "pin-back-fix-back-with-pin-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "安全別針固定餘布、髮夾固定髮絲，非剪下。"
+    },
+    {
+      "senseId": "turn under:fold-raw-edge-in",
+      "pairId": "turn-under-fold-raw-edge-in-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "翻摺藏毛邊而非剪除，雙層線索清楚。"
+    },
+    {
+      "senseId": "lose its shape:become-misshapen",
+      "pairId": "lose-its-shape-become-misshapen-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "局部鼓起或壓彎，不是均勻縮小。"
+    },
+    {
+      "senseId": "finish the edges:stop-fraying",
+      "pairId": "finish-the-edges-stop-fraying-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "C 滾邊，M 改緞帶包邊以免重複鋸齒縫例。"
+    },
+    {
+      "senseId": "go up a size:choose-the-next-larger-standard-size",
+      "pairId": "go-up-a-size-choose-the-next-larger-standard-size-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "鞋頭夾腳、肩要多空間，換大一號不改色。"
+    },
+    {
+      "senseId": "pull-on boots:boots-put-on-without-fastening-laces-or-zippers",
+      "pairId": "pull-on-boots-boots-put-on-without-fastening-laces-or-zippers-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "無繫帶或拉鍊，也非不包踝的夾腳拖。"
+    },
+    {
+      "senseId": "underarm gusset:fabric-insert-under-the-arm-for-movement",
+      "pairId": "underarm-gusset-fabric-insert-under-the-arm-for-movement-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "活動片在兩腋下，不是墊肩／門襟。"
+    },
+    {
+      "senseId": "cut in and out:be-intermittently-audible-or-connected",
+      "pairId": "cut-in-and-out-be-intermittently-audible-or-connected-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "聲音間歇中斷恢復，和放大或完全靜音分開。"
+    },
+    {
+      "senseId": "cold call:contact-a-person-who-has-not-shown-prior-interest",
+      "pairId": "cold-call-contact-a-person-who-has-not-shown-prior-interest-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "標記通話而非客戶名單歸類；沒有對方先詢價。"
+    },
+    {
+      "senseId": "automated greeting:prerecorded-or-generated-welcome-before-a-call-is-handled",
+      "pairId": "automated-greeting-prerecorded-or-generated-welcome-before-a-call-is-handled-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "真人接起前播放問候和營業時間，非等候音樂。"
+    },
+    {
+      "senseId": "message request:message-held-for-acceptance-from-an-unconnected-sender",
+      "pairId": "message-request-message-held-for-acceptance-from-an-unconnected-sender-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "陌生訊息需先接受才進收件匣，非加群組。"
+    },
+    {
+      "senseId": "call screening:checking-who-is-calling-before-answering",
+      "pairId": "call-screening-checking-who-is-calling-before-answering-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "unchanged",
+      "reason": "接起前先詢來電當事人，非轉接或留言後轉文字。"
+    },
+    {
+      "senseId": "read receipt:message-indicator-confirming-the-recipient-opened-it",
+      "pairId": "read-receipt-message-indicator-confirming-the-recipient-opened-it-20261215-0630",
+      "source": "0630",
+      "status": "accept",
+      "decision": "amended",
+      "reason": "打開訊息非送達或回覆，C 讓繁中更自然。"
+    }
+  ],
+  "unpairedFrom0444": [
+    "pick up:capture-a-loop-to-continue-or-join-knitting",
+    "turnaround time:set-time-at-which-a-hiking-group-must-turn-back"
+  ],
+  "questionMix": {
+    "高": 19,
+    "初": 23,
+    "中": 20
+  },
+  "initialProductionBranchOnly": true,
+  "totals": {
+    "senses": 22859,
+    "heads": 19783,
+    "questions": 46206
+  },
+  "duplicateCheck": {
+    "rawHistoryRefs": 678,
+    "changedEnglish": 10,
+    "hits": 0,
+    "scope": "exact and 8-word match on rewritten text, excluding retained original substrings; previously screened producer packs with independent runtime checks"
+  }
+}
