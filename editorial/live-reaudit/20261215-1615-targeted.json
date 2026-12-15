@@ -1,0 +1,404 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "537b5f1fc5f3eb472b8f57dbc0906de25c2f933bae1e2b916ac5dabd73e5b15a",
+  "rosterHash": "a0169f21230f6b89c689561d95a48c1478c9f97563f9dfbe327246bfc0d828ce",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "switch over:change-from-one-system-or-source",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "97617c4950f79d22411a1d661fd2a2309c0209870d341e35a4fd4427fef57edc",
+      "after": {
+        "sentence": "At noon, the local station will ___ to a brand-new schedule that has never been used before.",
+        "translation": "中午時，地方電台會改用一套以前沒用過的新節目表。",
+        "reason": "重點是改用新安排，而非回到舊版。",
+        "optionFeedback": [
+          [
+            "revert",
+            "恢復先前版本",
+            "revert 指恢復先前做法，但這套節目表從未用過。"
+          ],
+          [
+            "stick",
+            "堅持原來的做法",
+            "stick 指維持現狀，電台此處要更換時段安排。"
+          ],
+          [
+            "return",
+            "回到先前狀態",
+            "return 表示回到先前用過的安排，與全新的節目表不符。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "beyond repair:too-damaged-to-fix",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "b0cda38aee2d4118d867b9fc0427f0dbae7a4d8b91a91d0d8e7a7d5b550b9d7d",
+      "after": {
+        "sentence": "The technician found that the laptop's circuit board could not be repaired or replaced. The machine was ___.",
+        "translation": "技術人員發現筆電的電路板無法修理，也沒有替換零件。這台筆電已經修不好了。",
+        "reason": "必要零件既修不了也不能換，整台機器無法修復。",
+        "optionFeedback": [
+          [
+            "ready to use",
+            "可以使用",
+            "無法修理必要零件，不表示筆電可以直接使用。"
+          ],
+          [
+            "easily fixable",
+            "很容易修",
+            "技術人員判斷無法修復，而不是稍微處理一下就能修好。"
+          ],
+          [
+            "as good as new",
+            "完好如新",
+            "筆電故障且沒有替換零件，並非完好如新。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "from here on out:starting-now-and-continuing",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "deb64d415b5510c978ebf2acbb6257016e09b46bf03a873a41287718796a2379",
+      "after": {
+        "sentence": "Starting today and on every shift going forward, we'll leave the key at the front desk. That is our procedure ___.",
+        "translation": "從今天起，以後每一班都會把鑰匙留在櫃檯。這就是我們今後的做法。",
+        "reason": "新做法從現在開始，以後每一班都會照做。",
+        "optionFeedback": [
+          [
+            "at that time",
+            "當時",
+            "當時指某個既定時間，沒有說從現在開始會一直執行。"
+          ],
+          [
+            "in the past",
+            "過去",
+            "過去指之前，這裡的規定是從今天起。"
+          ],
+          [
+            "once in a while",
+            "偶爾",
+            "偶爾表示不是每一班都做，與題目說的每一班不符。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "from day one:since-the-very-beginning",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "4de50022f2687c93eae414c1e9339588ffc4364f0257a9c35a685db409683255",
+      "after": {
+        "sentence": "The teacher has helped me continuously since my very first class, so I can say she's supported me ___.",
+        "translation": "這位老師從我第一堂課就一直幫我，所以可以說她打從一開始就支持我。",
+        "reason": "第一堂課就開始，而且這份支持一路持續。",
+        "optionFeedback": [
+          [
+            "at long last",
+            "終於",
+            "終於強調等了一段時間才發生，但老師第一堂課就開始幫忙。"
+          ],
+          [
+            "on and off",
+            "斷斷續續地",
+            "斷斷續續指有時中斷，題目明說一路沒有中斷。"
+          ],
+          [
+            "after the deadline",
+            "期限過後",
+            "期限過後指某個期限已過，題目說的是第一堂課起就開始。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "do with:need-or-benefit-from",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "fd7b1913e5ee6b48a7e1aca84a673514880a201f2d45ed196a86631099cab981",
+      "after": {
+        "sentence": "I could ___ a glass of water right now.",
+        "translation": "我現在很想喝一杯水。",
+        "reason": "說話者現在想喝水，could do with 表示有一杯水會更好。",
+        "optionFeedback": [
+          [
+            "do without",
+            "不需要",
+            "do without 表示沒有也能應付；說話者此刻是在說自己想喝水。"
+          ],
+          [
+            "give up",
+            "放棄",
+            "give up 是放棄，不是在表達想喝一杯水。"
+          ],
+          [
+            "do with",
+            "處理；把……拿來做什麼",
+            "同詞另一義是把某物拿來做什麼；這句不是在問水的用途。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hit the road:leave-and-start-a-journey",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "dfa23fad6aee9fdd23b66b0435fb14895bf9020bb7fb2e8190bc2d2e4972c188",
+      "after": {
+        "sentence": "We should ___ now if we want to reach the cabin before dark.",
+        "translation": "想在天黑前抵達小屋，我們現在就該出發。",
+        "reason": "為了天黑前到小屋，說話者認為現在就該出發。",
+        "optionFeedback": [
+          [
+            "stay put",
+            "待在原地",
+            "待在原地不會讓他們啟程，與趕在天黑前到達的目標不符。"
+          ],
+          [
+            "call off the trip",
+            "取消行程",
+            "取消行程就不會去小屋；題目是想準時抵達。"
+          ],
+          [
+            "unpack the car",
+            "把車上的行李卸下",
+            "卸下行李是把東西從車裡取出，不是開始往小屋走。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reach a conclusion:decide-after-thinking-or-evidence",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "5dd7ed1c401d3b41e4b1fda1561077262823ee0d3b603663c9c42a2e3e36eb8f",
+      "after": {
+        "sentence": "We cannot ___ about the cause until we have seen the test results.",
+        "translation": "在看到檢驗結果之前，我們無法對原因作出結論。",
+        "reason": "必須先看到檢驗結果，才有足夠證據判斷原因。",
+        "optionFeedback": [
+          [
+            "collect a sample",
+            "採集樣本",
+            "採樣是收集材料；題目等的是檢驗結果出來後再作判斷。"
+          ],
+          [
+            "make an appointment",
+            "安排預約",
+            "預約是安排時間，不是根據檢驗結果判定原因。"
+          ],
+          [
+            "request a refund",
+            "要求退款",
+            "要求退款與檢驗造成問題的原因無關。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "get along:manage-situation",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "c9ac149fad9ceb8f266b9a08cbb25454b6db88465442dd19ef3386ebb3edcc08",
+      "after": {
+        "sentence": "The heater is out, but the tenants have enough blankets to ___ just fine until it is repaired.",
+        "translation": "暖氣壞了，不過房客有夠用的毯子，修好以前也能好好應付。",
+        "reason": "毯子夠用，住戶在有限條件下仍能應付。",
+        "optionFeedback": [
+          [
+            "give up",
+            "放棄",
+            "房客已找到可以暫時維持生活的辦法，不是決定放棄。"
+          ],
+          [
+            "fall apart",
+            "撐不下去",
+            "題目說毯子足夠而且可以應付，不是已經撐不下去。"
+          ],
+          [
+            "struggle to cope",
+            "難以應付",
+            "struggle to cope 表示應付得很吃力，與 just fine 不符。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "meet the requirements:satisfy-stated-criteria",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "8192fdd989d1e2252a7ad542da77783f54ae3e5420b1260d53289de2e56c809f",
+      "after": {
+        "sentence": "Does this course ___ for the degree?",
+        "translation": "這門課符合學位要求嗎？",
+        "reason": "問題是這門課是否符合取得學位所列的條件，與申辦許可或補件無關。",
+        "optionFeedback": [
+          [
+            "fall short of the standards",
+            "未達標準",
+            "fall short 表示仍有不足，不是符合學位標準。"
+          ],
+          [
+            "fail to qualify",
+            "未能符合資格",
+            "fail to qualify 是未達資格標準；本題問能否達到要求。"
+          ],
+          [
+            "disregard the guidelines",
+            "不理會具體規範",
+            "disregard 是不理會規範，本題把規範當作判斷這門課是否合格的依據。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "play it safe:choose-low-risk-option",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "7e77af1d7c4576b1d7731de77193436aba16245e8869e37deda966570feda4c8",
+      "after": {
+        "sentence": "With thunderstorms forecast, we decided to ___ and stay near the hostel.",
+        "translation": "預報說有雷雨，我們決定採取保守做法，留在青年旅館附近。",
+        "reason": "雷雨將至，留在旅館附近是降低風險的選擇。",
+        "optionFeedback": [
+          [
+            "take a gamble",
+            "冒一把險",
+            "冒險是接受更高的不確定性；留在旅館附近是為了避開風雨。"
+          ],
+          [
+            "skip any precautions",
+            "不採取任何預防措施",
+            "不採取預防措施等於不做任何調整，題目明說他們改留在旅館附近。"
+          ],
+          [
+            "rely entirely on luck",
+            "完全靠運氣",
+            "完全靠運氣並不會主動避開風險，題中已有具體的避雨安排。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mix up:confuse-one-with-another",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "6a165b4a53b55e0a6f5e1cb09a66ce5e5c67c528cf2812561198aa792ca26352",
+      "after": {
+        "sentence": "I always ___ the twins because their voices sound alike.",
+        "translation": "我總是把這對雙胞胎搞混，因為他們聲音很像。",
+        "reason": "雙胞胎的聲音相像，說話者常把一個人認成另一個。",
+        "optionFeedback": [
+          [
+            "distinguish easily between",
+            "輕鬆區分",
+            "distinguish easily between 指很容易分辨，但相似的聲音讓他常認錯。"
+          ],
+          [
+            "never confuse",
+            "從不搞混",
+            "never confuse 表示從來不會弄錯，與題目的 always 相反。"
+          ],
+          [
+            "mix up",
+            "變換做法；把內容混搭出變化",
+            "同詞的「混搭出變化」指有意換做法；此處是辨認人時弄混了。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stack up:accumulate-in-pile",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f3ac6544bb361ebcd51af4e126541a09bb76791e3922c31a636c8903b9ac965e",
+      "after": {
+        "sentence": "Dirty cups began to ___ beside the sink.",
+        "translation": "髒杯子開始在水槽旁越堆越多。",
+        "reason": "沒洗的杯子在水槽旁愈積愈多，堆成一堆。",
+        "optionFeedback": [
+          [
+            "disappear",
+            "消失",
+            "disappear 表示杯子消失，這些杯子反而在水槽旁愈積愈多。"
+          ],
+          [
+            "scatter",
+            "散開",
+            "scatter 是散到各處，題目說杯子集中在水槽旁越堆越多。"
+          ],
+          [
+            "stack up",
+            "（與別人）相比表現如何",
+            "同詞另一義用於和別人比較表現，題目沒有比較對象。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "by courier:delivered-by-a-courier",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "3c0ce230a95e07432773e7d4e6e07053a4bdeeaed642e243c74a633652cf76a7",
+      "after": {
+        "sentence": "The firm booked a dedicated bike rider to deliver the original contract straight to the lawyer that afternoon, so it went ___.",
+        "translation": "公司安排專人騎車在當天下午把合約正本直接送到律師手上，因此是用快遞寄送。",
+        "reason": "有指定快遞員專程收送實體合約。",
+        "optionFeedback": [
+          [
+            "by ordinary post",
+            "用一般郵件",
+            "一般郵件可以提供簽收，但題目明說安排一名專人直接送達。"
+          ],
+          [
+            "as a digital file",
+            "以數位檔案",
+            "數位檔案不需由騎車的人交付紙本正本。"
+          ],
+          [
+            "by fax",
+            "以傳真",
+            "傳真傳的是內容影像，不會把紙本正本交到律師手上。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a handful of:a-small-number-of-people-or-things",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "7614cd889b32fc3137c536c81175bcb1235ba5640d77e378d055f78b93f5fe03",
+      "after": {
+        "sentence": "The panel received five hundred applications, but exactly five met every requirement. Only ___ applications went on to the next stage.",
+        "translation": "審查小組收到五百份申請，只有五份符合全部要求。最後只有寥寥幾份進入下一階段。",
+        "reason": "五百份之中只有五份，比例非常小。",
+        "optionFeedback": [
+          [
+            "the vast majority of",
+            "絕大多數",
+            "絕大多數是占大部分，但此處只有五份。"
+          ],
+          [
+            "as many as four hundred",
+            "多達四百",
+            "四百份和題目明示的五份不符。"
+          ],
+          [
+            "almost all the",
+            "幾乎全部",
+            "幾乎全部會接近五百份，和只通過五份差距很大。"
+          ]
+        ]
+      }
+    }
+  ]
+}
