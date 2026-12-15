@@ -1,0 +1,601 @@
+{
+  "slot": "2026-12-15T23:00:00Z",
+  "parent": "572090c4f633e80dbe32e644e710eb8b55aa6998",
+  "intake": 51,
+  "accepted": 46,
+  "hold": 5,
+  "counts": [
+    {
+      "slot": "2130",
+      "entrySlot": "2114",
+      "intake": 10,
+      "accepted": 8,
+      "hold": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2300-2130.json",
+        "editorial/questions/qa-approved-20261215-2300-2130.json"
+      ],
+      "sources": {
+        "entryCommit": "78b87fa33ccc1edce4004e9806dda31043571b82",
+        "questionCommit": "a72d8de3058d32b01d181bf92c19b8f8c7a4a047",
+        "entryBlob": "20f673b028180229584b661450622a06d8fe3790",
+        "questionBlob": "d5dd53fb51cc7f6085f7b688d5626df595b1792b",
+        "baseline": "572090c4f633e80dbe32e644e710eb8b55aa6998",
+        "baselineRuntimeNovelty": "Formal semantic overlaps confirmed in `up to:someone-decides` and `go:progress`; QA exact checked-in editor runtime head-line grep showed zero exact ten heads but is not rebuilt runtime proof. 48 local historical packs checked on read, zero alternate same-head rows.",
+        "schema": "exact entries and amended questions; verified stable IDs, choice labels and order",
+        "checkedStudy": 20,
+        "checkedModes": 20,
+        "amended": 4,
+        "unchanged": 4,
+        "reviewedHolds": 2
+      }
+    },
+    {
+      "slot": "2200",
+      "entrySlot": "2144",
+      "intake": 20,
+      "accepted": 17,
+      "hold": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2300-2200.json",
+        "editorial/questions/qa-approved-20261215-2300-2200.json"
+      ],
+      "sources": {
+        "entries": "1c6b119b735e799722c545d8ad3494cf6d01a6c9",
+        "questions": "a9f353096245ef528a75596b1ac9649e62b33020",
+        "base": "572090c4f633e80dbe32e644e710eb8b55aa6998",
+        "originalProvenance": 20
+      }
+    },
+    {
+      "slot": "2230",
+      "entrySlot": "2214",
+      "intake": 21,
+      "accepted": 21,
+      "hold": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2300-2230.json",
+        "editorial/questions/qa-approved-20261215-2300-2230.json"
+      ],
+      "sources": {
+        "entries": {
+          "commit": "19612d2dd612ac987d6f692c1db6a28205ae7bcb",
+          "blob": "b7fa3d63ba822daaaeeb14f7f2676af62b42811f"
+        },
+        "questions": {
+          "commit": "0345dad8e37f2f638be67b69f7b9ebdf520a90ff",
+          "blob": "620cbf589ed870e0265f93db433cb110d9dd1f4d"
+        },
+        "baseline": "572090c4f633e80dbe32e644e710eb8b55aa6998",
+        "statement": "All 21 paired rows declare Campus English original. This shard reviewed no external imported data; historical exact/semantic collision and compiled choice parity remain integration gates."
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "off you go:tell-person-they-can-start-or-leave",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "Completion doesn't rule out waiting for permission to drive; include exit clearance."
+    },
+    {
+      "senseId": "wear well:stay-in-good-condition-despite-use",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "Frequent laundering and daily pavement distinguish durability, valid reasons for both."
+    },
+    {
+      "senseId": "stand the test of time:remain-useful-or-valued-over-a-long-period",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "Both remain valued over time; M 'can still stand the test' is less natural after decades already elapsed."
+    },
+    {
+      "senseId": "be done with it:finish-and-stop-dealing-with-something",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "Spare and signed replacement close issue, not abandon unresolved. Taiwanese E cleaner copy similar but not duplicates."
+    },
+    {
+      "senseId": "beyond economic repair:too-expensive-to-repair-relative-to-value",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "Cost tradeoff not physical failure; warranties could coexist, make explicitly expired in both prompts."
+    },
+    {
+      "senseId": "a slapdash job:work-done-hastily-with-little-care",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "Clear quality defects in both; C we mistranslated as 他們, M reason odd 滴漆似的膠."
+    },
+    {
+      "senseId": "as good as gold:very-well-behaved",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "Museum manners and calm dog distinguish behavior from value/popularity. No changes."
+    },
+    {
+      "senseId": "here goes nothing:say-before-trying-with-uncertain-outcome",
+      "slot": "2130",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "Both uncertainty and action define saying before attempting; valid distinct contexts. No changes."
+    },
+    {
+      "senseId": "up to you:leave-decision-to-the-other-person",
+      "slot": "2130",
+      "status": "hold",
+      "reason": "Formal `up to:someone-decides` teaches exact It is up to you construction twice, same meaning/pattern and conditional whether choice. Hold as overlapping wrapper."
+    },
+    {
+      "senseId": "how did it go:ask-how-an-event-turned-out",
+      "slot": "2130",
+      "status": "hold",
+      "reason": "Formal `go:progress` lists exact how did it go? as a pattern and demonstrates the same question with rehearsal. Hold as existing taught formula; extensions may later attach to original card."
+    },
+    {
+      "senseId": "run lines:rehearse-dialogue-with-someone",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "兩人對詞與確認接話順序恰當；排練不一定是正式彩排。"
+    },
+    {
+      "senseId": "fluff a line:say-a-line-incorrectly",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "補明演員本人正在念詞，以排除錯過進場；錯一個字的填空已把語境說清楚。"
+    },
+    {
+      "senseId": "center stage:in-the-middle-of-the-stage",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "兩側等距本身仍可能在幕後；兩題都指定舞台上、布幕前。"
+    },
+    {
+      "senseId": "scene partner:actor-sharing-a-scene",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "雙人吵架排練和角色收信均唯有對手戲搭檔合理；修不自然提示用語。"
+    },
+    {
+      "senseId": "go dark:stop-staging-performances",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "第一題明示一月休演；第二題補劇團場館暫停公演，排除只早開或延長上一輪。"
+    },
+    {
+      "senseId": "closing night:final-evening-of-a-run",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "首演與午場的排除需要末場和夜間兩個線索，補足填空；修不自然的宣布日期。"
+    },
+    {
+      "senseId": "project your voice:make-your-speaking-voice-carry",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "修把聲音送出去的直譯；已指定不喊叫且要讓遠處聽清楚。"
+    },
+    {
+      "senseId": "method acting:acting-approach-based-on-inner-experience",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "複習例句保留方法派比較，填空改個人經驗的具體做法，不重述姿勢與動機。"
+    },
+    {
+      "senseId": "title role:character-named-in-the-work-title",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "劇名角色不必是主角，錯解不能反過來說標題角色一定不可能只短暫出場。"
+    },
+    {
+      "senseId": "cast against type:choose-an-actor-for-an-uncharacteristic-role",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "兩題都從演員慣常風格辨識反差選角；修翻譯腔和是否更動劇本的理由。"
+    },
+    {
+      "senseId": "read for a part:audition-by-reading-dialogue",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "台詞與讀本試鏡兩題成立；改為試鏡時試念對白的自然中文。"
+    },
+    {
+      "senseId": "orchestra pit:lowered-area-for-theater-musicians",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "把大提琴手的位置改為低於舞台的前方區域，不譯成從某處演奏。"
+    },
+    {
+      "senseId": "box seat:seat-in-a-separate-box",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "座位票與區隔包廂線索清楚，拿掉未提及舞台上方的錯項解說。"
+    },
+    {
+      "senseId": "open to rave reviews:receive-enthusiastic-reviews-at-opening",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "好評與票賣不動可同時成立，問劇評預期而非猜作品整體表現。"
+    },
+    {
+      "senseId": "share the stage:perform-at-the-same-event-as-someone",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "確實同時合奏和公開演出，與詞條說明也可同場不同時並不矛盾。"
+    },
+    {
+      "senseId": "sit up front:sit-near-the-front",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "amended",
+      "notes": "二排近舞台與近距離看指法都是坐前面；修『我的票可以坐』主詞。"
+    },
+    {
+      "senseId": "hold your applause:delay-applauding-until-a-later-point",
+      "slot": "2200",
+      "status": "accept",
+      "decision": "unchanged",
+      "notes": "末尾安靜與全部講完兩個線索都成立；不是要演奏者等掌聲停下。"
+    },
+    {
+      "senseId": "top billing:first-credit-in-advertising",
+      "slot": "2200",
+      "status": "hold",
+      "reason": "既有 get top billing 的兩個例句與字義／克漏字已教授海報或橫幅上排名第一的頭牌位置，沒有新增可區別的義。"
+    },
+    {
+      "senseId": "stay in character:keep-performing-as-the-role",
+      "slot": "2200",
+      "status": "hold",
+      "reason": "既有 in character 義項已教維持角色身分、以角色方式演出，stay 是常規搭配。"
+    },
+    {
+      "senseId": "on silent:with-notification-sounds-disabled",
+      "slot": "2200",
+      "status": "hold",
+      "reason": "既有 put it on silent 的手機語境和兩題已清楚教授設成靜音、不影響收訊，優先放回原卡作狀態補充而不是另拆。"
+    },
+    {
+      "senseId": "merchant copy:receipt-copy-kept-by-the-business",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "簽單留存 vs 交顧客"
+      ]
+    },
+    {
+      "senseId": "break a twenty:exchange-a-twenty-dollar-bill-for-smaller-denominations",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "明示美元及兩種換法"
+      ]
+    },
+    {
+      "senseId": "put on layaway:reserve-a-purchase-until-fully-paid",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "保留被動 put on layaway",
+        "Passive both modes, active object between put and on layaway in examples. Distinct from financing or payment-plan in general."
+      ]
+    },
+    {
+      "senseId": "stack coupons:apply-multiple-coupons-to-one-purchase",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "明確兩張券、非泛用折扣"
+      ]
+    },
+    {
+      "senseId": "as marked:at-the-price-shown-on-the-label",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "區分標價與舊半價"
+      ]
+    },
+    {
+      "senseId": "exchange only:replacement-allowed-with-no-refund",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "pass",
+      "notes": [
+        "標籤允許換貨，非僅退款",
+        "Internal-label fictional exchange examples only; no claim about statutory or platform return rights."
+      ]
+    },
+    {
+      "senseId": "damaged in transit:damaged-while-being-transported",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "貨品本身不是僅濕箱"
+      ]
+    },
+    {
+      "senseId": "refuse delivery:decline-to-accept-a-shipment",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "明示拒收動作，不靠是否簽名推論"
+      ]
+    },
+    {
+      "senseId": "stock on hand:inventory-physically-held-now",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "pass",
+      "notes": [
+        "現有未必可售，避免與 on hand 直接重複"
+      ]
+    },
+    {
+      "senseId": "keep the tags on:leave-the-retail-tags-attached",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "吊牌自然台灣中文"
+      ]
+    },
+    {
+      "senseId": "preauthorization hold:temporary-reservation-of-card-funds",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "區分占額與正式請款",
+        "Temporary card authorization is not a completed charge; preserve distinction from a deposit or refund."
+      ]
+    },
+    {
+      "senseId": "remote area surcharge:extra-delivery-fee-for-a-remote-address",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "遠距配送費"
+      ]
+    },
+    {
+      "senseId": "tap your card:present-a-card-for-contactless-payment",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "感應與刷磁條／插卡區分"
+      ]
+    },
+    {
+      "senseId": "card only:only-card-payments-are-accepted",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "卡片限定與停機區分"
+      ]
+    },
+    {
+      "senseId": "itemized receipt:receipt-listing-each-item-and-price",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "強調單次交易逐項明細",
+        "Avoid article-as-key-leak in meaning; article in cloze allows multiple distractors and remains."
+      ]
+    },
+    {
+      "senseId": "shelf price:price-displayed-where-the-product-is-shelved",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "貨架價不是收銀總額"
+      ]
+    },
+    {
+      "senseId": "one per customer:limit-of-one-for-each-customer",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "每人非每戶"
+      ]
+    },
+    {
+      "senseId": "attempted delivery:delivery-tried-but-not-completed",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "已嘗試未完成"
+      ]
+    },
+    {
+      "senseId": "minimum order value:smallest-allowed-total-price-of-an-order",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "最低金額非數量"
+      ]
+    },
+    {
+      "senseId": "insert your card:put-a-card-into-the-machine-slot",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "讀卡機感應已停用"
+      ]
+    },
+    {
+      "senseId": "wrong change:incorrect-amount-of-money-returned",
+      "slot": "2230",
+      "status": "accept",
+      "decision": "amend",
+      "notes": [
+        "正確差額八元不是六元"
+      ]
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "id": "nothing ventured nothing gained:no-reward-without-taking-a-chance",
+      "entrySlot": "2114",
+      "reason": "Upstream unpaired; no editorial question audit performed."
+    },
+    {
+      "id": "address for correspondence:address-designated-to-receive-formal-mail",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "coin laundry:laundry-room-or-shop-with-coin-operated-machines",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "cold-water supply:supply-of-unheated-water",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "come to an arrangement:reach-a-practical-agreement",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "do your share:complete-your-fair-part-of-a-shared-task",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "housing co-op:member-owned-or-member-managed-housing-cooperative",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "joint lease:one-rental-agreement-signed-by-multiple-tenants",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "keep the hallway clear:keep-the-corridor-free-of-obstructions",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "laundry hook-ups:connections-for-installing-laundry-machines",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "month-to-month tenancy:tenancy-renewing-month-by-month",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "open-ended lease:lease-with-no-set-end-date",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "put your name on the lease:be-listed-by-name-as-a-tenant",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "quiet enjoyment:use-of-a-rental-home-without-improper-interference",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "rent is due:rent-payment-is-required-by-a-date",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "separately metered:measured-by-its-own-utility-meter",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "spare set of keys:extra-set-of-keys-kept-in-reserve",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "split the chores:divide-household-tasks-among-people",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "split the rent:share-the-cost-of-rent",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "take over the lease:assume-an-existing-tenants-lease",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "tandem parking:parking-with-one-car-behind-another",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "use the intercom:communicate-through-a-building-intercom",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "utilities included:rent-covers-listed-utility-bills",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    },
+    {
+      "id": "written consent:permission-recorded-in-writing",
+      "entrySlot": "2244",
+      "reason": "Housing vocabulary pack entered the queue without a completed paired question at the QA intake cut."
+    }
+  ],
+  "totals": {
+    "senses": 23426,
+    "heads": 20303,
+    "questions": 47340
+  }
+}
