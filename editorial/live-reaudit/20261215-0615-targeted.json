@@ -1,0 +1,714 @@
+{
+  "version": 3,
+  "base": "2e4a65c67debfe894519fd58dd4382357cb6bb62",
+  "auditHash": "5f5fdbba4ba15924c2e3f15b1a20344e4b5af907ac3d7f452ec8bcb67e2eee7b",
+  "rosterHash": "4f397bcd837dee50ced99aa26fbd84182656ce2af42144117fb7be2e9e0fff14",
+  "previousAuditHash": "90a1d12473598c583bbb7b99d40f29aa2802b81e2facf14d3e34433926b49624",
+  "hashRecipe": "SHA-256 over JSON.stringify({context,mode,questionId,sentence,translation,reason,optionFeedback,options}) in that order; optionFeedback is null when absent; options are the base choicesFor pairs in canonical order before shuffling",
+  "senses": {
+    "study": [],
+    "gloss": []
+  },
+  "out": [
+    {
+      "id": "street:public-road-in-town",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d3bba5101d1708ab1bd9e83480f1931a91f713c72e83ee8d99ae6c0ec82bd7c9",
+      "after": {
+        "sentence": "Our bakery is across the ___, on the other side of the crosswalk and two lanes of traffic.",
+        "translation": "我們的麵包店在街對面，要走斑馬線穿過兩個車道才到。",
+        "reason": "斑馬線和車道指出中間隔著一條街。",
+        "optionFeedback": [
+          [
+            "floor",
+            "樓層",
+            "樓層沒有供車通過的兩個車道。"
+          ],
+          [
+            "hall",
+            "大廳",
+            "大廳是建築內的空間；題目說要走斑馬線穿過兩個車道。"
+          ],
+          [
+            "platform",
+            "月台",
+            "月台是上下車的地方；題目描述的是橫穿兩個車道。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "net positive effect:overall-favorable-impact",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f9246d6a179df8425bd689141c1129ef445a3e147254b9cbb0fa1620c2aac665",
+      "after": {
+        "sentence": "The switch had a ___ overall: the savings from fewer mistakes outweighed the extra time needed for setup.",
+        "translation": "改用新方式整體利大於弊：減少錯誤省下的成本，比多花時間準備所帶來的負擔還大。",
+        "reason": "兩邊都算進去後仍有改善，表示利大於弊。",
+        "optionFeedback": [
+          [
+            "net loss",
+            "淨損失",
+            "省下的成本比多出的負擔大，算下來沒有淨損失。"
+          ],
+          [
+            "neutral outcome",
+            "不偏正負的結果",
+            "好處比缺點大，不是正負抵銷。"
+          ],
+          [
+            "gross expense",
+            "費用總額",
+            "只算總支出不能反映減少錯誤所省下的部分。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "strict:firm-about-rules",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "a611d319587899d0f80ea2254f7b6f5b0f89a345b441537e385299a201e92f4d",
+      "after": {
+        "sentence": "The new teacher is ___ about homework: not a single late assignment is accepted, even if it is only a minute late.",
+        "translation": "新老師對作業很嚴格：遲交一分鐘也一律不收。",
+        "reason": "連一分鐘都不通融，表示對作業要求嚴格。",
+        "optionFeedback": [
+          [
+            "lenient",
+            "寬容的",
+            "遲一分鐘就拒收，沒有寬容遲交。"
+          ],
+          [
+            "casual",
+            "隨意的",
+            "明確執行截止規定，不是隨意處理。"
+          ],
+          [
+            "uncertain",
+            "不確定的",
+            "老師已有明確做法，並不拿不定主意。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "return authorization:approval-to-send-an-item-back",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "cb844e499da32368935d555c2ae8f67dc2115ab8de835b7c661df48c22842efb",
+      "after": {
+        "sentence": "The supplier granted a ___ confirming that it would accept the defective tools back before we shipped them.",
+        "translation": "我們寄回有瑕疵的工具前，供應商先給了退貨許可，確認願意收回。",
+        "reason": "供應商正式同意收回商品，這是退貨許可。",
+        "optionFeedback": [
+          [
+            "discount code",
+            "折扣碼",
+            "折扣碼讓人以較低價格購買，不能證明賣家同意收回工具。"
+          ],
+          [
+            "repair estimate",
+            "維修估價",
+            "維修報價估算會花多少錢，這次要的是退貨同意。"
+          ],
+          [
+            "purchase receipt",
+            "購買憑證",
+            "收據只證明買過，不代表賣家同意收回。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "strongly:with-force-or-conviction",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1dfb1981e7317e9c8164a7a03acf4e92a6c51d6ed13850645f3c8e67799186d3",
+      "after": {
+        "sentence": "I ___ recommend this book; I'd make it the first thing any new volunteer reads.",
+        "translation": "我非常推薦這本書，會把它列為新志工的第一本必讀書。",
+        "reason": "列在閱讀清單第一本，表示推薦態度十分強烈。",
+        "optionFeedback": [
+          [
+            "weakly",
+            "微弱地",
+            "列為第一本必讀書，不像推薦力度較低。"
+          ],
+          [
+            "casually",
+            "隨意地",
+            "指定所有新志工先讀，並非隨口一提。"
+          ],
+          [
+            "rarely",
+            "很少",
+            "句子說推薦程度，不是多常推薦。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "studio:room-for-creative-work",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bdbccf07942c8d12bd1eac18c5931adb0b8e097b693e768b90c10687be505650",
+      "after": {
+        "sentence": "The artist rents a tiny ___ with an easel and bright work lamps, solely to paint and store work in progress.",
+        "translation": "這位藝術家租了一間小工作室，擺了畫架和明亮的工作燈，專門用來畫畫、放還沒完成的作品。",
+        "reason": "有畫架、工作燈且專供創作的空間是藝術工作室。",
+        "optionFeedback": [
+          [
+            "kitchen",
+            "廚房",
+            "廚房以備餐為主，題目描述專門為繪畫而整理的空間。"
+          ],
+          [
+            "auditorium",
+            "大禮堂",
+            "大禮堂供活動或觀眾使用，並非個人小型創作空間。"
+          ],
+          [
+            "warehouse",
+            "倉庫",
+            "倉庫主要存貨，題目明說這個房間除了放作品，也專供畫家創作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "study:learn-or-examine",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "eb3b01d196a74c42e301f625f75c83b65532942b4a486a9a5477a444bf879399",
+      "after": {
+        "sentence": "We ___ together after class by reviewing our notes and practicing for tomorrow’s exam.",
+        "translation": "下課後我們一起讀書，複習筆記，為明天的考試做練習。",
+        "reason": "複習與考前練習是念書。",
+        "optionFeedback": [
+          [
+            "rest",
+            "休息",
+            "複習筆記和做練習不是休息。"
+          ],
+          [
+            "shop",
+            "購物",
+            "題目沒有購買商品，而是為了準備考試。"
+          ],
+          [
+            "study",
+            "研究；書房",
+            "we 後面需要「念書」這個動詞，不是研究或書房的名詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stuff:things-or-material",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "584b14257a04f5ce25475797415154814377edd6471cf088ea85654bc0394176",
+      "after": {
+        "sentence": "My ___ is in the blue crate: a scarf, a mug, and an old phone charger.",
+        "translation": "我的東西在藍色箱子裡：一條圍巾、一個馬克杯，還有一個舊手機充電器。",
+        "reason": "圍巾、杯子和充電器類型不同，用 stuff 統稱。",
+        "optionFeedback": [
+          [
+            "furniture",
+            "家具",
+            "圍巾和杯子不是家具，這個詞不能統稱那三樣。"
+          ],
+          [
+            "paperwork",
+            "文書",
+            "文書是文件或紙本資料，不包含題目列出的幾樣雜物。"
+          ],
+          [
+            "stuff",
+            "塞滿；填塞",
+            "空格是數樣物品的總稱，不能填表示塞滿的動詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "style:manner-or-design",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "1490865374b6795c9bc88449033b5d07e73267cd82e65c3e94cc3ee312dff430",
+      "after": {
+        "sentence": "I like the ___ of this old jacket, especially its wide collar and boxy cut.",
+        "translation": "我喜歡這件舊外套的款式，尤其是寬衣領和方正的剪裁。",
+        "reason": "衣領與剪裁是設計上的細節，因此談的是款式。",
+        "optionFeedback": [
+          [
+            "price",
+            "價格",
+            "題目舉出衣領和剪裁，不是付了多少錢。"
+          ],
+          [
+            "weight",
+            "重量",
+            "好看的寬衣領並不表示說話者在意外套有多重。"
+          ],
+          [
+            "label",
+            "標籤",
+            "標籤可標品牌或材質，但這裡描述的是衣服本身的外型。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "subject:grammatical-doer-or-focus",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bcb288b9b2c93160f0fc3a404da102cbfe4f5215aa2c443fbf5f46595ce0cc4b",
+      "after": {
+        "sentence": "In “A sudden gust opened the gate,” find the ___: the words naming what caused the gate to open.",
+        "translation": "在「A sudden gust opened the gate」這句話裡，找出主詞，也就是說明什麼讓門打開的那幾個字。",
+        "reason": "「A sudden gust」指出什麼讓門打開，是句子的主詞。",
+        "optionFeedback": [
+          [
+            "object",
+            "受詞",
+            "受詞是被打開的 the gate，不是使門打開的那陣風。"
+          ],
+          [
+            "tense",
+            "時態",
+            "時態由 opened 等形式表達，題目在找執行動作的片語。"
+          ],
+          [
+            "subject",
+            "使經受；使遭受",
+            "空格需要文法名詞「主詞」，不在說讓人經受某事。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "map out the sequence:plan-or-lay-out-the-order-of-steps",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "809f030b3f811e4c08b7821c11cef64d2c530c9b6396193a8666cdd6989f3e5e",
+      "after": {
+        "sentence": "The trainer asked us to ___ before we took apart the display stand, starting with removing the shelves.",
+        "translation": "拆展示架之前，訓練人員請我們先排好各步驟的順序，從拆層板開始。",
+        "reason": "先把拆解步驟依序排好，不是把次序打亂。",
+        "optionFeedback": [
+          [
+            "scramble the steps",
+            "打亂步驟",
+            "訓練人員交代了先拆層板，並非故意打亂步驟順序。"
+          ],
+          [
+            "skip the instructions",
+            "略過說明",
+            "題目要先把拆解流程排好，不是跳過指示。"
+          ],
+          [
+            "decide only the location",
+            "只決定地點",
+            "這裡決定的是先拆哪個零件，而不是選地點。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suppose:assume-or-think",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "412dbbd0a478f3ab3e35d14352e7627438ffb6065f454d333d21105b5da89a75",
+      "after": {
+        "sentence": "I haven't checked the hours, but I ___ the office is closed today.",
+        "translation": "我還沒確認辦公時間，不過我想辦公室今天沒開。",
+        "reason": "沒有查證，只是做合理推測。",
+        "optionFeedback": [
+          [
+            "confirm",
+            "證實",
+            "還沒查營業時間，不能說已經證實。"
+          ],
+          [
+            "deny",
+            "否認",
+            "說話者認為辦公室沒開，不是在否認這件事。"
+          ],
+          [
+            "forget",
+            "忘記",
+            "句中表示猜測，沒有說原本知道後來忘了。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suitable:appropriate-for-purpose",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "bc1993078a322016addf236af310aceed3be220a02c62605209287eba8968148",
+      "after": {
+        "sentence": "These shoes have soles that grip uneven ground and support my ankles. They are ___ for hiking.",
+        "translation": "這雙鞋的鞋底在崎嶇的地面上也抓得住，還能支撐腳踝，適合健行。",
+        "reason": "兩個特點都符合健行需求。",
+        "optionFeedback": [
+          [
+            "unsuitable",
+            "不適合的",
+            "抓地力與腳踝支撐對健行有幫助，不是不適合。"
+          ],
+          [
+            "unavailable",
+            "無法使用的",
+            "題目在說鞋子的功能，沒說鞋子買不到或借不到。"
+          ],
+          [
+            "optional",
+            "可選擇的",
+            "重點是鞋子是否適合這種用途，而非是否可選擇穿它。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "suit:matching-clothes",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "98db1f596c37a31006bd33041b69f3dccbd6cb56b991994bc3bcf8446aa1b8a6",
+      "after": {
+        "sentence": "He bought a gray ___ for the ceremony, with trousers that matched the jacket.",
+        "translation": "他為了典禮買了一套灰色西裝，長褲與外套是成套的。",
+        "reason": "外套和長褲成套，指西裝。",
+        "optionFeedback": [
+          [
+            "apron",
+            "圍裙",
+            "圍裙不是一套相配的外套和長褲。"
+          ],
+          [
+            "scarf",
+            "圍巾",
+            "圍巾不是外套和長褲組成的服裝。"
+          ],
+          [
+            "suit",
+            "適合；合宜",
+            "這格是買來的服裝名詞，不是表示適合的動詞。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "surface:outer-or-top-layer",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "5e318574718af94d7e52a4ffcd3ee4f724271ff7e8f3818fa913f6cc087567ff",
+      "after": {
+        "sentence": "I wiped dust from the broad upper ___ of the desk, from the center all the way to the edges.",
+        "translation": "我把書桌寬闊的桌面從中央一路擦到邊緣，把灰塵擦掉。",
+        "reason": "書桌上方整片可接觸的區域是桌面。",
+        "optionFeedback": [
+          [
+            "base",
+            "底座",
+            "底座在下面，不是上方大面積。"
+          ],
+          [
+            "rim",
+            "邊緣",
+            "邊緣只是外圍，不包括題中擦過的中央。"
+          ],
+          [
+            "surface",
+            "浮出；顯現；曝光",
+            "空格需要名詞，不是指浮出或曝光的動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "surgery:medical-operation",
+      "mode": "cloze",
+      "context": 0,
+      "beforeHash": "9b952d9f39d5c2abed85c513974141eb50a3d8966966420f8f81b2d25d5bde47",
+      "after": {
+        "sentence": "The surgeon repaired damaged tissue in her knee, and her sister picked her up after the ___.",
+        "translation": "外科醫師修補了她膝部受損的組織；手術後，姊姊來接她。",
+        "reason": "醫師在膝部進行外科治療，這裡指手術。",
+        "optionFeedback": [
+          [
+            "inspection",
+            "檢查",
+            "醫師完成膝部手術，不是僅做檢查。"
+          ],
+          [
+            "rest",
+            "休息",
+            "休息不是醫師對膝部進行的處置。"
+          ],
+          [
+            "registration",
+            "登記",
+            "登記只是行政程序，不是外科治療。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "surprisingly:unexpectedly",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "0d3df281a918e0f00b56ef8016f149dc25c624af63290da8fc04557af3f88973",
+      "after": {
+        "sentence": "I expected icy water at dawn, but it was ___ warm when I dipped my toes in, almost like bathwater.",
+        "translation": "我原以為清早的水會很冰，沒想到腳趾一伸進去就發現水很暖，快跟洗澡水一樣了。",
+        "reason": "原本預期冰冷，實際卻偏暖，表示出乎意料。",
+        "optionFeedback": [
+          [
+            "predictably",
+            "如預期地",
+            "暖與預期的冰冷相反，不是如預期。"
+          ],
+          [
+            "gradually",
+            "逐漸地",
+            "這裡是一下水就發覺與預期不同，並非描述逐漸升溫。"
+          ],
+          [
+            "barely",
+            "幾乎不",
+            "水溫接近洗澡水，不是勉強有一點暖。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "swear:use-offensive-language",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "d8d15497e43bde81b781eb4e8e8371e3ca376d746d55892f66e65129cd5925fd",
+      "after": {
+        "sentence": "Please don't ___ in front of the children; keep words that people find offensive out of the conversation.",
+        "translation": "請不要在小孩面前說髒話；談話中不要用冒犯人的字眼。",
+        "reason": "說話者制止冒犯性的詞語，用 swear 的罵髒話義。",
+        "optionFeedback": [
+          [
+            "whisper",
+            "耳語",
+            "耳語只是降低音量，不一定使用冒犯字眼。"
+          ],
+          [
+            "applaud",
+            "鼓掌",
+            "鼓掌是手部動作，與說出哪些詞無關。"
+          ],
+          [
+            "swear",
+            "發誓；鄭重保證",
+            "鄭重保證不等於使用粗俗、冒犯性的詞語。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sweet:sugary-or-kind",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "647e2e946248a7a59a271d899f32bcf33df2ca6d983e032820ccd197059a9bb7",
+      "after": {
+        "sentence": "These grapes are quite ___; their juice tastes as if someone added a spoonful of sugar.",
+        "translation": "這些葡萄很甜，果汁喝起來像是有人加了一匙糖。",
+        "reason": "加一匙糖的味道直接指向甜味。",
+        "optionFeedback": [
+          [
+            "sour",
+            "酸的",
+            "加糖帶來的是甜味，不是檸檬那樣的酸味。"
+          ],
+          [
+            "bitter",
+            "苦的",
+            "這裡沒有像藥或無糖可可般的苦味。"
+          ],
+          [
+            "salty",
+            "鹹的",
+            "題目是在比喻加糖，不是加鹽。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tackle:deal-with",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "ffb764c535dcf46cfeee3b4e2b944c5252984eb9a1e99b5ef0f1a479b2498b5d",
+      "after": {
+        "sentence": "Rather than letting the overdue requests sit unanswered, we will ___ the backlog on Monday and work through the oldest cases first.",
+        "translation": "我們不會讓逾期的申請繼續擱著，星期一就會著手處理積壓的案件，從最早的一批開始。",
+        "reason": "答覆積壓的申請並開始逐案處理，而不是放著不管。",
+        "optionFeedback": [
+          [
+            "ignore",
+            "忽視",
+            "依序著手處理逾期案件，並沒有不理會。"
+          ],
+          [
+            "worsen",
+            "使惡化",
+            "回頭處理最早的案件是要改善積壓，不是讓情況更糟。"
+          ],
+          [
+            "hide",
+            "隱藏",
+            "說明開始處理案件的方式，並沒有要把它們藏起來。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "talent:natural-ability",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "f5e9fad42fe9f6fe4010d2699d2d542f2ad47977d2cb7a809d6715e2c2b9b2eb",
+      "after": {
+        "sentence": "She has a ___ for languages: after just a few lessons, she can carry on a conversation in Danish.",
+        "translation": "她有學語言的天分：才上幾堂課，就能用丹麥語交談。",
+        "reason": "學得很快且已經能交談，顯示她很有語言天分。",
+        "optionFeedback": [
+          [
+            "dislike",
+            "厭惡",
+            "幾堂課就能交談說明學得快，並不表示她厭惡學語言。"
+          ],
+          [
+            "fear",
+            "恐懼",
+            "這句是在舉學得又快又好的例子，沒有描述恐懼。"
+          ],
+          [
+            "delay",
+            "延遲",
+            "她短時間內學會交談，不是進度拖延。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tank:storage-container",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "c1d47bd29a3df626184e01acc915e2d7be857ba612ec05a2c0b3f1f76c2d918a",
+      "after": {
+        "sentence": "Before you leave, check that the fish are swimming normally in the ___ and that its glass walls are not leaking.",
+        "translation": "離開前，確認魚在魚缸裡正常游動，而且玻璃缸壁沒有漏水。",
+        "reason": "有玻璃缸壁、裡面裝水讓魚游動的容器就是魚缸。",
+        "optionFeedback": [
+          [
+            "net",
+            "網子",
+            "網子用來撈魚，不能裝水讓魚一直在裡面游。"
+          ],
+          [
+            "valve",
+            "閥門",
+            "閥門控制水流，並沒有可讓魚游動的空間。"
+          ],
+          [
+            "tap",
+            "水龍頭",
+            "水龍頭供水，不是裝水和養魚的玻璃容器。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tap:water-fixture",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "18ba8d920ea373ed855f1b169bf91386a2d1520ba88120aafc040153fb23ddca",
+      "after": {
+        "sentence": "The kitchen ___ keeps dripping from its spout, even when I turn both handles all the way off.",
+        "translation": "廚房水龍頭的出水口一直滴水，就算我把兩個把手都轉到底也一樣。",
+        "reason": "可用把手關掉水流、又有出水口的裝置是水龍頭。",
+        "optionFeedback": [
+          [
+            "drain",
+            "排水孔",
+            "排水孔是讓水流走的開口，不是有兩個把手可以關水的裝置。"
+          ],
+          [
+            "pipe",
+            "管線",
+            "水管可能漏水，但這裡描述有出水口和把手的配件。"
+          ],
+          [
+            "tap",
+            "輕敲；輕拍（聲音或動作）",
+            "這個選項指輕敲的聲音或動作，不是會從出水口滴水的裝置。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "taste:sample-or-have-flavor",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "cb9ca08dc1bc392dccd49765d644b21debd768e42e54e697235ce1ef707866a7",
+      "after": {
+        "sentence": "Would you ___ a spoonful of the soup and tell me if it needs more salt?",
+        "translation": "你可以嚐一匙湯，告訴我要不要再加點鹽嗎？",
+        "reason": "請對方喝一小匙並判斷鹹淡，指的是品嚐。",
+        "optionFeedback": [
+          [
+            "smell",
+            "聞",
+            "聞湯能知道香氣，不能靠它確定一口湯的鹹淡。"
+          ],
+          [
+            "pour",
+            "倒出",
+            "把湯舀出或倒出並沒有評估它嚐起來鹹不鹹。"
+          ],
+          [
+            "taste",
+            "味道；品味；喜好",
+            "此選項是名詞「味道／品味」，這裡需要表示品嚐的動作。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "teach:help-learn",
+      "mode": "meaning",
+      "context": 0,
+      "beforeHash": "eb167282b42cf2a1b2dc5829a5ef5daeb2a0ba3bba88ed03a73089c3f751a0d4",
+      "after": {
+        "sentence": "I do not know how to make a paper crane. Can you ___ me by showing me each fold and then letting me try?",
+        "translation": "我不會摺紙鶴。你能教我嗎？先示範每個步驟，再讓我試試看。",
+        "reason": "依序示範折法並讓人練習，是在教對方怎麼做。",
+        "optionFeedback": [
+          [
+            "test",
+            "測驗",
+            "對方還不會摺，這裡要先學做法，不是接受測驗。"
+          ],
+          [
+            "ask",
+            "詢問",
+            "提問本身不會逐步示範折法。"
+          ],
+          [
+            "persuade",
+            "說服",
+            "讓對方學會怎麼摺不等於勸他答應摺。"
+          ]
+        ]
+      }
+    }
+  ]
+}
