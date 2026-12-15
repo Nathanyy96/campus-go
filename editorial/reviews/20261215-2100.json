@@ -1,0 +1,634 @@
+{
+  "utc": "2026-12-15T21:00:00Z",
+  "baseline": "fc5c9e6ac4f9b1a97fb1a53765dd16530b943e89",
+  "intake": 60,
+  "accepted": 57,
+  "hold": 3,
+  "newSenses": 57,
+  "questionModesAdded": 114,
+  "levelBands": [
+    20,
+    17,
+    20
+  ],
+  "counts": [
+    {
+      "batch": "1930",
+      "intake": 21,
+      "accepted": 21,
+      "hold": 0,
+      "amended": 13,
+      "unchanged": 8,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2100-1930.json",
+        "editorial/questions/qa-approved-20261215-2100-1930.json"
+      ],
+      "e": "5b82d0d649bcc39e51be1e8a9121f37575329196",
+      "q": "2629799453564a633b08772aab6dcb37a2deb65e",
+      "eBlob": "5b61fc60acb6dac3155e4a5e275164b043f6c898",
+      "qBlob": "a2fda14af972bdbf613f9e328ca2e120370f966d"
+    },
+    {
+      "batch": "2000",
+      "intake": 11,
+      "accepted": 11,
+      "hold": 0,
+      "amended": 10,
+      "unchanged": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2100-2000.json",
+        "editorial/questions/qa-approved-20261215-2100-2000.json"
+      ],
+      "e": "27aaf7226875a153d8efbe5de43e6869617fec54",
+      "q": "c513c1e7abdba8dc7f5bb3d585b012921b153eca",
+      "eBlob": "e05b723dec2a14d5ef5e58c7b08cb660d3569b40",
+      "qBlob": "95c91521eee15b48b7d04c30fa69859569f6a5f3"
+    },
+    {
+      "batch": "2030",
+      "intake": 14,
+      "accepted": 12,
+      "hold": 2,
+      "amended": 9,
+      "unchanged": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2100-2030.json",
+        "editorial/questions/qa-approved-20261215-2100-2030.json"
+      ],
+      "e": "771ac8379a6edfebcdcab8be5341d2e3396577ed",
+      "q": "dd8f642c0f39764d0025210ff15d815797b395d1",
+      "eBlob": "5fdd5f9b476eeea1c46d84279b4705951196e088",
+      "qBlob": "06fec4d94bcf284a6bef5614032ca20a0baa12e0"
+    },
+    {
+      "batch": "2100",
+      "intake": 14,
+      "accepted": 13,
+      "hold": 1,
+      "amended": 12,
+      "unchanged": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261215-2100-2100.json",
+        "editorial/questions/qa-approved-20261215-2100-2100.json"
+      ],
+      "e": "85ca08b945bef0159c243a6d235dc763cad89531",
+      "q": "8ce80703e219c739cc20662818b36347f1433efe",
+      "eBlob": "c0575e821af9e8bedcf9dfb57418a027d8ce133e",
+      "qBlob": "ac5fa9a6c8e38ab5f249c1c4df1a5927ad8aa0fa"
+    }
+  ],
+  "prior": {
+    "senses": 23323,
+    "heads": 20200,
+    "questions": 47134
+  },
+  "totals": {
+    "senses": 23380,
+    "heads": 20257,
+    "questions": 47248
+  },
+  "decisions": [
+    {
+      "batch": "1930",
+      "senseId": "yield the floor:hand-over-the-speaking-turn",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Opening remarks over; M reason reads 兩句 rather than this context.",
+      "sourceQuestionId": "yield-the-floor-hand-over-the-speaking-turn-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "from the floor:from-the-audience-or-ordinary-members",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M explanation of panel answering actually C; tailor.",
+      "sourceQuestionId": "from-the-floor-from-the-audience-or-ordinary-members-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "dodge the question:avoid-answering-a-question-directly",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Both agreement and unrelated office details establish deliberate evasion; no other option defensible.",
+      "sourceQuestionId": "dodge-the-question-avoid-answering-a-question-directly-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "raise an objection:express-formal-disagreement-or-concern",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Prior speech acts are formally opposed; both modes clearly contrast support, directions and withdrawal.",
+      "sourceQuestionId": "raise-an-objection-express-formal-disagreement-or-concern-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "as an aside:introduce-a-brief-digression",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "M past rehearsal could be summary/main point or warning without identifying current topic.",
+      "sourceQuestionId": "as-an-aside-introduce-a-brief-digression-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "on that note:transition-from-the-previous-point",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C on second thought plausible if initial willingness to keep meeting is inferred; state closing follows prior agreed checkpoint.",
+      "sourceQuestionId": "on-that-note-transition-from-the-previous-point-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "beg to differ:express-polite-often-firm-disagreement",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Counterexample in each stem clearly marks the polite disagreement; wording sound although M TW is less polite than entry.",
+      "sourceQuestionId": "beg-to-differ-express-polite-often-firm-disagreement-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "in jest:as-a-joke-not-seriously",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C medal could be sincere and still make librarian laugh; give overt playful delivery.",
+      "sourceQuestionId": "in-jest-as-a-joke-not-seriously-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "not hear the end of it:keep-being-reminded-or-teased-about-something",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Retain canonical negative answer without doubling negation; make flag explicit: won't cannot precede it; I'll not is possible but formal. Use likely not to produce idiomatic syntax.",
+      "sourceQuestionId": "not-hear-the-end-of-it-keep-being-reminded-or-teased-about-something-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "word gets around:news-spreads-informally-between-people",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Quickly attaches unnatural to head, put after full standalone during an event; no punctuation leak.",
+      "sourceQuestionId": "word-gets-around-news-spreads-informally-between-people-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "have your say:get-a-chance-to-express-your-view",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "C many activities could occur after brother finishes; specify alternating views.",
+      "sourceQuestionId": "have-your-say-get-a-chance-to-express-your-view-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "lose the room:lose-a-groups-attention-or-approval-while-speaking",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Meaning and cloze describe clear presentation breakdown; cross-mode wording slightly generic but reasons remain applicable and accurate.",
+      "sourceQuestionId": "lose-the-room-lose-a-groups-attention-or-approval-while-speaking-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "stage a walkout:leave-a-meeting-or-event-as-a-planned-group-protest",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Collective protest overt both times; not recess or statement. Narrow POS/register correct for meeting language.",
+      "sourceQuestionId": "stage-a-walkout-leave-a-meeting-or-event-as-a-planned-group-protest-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "pull faces:deliberately-make-exaggerated-facial-expressions",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Meaning toddler TW diminutive 小小孩 can be more idiomatic.",
+      "sourceQuestionId": "pull-faces-deliberately-make-exaggerated-facial-expressions-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "that makes sense:acknowledge-that-something-is-logical-or-clear",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Okay/Ah + logically explanatory answer fits; no distinct source concerns.",
+      "sourceQuestionId": "that-makes-sense-acknowledge-that-something-is-logical-or-clear-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "guess what:get-attention-before-sharing-news",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "你猜怎麼著 not preferred Taiwan chat. Same lexical punctuation use. Rephrase first stem translation.",
+      "sourceQuestionId": "guess-what-get-attention-before-sharing-news-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "listen up:ask-a-group-to-listen-closely",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Role-specific current rationale conflates coach and driver.",
+      "sourceQuestionId": "listen-up-ask-a-group-to-listen-closely-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "catch you later:say-goodbye-until-another-time",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "'I'll meet you outside' can fit someone leaving, with no definite cue; add goodbye until tomorrow, without changing choice labels.",
+      "sourceQuestionId": "catch-you-later-say-goodbye-until-another-time-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "now you're talking:approve-of-a-new-suggestion-enthusiastically",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "M getting mugs and C volunteering help establish enthusiastic agreement; descriptions accurately reject disapproval options.",
+      "sourceQuestionId": "now-you-re-talking-approve-of-a-new-suggestion-enthusiastically-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "you were saying:invite-someone-to-resume-after-interruption",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Noise stopped doesn't show Max was talking; give interrupted turn explicitly.",
+      "sourceQuestionId": "you-were-saying-invite-someone-to-resume-after-interruption-20261215-1930"
+    },
+    {
+      "batch": "1930",
+      "senseId": "here's the thing:introduce-the-main-point-or-a-complication",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Both present a complication before a colon; remaining options end, defer or retract talk.",
+      "sourceQuestionId": "here-s-the-thing-introduce-the-main-point-or-a-complication-20261215-1930"
+    },
+    {
+      "batch": "2000",
+      "senseId": "in the wash:currently-being-washed-or-waiting-with-dirty-laundry",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "弄髒本身不證明送洗，補上已開始清洗。",
+      "sourceQuestionId": "in-the-wash-currently-being-washed-or-waiting-with-dirty-laundry-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "the wrong way round:with-front-and-back-or-ends-reversed",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "印反方向的中文調順；兩個對向安裝線索成立。",
+      "sourceQuestionId": "the-wrong-way-round-with-front-and-back-or-ends-reversed-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "get a snag:catch-a-thread-and-pull-it-out-of-place",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "改掉 cloze「破洞變大」預設，勾紗不必破洞。",
+      "sourceQuestionId": "get-a-snag-catch-a-thread-and-pull-it-out-of-place-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "at the seams:where-sewn-pieces-of-material-meet",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "雨衣題針孔可在拉鍊縫帶，定位為遠離拉鍊的兩側接縫。",
+      "sourceQuestionId": "at-the-seams-where-sewn-pieces-of-material-meet-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "sit flat:rest-evenly-without-curling-or-sticking-out",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "刪除 won’t stick out 在原 M 可答的否定歧義，改成正向目的和貼緊。",
+      "sourceQuestionId": "sit-flat-rest-evenly-without-curling-or-sticking-out-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "a close fit:a-fit-with-very-little-room-to-move",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "可輕易套入而空隙小與 tight squeeze 刻意區分；罩子用密合一詞自然。",
+      "sourceQuestionId": "a-close-fit-a-fit-with-very-little-room-to-move-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "with the nap:in-the-direction-of-the-fabric-pile",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "手掌滑動的表面觸感不能區別恰好平行的縫線；補明顯毛向，不靠縫。",
+      "sourceQuestionId": "with-the-nap-in-the-direction-of-the-fabric-pile-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "bursting at the seams:filled-beyond-the-space-available",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "補 M 過量物資線索，單有送貨與關門維修可以同時成立。",
+      "sourceQuestionId": "bursting-at-the-seams-filled-beyond-the-space-available-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "on the fold:with-a-pattern-edge-aligned-to-folded-fabric",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "原填空說 that edge 無先行詞；定為紙型中心線，勿剪對摺線。",
+      "sourceQuestionId": "on-the-fold-with-a-pattern-edge-aligned-to-folded-fabric-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "gape open:hang-open-wider-than-intended",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "口袋敞開泛用，修信封及圍巾卡住扣環原先因果。",
+      "sourceQuestionId": "gape-open-hang-open-wider-than-intended-20261215-2000"
+    },
+    {
+      "batch": "2000",
+      "senseId": "try for size:put-an-item-on-briefly-to-check-the-fit",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "現成試戴展示安全帽及不同袖型合度皆成立；修樣板袖子。",
+      "sourceQuestionId": "try-for-size-put-an-item-on-briefly-to-check-the-fit-20261215-2000"
+    },
+    {
+      "batch": "2030",
+      "senseId": "out of true:not-straight-level-or-properly-aligned",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "兩例對照輪圈與櫃門；不同題的歪斜依據分開寫。",
+      "sourceQuestionId": "out-of-true-not-straight-level-or-properly-aligned-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "fair wear and tear:ordinary-deterioration-through-reasonable-use",
+      "status": "hold",
+      "edition": "held",
+      "reason": "正式租賃公平耗損已由既有 wear and tear:ordinary-damage-from-use 的租約例教過；fair 可當搭配，不另立義項。",
+      "sourceQuestionId": "fair-wear-and-tear-ordinary-deterioration-through-reasonable-use-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "ready for the scrap heap:so-old-or-damaged-that-it-should-be-discarded",
+      "status": "hold",
+      "edition": "held",
+      "reason": "已有 on the scrap heap；ready for 是由已丟棄轉成尚待丟棄的可替換框架，宜在既有 scrap heap 下補用法。",
+      "sourceQuestionId": "ready-for-the-scrap-heap-so-old-or-damaged-that-it-should-be-discarded-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "take a knock:receive-a-physical-hit-that-may-cause-damage",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "保留受撞的固定搭配，避免把挨撞說成主動撞以及不自然譯文。",
+      "sourceQuestionId": "take-a-knock-receive-a-physical-hit-that-may-cause-damage-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "go to waste:be-unused-and-lose-its-value",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "保存剩飯與油漆再利用皆與浪費相反；兩義題唯一可成立。",
+      "sourceQuestionId": "go-to-waste-be-unused-and-lose-its-value-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "have seen better days:be-worn-or-in-decline-compared-with-the-past",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "褪色缺掛環、掉漆鬆把手均指不復當初，不必推到該報廢。",
+      "sourceQuestionId": "have-seen-better-days-be-worn-or-in-decline-compared-with-the-past-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "worse for wear:looking-worn-or-damaged-by-use-or-an-experience",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "經單次使用後外觀變差與長期不如從前有教學區別，重寫濕椅題確立損傷發生時點。",
+      "sourceQuestionId": "worse-for-wear-looking-worn-or-damaged-by-use-or-an-experience-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "lend itself to:be-naturally-suitable-for-a-use-or-treatment",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "片語確立條件適合某用途；回饋修正為各題獨立。",
+      "sourceQuestionId": "lend-itself-to-be-naturally-suitable-for-a-use-or-treatment-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "without missing a beat:without-hesitating-or-breaking-the-flow",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "保留不暫停的語義；第二題避開 picking up 暗示曾停。",
+      "sourceQuestionId": "without-missing-a-beat-without-hesitating-or-breaking-the-flow-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "only half the story:an-incomplete-account-that-leaves-out-important-information",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "資訊只反映部分且不足供結論，兩題和兩例都成立。",
+      "sourceQuestionId": "only-half-the-story-an-incomplete-account-that-leaves-out-important-information-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "your guess is as good as mine:informally-say-that-you-do-not-know-either",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "停電題與鎖樓梯題均回答「我也不知道」，回饋區分訊息和剛注意到。",
+      "sourceQuestionId": "your-guess-is-as-good-as-mine-informally-say-that-you-do-not-know-either-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "never say never:do-not-say-something-will-definitely-never-happen",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "兩情境都勸不要把話說死；修編織題與找磁磚題台灣中文。",
+      "sourceQuestionId": "never-say-never-do-not-say-something-will-definitely-never-happen-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "says who:challenge-the-authority-or-basis-of-a-claim",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "質疑來源與找規定位置皆可能，叫對方指明哪位宣布者；修標點。",
+      "sourceQuestionId": "says-who-challenge-the-authority-or-basis-of-a-claim-20261215-2030"
+    },
+    {
+      "batch": "2030",
+      "senseId": "all over again:again-from-the-beginning",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "兩題分別換紙和重來自第一題，回饋移除互引另一題。",
+      "sourceQuestionId": "all-over-again-again-from-the-beginning-20261215-2030"
+    },
+    {
+      "batch": "2100",
+      "senseId": "have a minute:ask-if-person-can-talk-briefly",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "have-a-minute-ask-if-person-can-talk-briefly-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "not today:decline-an-offer-for-today",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "not-today-decline-an-offer-for-today-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "steal a moment:find-brief-time-amid-busy-schedule",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "steal-a-moment-find-brief-time-amid-busy-schedule-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "hold space for:let-person-express-feelings-without-rushing-or-judging",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "hold-space-for-let-person-express-feelings-without-rushing-or-judging-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "on borrowed time:likely-to-stop-soon-after-running-longer-than-expected",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "on-borrowed-time-likely-to-stop-soon-after-running-longer-than-expected-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "steal a march on:get-an-unexpected-advantage-by-acting-first",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "steal-a-march-on-get-an-unexpected-advantage-by-acting-first-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "the game is up:deception-has-been-discovered",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "the-game-is-up-deception-has-been-discovered-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "make an early start:begin-work-or-travel-early",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "make-an-early-start-begin-work-or-travel-early-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "preach to the choir:try-to-persuade-people-who-already-agree",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "preach-to-the-choir-try-to-persuade-people-who-already-agree-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "let you get back to it:politely-end-conversation-so-other-person-can-resume",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "兩題各是禮貌收尾讓對方繼續原本的事；克漏字沿用 Q2100 避免課文連續八詞重複的掛電話情境，保持舊選項。",
+      "sourceQuestionId": "let-you-get-back-to-it-politely-end-conversation-so-other-person-can-resume-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "give a wide berth:deliberately-keep-away-from-person-or-thing",
+      "status": "hold",
+      "edition": "held",
+      "reason": "Question keys depend on the object-after-to variant (give a wide berth to the flooded patch); this is attested-sounding but departs from the only expressly taught frame give + object + a wide berth. No safe exact-choice fix that simultaneously tests the taught construction and keeps all distractors; hold pending teaching and quiz template review.",
+      "sourceQuestionId": "give-a-wide-berth-deliberately-keep-away-from-person-or-thing-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "if you have time:make-a-request-without-urgency",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "if-you-have-time-make-a-request-without-urgency-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "quasi:apparently-like-but-not-fully-or-formally",
+      "status": "accept",
+      "edition": "amended",
+      "reason": "Targeted cue/fluency improvements; two study examples and both quizzes checked.",
+      "sourceQuestionId": "quasi-apparently-like-but-not-fully-or-formally-20261215-2100"
+    },
+    {
+      "batch": "2100",
+      "senseId": "not a good time:politely-say-the-present-moment-is-inconvenient",
+      "status": "accept",
+      "edition": "unchanged",
+      "reason": "Both examples and modes distinguish this meaning without a competing supported answer; all three distractor reasons per mode checked.",
+      "sourceQuestionId": "not-a-good-time-politely-say-the-present-moment-is-inconvenient-20261215-2100"
+    }
+  ],
+  "unpairedUpstream": [
+    {
+      "batch": "1930",
+      "id": "win someone over:gradually-gain-anothers-support-or-approval",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "1930",
+      "id": "carry a motion:approve-a-formal-proposal-by-vote",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "1930",
+      "id": "be lost on someone:not-be-understood-or-appreciated-by-someone",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2000",
+      "id": "grow out of:become-too-large-to-wear-clothes-or-shoes",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2000",
+      "id": "shrink:stock-shortage-when-actual-count-is-lower-than-recorded",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2100",
+      "id": "keep one's powder dry:remain-ready-while-delaying-action",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2100",
+      "id": "a tight squeeze:difficult-to-fit-into-schedule",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2100",
+      "id": "keep one's counsel:keep-own-views-private",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2100",
+      "id": "have time on one's side:benefit-from-not-needing-to-rush",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    },
+    {
+      "batch": "2100",
+      "id": "squeeze:pressure-from-shortage-of-money-or-resources",
+      "status": "unpaired",
+      "reason": "Vocabulary sense exists, but producer did not deliver an eligible verified pair."
+    }
+  ]
+}
