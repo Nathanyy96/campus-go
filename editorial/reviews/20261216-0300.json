@@ -1,0 +1,653 @@
+{
+  "base": "7178d376b77c41561e9ccc19e12518155924c8ba",
+  "freeze": "2026-12-16T03:00:00Z",
+  "counts": [
+    {
+      "batch": "0100",
+      "entryCommit": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160",
+      "questionCommit": "c85ab868aeb77ef83a5569b1f43bbcdf8d010b31",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0300-01.json",
+        "editorial/questions/qa-approved-20261216-0300-01.json"
+      ]
+    },
+    {
+      "batch": "0130",
+      "entryCommit": "26f3efd34e08dabecd61d336d0da92c34eea15fa",
+      "questionCommit": "7f31e702ddb3c81b59494b1343b2f36500189c6b",
+      "intake": 20,
+      "accepted": 20,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0300-02.json",
+        "editorial/questions/qa-approved-20261216-0300-02.json"
+      ]
+    },
+    {
+      "batch": "0200",
+      "entryCommit": "82e0cf49cf4845140e662d266a4e3567bb192ac9",
+      "questionCommit": "4b2b1adf0ce0a4a29735bbb09455115fa3631172",
+      "intake": 22,
+      "accepted": 22,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0300-03.json",
+        "editorial/questions/qa-approved-20261216-0300-03.json"
+      ]
+    },
+    {
+      "batch": "0230",
+      "entryCommit": "9b38f1b0da9c0453c67d1ecac1196c15e6ef3769",
+      "questionCommit": "798b605b5f087089a90d498cee35715fb926525b",
+      "intake": 16,
+      "accepted": 16,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0300-04.json",
+        "editorial/questions/qa-approved-20261216-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "back on:restored-after-a-service-interruption",
+      "batch": "0100",
+      "questionId": "back-on-restored-after-a-service-interruption-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發電與水槽理由原稿對調，改成各自依恢復供電、實際出水；譯出水槽蓄水。"
+    },
+    {
+      "senseId": "dripping tap:tap-that-leaks-in-small-drops-if-closed",
+      "batch": "0100",
+      "questionId": "dripping-tap-tap-that-leaks-in-small-drops-if-closed-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "出水嘴滴水和關把手兩題本可唯一作答，解析對調後逐題校正。"
+    },
+    {
+      "senseId": "burst pipe:pipe-that-has-split-and-is-leaking",
+      "batch": "0100",
+      "questionId": "burst-pipe-pipe-that-has-split-and-is-leaking-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "牆裡爆聲大量湧水與換掉裂開的管段分開說明，以免為題目添加沒提到的施工。"
+    },
+    {
+      "senseId": "tripped breaker:circuit-breaker-that-has-switched-off-as-a-protection",
+      "batch": "0100",
+      "questionId": "tripped-breaker-circuit-breaker-that-has-switched-off-as-a-protection-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "過載自動斷路與配電盤手柄停在中間是兩種線索，不可交叉解釋。"
+    },
+    {
+      "senseId": "standing charge:fixed-charge-paid-regardless-of-usage",
+      "batch": "0100",
+      "questionId": "standing-charge-fixed-charge-paid-regardless-of-usage-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "零用量仍收費、每日固定基本費是不同線索，兩題解釋對調。"
+    },
+    {
+      "senseId": "time-of-use rate:utility-price-that-varies-by-time-of-consumption",
+      "batch": "0100",
+      "questionId": "time-of-use-rate-utility-price-that-varies-by-time-of-consumption-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "獨立保留分時與單一費率的對照，拿掉未在字義題出現的圖表。"
+    },
+    {
+      "senseId": "estimated reading:meter-value-inferred-rather-than-directly-observed",
+      "batch": "0100",
+      "questionId": "estimated-reading-meter-value-inferred-rather-than-directly-observed-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐題分開抄表資料與帳單線索，中文避免『算出估算讀數』重複。"
+    },
+    {
+      "senseId": "actual usage:quantity-really-consumed-rather-than-estimated-or-allowed",
+      "batch": "0100",
+      "questionId": "actual-usage-quantity-really-consumed-rather-than-estimated-or-allowed-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預估需求與水箱容量的解析依題目調整；修台灣中文。"
+    },
+    {
+      "senseId": "district heating:heating-supplied-to-several-buildings-by-a-central-network",
+      "batch": "0100",
+      "questionId": "district-heating-heating-supplied-to-several-buildings-by-a-central-network-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題是數棟建物；第二題是學校接入既有管網，避免把學校寫進第一題。"
+    },
+    {
+      "senseId": "service restoration:return-of-a-utility-or-other-service-after-interruption",
+      "batch": "0100",
+      "questionId": "service-restoration-return-of-a-utility-or-other-service-after-interruption-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "電纜修復與街區水龍頭的錯項解析原稿對調；字義題英文不再重複 electricity 和 service restoration 的同義訊息。"
+    },
+    {
+      "senseId": "reconnection fee:charge-to-restore-a-disconnected-utility-service",
+      "batch": "0100",
+      "questionId": "reconnection-fee-charge-to-restore-a-disconnected-utility-service-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字義題瓦斯／填空電力，交換錯項解析後讓能源種類與題意一致。"
+    },
+    {
+      "senseId": "point of use:location-where-water-or-energy-is-actually-used",
+      "batch": "0100",
+      "questionId": "point-of-use-location-where-water-or-energy-is-actually-used-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "廚師取水和供水管取樣題的理由原稿對調；中文改自然的用水端說法。"
+    },
+    {
+      "senseId": "heat loss:transfer-of-heat-away-from-an-enclosed-space-or-system",
+      "batch": "0100",
+      "questionId": "heat-loss-transfer-of-heat-away-from-an-enclosed-space-or-system-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "屋頂散熱與保溫水箱是不同情境，改正對調的理由。"
+    },
+    {
+      "senseId": "cold spot:small-area-noticeably-colder-than-its-surroundings",
+      "batch": "0100",
+      "questionId": "cold-spot-small-area-noticeably-colder-than-its-surroundings-20261216-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "工作室角落與卸貨門題的答案都成立；錯項解釋應依實際題目線索。"
+    },
+    {
+      "senseId": "work alongside:work-in-the-same-place-or-on-the-same-task-as-someone",
+      "batch": "0130",
+      "questionId": "work-alongside-work-in-the-same-place-or-on-the-same-task-as-someone-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Names and portraits / two cashiers both illustrate collaboration rather than replacement."
+    },
+    {
+      "senseId": "take the reins:assume-control-or-leadership-of-an-activity",
+      "batch": "0130",
+      "questionId": "take-the-reins-assume-control-or-leadership-of-an-activity-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Director absence vs resignation; original C takeover too implicit."
+    },
+    {
+      "senseId": "pass the torch:transfer-leadership-or-responsibility-to-a-successor",
+      "batch": "0130",
+      "questionId": "pass-the-torch-transfer-leadership-or-responsibility-to-a-successor-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Successor both contexts; explicitly rule out abandoning workshop."
+    },
+    {
+      "senseId": "put your hand up for:volunteer-to-take-on-a-task-or-role",
+      "batch": "0130",
+      "questionId": "put-your-hand-up-for-volunteer-to-take-on-a-task-or-role-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Volunteering for host/cleanup, with willingness cue and acceptance not claiming prior credit."
+    },
+    {
+      "senseId": "mutual aid:voluntary-support-exchanged-between-community-members",
+      "batch": "0130",
+      "questionId": "mutual-aid-voluntary-support-exchanged-between-community-members-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Reciprocal transport/meals and child care/outages; not paid provision."
+    },
+    {
+      "senseId": "skills-based volunteering:volunteering-that-contributes-a-persons-professional-or-specialised-skills",
+      "batch": "0130",
+      "questionId": "skills-based-volunteering-volunteering-that-contributes-a-persons-professional-or-specialised-skills-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Free professional services distinct; cloze needed explicit unpaid cue."
+    },
+    {
+      "senseId": "volunteer coverage:availability-of-enough-volunteers-for-a-duty-period",
+      "batch": "0130",
+      "questionId": "volunteer-coverage-availability-of-enough-volunteers-for-a-duty-period-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Volunteer roster needed explicit unpaid status and number of desks; C staffing distinct."
+    },
+    {
+      "senseId": "get things moving:help-a-stalled-task-or-process-begin-to-progress",
+      "batch": "0130",
+      "questionId": "get-things-moving-help-a-stalled-task-or-process-begin-to-progress-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Vote then scheduling/assignment cues show restarting progress."
+    },
+    {
+      "senseId": "care package:parcels-filled-with-useful-or-comforting-items",
+      "batch": "0130",
+      "questionId": "care-package-parcels-filled-with-useful-or-comforting-items-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Comfort during illness/camp; M mismatched recipient tone fixed."
+    },
+    {
+      "senseId": "peer mentoring:guidance-provided-by-someone-of-similar-age-or-status",
+      "batch": "0130",
+      "questionId": "peer-mentoring-guidance-provided-by-someone-of-similar-age-or-status-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Students advise peers, not supervisors; C actual guidance inferred correctly."
+    },
+    {
+      "senseId": "buddy system:arrangement-in-which-people-are-paired-to-support-each-other",
+      "batch": "0130",
+      "questionId": "buddy-system-arrangement-in-which-people-are-paired-to-support-each-other-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Hike pair and museum missing partner establish mutual monitoring."
+    },
+    {
+      "senseId": "safeguarding lead:person-responsible-for-overseeing-protection-from-harm-in-an-organisation",
+      "batch": "0130",
+      "questionId": "safeguarding-lead-person-responsible-for-overseeing-protection-from-harm-in-an-organisation-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Response to harm report and child-safety contacts fit role, not generic staff member."
+    },
+    {
+      "senseId": "asset mapping:identifying-existing-community-resources-and-strengths",
+      "batch": "0130",
+      "questionId": "asset-mapping-identifying-existing-community-resources-and-strengths-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inventory not damage assessment; M rationale previously lacked contrast."
+    },
+    {
+      "senseId": "on a volunteer basis:without-payment-with-the-work-taken-on-voluntarily",
+      "batch": "0130",
+      "questionId": "on-a-volunteer-basis-without-payment-with-the-work-taken-on-voluntarily-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Unpaid bike repair and teaching identify voluntary compensation status."
+    },
+    {
+      "senseId": "soup kitchen:place-that-serves-free-meals-to-people-in-need",
+      "batch": "0130",
+      "questionId": "soup-kitchen-place-that-serves-free-meals-to-people-in-need-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Free meals recipients clear; school cafeteria can do same unless public access specified."
+    },
+    {
+      "senseId": "food rescue:recovering-edible-surplus-food-to-redistribute-rather-than-discard",
+      "batch": "0130",
+      "questionId": "food-rescue-recovering-edible-surplus-food-to-redistribute-rather-than-discard-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Surplus redistribution distinct from immediate meal service or composting."
+    },
+    {
+      "senseId": "service learning:education-combining-community-service-with-guided-learning-and-reflection",
+      "batch": "0130",
+      "questionId": "service-learning-education-combining-community-service-with-guided-learning-and-reflection-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "The history interview exercise needed a concrete community benefit; pair C already establishes teaching plus reflection."
+    },
+    {
+      "senseId": "time bank:system-exchanging-help-using-time-rather-than-money-as-credit",
+      "batch": "0130",
+      "questionId": "time-bank-system-exchanging-help-using-time-rather-than-money-as-credit-20261216-0130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Credits used for services in both modes; money and distance distinct."
+    },
+    {
+      "senseId": "unrestricted donation:donation-the-recipient-may-use-where-needed",
+      "batch": "0130",
+      "questionId": "unrestricted-donation-donation-the-recipient-may-use-where-needed-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Limited grant or emergency loan may permit both expense types; specify direct gift with no restrictions."
+    },
+    {
+      "senseId": "welfare check:visit-or-contact-to-confirm-a-person-is-safe",
+      "batch": "0130",
+      "questionId": "welfare-check-visit-or-contact-to-confirm-a-person-is-safe-20261216-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Missing visit as cue alone permits other visit motives; specify safety purpose."
+    },
+    {
+      "senseId": "off the shoulder:describing-clothing-with-neckline-leaving-shoulders-exposed",
+      "batch": "0200",
+      "questionId": "off-the-shoulder-describing-clothing-with-neckline-leaving-shoulders-exposed-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "layer up:put-on-several-layers-of-clothing",
+      "batch": "0200",
+      "questionId": "layer-up-put-on-several-layers-of-clothing-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "pull-on style:garment-or-shoe-style-put-on-without-working-a-fastener",
+      "batch": "0200",
+      "questionId": "pull-on-style-garment-or-shoe-style-put-on-without-working-a-fastener-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Tightened both stems to rule out overlapping/wrap, zipper and tie styles; colloquial Taiwanese explanation."
+    },
+    {
+      "senseId": "button-down collar:shirt-collar-with-points-fastened-by-buttons",
+      "batch": "0200",
+      "questionId": "button-down-collar-shirt-collar-with-points-fastened-by-buttons-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "double-breasted coat:coat-with-two-front-rows-of-buttons-and-overlapping-front-panels",
+      "batch": "0200",
+      "questionId": "double-breasted-coat-coat-with-two-front-rows-of-buttons-and-overlapping-front-panels-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "sample sale:sale-of-display-or-production-samples-often-at-reduced-prices",
+      "batch": "0200",
+      "questionId": "sample-sale-sale-of-display-or-production-samples-often-at-reduced-prices-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "skinny fit:cut-that-follows-the-body-very-closely",
+      "batch": "0200",
+      "questionId": "skinny-fit-cut-that-follows-the-body-very-closely-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "drop shoulder:cut-with-a-sleeve-seam-below-the-natural-shoulder-point",
+      "batch": "0200",
+      "questionId": "drop-shoulder-cut-with-a-sleeve-seam-below-the-natural-shoulder-point-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "The cloze now says sleeve-to-body seams, not arbitrary seams below the shoulders."
+    },
+    {
+      "senseId": "cap sleeve:very-short-sleeve-covering-the-top-of-the-shoulder",
+      "batch": "0200",
+      "questionId": "cap-sleeve-very-short-sleeve-covering-the-top-of-the-shoulder-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "contrast stitching:visible-stitches-in-a-colour-that-differs-from-the-fabric",
+      "batch": "0200",
+      "questionId": "contrast-stitching-visible-stitches-in-a-colour-that-differs-from-the-fabric-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "zip fly:front-opening-fastened-with-a-zipper",
+      "batch": "0200",
+      "questionId": "zip-fly-front-opening-fastened-with-a-zipper-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "button fly:front-opening-fastened-with-buttons",
+      "batch": "0200",
+      "questionId": "button-fly-front-opening-fastened-with-buttons-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "easy care:requiring-little-effort-to-wash-and-maintain",
+      "batch": "0200",
+      "questionId": "easy-care-requiring-little-effort-to-wash-and-maintain-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicitly machine-wash so the learner cannot reasonably infer hand wash only; Taiwan wording instead of 照料."
+    },
+    {
+      "senseId": "waist extender:attachment-that-adds-room-to-a-waistband",
+      "batch": "0200",
+      "questionId": "waist-extender-attachment-that-adds-room-to-a-waistband-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "crew neck:round-neckline-fitting-close-to-base-of-neck",
+      "batch": "0200",
+      "questionId": "crew-neck-round-neckline-fitting-close-to-base-of-neck-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "scoop neck:rounded-neckline-cut-lower-than-a-crew-neck",
+      "batch": "0200",
+      "questionId": "scoop-neck-rounded-neckline-cut-lower-than-a-crew-neck-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "mock neck:short-high-neckline-that-does-not-fold-over",
+      "batch": "0200",
+      "questionId": "mock-neck-short-high-neckline-that-does-not-fold-over-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "breast pocket:small-pocket-on-the-chest-of-a-shirt-or-jacket",
+      "batch": "0200",
+      "questionId": "breast-pocket-small-pocket-on-the-chest-of-a-shirt-or-jacket-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "kangaroo pocket:large-front-pocket-accessible-from-both-sides",
+      "batch": "0200",
+      "questionId": "kangaroo-pocket-large-front-pocket-accessible-from-both-sides-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "bootcut jeans:jeans-slightly-wider-toward-the-bottom-to-fit-over-boots",
+      "batch": "0200",
+      "questionId": "bootcut-jeans-jeans-slightly-wider-toward-the-bottom-to-fit-over-boots-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "garment bag:bag-for-protecting-hanging-clothes-during-storage-or-travel",
+      "batch": "0200",
+      "questionId": "garment-bag-bag-for-protecting-hanging-clothes-during-storage-or-travel-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Improved Taiwan phrasing or canonical usage, while retaining distinct clothing category and all three contextual distractors in each mode."
+    },
+    {
+      "senseId": "clearance rack:display-rack-for-goods-being-sold-at-reduced-prices-to-clear-stock",
+      "batch": "0200",
+      "questionId": "clearance-rack-display-rack-for-goods-being-sold-at-reduced-prices-to-clear-stock-20261216-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mention sales floor to distinguish stockroom shelf from clearance rack and improve fitting-room language."
+    },
+    {
+      "senseId": "late start:beginning-later-than-usual-or-intended",
+      "batch": "0230",
+      "questionId": "late-start-beginning-later-than-usual-or-intended-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原定時間／工具送達時間確立晚開工；改善兩題中文並使長例搭配 get a late start 更自然。"
+    },
+    {
+      "senseId": "heavy sleeper:person-who-does-not-wake-easily",
+      "batch": "0230",
+      "questionId": "heavy-sleeper-person-who-does-not-wake-easily-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鬧鐘與車庫聲都確立睡得沉；整理中文並明說不是晚睡或早起。"
+    },
+    {
+      "senseId": "red-eye flight:overnight-flight-that-arrives-in-the-morning",
+      "batch": "0230",
+      "questionId": "red-eye-flight-overnight-flight-that-arrives-in-the-morning-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "起飛在深夜並隔天抵達，白天航班明確不合；中文避免「趕上在市區吃早餐」。"
+    },
+    {
+      "senseId": "overnight layover:stop-between-travel-legs-that-lasts-through-the-night",
+      "batch": "0230",
+      "questionId": "overnight-layover-stop-between-travel-legs-that-lasts-through-the-night-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題皆交代跨夜轉機；第二題英文補兩段航班以對齊譯文，第一題改台灣用語。 第二例改用末班接駁車已停駛，意義和譯文更直接。"
+    },
+    {
+      "senseId": "sleeping berth:assigned-bed-on-a-train-or-ship",
+      "batch": "0230",
+      "questionId": "sleeping-berth-assigned-bed-on-a-train-or-ship-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輪船已有床墊線索；列車題增加明示可躺睡，避免行李放置或餐桌歧義。"
+    },
+    {
+      "senseId": "at the crack of noon:humorously-late-in-the-day-around-noon",
+      "batch": "0230",
+      "questionId": "at-the-crack-of-noon-humorously-late-in-the-day-around-noon-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英語鐘響十二點本身不能區分中午半夜；加日光線索，並保留自嘲語氣。"
+    },
+    {
+      "senseId": "split shift:work-schedule-with-two-duty-periods-separated-by-a-long-break",
+      "batch": "0230",
+      "questionId": "split-shift-work-schedule-with-two-duty-periods-separated-by-a-long-break-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩段工作間隔數小時，與連續班或深夜班不同；英文首題理順時間關係。"
+    },
+    {
+      "senseId": "swing shift:work-shift-between-the-day-and-overnight-shifts",
+      "batch": "0230",
+      "questionId": "swing-shift-work-shift-between-the-day-and-overnight-shifts-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "下午交接至大夜班可區分班別；補第二題起班時間，避免分段班也能交接。"
+    },
+    {
+      "senseId": "rotating roster:work-roster-that-changes-the-shifts-assigned-to-each-person-over-time",
+      "batch": "0230",
+      "questionId": "rotating-roster-work-roster-that-changes-the-shifts-assigned-to-each-person-over-time-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依序輪換而非固定或實到記錄；理由改自然台灣用字「記錄」。"
+    },
+    {
+      "senseId": "night premium:extra-pay-for-working-at-night",
+      "batch": "0230",
+      "questionId": "night-premium-extra-pay-for-working-at-night-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "夜間依時數多領薪資；制服押金等不符合給付方向。第二題中文改清楚這是薪資單標示名稱。"
+    },
+    {
+      "senseId": "time zone offset:difference-between-a-time-zones-clock-time-and-a-reference-standard",
+      "batch": "0230",
+      "questionId": "time-zone-offset-difference-between-a-time-zones-clock-time-and-a-reference-standard-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加八是同一時刻的兩種時間表示，非飛行經過時間；譯文的「印出」改為更合一般 log 的「列出」。"
+    },
+    {
+      "senseId": "minimum connection time:shortest-allowed-interval-for-a-valid-transfer",
+      "batch": "0230",
+      "questionId": "minimum-connection-time-shortest-allowed-interval-for-a-valid-transfer-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "航空銜接門檻之含義準確；首題的「轉機樞紐」和第二題「分鐘數」改自然。"
+    },
+    {
+      "senseId": "late-night snack:small-amount-of-food-eaten-late-at-night",
+      "batch": "0230",
+      "questionId": "late-night-snack-small-amount-of-food-eaten-late-at-night-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "深夜的小份食物 vs 三種日間／正餐選項，兩題可判定，改自然中文。"
+    },
+    {
+      "senseId": "sleep tight:wish-someone-a-good-nights-sleep",
+      "batch": "0230",
+      "questionId": "sleep-tight-wish-someone-a-good-nights-sleep-20261216-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "睡得安穩而非夢境內容，是睡前祝福；兩題通順且語境獨立。"
+    },
+    {
+      "senseId": "sweet dreams:wish-someone-pleasant-dreams-at-bedtime",
+      "batch": "0230",
+      "questionId": "sweet-dreams-wish-someone-pleasant-dreams-at-bedtime-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "希望夢見好事而非睡眠深淺；閒聊自然，第一題中文改較自然。"
+    },
+    {
+      "senseId": "overnight bag:small-travel-bag-for-one-nights-stay",
+      "batch": "0230",
+      "questionId": "overnight-bag-small-travel-bag-for-one-nights-stay-20261216-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一晚換洗衣物和拉鍊袋確立用途；補足語氣自然及捨棄「便當午餐」之外無關詞的原選項文字不變。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "batch": "0130",
+      "reason": "Upstream excluded due existing visible-choice regression; no new pair audited."
+    }
+  ],
+  "totals": {
+    "senses": 23571,
+    "heads": 20448,
+    "questions": 47630
+  },
+  "intake": 72,
+  "accepted": 72,
+  "hold": 0,
+  "tiers": {
+    "beginner": 25,
+    "intermediate": 23,
+    "advanced": 24
+  },
+  "amended": 61
+}
