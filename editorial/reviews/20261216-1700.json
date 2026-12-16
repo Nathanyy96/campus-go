@@ -1,0 +1,780 @@
+{
+  "base": "276a87f41a4f4d11fffb664fe70e1a075df472f6",
+  "freeze": "2026-12-16T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1500",
+      "entryCommit": "41e06012f9e98edd6af233758e4a29ba3c5fbf24",
+      "questionCommit": "63abb9042397b9ae10790c0e88e79c6fccb63494",
+      "intake": 23,
+      "accepted": 23,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1700-01.json",
+        "editorial/questions/qa-approved-20261216-1700-01.json"
+      ]
+    },
+    {
+      "batch": "1530",
+      "entryCommit": "1d5e5e158d92df1e0a861231c80a5e363de5d8d9",
+      "questionCommit": "cd2256689eb8f81d51641d2a3bc356c9f7b692d8",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1700-02.json",
+        "editorial/questions/qa-approved-20261216-1700-02.json"
+      ]
+    },
+    {
+      "batch": "1600",
+      "entryCommit": "8f723c4095b632abe26b95a3859e0df37da7460e",
+      "questionCommit": "d71dd33ddd5cd5ea045e62ddf782e2708b2dc5d4",
+      "intake": 24,
+      "accepted": 23,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1700-03.json",
+        "editorial/questions/qa-approved-20261216-1700-03.json"
+      ]
+    },
+    {
+      "batch": "1630",
+      "entryCommit": "da813668b0fc81b9daf82ddfaa35e3fe993f71c9",
+      "questionCommit": "053bcc40f6a5c3643812485f40b44accfb53ffc7",
+      "intake": 26,
+      "accepted": 26,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1700-04.json",
+        "editorial/questions/qa-approved-20261216-1700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "fly overhead:bird-observation-use",
+      "batch": "1500",
+      "questionId": "fly-overhead-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正上方從頭頂飛過，改猛禽明示，排除風箏或附近降落的解讀。"
+    },
+    {
+      "senseId": "flock of birds:bird-observation-use",
+      "batch": "1500",
+      "questionId": "flock-of-birds-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一群鳥同步在空中盤旋，排除同一水域可能出現的魚群。"
+    },
+    {
+      "senseId": "bird count:organized-bird-survey",
+      "batch": "1500",
+      "questionId": "bird-count-organized-bird-survey-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "同一時段分區記鳥，屬有組織的活動，不是逐一加總的動作。"
+    },
+    {
+      "senseId": "in flight:while-flying",
+      "batch": "1500",
+      "questionId": "in-flight-while-flying-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示離開停棲處後在空中；不受是否穿過頭頂限制。"
+    },
+    {
+      "senseId": "keep a tally:bird-observation-use",
+      "batch": "1500",
+      "questionId": "keep-a-tally-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐筆記數和整理摘要、擦記號或限時不同。"
+    },
+    {
+      "senseId": "nesting season:period-when-birds-build-nests-and-raise-young",
+      "batch": "1500",
+      "questionId": "nesting-season-period-when-birds-build-nests-and-raise-young-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "築巢育幼的時期，不是覓食地、羽期或叫聲。"
+    },
+    {
+      "senseId": "feeding grounds:bird-observation-use",
+      "batch": "1500",
+      "questionId": "feeding-grounds-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鳥正在找食物；不自行假設一定是白天。"
+    },
+    {
+      "senseId": "migration stopover:temporary-stop-along-migration",
+      "batch": "1500",
+      "questionId": "migration-stopover-temporary-stop-along-migration-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "短暫停歇地和遷徙路線／終點有別。"
+    },
+    {
+      "senseId": "juvenile plumage:first-full-set-of-contour-feathers",
+      "batch": "1500",
+      "questionId": "juvenile-plumage-first-full-set-of-contour-feathers-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依最初完整羽衣辨識，不把離巢時間當成通用界線。"
+    },
+    {
+      "senseId": "park entrance:bird-observation-use",
+      "batch": "1500",
+      "questionId": "park-entrance-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "入園門的位置，不是服務設施，不涉及其他公園地點。"
+    },
+    {
+      "senseId": "river bend:bird-observation-use",
+      "batch": "1500",
+      "questionId": "river-bend-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "曲河的突出岸地避免把水面本身當成阻擋視線的物體。"
+    },
+    {
+      "senseId": "across the water:on-or-toward-the-other-side-of-water",
+      "batch": "1500",
+      "questionId": "across-the-water-on-or-toward-the-other-side-of-water-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "相對位置或越過水面，非岸體名詞；無重複近側沿岸。"
+    },
+    {
+      "senseId": "far bank:opposite-side-of-a-river",
+      "batch": "1500",
+      "questionId": "far-bank-opposite-side-of-a-river-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對面的岸，和河床或近岸不同；修自然譯法。"
+    },
+    {
+      "senseId": "move closer:bird-observation-use",
+      "batch": "1500",
+      "questionId": "move-closer-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "看不清而要縮短距離，非閉眼、後退或不移動。"
+    },
+    {
+      "senseId": "scan the horizon:bird-observation-use",
+      "batch": "1500",
+      "questionId": "scan-the-horizon-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "視線廣泛掃視，和用羅盤讀一個目標角度區別。"
+    },
+    {
+      "senseId": "take a bearing:bird-observation-use",
+      "batch": "1500",
+      "questionId": "take-a-bearing-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "針對看得見的單一目標量方向角，非距離或路線。"
+    },
+    {
+      "senseId": "listen intently:bird-observation-use",
+      "batch": "1500",
+      "questionId": "listen-intently-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "細聽微弱聲音，重點不是調音量或關掉聲源。"
+    },
+    {
+      "senseId": "molt cycle:bird-observation-use",
+      "batch": "1500",
+      "questionId": "molt-cycle-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "描述羽毛更換的時間序列，非繁殖季、形狀或飛行。"
+    },
+    {
+      "senseId": "habitat edge:bird-observation-use",
+      "batch": "1500",
+      "questionId": "habitat-edge-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩環境相接的邊緣，非內部、單巢入口或河道彎曲。"
+    },
+    {
+      "senseId": "flight call:call-given-in-flight",
+      "batch": "1500",
+      "questionId": "flight-call-call-given-in-flight-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "飛行中發出的叫聲，選項沒有功能可能重疊的 contact/alarm call。"
+    },
+    {
+      "senseId": "beak shape:bird-observation-use",
+      "batch": "1500",
+      "questionId": "beak-shape-bird-observation-use-20261216-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "嘴喙形狀線索而非顏色、速度或腿長。"
+    },
+    {
+      "senseId": "seasonal abundance:seasonal-level-of-individuals-present",
+      "batch": "1500",
+      "questionId": "seasonal-abundance-seasonal-level-of-individuals-present-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同物種跨季個體多寡，不是物種豐富度或個別體型。"
+    },
+    {
+      "senseId": "active nest:nest-still-being-used",
+      "batch": "1500",
+      "questionId": "active-nest-nest-still-being-used-20261216-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "親鳥餵雛和搬巢材支持正在使用，修正成「有人使用」的誤喻。"
+    },
+    {
+      "senseId": "label copy:written-text-prepared-for-display-labels",
+      "batch": "1530",
+      "questionId": "label-copy-written-text-prepared-for-display-labels-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際送印的逐件短文案，而非整場解說規劃；英文 forty words 不譯中文字數。"
+    },
+    {
+      "senseId": "put behind glass:place-something-behind-a-glass-barrier-for-display",
+      "batch": "1530",
+      "questionId": "put-behind-glass-place-something-behind-a-glass-barrier-for-display-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "玻璃保護又看得到，對照蓋布、傳遞和收起。"
+    },
+    {
+      "senseId": "rotation schedule:planned-timetable-for-swapping-exhibited-items",
+      "batch": "1530",
+      "questionId": "rotation-schedule-planned-timetable-for-swapping-exhibited-items-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同組展品按日期換展，與場地、價格、訪客清單不同。"
+    },
+    {
+      "senseId": "deaccession an object:formally-remove-an-item-from-a-museum-collection",
+      "batch": "1530",
+      "questionId": "deaccession-an-object-formally-remove-an-item-from-a-museum-collection-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正式移出永久館藏，非借展或入庫；去除架上位置誤解。"
+    },
+    {
+      "senseId": "mount making:designing-and-making-supports-for-exhibited-objects",
+      "batch": "1530",
+      "questionId": "mount-making-designing-and-making-supports-for-exhibited-objects-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依造型做承托展品的支架，與撰寫標牌或清潔不同。"
+    },
+    {
+      "senseId": "not for circulation:marked-not-to-be-lent-or-distributed",
+      "batch": "1530",
+      "questionId": "not-for-circulation-marked-not-to-be-lent-or-distributed-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可館內閱覽但不外借；去掉籠統不足以辨義的流通。"
+    },
+    {
+      "senseId": "interpretation plan:document-planning-how-a-site-explains-its-subject",
+      "batch": "1530",
+      "questionId": "interpretation-plan-document-planning-how-a-site-explains-its-subject-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整體規劃各區內容與媒介，非單件標牌；移除 an 冠詞提示。"
+    },
+    {
+      "senseId": "visitor circulation:movement-of-visitors-through-a-building-or-display",
+      "batch": "1530",
+      "questionId": "visitor-circulation-movement-of-visitors-through-a-building-or-display-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分析參觀者移動及擁堵，非空氣、人事或所有權。"
+    },
+    {
+      "senseId": "interpretive text:exhibition-prose-explaining-context-and-significance",
+      "batch": "1530",
+      "questionId": "interpretive-text-exhibition-prose-explaining-context-and-significance-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展覽文字解釋背景或意義，非文案籌備、清冊或配線。"
+    },
+    {
+      "senseId": "the real thing:an-authentic-object-rather-than-a-copy",
+      "batch": "1530",
+      "questionId": "the-real-thing-an-authentic-object-rather-than-a-copy-20261216-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "照片和複製品與看見真品對照，並非真偽鑑定主張。"
+    },
+    {
+      "senseId": "not included in admission:not-covered-by-the-price-of-entry",
+      "batch": "1530",
+      "questionId": "not-included-in-admission-not-covered-by-the-price-of-entry-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "另外預約不等於費用不包含，改成明說另付費。"
+    },
+    {
+      "senseId": "off-site storage:storage-located-away-from-the-main-venue",
+      "batch": "1530",
+      "questionId": "off-site-storage-storage-located-away-from-the-main-venue-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在原場館以外存放，與場所和陳列概念有別；修自然譯文。"
+    },
+    {
+      "senseId": "handling collection:collection-set-aside-for-people-to-handle",
+      "batch": "1530",
+      "questionId": "handling-collection-collection-set-aside-for-people-to-handle-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專設可拿取觸摸的物件，非展示櫃、紙本或燈具。"
+    },
+    {
+      "senseId": "visible storage:storage-arranged-so-the-public-can-see-stored-objects",
+      "batch": "1530",
+      "questionId": "visible-storage-storage-arranged-so-the-public-can-see-stored-objects-20261216-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "讓民眾看得見庫房藏品，非任何展品窗或遊戲區。"
+    },
+    {
+      "senseId": "found item:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "found-item-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拾得物著重物品已被拾獲；手錶與毛衣是確定的實物，和未領狀態有別。"
+    },
+    {
+      "senseId": "report a loss:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "report-a-loss-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "遺失通報與消費退款或還物不同；改掉不自然的通報失物與 report with，以及補記實際通報管道。"
+    },
+    {
+      "senseId": "item description:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "item-description-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特徵組成完整物品描述，不等於單一辨識特徵；調整繁中。"
+    },
+    {
+      "senseId": "match the description:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "match-the-description-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "前後題都用銀色扣環且 in her report 歸屬不清，改第二題成不同物品和條件，明確比對。"
+    },
+    {
+      "senseId": "proof of ownership:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "proof-of-ownership-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "所有權需要把物件連結到持有人；光拍到序號未必能證明，改成帶姓名與序號的購買文件。"
+    },
+    {
+      "senseId": "distinguishing feature:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "distinguishing-feature-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單一外觀特徵能分辨外觀相似的物件；改生硬 C 翻譯。"
+    },
+    {
+      "senseId": "unclaimed item:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "unclaimed-item-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原 M 沒指明物品，可是真有一封回郵信封或預留票仍未領；補圍巾以排除。"
+    },
+    {
+      "senseId": "contact on file:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "contact-on-file-lost-and-found-use-20261216-1600",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "本條教聯絡資料，但可獨立作 contact on file 的 contact 通常指留存的聯絡人；自然固定形式是 contact details / contact information on file。勉強用 email address 解釋不宜。保持舊鍵與選項要求下先擱置。"
+    },
+    {
+      "senseId": "unattended belongings:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "unattended-belongings-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無人看管不等於已遺失或一直沒人來拿；替換 made a reminder about 的翻譯腔。"
+    },
+    {
+      "senseId": "secure storage area:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "secure-storage-area-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "恰當同義與門禁具體證據；讓 M 門的代詞明確、C 避免兩個 in 連在一起。"
+    },
+    {
+      "senseId": "itemized list:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "itemized-list-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐項列出工具或捐贈品，非日結摘要、名錄或警告；換自然台灣用字。"
+    },
+    {
+      "senseId": "custody log:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "custody-log-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "交接時間簽名與接手人足以區分訪客調查或出勤；是交接紀錄載體，與保管鏈概念和最終處置紀錄分開。"
+    },
+    {
+      "senseId": "retention period:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "retention-period-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 照片檔案放櫃子略不自然，改紙本底片；C 問的是保存期間而非某一日。"
+    },
+    {
+      "senseId": "make a positive identification:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "make-a-positive-identification-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確定對象身分而非提出擁有者證明；鳥腳環與殼的記號具體，修問題句的中譯。"
+    },
+    {
+      "senseId": "outer pocket:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "outer-pocket-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "包包外側可直接拿取，與內側布和主袋明確區分；外套也有實際袋口，不僅是反稱內裡。"
+    },
+    {
+      "senseId": "right where you left it:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "right-where-you-left-it-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一原位置才是必要條件；補可觸及的線索並調整早餐時間的附著，排除也能位在別室或拿不到的讀法。"
+    },
+    {
+      "senseId": "still missing:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "still-missing-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "道具及資料夾至今找不到；句中時間和搜尋無果足以辨認，不用等到物品已登記才算遺失。"
+    },
+    {
+      "senseId": "under the counter:below-the-counter-surface",
+      "batch": "1600",
+      "questionId": "under-the-counter-below-the-counter-surface-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "物理空間副讀明確，不教私下交易；精簡常見用法並統一窗台。"
+    },
+    {
+      "senseId": "key loop:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "key-loop-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "包內專為掛鑰匙縫製的小環，不是獨立鑰匙圈；改包內縫在內裡雙重用字。"
+    },
+    {
+      "senseId": "search high and low:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "search-high-and-low-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定強調找遍各處，有不同物件；修找…找重疊與空間不清。"
+    },
+    {
+      "senseId": "last known location:most-recently-confirmed-location",
+      "batch": "1600",
+      "questionId": "last-known-location-most-recently-confirmed-location-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "最後已知位置不等於當前原位或送達地；C 換自然台灣語序。"
+    },
+    {
+      "senseId": "for safekeeping:to-keep-something-safe",
+      "batch": "1600",
+      "questionId": "for-safekeeping-to-keep-something-safe-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "目的是避免弄髒或保護，不是展覽等其他用途；兩種保管情境不同。"
+    },
+    {
+      "senseId": "serial number match:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "serial-number-match-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "維修表與庫存表核對的是唯一識別碼；第一例句證實是那台相機，不是單憑號碼證明所有權，修兩英例。"
+    },
+    {
+      "senseId": "disposal record:lost-and-found-use",
+      "batch": "1600",
+      "questionId": "disposal-record-lost-and-found-use-20261216-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "重點是回收後的最終去向紀錄，與交接登記有別；本題不規定實際回收政策。"
+    },
+    {
+      "senseId": "no experience necessary:prior-experience-not-required",
+      "batch": "1630",
+      "questionId": "no-experience-necessary-prior-experience-not-required-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "報名資格是經驗門檻，不是名額、舊會員或工具條件；修未寫明「會帶新手做」的理由。"
+    },
+    {
+      "senseId": "while places last:until-all-places-are-taken",
+      "batch": "1630",
+      "questionId": "while-places-last-until-all-places-are-taken-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "持續開放到額滿不等於只接待先到者或有空間才能擺物；Places 英式常用。修更口語的問句譯文。"
+    },
+    {
+      "senseId": "if space permits:if-there-is-room",
+      "batch": "1630",
+      "questionId": "if-space-permits-if-there-is-room-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手冊的版面和工作室的走道說明實際空間限制，不是報名額滿。"
+    },
+    {
+      "senseId": "a spare pair of hands:someone-available-to-help",
+      "batch": "1630",
+      "questionId": "a-spare-pair-of-hands-someone-available-to-help-20261216-1630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "指能搭手的額外人手；兩個場景是抬長椅與迎賓倒水，沒有重複照抄折疊椅例句。"
+    },
+    {
+      "senseId": "join forces:work-together-for-a-shared-goal",
+      "batch": "1630",
+      "questionId": "join-forces-work-together-for-a-shared-goal-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "跨團隊聯手不是換班或分開工作；腳踏車轉彎用台灣常用搭配。"
+    },
+    {
+      "senseId": "membership drive:campaign-to-attract-new-members",
+      "batch": "1630",
+      "questionId": "membership-drive-campaign-to-attract-new-members-20261216-1630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "目的是增加新成員，和向公眾開放入會的常設政策不同；免費棋局／招募表用途不等於收捐款。"
+    },
+    {
+      "senseId": "cancellation list:list-for-places-freed-by-cancellations",
+      "batch": "1630",
+      "questionId": "cancellation-list-list-for-places-freed-by-cancellations-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "cancellation list 特指因取消而釋出的候補，不能只用『候補名單』概括語言教學；翻譯限行強化，booked callers 改自然。"
+    },
+    {
+      "senseId": "take sign-ups:accept-registrations",
+      "batch": "1630",
+      "questionId": "take-sign-ups-accept-registrations-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "受理報名而非登記已到場者或借書；改午休表達，兩 Q 是不同活動。"
+    },
+    {
+      "senseId": "put yourself forward:volunteer-yourself-for-consideration",
+      "batch": "1630",
+      "questionId": "put-yourself-forward-volunteer-yourself-for-consideration-20261216-1630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主動自薦不等於已被提名或獲選，也不是替其他人提名；兩職位不同。"
+    },
+    {
+      "senseId": "get a feel for:gain-an-informal-working-sense-of",
+      "batch": "1630",
+      "questionId": "get-a-feel-for-gain-an-informal-working-sense-of-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "因直接聽／摸取得初步感覺；C 原句只說給五分鐘，不排除實際是寫觀察紀錄，明示只指觸感。"
+    },
+    {
+      "senseId": "ease someone in:introduce-someone-gradually",
+      "batch": "1630",
+      "questionId": "ease-someone-in-introduce-someone-gradually-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從低負擔工作到更難，不是試壓或替換他人；先讓對方『查好』改確切的檢查。"
+    },
+    {
+      "senseId": "work the door:manage-admission-at-an-event",
+      "batch": "1630",
+      "questionId": "work-the-door-manage-admission-at-an-event-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "入口職責可驗票、核對名單；兩題雖同影視工作組但一題放映／核名單，一題可換成音樂表演及掃票。"
+    },
+    {
+      "senseId": "standing invitation:open-invitation-valid-beyond-one-occasion",
+      "batch": "1630",
+      "questionId": "standing-invitation-open-invitation-valid-beyond-one-occasion-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定開放邀請，不必每次重約；不是固定截止日或一次權利。把『往後』明確是每個星期五，不是有期的限制。"
+    },
+    {
+      "senseId": "get stuck in:start-taking-an-active-energetic-part",
+      "batch": "1630",
+      "questionId": "get-stuck-in-start-taking-an-active-energetic-part-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式口語 get stuck in 為主動投入，和真的卡住或稍後才開始有別；版畫包裝譯文調順。"
+    },
+    {
+      "senseId": "open to all comers:willing-to-admit-anyone-who-comes",
+      "batch": "1630",
+      "questionId": "open-to-all-comers-willing-to-admit-anyone-who-comes-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 原『包括沒打過這個聯盟的人』並未排除只留居民、只收員工；明確不設住處或會員類別限制。與政策入會分開。"
+    },
+    {
+      "senseId": "observer status:permission-to-attend-without-full-participation-rights",
+      "batch": "1630",
+      "questionId": "observer-status-permission-to-attend-without-full-participation-rights-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 換自然職務及印在識別證上的語序；只旁聽且非委員，可靠地與有資格的準會員區別。"
+    },
+    {
+      "senseId": "term of office:period-for-which-a-person-holds-a-post",
+      "batch": "1630",
+      "questionId": "term-of-office-period-for-which-a-person-holds-a-post-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "任期具體自上任至交接，不等於辦公時段；vice chair 翻副主席一致，修辦公鐘點。"
+    },
+    {
+      "senseId": "call time on:decide-that-something-should-end",
+      "batch": "1630",
+      "questionId": "call-time-on-decide-that-something-should-end-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式常見，刊物停刊和比賽停辦各呈不同用途；統一盃賽用字。"
+    },
+    {
+      "senseId": "show of interest:act-that-indicates-interest",
+      "batch": "1630",
+      "questionId": "show-of-interest-act-that-indicates-interest-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "問卷或詢問只表示有意願，確實不等於預訂或有約束的承諾；『體驗之夜』換自然夜間的體驗活動。"
+    },
+    {
+      "senseId": "associate member:member-with-a-different-often-limited-status",
+      "batch": "1630",
+      "questionId": "associate-member-member-with-a-different-often-limited-status-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 可有外聘講師也只出席、無參選權，須明寫是不同種類的會員；亦避免把各組織權利概括為全球通則。"
+    },
+    {
+      "senseId": "life membership:membership-for-a-persons-lifetime",
+      "batch": "1630",
+      "questionId": "life-membership-membership-for-a-persons-lifetime-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "頒予一輩子的會員資格，不表示付費條款；修『續會』台灣語感。"
+    },
+    {
+      "senseId": "open membership:membership-not-restricted-to-a-selected-group",
+      "batch": "1630",
+      "questionId": "open-membership-membership-not-restricted-to-a-selected-group-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指正式加入的資格開放，不是活動入場。不憑親屬關係不等於不需要某人邀請，本題明確說任何鎮民均可入會。"
+    },
+    {
+      "senseId": "when the need arises:whenever-something-becomes-necessary",
+      "batch": "1630",
+      "questionId": "when-the-need-arises-whenever-something-becomes-necessary-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "尚未請求不排除接下來固定日期提供；M 新增只有收到而不排期，確定依需求。附館 Q 人潮觸發明確。"
+    },
+    {
+      "senseId": "without obligation:with-no-commitment-to-continue",
+      "batch": "1630",
+      "questionId": "without-obligation-with-no-commitment-to-continue-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原不必承諾租用仍可要求可退款訂金，M 也可能已簽免承諾的文件；題幹明示不簽、不付。不因此在詞義宣稱所有場合都免費。"
+    },
+    {
+      "senseId": "a warm welcome:a-friendly-and-embracing-reception",
+      "batch": "1630",
+      "questionId": "a-warm-welcome-a-friendly-and-embracing-reception-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "來到現場的招呼，不是只是回覆，對已有熟人與第一次到訪兩個情境；款待可能聯想餐食，更準是熱情接待。"
+    },
+    {
+      "senseId": "off your own bat:on-your-own-initiative",
+      "batch": "1630",
+      "questionId": "off-your-own-bat-on-your-own-initiative-20261216-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式口語強調自發，與做事是否獨自無關；M 明確沒人提議或投票，僅主席未下指示不足排除集體表決。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 87,
+  "accepted": 86,
+  "hold": 1,
+  "amended": 66,
+  "tiers": {
+    "beginner": 23,
+    "intermediate": 31,
+    "advanced": 32
+  },
+  "totals": {
+    "senses": 24109,
+    "heads": 20986,
+    "questions": 48706
+  }
+}
