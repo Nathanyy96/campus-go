@@ -1,0 +1,1316 @@
+{
+  "base": "ff994ccb62be0c0f514eb88a200783bb9ed9f4ad",
+  "freeze": "2026-12-16T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1700",
+      "entryCommit": "755b45d362dcd8b8a8943b5dabf3298ba3378907",
+      "questionCommit": "9938e2dfb54a11a3145d7bc977d0136b1519844b",
+      "intake": 25,
+      "accepted": 24,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1900-01.json",
+        "editorial/questions/qa-approved-20261216-1900-01.json"
+      ]
+    },
+    {
+      "batch": "1730",
+      "entryCommit": "9808384fc0d44e2fb61fc5e80a23df420db8d293",
+      "questionCommit": "6fe0259c778c2b3b8d64a95cdb2b15b2889a0411",
+      "intake": 36,
+      "accepted": 36,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1900-02.json",
+        "editorial/questions/qa-approved-20261216-1900-02.json"
+      ]
+    },
+    {
+      "batch": "1800",
+      "entryCommit": "e66d75bb8279acaa8f55f5b92cec672dcd4c8951",
+      "questionCommit": "79ff054057d6f8e70982ca6853a47b342433966d",
+      "intake": 22,
+      "accepted": 22,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1900-03.json",
+        "editorial/questions/qa-approved-20261216-1900-03.json"
+      ]
+    },
+    {
+      "batch": "1830",
+      "entryCommit": "dba3d6de63c6b787184b5eea32d1c8ca51c500af",
+      "questionCommit": "ef8066eee68daacc41f9aa81807fd0665d187a8d",
+      "intake": 71,
+      "accepted": 71,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1900-04.json",
+        "editorial/questions/qa-approved-20261216-1900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "first player marker:marker-identifying-the-player-who-starts",
+      "batch": "1700",
+      "questionId": "first-player-marker-marker-identifying-the-player-who-starts-20261216-1700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與既有 starting player marker 為同一桌遊先手標記；不另立同義條。"
+    },
+    {
+      "senseId": "final scoring:calculating-points-at-the-end",
+      "batch": "1700",
+      "questionId": "final-scoring-calculating-points-at-the-end-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "最後一輪之後才結算，與開場與擺設不同。"
+    },
+    {
+      "senseId": "player elimination:rules-that-remove-a-player-before-the-game-ends",
+      "batch": "1700",
+      "questionId": "player-elimination-rules-that-remove-a-player-before-the-game-ends-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "玩家中途出局而他人繼續，不等於輪替。"
+    },
+    {
+      "senseId": "match point:point-that-would-win-the-whole-match",
+      "batch": "1700",
+      "questionId": "match-point-point-that-would-win-the-whole-match-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "能拿下整場的賽末點，避免假定裁判會宣布。"
+    },
+    {
+      "senseId": "learn as you go:learn-by-doing-while-progressing",
+      "batch": "1700",
+      "questionId": "learn-as-you-go-learn-by-doing-while-progressing-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "實作時學，不是事前上完課。"
+    },
+    {
+      "senseId": "take back a move:undo-a-game-action-already-made",
+      "batch": "1700",
+      "questionId": "take-back-a-move-undo-a-game-action-already-made-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用台灣常說的馬，撤回棋步不是跳回合。"
+    },
+    {
+      "senseId": "score a point:earn-one-point-in-a-game",
+      "batch": "1700",
+      "questionId": "score-a-point-earn-one-point-in-a-game-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "加一分，不保證追平。"
+    },
+    {
+      "senseId": "evenly matched:of-roughly-equal-strength",
+      "batch": "1700",
+      "questionId": "evenly-matched-of-roughly-equal-strength-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "接近的實力而非正好領先或進度落後。"
+    },
+    {
+      "senseId": "put up a fight:resist-actively-instead-of-giving-up",
+      "batch": "1700",
+      "questionId": "put-up-a-fight-resist-actively-instead-of-giving-up-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示落後仍奮戰，不以守住分數為同義。"
+    },
+    {
+      "senseId": "game point:point-that-would-win-the-current-game",
+      "batch": "1700",
+      "questionId": "game-point-point-that-would-win-the-current-game-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "只能拿下本局，非整場；沒有決勝平手線索。"
+    },
+    {
+      "senseId": "dealer's choice:game-variant-selected-by-the-dealer",
+      "batch": "1700",
+      "questionId": "dealer-s-choice-game-variant-selected-by-the-dealer-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "由發牌者挑選，不靠投票、隨機或固定順序。"
+    },
+    {
+      "senseId": "all square:tied-with-no-side-ahead",
+      "batch": "1700",
+      "questionId": "all-square-tied-with-no-side-ahead-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "比洞賽平手不是總桿數相同。"
+    },
+    {
+      "senseId": "take a mulligan:take-an-informal-do-over",
+      "batch": "1700",
+      "questionId": "take-a-mulligan-take-an-informal-do-over-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "非正式容許重打，不是正式高球規則；另有手作延伸義。"
+    },
+    {
+      "senseId": "stand pat:keep-the-cards-you-already-hold",
+      "batch": "1700",
+      "questionId": "stand-pat-keep-the-cards-you-already-hold-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "牌局保留整手牌，不另抽或重發。"
+    },
+    {
+      "senseId": "win hands down:win-easily-by-a-clear-margin",
+      "batch": "1700",
+      "questionId": "win-hands-down-win-easily-by-a-clear-margin-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "勝得容易，不等同最後才逆轉。"
+    },
+    {
+      "senseId": "honor system:system-relying-on-peoples-honesty",
+      "batch": "1700",
+      "questionId": "honor-system-system-relying-on-peoples-honesty-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "誠實自行登記，不是員工監督。"
+    },
+    {
+      "senseId": "no peeking:instruction-not-to-sneak-a-look",
+      "batch": "1700",
+      "questionId": "no-peeking-instruction-not-to-sneak-a-look-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "限制觀看而非觸摸、談話或走動。"
+    },
+    {
+      "senseId": "win or lose:regardless-of-whether-one-wins",
+      "batch": "1700",
+      "questionId": "win-or-lose-regardless-of-whether-one-wins-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示第一或末名都照樣留下，不依輸贏。"
+    },
+    {
+      "senseId": "for the fun of it:just-for-enjoyment",
+      "batch": "1700",
+      "questionId": "for-the-fun-of-it-just-for-enjoyment-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主動因樂趣而做，明示沒有課業或期限。"
+    },
+    {
+      "senseId": "up next:due-to-appear-or-take-a-turn-immediately-after",
+      "batch": "1700",
+      "questionId": "up-next-due-to-appear-or-take-a-turn-immediately-after-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示下一分鐘登場，排除已結束／已取消。"
+    },
+    {
+      "senseId": "better luck next time:wish-for-better-outcome-after-a-failure",
+      "batch": "1700",
+      "questionId": "better-luck-next-time-wish-for-better-outcome-after-a-failure-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "下次祝福，不是肯定這次或立即重試。"
+    },
+    {
+      "senseId": "never say die:keep-trying-even-when-things-look-hopeless",
+      "batch": "1700",
+      "questionId": "never-say-die-keep-trying-even-when-things-look-hopeless-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "事情很難仍繼續，與放棄相反。"
+    },
+    {
+      "senseId": "come out on top:end-up-the-winner-or-in-the-best-position",
+      "batch": "1700",
+      "questionId": "come-out-on-top-end-up-the-winner-or-in-the-best-position-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "最後拿第一，不等同過程輕鬆。"
+    },
+    {
+      "senseId": "a play on words:joke-created-through-word-meanings-or-sounds",
+      "batch": "1700",
+      "questionId": "a-play-on-words-joke-created-through-word-meanings-or-sounds-20261216-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "利用 dough 雙義或把熟語照字面畫出來。"
+    },
+    {
+      "senseId": "in good spirits:cheerful-and-positive",
+      "batch": "1700",
+      "questionId": "in-good-spirits-cheerful-and-positive-20261216-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修題使放鬆與開心都明示；不是仍在受壓。"
+    },
+    {
+      "senseId": "book of the month:book-selected-for-a-particular-month",
+      "batch": "1730",
+      "questionId": "book-of-the-month-book-selected-for-a-particular-month-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按月推薦／共讀，不是全年書單、獎或每週刊物。"
+    },
+    {
+      "senseId": "read for pleasure:read-because-one-enjoys-it",
+      "batch": "1730",
+      "questionId": "read-for-pleasure-read-because-one-enjoys-it-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "選喜歡的書當消遣，和考試或閱讀作業歧義已排除。"
+    },
+    {
+      "senseId": "an easy read:a-text-that-is-easy-to-read-and-understand",
+      "batch": "1730",
+      "questionId": "an-easy-read-a-text-that-is-easy-to-read-and-understand-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "修飾具體讀物好讀；跟 light reading 的材料類別不同。"
+    },
+    {
+      "senseId": "no spoilers:request-not-to-reveal-plot-information",
+      "batch": "1730",
+      "questionId": "no-spoilers-request-not-to-reveal-plot-information-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "要求別透露後續，不是在限制拍照或評論。"
+    },
+    {
+      "senseId": "light reading:reading-material-that-is-relaxing-and-not-demanding",
+      "batch": "1730",
+      "questionId": "light-reading-reading-material-that-is-relaxing-and-not-demanding-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "選低負擔的內容來放鬆；強調消遣讀物而非只說好懂。"
+    },
+    {
+      "senseId": "a reading slump:period-of-losing-the-motivation-to-read",
+      "batch": "1730",
+      "questionId": "a-reading-slump-period-of-losing-the-motivation-to-read-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "連續一段時間提不起勁，並非眼睛不適或等時間到了。"
+    },
+    {
+      "senseId": "in one sitting:without-stopping-between-start-and-finish",
+      "batch": "1730",
+      "questionId": "in-one-sitting-without-stopping-between-start-and-finish-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "強調一次讀完或看完，和跨週末讀完整本不同。"
+    },
+    {
+      "senseId": "cover to cover:from-first-page-through-last-page",
+      "batch": "1730",
+      "questionId": "cover-to-cover-from-first-page-through-last-page-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "從第一頁到最後一頁，可跨週末、不是一氣呵成的必要條件。"
+    },
+    {
+      "senseId": "pick up the thread:resume-a-topic-or-narrative-after-an-interruption",
+      "batch": "1730",
+      "questionId": "pick-up-the-thread-resume-a-topic-or-narrative-after-an-interruption-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "中斷後接回同一話題或故事，不重頭讀或換話題。"
+    },
+    {
+      "senseId": "a tall tale:story-that-exaggerates-or-invents-events",
+      "batch": "1730",
+      "questionId": "a-tall-tale-story-that-exaggerates-or-invents-events-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "口語誇大離奇故事，可講給人聽取樂；非必須是推卸責任的藉口。"
+    },
+    {
+      "senseId": "do the voices:use-different-voices-for-characters-while-reading",
+      "batch": "1730",
+      "questionId": "do-the-voices-use-different-voices-for-characters-while-reading-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "模仿角色聲線朗讀，有別於描述畫面與翻譯。"
+    },
+    {
+      "senseId": "a story within a story:smaller-story-told-inside-a-larger-story",
+      "batch": "1730",
+      "questionId": "a-story-within-a-story-smaller-story-told-inside-a-larger-story-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主線內嵌另一段故事，不是主線摘要或敘事破綻。"
+    },
+    {
+      "senseId": "in the first person:narrated-from-the-point-of-view-of-i-or-we",
+      "batch": "1730",
+      "questionId": "in-the-first-person-narrated-from-the-point-of-view-of-i-or-we-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "敘述者用第一人稱，不改事件先後或作家署名。"
+    },
+    {
+      "senseId": "take liberties with:make-changes-or-act-freely-beyond-a-source-or-constraint",
+      "batch": "1730",
+      "questionId": "take-liberties-with-make-changes-or-act-freely-beyond-a-source-or-constraint-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "動詞著眼改編未照原作，非概念上的創作自由本身。"
+    },
+    {
+      "senseId": "artistic license:creative-freedom-to-alter-facts-or-conventions",
+      "batch": "1730",
+      "questionId": "artistic-license-creative-freedom-to-alter-facts-or-conventions-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "以藝術效果為理由的創作自由，與出版改編動作和許可不同。"
+    },
+    {
+      "senseId": "the moral of the story:lesson-suggested-by-a-story",
+      "batch": "1730",
+      "questionId": "the-moral-of-the-story-lesson-suggested-by-a-story-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "故事給的教訓，不是角色、開場或作者資訊。"
+    },
+    {
+      "senseId": "book on tape:spoken-book-recording-initially-on-cassette",
+      "batch": "1730",
+      "questionId": "book-on-tape-spoken-book-recording-initially-on-cassette-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "卡帶載體明確，並非所有現代有聲書或數位下載。"
+    },
+    {
+      "senseId": "verse novel:novel-written-in-poetic-lines",
+      "batch": "1730",
+      "questionId": "verse-novel-novel-written-in-poetic-lines-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "詩行表達單一連貫虛構情節，非詞表或零散選集。"
+    },
+    {
+      "senseId": "a cock-and-bull story:an-unbelievable-invented-explanation",
+      "batch": "1730",
+      "questionId": "a-cock-and-bull-story-an-unbelievable-invented-explanation-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "說詞為開脫晚歸或失誤，比單純離奇誇張故事更特定。"
+    },
+    {
+      "senseId": "jumping-off point:starting-point-for-further-work-or-discussion",
+      "batch": "1730",
+      "questionId": "jumping-off-point-starting-point-for-further-work-or-discussion-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "後續討論或創作的起點，不是結論或成品。"
+    },
+    {
+      "senseId": "happily ever after:happy-life-after-a-storys-ending",
+      "batch": "1730",
+      "questionId": "happily-ever-after-happy-life-after-a-storys-ending-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "迪士尼式童話常見結語，幸福長久而非魔咒或暫時。"
+    },
+    {
+      "senseId": "the full story:complete-account-including-missing-facts",
+      "batch": "1730",
+      "questionId": "the-full-story-complete-account-including-missing-facts-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "掌握完整來龍去脈，非第一印象或孤立節錄。"
+    },
+    {
+      "senseId": "read all about it:news-call-inviting-people-to-read-the-details",
+      "batch": "1730",
+      "questionId": "read-all-about-it-news-call-inviting-people-to-read-the-details-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "邀請讀詳細報導，不是單純公告標題或新聞內容本身。"
+    },
+    {
+      "senseId": "every word of it:every-part-of-what-was-said-or-written",
+      "batch": "1730",
+      "questionId": "every-word-of-it-every-part-of-what-was-said-or-written-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "作者自己說每一字都當真，消除作者與讀者的指涉混亂。"
+    },
+    {
+      "senseId": "a lending library:library-whose-materials-can-be-borrowed",
+      "batch": "1730",
+      "questionId": "a-lending-library-library-whose-materials-can-be-borrowed-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可把物件帶回家再還，不只是現場展／閱。"
+    },
+    {
+      "senseId": "as the story goes:according-to-the-usual-telling-of-a-story",
+      "batch": "1730",
+      "questionId": "as-the-story-goes-according-to-the-usual-telling-of-a-story-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "口頭流傳並無正式紀錄，非查證斷言。"
+    },
+    {
+      "senseId": "a creative outlet:activity-that-allows-creative-expression",
+      "batch": "1730",
+      "questionId": "a-creative-outlet-activity-that-allows-creative-expression-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "創意表達的活動與消費商店或必要工作不同。"
+    },
+    {
+      "senseId": "a running joke:joke-repeated-across-occasions",
+      "batch": "1730",
+      "questionId": "a-running-joke-joke-repeated-across-occasions-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "反覆回來的玩笑，不只某個笑話的一次說法。"
+    },
+    {
+      "senseId": "take a different view:hold-a-different-opinion-about-an-issue",
+      "batch": "1730",
+      "questionId": "take-a-different-view-hold-a-different-opinion-about-an-issue-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "既有判斷不同，不同於暫未判斷或座位視角。"
+    },
+    {
+      "senseId": "a cautionary tale:story-that-warns-about-bad-results-of-a-choice",
+      "batch": "1730",
+      "questionId": "a-cautionary-tale-story-that-warns-about-bad-results-of-a-choice-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "借事件後果提醒人，不是隨機無關軼事。"
+    },
+    {
+      "senseId": "the big reveal:moment-when-a-major-secret-or-result-is-shown",
+      "batch": "1730",
+      "questionId": "the-big-reveal-moment-when-a-major-secret-or-result-is-shown-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "關鍵身分公開，不是先前第一個暗示。"
+    },
+    {
+      "senseId": "read in snatches:read-in-short-interrupted-stretches",
+      "batch": "1730",
+      "questionId": "read-in-snatches-read-in-short-interrupted-stretches-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "閱讀時間被切成零碎片段，非跳段或是否出聲。"
+    },
+    {
+      "senseId": "advance reading copy:prepublication-copy-given-to-reviewers-and-similar-readers",
+      "batch": "1730",
+      "questionId": "advance-reading-copy-prepublication-copy-given-to-reviewers-and-similar-readers-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發售前供評論使用且零售版未定稿；試讀可為電子或紙本。"
+    },
+    {
+      "senseId": "plot armor:characters-unlikely-survival-because-the-plot-needs-them",
+      "batch": "1730",
+      "questionId": "plot-armor-characters-unlikely-survival-because-the-plot-needs-them-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "故事保主角脫險而非實際防護，無寫實主張。"
+    },
+    {
+      "senseId": "by turns:alternating-in-character-or-feeling",
+      "batch": "1730",
+      "questionId": "by-turns-alternating-in-character-or-feeling-20261216-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩種性質輪流出現，不是同時或照著安排。"
+    },
+    {
+      "senseId": "dramatic reading:expressive-aloud-performance-of-a-text",
+      "batch": "1730",
+      "questionId": "dramatic-reading-expressive-aloud-performance-of-a-text-20261216-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示為對外演出的朗讀，不只是看似可能的彩排。"
+    },
+    {
+      "senseId": "pack a lunch:prepare-and-bring-a-meal-for-later",
+      "batch": "1800",
+      "questionId": "pack-a-lunch-prepare-and-bring-a-meal-for-later-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自備中午食物，不是另找餐廳或準備晚餐；修等候登船的時間語意。"
+    },
+    {
+      "senseId": "a patch of shade:small-particular-area-out-of-direct-sun",
+      "batch": "1800",
+      "questionId": "a-patch-of-shade-small-particular-area-out-of-direct-sun-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "遮住陽光形成一小片涼處，不是水窪或車位；日期牌陰影與傘分開。"
+    },
+    {
+      "senseId": "hold a spot:keep-a-place-available-for-someone",
+      "batch": "1800",
+      "questionId": "hold-a-spot-keep-a-place-available-for-someone-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "為某人暫時留位，尚非確認預約；換掉與 E 長例重複的講師留名額場景。"
+    },
+    {
+      "senseId": "have a day out:spend-a-day-away-from-home-for-enjoyment",
+      "batch": "1800",
+      "questionId": "have-a-day-out-spend-a-day-away-from-home-for-enjoyment-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "英式休閒的一日出遊，題目當天回來並非過夜。"
+    },
+    {
+      "senseId": "finger food:food-meant-to-be-eaten-with-the-fingers",
+      "batch": "1800",
+      "questionId": "finger-food-food-meant-to-be-eaten-with-the-fingers-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "食用方式是直接手拿，不是份量少就一定算；與 light refreshments 區分。"
+    },
+    {
+      "senseId": "beat the crowds:arrive-before-a-large-number-of-others",
+      "batch": "1800",
+      "questionId": "beat-the-crowds-arrive-before-a-large-number-of-others-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "提早到場避過高峰，水族館與櫻花祭均可排除跟著人潮。"
+    },
+    {
+      "senseId": "come along for the ride:accompany-without-being-the-main-participant",
+      "batch": "1800",
+      "questionId": "come-along-for-the-ride-accompany-without-being-the-main-participant-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同行享受過程但不主導；換掉 C 與 E 的分工場景。"
+    },
+    {
+      "senseId": "at a leisurely pace:slowly-and-without-hurrying",
+      "batch": "1800",
+      "questionId": "at-a-leisurely-pace-slowly-and-without-hurrying-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一活動的速度用法；原可同時沉默地走，補交談及強調速度。"
+    },
+    {
+      "senseId": "light refreshments:a-small-amount-of-food-and-drink",
+      "batch": "1800",
+      "questionId": "light-refreshments-a-small-amount-of-food-and-drink-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "短時間供應少量飲料和點心，可用餐具，並非正餐。"
+    },
+    {
+      "senseId": "eat al fresco:eat-outdoors",
+      "batch": "1800",
+      "questionId": "eat-al-fresco-eat-outdoors-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題用戶外桌的空間證據；減少贅詞並明示當場吃。"
+    },
+    {
+      "senseId": "bring a plate:bring-food-to-share-not-an-empty-plate",
+      "batch": "1800",
+      "questionId": "bring-a-plate-bring-food-to-share-not-an-empty-plate-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "澳紐聚會邀請語而非字面帶空盤；修直譯百樂餐會。"
+    },
+    {
+      "senseId": "know before you go:check-practical-information-before-setting-out",
+      "batch": "1800",
+      "questionId": "know-before-you-go-check-practical-information-before-setting-out-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是行前先核對，不是提早訂位或時間緩衝；台灣用語順句。"
+    },
+    {
+      "senseId": "in dribs and drabs:in-small-separated-amounts-or-groups",
+      "batch": "1800",
+      "questionId": "in-dribs-and-drabs-in-small-separated-amounts-or-groups-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原 M 同一小時和 steady stream 可成立，補具體長間隔、跨時段。"
+    },
+    {
+      "senseId": "take nothing but memories:enjoy-a-visit-without-removing-physical-things",
+      "batch": "1800",
+      "questionId": "take-nothing-but-memories-enjoy-a-visit-without-removing-physical-things-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "自然保育標語，不取走實物；與僅清垃圾或不入場概念不同。"
+    },
+    {
+      "senseId": "budget time for:set-aside-a-specific-amount-of-time-for-something",
+      "batch": "1800",
+      "questionId": "budget-time-for-set-aside-a-specific-amount-of-time-for-something-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預留所需時段而非加價、略過或投訴；改善中譯。"
+    },
+    {
+      "senseId": "a day to remember:day-that-will-remain-memorable",
+      "batch": "1800",
+      "questionId": "a-day-to-remember-day-that-will-remain-memorable-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "具體難忘體驗，不是換地點。改 M 指一整天，C 第一回見鯨魚。"
+    },
+    {
+      "senseId": "give someone a lift:drive-someone-in-your-vehicle",
+      "batch": "1800",
+      "questionId": "give-someone-a-lift-drive-someone-in-your-vehicle-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "車輛載一段，不是叫計程車；C 修地點與乘客指涉。"
+    },
+    {
+      "senseId": "watch the world go by:sit-and-quietly-observe-everyday-activity",
+      "batch": "1800",
+      "questionId": "watch-the-world-go-by-sit-and-quietly-observe-everyday-activity-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "坐著觀察日常流動，不當領隊或實際搭車；去除不必要的 I 性別假設。"
+    },
+    {
+      "senseId": "get away from it all:escape-ordinary-stress-or-routine-for-a-while",
+      "batch": "1800",
+      "questionId": "get-away-from-it-all-escape-ordinary-stress-or-routine-for-a-while-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "暫時擺脫工作忙亂，不只離開地點。"
+    },
+    {
+      "senseId": "a moving feast:plan-or-arrangement-that-keeps-changing",
+      "batch": "1800",
+      "questionId": "a-moving-feast-plan-or-arrangement-that-keeps-changing-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式比喻持續變動的安排；C 明示未定的場地配置。"
+    },
+    {
+      "senseId": "out in the sticks:in-a-remote-rural-place",
+      "batch": "1800",
+      "questionId": "out-in-the-sticks-in-a-remote-rural-place-20261216-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "偏遠鄉間和市區遠近具體；不認定任何偏遠地點都等於無服務。"
+    },
+    {
+      "senseId": "right up your street:very-well-suited-to-your-interests",
+      "batch": "1800",
+      "questionId": "right-up-your-street-very-well-suited-to-your-interests-20261216-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原售完、交通太遠與喜歡可同時成立；兩題加上有票、好到達及明確問契合程度。"
+    },
+    {
+      "senseId": "rough sketch:quick-drawing-made-without-final-detail",
+      "batch": "1830",
+      "questionId": "rough-sketch-quick-drawing-made-without-final-detail-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "single-sided printing:printing-on-only-one-side-of-the-sheet",
+      "batch": "1830",
+      "questionId": "single-sided-printing-printing-on-only-one-side-of-the-sheet-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "flip horizontally:reverse-an-image-left-to-right",
+      "batch": "1830",
+      "questionId": "flip-horizontally-reverse-an-image-left-to-right-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "flip vertically:reverse-an-image-top-to-bottom",
+      "batch": "1830",
+      "questionId": "flip-vertically-reverse-an-image-top-to-bottom-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "poster putty:soft-removable-adhesive-for-putting-up-posters",
+      "batch": "1830",
+      "questionId": "poster-putty-soft-removable-adhesive-for-putting-up-posters-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "sticker sheet:sheet-containing-several-removable-stickers",
+      "batch": "1830",
+      "questionId": "sticker-sheet-sheet-containing-several-removable-stickers-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "pull quote:short-quotation-repeated-larger-to-draw-attention",
+      "batch": "1830",
+      "questionId": "pull-quote-short-quotation-repeated-larger-to-draw-attention-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "draw the eye:attract-visual-attention",
+      "batch": "1830",
+      "questionId": "draw-the-eye-attract-visual-attention-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "pride of place:most-prominent-position-given-to-something-valued",
+      "batch": "1830",
+      "questionId": "pride-of-place-most-prominent-position-given-to-something-valued-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "talking point:item-used-to-prompt-discussion",
+      "batch": "1830",
+      "questionId": "talking-point-item-used-to-prompt-discussion-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Replace reference to a meeting not present in the actual cloze."
+    },
+    {
+      "senseId": "a sense of scale:an-understanding-of-relative-size",
+      "batch": "1830",
+      "questionId": "a-sense-of-scale-an-understanding-of-relative-size-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "alt text:a-text-alternative-describing-an-image",
+      "batch": "1830",
+      "questionId": "alt-text-a-text-alternative-describing-an-image-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Alt text supplies content; a screen reader reads it, not independently explaining images."
+    },
+    {
+      "senseId": "borderless printing:printing-an-image-to-the-paper-edges-without-white-margins",
+      "batch": "1830",
+      "questionId": "borderless-printing-printing-an-image-to-the-paper-edges-without-white-margins-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "short-run printing:producing-a-small-batch-of-printed-copies",
+      "batch": "1830",
+      "questionId": "short-run-printing-producing-a-small-batch-of-printed-copies-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "easel back:fold-out-support-behind-a-display",
+      "batch": "1830",
+      "questionId": "easel-back-fold-out-support-behind-a-display-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "visual hierarchy:arrangement-that-shows-which-information-draws-attention-first",
+      "batch": "1830",
+      "questionId": "visual-hierarchy-arrangement-that-shows-which-information-draws-attention-first-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "safe area:area-kept-clear-of-trimming-for-important-content",
+      "batch": "1830",
+      "questionId": "safe-area-area-kept-clear-of-trimming-for-important-content-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "reverse type:light-text-on-a-dark-background",
+      "batch": "1830",
+      "questionId": "reverse-type-light-text-on-a-dark-background-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "show and tell:activity-in-which-someone-shows-an-item-and-talks-about-it",
+      "batch": "1830",
+      "questionId": "show-and-tell-activity-in-which-someone-shows-an-item-and-talks-about-it-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "drag and drop:move-a-digital-item-by-holding-and-releasing-it",
+      "batch": "1830",
+      "questionId": "drag-and-drop-move-a-digital-item-by-holding-and-releasing-it-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "know what's what:understand-how-a-situation-or-system-really-works",
+      "batch": "1830",
+      "questionId": "know-what-s-what-understand-how-a-situation-or-system-really-works-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "hand-lettered sign:sign-with-characters-drawn-by-hand",
+      "batch": "1830",
+      "questionId": "hand-lettered-sign-sign-with-characters-drawn-by-hand-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "make a statement:deliberately-create-a-strong-visual-or-personal-impression",
+      "batch": "1830",
+      "questionId": "make-a-statement-deliberately-create-a-strong-visual-or-personal-impression-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "bring to front:move-a-digital-object-above-all-overlapping-objects",
+      "batch": "1830",
+      "questionId": "bring-to-front-move-a-digital-object-above-all-overlapping-objects-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "image credit:acknowledgment-naming-who-provided-or-created-an-image",
+      "batch": "1830",
+      "questionId": "image-credit-acknowledgment-naming-who-provided-or-created-an-image-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Naming who made or supplied the photograph, not caption or license."
+    },
+    {
+      "senseId": "trifold board:three-panel-folding-board-for-presentation",
+      "batch": "1830",
+      "questionId": "trifold-board-three-panel-folding-board-for-presentation-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Two folding wings, not claim all three panels fold."
+    },
+    {
+      "senseId": "image resolution:level-of-detail-represented-by-an-image",
+      "batch": "1830",
+      "questionId": "image-resolution-level-of-detail-represented-by-an-image-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Separate resolution from general image quality."
+    },
+    {
+      "senseId": "vinyl lettering:individual-letters-cut-from-vinyl-for-a-sign",
+      "batch": "1830",
+      "questionId": "vinyl-lettering-individual-letters-cut-from-vinyl-for-a-sign-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Use natural PVC 貼字, preserve exact choices."
+    },
+    {
+      "senseId": "type size:measurement-of-how-large-typeset-characters-are",
+      "batch": "1830",
+      "questionId": "type-size-measurement-of-how-large-typeset-characters-are-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Inspected two examples and both modes; improved Taiwan wording or precision while preserving exact options."
+    },
+    {
+      "senseId": "dry-erase marker:removable-whiteboard-ink-pen",
+      "batch": "1830",
+      "questionId": "dry-erase-marker-removable-whiteboard-ink-pen-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "白板可乾擦而非任何板材可擦；補白板。"
+    },
+    {
+      "senseId": "permanent marker:marker-with-hard-to-remove-ink",
+      "batch": "1830",
+      "questionId": "permanent-marker-marker-with-hard-to-remove-ink-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "庭園用木樁不是支架，修台灣譯語。"
+    },
+    {
+      "senseId": "label maker:small-device-for-printing-labels",
+      "batch": "1830",
+      "questionId": "label-maker-small-device-for-printing-labels-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "機器把零件編號印到自黏標籤，修語序。"
+    },
+    {
+      "senseId": "floor outlet:power-socket-installed-in-floor",
+      "batch": "1830",
+      "questionId": "floor-outlet-power-socket-installed-in-floor-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "插進的是插頭而非整盞檯燈；地板插座不是通風口。"
+    },
+    {
+      "senseId": "lockable drawer:drawer-that-can-be-locked",
+      "batch": "1830",
+      "questionId": "lockable-drawer-drawer-that-can-be-locked-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "能上鎖的抽屜辨識清楚，改『桌面下方』。"
+    },
+    {
+      "senseId": "no-show policy:rules-for-failing-to-attend-reservation",
+      "batch": "1830",
+      "questionId": "no-show-policy-rules-for-failing-to-attend-reservation-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預約缺席與遲到不同，不用帶評價的放鳥。"
+    },
+    {
+      "senseId": "report a fault:notify-responsible-staff-of-malfunction",
+      "batch": "1830",
+      "questionId": "report-a-fault-notify-responsible-staff-of-malfunction-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩種設備故障都須通報，不是採購、問路或讚美；修音響作業語氣。"
+    },
+    {
+      "senseId": "storage cubby:small-open-storage-compartment",
+      "batch": "1830",
+      "questionId": "storage-cubby-small-open-storage-compartment-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "開口層架裡的方格與有蓋箱子區分清楚。"
+    },
+    {
+      "senseId": "open seating:choose-own-unassigned-seat",
+      "batch": "1830",
+      "questionId": "open-seating-choose-own-unassigned-seat-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "自由入座是規則，可與 sit wherever you like 語用相近但本句名詞義不同。"
+    },
+    {
+      "senseId": "charging locker:secure-compartment-for-charging-device",
+      "batch": "1830",
+      "questionId": "charging-locker-secure-compartment-for-charging-device-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "充電和上鎖是兩個互補線索，兩題皆支持。"
+    },
+    {
+      "senseId": "reset the room:restore-room-standard-layout-and-ready-condition",
+      "batch": "1830",
+      "questionId": "reset-the-room-restore-room-standard-layout-and-ready-condition-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "重新擺桌椅或閱讀墊，而非只收整或裝飾，保留。"
+    },
+    {
+      "senseId": "tidy as you go:keep-things-tidy-while-working",
+      "batch": "1830",
+      "questionId": "tidy-as-you-go-keep-things-tidy-while-working-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分階段即時清理而非活動後才整理，修鬆散的裁布原譯。"
+    },
+    {
+      "senseId": "room capacity:maximum-number-of-people-room-can-hold",
+      "batch": "1830",
+      "questionId": "room-capacity-maximum-number-of-people-room-can-hold-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "上限是同時在房內的人數，不是當天累計人次。"
+    },
+    {
+      "senseId": "common room:shared-room-for-residents-or-group-members",
+      "batch": "1830",
+      "questionId": "common-room-shared-room-for-residents-or-group-members-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "全樓住戶共用的休息室，不是私人辦公或器材間。"
+    },
+    {
+      "senseId": "door code:number-code-for-opening-a-door",
+      "batch": "1830",
+      "questionId": "door-code-number-code-for-opening-a-door-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "開門是鎖解除，不是鍵盤解鎖；改寫成門鎖。"
+    },
+    {
+      "senseId": "staff use only:sign-restricting-use-to-workers",
+      "batch": "1830",
+      "questionId": "staff-use-only-sign-restricting-use-to-workers-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "員工能用而非故障且不提供給會員，選項都排除。"
+    },
+    {
+      "senseId": "available on request:can-be-supplied-if-someone-asks",
+      "batch": "1830",
+      "questionId": "available-on-request-can-be-supplied-if-someone-asks-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "飯店借雨傘、房間加兒童椅，皆是有需要才提供；修『房間沒有自帶』。"
+    },
+    {
+      "senseId": "booked solid:all-reservation-time-is-taken",
+      "batch": "1830",
+      "questionId": "booked-solid-all-reservation-time-is-taken-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修髮廊約滿的自然語氣，滿約不等於關門。"
+    },
+    {
+      "senseId": "off the premises:outside-controlled-site-or-property",
+      "batch": "1830",
+      "questionId": "off-the-premises-outside-controlled-site-or-property-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "離開場所而非只到另一樓或櫃台，兩題清楚。"
+    },
+    {
+      "senseId": "on a rotating basis:taking-turns-in-repeating-order",
+      "batch": "1830",
+      "questionId": "on-a-rotating-basis-taking-turns-in-repeating-order-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "每人輪一次且循環，非抽籤、一次性或同時。"
+    },
+    {
+      "senseId": "tidy away:put-things-back-after-use",
+      "batch": "1830",
+      "questionId": "tidy-away-put-things-back-after-use-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "折疊展示架與收回桌遊均是放好，不是拆零件或丟棄。"
+    },
+    {
+      "senseId": "spot check:quick-inspection-of-selected-items",
+      "batch": "1830",
+      "questionId": "spot-check-quick-inspection-of-selected-items-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "抽查兩台設備或五本書均有明確樣本，非全面查核。"
+    },
+    {
+      "senseId": "spill kit:supplies-for-cleaning-spilled-liquid",
+      "batch": "1830",
+      "questionId": "spill-kit-supplies-for-cleaning-spilled-liquid-20261216-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "不同溢出液體情境成立，術語可作清理灑漏用品組。"
+    },
+    {
+      "senseId": "photo release:written-permission-to-use-image-of-person",
+      "batch": "1830",
+      "questionId": "photo-release-written-permission-to-use-image-of-person-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "照片使用同意是入鏡者授權而非攝影署名；修繁中用語，不主張所有情況法律同一。"
+    },
+    {
+      "senseId": "advance booking:reservation-made-before-day-or-event",
+      "batch": "1830",
+      "questionId": "advance-booking-reservation-made-before-day-or-event-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "演出前預約／提早準備設備均可辨識；沒有課後設定情節，移除錯誤推理。"
+    },
+    {
+      "senseId": "help desk:support-counter-or-team",
+      "batch": "1830",
+      "questionId": "help-desk-support-counter-or-team-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "處理登入和 Wi-Fi 連線，與失物或售票／安檢職能區分。"
+    },
+    {
+      "senseId": "waiting area:designated-place-for-people-to-wait",
+      "batch": "1830",
+      "questionId": "waiting-area-designated-place-for-people-to-wait-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "候診和面試等候均具體可辨，中文把輪到前等候寫自然。"
+    },
+    {
+      "senseId": "pencil case:small-case-for-writing-tools",
+      "batch": "1830",
+      "questionId": "pencil-case-small-case-for-writing-tools-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拉鍊收納文具和拿出筆尺都是典型用途；題意用目的區分臨時用其他容器。"
+    },
+    {
+      "senseId": "felt-tip pen:pen-with-soft-porous-tip",
+      "batch": "1830",
+      "questionId": "felt-tip-pen-pen-with-soft-porous-tip-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "滾珠、蠟和固體筆芯与吸墨纖維筆尖區分。"
+    },
+    {
+      "senseId": "folding chair:chair-that-folds-for-storage",
+      "batch": "1830",
+      "questionId": "folding-chair-chair-that-folds-for-storage-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "椅架沿鉸鏈折起和多張堆疊不同，修『折扁』用語。"
+    },
+    {
+      "senseId": "private event:event-not-open-to-general-public",
+      "batch": "1830",
+      "questionId": "private-event-event-not-open-to-general-public-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "場館是公共財產，不代表活動對外開放；受邀婚宴是另一例。"
+    },
+    {
+      "senseId": "closed for cleaning:closed-temporarily-while-being-cleaned",
+      "batch": "1830",
+      "questionId": "closed-for-cleaning-closed-temporarily-while-being-cleaned-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短暫清潔、維修或全天打烊確可分辨，修 C 錯項翻譯。"
+    },
+    {
+      "senseId": "wet floor:sign-warning-of-slippery-wet-surface",
+      "batch": "1830",
+      "questionId": "wet-floor-sign-warning-of-slippery-wet-surface-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "告示寫地板濕滑，兩題都以積水為提示，不把樓梯和平台混為一談。"
+    },
+    {
+      "senseId": "push to open:posted-instruction-to-push-door-open",
+      "batch": "1830",
+      "questionId": "push-to-open-posted-instruction-to-push-door-open-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門往遠離身體推和直接按壓櫃門都成立；『往外推』原理由會誤導室內外方向。"
+    },
+    {
+      "senseId": "wall chart:large-reference-chart-for-display-on-wall",
+      "batch": "1830",
+      "questionId": "wall-chart-large-reference-chart-for-display-on-wall-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "教具掛在牆上可讓大家看，與桌曆、填名表、掛鐘有功能區別。"
+    },
+    {
+      "senseId": "picture hook:hook-designed-for-hanging-framed-picture",
+      "batch": "1830",
+      "questionId": "picture-hook-hook-designed-for-hanging-framed-picture-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "針對畫框背面掛線及重量，修不自然的『背線』。"
+    },
+    {
+      "senseId": "in bold:using-thicker-heavier-letters-for-emphasis",
+      "batch": "1830",
+      "questionId": "in-bold-using-thicker-heavier-letters-for-emphasis-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把字畫得較粗時不等於尺寸增大；第二題補同尺寸，排除『大字看起來較粗』。"
+    },
+    {
+      "senseId": "in italics:displayed-in-slanted-italic-type",
+      "batch": "1830",
+      "questionId": "in-italics-displayed-in-slanted-italic-type-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字向右傾是本題線索，並不是所有斜體定義都只看物理傾斜。"
+    },
+    {
+      "senseId": "in quotation marks:placed-between-open-and-close-quotation-marks",
+      "batch": "1830",
+      "questionId": "in-quotation-marks-placed-between-open-and-close-quotation-marks-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一對引號標出原話，擴充原譯語序比『相配』自然。"
+    },
+    {
+      "senseId": "copy and paste:duplicate-digital-content-and-insert-the-copy-elsewhere",
+      "batch": "1830",
+      "questionId": "copy-and-paste-duplicate-digital-content-and-insert-the-copy-elsewhere-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "複製保留原件，剪下則搬移；數位操作與再輸入無關。"
+    },
+    {
+      "senseId": "cut and paste:remove-digital-content-and-insert-it-in-another-position",
+      "batch": "1830",
+      "questionId": "cut-and-paste-remove-digital-content-and-insert-it-in-another-position-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "移動而不保留兩份，和複製貼上區分明確。"
+    },
+    {
+      "senseId": "keep it simple:avoid-making-something-unnecessarily-complicated",
+      "batch": "1830",
+      "questionId": "keep-it-simple-avoid-making-something-unnecessarily-complicated-20261216-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清楚交代必要資訊不代表做一半，兩題的字義與三選擇一致。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 154,
+  "accepted": 153,
+  "hold": 1,
+  "amended": 88,
+  "tiers": {
+    "intermediate": 58,
+    "advanced": 41,
+    "beginner": 54
+  },
+  "totals": {
+    "senses": 24262,
+    "heads": 21139,
+    "questions": 49012
+  }
+}
