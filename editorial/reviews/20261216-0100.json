@@ -1,0 +1,726 @@
+{
+  "base": "f341da87a6e0ad1394193799bfe747fd692d73d2",
+  "freeze": "2026-12-16T01:00:00Z",
+  "counts": [
+    {
+      "batch": "2300",
+      "entryCommit": "a9d5061df5f2441410a46602ea58a239db3ad123",
+      "questionCommit": "af9015db5985df6108cd23f6b5d3df419d4139f1",
+      "intake": 23,
+      "accepted": 21,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0100-01.json",
+        "editorial/questions/qa-approved-20261216-0100-01.json"
+      ]
+    },
+    {
+      "batch": "2330",
+      "entryCommit": "66af8031d94c1f5729b07e6bdf620abc2a748e62",
+      "questionCommit": "181a5e1942ca2d288e369ceca84bced142137222",
+      "intake": 26,
+      "accepted": 24,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0100-02.json",
+        "editorial/questions/qa-approved-20261216-0100-02.json"
+      ]
+    },
+    {
+      "batch": "0000",
+      "entryCommit": "3edaac4cc2f1cd32a6ed6adbd8118b55ff7abbf2",
+      "questionCommit": "ffb4ae4dcb6fb7c61ca0aff99b3a5bc8d763e36e",
+      "intake": 14,
+      "accepted": 13,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0100-03.json",
+        "editorial/questions/qa-approved-20261216-0100-03.json"
+      ]
+    },
+    {
+      "batch": "0030",
+      "entryCommit": "670cf7bebc0a3783b8a96b3b47820b5a1405ad84",
+      "questionCommit": "1b2554278746bb5b6ac895f435b6dd209cdd2f91",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0100-04.json",
+        "editorial/questions/qa-approved-20261216-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "split the rent:share-the-cost-of-rent",
+      "batch": "2300",
+      "questionId": "split-the-rent-share-the-cost-of-rent-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "合租不必然表示分攤，兩題補直接每人付一部分。"
+    },
+    {
+      "senseId": "rent is due:rent-payment-is-required-by-a-date",
+      "batch": "2300",
+      "questionId": "rent-is-due-rent-payment-is-required-by-a-date-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "通知到期與尚未繳租皆可判，星期五中文用最晚要繳。"
+    },
+    {
+      "senseId": "put your name on the lease:be-listed-by-name-as-a-tenant",
+      "batch": "2300",
+      "questionId": "put-your-name-on-the-lease-be-listed-by-name-as-a-tenant-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "合約列名與實際領鑰匙區分清楚，修選項解釋語病。"
+    },
+    {
+      "senseId": "utilities included:rent-covers-listed-utility-bills",
+      "batch": "2300",
+      "questionId": "utilities-included-rent-covers-listed-utility-bills-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水電同含線索清楚；例句改常用問法。"
+    },
+    {
+      "senseId": "separately metered:measured-by-its-own-utility-meter",
+      "batch": "2300",
+      "questionId": "separately-metered-measured-by-its-own-utility-meter-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水電分表皆成立；改生硬的裝表和讀數。"
+    },
+    {
+      "senseId": "coin laundry:laundry-room-or-shop-with-coin-operated-machines",
+      "batch": "2300",
+      "questionId": "coin-laundry-laundry-room-or-shop-with-coin-operated-machines-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "投幣也可能用來在雜貨店購物，補機器自行清洗。"
+    },
+    {
+      "senseId": "laundry hook-ups:connections-for-installing-laundry-machines",
+      "batch": "2300",
+      "questionId": "laundry-hook-ups-connections-for-installing-laundry-machines-20261215-2300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "必須明示備用鑰匙組，排除感應卡可同樣開門。"
+    },
+    {
+      "senseId": "spare set of keys:extra-set-of-keys-kept-in-reserve",
+      "batch": "2300",
+      "questionId": "spare-set-of-keys-extra-set-of-keys-kept-in-reserve-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按戶號與直接通話可辨識對講設備；speaker 不宜教成對喇叭講話。"
+    },
+    {
+      "senseId": "use the intercom:communicate-through-a-building-intercom",
+      "batch": "2300",
+      "questionId": "use-the-intercom-communicate-through-a-building-intercom-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "會員投票與共用住宅皆適切，台灣中文用『旅館』『施工團隊』。"
+    },
+    {
+      "senseId": "housing co-op:member-owned-or-member-managed-housing-cooperative",
+      "batch": "2300",
+      "questionId": "housing-co-op-member-owned-or-member-managed-housing-cooperative-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同份租著同一住處，不等於臨時貸款；修中文。"
+    },
+    {
+      "senseId": "joint lease:one-rental-agreement-signed-by-multiple-tenants",
+      "batch": "2300",
+      "questionId": "joint-lease-one-rental-agreement-signed-by-multiple-tenants-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不訂截止與逐月延續不等同；明確只考沒有固定終止日。"
+    },
+    {
+      "senseId": "open-ended lease:lease-with-no-set-end-date",
+      "batch": "2300",
+      "questionId": "open-ended-lease-lease-with-no-set-end-date-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "asked for 不表示已取得；email 明確允許而非收據。"
+    },
+    {
+      "senseId": "written consent:permission-recorded-in-writing",
+      "batch": "2300",
+      "questionId": "written-consent-permission-recorded-in-writing-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接替原房客與沿用現有租約均清楚，避免暗示法定必須准許。"
+    },
+    {
+      "senseId": "take over the lease:assume-an-existing-tenants-lease",
+      "batch": "2300",
+      "questionId": "take-over-the-lease-assume-an-existing-tenants-lease-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "核對 BC 省用法來源，備註僅為詞義，並用另一個隱私語境。"
+    },
+    {
+      "senseId": "quiet enjoyment:use-of-a-rental-home-without-improper-interference",
+      "batch": "2300",
+      "questionId": "quiet-enjoyment-use-of-a-rental-home-without-improper-interference-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供水和排水方向不同；兩題答案在冷水而非暖氣。"
+    },
+    {
+      "senseId": "cold-water supply:supply-of-unheated-water",
+      "batch": "2300",
+      "questionId": "cold-water-supply-supply-of-unheated-water-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已約定工作與無需他人代勞可辨識履行己任。"
+    },
+    {
+      "senseId": "do your share:complete-your-fair-part-of-a-shared-task",
+      "batch": "2300",
+      "questionId": "do-your-share-complete-your-fair-part-of-a-shared-task-20261215-2300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "第二題修成適當關係子句，第一題中文時段表改『時間表』。"
+    },
+    {
+      "senseId": "come to an arrangement:reach-a-practical-agreement",
+      "batch": "2300",
+      "questionId": "come-to-an-arrangement-reach-a-practical-agreement-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "signed 是簽了名，不是僅署名；通訊地址不必與住處相同。"
+    },
+    {
+      "senseId": "tandem parking:parking-with-one-car-behind-another",
+      "batch": "2300",
+      "questionId": "tandem-parking-parking-with-one-car-behind-another-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "家務分工與各自盡力是不同層次；補修若只是延後工作也可能分給兩人。"
+    },
+    {
+      "senseId": "split the chores:divide-household-tasks-among-people",
+      "batch": "2300",
+      "questionId": "split-the-chores-divide-household-tasks-among-people-20261215-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐月延續有固定週期，不是只有『沒訂終點』。"
+    },
+    {
+      "senseId": "month-to-month tenancy:tenancy-renewing-month-by-month",
+      "batch": "2300",
+      "questionId": "month-to-month-tenancy-tenancy-renewing-month-by-month-20261215-2300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "確保推車能通過與移開物品兩個具體線索；修台灣語氣。"
+    },
+    {
+      "senseId": "address for correspondence:address-designated-to-receive-formal-mail",
+      "batch": "2300",
+      "questionId": "address-for-correspondence-address-designated-to-receive-formal-mail-20261215-2300",
+      "status": "hold",
+      "reason": "與既有 mailing address:main 同指指定收信地址；正式用語可作既有詞條的使用備註。"
+    },
+    {
+      "senseId": "keep the hallway clear:keep-the-corridor-free-of-obstructions",
+      "batch": "2300",
+      "questionId": "keep-the-hallway-clear-keep-the-corridor-free-of-obstructions-20261215-2300",
+      "status": "hold",
+      "reason": "keep the aisle clear 與 clear the hallway 已分別覆蓋保持通暢與清除障礙物；名詞替換留作搭配。"
+    },
+    {
+      "senseId": "valley floor:lowest-flat-or-gently-sloping-part-of-a-valley",
+      "batch": "2330",
+      "questionId": "valley-floor-lowest-flat-or-gently-sloping-part-of-a-valley-20261215-2330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "低處匯流與路由下轉上兩題對應谷底；谷坡對照清楚。"
+    },
+    {
+      "senseId": "rolling hills:a-series-of-gently-rounded-hills",
+      "batch": "2330",
+      "questionId": "rolling-hills-a-series-of-gently-rounded-hills-20261215-2330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "連續緩坡與車窗遠景均清楚；平原缺起伏，陡崖不是圓緩地形。"
+    },
+    {
+      "senseId": "high ground:land-higher-than-the-surrounding-area",
+      "batch": "2330",
+      "questionId": "high-ground-land-higher-than-the-surrounding-area-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題有洪水，第二題相對高於凹地未必是高地；加上周圍地勢共同線索。"
+    },
+    {
+      "senseId": "flat ground:level-land-with-little-or-no-slope",
+      "batch": "2330",
+      "questionId": "flat-ground-level-land-with-little-or-no-slope-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題均需平面穩定，第二題中文改自然「順坡滑走」。"
+    },
+    {
+      "senseId": "open country:wide-rural-land-with-few-obstructions-or-buildings",
+      "batch": "2330",
+      "questionId": "open-country-wide-rural-land-with-few-obstructions-or-buildings-20261215-2330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "遮擋消失和田地到地平線都確立開闊鄉野，不是單指特定植物。"
+    },
+    {
+      "senseId": "sea cave:cave-in-coastal-rock-often-formed-by-wave-erosion",
+      "batch": "2330",
+      "questionId": "sea-cave-cave-in-coastal-rock-often-formed-by-wave-erosion-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "浪蝕造成凹穴；第一題中文加「深」，原文只說暗，退潮題用詞也可更自然。"
+    },
+    {
+      "senseId": "creek bed:ground-at-the-bottom-of-a-small-stream",
+      "batch": "2330",
+      "questionId": "creek-bed-ground-at-the-bottom-of-a-small-stream-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "溪床專指小溪底部，與較廣的 riverbed 河床不同所指；第一題時間順序、第二題岸／底解說修正。"
+    },
+    {
+      "senseId": "wildflower meadow:grassland-with-naturally-growing-wildflowers",
+      "batch": "2330",
+      "questionId": "wildflower-meadow-grassland-with-naturally-growing-wildflowers-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "野花與菜圃／苗圃區分清楚，寫生題譯文調整，避免理解為在草地上作畫。"
+    },
+    {
+      "senseId": "open grassland:broad-land-covered-with-grass-and-few-trees",
+      "batch": "2330",
+      "questionId": "open-grassland-broad-land-covered-with-grass-and-few-trees-20261215-2330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "草原和 open country 不同；前者的地表以草為主。兩題英文支持正解，三干擾項維持。"
+    },
+    {
+      "senseId": "tree line:upper-elevational-limit-of-tree-growth",
+      "batch": "2330",
+      "questionId": "tree-line-upper-elevational-limit-of-tree-growth-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標定的是樹木生長海拔界線；第一題中文改成沿途觀察，不暗示樹被取代是同一事件。"
+    },
+    {
+      "senseId": "rock face:steep-exposed-surface-of-natural-rock",
+      "batch": "2330",
+      "questionId": "rock-face-steep-exposed-surface-of-natural-rock-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "採石斷面與裸岩陡面對准，不能是平坦山頂或草岸；第一題改成以照片辨認岩壁。"
+    },
+    {
+      "senseId": "rock overhang:part-of-rock-projecting-out-over-space-below",
+      "batch": "2330",
+      "questionId": "rock-overhang-part-of-rock-projecting-out-over-space-below-20261215-2330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "突出部分與平直岩面有可辨對比；兩題可區分局部遮擋與形狀草圖。"
+    },
+    {
+      "senseId": "boulder field:area-covered-with-many-large-rocks",
+      "batch": "2330",
+      "questionId": "boulder-field-area-covered-with-many-large-rocks-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "許多巨岩覆蓋地表，和單一岩塊不同；空拍題的散布語序調順。"
+    },
+    {
+      "senseId": "salt flat:broad-level-ground-covered-with-a-salt-crust",
+      "batch": "2330",
+      "questionId": "salt-flat-broad-level-ground-covered-with-a-salt-crust-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鹽殼 vs 泥灘／雪原的材料線索明確；首題明寫鹽晶，不以泛稱結晶推定只會是鹽。"
+    },
+    {
+      "senseId": "dry lake bed:bottom-of-a-lake-with-no-standing-water-at-present",
+      "batch": "2330",
+      "questionId": "dry-lake-bed-bottom-of-a-lake-with-no-standing-water-at-present-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "岸線與既有湖盆是關鍵；不把 shore to shore 譯成兩岸河川語感。"
+    },
+    {
+      "senseId": "river island:area-of-land-surrounded-by-river-water",
+      "batch": "2330",
+      "questionId": "river-island-area-of-land-surrounded-by-river-water-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "孤立陸塊對應河中島，第二題增加陸塊線索排除位於中央的橋墩。"
+    },
+    {
+      "senseId": "scree slope:slope-covered-with-loose-small-rock-fragments",
+      "batch": "2330",
+      "questionId": "scree-slope-slope-covered-with-loose-small-rock-fragments-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鬆散碎石而非整片岩面或人工石階，回饋修正「並不是平坦草」等不自然詞語。"
+    },
+    {
+      "senseId": "glacial erratic:rock-carried-by-glacial-ice-and-left-elsewhere",
+      "batch": "2330",
+      "questionId": "glacial-erratic-rock-carried-by-glacial-ice-and-left-elsewhere-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "漂礫是外來單塊岩石，並非一群堆積；地質線索與題型區辨均合理。"
+    },
+    {
+      "senseId": "glacial moraine:deposit-of-rock-and-sediment-left-by-a-glacier",
+      "batch": "2330",
+      "questionId": "glacial-moraine-deposit-of-rock-and-sediment-left-by-a-glacier-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冰磧是冰河沉積物堆積而成，非單塊；修來源文字的中文語序。"
+    },
+    {
+      "senseId": "river terrace:bench-shaped-ground-above-a-river-left-by-earlier-channel-conditions",
+      "batch": "2330",
+      "questionId": "river-terrace-bench-shaped-ground-above-a-river-left-by-earlier-channel-conditions-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "階狀地形是在現今河道上方，未必只略高；河階兩題都能由舊層位置辨識。"
+    },
+    {
+      "senseId": "sea stack:isolated-rock-pillar-off-a-coast-shaped-by-erosion",
+      "batch": "2330",
+      "questionId": "sea-stack-isolated-rock-pillar-off-a-coast-shaped-by-erosion-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "海蝕柱與拱門的要點在於已分離獨立；首題中文移除「把連接岩沖斷」生硬表述。"
+    },
+    {
+      "senseId": "slot canyon:particularly-narrow-canyon-with-tall-sides",
+      "batch": "2330",
+      "questionId": "slot-canyon-particularly-narrow-canyon-with-tall-sides-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高壁、狹窄深槽與開闊高地反差明確；兩題為實景入光及地圖辨識。"
+    },
+    {
+      "senseId": "prairie pothole:shallow-glacial-depression-often-containing-a-wetland",
+      "batch": "2330",
+      "questionId": "prairie-pothole-shallow-glacial-depression-often-containing-a-wetland-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "核對冰河成因和季節性積水；首題把同一個窪地重複交代，改線索組合。"
+    },
+    {
+      "senseId": "box canyon:canyon-with-steep-walls-and-a-closed-upstream-end",
+      "batch": "2330",
+      "questionId": "box-canyon-canyon-with-steep-walls-and-a-closed-upstream-end-20261215-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "封住一端與狹槽峽谷的窄度不是同一分類；箱形峽谷題幹均有封閉端，調整 cloze 譯文。"
+    },
+    {
+      "senseId": "eroded bank:side-of-a-river-worn-away-by-water",
+      "batch": "2330",
+      "questionId": "eroded-bank-side-of-a-river-worn-away-by-water-20261215-2330",
+      "status": "hold",
+      "reason": "自由形容詞 + bank，只把已知河岸加「受侵蝕」修飾；可當河岸和侵蝕情境的例題，不必另立頭詞。"
+    },
+    {
+      "senseId": "watershed divide:boundary-separating-drainage-areas",
+      "batch": "2330",
+      "questionId": "watershed-divide-boundary-separating-drainage-areas-20261215-2330",
+      "status": "hold",
+      "reason": "與先前同義的 drainage divide 分水嶺同一地貌與水流分界，應附在該詞的變體／搭配下，不另立義項。"
+    },
+    {
+      "senseId": "come to a decision:reach-a-final-choice-after-consideration",
+      "batch": "0000",
+      "questionId": "come-to-a-decision-reach-a-final-choice-after-consideration-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M requesting more bids can plausibly precede choosing; distinguish no new bids and final selection."
+    },
+    {
+      "senseId": "a matter of opinion:something-depending-on-personal-judgment-rather-than-proof",
+      "batch": "0000",
+      "questionId": "a-matter-of-opinion-something-depending-on-personal-judgment-rather-than-proof-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Entertainment and color preference each subjective; M ruler reference falsely equates measurement with ruler, target clearly personal reaction."
+    },
+    {
+      "senseId": "put a question to:formally-ask-a-specific-person-a-question",
+      "batch": "0000",
+      "questionId": "put-a-question-to-formally-ask-a-specific-person-a-question-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M oral answer explicit; C a note can elicit reply, require speaking a question aloud."
+    },
+    {
+      "senseId": "shift the burden of proof:improperly-expect-someone-else-to-prove-or-disprove-ones-claim",
+      "batch": "0000",
+      "questionId": "shift-the-burden-of-proof-improperly-expect-someone-else-to-prove-or-disprove-ones-claim-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Asking opponents to disprove own claims versus supporting them; M Taiwanese avoid '幫你反證'."
+    },
+    {
+      "senseId": "redraw the boundaries:redefine-what-is-included-or-allowed",
+      "batch": "0000",
+      "questionId": "redraw-the-boundaries-redefine-what-is-included-or-allowed-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M altered coverage explicit; C could keep old limits without comparison to planned change."
+    },
+    {
+      "senseId": "by a narrow margin:win-or-lose-with-a-small-difference",
+      "batch": "0000",
+      "questionId": "by-a-narrow-margin-win-or-lose-with-a-small-difference-20261216-0000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both quantitative margins unambiguous; examples distinguish votes and race."
+    },
+    {
+      "senseId": "settle the matter:bring-a-disagreement-or-question-to-a-conclusion",
+      "batch": "0000",
+      "questionId": "settle-the-matter-bring-a-disagreement-or-question-to-a-conclusion-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Fence resolution and documentary comparison indicate bringing disagreement to an end; C Taiwanese 報告定案 unnatural."
+    },
+    {
+      "senseId": "under discussion:being-considered-or-debated",
+      "batch": "0000",
+      "questionId": "under-discussion-being-considered-or-debated-20261216-0000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both contexts pending adoption, not already approved; one answer supported."
+    },
+    {
+      "senseId": "entertain a motion:formally-accept-a-motion-for-consideration",
+      "batch": "0000",
+      "questionId": "entertain-a-motion-formally-accept-a-motion-for-consideration-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 'on changing' and C 'about offering' taught distinction from passing. M feedback awkward accepting agenda topic."
+    },
+    {
+      "senseId": "record a dissent:formally-note-that-a-member-disagrees",
+      "batch": "0000",
+      "questionId": "record-a-dissent-formally-note-that-a-member-disagrees-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A formal dissent need not mean casting a recorded vote. Remove that overstatement from first study translation."
+    },
+    {
+      "senseId": "a word of caution:short-warning-about-a-possible-problem",
+      "batch": "0000",
+      "questionId": "a-word-of-caution-short-warning-about-a-possible-problem-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Tray crack and residual heat imply safety warning; both correctly disambiguated. C feedback says instructor wants to heed heat, should be warning others."
+    },
+    {
+      "senseId": "take the chair:assume-responsibility-for-presiding-at-a-meeting",
+      "batch": "0000",
+      "questionId": "take-the-chair-assume-responsibility-for-presiding-at-a-meeting-20261216-0000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Absent moderator and handling agenda with speakers establish presiding, not reading past minutes."
+    },
+    {
+      "senseId": "all in favour:invite-supporters-to-indicate-approval",
+      "batch": "0000",
+      "questionId": "all-in-favour-invite-supporters-to-indicate-approval-20261216-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "All in favour asks for supporters; C signalled need not vocalize, and E '有人贊成嗎' less precise."
+    },
+    {
+      "senseId": "put it that way:describe-something-using-that-framing",
+      "batch": "0000",
+      "questionId": "put-it-that-way-describe-something-using-that-framing-20261216-0000",
+      "status": "hold",
+      "reason": "與既有 put it this way 同一表達框架；when you put it that way 是用法差異，宜補在既有用法，不另拆詞卡。"
+    },
+    {
+      "senseId": "the best seats in the house:the-most-desirable-seats-in-a-venue",
+      "batch": "0030",
+      "questionId": "the-best-seats-in-the-house-the-most-desirable-seats-in-a-venue-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a night at the movies:an-evening-spent-watching-a-film-at-a-cinema",
+      "batch": "0030",
+      "questionId": "a-night-at-the-movies-an-evening-spent-watching-a-film-at-a-cinema-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "show of support:action-that-expresses-support-publicly",
+      "batch": "0030",
+      "questionId": "show-of-support-action-that-expresses-support-publicly-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Two original feedback blocks were assigned to the opposite contexts."
+    },
+    {
+      "senseId": "an audio-described performance:performance-with-spoken-description-of-visual-action",
+      "batch": "0030",
+      "questionId": "an-audio-described-performance-performance-with-spoken-description-of-visual-action-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a signed performance:performance-with-sign-language-interpretation",
+      "batch": "0030",
+      "questionId": "a-signed-performance-performance-with-sign-language-interpretation-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a repeat screening:an-additional-showing-of-a-previously-screened-film",
+      "batch": "0030",
+      "questionId": "a-repeat-screening-an-additional-showing-of-a-previously-screened-film-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "an extended cut:longer-edited-version-of-a-film",
+      "batch": "0030",
+      "questionId": "an-extended-cut-longer-edited-version-of-a-film-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a public screening:showing-open-to-members-of-the-public",
+      "batch": "0030",
+      "questionId": "a-public-screening-showing-open-to-members-of-the-public-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a private viewing:viewing-by-invitation-or-appointment-rather-than-open-admission",
+      "batch": "0030",
+      "questionId": "a-private-viewing-viewing-by-invitation-or-appointment-rather-than-open-admission-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "screen out of competition:show-a-film-without-entering-it-for-festival-prizes",
+      "batch": "0030",
+      "questionId": "screen-out-of-competition-show-a-film-without-entering-it-for-festival-prizes-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a festival pass:pass-covering-entry-to-a-range-of-festival-events",
+      "batch": "0030",
+      "questionId": "a-festival-pass-pass-covering-entry-to-a-range-of-festival-events-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "get your money's worth:feel-that-the-experience-or-item-was-worth-the-price",
+      "batch": "0030",
+      "questionId": "get-your-money-s-worth-feel-that-the-experience-or-item-was-worth-the-price-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Two original feedback blocks were assigned to the opposite contexts."
+    },
+    {
+      "senseId": "a follow-up discussion:discussion-held-after-an-event-to-explore-it-further",
+      "batch": "0030",
+      "questionId": "a-follow-up-discussion-discussion-held-after-an-event-to-explore-it-further-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "without a break:continuously-without-a-rest-or-interruption",
+      "batch": "0030",
+      "questionId": "without-a-break-continuously-without-a-rest-or-interruption-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    },
+    {
+      "senseId": "a silent film:film-without-synchronised-spoken-dialogue",
+      "batch": "0030",
+      "questionId": "a-silent-film-film-without-synchronised-spoken-dialogue-20261216-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mode anchors, colloquial translation, or diagnostic cues corrected; stable option order and IDs."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "badlands:dry-strongly-eroded-land-with-sparse-vegetation",
+      "batch": "2330",
+      "reason": "缺核准來源；本次不收"
+    },
+    {
+      "senseId": "ravine:narrow-deep-valley-with-steep-sides",
+      "batch": "2330",
+      "reason": "缺核准來源；本次不收"
+    },
+    {
+      "senseId": "hilltop:top-of-a-hill",
+      "batch": "2330",
+      "reason": "缺核准來源；本次不收"
+    },
+    {
+      "senseId": "let me finish:ask-not-to-be-interrupted-before-completing-ones-point",
+      "batch": "0000",
+      "reason": "上游重複，不配題"
+    },
+    {
+      "senseId": "carry the motion:secure-enough-votes-for-a-formal-proposal-to-pass",
+      "batch": "0000",
+      "reason": "上游重複，不配題"
+    },
+    {
+      "senseId": "as you were saying:invite-a-speaker-to-resume-after-interruption",
+      "batch": "0000",
+      "reason": "上游重複，不配題"
+    },
+    {
+      "senseId": "raise a concern:bring-a-worry-up-for-discussion",
+      "batch": "0000",
+      "reason": "上游重複，不配題"
+    }
+  ],
+  "totals": {
+    "senses": 23499,
+    "heads": 20376,
+    "questions": 47486
+  },
+  "intake": 78,
+  "accepted": 73,
+  "hold": 5,
+  "tiers": {
+    "beginner": 26,
+    "intermediate": 22,
+    "advanced": 25
+  },
+  "amended": 62
+}
