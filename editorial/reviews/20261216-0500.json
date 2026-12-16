@@ -1,0 +1,682 @@
+{
+  "base": "638c298995a1070ea1d31e34ea7119989c293b46",
+  "freeze": "2026-12-16T05:00:00Z",
+  "counts": [
+    {
+      "batch": "0300",
+      "entryCommit": "e13bf7be97068ecbcba9e3ec8ea7754e27e3ebfc",
+      "questionCommit": "ae25bc337779f94a29b82497c0a71d73e1cce994",
+      "intake": 15,
+      "accepted": 14,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0500-01.json",
+        "editorial/questions/qa-approved-20261216-0500-01.json"
+      ]
+    },
+    {
+      "batch": "0330",
+      "entryCommit": "8d2eab2fed7cc44b4978a79dcd11b6cddcbeb5ce",
+      "questionCommit": "3f70399c0c8914c5b80a010035ca53d36e636ac8",
+      "intake": 20,
+      "accepted": 19,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0500-02.json",
+        "editorial/questions/qa-approved-20261216-0500-02.json"
+      ]
+    },
+    {
+      "batch": "0400",
+      "entryCommit": "134f7279108bcea37cadca5933e88004e8f11492",
+      "questionCommit": "f86c81fd7f11a965dbc88e8394573705f2acf67a",
+      "intake": 18,
+      "accepted": 18,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0500-03.json",
+        "editorial/questions/qa-approved-20261216-0500-03.json"
+      ]
+    },
+    {
+      "batch": "0430",
+      "entryCommit": "0bc1be5009d30aec99b25cf24c6586d0be6dfe0c",
+      "questionCommit": "42c5f8f3bdfc88b680e070e1853a890d35005046",
+      "intake": 22,
+      "accepted": 22,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0500-04.json",
+        "editorial/questions/qa-approved-20261216-0500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "stay for the whole thing:remain-until-an-event-ends",
+      "batch": "0300",
+      "questionId": "stay-for-the-whole-thing-remain-until-an-event-ends-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "移除直到的多餘片語，保留從開場至投票的完整時間線。"
+    },
+    {
+      "senseId": "at the back of the room:in-the-rear-part-of-a-room",
+      "batch": "0300",
+      "questionId": "at-the-back-of-the-room-in-the-rear-part-of-a-room-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原稿走過座位並不保證仍在室內；兩題補確定室內且在後方。"
+    },
+    {
+      "senseId": "free to get in:no-entry-fee",
+      "batch": "0300",
+      "questionId": "free-to-get-in-no-entry-fee-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字義題入口不收費仍可有限預約；補不須預約及名額可入場。"
+    },
+    {
+      "senseId": "sit wherever you like:choose-any-available-seat",
+      "batch": "0300",
+      "questionId": "sit-wherever-you-like-choose-any-available-seat-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沒編號仍可能接待員帶位；補沒有引導員、可直接自選。"
+    },
+    {
+      "senseId": "near-capacity crowd:audience-just-under-venue-limit",
+      "batch": "0300",
+      "questionId": "near-capacity-crowd-audience-just-under-venue-limit-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際入座比在售座位更能證明接近滿場；保留票未售完以排除 sellout。"
+    },
+    {
+      "senseId": "spillover room:additional-room-for-excess-attendance",
+      "batch": "0300",
+      "questionId": "spillover-room-additional-room-for-excess-attendance-20261216-0300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "備用會場轉播與其他三項區分成立，若既有 overflow room 同義，應視作同一概念的別稱。"
+    },
+    {
+      "senseId": "box office collection:pickup-of-booked-tickets-at-venue",
+      "batch": "0300",
+      "questionId": "box-office-collection-pickup-of-booked-tickets-at-venue-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "票先付款、到售票窗口領票；與郵寄、自印和現場付款明確區別；保留英式標籤。"
+    },
+    {
+      "senseId": "waive the admission fee:choose-not-to-charge-for-entry",
+      "batch": "0300",
+      "questionId": "waive-the-admission-fee-choose-not-to-charge-for-entry-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說明是免收原本的費用，與本來就免費區隔。"
+    },
+    {
+      "senseId": "on the door:available-for-purchase-at-the-entrance",
+      "batch": "0300",
+      "questionId": "on-the-door-available-for-purchase-at-the-entrance-20261216-0300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "偏英式的現場售票用語，但本批題目和已收 pay at the door 都練活動入口現場購買；保留變體參考，先不重複收題。"
+    },
+    {
+      "senseId": "interval drinks:drinks-served-during-a-performance-break",
+      "batch": "0300",
+      "questionId": "interval-drinks-drinks-served-during-a-performance-break-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩種中場場景語意成立，修第一題第一幕與中場休息重複。"
+    },
+    {
+      "senseId": "seating hold:seats-temporarily-withheld-from-sale",
+      "batch": "0300",
+      "questionId": "seating-hold-seats-temporarily-withheld-from-sale-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暫時不賣是狀態或措施，不是座位本身，修中文詞義。"
+    },
+    {
+      "senseId": "curtain speech:brief-stage-address-before-a-performance",
+      "batch": "0300",
+      "questionId": "curtain-speech-brief-stage-address-before-a-performance-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確實在開場前、觀眾面前單向致詞；不用將術語說成所有地區都限時使用。"
+    },
+    {
+      "senseId": "rehearsal call:scheduled-time-for-cast-to-report",
+      "batch": "0300",
+      "questionId": "rehearsal-call-scheduled-time-for-cast-to-report-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "配合場景把 8:30 用 at；中文不用生硬的『走新舞碼』。"
+    },
+    {
+      "senseId": "comps list:list-of-complimentary-admissions",
+      "batch": "0300",
+      "questionId": "comps-list-list-of-complimentary-admissions-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "領取的是免費票而不是『領座位』。"
+    },
+    {
+      "senseId": "paper the house:give-away-tickets-to-fill-a-theatre",
+      "batch": "0300",
+      "questionId": "paper-the-house-give-away-tickets-to-fill-a-theatre-20261216-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "送票目的是使觀眾席更滿，不見得真的全滿，修義項及長例句。"
+    },
+    {
+      "senseId": "tell me about yourself:invite-a-brief-self-introduction",
+      "batch": "0330",
+      "questionId": "tell-me-about-yourself-invite-a-brief-self-introduction-20261216-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Recreation question could follow other requests; add explicit invitation to introduce oneself."
+    },
+    {
+      "senseId": "try out for the team:seek-a-place-through-a-tryout",
+      "batch": "0330",
+      "questionId": "try-out-for-the-team-seek-a-place-through-a-tryout-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both selection settings require earning an open roster spot."
+    },
+    {
+      "senseId": "drop off an application:bring-a-completed-application-in-person",
+      "batch": "0330",
+      "questionId": "drop-off-an-application-bring-a-completed-application-in-person-20261216-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Handing over a completed form distinct from filling one; align Taiwanese 櫃檯."
+    },
+    {
+      "senseId": "fill out an application:complete-the-fields-of-an-application",
+      "batch": "0330",
+      "questionId": "fill-out-an-application-complete-the-fields-of-an-application-20261216-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Required fields distinguish completion from submitting or renewing; improve awkward a name in each field."
+    },
+    {
+      "senseId": "switch shifts:exchange-assigned-work-times",
+      "batch": "0330",
+      "questionId": "switch-shifts-exchange-assigned-work-times-20261216-0330",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與已收 swap shifts:exchange-assigned-shifts 都指跟同事互換已排班；不另建第二張卡。"
+    },
+    {
+      "senseId": "call out sick:notify-work-sickness-prevents-attendance",
+      "batch": "0330",
+      "questionId": "call-out-sick-notify-work-sickness-prevents-attendance-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Illness and inability unambiguous; standard US workplace usage."
+    },
+    {
+      "senseId": "walk-in interview:interview-without-a-booked-slot",
+      "batch": "0330",
+      "questionId": "walk-in-interview-interview-without-a-booked-slot-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Applicants, résumé and face-to-face/no advance reservation distinguish walk-in."
+    },
+    {
+      "senseId": "move to the next round:advance-to-a-later-selection-stage",
+      "batch": "0330",
+      "questionId": "move-to-the-next-round-advance-to-a-later-selection-stage-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both clearly advance after passed stage."
+    },
+    {
+      "senseId": "panel interview:interview-conducted-by-several-people",
+      "batch": "0330",
+      "questionId": "panel-interview-interview-conducted-by-several-people-20261216-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Group interview vs multiple interviewers clear; avoid awkward 的房裡 wording."
+    },
+    {
+      "senseId": "on-the-spot offer:employment-offer-made-immediately",
+      "batch": "0330",
+      "questionId": "on-the-spot-offer-employment-offer-made-immediately-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Offer at interview/audition timing explicit; C grammar an leaks consonant distractors; apply no article changes because options stable."
+    },
+    {
+      "senseId": "withdraw an application:formally-remove-yourself-from-consideration",
+      "batch": "0330",
+      "questionId": "withdraw-an-application-formally-remove-yourself-from-consideration-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Explicit removal from consideration and other job distinguish withdrawals."
+    },
+    {
+      "senseId": "trial shift:short-work-period-to-assess-fit",
+      "batch": "0330",
+      "questionId": "trial-shift-short-work-period-to-assess-fit-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Short work assessment is not regular weekly shift; E C word crew context covered."
+    },
+    {
+      "senseId": "take-home assignment:task-to-complete-outside-the-interview",
+      "batch": "0330",
+      "questionId": "take-home-assignment-task-to-complete-outside-the-interview-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "At-home/asynchronous specific assignment contrasted with live activity."
+    },
+    {
+      "senseId": "keep an application on file:retain-application-for-future-reference",
+      "batch": "0330",
+      "questionId": "keep-an-application-on-file-retain-application-for-future-reference-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Application preserved as future reference rather than offer/delete."
+    },
+    {
+      "senseId": "backfill a role:replace-a-worker-who-left-a-position",
+      "batch": "0330",
+      "questionId": "backfill-a-role-replace-a-worker-who-left-a-position-20261216-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C blank originally consumes indefinite article before left vacant; make original vacancy explicit."
+    },
+    {
+      "senseId": "salary band:defined-pay-range-for-a-job-grade",
+      "batch": "0330",
+      "questionId": "salary-band-defined-pay-range-for-a-job-grade-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Min-max job-grade salary is range; not rate/bonus."
+    },
+    {
+      "senseId": "title inflation:job-titles-sound-more-senior-than-duties",
+      "batch": "0330",
+      "questionId": "title-inflation-job-titles-sound-more-senior-than-duties-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Title enhancement without new responsibilities explicitly in both."
+    },
+    {
+      "senseId": "time to fill:time-from-opening-a-role-to-its-acceptance",
+      "batch": "0330",
+      "questionId": "time-to-fill-time-from-opening-a-role-to-its-acceptance-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Operational start and end definition clear; report metric is count of elapsed days, not just interview duration."
+    },
+    {
+      "senseId": "internal mobility:movement-to-other-roles-within-an-employer",
+      "batch": "0330",
+      "questionId": "internal-mobility-movement-to-other-roles-within-an-employer-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Transfers within same employer are distinct from turnover or hiring."
+    },
+    {
+      "senseId": "clawback clause:contract-term-requiring-return-of-pay",
+      "batch": "0330",
+      "questionId": "clawback-clause-contract-term-requiring-return-of-pay-20261216-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Returning already-paid money vs eligibility or payment dates well distinguished."
+    },
+    {
+      "senseId": "do you need a hand:offer-practical-help-informally",
+      "batch": "0400",
+      "questionId": "do-you-need-a-hand-offer-practical-help-informally-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "ask before helping:check-whether-help-is-wanted",
+      "batch": "0400",
+      "questionId": "ask-before-helping-check-whether-help-is-wanted-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "is there another way in:ask-about-an-alternative-entrance",
+      "batch": "0400",
+      "questionId": "is-there-another-way-in-ask-about-an-alternative-entrance-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "face me when you speak:ask-speaker-to-turn-toward-listener",
+      "batch": "0400",
+      "questionId": "face-me-when-you-speak-ask-speaker-to-turn-toward-listener-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "speak one at a time:take-turns-speaking-without-overlap",
+      "batch": "0400",
+      "questionId": "speak-one-at-a-time-take-turns-speaking-without-overlap-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Possible semantic duplication with earlier take turns/speaking or talk over each other materials; these are related but not identical, so no hold without actual identical prior teaching."
+    },
+    {
+      "senseId": "visual queue display:screen-showing-queue-status",
+      "batch": "0400",
+      "questionId": "visual-queue-display-screen-showing-queue-status-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "quiet waiting area:lower-noise-space-for-waiting",
+      "batch": "0400",
+      "questionId": "quiet-waiting-area-lower-noise-space-for-waiting-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "clear floor space:unobstructed-floor-area-for-approach-or-use",
+      "batch": "0400",
+      "questionId": "clear-floor-space-unobstructed-floor-area-for-approach-or-use-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Clear floor space is on the ground before the control panel, not knee clearance."
+    },
+    {
+      "senseId": "power-assisted door:door-that-uses-power-to-help-opening",
+      "batch": "0400",
+      "questionId": "power-assisted-door-door-that-uses-power-to-help-opening-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Motor supports pushing; do not define power-assisted by a fully automatic door."
+    },
+    {
+      "senseId": "two-way intercom:system-for-speaking-and-listening-in-both-directions",
+      "batch": "0400",
+      "questionId": "two-way-intercom-system-for-speaking-and-listening-in-both-directions-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Physical answer through the same unit excludes visual and one-way alternatives."
+    },
+    {
+      "senseId": "sightline obstruction:object-blocking-the-view-from-a-seat",
+      "batch": "0400",
+      "questionId": "sightline-obstruction-object-blocking-the-view-from-a-seat-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "vertical platform lift:powered-platform-moving-a-person-straight-up-or-down",
+      "batch": "0400",
+      "questionId": "vertical-platform-lift-powered-platform-moving-a-person-straight-up-or-down-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "reach range:reachable-distance-or-height-for-operating-controls",
+      "batch": "0400",
+      "questionId": "reach-range-reachable-distance-or-height-for-operating-controls-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "knee clearance:space-under-a-surface-for-a-seated-persons-knees",
+      "batch": "0400",
+      "questionId": "knee-clearance-space-under-a-surface-for-a-seated-persons-knees-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Knees fitting directly below the work surface, not merely an empty approach."
+    },
+    {
+      "senseId": "call button:button-used-to-summon-help-or-service",
+      "batch": "0400",
+      "questionId": "call-button-button-used-to-summon-help-or-service-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "captioning device:personal-screen-showing-captions",
+      "batch": "0400",
+      "questionId": "captioning-device-personal-screen-showing-captions-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "communication board:display-of-pictures-or-words-used-to-express-needs",
+      "batch": "0400",
+      "questionId": "communication-board-display-of-pictures-or-words-used-to-express-needs-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Use a symbol on the board, not a separate card; feedback matched to actual prompts."
+    },
+    {
+      "senseId": "assistance point:designated-location-for-getting-help",
+      "batch": "0400",
+      "questionId": "assistance-point-designated-location-for-getting-help-20261216-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwan Mandarin or prompt precision; checked both examples and both modes."
+    },
+    {
+      "senseId": "go to the wrong classroom:arrive-at-a-classroom-other-than-the-expected-one",
+      "batch": "0430",
+      "questionId": "go-to-the-wrong-classroom-arrive-at-a-classroom-other-than-the-expected-one-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "近名課程進錯教室；兩題均有地點而非出勤或作業線索。"
+    },
+    {
+      "senseId": "be one credit short:need-one-more-academic-credit",
+      "batch": "0430",
+      "questionId": "be-one-credit-short-need-one-more-academic-credit-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "17 對 18 清楚；填空明示原本剛好達標。"
+    },
+    {
+      "senseId": "fill in the date:write-the-date-in-a-blank-field",
+      "batch": "0430",
+      "questionId": "fill-in-the-date-write-the-date-in-a-blank-field-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "日期欄要求日期而非簽名簡寫；兩題用途不同。"
+    },
+    {
+      "senseId": "switch lab sections:move-to-another-scheduled-lab-of-the-same-course",
+      "batch": "0430",
+      "questionId": "switch-lab-sections-move-to-another-scheduled-lab-of-the-same-course-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一門課換實驗班；改用美式 lab 與自然中譯。"
+    },
+    {
+      "senseId": "move up the waitlist:gain-a-higher-priority-position-on-a-waitlist",
+      "batch": "0430",
+      "questionId": "move-up-the-waitlist-gain-a-higher-priority-position-on-a-waitlist-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "候補順位前進不是正式加選；中譯更簡潔。"
+    },
+    {
+      "senseId": "add code:code-giving-permission-to-enroll-in-a-class",
+      "batch": "0430",
+      "questionId": "add-code-code-giving-permission-to-enroll-in-a-class-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "授課教師加選授權清楚；消除冠詞直接洩題。"
+    },
+    {
+      "senseId": "late add petition:formal-request-to-enroll-after-the-add-deadline",
+      "batch": "0430",
+      "questionId": "late-add-petition-formal-request-to-enroll-after-the-add-deadline-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "加選截止後的例外申請，不是退選或免學費。"
+    },
+    {
+      "senseId": "audit a course:attend-a-class-without-degree-credit",
+      "batch": "0430",
+      "questionId": "audit-a-course-attend-a-class-without-degree-credit-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有出席但不拿學分，與考試取學分區分。"
+    },
+    {
+      "senseId": "unofficial transcript:unverified-copy-of-a-student-academic-record",
+      "batch": "0430",
+      "questionId": "unofficial-transcript-unverified-copy-of-a-student-academic-record-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示文件沒有正式認證，排除雖不需要認證卻仍主動提供認證的答案。"
+    },
+    {
+      "senseId": "cross-listed course:one-course-listed-under-multiple-subject-codes",
+      "batch": "0430",
+      "questionId": "cross-listed-course-one-course-listed-under-multiple-subject-codes-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一堂課有兩個科目代碼，不是雙主修或先修；潤飾譯文。"
+    },
+    {
+      "senseId": "course equivalency:determination-that-one-course-matches-another",
+      "batch": "0430",
+      "questionId": "course-equivalency-determination-that-one-course-matches-another-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "比對先前修習與本校課程的等同性，非替代核准；潤飾約定用語。"
+    },
+    {
+      "senseId": "prerequisite waiver:permission-to-enroll-without-a-usual-prerequisite",
+      "batch": "0430",
+      "questionId": "prerequisite-waiver-permission-to-enroll-without-a-usual-prerequisite-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "因先修資格而核准入班，不是免學費、取消或出勤問題。"
+    },
+    {
+      "senseId": "credit overload:registration-above-the-normal-credit-limit",
+      "batch": "0430",
+      "questionId": "credit-overload-registration-above-the-normal-credit-limit-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "數字與一般上限直接對照；不混淆撞堂。"
+    },
+    {
+      "senseId": "catalog year:reference-year-of-the-catalog-governing-degree-requirements",
+      "batch": "0430",
+      "questionId": "catalog-year-reference-year-of-the-catalog-governing-degree-requirements-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "適用規章年度而非預計畢業時間；前後比較保留。"
+    },
+    {
+      "senseId": "course substitution:permission-to-use-one-course-in-place-of-a-required-course",
+      "batch": "0430",
+      "questionId": "course-substitution-permission-to-use-one-course-in-place-of-a-required-course-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "准以指定的不同課程替代，不是宣告兩課實質等同或免先修。"
+    },
+    {
+      "senseId": "credit by examination:academic-credit-earned-by-passing-an-assessment",
+      "batch": "0430",
+      "questionId": "credit-by-examination-academic-credit-earned-by-passing-an-assessment-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "通過測驗獲學分，有別於旁聽與出席；修正題幹搭配。"
+    },
+    {
+      "senseId": "transcript hold:restriction-that-blocks-release-of-a-transcript",
+      "batch": "0430",
+      "questionId": "transcript-hold-restriction-that-blocks-release-of-a-transcript-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補上仍可加選新課的直接對比，而非只是維持已選課。"
+    },
+    {
+      "senseId": "time conflict override:permission-to-register-despite-overlapping-class-times",
+      "batch": "0430",
+      "questionId": "time-conflict-override-permission-to-register-despite-overlapping-class-times-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "重疊時段而非超修學分，兩題各有明確線索。"
+    },
+    {
+      "senseId": "charge it to my student account:ask-for-a-charge-on-campus-billing-account",
+      "batch": "0430",
+      "questionId": "charge-it-to-my-student-account-ask-for-a-charge-on-campus-billing-account-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示後續由學生帳戶請款，而非籠統延後付款。"
+    },
+    {
+      "senseId": "miss the registration window:fail-to-register-during-the-open-period",
+      "batch": "0430",
+      "questionId": "miss-the-registration-window-fail-to-register-during-the-open-period-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "超過開放期限而非退選；保留各題獨立時間線索。"
+    },
+    {
+      "senseId": "academic standing:formal-status-based-on-academic-progress",
+      "batch": "0430",
+      "questionId": "academic-standing-formal-status-based-on-academic-progress-20261216-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "調整「恢復學業狀態」為「改善學業狀態」。"
+    },
+    {
+      "senseId": "registration hold:temporary-restriction-blocking-enrollment",
+      "batch": "0430",
+      "questionId": "registration-hold-temporary-restriction-blocking-enrollment-20261216-0430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "系統禁止新選課而非限制核發成績單；兩題均明示作用。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "batch": "0430",
+      "reason": "題庫線未出題：固定顯示小寫 I，待能保留詞義鍵又正確顯示。"
+    },
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "batch": "0130",
+      "reason": "前輪未解的舊題選項相容性阻擋，本輪不混入。"
+    }
+  ],
+  "intake": 75,
+  "accepted": 73,
+  "hold": 2,
+  "amended": 47,
+  "tiers": {
+    "beginner": 21,
+    "intermediate": 27,
+    "advanced": 25
+  },
+  "totals": {
+    "senses": 23644,
+    "heads": 20521,
+    "questions": 47776
+  }
+}
