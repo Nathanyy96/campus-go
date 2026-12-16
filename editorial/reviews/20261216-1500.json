@@ -1,0 +1,756 @@
+{
+  "base": "e4b94658df58ca0051a9594a114e0508fdf85190",
+  "freeze": "2026-12-16T15:00:00Z",
+  "counts": [
+    {
+      "batch": "1300",
+      "entryCommit": "df66291334d8fe4f15f0c3c79ccef610f99798aa",
+      "questionCommit": "1ce72a75c92eaba1ae09a39be5c7da682ead9d9c",
+      "intake": 19,
+      "accepted": 19,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1500-01.json",
+        "editorial/questions/qa-approved-20261216-1500-01.json"
+      ]
+    },
+    {
+      "batch": "1330",
+      "entryCommit": "f10ee2231b6ecec99c4eb0f52c5fa9311f90dd15",
+      "questionCommit": "1df13157750704009a3e5a668b8786ace881e9d6",
+      "intake": 21,
+      "accepted": 21,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1500-02.json",
+        "editorial/questions/qa-approved-20261216-1500-02.json"
+      ]
+    },
+    {
+      "batch": "1400",
+      "entryCommit": "cbaca529bfcaf9333be1b038e0212b98505eb01a",
+      "questionCommit": "796b15b7b0c0937886b8605d5c323d4e94a31366",
+      "intake": 21,
+      "accepted": 21,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1500-03.json",
+        "editorial/questions/qa-approved-20261216-1500-03.json"
+      ]
+    },
+    {
+      "batch": "1430",
+      "entryCommit": "78983a10ffaf86325e60a8567634a906a2cbac6a",
+      "questionCommit": "f2eea8e627b69f0c17ee6635d52f888f579048e5",
+      "intake": 23,
+      "accepted": 23,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1500-04.json",
+        "editorial/questions/qa-approved-20261216-1500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "music folder:folder-for-sheet-music",
+      "batch": "1300",
+      "questionId": "music-folder-folder-for-sheet-music-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題分寫出門帶譜與排練後收納，刪除第二題未提到的包包。"
+    },
+    {
+      "senseId": "practice track:recording-for-rehearsal",
+      "batch": "1300",
+      "questionId": "practice-track-recording-for-rehearsal-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "觀眾錄音也可能用來排練，補上樂團事先專做練習用。"
+    },
+    {
+      "senseId": "concert dress:required-performance-clothing",
+      "batch": "1300",
+      "questionId": "concert-dress-required-performance-clothing-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "服裝規定不是特指 dress 洋裝；把中文語序改成自然敘述。"
+    },
+    {
+      "senseId": "warm-up song:song-for-warming-up-the-voice",
+      "batch": "1300",
+      "questionId": "warm-up-song-song-for-warming-up-the-voice-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在排練先開嗓，不是節目開場暖場；修英文 get their voice moving。"
+    },
+    {
+      "senseId": "voice part:assigned-singing-line",
+      "batch": "1300",
+      "questionId": "voice-part-assigned-singing-line-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高低聲部和同曲不同旋律皆可辨識；台灣中文『較低的聲部』比『搭配它的較低旋律』自然。"
+    },
+    {
+      "senseId": "section leader:leader-of-a-musical-section",
+      "batch": "1300",
+      "questionId": "section-leader-leader-of-a-musical-section-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題女低音錯項說成男高音，依兩題聲部區分。"
+    },
+    {
+      "senseId": "choir loft:raised-church-choir-seating",
+      "batch": "1300",
+      "questionId": "choir-loft-raised-church-choir-seating-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "抬頭和下方長椅確認是樓座、不是座椅；台灣中文避免『合唱席樓座』重疊。"
+    },
+    {
+      "senseId": "sight singing:read-and-sing-unfamiliar-melody",
+      "batch": "1300",
+      "questionId": "sight-singing-read-and-sing-unfamiliar-melody-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "新譜未先學唱與錄音明確，非聽音或背譜；改善陌生旋律的量詞。"
+    },
+    {
+      "senseId": "breath mark:notation-where-to-breathe",
+      "batch": "1300",
+      "questionId": "breath-mark-notation-where-to-breathe-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "五線譜上的換氣位置與小節分隔及速度、強弱不同；修譯文疊句。"
+    },
+    {
+      "senseId": "pickup measure:incomplete-measure-before-first-full-bar",
+      "batch": "1300",
+      "questionId": "pickup-measure-incomplete-measure-before-first-full-bar-20261216-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "都以發聲的弱起小節和中性的預備數拍對比，第二題八分音符不補額外小節拍值理論。"
+    },
+    {
+      "senseId": "vowel matching:matching-vowels-across-singers",
+      "batch": "1300",
+      "questionId": "vowel-matching-matching-vowels-across-singers-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都是統一母音，不能把發音調整寫成指揮親自改每個人的聲音。"
+    },
+    {
+      "senseId": "choral blend:matching-sound-across-singers",
+      "batch": "1300",
+      "questionId": "choral-blend-matching-sound-across-singers-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字義題未說音高正確；錯項理由不要發明資訊。"
+    },
+    {
+      "senseId": "diction drill:practice-for-clear-pronunciation",
+      "batch": "1300",
+      "questionId": "diction-drill-practice-for-clear-pronunciation-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題咬字動作清楚，統一稱念、合唱團員。"
+    },
+    {
+      "senseId": "phrase shaping:expressive-contour-of-a-musical-phrase",
+      "batch": "1300",
+      "questionId": "phrase-shaping-expressive-contour-of-a-musical-phrase-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字義題解析稱速度和音符不變，改實際線索，避免未在題幹出現的條件。"
+    },
+    {
+      "senseId": "piano reduction:larger-score-adapted-for-piano",
+      "batch": "1300",
+      "questionId": "piano-reduction-larger-score-adapted-for-piano-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "大家跟著鋼琴伴奏排練，鋼琴家讀的是縮譜；修『跟著縮譜唱』。"
+    },
+    {
+      "senseId": "mouth the words:form-the-words-without-sound",
+      "batch": "1300",
+      "questionId": "mouth-the-words-form-the-words-without-sound-20261216-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修『坐坐』錯字，並區分無聲做嘴形與可聽見的耳語。"
+    },
+    {
+      "senseId": "hit the high notes:reach-high-pitches-in-song",
+      "batch": "1300",
+      "questionId": "hit-the-high-notes-reach-high-pitches-in-song-20261216-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "高音與音量區分清楚；兩個語境均可唯一作答。"
+    },
+    {
+      "senseId": "sing your heart out:sing-with-enthusiasm",
+      "batch": "1300",
+      "questionId": "sing-your-heart-out-sing-with-enthusiasm-20261216-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "卡拉 OK 和聚會皆明示不評分、要把感情放開唱；不必改 sound 或技巧。"
+    },
+    {
+      "senseId": "carry a tune:have-accurate-singing-pitch",
+      "batch": "1300",
+      "questionId": "carry-a-tune-have-accurate-singing-pitch-20261216-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "唱整段有相對音高不是更大聲；作為能力與歌喉音量對比。"
+    },
+    {
+      "senseId": "stretch needle:machine-needle-for-stretch-fabric",
+      "batch": "1330",
+      "questionId": "stretch-needle-machine-needle-for-stretch-fabric-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高彈性布與厚牛仔布用針分工；修正跳針主詞與泳裝題理由。"
+    },
+    {
+      "senseId": "tailor's tack:removable-thread-position-mark",
+      "batch": "1330",
+      "questionId": "tailor-s-tack-removable-thread-position-mark-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩層布上的可拆線記號，不是永久墨水標記或表面加固線；明示鬆線。"
+    },
+    {
+      "senseId": "seam roll:cylindrical-pad-for-pressing-seams",
+      "batch": "1330",
+      "questionId": "seam-roll-cylindrical-pad-for-pressing-seams-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓柱長熨墊用在窄袖管，不同於曲面熨墊與隔熱布。"
+    },
+    {
+      "senseId": "button card:card-holding-a-set-of-buttons",
+      "batch": "1330",
+      "questionId": "button-card-card-holding-a-set-of-buttons-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定出售的整組鈕扣紙卡與收散裝鈕扣的鐵盒分開。"
+    },
+    {
+      "senseId": "needle book:paged-case-for-sewing-needles",
+      "batch": "1330",
+      "questionId": "needle-book-paged-case-for-sewing-needles-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內頁插針，非縫紉說明手冊；修正針眼措辭。"
+    },
+    {
+      "senseId": "thread catcher:small-container-for-thread-scraps",
+      "batch": "1330",
+      "questionId": "thread-catcher-small-container-for-thread-scraps-20261216-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "放剪下線頭的容器，與亂線團及線軸架不同。"
+    },
+    {
+      "senseId": "pocket facing:fabric-finishing-a-pocket-opening",
+      "batch": "1330",
+      "questionId": "pocket-facing-fabric-finishing-a-pocket-opening-20261216-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "貼邊整理開口，不是袋身，也不是袖裡或下擺摺份。"
+    },
+    {
+      "senseId": "bobbin winding:winding-thread-onto-a-bobbin",
+      "batch": "1330",
+      "questionId": "bobbin-winding-winding-thread-onto-a-bobbin-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "過程而非導線動作或既有 bobbin winder 裝置；不假設在底部直接繞線。"
+    },
+    {
+      "senseId": "spool cap:cap-holding-needle-thread-spool",
+      "batch": "1330",
+      "questionId": "spool-cap-cap-holding-needle-thread-spool-20261216-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "固定整個上線線軸，導線器只引導線。"
+    },
+    {
+      "senseId": "thread nest:tangle-of-machine-sewing-thread",
+      "batch": "1330",
+      "questionId": "thread-nest-tangle-of-machine-sewing-thread-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "線纏成團是結果而不是收集袋；補常見 bird’s nest 別稱，不另拆詞。"
+    },
+    {
+      "senseId": "overcast stitch:stitch-over-a-raw-fabric-edge",
+      "batch": "1330",
+      "questionId": "overcast-stitch-stitch-over-a-raw-fabric-edge-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "線跨過布邊防散，與直線、疏縫及回針不同。"
+    },
+    {
+      "senseId": "fusible fleece:adhesive-backed-padding-for-fabric",
+      "batch": "1330",
+      "questionId": "fusible-fleece-adhesive-backed-padding-for-fabric-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確描述可熨燙固定在反面、同時提供厚度的材質，與單純裡布或下擺熨黏帶不同。"
+    },
+    {
+      "senseId": "button tin:metal-container-for-buttons",
+      "batch": "1330",
+      "questionId": "button-tin-metal-container-for-buttons-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "定義保留金屬材質，才能與鈕扣紙卡對比。"
+    },
+    {
+      "senseId": "rag bag:bag-for-storing-discarded-cloth",
+      "batch": "1330",
+      "questionId": "rag-bag-bag-for-storing-discarded-cloth-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "收舊布再用，並非特定回收流程；與待洗衣籃、衣物防塵袋分開。"
+    },
+    {
+      "senseId": "sewing machine cover:dust-cover-for-a-sewing-machine",
+      "batch": "1330",
+      "questionId": "sewing-machine-cover-dust-cover-for-a-sewing-machine-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示套住留在桌上整台機器，修正選項理由引用未出現線索。"
+    },
+    {
+      "senseId": "iron rest:heat-safe-support-for-an-iron",
+      "batch": "1330",
+      "questionId": "iron-rest-heat-safe-support-for-an-iron-20261216-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "暫放熱熨斗的末端托架，不是熨布支撐或衣架。"
+    },
+    {
+      "senseId": "ironing mat:flat-base-for-ironing",
+      "batch": "1330",
+      "questionId": "ironing-mat-flat-base-for-ironing-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "底墊在衣物下，隔燙布在衣物上；不把僅填空題的收捲線索移到詞義題。"
+    },
+    {
+      "senseId": "laundry marker:wash-resistant-pen-for-cloth",
+      "batch": "1330",
+      "questionId": "laundry-marker-wash-resistant-pen-for-cloth-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "耐反覆水洗，不是暫時粉筆記號；洗後仍能辨讀。"
+    },
+    {
+      "senseId": "spool rack:rack-for-storing-thread-spools",
+      "batch": "1330",
+      "questionId": "spool-rack-rack-for-storing-thread-spools-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多捲線的架子，非單個線軸固定帽。"
+    },
+    {
+      "senseId": "sewing machine pedal:foot-control-for-a-sewing-machine",
+      "batch": "1330",
+      "questionId": "sewing-machine-pedal-foot-control-for-a-sewing-machine-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "腳踩車縫速度控制，不是壓布腳；調整減輕踩踏的語意。"
+    },
+    {
+      "senseId": "pattern envelope:paper-container-for-sewing-patterns",
+      "batch": "1330",
+      "questionId": "pattern-envelope-paper-container-for-sewing-patterns-20261216-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留紙型與說明的信封，不是裝成品、縫紉手冊或布料樣本。"
+    },
+    {
+      "senseId": "paint rag:cloth-for-wiping-paint",
+      "batch": "1400",
+      "questionId": "paint-rag-cloth-for-wiping-paint-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "watercolor set:collection-of-watercolor-colors",
+      "batch": "1400",
+      "questionId": "watercolor-set-collection-of-watercolor-colors-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "brush tip:end-of-paintbrush-bristles",
+      "batch": "1400",
+      "questionId": "brush-tip-end-of-paintbrush-bristles-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "paint tube cap:closure-for-a-tube-of-paint",
+      "batch": "1400",
+      "questionId": "paint-tube-cap-closure-for-a-tube-of-paint-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "squeeze out paint:press-paint-out-of-a-tube",
+      "batch": "1400",
+      "questionId": "squeeze-out-paint-press-paint-out-of-a-tube-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "color mixing chart:guide-to-results-of-mixing-colors",
+      "batch": "1400",
+      "questionId": "color-mixing-chart-guide-to-results-of-mixing-colors-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "palette well:small-recess-for-holding-paint",
+      "batch": "1400",
+      "questionId": "palette-well-small-recess-for-holding-paint-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A built-in well contrasted with a removable solid pigment pan."
+    },
+    {
+      "senseId": "watercolor pan:small-container-of-solid-watercolor",
+      "batch": "1400",
+      "questionId": "watercolor-pan-small-container-of-solid-watercolor-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pan is a removable paint-containing insert, not any recess where paint dries."
+    },
+    {
+      "senseId": "paint puddle:small-pool-of-liquid-paint",
+      "batch": "1400",
+      "questionId": "paint-puddle-small-pool-of-liquid-paint-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "watercolor block:multiple-edge-glued-watercolor-pad",
+      "batch": "1400",
+      "questionId": "watercolor-block-multiple-edge-glued-watercolor-pad-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Multiple glued sides, not an absolute requirement that all four sides are sealed."
+    },
+    {
+      "senseId": "hot-pressed paper:smooth-watercolor-paper",
+      "batch": "1400",
+      "questionId": "hot-pressed-paper-smooth-watercolor-paper-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "stretched paper:watercolor-paper-prepared-to-lie-flat",
+      "batch": "1400",
+      "questionId": "stretched-paper-watercolor-paper-prepared-to-lie-flat-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "granulating pigment:pigment-that-shows-grain-in-a-wash",
+      "batch": "1400",
+      "questionId": "granulating-pigment-pigment-that-shows-grain-in-a-wash-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit natural pigment granulation without added medium."
+    },
+    {
+      "senseId": "watercolor backrun:wet-water-flow-mark-in-drying-wash",
+      "batch": "1400",
+      "questionId": "watercolor-backrun-wet-water-flow-mark-in-drying-wash-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "soften an edge:make-a-color-boundary-less-sharp",
+      "batch": "1400",
+      "questionId": "soften-an-edge-make-a-color-boundary-less-sharp-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "lift out color:remove-some-color-from-a-wash",
+      "batch": "1400",
+      "questionId": "lift-out-color-remove-some-color-from-a-wash-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "travel palette:portable-palette-for-painting-away",
+      "batch": "1400",
+      "questionId": "travel-palette-portable-palette-for-painting-away-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "mixing surface:flat-area-to-combine-paint",
+      "batch": "1400",
+      "questionId": "mixing-surface-flat-area-to-combine-paint-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both study examples and modes reviewed; improved Taiwanese wording or clue while preserving ordered choice labels."
+    },
+    {
+      "senseId": "mop brush:soft-full-brush-for-broad-washes",
+      "batch": "1400",
+      "questionId": "mop-brush-soft-full-brush-for-broad-washes-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Round head cue actually present, so fan brush and rigger are distinguishable."
+    },
+    {
+      "senseId": "rigger brush:long-fine-brush-for-thin-lines",
+      "batch": "1400",
+      "questionId": "rigger-brush-long-fine-brush-for-thin-lines-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Long fine bristles plus narrow point distinguish rigger from other long-haired brushes."
+    },
+    {
+      "senseId": "granulation medium:additive-to-encourage-pigment-grain",
+      "batch": "1400",
+      "questionId": "granulation-medium-additive-to-encourage-pigment-grain-20261216-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specify purpose-made additive and same pigment; could otherwise be water or additional granulating pigment."
+    },
+    {
+      "senseId": "project table:table-for-showing-project",
+      "batch": "1430",
+      "questionId": "project-table-table-for-showing-project-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Horizontal table for project display; separate from upright board and attached model base. Continue excluding upstream demo table."
+    },
+    {
+      "senseId": "display board:board-for-presenting-information",
+      "batch": "1430",
+      "questionId": "display-board-board-for-presenting-information-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Viewing sheets pinned or clipped vertically excludes paper poster or caption."
+    },
+    {
+      "senseId": "project title:name-of-a-project",
+      "batch": "1430",
+      "questionId": "project-title-name-of-a-project-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Names project vs its summary, caption or number."
+    },
+    {
+      "senseId": "project partner:person-working-on-the-same-project",
+      "batch": "1430",
+      "questionId": "project-partner-person-working-on-the-same-project-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Collaborating fellow student vs teachers or judges, who could also collaborate without peer cue."
+    },
+    {
+      "senseId": "project logbook:chronological-notebook-of-project-work",
+      "batch": "1430",
+      "questionId": "project-logbook-chronological-notebook-of-project-work-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A project logbook can contain photos; distinguish a text-based notebook from dedicated photo record."
+    },
+    {
+      "senseId": "poster session:event-for-presenting-posters",
+      "batch": "1430",
+      "questionId": "poster-session-event-for-presenting-posters-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Poster presentations can also be scored; exclude formal judging at those times."
+    },
+    {
+      "senseId": "project abstract:short-summary-of-a-project",
+      "batch": "1430",
+      "questionId": "project-abstract-short-summary-of-a-project-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "One paragraph main method and result, not title or chronology."
+    },
+    {
+      "senseId": "science fair entry:project-submitted-to-a-science-fair",
+      "batch": "1430",
+      "questionId": "science-fair-entry-project-submitted-to-a-science-fair-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Whole submitted competition project is larger than title/ID or material."
+    },
+    {
+      "senseId": "photo caption:text-explaining-a-photograph",
+      "batch": "1430",
+      "questionId": "photo-caption-text-explaining-a-photograph-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Text beneath a single image is not time-sequenced photos or abstract."
+    },
+    {
+      "senseId": "judging round:one-stage-of-judging",
+      "batch": "1430",
+      "questionId": "judging-round-one-stage-of-judging-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "People can score posters during presentations; establish independently scheduled formal scoring."
+    },
+    {
+      "senseId": "measurement uncertainty:estimated-dispersion-of-measurement-values",
+      "batch": "1430",
+      "questionId": "measurement-uncertainty-estimated-dispersion-of-measurement-values-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Dimensioned quantity and coverage level evaluate uncertainty, not observed point or cause."
+    },
+    {
+      "senseId": "source of error:factor-that-affects-measurement-accuracy",
+      "batch": "1430",
+      "questionId": "source-of-error-factor-that-affects-measurement-accuracy-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Specific leak/clip cause, not measured reading or trial."
+    },
+    {
+      "senseId": "control trial:reference-run-for-comparison",
+      "batch": "1430",
+      "questionId": "control-trial-reference-run-for-comparison-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "First baseline run clarifies it is not repeating earlier work under same settings."
+    },
+    {
+      "senseId": "data point:value-recorded-by-one-observation",
+      "batch": "1430",
+      "questionId": "data-point-value-recorded-by-one-observation-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Individual observed temperature or 9.4 reading is not sample or entire run."
+    },
+    {
+      "senseId": "uncontrolled variable:factor-not-controlled-in-an-investigation",
+      "batch": "1430",
+      "questionId": "uncontrolled-variable-factor-not-controlled-in-an-investigation-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Humidity and daylight change outside control; Taiwan wording avoid photography meaning of exposure."
+    },
+    {
+      "senseId": "procedural deviation:departure-from-planned-procedure",
+      "batch": "1430",
+      "questionId": "procedural-deviation-departure-from-planned-procedure-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Early reading or extra rinse departs from an articulated protocol."
+    },
+    {
+      "senseId": "model base:supporting-platform-for-a-model",
+      "batch": "1430",
+      "questionId": "model-base-supporting-platform-for-a-model-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Bottom piece physically part of model, not table or board."
+    },
+    {
+      "senseId": "entry number:number-identifying-a-competition-entry",
+      "batch": "1430",
+      "questionId": "entry-number-number-identifying-a-competition-entry-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Numeric reference identifies registration and supports distinguishing two same titles."
+    },
+    {
+      "senseId": "poster printout:printed-paper-copy-of-a-poster",
+      "batch": "1430",
+      "questionId": "poster-printout-printed-paper-copy-of-a-poster-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Material result from printing, not substrate board or collection of photos."
+    },
+    {
+      "senseId": "demo script:planned-words-and-actions-for-a-demo",
+      "batch": "1430",
+      "questionId": "demo-script-planned-words-and-actions-for-a-demo-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Spoken cues and actions rehearsed, distinct from past observations."
+    },
+    {
+      "senseId": "test specimen:piece-prepared-for-testing",
+      "batch": "1430",
+      "questionId": "test-specimen-piece-prepared-for-testing-20261216-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Physical strip or clamped piece under actual test, not record/control; existing alternatives clearly different."
+    },
+    {
+      "senseId": "photo log:record-kept-in-ordered-photographs",
+      "batch": "1430",
+      "questionId": "photo-log-record-kept-in-ordered-photographs-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Project notebook may contain dated imagery; explicit dedicated record of photos and separately held written notes."
+    },
+    {
+      "senseId": "repeat trial:an-additional-run-under-same-conditions",
+      "batch": "1430",
+      "questionId": "repeat-trial-an-additional-run-under-same-conditions-20261216-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Same treated process again rather than first comparison baseline. A control can be repeated, so use treated run in both."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 84,
+  "accepted": 84,
+  "hold": 0,
+  "amended": 61,
+  "tiers": {
+    "beginner": 28,
+    "intermediate": 34,
+    "advanced": 22
+  },
+  "totals": {
+    "senses": 24023,
+    "heads": 20900,
+    "questions": 48534
+  }
+}
