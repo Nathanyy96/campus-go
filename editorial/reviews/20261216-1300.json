@@ -1,0 +1,740 @@
+{
+  "base": "fd03cc77092c2bbf6b75c1d5602803005ba19eb8",
+  "freeze": "2026-12-16T13:00:00Z",
+  "counts": [
+    {
+      "batch": "1100",
+      "entryCommit": "e93540c1676405b98caff6bb6f21bbf6acff0bd6",
+      "questionCommit": "a2e2096bd5a25e53bc04494eea960fb524330996",
+      "intake": 16,
+      "accepted": 15,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1300-01.json",
+        "editorial/questions/qa-approved-20261216-1300-01.json"
+      ]
+    },
+    {
+      "batch": "1130",
+      "entryCommit": "0514284ae34565e286b5941c9b3ff59b12ca00b5",
+      "questionCommit": "a25291a111c8f6c467c2650d4085c7c43db36166",
+      "intake": 22,
+      "accepted": 22,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1300-02.json",
+        "editorial/questions/qa-approved-20261216-1300-02.json"
+      ]
+    },
+    {
+      "batch": "1200",
+      "entryCommit": "1a70f4bcf46453412a8779f98fdcf2651803fb14",
+      "questionCommit": "72ba30207a2b8f268c3a4191b16c4891489ea551",
+      "intake": 26,
+      "accepted": 26,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1300-03.json",
+        "editorial/questions/qa-approved-20261216-1300-03.json"
+      ]
+    },
+    {
+      "batch": "1230",
+      "entryCommit": "6c3fdeeead45140550132a9ca72230482ace9e21",
+      "questionCommit": "c34050d1035afff033d4e38512c05e474a865491",
+      "intake": 18,
+      "accepted": 18,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1300-04.json",
+        "editorial/questions/qa-approved-20261216-1300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "crease down the middle:paperwork-crease-down-the-middle",
+      "batch": "1100",
+      "questionId": "crease-down-the-middle-paperwork-crease-down-the-middle-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原文 long sides / press together 容易被理解成按住兩側，補先對齊再壓摺線。"
+    },
+    {
+      "senseId": "fold in thirds:paperwork-fold-in-thirds",
+      "batch": "1100",
+      "questionId": "fold-in-thirds-paperwork-fold-in-thirds-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "三等分看的是攤開後三段，不是用三分之一這個動作；中文改自然。"
+    },
+    {
+      "senseId": "square up the edges:paperwork-square-up-the-edges",
+      "batch": "1100",
+      "questionId": "square-up-the-edges-paperwork-square-up-the-edges-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題均對齊四邊；長例句和題意更自然地寫靠桌面輕敲。"
+    },
+    {
+      "senseId": "hole punch:paperwork-hole-punch",
+      "batch": "1100",
+      "questionId": "hole-punch-paperwork-hole-punch-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓孔位置及穿繩線索排除印章及除針；修 down on 的台灣譯法；若既有 hole punch / paper punch 同義另去重。"
+    },
+    {
+      "senseId": "lie flat when open:paperwork-lie-flat-when-open",
+      "batch": "1100",
+      "questionId": "lie-flat-when-open-paperwork-lie-flat-when-open-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "掃描時比對書是否平放，而不是只有封面；避免將新增縫線教成通則。"
+    },
+    {
+      "senseId": "in page order:paperwork-in-page-order",
+      "batch": "1100",
+      "questionId": "in-page-order-paperwork-in-page-order-20261216-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "頁碼重組與封面排序是不同線索，保留。"
+    },
+    {
+      "senseId": "back with card:paperwork-back-with-card",
+      "batch": "1100",
+      "questionId": "back-with-card-paperwork-back-with-card-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "卡紙加在背後才是目標；原句只說保持字可見，正面透明清漆也可能符合。"
+    },
+    {
+      "senseId": "glue along one edge:paperwork-glue-along-one-edge",
+      "batch": "1100",
+      "questionId": "glue-along-one-edge-paperwork-glue-along-one-edge-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一側上膠有明確的三邊不黏線索；不把 loose 譯成多餘布料鬆開。"
+    },
+    {
+      "senseId": "set under a weight:paperwork-set-under-a-weight",
+      "batch": "1100",
+      "questionId": "set-under-a-weight-paperwork-set-under-a-weight-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修短長例句台灣語序，兩題壓平與貼牢不同。"
+    },
+    {
+      "senseId": "thread through the holes:paperwork-thread-through-the-holes",
+      "batch": "1100",
+      "questionId": "thread-through-the-holes-paperwork-thread-through-the-holes-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原本 with a single length of yarn 可推得省略受詞，仍不適合教 thread 的及物框架；改已有先行詞的語境。"
+    },
+    {
+      "senseId": "wrap around the spine:paperwork-wrap-around-the-spine",
+      "batch": "1100",
+      "questionId": "wrap-around-the-spine-paperwork-wrap-around-the-spine-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只需繞過書背，不必然有『把兩側連在一起』的詞義，釋義與兩題說法區分。"
+    },
+    {
+      "senseId": "sticky side down:paperwork-sticky-side-down",
+      "batch": "1100",
+      "questionId": "sticky-side-down-paperwork-sticky-side-down-20261216-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "背紙移除及平滑面朝上的不同線索有效，不需再改。"
+    },
+    {
+      "senseId": "dab off the excess:paperwork-dab-off-the-excess",
+      "batch": "1100",
+      "questionId": "dab-off-the-excess-paperwork-dab-off-the-excess-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輕點吸掉的是多餘墨水、糨糊，不要求一定是水狀；修口語。"
+    },
+    {
+      "senseId": "press out the bubbles:paperwork-press-out-the-bubbles",
+      "batch": "1100",
+      "questionId": "press-out-the-bubbles-paperwork-press-out-the-bubbles-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壓出氣泡是在膜上用卡片推、不是刺孔；『護貝膜』限黏貼式語境，修成貼膜。"
+    },
+    {
+      "senseId": "use as a spacer:paperwork-use-as-a-spacer",
+      "batch": "1100",
+      "questionId": "use-as-a-spacer-paperwork-use-as-a-spacer-20261216-1100",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "暫緩：兩個題幹都在 to ___ 之前出現工具，填入 use as a spacer 缺少受詞；真正待教項是 spacer 或 use + 物件 + as a spacer，不能另加完全同義的一張卡。"
+    },
+    {
+      "senseId": "crack along the fold:paperwork-crack-along-the-fold",
+      "batch": "1100",
+      "questionId": "crack-along-the-fold-paperwork-crack-along-the-fold-20261216-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原字義題寫 bend the coating 不自然，改摺紙使乾塗層跟著彎；保留摺線位置。"
+    },
+    {
+      "senseId": "bowling alley:place-with-bowling-lanes",
+      "batch": "1130",
+      "questionId": "bowling-alley-place-with-bowling-lanes-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球館有兩條球道及租借服務；兩題考場所非器材。"
+    },
+    {
+      "senseId": "bowling shoes:footwear-made-for-bowling",
+      "batch": "1130",
+      "questionId": "bowling-shoes-footwear-made-for-bowling-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依鞋號租鞋，和冰刀、釘鞋的場地及用途分明。"
+    },
+    {
+      "senseId": "bowling pin:target-knocked-down-by-a-bowling-ball",
+      "batch": "1130",
+      "questionId": "bowling-pin-target-knocked-down-by-a-bowling-ball-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "白色球瓶與圓球、紙表與桌腳區分；量詞用支。"
+    },
+    {
+      "senseId": "pool table:table-designed-for-playing-pool",
+      "batch": "1130",
+      "questionId": "pool-table-table-designed-for-playing-pool-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "庫邊、袋口與出桿空間都對應撞球桌。 獨立複核：依台灣常用說法修正一處例句，用語和原規則不變。"
+    },
+    {
+      "senseId": "pool cue:cue-used-to-play-pool",
+      "batch": "1130",
+      "questionId": "pool-cue-cue-used-to-play-pool-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "擦球桿桿頭與長桿彎曲獨立線索；非球或手。"
+    },
+    {
+      "senseId": "cue ball:ball-struck-directly-by-the-cue",
+      "batch": "1130",
+      "questionId": "cue-ball-ball-struck-directly-by-the-cue-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桿頭直擊母球，母球才去碰其他球。"
+    },
+    {
+      "senseId": "corner pocket:pocket-at-the-corner-of-a-pool-table",
+      "batch": "1130",
+      "questionId": "corner-pocket-pocket-at-the-corner-of-a-pool-table-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩條庫邊交會，非中袋及回球機。"
+    },
+    {
+      "senseId": "side pocket:pocket-midway-along-a-long-side",
+      "batch": "1130",
+      "questionId": "side-pocket-pocket-midway-along-a-long-side-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明白說長庫邊正中，與角袋區別。 獨立複核：依台灣常用說法修正一處例句，用語和原規則不變。"
+    },
+    {
+      "senseId": "ball return:mechanism-bringing-played-balls-back",
+      "batch": "1130",
+      "questionId": "ball-return-mechanism-bringing-played-balls-back-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "設備送球回助走區，不是置瓶區或界線。 獨立複核：依台灣常用說法修正一處例句，用語和原規則不變。"
+    },
+    {
+      "senseId": "gutter ball:bowling-roll-that-enters-the-gutter",
+      "batch": "1130",
+      "questionId": "gutter-ball-bowling-roll-that-enters-the-gutter-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "落入側溝沒擊中瓶，語意排除全倒及補中。"
+    },
+    {
+      "senseId": "house ball:bowling-ball-provided-by-the-venue",
+      "batch": "1130",
+      "questionId": "house-ball-bowling-ball-provided-by-the-venue-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球館提供，對照私有自備球；不是球瓶。"
+    },
+    {
+      "senseId": "straight pool:pool-game-scored-by-called-balls",
+      "batch": "1130",
+      "questionId": "straight-pool-pool-game-scored-by-called-balls-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "14.1 指定球及袋口累計得分，區分九號球按最低號碼先碰。"
+    },
+    {
+      "senseId": "bank shot:shot-banking-the-object-ball-off-a-cushion",
+      "batch": "1130",
+      "questionId": "bank-shot-shot-banking-the-object-ball-off-a-cushion-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "目標球先碰庫邊再進袋，非母球先反彈。"
+    },
+    {
+      "senseId": "kick shot:shot-bouncing-the-cue-ball-before-contact",
+      "batch": "1130",
+      "questionId": "kick-shot-shot-bouncing-the-cue-ball-before-contact-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "母球先反彈，碰球後繼續滾，與定桿分開。"
+    },
+    {
+      "senseId": "break shot:opening-shot-to-disperse-the-rack",
+      "batch": "1130",
+      "questionId": "break-shot-opening-shot-to-disperse-the-rack-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "開局第一桿擊散已排好的球，不是空揮或翻袋。"
+    },
+    {
+      "senseId": "stop shot:shot-leaving-the-cue-ball-at-contact",
+      "batch": "1130",
+      "questionId": "stop-shot-shot-leaving-the-cue-ball-at-contact-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接正面撞、母球停在碰撞點；排除先碰庫邊與前後滾動。"
+    },
+    {
+      "senseId": "ball in hand:permission-to-reposition-the-cue-ball",
+      "batch": "1130",
+      "questionId": "ball-in-hand-permission-to-reposition-the-cue-ball-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依規重擺母球的權利，不意味任意擺放或重排所有球。"
+    },
+    {
+      "senseId": "open frame:bowling-frame-without-strike-or-spare",
+      "batch": "1130",
+      "questionId": "open-frame-bowling-frame-without-strike-or-spare-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩球後仍有瓶，不算全倒、補中或加投；去除冠詞提示。"
+    },
+    {
+      "senseId": "foul line:boundary-that-must-not-be-crossed",
+      "batch": "1130",
+      "questionId": "foul-line-boundary-that-must-not-be-crossed-20261216-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "助走區與球道交界，近端界線不同側溝與遠端置瓶區。"
+    },
+    {
+      "senseId": "bridge hand:hand-supporting-and-guiding-the-cue",
+      "batch": "1130",
+      "questionId": "bridge-hand-hand-supporting-and-guiding-the-cue-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "架桿手支撐引導球桿，握桿手施力。"
+    },
+    {
+      "senseId": "object ball:ball-contacted-by-the-cue-ball",
+      "batch": "1130",
+      "questionId": "object-ball-ball-contacted-by-the-cue-ball-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對照直接擊打的母球與母球要碰的目標球。"
+    },
+    {
+      "senseId": "pin deck:lane-area-where-the-pins-are-set",
+      "batch": "1130",
+      "questionId": "pin-deck-lane-area-where-the-pins-are-set-20261216-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球道末端排放球瓶區域，不是回球或助走區。"
+    },
+    {
+      "senseId": "overhead bin:lidded-storage-compartment-above-passengers",
+      "batch": "1200",
+      "questionId": "overhead-bin-lidded-storage-compartment-above-passengers-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "seatback pocket:storage-pocket-on-the-back-of-a-seat",
+      "batch": "1200",
+      "questionId": "seatback-pocket-storage-pocket-on-the-back-of-a-seat-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Knees-only cue made location/physical pouch explicit."
+    },
+    {
+      "senseId": "cabin crew:crew-members-working-in-the-passenger-cabin",
+      "batch": "1200",
+      "questionId": "cabin-crew-crew-members-working-in-the-passenger-cabin-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Asking for directions alone could mean asking a passenger; add uniform and assigned role."
+    },
+    {
+      "senseId": "underseat bag:small-bag-designed-to-fit-under-the-seat",
+      "batch": "1200",
+      "questionId": "underseat-bag-small-bag-designed-to-fit-under-the-seat-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "cabin lights:lights-illuminating-the-passenger-cabin",
+      "batch": "1200",
+      "questionId": "cabin-lights-lights-illuminating-the-passenger-cabin-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Make lighting fixtures internal rather than assuming a dimming runway light is impossible."
+    },
+    {
+      "senseId": "flight socks:socks-intended-for-wearing-during-flights",
+      "batch": "1200",
+      "questionId": "flight-socks-socks-intended-for-wearing-during-flights-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "meal tray:tray-holding-a-served-meal",
+      "batch": "1200",
+      "questionId": "meal-tray-tray-holding-a-served-meal-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Single tray carried to the tray table rules out trolley."
+    },
+    {
+      "senseId": "exit row:row-beside-an-emergency-exit",
+      "batch": "1200",
+      "questionId": "exit-row-row-beside-an-emergency-exit-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specify an entire row of seats rather than a window-seat location."
+    },
+    {
+      "senseId": "bulkhead seat:seat-immediately-behind-a-partition",
+      "batch": "1200",
+      "questionId": "bulkhead-seat-seat-immediately-behind-a-partition-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Regular assigned passenger seat and behind divider distinguish jump seat and seat in front."
+    },
+    {
+      "senseId": "seat pitch:distance-between-equivalent-points-on-successive-seat-rows",
+      "batch": "1200",
+      "questionId": "seat-pitch-distance-between-equivalent-points-on-successive-seat-rows-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "extra legroom:additional-space-to-extend-the-legs",
+      "batch": "1200",
+      "questionId": "extra-legroom-additional-space-to-extend-the-legs-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "domestic sector:part-of-an-itinerary-within-one-country",
+      "batch": "1200",
+      "questionId": "domestic-sector-part-of-an-itinerary-within-one-country-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "cabin announcement:spoken-announcement-in-the-cabin",
+      "batch": "1200",
+      "questionId": "cabin-announcement-spoken-announcement-in-the-cabin-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "in-flight entertainment:entertainment-provided-to-passengers-in-flight",
+      "batch": "1200",
+      "questionId": "in-flight-entertainment-entertainment-provided-to-passengers-in-flight-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "in-flight magazine:magazine-provided-for-reading-on-board",
+      "batch": "1200",
+      "questionId": "in-flight-magazine-magazine-provided-for-reading-on-board-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "cabin baggage allowance:permitted-quantity-size-or-weight-of-cabin-bags",
+      "batch": "1200",
+      "questionId": "cabin-baggage-allowance-permitted-quantity-size-or-weight-of-cabin-bags-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "gate-checked bag:bag-handed-over-at-the-boarding-gate",
+      "batch": "1200",
+      "questionId": "gate-checked-bag-bag-handed-over-at-the-boarding-gate-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "baggage claim tag:receipt-with-an-identifier-for-checked-baggage",
+      "batch": "1200",
+      "questionId": "baggage-claim-tag-receipt-with-an-identifier-for-checked-baggage-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "jet bridge:enclosed-passenger-bridge-to-the-aircraft-door",
+      "batch": "1200",
+      "questionId": "jet-bridge-enclosed-passenger-bridge-to-the-aircraft-door-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "remote stand:aircraft-parking-position-away-from-a-terminal-bridge",
+      "batch": "1200",
+      "questionId": "remote-stand-aircraft-parking-position-away-from-a-terminal-bridge-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "jump seat:folding-auxiliary-seat-for-crew",
+      "batch": "1200",
+      "questionId": "jump-seat-folding-auxiliary-seat-for-crew-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "catering trolley:wheeled-cart-for-serving-food-and-drinks",
+      "batch": "1200",
+      "questionId": "catering-trolley-wheeled-cart-for-serving-food-and-drinks-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Distinguish trolley/meal tray. Meal trolley is an English alias, not new teaching sense."
+    },
+    {
+      "senseId": "seat belt sign:illuminated-notice-asking-passengers-to-fasten-belts",
+      "batch": "1200",
+      "questionId": "seat-belt-sign-illuminated-notice-asking-passengers-to-fasten-belts-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "airsickness bag:bag-provided-in-case-a-passenger-vomits",
+      "batch": "1200",
+      "questionId": "airsickness-bag-bag-provided-in-case-a-passenger-vomits-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Refined Taiwanese wording or English clue after reviewing both examples and modes and their distractor feedback."
+    },
+    {
+      "senseId": "through flight:flight-that-continues-under-one-number-after-a-stop",
+      "batch": "1200",
+      "questionId": "through-flight-flight-that-continues-under-one-number-after-a-stop-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specify same flight number, not same aircraft or no stops; avoid using 直飛 for nonstop."
+    },
+    {
+      "senseId": "through-checked baggage:baggage-tagged-through-to-a-later-destination",
+      "batch": "1200",
+      "questionId": "through-checked-baggage-baggage-tagged-through-to-a-later-destination-20261216-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Distinguish onward baggage tagging from flight numbering; do not guarantee any customs/transfer procedure."
+    },
+    {
+      "senseId": "water station:event-drinking-water-point",
+      "batch": "1230",
+      "questionId": "water-station-event-drinking-water-point-20261216-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Water refill vs aid/bag/time obvious; timing checkpoint Taiwanese 計時關卡 not incorrect but could be 計時點 in future choices."
+    },
+    {
+      "senseId": "welcome table:event-greeting-and-check-in",
+      "batch": "1230",
+      "questionId": "welcome-table-event-greeting-and-check-in-20261216-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Map with greeting and entrance with directions align; meaning reason claims entrance not explicit but refers to arrival; no new fact needed."
+    },
+    {
+      "senseId": "breakout space:small-group-meeting-area",
+      "batch": "1230",
+      "questionId": "breakout-space-small-group-meeting-area-20261216-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both small breakouts away from main area clearly distinguish spaces."
+    },
+    {
+      "senseId": "room turnover:resetting-between-sessions",
+      "batch": "1230",
+      "questionId": "room-turnover-resetting-between-sessions-20261216-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Room turnover is work (list of actions and checklist), not a scheduled period; both modes distinct from changeover window."
+    },
+    {
+      "senseId": "floor runner:long-narrow-hall-mat",
+      "batch": "1230",
+      "questionId": "floor-runner-long-narrow-hall-mat-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Long covering and exposed path distinguish long mat from concealed pad, though need exposed foot traffic in M."
+    },
+    {
+      "senseId": "overflow room:extra-room-for-full-event",
+      "batch": "1230",
+      "questionId": "overflow-room-extra-room-for-full-event-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Use the rather than an to avoid key leakage; second already grammatical and evidence exact."
+    },
+    {
+      "senseId": "chair dolly:stacked-chair-transport",
+      "batch": "1230",
+      "questionId": "chair-dolly-stacked-chair-transport-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A flat trolley might carry chairs, even if not intended; establish purpose-built chair frame in both EN modes."
+    },
+    {
+      "senseId": "portable riser:movable-raised-platform",
+      "batch": "1230",
+      "questionId": "portable-riser-movable-raised-platform-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Elevated photographer position and temporary choir platform clear; M reason incorrectly points at singers instead of photographers."
+    },
+    {
+      "senseId": "rope stanchion:post-supporting-queue-ropes",
+      "batch": "1230",
+      "questionId": "rope-stanchion-post-supporting-queue-ropes-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Bollard can stand freely and support a rope; make posts specifically portable, purpose-built, queue-only rather than car barriers."
+    },
+    {
+      "senseId": "soft seating:upholstered-lobby-seats",
+      "batch": "1230",
+      "questionId": "soft-seating-upholstered-lobby-seats-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Correct soft-seating mass noun and sofa cases; M reasoning refers to clinic absent in stem."
+    },
+    {
+      "senseId": "house open:audience-entry-time",
+      "batch": "1230",
+      "questionId": "house-open-audience-entry-time-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "House open as uncountable house-staff shorthand; current contexts explicitly show before show/tickets. C Taiwan wording stiff."
+    },
+    {
+      "senseId": "staggered admission:admit-groups-at-different-times",
+      "batch": "1230",
+      "questionId": "staggered-admission-admit-groups-at-different-times-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Different scheduled entry slots correct; M false claim tickets already marked, only time slots appear."
+    },
+    {
+      "senseId": "egress route:route-for-leaving-a-building",
+      "batch": "1230",
+      "questionId": "egress-route-route-for-leaving-a-building-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Exit route not sign or gathering point; second translation says '之一' but corridor is a segment."
+    },
+    {
+      "senseId": "registration packet:registration-materials-bundle",
+      "batch": "1230",
+      "questionId": "registration-packet-registration-materials-bundle-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both bundles, but gift bag could also include badge/timetable/rules; C more decisive as race necessities. M explanation erroneously references competition."
+    },
+    {
+      "senseId": "changeover window:time-for-event-room-reset",
+      "batch": "1230",
+      "questionId": "changeover-window-time-for-event-room-reset-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Changeover window is the interval (thirty minutes/lenghtened available time), not the completed reset work; M furniture wording from C not ideal, fix."
+    },
+    {
+      "senseId": "chair cover:removable-cover-for-chair",
+      "batch": "1230",
+      "questionId": "chair-cover-removable-cover-for-chair-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Back and sides of chair identify fitted cover; M references juice only from C, tighten."
+    },
+    {
+      "senseId": "room divider:partition-for-shared-room",
+      "batch": "1230",
+      "questionId": "room-divider-partition-for-shared-room-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Movable curtain could separate interior. Make M rigid freestanding panels distinct; C correct."
+    },
+    {
+      "senseId": "seat cushion:pad-to-sit-on",
+      "batch": "1230",
+      "questionId": "seat-cushion-pad-to-sit-on-20261216-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M description says where sitting but not pad vs fabric and reason falsely says uncovered back; explicit detachable shape."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 82,
+  "accepted": 81,
+  "hold": 1,
+  "amended": 74,
+  "tiers": {
+    "beginner": 32,
+    "advanced": 22,
+    "intermediate": 27
+  },
+  "totals": {
+    "senses": 23939,
+    "heads": 20816,
+    "questions": 48366
+  }
+}
