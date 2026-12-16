@@ -1,0 +1,736 @@
+{
+  "base": "49fb9f85c491bdfe1f93537ebb8d16580eb639b0",
+  "freeze": "2026-12-16T09:00:00Z",
+  "counts": [
+    {
+      "batch": "0700",
+      "entryCommit": "39434bbc0370d9701cfb878def41ad5ad47d28c1",
+      "questionCommit": "bc39e8f88f523ef97aa30934f550c48af203d43a",
+      "intake": 20,
+      "accepted": 20,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0900-01.json",
+        "editorial/questions/qa-approved-20261216-0900-01.json"
+      ]
+    },
+    {
+      "batch": "0730",
+      "entryCommit": "810c036f17529baa4de43e4a80e60d8bce0f988c",
+      "questionCommit": "576fb90231935a2a67fd730dfb6520acc415314e",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0900-02.json",
+        "editorial/questions/qa-approved-20261216-0900-02.json"
+      ]
+    },
+    {
+      "batch": "0800",
+      "entryCommit": "35060f9fcd7ffe86559e9f6fa2e7b9d8a6a1865d",
+      "questionCommit": "a326aea59b85eaf0bfaa157d59f691536a110f59",
+      "intake": 19,
+      "accepted": 18,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0900-03.json",
+        "editorial/questions/qa-approved-20261216-0900-03.json"
+      ]
+    },
+    {
+      "batch": "0830",
+      "entryCommit": "f9f24453f803cabcd25d80ae919fe3a9777c77f4",
+      "questionCommit": "c8e47f633c5579a3d4f48d54c5e6003a8881a779",
+      "intake": 20,
+      "accepted": 16,
+      "held": 4,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0900-04.json",
+        "editorial/questions/qa-approved-20261216-0900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "fit through the shoulders:fit-correctly-in-shoulder-area",
+      "batch": "0700",
+      "questionId": "fit-through-the-shoulders-fit-correctly-in-shoulder-area-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "往前伸手不能單獨判定肩部合身，補肩縫自然及肩部活動空間。"
+    },
+    {
+      "senseId": "loose at the waist:have-excess-space-at-waist",
+      "batch": "0700",
+      "questionId": "loose-at-the-waist-have-excess-space-at-waist-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "腰部可塞一隻手與褲腰下滑皆成立，修中文『褲腰有點鬆』。"
+    },
+    {
+      "senseId": "sew on a snap:attach-snap-fastening-by-sewing",
+      "batch": "0700",
+      "questionId": "sew-on-a-snap-attach-snap-fastening-by-sewing-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按壓扣與抽繩、拉鍊機制不同；暗扣指此種按壓暗扣。"
+    },
+    {
+      "senseId": "sew a pocket shut:sew-pocket-opening-closed",
+      "batch": "0700",
+      "questionId": "sew-a-pocket-shut-sew-pocket-opening-closed-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外觀口袋縫死跟加深容量不同；保留兩個可用情境。"
+    },
+    {
+      "senseId": "move the button over:shift-button-to-new-position",
+      "batch": "0700",
+      "questionId": "move-the-button-over-shift-button-to-new-position-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留原扣與鈕扣孔，兩題均只移動位置；修『扣眼』譯法一致。"
+    },
+    {
+      "senseId": "taper the legs:narrow-trouser-legs-toward-bottom",
+      "batch": "0700",
+      "questionId": "taper-the-legs-narrow-trouser-legs-toward-bottom-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "窄褲口不必然為逐段收窄，補足由膝蓋往下的輪廓。"
+    },
+    {
+      "senseId": "raise the armhole:move-armhole-base-higher",
+      "batch": "0700",
+      "questionId": "raise-the-armhole-move-armhole-base-higher-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以袖窿下緣往上移說明，不把整個接袖開口寫成垂下來。"
+    },
+    {
+      "senseId": "release a dart:undo-or-loosen-shaping-dart",
+      "batch": "0700",
+      "questionId": "release-a-dart-undo-or-loosen-shaping-dart-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "dart 是收尖的省道，不應將它泛稱為接合布片的 seam，改成 stitched fold。"
+    },
+    {
+      "senseId": "match the plaid:align-plaid-pattern-across-seams",
+      "batch": "0700",
+      "questionId": "match-the-plaid-align-plaid-pattern-across-seams-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "格紋與同色縫線不同，讓格紋在接縫處接起來，避免語序生硬。"
+    },
+    {
+      "senseId": "walk the seamlines:check-matching-lengths-by-aligning-seamlines",
+      "batch": "0700",
+      "questionId": "walk-the-seamlines-check-matching-lengths-by-aligning-seamlines-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "術語核對紙樣縫線長度，單換對位記號不等於核對縫合線。"
+    },
+    {
+      "senseId": "true a seam:smooth-and-correct-paper-pattern-seamline",
+      "batch": "0700",
+      "questionId": "true-a-seam-smooth-and-correct-paper-pattern-seamline-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "這是紙上修順線條，不是實際衣物的階差；修成小突角。"
+    },
+    {
+      "senseId": "slash and spread:cut-and-open-pattern-to-add-width-or-length",
+      "batch": "0700",
+      "questionId": "slash-and-spread-cut-and-open-pattern-to-add-width-or-length-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "切開紙樣並留間隔改輪廓，不是套尺碼放大。"
+    },
+    {
+      "senseId": "pile up around the ankles:trousers-bunch-at-ankle",
+      "batch": "0700",
+      "questionId": "pile-up-around-the-ankles-trousers-bunch-at-ankle-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原填空只有改穿鞋，仍可能束腳或褲型外張；補出皺褶疊起。"
+    },
+    {
+      "senseId": "leave the top button undone:leave-uppermost-button-unfastened",
+      "batch": "0700",
+      "questionId": "leave-the-top-button-undone-leave-uppermost-button-unfastened-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "區分先不扣與重縫扣子；拍照不用打領帶的語境成立。"
+    },
+    {
+      "senseId": "button strain:fabric-pulling-at-button-closure",
+      "batch": "0700",
+      "questionId": "button-strain-fabric-pulling-at-button-closure-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "張力是前襟布料拉出折紋，不是扣件掉落；避免『被布扯出』拗口。"
+    },
+    {
+      "senseId": "chafe at the neck:rub-and-irritate-neck",
+      "batch": "0700",
+      "questionId": "chafe-at-the-neck-rub-and-irritate-neck-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "領口摩擦皮膚與衣物滑落不是同義；修不自然的『拿皮膚摩擦』。"
+    },
+    {
+      "senseId": "keep the original hem:retain-factory-finished-edge-when-shortening",
+      "batch": "0700",
+      "questionId": "keep-the-original-hem-retain-factory-finished-edge-when-shortening-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留現成褪色邊與原車線，不只保留做法；修『有穿舊味道』。"
+    },
+    {
+      "senseId": "sew-in label:label-fixed-by-stitching",
+      "batch": "0700",
+      "questionId": "sew-in-label-label-fixed-by-stitching-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以縫線固定、非熱黏及非吊掛，兩題答案唯一；修『修衣師』。"
+    },
+    {
+      "senseId": "turn of cloth:extra-outer-fabric-length-needed-at-thick-fold",
+      "batch": "0700",
+      "questionId": "turn-of-cloth-extra-outer-fabric-length-needed-at-thick-fold-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "翻折時外層須走過較長路徑，不是翻完布料變厚；修短例句慣用搭配。"
+    },
+    {
+      "senseId": "bagged lining:lining-machine-enclosed-and-turned-through-gap",
+      "batch": "0700",
+      "questionId": "bagged-lining-lining-machine-enclosed-and-turned-through-gap-20261216-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "裡布與表布正面相對車縫、由開口翻到正面；修不自然的表示完成順序。"
+    },
+    {
+      "senseId": "write between the lines:add-writing-in-spaces-between-written-lines",
+      "batch": "0730",
+      "questionId": "write-between-the-lines-add-writing-in-spaces-between-written-lines-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both spaces are above line, not margins or metaphorical interpretation. Literal sense distinct from read between the lines. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "tear-out sheet:sheet-designed-to-be-removed-by-tearing",
+      "batch": "0730",
+      "questionId": "tear-out-sheet-sheet-designed-to-be-removed-by-tearing-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Detachable whole leaf vs boundary, not fixed backing. C could be loose leaflet but not listed. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "perforated edge:edge-with-small-holes-for-tearing",
+      "batch": "0730",
+      "questionId": "perforated-edge-edge-with-small-holes-for-tearing-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "First holes decisive; second printed border can indicate fold and tear path without holes. Add perforation. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "write on alternate lines:write-on-one-line-and-skip-the-next-repeatedly",
+      "batch": "0730",
+      "questionId": "write-on-alternate-lines-write-on-one-line-and-skip-the-next-repeatedly-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specified one open row after each answer separates alternating from consecutive lines. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "ink feathering:ink-spreading-into-tiny-branches-at-stroke-edges",
+      "batch": "0730",
+      "questionId": "ink-feathering-ink-spreading-into-tiny-branches-at-stroke-edges-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Hairlike side spreading vs backside transfer and pressure. Both technically sound. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "cold-pressed paper:paper-with-moderately-textured-finish-for-watercolor",
+      "batch": "0730",
+      "questionId": "cold-pressed-paper-paper-with-moderately-textured-finish-for-watercolor-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Correct moderate texture but paper comparison unnatural 'rates ... between'; label describes the texture. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "blind embossing:forming-a-raised-design-without-ink-or-foil",
+      "batch": "0730",
+      "questionId": "blind-embossing-forming-a-raised-design-without-ink-or-foil-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Physically raised uncolored vs debossing, flat ink and foil, technically sound. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "side-sewn binding:pages-secured-by-stitch-along-side-margin-not-fold",
+      "batch": "0730",
+      "questionId": "side-sewn-binding-pages-secured-by-stitch-along-side-margin-not-fold-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Loose single sheets and sewing near side are different from adhesive/coil/center fold. Smooth C English. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "erase cleanly:remove-pencil-marks-with-little-residue",
+      "batch": "0730",
+      "questionId": "erase-cleanly-remove-pencil-marks-with-little-residue-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M direct eraser evidence; C explains no residue, maintain. Entry first Taiwanese wording should express ease/result when erased, not done already. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "let the ink dry:wait-until-ink-no-longer-wet",
+      "batch": "0730",
+      "questionId": "let-the-ink-dry-wait-until-ink-no-longer-wet-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Wet labels or gel ink protect next surface. Taiwanese 蓋上筆記本 awkward and EN C can also wipe to keep next page clean; explicitly retain writing. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "one name per line:one-person-name-on-each-line",
+      "batch": "0730",
+      "questionId": "one-name-per-line-one-person-name-on-each-line-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "One per row vs one per page clearly stated. C 'keep ... on the register' awkward; make an instruction. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "sign on the dotted line:sign-a-document-especially-to-formally-agree",
+      "batch": "0730",
+      "questionId": "sign-on-the-dotted-line-sign-a-document-especially-to-formally-agree-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M and C written assent vs initialing/circling/requesting. M final box can be dotted-line idiom figurative. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "indent the first line:start-the-opening-line-inset-from-the-margin",
+      "batch": "0730",
+      "questionId": "indent-the-first-line-start-the-opening-line-inset-from-the-margin-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Horizontal inset vs vertical empty line. Clear guidance, Taiwanese first translation slightly stiff. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "paper cockling:uneven-rippling-of-paper-from-moisture",
+      "batch": "0730",
+      "questionId": "paper-cockling-uneven-rippling-of-paper-from-moisture-20261216-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Irregular center moisture ripples distinguish edge curl/crease/ink; E moisture specifically, not unspecified causes. Removed doubled sentence punctuation in both feedback modes."
+    },
+    {
+      "senseId": "leave a thumbprint:make-a-mark-with-your-thumb",
+      "batch": "0800",
+      "questionId": "leave-a-thumbprint-make-a-mark-with-your-thumb-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "pat it flat:flatten-something-with-light-pats",
+      "batch": "0800",
+      "questionId": "pat-it-flat-flatten-something-with-light-pats-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "wet your fingertips:moisten-the-tips-of-your-fingers",
+      "batch": "0800",
+      "questionId": "wet-your-fingertips-moisten-the-tips-of-your-fingers-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "let it dry uncovered:allow-drying-with-nothing-covering-it",
+      "batch": "0800",
+      "questionId": "let-it-dry-uncovered-allow-drying-with-nothing-covering-it-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "take it off the wheel:remove-a-pot-from-the-pottery-wheel",
+      "batch": "0800",
+      "questionId": "take-it-off-the-wheel-remove-a-pot-from-the-pottery-wheel-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "center the clay:position-a-clay-lump-evenly-about-the-wheel-axis",
+      "batch": "0800",
+      "questionId": "center-the-clay-position-a-clay-lump-evenly-about-the-wheel-axis-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "throw a bowl:form-a-bowl-on-a-spinning-potters-wheel",
+      "batch": "0800",
+      "questionId": "throw-a-bowl-form-a-bowl-on-a-spinning-potters-wheel-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Shape and soup cue distinguish bowl from tall vase, not merely from a drinking cup."
+    },
+    {
+      "senseId": "pull a handle:form-a-pottery-handle-by-pulling-and-stretching-clay",
+      "batch": "0800",
+      "questionId": "pull-a-handle-form-a-pottery-handle-by-pulling-and-stretching-clay-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "throwing bat:removable-platform-attached-to-a-pottery-wheel",
+      "batch": "0800",
+      "questionId": "throwing-bat-removable-platform-attached-to-a-pottery-wheel-20261216-0800",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與既有 bat:removable-disc-on-a-pottery-wheel-head（E20261214-1814）同指固定在陶輪面上、可連同作品取下的墊板。throwing bat 可放作別稱，不另開詞條或題組。"
+    },
+    {
+      "senseId": "score and slip:scratch-joint-surfaces-and-apply-liquid-clay-to-join",
+      "batch": "0800",
+      "questionId": "score-and-slip-scratch-joint-surfaces-and-apply-liquid-clay-to-join-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both scoring and slip are explicit; painting or cutting are no longer plausible alternatives."
+    },
+    {
+      "senseId": "glaze crawling:glaze-pulling-back-into-patches-and-exposing-the-clay",
+      "batch": "0800",
+      "questionId": "glaze-crawling-glaze-pulling-back-into-patches-and-exposing-the-clay-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "stamp your initials:make-a-stamped-impression-of-your-initials",
+      "batch": "0800",
+      "questionId": "stamp-your-initials-make-a-stamped-impression-of-your-initials-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "damp box:lidded-container-used-to-keep-unfired-pottery-from-drying-out",
+      "batch": "0800",
+      "questionId": "damp-box-lidded-container-used-to-keep-unfired-pottery-from-drying-out-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "banding wheel:hand-turned-platform-for-accessing-all-sides-of-a-piece",
+      "batch": "0800",
+      "questionId": "banding-wheel-hand-turned-platform-for-accessing-all-sides-of-a-piece-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "settling sink:studio-sink-designed-to-retain-clay-sediment",
+      "batch": "0800",
+      "questionId": "settling-sink-studio-sink-designed-to-retain-clay-sediment-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "fettling knife:tapered-ceramics-knife-used-to-trim-unfired-work",
+      "batch": "0800",
+      "questionId": "fettling-knife-tapered-ceramics-knife-used-to-trim-unfired-work-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "cut-off wire:taut-wire-tool-for-cutting-clay-or-releasing-a-piece",
+      "batch": "0800",
+      "questionId": "cut-off-wire-taut-wire-tool-for-cutting-clay-or-releasing-a-piece-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Thin taut tool excludes a knife that could also cut a clay slab."
+    },
+    {
+      "senseId": "clay reclaim bin:container-for-collecting-clay-scraps-for-reuse",
+      "batch": "0800",
+      "questionId": "clay-reclaim-bin-container-for-collecting-clay-scraps-for-reuse-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with all distractors; refined technical or Taiwan Mandarin wording."
+    },
+    {
+      "senseId": "glaze overlap:area-where-two-glaze-coatings-overlie-one-another",
+      "batch": "0800",
+      "questionId": "glaze-overlap-area-where-two-glaze-coatings-overlie-one-another-20261216-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Overlap describes intersecting coats without assuming different glaze recipes."
+    },
+    {
+      "senseId": "share a desk:use-the-same-desk-with-another-person",
+      "batch": "0830",
+      "questionId": "share-a-desk-use-the-same-desk-with-another-person-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一人一邊同一桌，與購桌或輪流用熱桌不同。"
+    },
+    {
+      "senseId": "put the blinds halfway down:lower-window-blinds-to-a-halfway-position",
+      "batch": "0830",
+      "questionId": "put-the-blinds-halfway-down-lower-window-blinds-to-a-halfway-position-20261216-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "語法可自由替換拉簾高度、程度及方向，屬指令例句，非獨立詞條。"
+    },
+    {
+      "senseId": "book a desk:reserve-a-desk-for-a-time-slot",
+      "batch": "0830",
+      "questionId": "book-a-desk-reserve-a-desk-for-a-time-slot-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預約時段，不等於租整間會議室。"
+    },
+    {
+      "senseId": "no-call zone:area-where-voice-and-video-calls-are-not-permitted",
+      "batch": "0830",
+      "questionId": "no-call-zone-area-where-voice-and-video-calls-are-not-permitted-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可交談但不通話；加明確告示以與無網路區分流。"
+    },
+    {
+      "senseId": "desk divider:panel-separating-adjacent-work-surfaces",
+      "batch": "0830",
+      "questionId": "desk-divider-panel-separating-adjacent-work-surfaces-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌面隔開座位，非桌下遮板。"
+    },
+    {
+      "senseId": "monitor arm:adjustable-support-that-holds-a-computer-monitor",
+      "batch": "0830",
+      "questionId": "monitor-arm-adjustable-support-that-holds-a-computer-monitor-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可動關節而不是腳座是否夾桌，才是關鍵。"
+    },
+    {
+      "senseId": "sit-stand desk:desk-that-adjusts-between-seated-and-standing-heights",
+      "batch": "0830",
+      "questionId": "sit-stand-desk-desk-that-adjusts-between-seated-and-standing-heights-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整張桌面升降；螢幕墊架只抬螢幕。"
+    },
+    {
+      "senseId": "keyboard tray:lower-shelf-under-a-desk-that-holds-a-keyboard",
+      "batch": "0830",
+      "questionId": "keyboard-tray-lower-shelf-under-a-desk-that-holds-a-keyboard-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鍵盤托盤承載打字設備，與收線區分。"
+    },
+    {
+      "senseId": "under-desk cable tray:tray-under-the-desktop-that-supports-cables",
+      "batch": "0830",
+      "questionId": "under-desk-cable-tray-tray-under-the-desktop-that-supports-cables-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌下理線槽收納整段線材，不是穿線孔。"
+    },
+    {
+      "senseId": "desk return:side-work-surface-attached-at-a-right-angle-to-the-main-desk",
+      "batch": "0830",
+      "questionId": "desk-return-side-work-surface-attached-at-a-right-angle-to-the-main-desk-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以直角延伸桌面，與工作桌其他部件區別。"
+    },
+    {
+      "senseId": "modesty panel:desk-panel-that-screens-the-space-below-the-worktop",
+      "batch": "0830",
+      "questionId": "modesty-panel-desk-panel-that-screens-the-space-below-the-worktop-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "遮住桌下視線，並不分隔桌上座位。"
+    },
+    {
+      "senseId": "floor box:recessed-floor-box-with-access-to-outlets-or-data-connections",
+      "batch": "0830",
+      "questionId": "floor-box-recessed-floor-box-with-access-to-outlets-or-data-connections-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "電源埋在地板盒，非牆上插座或單純穿線護圈。"
+    },
+    {
+      "senseId": "acoustic baffle:sound-absorbing-element-often-suspended-above-a-room",
+      "batch": "0830",
+      "questionId": "acoustic-baffle-sound-absorbing-element-often-suspended-above-a-room-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "降低反射聲不等同隔音；刪除題幹沒有的大廳。"
+    },
+    {
+      "senseId": "task chair:work-chair-designed-for-use-at-a-desk",
+      "batch": "0830",
+      "questionId": "task-chair-work-chair-designed-for-use-at-a-desk-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辦公用途與等候座位有別。"
+    },
+    {
+      "senseId": "seat depth adjustment:control-for-changing-the-usable-depth-of-a-chair-seat",
+      "batch": "0830",
+      "questionId": "seat-depth-adjustment-control-for-changing-the-usable-depth-of-a-chair-seat-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "前後座深而非座高或靠背角度。"
+    },
+    {
+      "senseId": "height preset:stored-height-setting-that-can-be-recalled",
+      "batch": "0830",
+      "questionId": "height-preset-stored-height-setting-that-can-be-recalled-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "記憶中的位置才是 preset，不把召回按鍵當成預設高度本身。"
+    },
+    {
+      "senseId": "hot desk:desk-available-to-different-people-instead-of-assigned-to-one",
+      "batch": "0830",
+      "questionId": "hot-desk-desk-available-to-different-people-instead-of-assigned-to-one-20261216-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非固定分配且可輪用，和同時共桌、預約動作不同。"
+    },
+    {
+      "senseId": "compatible:able-to-get-along-or-work-well-together",
+      "batch": "0830",
+      "questionId": "compatible-able-to-get-along-or-work-well-together-20261216-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "BSL 來源與不同義項本身已逐項核對；桌面 1365 px 與觸控 390 px 實測，加入後詞庫將同一詞頭顯示成兩張卡。先保留既有詞頭、待真正合卡後再納入新義與題組。"
+    },
+    {
+      "senseId": "identification:document-or-card-that-proves-identity",
+      "batch": "0830",
+      "questionId": "identification-document-or-card-that-proves-identity-20261216-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "BSL 來源與不同義項本身已逐項核對；桌面 1365 px 與觸控 390 px 實測，加入後詞庫將同一詞頭顯示成兩張卡。先保留既有詞頭、待真正合卡後再納入新義與題組。"
+    },
+    {
+      "senseId": "usage:amount-or-frequency-with-which-something-is-used",
+      "batch": "0830",
+      "questionId": "usage-amount-or-frequency-with-which-something-is-used-20261216-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "BSL 來源與不同義項本身已逐項核對；桌面 1365 px 與觸控 390 px 實測，加入後詞庫將同一詞頭顯示成兩張卡。先保留既有詞頭、待真正合卡後再納入新義與題組。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "roll up the blanket:roll-up-the-blanket",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a patch of grass:a-patch-of-grass",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "along the edge of:along-the-edge-of",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "headed this way:headed-this-way",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "under the tree canopy:under-the-tree-canopy",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "offer little cover:offer-little-cover",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "dappled shade:dappled-shade",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a permeable surface:a-permeable-surface",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a heat island:a-heat-island",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a swing gate:a-swing-gate",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a flush curb:a-flush-curb",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a root barrier:a-root-barrier",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a dead-end path:a-dead-end-path",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a freestanding shade structure:a-freestanding-shade-structure",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "a tree protection zone:a-tree-protection-zone",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    },
+    {
+      "senseId": "plant in staggered rows:plant-in-staggered-rows",
+      "batch": "0844",
+      "reason": "這批詞庫在審核凍結時未配對可審題包；列入下一輪。"
+    }
+  ],
+  "intake": 73,
+  "accepted": 68,
+  "hold": 5,
+  "amended": 68,
+  "tiers": {
+    "beginner": 21,
+    "intermediate": 28,
+    "advanced": 19
+  },
+  "totals": {
+    "senses": 23793,
+    "heads": 20670,
+    "questions": 48074
+  }
+}
