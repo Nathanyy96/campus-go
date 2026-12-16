@@ -1,0 +1,458 @@
+[
+  {
+    "word": "pick up a hold",
+    "id": "pick up a hold:collect-requested-item-being-held",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "動詞片語",
+    "zh": "領取預約書籍",
+    "pattern": "pick up a hold at + 地點；hold 在此指館方已保留等待領取的書或其他借用品",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "I need to pick up a hold.",
+        "我得去領一本預約到館的書。"
+      ],
+      [
+        "I took my library card to the desk to pick up a hold that had come in while I was away.",
+        "我帶著借書證到櫃檯，領取我不在時到館的預約書。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "public computer",
+    "id": "public computer:computer-available-for-public-use",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "供民眾使用的電腦",
+    "pattern": "use a public computer at + 場所；不保證免費或免登入",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "I used a public computer to print the form.",
+        "我用公用電腦把表格印下來。"
+      ],
+      [
+        "Because the battery in my laptop was flat, I finished the application on a public computer at the local library.",
+        "我的筆電沒電了，所以改用附近圖書館的公用電腦填完申請表。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "put a book on hold",
+    "id": "put a book on hold:reserve-a-library-item",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "動詞片語",
+    "zh": "預約借一本書",
+    "pattern": "put + 書 + on hold；圖書館用法，和電話等待不同",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "I put a book on hold yesterday.",
+        "我昨天預約了一本書。"
+      ],
+      [
+        "Both copies were checked out, so I put a book on hold and asked for it to be sent to the branch near work.",
+        "兩本都被借走了，我就預約了一本，請館方到時送到公司附近的分館。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "renew a loan",
+    "id": "renew a loan:extend-borrowing-time",
+    "level": 5,
+    "kind": "phrase",
+    "pos": "動詞片語",
+    "zh": "辦理續借",
+    "pattern": "renew a loan online / at the desk；在館內指延長借期，不是重新借一本",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "You can renew a loan online.",
+        "借閱中的資料可以上網續借。"
+      ],
+      [
+        "I tried to renew a loan from my phone before leaving town, but another reader was already waiting for that copy.",
+        "我出門前用手機試著續借，但那一本已經有人在等了。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "display copy",
+    "id": "display copy:copy-used-for-exhibition",
+    "level": 5,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "供展示的那一本或那份",
+    "pattern": "display copy of + 書名或刊物；是否外借視各館規則",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "Is the display copy for loan?",
+        "展示的這本可以外借嗎？"
+      ],
+      [
+        "The signed display copy stayed in a case while two ordinary copies of the same novel were available to borrow.",
+        "簽名版放在玻璃櫃裡展示，同一本小說還有兩本一般版可外借。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "collection development",
+    "id": "collection development:planning-and-curating-library-holdings",
+    "level": 7,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "館藏發展；決定館藏收錄方向與取捨",
+    "pattern": "a collection development policy / librarian；圖書館專業用語，包含選書、採購與汰換等",
+    "register": "圖書館用語",
+    "studyExamples": [
+      [
+        "Her job includes collection development.",
+        "她的工作包含館藏發展。"
+      ],
+      [
+        "The board discussed collection development before deciding which languages and age groups the new acquisitions should cover.",
+        "委員會先討論館藏發展方向，再決定新買的書要涵蓋哪些語言，以及適合哪些年齡的讀者。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "union catalog",
+    "id": "union catalog:shared-catalog-showing-holdings-of-multiple-libraries",
+    "level": 8,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "多館聯合目錄",
+    "pattern": "search a union catalog for + 館藏；列出不同成員館的持有情況",
+    "register": "專業、館藏管理",
+    "studyExamples": [
+      [
+        "The union catalog showed three copies nearby.",
+        "聯合目錄顯示附近有三本。"
+      ],
+      [
+        "The researcher checked the union catalog because she needed to know which of the partner libraries kept the oldest edition.",
+        "研究者查了聯合目錄，想知道哪間合作館收藏了年代最早的版本。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "archival fonds",
+    "id": "archival fonds:body-of-records-accumulated-by-one-originator",
+    "level": 9,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "全宗；同一個人或組織自然累積的整批檔案",
+    "pattern": "a fonds / the fonds of + 檔案產生者；fonds 單複數相同，並非依主題另行蒐集的文件",
+    "register": "專業、館藏管理",
+    "studyExamples": [
+      [
+        "The archival fonds contains the architect's work papers.",
+        "這個全宗收錄了那位建築師工作中累積的文件。"
+      ],
+      [
+        "The committee kept the architect's sketches, receipts, and later correspondence together as an archival fonds instead of filing them by subject across different collections.",
+        "委員會將這位建築師的草圖、收據和後期書信一起保存為一個全宗，而沒有按主題拆到各個館藏。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "provenance note",
+    "id": "provenance note:record-of-ownership-or-custody-history",
+    "level": 9,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "來源沿革備註",
+    "pattern": "a provenance note about + 所有、移轉或來源資訊；不等同出版者欄",
+    "register": "專業、館藏管理",
+    "studyExamples": [
+      [
+        "The catalog includes a provenance note.",
+        "目錄附有一則來源沿革備註。"
+      ],
+      [
+        "A provenance note explained that the annotated cookbook had belonged to a local café before the owner's family donated it to the archives.",
+        "來源沿革備註說明，這本寫了註記的食譜原本屬於一家在地咖啡店，後來由店主家人捐給檔案館。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "storytime session",
+    "id": "storytime session:scheduled-read-aloud-program",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "一場說故事活動",
+    "pattern": "attend / join a storytime session；常由館員為兒童朗讀",
+    "register": "日常、圖書館",
+    "studyExamples": [
+      [
+        "The storytime session starts at eleven.",
+        "說故事活動十一點開始。"
+      ],
+      [
+        "When the morning storytime session filled up, a librarian offered us two spots for the afternoon reading of the same picture book.",
+        "上午的說故事活動額滿了，館員就幫我們留了兩個下午場的位子，會念同一本繪本。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "course reserves",
+    "id": "course reserves:materials-held-for-use-by-a-course",
+    "level": 6,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "課程指定用書保留區；課程保留館藏",
+    "pattern": "put a text on course reserves；服務對象、借期及是否提供電子版依館規而異",
+    "register": "圖書館用語、校園",
+    "studyExamples": [
+      [
+        "The textbook is on course reserves.",
+        "這本教科書是課程保留用書。"
+      ],
+      [
+        "Rather than ask every student to buy the reader, the instructor put two copies on course reserves so the class could consult them at the library.",
+        "老師沒有叫每個人都買讀本，而是把兩本放進課程保留館藏，讓全班都能到圖書館查閱。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "lift-the-flap book",
+    "id": "lift-the-flap book:book-with-liftable-paper-panels",
+    "level": 3,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "翻翻書",
+    "pattern": "a lift-the-flap book with + 圖案或內容；用手翻開小頁片看底下",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "Sam chose a lift-the-flap book about birds.",
+        "山姆挑了一本介紹鳥類的翻翻書。"
+      ],
+      [
+        "On every page of the lift-the-flap book, my niece guessed which animal was behind the little paper door before opening it.",
+        "這本翻翻書的每一頁，我姪女都會先猜小紙門後面是哪一種動物，再把它打開。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "pop-up book",
+    "id": "pop-up book:book-with-paper-shapes-that-rise",
+    "level": 3,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "立體書",
+    "pattern": "open a pop-up book carefully；翻開時圖像會從頁面立起，而不只是印刷立體效果",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "The pop-up book opens into a castle.",
+        "那本立體書一打開，就立起一座城堡。"
+      ],
+      [
+        "At the last page of the pop-up book, a paper ship rose from the middle as the two covers moved apart.",
+        "翻到立體書最後一頁、把兩邊攤開時，一艘紙船就從中間立了起來。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "wordless picture book",
+    "id": "wordless picture book:illustrated-story-without-text",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "無字繪本",
+    "pattern": "tell a story from a wordless picture book；用連續圖像說故事，內文不靠文字敘事",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "We shared a wordless picture book.",
+        "我們一起看了一本無字繪本。"
+      ],
+      [
+        "Each child told a different version of the story after looking through the same wordless picture book.",
+        "孩子們看了同一本無字繪本，卻各自講出不一樣的故事。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "bilingual edition",
+    "id": "bilingual edition:version-containing-two-languages",
+    "level": 4,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "雙語版本",
+    "pattern": "a bilingual edition of + 作品；在同一版本放入兩種語言的內容",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "She bought a bilingual edition of the poems.",
+        "她買了那本詩集的雙語版。"
+      ],
+      [
+        "The bilingual edition printed the Korean text on the left and the English translation on the facing page.",
+        "這個雙語版左頁印韓文原文，右邊的對頁印英文翻譯。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "easy reader",
+    "id": "easy reader:book-for-beginning-readers",
+    "level": 5,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "初階讀本",
+    "pattern": "an easy reader for beginning readers；靠短句、簡單詞彙等降低閱讀門檻",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "The librarian found an easy reader about pets.",
+        "館員找了一本介紹寵物的初階讀本。"
+      ],
+      [
+        "Like the first book in the series, this easy reader uses short sentences and repeats a few common words on each page.",
+        "跟這個系列的第一本一樣，這本初階讀本用的句子很短，而且每頁都會重複幾個常用字。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "reluctant reader",
+    "id": "reluctant reader:person-unwilling-to-read-for-enjoyment",
+    "level": 5,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "不太想閱讀的人",
+    "pattern": "engage / encourage a reluctant reader；形容意願，不等同讀不懂",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "A comic drew in one reluctant reader.",
+        "有個平常不愛看書的孩子被一本漫畫吸引了。"
+      ],
+      [
+        "As a reluctant reader, he was surprised to find himself finishing a mystery novel set near his own neighborhood.",
+        "他平常不怎麼愛看書，沒想到竟然讀完了一本以自家附近為背景的推理小說。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "face-out display",
+    "id": "face-out display:display-showing-book-covers",
+    "level": 6,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "封面朝外的陳列",
+    "pattern": "place titles in a face-out display；讓封面而非書脊面向讀者",
+    "register": "日常、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "The face-out display caught my eye.",
+        "那排封面朝外的書吸引了我的目光。"
+      ],
+      [
+        "The librarian switched to a face-out display so children could recognize favorite books from the pictures on their covers.",
+        "館員把書改成封面朝外，讓小朋友一看封面的圖就能認出自己喜歡的書。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "decodable reader",
+    "id": "decodable reader:reader-matching-phonics-already-taught",
+    "level": 8,
+    "kind": "phrase",
+    "pos": "名詞片語",
+    "zh": "配合已學拼讀規則的讀本",
+    "pattern": "use a decodable reader after teaching + 拼讀規則；重點是能依已學規則拼讀，不單是篇幅簡單",
+    "register": "專業、圖書館或閱讀教學",
+    "studyExamples": [
+      [
+        "We use this decodable reader to practice short vowels.",
+        "我們用這本拼讀讀本練習短母音。"
+      ],
+      [
+        "The teacher chose a decodable reader that used the spelling patterns the class had practiced, with very few words outside those patterns.",
+        "老師選了一本拼讀讀本，內容多半使用班上練過的拼字規則，超出那些規則的字很少。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  }
+]

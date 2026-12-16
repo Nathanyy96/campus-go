@@ -1,0 +1,754 @@
+{
+  "base": "a358b78175ae9fbed8166f7cc50abe1f7b01304b",
+  "freeze": "2026-12-16T07:00:00Z",
+  "counts": [
+    {
+      "batch": "0500",
+      "entryCommit": "37a992699412552d3ca723d2458749486456fc4b",
+      "questionCommit": "9d301def45a8b992660cec04b1f1ff6da0aa8d47",
+      "intake": 22,
+      "accepted": 21,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0700-01.json",
+        "editorial/questions/qa-approved-20261216-0700-01.json"
+      ]
+    },
+    {
+      "batch": "0530",
+      "entryCommit": "6b3e4b2e74958972b3e98b6129deceb8829f9ed6",
+      "questionCommit": "458953967ab42628e86aa493bda46f35dfbe7b17",
+      "intake": 23,
+      "accepted": 21,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0700-02.json",
+        "editorial/questions/qa-approved-20261216-0700-02.json"
+      ]
+    },
+    {
+      "batch": "0600",
+      "entryCommit": "3ba90ea8fa3de305760d93c6863e930d3a66b4ba",
+      "questionCommit": "5099aa47b3c0572df998b8e173e56eed3686018e",
+      "intake": 20,
+      "accepted": 20,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0700-03.json",
+        "editorial/questions/qa-approved-20261216-0700-03.json"
+      ]
+    },
+    {
+      "batch": "0630",
+      "entryCommit": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2",
+      "questionCommit": "6f8be748145c75b0cf412db67c3e2a82199eb9bf",
+      "intake": 19,
+      "accepted": 19,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-0700-04.json",
+        "editorial/questions/qa-approved-20261216-0700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "leave the keys on the counter:put-keys-on-the-counter-for-someone-to-collect",
+      "batch": "0500",
+      "questionId": "leave-the-keys-on-the-counter-put-keys-on-the-counter-for-someone-to-collect-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "房客退房與房仲交接皆明確；兩串皆不可帶走的原句仍容許帶一串，補齊。"
+    },
+    {
+      "senseId": "put a name on the mailbox:label-a-mailbox-with-a-residents-name",
+      "batch": "0500",
+      "questionId": "put-a-name-on-the-mailbox-label-a-mailbox-with-a-residents-name-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "姓名貼標籤不是任意標記；英文用自己的姓名線索，中文改『貼』。"
+    },
+    {
+      "senseId": "check that the door locks:make-sure-the-door-can-be-locked",
+      "batch": "0500",
+      "questionId": "check-that-the-door-locks-make-sure-the-door-can-be-locked-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把能鎖與已鎖分開；原題操作後仍需確認。"
+    },
+    {
+      "senseId": "stick when you close it:catch-or-jam-a-little-during-closing",
+      "batch": "0500",
+      "questionId": "stick-when-you-close-it-catch-or-jam-a-little-during-closing-20261216-0500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拉出順暢與推回卡住兩個方向區分清楚，原第一題把抽屜寫成英語主詞又用 you close it 稍迂迴但成立。"
+    },
+    {
+      "senseId": "replace a missing key:provide-another-key-to-replace-a-lost-one",
+      "batch": "0500",
+      "questionId": "replace-a-missing-key-provide-another-key-to-replace-a-lost-one-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補發不同於多配備用，兩題都有真正遺失線索；管理室不是泛指辦公室。"
+    },
+    {
+      "senseId": "cosmetic damage:damage-affecting-only-appearance",
+      "batch": "0500",
+      "questionId": "cosmetic-damage-damage-affecting-only-appearance-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原題最後的 which 容易指抽屜正常開關而非掉漆，改清楚；凹痕與機械故障 distinction 保留。"
+    },
+    {
+      "senseId": "retain a copy for your records:keep-a-copy-for-future-reference",
+      "batch": "0500",
+      "questionId": "retain-a-copy-for-your-records-keep-a-copy-for-future-reference-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正本交出、掃描件留底與收據金額證明都吻合；台灣自然用『櫃檯人員』。"
+    },
+    {
+      "senseId": "surrender possession:return-control-and-occupancy-of-premises",
+      "batch": "0500",
+      "questionId": "surrender-possession-return-control-and-occupancy-of-premises-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留正式交還用語，中文不硬譯『場地的占有與控制』，不暗示所有租約同一條件。"
+    },
+    {
+      "senseId": "make-good obligation:required-restoration-of-leased-premises",
+      "batch": "0500",
+      "questionId": "make-good-obligation-required-restoration-of-leased-premises-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "復原的義務不是條款本身說了什麼，題幹改有約定復原條件。"
+    },
+    {
+      "senseId": "keep the door propped open:hold-a-door-open-with-an-object",
+      "batch": "0500",
+      "questionId": "keep-the-door-propped-open-hold-a-door-open-with-an-object-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "楔形門擋是固定開門手段；禁止留縫跟不必上鎖不混用。"
+    },
+    {
+      "senseId": "get the key to turn:manage-to-turn-a-key-in-a-lock",
+      "batch": "0500",
+      "questionId": "get-the-key-to-turn-manage-to-turn-a-key-in-a-lock-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都測插入後轉不動，第一題略可轉動和第二題完全卡住有區別；中文改常用說法。"
+    },
+    {
+      "senseId": "get a receipt for the deposit:obtain-written-proof-that-a-deposit-was-paid",
+      "batch": "0500",
+      "questionId": "get-a-receipt-for-the-deposit-obtain-written-proof-that-a-deposit-was-paid-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "security money 改慣用 paid the security deposit；仍以付款證明區別退款。"
+    },
+    {
+      "senseId": "rekey the lock:change-which-key-operates-the-lock",
+      "batch": "0500",
+      "questionId": "rekey-the-lock-change-which-key-operates-the-lock-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留原鎖、改變可用鑰匙是明確線索，修『換掉鎖芯』過廣。"
+    },
+    {
+      "senseId": "close it all the way:shut-something-completely",
+      "batch": "0500",
+      "questionId": "close-it-all-the-way-shut-something-completely-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冰箱門需關到底，改 until you close it all the way 的繞口。"
+    },
+    {
+      "senseId": "lock it from the inside:secure-an-access-point-from-inside",
+      "batch": "0500",
+      "questionId": "lock-it-from-the-inside-secure-an-access-point-from-inside-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "試衣間人已在裡面，旋鈕是在門的內側；修翻譯腔。"
+    },
+    {
+      "senseId": "jam shut:become-stuck-in-a-closed-position",
+      "batch": "0500",
+      "questionId": "jam-shut-become-stuck-in-a-closed-position-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "卡在關閉位置是已經合上，不是推到一半；補時間關係與錯項。"
+    },
+    {
+      "senseId": "pull the door to:draw-an-open-door-closed",
+      "batch": "0500",
+      "questionId": "pull-the-door-to-draw-an-open-door-closed-20261216-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "舊詞庫已收 pull the door shut（2026-12-11 09:44）；兩者現有教學皆是把門拉關上。關到哪裡、是否扣上門閂沒有明確且共同適用的穩定區別，此批不另外出卡。"
+    },
+    {
+      "senseId": "unpack the essentials:take-needed-everyday-items-out-of-packed-luggage",
+      "batch": "0500",
+      "questionId": "unpack-the-essentials-take-needed-everyday-items-out-of-packed-luggage-20261216-0500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "皂、睡衣、乾淨毛巾與搬家後急需用的東西都比整理家具、貼標籤更對題。"
+    },
+    {
+      "senseId": "rub against the floor:move-in-contact-with-and-scrape-the-floor",
+      "batch": "0500",
+      "questionId": "rub-against-the-floor-move-in-contact-with-and-scrape-the-floor-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外觀 finish 容易被誤以為是櫃身；補說要保護的是木地板表面。"
+    },
+    {
+      "senseId": "have a spare cut:get-a-duplicate-key-made",
+      "batch": "0500",
+      "questionId": "have-a-spare-cut-get-a-duplicate-key-made-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有原鑰匙而新增一把，與遺失補發和重設鎖芯都不同；店家用『配鑰匙的店』。"
+    },
+    {
+      "senseId": "deduct from the deposit:subtract-an-amount-from-money-held-as-a-deposit",
+      "batch": "0500",
+      "questionId": "deduct-from-the-deposit-subtract-an-amount-from-money-held-as-a-deposit-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "deduct 常帶扣款項目，但目標字串不能插字，補前句讓省略的費用一目了然。"
+    },
+    {
+      "senseId": "allow for drying time:include-the-time-needed-for-a-surface-to-dry",
+      "batch": "0500",
+      "questionId": "allow-for-drying-time-include-the-time-needed-for-a-surface-to-dry-20261216-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "刷兩層和上清漆場景保留；地板 sealed 不是用填料『封填』。"
+    },
+    {
+      "senseId": "leave wet shoes by the door:keep-wet-shoes-near-the-entryway",
+      "batch": "0530",
+      "questionId": "leave-wet-shoes-by-the-door-keep-wet-shoes-near-the-entryway-20261216-0530",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Near duplicate of already QA-reviewed `leave it by the door`: same placement construction; wet shoes is a transparent object substitution. Retain as practice cue for original, not extra head."
+    },
+    {
+      "senseId": "get water in your shoes:have-water-enter-the-shoes-you-are-wearing",
+      "batch": "0530",
+      "questionId": "get-water-in-your-shoes-have-water-enter-the-shoes-you-are-wearing-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both submerged shoe opening and squelch indicate water inside footwear; distinct from externally wet footwear."
+    },
+    {
+      "senseId": "keep the windows cracked:leave-windows-slightly-open",
+      "batch": "0530",
+      "questionId": "keep-the-windows-cracked-leave-windows-slightly-open-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Ventilation through narrow gap versus wholly opening, curtaining, or fully closing; valid."
+    },
+    {
+      "senseId": "wait for a break in the rain:wait-until-rain-temporarily-eases-or-stops",
+      "batch": "0530",
+      "questionId": "wait-for-a-break-in-the-rain-wait-until-rain-temporarily-eases-or-stops-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Alternating showers and shelter explicitly establish waiting, unlike cancellation or a long delay."
+    },
+    {
+      "senseId": "have a wet-weather plan:have-an-alternative-if-rain-affects-an-activity",
+      "batch": "0530",
+      "questionId": "have-a-wet-weather-plan-have-an-alternative-if-rain-affects-an-activity-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Contingency for weather distinct from actual indoor relocation; fallbacks clearly established."
+    },
+    {
+      "senseId": "move the event indoors:change-the-event-to-an-indoor-location",
+      "batch": "0530",
+      "questionId": "move-the-event-indoors-change-the-event-to-an-indoor-location-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Venue moves while event persists; distinct from calendar changes, cancellation or shortening."
+    },
+    {
+      "senseId": "a rain-shortened game:game-ended-early-because-of-rain",
+      "batch": "0530",
+      "questionId": "a-rain-shortened-game-game-ended-early-because-of-rain-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Three innings and two periods establish early termination; related but different syntactic frame from weather-related delay."
+    },
+    {
+      "senseId": "call it on account of rain:end-the-activity-because-of-rain",
+      "batch": "0530",
+      "questionId": "call-it-on-account-of-rain-end-the-activity-because-of-rain-20261216-0530",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "'Call it on account of rain' is weak as a standalone reusable head: idiomatic 'call the game on account of rain' needs explicit object or established antecedent, and teaches a transparent reformulation of rain-shortened game in both modes. Hold for tighter headword treatment."
+    },
+    {
+      "senseId": "waterlogged turf:grass-surface-saturated-with-water",
+      "batch": "0530",
+      "questionId": "waterlogged-turf-grass-surface-saturated-with-water-20261216-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C water on the field itself does not imply grass, since artificial track could flood. Add grass-specific cue."
+    },
+    {
+      "senseId": "a weather-related delay:delay-caused-by-weather-conditions",
+      "batch": "0530",
+      "questionId": "a-weather-related-delay-delay-caused-by-weather-conditions-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Fog and lightning both cause later starts; valid contrasts to breakdown, closure, and venue change."
+    },
+    {
+      "senseId": "issue an all-clear:officially-announce-that-restrictions-can-end",
+      "batch": "0530",
+      "questionId": "issue-an-all-clear-officially-announce-that-restrictions-can-end-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Official permission to return after inspection and closure distinct from warning or fee."
+    },
+    {
+      "senseId": "operational cutoff:latest-time-a-process-decision-or-step-can-occur",
+      "batch": "0530",
+      "questionId": "operational-cutoff-latest-time-a-process-decision-or-step-can-occur-20261216-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Fix duplicated 要 in long study example. Both prompts establish latest cutoff to finish dependent setup."
+    },
+    {
+      "senseId": "keep your socks dry:prevent-your-socks-from-getting-wet",
+      "batch": "0530",
+      "questionId": "keep-your-socks-dry-prevent-your-socks-from-getting-wet-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Waterproof boots and closed bag separately maintain dryness."
+    },
+    {
+      "senseId": "wipe the rain off your glasses:wipe-rainwater-away-from-spectacles",
+      "batch": "0530",
+      "questionId": "wipe-the-rain-off-your-glasses-wipe-rainwater-away-from-spectacles-20261216-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C timetable hard to read could imply low lighting; add actual water droplets on lenses."
+    },
+    {
+      "senseId": "water dripping from the ceiling:water-falling-in-drops-from-the-ceiling",
+      "batch": "0530",
+      "questionId": "water-dripping-from-the-ceiling-water-falling-in-drops-from-the-ceiling-20261216-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M overhead stain works; C rain blowing in could be visible overhead without actual ceiling source. Make source explicit."
+    },
+    {
+      "senseId": "rain blowing in:rain-carried-into-a-sheltered-area-by-wind",
+      "batch": "0530",
+      "questionId": "rain-blowing-in-rain-carried-into-a-sheltered-area-by-wind-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Gust through opening and sideways rain through porch distinguish ceiling leak vs steam and daylight."
+    },
+    {
+      "senseId": "soggy underfoot:soft-and-very-wet-where-one-steps",
+      "batch": "0530",
+      "questionId": "soggy-underfoot-soft-and-very-wet-where-one-steps-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Footprints fill with water and shoes sink on rainy path; both valid."
+    },
+    {
+      "senseId": "set aside a backup date:reserve-another-date-in-case-the-original-cannot-be-used",
+      "batch": "0530",
+      "questionId": "set-aside-a-backup-date-reserve-another-date-in-case-the-original-cannot-be-used-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Original date remains first choice; reserve alternate date rather than announce new venue."
+    },
+    {
+      "senseId": "announce a venue change:inform-attendees-that-a-different-location-will-be-used",
+      "batch": "0530",
+      "questionId": "announce-a-venue-change-inform-attendees-that-a-different-location-will-be-used-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Original time still fixed, communication provides new address; alternative cancel contradictory."
+    },
+    {
+      "senseId": "factor in setup time:include-time-for-preparations-in-a-calculation",
+      "batch": "0530",
+      "questionId": "factor-in-setup-time-include-time-for-preparations-in-a-calculation-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Assembly or chairs beforehand are actual preparation, target differs from show time."
+    },
+    {
+      "senseId": "between showers:in-the-short-dry-periods-between-spells-of-rain",
+      "batch": "0530",
+      "questionId": "between-showers-in-the-short-dry-periods-between-spells-of-rain-20261216-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M TW syntax unnatural 搬海報穿過庭院, recast. C rain returning and retreating distinct."
+    },
+    {
+      "senseId": "rain coming down sideways:rain-blown-nearly-horizontal-by-strong-wind",
+      "batch": "0530",
+      "questionId": "rain-coming-down-sideways-rain-blown-nearly-horizontal-by-strong-wind-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Horizontal wind-driven rain imposes distinct weather description from normal drizzle, fog and sun."
+    },
+    {
+      "senseId": "curtail outdoor programming:reduce-the-duration-or-scope-of-outdoor-activities",
+      "batch": "0530",
+      "questionId": "curtail-outdoor-programming-reduce-the-duration-or-scope-of-outdoor-activities-20261216-0530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both outdoor cuts retain at least part of outdoor programme, so moving all events indoors/canceling are excluded."
+    },
+    {
+      "senseId": "get a second estimate:seek-another-price-estimate",
+      "batch": "0600",
+      "questionId": "get-a-second-estimate-seek-another-price-estimate-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "source a replacement part:find-and-obtain-replacement-component",
+      "batch": "0600",
+      "questionId": "source-a-replacement-part-find-and-obtain-replacement-component-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Align bulb-holder and radio context; original meaning rationale had a radio absent from stem."
+    },
+    {
+      "senseId": "break down the repair cost:itemize-repair-charges",
+      "batch": "0600",
+      "questionId": "break-down-the-repair-cost-itemize-repair-charges-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "approve a revised estimate:accept-updated-price-estimate",
+      "batch": "0600",
+      "questionId": "approve-a-revised-estimate-accept-updated-price-estimate-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "reproduce the fault:make-the-same-fault-occur-again",
+      "batch": "0600",
+      "questionId": "reproduce-the-fault-make-the-same-fault-occur-again-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "bench test:test-a-component-on-a-workbench",
+      "batch": "0600",
+      "questionId": "bench-test-test-a-component-on-a-workbench-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "waive the diagnostic fee:choose-not-to-collect-diagnostic-charge",
+      "batch": "0600",
+      "questionId": "waive-the-diagnostic-fee-choose-not-to-collect-diagnostic-charge-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "latent defect:defect-not-apparent-at-first",
+      "batch": "0600",
+      "questionId": "latent-defect-defect-not-apparent-at-first-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Hidden pre-existing defect versus impact; contrast made explicit."
+    },
+    {
+      "senseId": "repair ticket:job-record-or-reference-number",
+      "batch": "0600",
+      "questionId": "repair-ticket-job-record-or-reference-number-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Do not teach ticket and the ticket number as exact synonyms."
+    },
+    {
+      "senseId": "temporary fix:short-term-solution",
+      "batch": "0600",
+      "questionId": "temporary-fix-short-term-solution-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "check for damage:inspect-for-physical-harm",
+      "batch": "0600",
+      "questionId": "check-for-damage-inspect-for-physical-harm-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "use a loaner:use-temporary-item-lent-by-service-provider",
+      "batch": "0600",
+      "questionId": "use-a-loaner-use-temporary-item-lent-by-service-provider-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "strip a screw:damage-screw-head-or-threads",
+      "batch": "0600",
+      "questionId": "strip-a-screw-damage-screw-head-or-threads-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Damage to recess is not inherently caused by tightening, and is distinct from thread damage."
+    },
+    {
+      "senseId": "seat the connector:insert-connector-fully-in-correct-place",
+      "batch": "0600",
+      "questionId": "seat-the-connector-insert-connector-fully-in-correct-place-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "remanufactured component:rebuilt-and-tested-to-original-specifications",
+      "batch": "0600",
+      "questionId": "remanufactured-component-rebuilt-and-tested-to-original-specifications-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "drop-off receipt:proof-item-left-at-counter",
+      "batch": "0600",
+      "questionId": "drop-off-receipt-proof-item-left-at-counter-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "parts and labor:parts-cost-and-work-charge",
+      "batch": "0600",
+      "questionId": "parts-and-labor-parts-cost-and-work-charge-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "call-out charge:fee-for-a-service-visit",
+      "batch": "0600",
+      "questionId": "call-out-charge-fee-for-a-service-visit-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Visit-only fee explicitly excludes repair labor even if no parts are used."
+    },
+    {
+      "senseId": "wear item:part-expected-to-wear-out",
+      "batch": "0600",
+      "questionId": "wear-item-part-expected-to-wear-out-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "teardown inspection:inspect-by-disassembling",
+      "batch": "0600",
+      "questionId": "teardown-inspection-inspect-by-disassembling-20261216-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and both questions independently reviewed; made wording or clues more natural and kept IDs and choices."
+    },
+    {
+      "senseId": "pick up a hold:collect-requested-item-being-held",
+      "batch": "0630",
+      "questionId": "pick-up-a-hold-collect-requested-item-being-held-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "領取已保留館藏，不是重新預約；調整通知與到館敘述。"
+    },
+    {
+      "senseId": "public computer:computer-available-for-public-use",
+      "batch": "0630",
+      "questionId": "public-computer-computer-available-for-public-use-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "公用電腦由館方開放，不是平板或充電座；澄清電力用語。"
+    },
+    {
+      "senseId": "put a book on hold:reserve-a-library-item",
+      "batch": "0630",
+      "questionId": "put-a-book-on-hold-reserve-a-library-item-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "未到館與已可領取兩階段分明；借出的是複本。"
+    },
+    {
+      "senseId": "renew a loan:extend-borrowing-time",
+      "batch": "0630",
+      "questionId": "renew-a-loan-extend-borrowing-time-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "續借同一份資料而非付費或預約別本；自然說明還書日。"
+    },
+    {
+      "senseId": "display copy:copy-used-for-exhibition",
+      "batch": "0630",
+      "questionId": "display-copy-copy-used-for-exhibition-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展示本不同於外借本，展覽不必假設有典禮。"
+    },
+    {
+      "senseId": "collection development:planning-and-curating-library-holdings",
+      "batch": "0630",
+      "questionId": "collection-development-planning-and-curating-library-holdings-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "館藏選擇、汰換都具體，非整修或人力安排。"
+    },
+    {
+      "senseId": "union catalog:shared-catalog-showing-holdings-of-multiple-libraries",
+      "batch": "0630",
+      "questionId": "union-catalog-shared-catalog-showing-holdings-of-multiple-libraries-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "跨館查詢而非單館清冊；釐清年代最早。"
+    },
+    {
+      "senseId": "archival fonds:body-of-records-accumulated-by-one-originator",
+      "batch": "0630",
+      "questionId": "archival-fonds-body-of-records-accumulated-by-one-originator-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "自然累積與事後依主題收集有別；全宗單複數提示正確。"
+    },
+    {
+      "senseId": "provenance note:record-of-ownership-or-custody-history",
+      "batch": "0630",
+      "questionId": "provenance-note-record-of-ownership-or-custody-history-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "所有權與保管歷史都可記錄，非出版日期或品況。"
+    },
+    {
+      "senseId": "storytime session:scheduled-read-aloud-program",
+      "batch": "0630",
+      "questionId": "storytime-session-scheduled-read-aloud-program-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "館員朗讀繪本而非自習、導覽或修書。"
+    },
+    {
+      "senseId": "course reserves:materials-held-for-use-by-a-course",
+      "batch": "0630",
+      "questionId": "course-reserves-materials-held-for-use-by-a-course-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "指定課程共用與個人預約取書不同。"
+    },
+    {
+      "senseId": "lift-the-flap book:book-with-liftable-paper-panels",
+      "batch": "0630",
+      "questionId": "lift-the-flap-book-book-with-liftable-paper-panels-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補上平面頁不會自動立起，與立體書的互為干擾選項明確區隔。"
+    },
+    {
+      "senseId": "pop-up book:book-with-paper-shapes-that-rise",
+      "batch": "0630",
+      "questionId": "pop-up-book-book-with-paper-shapes-that-rise-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不另掀紙片；以打開時自動立起作為關鍵線索。"
+    },
+    {
+      "senseId": "wordless picture book:illustrated-story-without-text",
+      "batch": "0630",
+      "questionId": "wordless-picture-book-illustrated-story-without-text-20261216-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "內文完全靠畫面，非空白或雙語單行本；兩例子的敘事情境有異。"
+    },
+    {
+      "senseId": "bilingual edition:version-containing-two-languages",
+      "batch": "0630",
+      "questionId": "bilingual-edition-version-containing-two-languages-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一本有雙語，釐清對頁而非封面。"
+    },
+    {
+      "senseId": "easy reader:book-for-beginning-readers",
+      "batch": "0630",
+      "questionId": "easy-reader-book-for-beginning-readers-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標明為初學者編寫的簡單完整故事，排除百科／經典原著並移除冠詞洩題。"
+    },
+    {
+      "senseId": "reluctant reader:person-unwilling-to-read-for-enjoyment",
+      "batch": "0630",
+      "questionId": "reluctant-reader-person-unwilling-to-read-for-enjoyment-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "意願與能力分開；修正漏譯。"
+    },
+    {
+      "senseId": "face-out display:display-showing-book-covers",
+      "batch": "0630",
+      "questionId": "face-out-display-display-showing-book-covers-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "封面與書脊朝向不同；修正錯項說明語病。"
+    },
+    {
+      "senseId": "decodable reader:reader-matching-phonics-already-taught",
+      "batch": "0630",
+      "questionId": "decodable-reader-reader-matching-phonics-already-taught-20261216-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "教過的字母音規則才是線索，與一般初階讀本不同。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "batch": "0430",
+      "reason": "題庫線未出題：固定顯示小寫 I，待能保留詞義鍵又正確顯示。"
+    },
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "batch": "0130",
+      "reason": "前輪未解的舊題選項相容性阻擋，本輪不混入。"
+    }
+  ],
+  "intake": 84,
+  "accepted": 81,
+  "hold": 3,
+  "amended": 57,
+  "tiers": {
+    "beginner": 29,
+    "intermediate": 24,
+    "advanced": 28
+  },
+  "totals": {
+    "senses": 23725,
+    "heads": 20602,
+    "questions": 47938
+  }
+}
