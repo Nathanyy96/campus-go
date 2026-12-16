@@ -114,6 +114,18 @@ let page='home',level=0,query='',hide=false,type='mixed',hint=false,reviewMode=f
 const app=document.querySelector('#app'),nav=document.querySelector('#nav');
 const optionsLevels=(selection=level)=>['全部級別',...levels].map((l,i)=>'<option value="'+i+'" '+(selection===i?'selected':'')+'>'+l+'</option>').join('');
 const isExpression=w=>!!w.kind&&w.kind!=='word';
+const vocabPrefsKey='campus-english-vocab-preferences-v1';
+try {
+  const prefs=JSON.parse(localStorage.getItem(vocabPrefsKey));
+  if(prefs && typeof prefs==='object' && !Array.isArray(prefs)){
+    query=typeof prefs.query==='string'?prefs.query.slice(0,160):'';
+    hide=prefs.hide===true;
+    vocabLevel=isLevel(prefs.level)?prefs.level:0;
+  }
+}catch{}
+function saveVocabPrefs(){
+  try{localStorage.setItem(vocabPrefsKey,JSON.stringify({query:query.slice(0,160),hide,level:vocabLevel}));}catch{}
+}
 const groupKey=text=>text.normalize('NFKC').replace(/[’‘]/g,"'").trim().replace(/\s+/g,' ').toLowerCase();
 const spellingVariants=new Map([['under way','underway'],['ad-lib','ad lib']]);
 const dictionaryKey=word=>{const key=groupKey(word);return spellingVariants.get(key)??key;};
@@ -275,7 +287,7 @@ function newQuestion(){
   const e=choices[Math.floor(Math.random()*choices.length)];
   q={w,t,e,opts:shuffle(choicesFor(w,t,contexts(w)[e]).map(([en,zh],i)=>({en,zh,correct:i===0}))),chosen:null};
 }
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.vocabPage!==undefined&&page==='vocab'){const step=Number(d.vocabPage);if(b.disabled||Math.abs(step)!==1)return;vocabPage=Math.max(0,vocabPage+step);render();document.querySelector('#vocabTitle')?.focus();return;}if(b.id==='jumpExpressions'&&page==='vocab'&&expressionStart>=0){query='';level=0;vocabLevel=0;vocabPage=Math.floor(expressionStart/VOCAB_PAGE_SIZE);render();document.querySelector('#expressionHeading')?.focus();return;}if(d.startPath!==undefined){const n=Number(d.startPath);if(n>0&&isLevel(n)){state.startLevel=n;save();go('practice');}return;}if(b.id==='backToBank'&&page==='practice'){page='vocab';level=vocabLevel;focusSense=null;focusWord=null;reviewMode=false;q=null;answered=false;render();document.querySelector('#vocabTitle')?.focus();return;}if(d.page){go(d.page);return;}if(d.practiceWord&&dictGroups.has(d.practiceWord)){
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.vocabPage!==undefined&&page==='vocab'){const step=Number(d.vocabPage);if(b.disabled||Math.abs(step)!==1)return;vocabPage=Math.max(0,vocabPage+step);render();document.querySelector('#vocabTitle')?.focus();return;}if(b.id==='jumpExpressions'&&page==='vocab'&&expressionStart>=0){query='';level=0;vocabLevel=0;saveVocabPrefs();vocabPage=Math.floor(expressionStart/VOCAB_PAGE_SIZE);render();document.querySelector('#expressionHeading')?.focus();return;}if(d.startPath!==undefined){const n=Number(d.startPath);if(n>0&&isLevel(n)){state.startLevel=n;save();go('practice');}return;}if(b.id==='backToBank'&&page==='practice'){page='vocab';level=vocabLevel;focusSense=null;focusWord=null;reviewMode=false;q=null;answered=false;render();document.querySelector('#vocabTitle')?.focus();return;}if(d.page){go(d.page);return;}if(d.practiceWord&&dictGroups.has(d.practiceWord)){
   page='practice';focusSense=null;focusWord=d.practiceWord;level=dictGroups.get(focusWord).some(w=>w.level===vocabLevel)?vocabLevel:dictGroups.get(focusWord)[0].level;
   type='mixed';reviewMode=false;q=null;answered=false;render();return;
 }if(d.sense&&entries.has(d.sense)){
@@ -283,7 +295,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 }if(d.known&&entries.has(d.known)){
   state.known=state.known.includes(d.known)?state.known.filter(id=>id!==d.known):[...state.known,d.known];
   save();if(page==='practice'){if(focusSense===d.known)focusSense=null;newQuestion();}render();if(page==='vocab')restoreSenseControl('known',d.known);return;
-}if(d.book){state.bookmarks=state.bookmarks.includes(d.book)?state.bookmarks.filter(w=>w!==d.book):[...state.bookmarks,d.book];save();render();if(page==='vocab'||page==='practice')restoreSenseControl('book',d.book);}if(d.speak){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(d.speak);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u);}else alert('此瀏覽器不支援發音。');}if(b.id==='hide'){hide=!hide;render();}if(b.id==='reviewStart'||b.id==='dueStart'){page='practice';focusSense=null;focusWord=null;reviewMode=b.id==='dueStart'?'due':'wrong';level=0;type='mixed';q=null;answered=false;render();}if(d.answer!==undefined&&q&&!answered){const choice=Number(d.answer);if(!Number.isInteger(choice)||!q.opts[choice])return;answered=true;q.chosen=choice;const w=q.w;const correct=q.opts[choice].correct;const id=senseKey(w);const p=state.progress[id]??={types:[],examples:[]};p.review=recordReview(p.review,correct);state.attempts++;if(correct){state.correct++;if(!p.types.includes(q.t))p.types.push(q.t);p.examples??=[];if(!p.examples.includes(q.e??0))p.examples.push(q.e??0);state.wrong=state.wrong.filter(x=>x!==id);}else{state.wrong=[...new Set([...state.wrong,id])];}save();render();}if(b.id==='next'){newQuestion();render();}if(b.id==='export'){const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='campus-english-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}});
+}if(d.book){state.bookmarks=state.bookmarks.includes(d.book)?state.bookmarks.filter(w=>w!==d.book):[...state.bookmarks,d.book];save();render();if(page==='vocab'||page==='practice')restoreSenseControl('book',d.book);}if(d.speak){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(d.speak);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u);}else alert('此瀏覽器不支援發音。');}if(b.id==='hide'){hide=!hide;saveVocabPrefs();render();}if(b.id==='reviewStart'||b.id==='dueStart'){page='practice';focusSense=null;focusWord=null;reviewMode=b.id==='dueStart'?'due':'wrong';level=0;type='mixed';q=null;answered=false;render();}if(d.answer!==undefined&&q&&!answered){const choice=Number(d.answer);if(!Number.isInteger(choice)||!q.opts[choice])return;answered=true;q.chosen=choice;const w=q.w;const correct=q.opts[choice].correct;const id=senseKey(w);const p=state.progress[id]??={types:[],examples:[]};p.review=recordReview(p.review,correct);state.attempts++;if(correct){state.correct++;if(!p.types.includes(q.t))p.types.push(q.t);p.examples??=[];if(!p.examples.includes(q.e??0))p.examples.push(q.e??0);state.wrong=state.wrong.filter(x=>x!==id);}else{state.wrong=[...new Set([...state.wrong,id])];}save();render();}if(b.id==='next'){newQuestion();render();}if(b.id==='export'){const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='campus-english-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}});
 function restoreSenseControl(kind,id){
  const buttons=app.querySelectorAll?.('button[data-'+kind+']');
  if(buttons)Array.from(buttons).find(b=>b.dataset[kind]===id)?.focus({preventScroll:true});
@@ -294,12 +306,12 @@ document.addEventListener('toggle',e=>{
 },true);
 function searchVocabulary(el){
   if(el.id!=='search'||query===el.value)return;
-  const start=el.selectionStart,end=el.selectionEnd;query=el.value;vocabPage=0;render();
+  const start=el.selectionStart,end=el.selectionEnd;query=el.value;vocabPage=0;saveVocabPrefs();render();
   const next=document.querySelector('#search');next?.focus({preventScroll:true});
   if(next&&start!==null&&end!==null)next.setSelectionRange(start,end);
 }
 document.addEventListener('input',e=>{if(!e.isComposing)searchVocabulary(e.target);});
 document.addEventListener('compositionend',e=>searchVocabulary(e.target));
-document.addEventListener('change',async e=>{const el=e.target;if(el.id==='startLevel'){const n=Number(el.value);if(isLevel(n)){state.startLevel=n;save();render();}return;}if(el.id==='level'){const n=Number(el.value);if(!isLevel(n))return;level=n;if(page==='vocab'){vocabLevel=n;vocabPage=0;}focusSense=null;focusWord=null;q=null;answered=false;render();document.querySelector('#level')?.focus({preventScroll:true});}if(el.id==='type'){type=el.value;q=null;answered=false;render();}if(el.id==='hint'){hint=el.checked;render();}if(el.id==='import'&&el.files[0]){try{if(el.files[0].size>2000000)throw Error('備份檔過大');const next=validate(JSON.parse(await el.files[0].text()));if(confirm('以此備份取代目前學習紀錄？')){state=next;save();render();document.querySelector('#importStatus').textContent='已匯入。';}}catch(e){document.querySelector('#importStatus').textContent='無法匯入：'+e.message;}}});
+document.addEventListener('change',async e=>{const el=e.target;if(el.id==='startLevel'){const n=Number(el.value);if(isLevel(n)){state.startLevel=n;save();render();}return;}if(el.id==='level'){const n=Number(el.value);if(!isLevel(n))return;level=n;if(page==='vocab'){vocabLevel=n;vocabPage=0;saveVocabPrefs();}focusSense=null;focusWord=null;q=null;answered=false;render();document.querySelector('#level')?.focus({preventScroll:true});}if(el.id==='type'){type=el.value;q=null;answered=false;render();}if(el.id==='hint'){hint=el.checked;render();}if(el.id==='import'&&el.files[0]){try{if(el.files[0].size>2000000)throw Error('備份檔過大');const next=validate(JSON.parse(await el.files[0].text()));if(confirm('以此備份取代目前學習紀錄？')){state=next;save();render();document.querySelector('#importStatus').textContent='已匯入。';}}catch(e){document.querySelector('#importStatus').textContent='無法匯入：'+e.message;}}});
 render();
 </script></body></html>
