@@ -1,0 +1,450 @@
+[
+  {
+    "id": "back-on-restored-after-a-service-interruption-20261216-0100",
+    "senseId": "back on:restored-after-a-service-interruption",
+    "meaning": {
+      "sentence": "After an hour of silence, the heater started humming again: the electricity was ___.",
+      "translation": "安靜了一小時後，暖氣又發出嗡嗡聲：電力恢復了。",
+      "reason": "本題用法：恢復供應；原本中斷的電、水等又可以用了。 其他選項：turned down：恢復出水不是減少出水；still off：有水流進水槽，並未停水；due tomorrow：這裡談自來水是否流出，不談付款期限。"
+    },
+    "cloze": {
+      "sentence": "The sink finally filled when the water was ___.",
+      "translation": "恢復供水後，水槽終於裝得到水了。",
+      "reason": "本題用法：恢復供應；原本中斷的電、水等又可以用了。 其他選項：turned down：重點是停電後恢復，並非調低電力；still off：暖氣已重新啟動，並非仍停電；due tomorrow：暖氣現在就啟動了，重點是供電狀態。"
+    },
+    "other": [
+      [
+        "turned down",
+        "調低"
+      ],
+      [
+        "still off",
+        "仍然中斷"
+      ],
+      [
+        "due tomorrow",
+        "明天到期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "dripping-tap-tap-that-leaks-in-small-drops-if-closed-20261216-0100",
+    "senseId": "dripping tap:tap-that-leaks-in-small-drops-if-closed",
+    "meaning": {
+      "sentence": "Every few seconds, another drop fell from the spout of the ___.",
+      "translation": "那個滴水的水龍頭每隔幾秒就從出水口滴一滴水。",
+      "reason": "本題用法：滴水的水龍頭；關上後還一直滴水的水龍頭。 其他選項：blocked drain：聲音來自水槽上方的出水裝置；loose tile：把手控制的是水龍頭，不是磁磚；wet sponge：題目提到可關閉的把手。"
+    },
+    "cloze": {
+      "sentence": "I turned the handle all the way off but could still hear the ___ above the sink.",
+      "translation": "我已把把手關到底，但還是聽到水槽上方的水龍頭在滴水。",
+      "reason": "本題用法：滴水的水龍頭；關上後還一直滴水的水龍頭。 其他選項：blocked drain：排水口不是滴下水滴的出水嘴；loose tile：磁磚沒有出水口；wet sponge：海綿不是有出水口的設備。"
+    },
+    "other": [
+      [
+        "blocked drain",
+        "堵塞的排水口"
+      ],
+      [
+        "loose tile",
+        "鬆動的磁磚"
+      ],
+      [
+        "wet sponge",
+        "濕海綿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "burst-pipe-pipe-that-has-split-and-is-leaking-20261216-0100",
+    "senseId": "burst pipe:pipe-that-has-split-and-is-leaking",
+    "meaning": {
+      "sentence": "A sharp crack inside the wall was followed by water pouring from a ___.",
+      "translation": "牆裡傳來一聲脆響，接著水就從爆裂的水管湧出。",
+      "reason": "本題用法：爆裂的水管；裂開漏水的管子。 其他選項：blocked vent：修理的是裂開的管段，而非清理通風口；loose hinge：替換的是裂開的管段，不是鉸鏈；dry seal：題目說管身裂開，需要換掉裂段。"
+    },
+    "cloze": {
+      "sentence": "The repair crew cut out the split section of the ___ and fitted a replacement.",
+      "translation": "維修人員切除爆裂水管中裂開的那一段，裝上替換管段。",
+      "reason": "本題用法：爆裂的水管；裂開漏水的管子。 其他選項：blocked vent：大量湧出的是水，不是排不出去的空氣；loose hinge：鉸鏈不負責輸送水；dry seal：牆內水湧出之前還聽到管壁爆裂的聲響。"
+    },
+    "other": [
+      [
+        "blocked vent",
+        "堵塞的通風口"
+      ],
+      [
+        "loose hinge",
+        "鬆動的鉸鏈"
+      ],
+      [
+        "dry seal",
+        "乾掉的密封件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "tripped-breaker-circuit-breaker-that-has-switched-off-as-a-protection-20261216-0100",
+    "senseId": "tripped breaker:circuit-breaker-that-has-switched-off-as-a-protection",
+    "meaning": {
+      "sentence": "The ___ had automatically opened the circuit when several heaters ran at once.",
+      "translation": "幾台電暖器同時運轉時，跳脫的斷路器已自動切斷電路。",
+      "reason": "本題用法：跳脫的斷路器；因過載等原因自動切斷電路的斷路器。 其他選項：burned-out bulb：燈泡不在配電盤上，也沒有這種手柄；loose plug：鬆脫插頭不是盤內有開關位置的元件；damaged cord：配電盤裡看到的是開關手柄，不是電線外皮。"
+    },
+    "cloze": {
+      "sentence": "The technician inspecting the electrical panel identified a ___ when its lever sat between the on and off positions.",
+      "translation": "技師檢查配電盤時，看見手柄停在開關中間，認出那個跳脫的斷路器。",
+      "reason": "本題用法：跳脫的斷路器；因過載等原因自動切斷電路的斷路器。 其他選項：burned-out bulb：燈泡不負責在過載時主動斷開電路；loose plug：插頭不會偵測負載後自動斷路；damaged cord：受損電線不是主動切斷電路的保護裝置。"
+    },
+    "other": [
+      [
+        "burned-out bulb",
+        "燒壞的燈泡"
+      ],
+      [
+        "loose plug",
+        "鬆脫的插頭"
+      ],
+      [
+        "damaged cord",
+        "受損的電線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "standing-charge-fixed-charge-paid-regardless-of-usage-20261216-0100",
+    "senseId": "standing charge:fixed-charge-paid-regardless-of-usage",
+    "meaning": {
+      "sentence": "The invoice listed a ___ that applied even when the meter showed zero consumption.",
+      "translation": "帳單列了一項固定基本費，就算電表顯示用量為零也要繳。",
+      "reason": "本題用法：固定基本費；不論用量多少都要繳的費用。 其他選項：late fee：每天固定列收，未提到逾期；volume discount：日費是收費，不是折扣；one-time deposit：題目是每日固定費，並非一次繳交。"
+    },
+    "cloze": {
+      "sentence": "Comparing the bills, I noticed the fixed daily amount was labeled the ___ rather than a price per unit.",
+      "translation": "比較帳單時，我發現每天固定的金額標示為基本費，不是每單位的價格。",
+      "reason": "本題用法：固定基本費；不論用量多少都要繳的費用。 其他選項：late fee：不論用量都收，和逾期無關；volume discount：不是用得越多取得的優惠；one-time deposit：帳單收的是基本費，不是一次性押金。"
+    },
+    "other": [
+      [
+        "late fee",
+        "逾期費"
+      ],
+      [
+        "volume discount",
+        "用量折扣"
+      ],
+      [
+        "one-time deposit",
+        "一次性押金"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "time-of-use-rate-utility-price-that-varies-by-time-of-consumption-20261216-0100",
+    "senseId": "time-of-use rate:utility-price-that-varies-by-time-of-consumption",
+    "meaning": {
+      "sentence": "With a ___, a unit of electricity can cost more in one part of the day than in another.",
+      "translation": "採用時間電價時，同一度電在不同時段的價格可能不同。",
+      "reason": "本題用法：時間電價；用電單價依時間而變動的費率。 其他選項：flat rate：不同時段不是同一個單價；security deposit：圖表列的是兩種電價，不是押金；service credit：圖表列正常單價，不是給用戶抵扣。"
+    },
+    "cloze": {
+      "sentence": "The chart showed separate per-unit prices for afternoon and overnight use, which confirmed a ___.",
+      "translation": "圖表把下午與深夜的每度電價格分開列出，顯示採用時間電價。",
+      "reason": "本題用法：時間電價；用電單價依時間而變動的費率。 其他選項：flat rate：單一費率不因使用時間而變；security deposit：題目在比較每天不同時段的用電單價；service credit：服務費折抵不是分時收取的每度電價格。"
+    },
+    "other": [
+      [
+        "flat rate",
+        "單一費率"
+      ],
+      [
+        "security deposit",
+        "保證金"
+      ],
+      [
+        "service credit",
+        "服務費折抵"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "estimated-reading-meter-value-inferred-rather-than-directly-observed-20261216-0100",
+    "senseId": "estimated reading:meter-value-inferred-rather-than-directly-observed",
+    "meaning": {
+      "sentence": "Unable to visit, the company calculated an ___ from earlier meter data.",
+      "translation": "公司無法派人到場，於是根據先前的抄表資料算出估算讀數。",
+      "reason": "本題用法：估算讀數；根據資料推算、不是實際抄表得到的讀數。 其他選項：actual measurement：當月沒有抄表，不能算實測；account number：帳號不因有沒有抄表而改變；payment deadline：題目談的是讀數來源，不是日期。"
+    },
+    "cloze": {
+      "sentence": "The figure on the bill was marked as an ___ because no one had looked at the meter that month.",
+      "translation": "那個月沒有人實際查看電表，所以帳單上的數字被標為估算讀數。",
+      "reason": "本題用法：估算讀數；根據資料推算、不是實際抄表得到的讀數。 其他選項：actual measurement：以舊資料推算，不是這次實地量測；account number：先前的電表數據不是用來推算帳號；payment deadline：公司推算的是表上的用量數字，不是繳費期限。"
+    },
+    "other": [
+      [
+        "actual measurement",
+        "實際測量值"
+      ],
+      [
+        "account number",
+        "帳號"
+      ],
+      [
+        "payment deadline",
+        "繳費期限"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "actual-usage-quantity-really-consumed-rather-than-estimated-or-allowed-20261216-0100",
+    "senseId": "actual usage:quantity-really-consumed-rather-than-estimated-or-allowed",
+    "meaning": {
+      "sentence": "Once staff measured how much water the kitchen had really consumed, the report showed ___ instead of a forecast.",
+      "translation": "員工量出廚房確實用了多少水後，報告改列實際用量，不再列預測值。",
+      "reason": "本題用法：實際用量；真正使用的數量，不是估計值或額度。 其他選項：peak capacity：題目明確不採用全容量；expected demand：數的是已使用的公升數，不是未來預測；daily allowance：實際消耗不一定等於允許用量。"
+    },
+    "cloze": {
+      "sentence": "I logged ___, counting the liters actually used rather than the full capacity of the tank.",
+      "translation": "我記下實際用量，算的是用掉幾公升，而不是水箱容量。",
+      "reason": "本題用法：實際用量；真正使用的數量，不是估計值或額度。 其他選項：peak capacity：報告要的是耗用量，不是設備上限；expected demand：報告已不再使用預測；daily allowance：報告未設定每日上限，而是回報量測結果。"
+    },
+    "other": [
+      [
+        "peak capacity",
+        "最大容量"
+      ],
+      [
+        "expected demand",
+        "預期需求"
+      ],
+      [
+        "daily allowance",
+        "每日額度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "district-heating-heating-supplied-to-several-buildings-by-a-central-network-20261216-0100",
+    "senseId": "district heating:heating-supplied-to-several-buildings-by-a-central-network",
+    "meaning": {
+      "sentence": "Several buildings used ___, receiving hot water through a shared network fed by one heating plant.",
+      "translation": "數棟建物採用區域供暖，由同一座供暖站經共用管網供應熱水。",
+      "reason": "本題用法：區域供暖；透過共同管網從中央熱源供暖給多棟建物。 其他選項：portable cooling：學校接的是供暖管網，不是移動式冷源；individual heating：學校沒有裝自有熱源；rainwater collection：共用管網負責供暖，並非回收雨水。"
+    },
+    "cloze": {
+      "sentence": "The new school joined the neighborhood's ___ network instead of installing its own heating plant.",
+      "translation": "新學校接入附近的區域供暖管網，沒有另建自己的供暖站。",
+      "reason": "本題用法：區域供暖；透過共同管網從中央熱源供暖給多棟建物。 其他選項：portable cooling：題目描述跨建物供熱，不是搬動降溫設備；individual heating：數棟樓共用一個熱源，不是各自供暖；rainwater collection：網路從供暖站取得熱水，不在收集降雨。"
+    },
+    "other": [
+      [
+        "portable cooling",
+        "可移動式冷卻"
+      ],
+      [
+        "individual heating",
+        "各戶獨立供暖"
+      ],
+      [
+        "rainwater collection",
+        "雨水收集"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "service-restoration-return-of-a-utility-or-other-service-after-interruption-20261216-0100",
+    "senseId": "service restoration:return-of-a-utility-or-other-service-after-interruption",
+    "meaning": {
+      "sentence": "Once the broken cable was fixed, ___ brought electricity back to the affected shops.",
+      "translation": "受損的電纜修好後，電力恢復，受影響的店家重新有電。",
+      "reason": "本題用法：公用服務恢復；供水或供電中斷後重新運作。 其他選項：service cancellation：水已重新供應，並未取消；meter installation：公告談供水恢復，不是裝電表；routine inspection：通知說水回來了，不是回報例行檢查。"
+    },
+    "cloze": {
+      "sentence": "The notice reported successful ___ after the town's taps began to flow again.",
+      "translation": "鎮上水龍頭重新出水後，公告確認供水服務已恢復。",
+      "reason": "本題用法：公用服務恢復；供水或供電中斷後重新運作。 其他選項：service cancellation：店家重新有電，不是終止供應；meter installation：原本的電纜修好，未提到安裝電表；routine inspection：恢復供電是結果，不是單純檢查設備。"
+    },
+    "other": [
+      [
+        "service cancellation",
+        "取消服務"
+      ],
+      [
+        "meter installation",
+        "安裝電表"
+      ],
+      [
+        "routine inspection",
+        "例行檢查"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "reconnection-fee-charge-to-restore-a-disconnected-utility-service-20261216-0100",
+    "senseId": "reconnection fee:charge-to-restore-a-disconnected-utility-service",
+    "meaning": {
+      "sentence": "The landlord asked about the ___ after hearing it was a separate charge to restore the disconnected gas line.",
+      "translation": "房東得知重新接通已中斷的瓦斯管線要另外收費後，就詢問這筆復接費。",
+      "reason": "本題用法：重新接通費；復接費；重新接通已中斷的公用服務所收的費用。 其他選項：monthly rent：這筆錢用於重新接電，和承租期間無關；consumption tax：該行列的是復接服務的錢，不是按消費課稅；meter reading：這是一筆金額，不是抄表得到的數字。"
+    },
+    "cloze": {
+      "sentence": "The amount to switch our disconnected electricity service back on appeared under ___ on the invoice.",
+      "translation": "帳單上，重新接通停供電力的費用列在「復接費」這一項。",
+      "reason": "本題用法：重新接通費；復接費；重新接通已中斷的公用服務所收的費用。 其他選項：monthly rent：費用是為了重新接通瓦斯，並非房租；consumption tax：另收的是復接這項服務的費用，不是稅；meter reading：題目問的是費用，而不是表上讀值。"
+    },
+    "other": [
+      [
+        "monthly rent",
+        "每月租金"
+      ],
+      [
+        "consumption tax",
+        "消費稅"
+      ],
+      [
+        "meter reading",
+        "抄表讀數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "point-of-use-location-where-water-or-energy-is-actually-used-20261216-0100",
+    "senseId": "point of use:location-where-water-or-energy-is-actually-used",
+    "meaning": {
+      "sentence": "The small heater warms water at the ___, right where the chef fills a pot.",
+      "translation": "小型加熱器在廚師裝水的地方直接加熱，也就是在用水端處理。",
+      "reason": "本題用法：使用端；水或能源實際被使用的位置。 其他選項：billing address：測試在取水處做，不是寄帳單的地址；collection basin：取樣位置在實際用水處，未提到集水池；central plant：題目說在用水現場，不在供應端。"
+    },
+    "cloze": {
+      "sentence": "The test measures water at the ___, where people actually draw it, instead of at the main supply line.",
+      "translation": "測試在民眾實際取水的使用端取樣，而不是在供水主管線取樣。",
+      "reason": "本題用法：使用端；水或能源實際被使用的位置。 其他選項：billing address：廚師裝水的位置不是帳單資訊；collection basin：加熱發生在廚師裝水處，不是蓄水點；central plant：用水處的即時加熱不是在中央機房加熱。"
+    },
+    "other": [
+      [
+        "billing address",
+        "帳單地址"
+      ],
+      [
+        "collection basin",
+        "集水池"
+      ],
+      [
+        "central plant",
+        "中央機房"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "heat-loss-transfer-of-heat-away-from-an-enclosed-space-or-system-20261216-0100",
+    "senseId": "heat loss:transfer-of-heat-away-from-an-enclosed-space-or-system",
+    "meaning": {
+      "sentence": "The camera showed energy escaping through the roof, so the team recorded substantial ___.",
+      "translation": "攝影設備顯示熱從屋頂往外散，因此團隊記錄到相當明顯的熱量流失。",
+      "reason": "本題用法：熱量流失；熱從室內或設備往外傳走。 其他選項：water pressure：保溫留住的是熱，不是改變水壓；air pollution：保溫減少的是散熱，沒提到污染物；light exposure：留住熱不等於減少光照。"
+    },
+    "cloze": {
+      "sentence": "Adding insulation to the tank reduced ___ by keeping more warmth inside.",
+      "translation": "加裝水箱保溫層能留住更多熱，減少熱量流失。",
+      "reason": "本題用法：熱量流失；熱從室內或設備往外傳走。 其他選項：water pressure：觀測的是熱從屋頂散出，不是測水壓；air pollution：攝影看見的是能量散出，不是污染；light exposure：屋頂散失的是熱，未提到光照。"
+    },
+    "other": [
+      [
+        "water pressure",
+        "水壓"
+      ],
+      [
+        "air pollution",
+        "空氣污染"
+      ],
+      [
+        "light exposure",
+        "光照"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  },
+  {
+    "id": "cold-spot-small-area-noticeably-colder-than-its-surroundings-20261216-0100",
+    "senseId": "cold spot:small-area-noticeably-colder-than-its-surroundings",
+    "meaning": {
+      "sentence": "One corner of the studio was noticeably cooler than the rest; the survey marked it as a ___.",
+      "translation": "工作室有個角落明顯比其他地方冷，勘查時標為局部低溫處。",
+      "reason": "本題用法：局部低溫處；明顯比周圍冷的一小區。 其他選項：blind spot：測的是溫度，不是視線；noise source：讀數反映局部偏冷，不是聲音；storage nook：門旁讀數較低，未提到堆放物品。"
+    },
+    "cloze": {
+      "sentence": "Our temperature readings revealed a ___ next to the loading door, even though the rest of the room stayed warm.",
+      "translation": "量測結果顯示卸貨門旁有一小塊特別冷，但室內其他地方仍很暖。",
+      "reason": "本題用法：局部低溫處；明顯比周圍冷的一小區。 其他選項：blind spot：勘查標的是局部氣溫，不是可見範圍；noise source：角落的特徵是冷，不是吵；storage nook：被標記的理由是冷，不是用來收納。"
+    },
+    "other": [
+      [
+        "blind spot",
+        "視線死角"
+      ],
+      [
+        "noise source",
+        "噪音源"
+      ],
+      [
+        "storage nook",
+        "收納角落"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c0d30df8636c3ef0373b2847a69b2ab4f5c77160"
+    }
+  }
+]
