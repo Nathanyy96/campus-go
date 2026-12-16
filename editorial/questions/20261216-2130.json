@@ -1,0 +1,546 @@
+[
+  {
+    "id": "q2130-01-first-context",
+    "senseId": "fold up the stroller:shared-building-use",
+    "meaning": {
+      "sentence": "The stroller was too wide for the trunk as it was, so I used its hinge to ___.",
+      "translation": "嬰兒推車沒收的時候太寬，放不進後車廂，所以我利用它的關節把推車摺了起來。",
+      "reason": "線索：利用可折的關節縮小推車體積。 unfold the stroller：把推車打開只會維持或增加寬度。 take the wheels off：用到的是摺疊關節，沒有拆輪子。 strap the child in：題目要把推車放進後車廂，不是讓孩子在推車裡坐好。"
+    },
+    "cloze": {
+      "sentence": "To fit the empty pushchair behind the front seat, we'll need to ___ until its frame lies flat.",
+      "translation": "空的嬰兒推車得摺到車架平平的，才塞得進前座後方。",
+      "reason": "線索：把空推車摺平，才能塞進座椅後的小空間。 unfold the stroller：展開推車不會讓車架收平。 take the wheels off：要縮小的是整個車架，不是只拆輪子。 strap the child in：推車裡沒坐人，不需要扣安全帶。"
+    },
+    "other": [
+      [
+        "unfold the stroller",
+        "把嬰兒推車打開"
+      ],
+      [
+        "take the wheels off",
+        "把輪子拆下來"
+      ],
+      [
+        "strap the child in",
+        "幫孩子扣好安全帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-02-first-context",
+    "senseId": "hold the lift:shared-building-use",
+    "meaning": {
+      "sentence": "The doors had started to close, so I asked my colleague to ___ while I picked up the folder I'd dropped.",
+      "translation": "電梯門開始關了，我請同事幫忙按住門等一下，讓我撿起掉在地上的文件夾。",
+      "reason": "線索：電梯已到，請對方讓門暫時別關。 call the lift：電梯就在這一層，門已開始關，不必重新叫電梯。 get out of the lift：走出來不等於讓電梯留在原處等人。 take the stairs：我撿完還要搭電梯，不是改走樓梯。"
+    },
+    "cloze": {
+      "sentence": "My brother was already inside the elevator. I asked him to ___ until Grandma reached the door with her cane.",
+      "translation": "弟弟已經在電梯裡，我請他幫忙等一下，讓拄拐杖的奶奶走到門口。",
+      "reason": "線索：人在電梯裡等奶奶走來，要讓門保持開著。 call the lift：弟弟已在車廂裡，不是從外面等電梯到。 get out of the lift：題目要電梯等奶奶，不是叫弟弟出來。 take the stairs：要讓奶奶也搭這台電梯，不是讓她去走樓梯。"
+    },
+    "other": [
+      [
+        "call the lift",
+        "按鈕叫電梯過來"
+      ],
+      [
+        "get out of the lift",
+        "走出電梯"
+      ],
+      [
+        "take the stairs",
+        "走樓梯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-03-first-context",
+    "senseId": "ease the door shut:shared-building-use",
+    "meaning": {
+      "sentence": "The metal frame rang whenever the door hit it, so I had to ___ without making a sound.",
+      "translation": "門一撞上金屬門框就很響，所以我得安靜地慢慢把門帶上。",
+      "reason": "線索：不讓門撞響，但門還是要慢慢關上。 leave the door open：保持開著並沒有把門關上。 slam the door：甩上門會撞響門框，正是要避免的事。 lock the door：上鎖只描述鎖的狀態，沒說要怎麼輕輕把門合上。"
+    },
+    "cloze": {
+      "sentence": "On my way out of the sound booth, I tried to ___, guiding it by the handle the entire way into the frame.",
+      "translation": "離開錄音間時，我握住把手，慢慢把門帶回門框，盡量不讓它碰出聲音。",
+      "reason": "線索：the entire way 指全程用手控制關門。 leave the door open：最後門進了門框，不是停在打開的位置。 slam the door：猛關不是一路握著把手慢慢帶。 lock the door：題目沒提鑰匙或鎖，只描述門從開到關的動作。"
+    },
+    "other": [
+      [
+        "leave the door open",
+        "讓門保持開著"
+      ],
+      [
+        "slam the door",
+        "猛力甩上門"
+      ],
+      [
+        "lock the door",
+        "把門上鎖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-04-first-context",
+    "senseId": "prop the door open:shared-building-use",
+    "meaning": {
+      "sentence": "Because both hands were needed to carry the trays, we used a rubber wedge to ___.",
+      "translation": "端托盤需要兩隻手，所以我們用橡膠門擋把門撐開。",
+      "reason": "線索：把門擋楔在門邊，放手後門仍開著。 hold the door by hand：雙手要端托盤，門由門擋撐住，不是用手扶。 lock the door behind you：任何一趟搬運都還要走這扇門，並未關門上鎖。 remove the door handle：用的是門擋，沒有拆門把。"
+    },
+    "cloze": {
+      "sentence": "The spring kept pulling the entrance shut, so the movers put a wooden block against it to ___ for the next few trips.",
+      "translation": "彈簧老是把入口的門拉回去，搬運工就拿木塊把門頂開，方便接著搬好幾趟。",
+      "reason": "線索：用木塊抵住門，讓它在接下來幾趟保持打開。 hold the door by hand：題目用木塊固定，好讓人騰出手搬東西。 lock the door behind you：要一直進出，不能關上鎖住。 remove the door handle：木塊是固定門的位置，並不會用來拆把手。"
+    },
+    "other": [
+      [
+        "hold the door by hand",
+        "用手一直扶著門"
+      ],
+      [
+        "lock the door behind you",
+        "離開後把門鎖上"
+      ],
+      [
+        "remove the door handle",
+        "拆下門把"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-05-first-context",
+    "senseId": "the last one out:shared-building-use",
+    "meaning": {
+      "sentence": "Once everyone else has gone home, ___ must check that the classroom windows are shut.",
+      "translation": "其他人都回家後，最後離開的人要檢查教室窗戶有沒有關好。",
+      "reason": "線索：其他人離開後，留下來確認窗戶的人是最晚離開的那個。 the first one in：到場的先後不決定誰等大家走後關窗。 the next person in line：題目不是排隊輪流，而是做離場檢查。 the guest of honor：是否為主賓不影響誰最後離開。"
+    },
+    "cloze": {
+      "sentence": "If I finish cleaning after the rest of the group leaves, I'll be ___ and will switch off the projector as I go.",
+      "translation": "如果其他人離開後我才打掃完，我就是最後離開的人，走前會把投影機關掉。",
+      "reason": "線索：其他人都先離開，只剩說話者做最後收尾。 the first one in：這是離開時間，不是在說誰最先進門。 the next person in line：並沒有排隊等候，而是打掃結束時間不同。 the guest of honor：被留下收尾的人不一定是主賓。"
+    },
+    "other": [
+      [
+        "the first one in",
+        "第一個進去的人"
+      ],
+      [
+        "the next person in line",
+        "排隊的下一個人"
+      ],
+      [
+        "the guest of honor",
+        "主賓"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-06-first-context",
+    "senseId": "one flight up:shared-building-use",
+    "meaning": {
+      "sentence": "The parcel shelf is ___; climb the first set of steps and stop at the landing before the staircase turns.",
+      "translation": "包裹架要往上走一段樓梯；走完第一段，在樓梯轉彎前的平台停下來。",
+      "reason": "線索：只走向上的第一段，不必續走轉彎後的樓梯。 one flight down：指的是爬上去，並非下樓。 across the hall：要爬階梯，不是走到同一層的走廊對面。 on the same landing：得從現在所在位置再往上一段才到平台。"
+    },
+    "cloze": {
+      "sentence": "The storeroom is ___ from here. Follow the stairs upward to the next landing, then stop before the second set of steps.",
+      "translation": "儲藏室從這裡往上走一段樓梯就到了。走到下一個樓梯平台，別再上第二段。",
+      "reason": "線索：在第二段前停下，只上去一段樓梯。 one flight down：照指示是上去，不是往下。 across the hall：目的地在上一個平台，不是同層走廊對面。 on the same landing：下一個平台不同於目前所在的平台。"
+    },
+    "other": [
+      [
+        "one flight down",
+        "往下走一段樓梯"
+      ],
+      [
+        "across the hall",
+        "在走廊對面"
+      ],
+      [
+        "on the same landing",
+        "在同一個樓梯平台"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-07-first-context",
+    "senseId": "take the elevator:shared-building-use",
+    "meaning": {
+      "sentence": "With a suitcase in each hand, we decided to ___, pressing eight inside the car to get to our room.",
+      "translation": "我們兩手各提一個行李箱，決定搭電梯，在車廂裡按八樓到房間。",
+      "reason": "線索：走進車廂，按鈕選樓層，表示搭電梯。 walk up the stairs：走樓梯不會走進車廂按八樓。 wait on the ground floor：房間在八樓，不是留在原地等。 pay for parking：按的是樓層，不是在付停車費。"
+    },
+    "cloze": {
+      "sentence": "The sign says the upper gallery can be reached without using the staircase. We can ___ by the reception desk and get off at level three.",
+      "translation": "標示說去上層展廳不用爬樓梯。我們可以搭服務台旁的電梯，到三樓再出來。",
+      "reason": "線索：有上下車的樓層，又不用樓梯，就是搭電梯。 walk up the stairs：指示明確說不用走樓梯。 wait on the ground floor：要前往上層展廳，不能只在一樓等。 pay for parking：路線通往三樓展廳，跟付款停車無關。"
+    },
+    "other": [
+      [
+        "walk up the stairs",
+        "走樓梯上去"
+      ],
+      [
+        "wait on the ground floor",
+        "留在一樓等"
+      ],
+      [
+        "pay for parking",
+        "付停車費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "q2130-08-first-context",
+    "senseId": "slip a note under the door:shared-building-use",
+    "meaning": {
+      "sentence": "Rather than wake my flatmate, I chose to ___, pushing the paper through the narrow gap at the bottom.",
+      "translation": "我不想吵醒室友，就把紙條推過門底下的窄縫，從門下塞進去。",
+      "reason": "線索：紙從門底的縫滑進房間，人不必開門。 pin a note to the noticeboard：不是把紙固定在公用布告欄，而是送進房間。 leave a voicemail：這是紙條，不是錄音。 hand someone a letter：室友沒醒，沒有當面接過信。"
+    },
+    "cloze": {
+      "sentence": "The office was locked, but the caretaker suggested I ___ so the manager would see my message on the floor in the morning.",
+      "translation": "辦公室已鎖門，但管理員建議我從門底把紙條塞進去，這樣經理早上進來就會在地板上看到我的留言。",
+      "reason": "線索：門鎖著，留言最後在室內地板上。 pin a note to the noticeboard：釘在布告欄上不會落在辦公室地板上。 leave a voicemail：語音留言不會出現在地板上。 hand someone a letter：辦公室關著，沒有當面交接。"
+    },
+    "other": [
+      [
+        "pin a note to the noticeboard",
+        "把紙條釘在布告欄上"
+      ],
+      [
+        "leave a voicemail",
+        "留語音訊息"
+      ],
+      [
+        "hand someone a letter",
+        "親手把信交給某人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "don-t-let-the-door-slam-shared-building-use-20261216-2130",
+    "senseId": "don't let the door slam:shared-building-use",
+    "meaning": {
+      "sentence": "The caretaker pointed to a notice outside the exam room: “Please ___; the sudden bang could distract students.”",
+      "translation": "管理員指著考場外的告示：「請不要讓門砰一聲關上，突然的聲響可能會讓考生分心。」",
+      "reason": "線索：告示是要關門時避免砰的一聲，別打擾考生。 switch the light off：突然的響聲來自關門，不是燈光。 use the side stairs：告示不是請人改道，而是提醒關門的音量。 leave the door wide open：作答指示關心門關上時的噪音，並不是請人把門完全敞開。"
+    },
+    "cloze": {
+      "sentence": "The host taped a sign by the windy exit: “Please ___; it must be closed after you leave, so hold the handle until it catches.”",
+      "translation": "主人在風很大的門口貼了張告示：「請不要讓門砰一聲關上。離開時要把門關好，請握著把手，等門扣上再放開。」",
+      "reason": "線索：門要關上，但是要握住把手關，別讓風吹得門猛然撞上門框。 switch the light off：告示交代的是門把與門扣，不是燈的開關。 use the side stairs：沒有請人改走樓梯，而是說離開時怎麼關門。 leave the door wide open：告示要求離開後確實關門，不能把門敞開。"
+    },
+    "other": [
+      [
+        "switch the light off",
+        "把燈關掉"
+      ],
+      [
+        "use the side stairs",
+        "走側邊樓梯"
+      ],
+      [
+        "leave the door wide open",
+        "讓門完全敞開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "common-courtesy-shared-space-use-20261216-2130",
+    "senseId": "common courtesy:shared-space-use",
+    "meaning": {
+      "sentence": "Theo turned down his phone speaker near the readers, not because of a posted rule, but because it was ___.",
+      "translation": "西奧在看書的人旁邊把手機喇叭轉小聲，不是因為告示有規定，而是出於基本禮貌。",
+      "reason": "本題用法：「common courtesy」表示「基本禮貌；大家一般會做到的體貼」。其他選項：a legal requirement：題目描述的是體貼讀者，沒有提到法律；a technical skill：動作的重點是顧及別人，而不是操作手機的能力；a formal invitation：把手機聲音轉小沒有邀請任何人。"
+    },
+    "cloze": {
+      "sentence": "It's ___ to tell the person behind you that you're about to back up, even if no sign tells you to.",
+      "translation": "要往後退時先跟身後的人說一聲，即使沒有告示要求，也是基本禮貌。",
+      "reason": "本題用法：「common courtesy」表示「基本禮貌；大家一般會做到的體貼」。其他選項：a legal requirement：提醒身後的人是一般體貼，不是依法律辦理；a technical skill：開口提醒別人不需要專門技術；a formal invitation：提醒對方你要往後退，不是在邀約。"
+    },
+    "other": [
+      [
+        "a legal requirement",
+        "法律上的義務"
+      ],
+      [
+        "a technical skill",
+        "技術能力"
+      ],
+      [
+        "a formal invitation",
+        "正式邀請"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "back-to-back-bookings-shared-space-use-20261216-2130",
+    "senseId": "back-to-back bookings:shared-space-use",
+    "meaning": {
+      "sentence": "The events coordinator had ___: each rental started the minute the previous one ended.",
+      "translation": "活動負責人的租借預約一場接一場，上一場剛結束，下一場立刻開始。",
+      "reason": "本題用法：「back-to-back bookings」表示「接連排定、沒有空檔的預約」。其他選項：overlapping bookings：下一場在上一場結束時才開始，並未重疊；long gaps：兩場之間沒有休息時間；last-minute cancellations：每場都按表開始，沒說有臨時取消。"
+    },
+    "cloze": {
+      "sentence": "We couldn't step out for lunch because of ___ that put a new group in the room as soon as the last one left.",
+      "translation": "預約一場接一場，上一組一離開，下一組就要進同一個房間，所以我們沒空出去吃午餐。",
+      "reason": "本題用法：「back-to-back bookings」表示「接連排定、沒有空檔的預約」。其他選項：overlapping bookings：下一組是在上一組離開後進場，不是同時進場；long gaps：上一組離開立刻接下一組，沒有空出午餐時段；last-minute cancellations：每一段都還有人預約使用，不是臨時空下來。"
+    },
+    "other": [
+      [
+        "overlapping bookings",
+        "時間重疊的預約"
+      ],
+      [
+        "long gaps",
+        "很長的空檔"
+      ],
+      [
+        "last-minute cancellations",
+        "臨時取消"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "sort-at-source-shared-space-use-20261216-2130",
+    "senseId": "sort at source:shared-space-use",
+    "meaning": {
+      "sentence": "The print studio trained staff to ___, putting scrap plastic and paper into different tubs as soon as they came off the workbench.",
+      "translation": "印刷工作室教員工從源頭分類，塑膠廢料和廢紙一離開工作台，就分別放進不同的槽。",
+      "reason": "本題用法：「sort at source」表示「在產生地點先分類；源頭分類」。其他選項：sort later off-site：工作台旁當下就分開，不是送走才分；weigh each bin：題目說放進不同槽，沒有秤重量；mix everything together：塑膠和廢紙分開，不是混在同一槽。"
+    },
+    "cloze": {
+      "sentence": "Rather than send one mixed cart to the facility, the catering crew chose to ___ by putting separate containers for scraps and cans at each prep station.",
+      "translation": "外燴團隊不把東西混成一車再送出，而是在每個備餐處分開放廚餘和空罐的容器，從產生垃圾的地方就先分類。",
+      "reason": "本題用法：「sort at source」表示「在產生地點先分類；源頭分類」。其他選項：sort later off-site：分類在備料區進行，不是運出去才做；weigh each bin：團隊按種類分裝，沒記錄重量；mix everything together：廚餘和空罐分放，題目明說沒混裝。"
+    },
+    "other": [
+      [
+        "sort later off-site",
+        "送到別處再分類"
+      ],
+      [
+        "weigh each bin",
+        "逐桶秤重"
+      ],
+      [
+        "mix everything together",
+        "把所有東西混在一起"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "a-courtesy-reminder-shared-space-use-20261216-2130",
+    "senseId": "a courtesy reminder:shared-space-use",
+    "meaning": {
+      "sentence": "The library texted ___ about the earlier closing time; it was a friendly heads-up, not a warning or a fine.",
+      "translation": "圖書館傳了一則友善提醒，通知大家會提早關門；只是先知會，不是警告或罰款。",
+      "reason": "本題用法：「a courtesy reminder」表示「友善提醒；禮貌通知」。其他選項：a final warning：簡訊只是先告知提早關門，不是處分前警告；a payment request：簡訊沒要求任何人付費；a cancellation notice：圖書館只是提早關門，並未通知活動取消。"
+    },
+    "cloze": {
+      "sentence": "A volunteer emailed ___ the day before pickup so families wouldn't forget to bring their claim cards; no reply or payment was required.",
+      "translation": "志工在領取前一天寄了封友善提醒，免得家長忘記帶領取卡；不用回覆，也不用付款。",
+      "reason": "本題用法：「a courtesy reminder」表示「友善提醒；禮貌通知」。其他選項：a final warning：家長只是被提醒帶卡，沒有被警告即將受罰；a payment request：題目明說不用付款；a cancellation notice：領取活動照常進行，才需要帶卡。"
+    },
+    "other": [
+      [
+        "a final warning",
+        "最後警告"
+      ],
+      [
+        "a payment request",
+        "付款要求"
+      ],
+      [
+        "a cancellation notice",
+        "取消通知"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "a-fair-division-of-labor-shared-space-use-20261216-2130",
+    "senseId": "a fair division of labor:shared-space-use",
+    "meaning": {
+      "sentence": "For the mural, Bo handled the sketches, Mira mixed paint, and Leo cleaned the brushes; no one was stuck with most of the work, so it was ___.",
+      "translation": "做壁畫時，阿柏負責草圖、米拉調顏料、里歐洗畫筆；大部分的工作沒有落在同一個人身上，這是公平的分工。",
+      "reason": "本題用法：「a fair division of labor」表示「公平的分工；工作由各人合理分擔」。其他選項：a solo assignment：三人各自負責不同工作，並非一個人包辦；a random drawing：題目重點是工作量合理分配，沒說用抽籤分；a last-minute substitution：三人的任務有合理分配，沒說有人臨時退或換。"
+    },
+    "cloze": {
+      "sentence": "The food stall needed ___, so all four volunteers took on different but similarly demanding tasks.",
+      "translation": "攤位需要公平分工，所以四位志工各做不同的工作，分量卻差不多。",
+      "reason": "本題用法：「a fair division of labor」表示「公平的分工；工作由各人合理分擔」。其他選項：a solo assignment：四位志工都分到工作，不是只指派一個人；a random drawing：攤位安排的是工作份量，並非舉辦抽籤；a last-minute substitution：大家各接一項相當吃力的工作，不是臨時替補。"
+    },
+    "other": [
+      [
+        "a solo assignment",
+        "個人作業"
+      ],
+      [
+        "a random drawing",
+        "隨機抽籤"
+      ],
+      [
+        "a last-minute substitution",
+        "臨時換人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "do-your-fair-share-shared-space-use-20261216-2130",
+    "senseId": "do your fair share:shared-space-use",
+    "meaning": {
+      "sentence": "The group has three benches to sand; if you handle one of them, you'll ___ rather than leaving the whole job to others.",
+      "translation": "小組有三張長凳要打磨；你處理其中一張，就是盡到自己的一份，不會把工作全丟給別人。",
+      "reason": "本題用法：「do your fair share」表示「盡到自己應負擔的一份」。其他選項：do all the work：只要打磨其中一張，不用全做；skip your turn：你要處理一張，不是跳過工作；delegate your task：你親自打磨一張，不是交給別人。"
+    },
+    "cloze": {
+      "sentence": "You don't have to wash every mug after the meeting, but please ___ by washing the ones used at your table.",
+      "translation": "會議後不用把所有杯子都洗了，但請洗你那桌用過的杯子，負擔自己那一份。",
+      "reason": "本題用法：「do your fair share」表示「盡到自己應負擔的一份」。其他選項：do all the work：只需洗自己桌上用過的杯子，不必全洗；skip your turn：題目要求動手清洗，不是免做；delegate your task：請你洗自己那桌的杯子，不是請人代洗。"
+    },
+    "other": [
+      [
+        "do all the work",
+        "把所有工作做完"
+      ],
+      [
+        "skip your turn",
+        "跳過這次輪值"
+      ],
+      [
+        "delegate your task",
+        "把自己的工作交給其他人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "hold-up-your-end-of-the-bargain-shared-space-use-20261216-2130",
+    "senseId": "hold up your end of the bargain:shared-space-use",
+    "meaning": {
+      "sentence": "I'll print the posters as we agreed; now it's up to you to ___ and deliver them to the school.",
+      "translation": "我會照約定印好海報；接下來就由你履行你答應的部分，把海報送到學校。",
+      "reason": "本題用法：「hold up your end of the bargain」表示「履行自己答應的那一部分」。其他選項：renegotiate the terms：印送工作已談好，要照約定送，不是重談；walk away from the deal：要把海報送到學校，不能退出不做；take over both jobs：我會印海報，你負責送，不必兼做兩件事。"
+    },
+    "cloze": {
+      "sentence": "You promised to read my report in return for my help with your slides, so please ___ by sending your comments before Friday.",
+      "translation": "你答應我幫忙做投影片後，你會幫我看報告；請你履行自己答應的部分，星期五前把意見傳給我。",
+      "reason": "本題用法：「hold up your end of the bargain」表示「履行自己答應的那一部分」。其他選項：renegotiate the terms：原本答應看報告，現在要按時交意見，不是在改條件；walk away from the deal：對方已幫忙做投影片，題目請你完成約定，不是退出；take over both jobs：你負責看報告，並不是接手兩人的投影片和報告工作。"
+    },
+    "other": [
+      [
+        "renegotiate the terms",
+        "重新談條件"
+      ],
+      [
+        "walk away from the deal",
+        "退出協議"
+      ],
+      [
+        "take over both jobs",
+        "把兩件事都接手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  },
+  {
+    "id": "the-onus-is-on-shared-space-use-20261216-2130",
+    "senseId": "the onus is on:shared-space-use",
+    "meaning": {
+      "sentence": "Staff prepare the display cases, but ___ the artist to make sure each piece has the right label.",
+      "translation": "工作人員負責準備展示櫃，不過確保每件作品標籤正確，是藝術家的責任。",
+      "reason": "本題用法：「the onus is on」表示「責任在於……；有義務的是……」。其他選項：the decision rests with：標籤核對是藝術家必須完成的工作，不是藝術家可自行決定做不做；the credit goes to：標籤還待核對，題目是在交代責任，不是在事後表揚；the invitation is for：核對標籤是分配工作，而非邀請藝術家出席。"
+    },
+    "cloze": {
+      "sentence": "Once a club checks out the meeting kit, ___ the club leader to bring it back with all its parts.",
+      "translation": "社團借走會議工具組之後，負責把整套零件帶回來的是社長。",
+      "reason": "本題用法：「the onus is on」表示「責任在於……；有義務的是……」。其他選項：the decision rests with：歸還完整工具是責任，不由社長決定是否歸還；the credit goes to：要社長把工具帶回來，並非表揚他已經還了；the invitation is for：誰負責把物品歸還，不是邀請誰參加活動。"
+    },
+    "other": [
+      [
+        "the decision rests with",
+        "決定權屬於"
+      ],
+      [
+        "the credit goes to",
+        "功勞歸於"
+      ],
+      [
+        "the invitation is for",
+        "邀請對象是"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09"
+    }
+  }
+]
