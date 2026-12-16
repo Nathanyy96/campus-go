@@ -1,0 +1,194 @@
+[
+  {
+    "id": "campus-20261216-2200-02",
+    "senseId": "have an opening:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "Ten tomorrow is available for a booking, so we still ___ at that time.",
+      "translation": "明天十點那個時段還能預約，所以我們那個時間還有空檔。",
+      "reason": "有明確可預約的時間，表示尚有空檔。 其他選項：keep a waiting list：有候補機制並不代表眼下有可約的空檔；close for the day：表示停止服務，不是還有空檔；charge a deposit：只交代費用，沒有交代可約的時段。"
+    },
+    "cloze": {
+      "sentence": "If you ___ at two, I'd like to book that exact time now.",
+      "translation": "如果你們兩點有空檔，我想現在就約那個時段。",
+      "reason": "對方要立刻預約兩點，所以要問那時是否有空檔。 其他選項：keep a waiting list：有候補機制並不代表眼下有可約的空檔；close for the day：表示停止服務，不是還有空檔；charge a deposit：只交代費用，沒有交代可約的時段。"
+    },
+    "other": [
+      [
+        "keep a waiting list",
+        "保留一份候補名單"
+      ],
+      [
+        "close for the day",
+        "當天打烊"
+      ],
+      [
+        "charge a deposit",
+        "收取訂金"
+      ]
+    ]
+  },
+  {
+    "id": "campus-20261216-2200-03",
+    "senseId": "get bumped to a later slot:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "If my ten o'clock checkup is moved to four without my agreement, I'll ___.",
+      "translation": "如果上午十點的檢查沒先問過我就改到下午四點，我會被改排到更晚的時段。",
+      "reason": "改時間的是診所，而且安排會往後。 其他選項：switch to a video visit：改的是看診形式，並沒有往後改時間；withdraw the request：撤回後不會由對方改排到更晚的時段；arrive ahead of schedule：描述實際抵達提早，和被改晚相反。"
+    },
+    "cloze": {
+      "sentence": "The garage needs the lift for an emergency repair first, so I may ___ and have to bring my car in at closing instead of at noon.",
+      "translation": "車廠得先用升降台處理急修，所以我的預約可能被改到更晚，從中午改成快打烊時再送車。",
+      "reason": "車廠因急修優先，把原定中午的時間往後排。 其他選項：switch to a video visit：仍要親自送車，並未改成視訊；withdraw the request：車還是要送修，只是時間延後；arrive ahead of schedule：新的時段接近打烊，不是比中午提早到。"
+    },
+    "other": [
+      [
+        "switch to a video visit",
+        "改成視訊看診"
+      ],
+      [
+        "withdraw the request",
+        "撤回申請"
+      ],
+      [
+        "arrive ahead of schedule",
+        "比預定時間提前到達"
+      ]
+    ]
+  },
+  {
+    "id": "campus-20261216-2200-05",
+    "senseId": "standing appointment:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "He has a ___ for a lesson at nine every other Wednesday, with the same time reserved without having to book again.",
+      "translation": "他每隔一週的星期三九點有固定課程預約，不必重新訂，每次都保留同一個時段。",
+      "reason": "隔週都有同一時段給同一位學員。 其他選項：visitor badge：要保留的是每次上課時間，不是核發證件；waiting list：他已有固定時段，不是在等空位；booking error：教室刻意保留時段，不是排錯了。"
+    },
+    "cloze": {
+      "sentence": "It's a ___, so he doesn't have to arrange a fresh time for each monthly visit.",
+      "translation": "這是固定預約，所以他每月去一次時不用重新約時間。",
+      "reason": "每個月持續適用、不用重約，是固定預約。 其他選項：visitor badge：是人員辨識用的證件，不是預約安排；waiting list：候補沒有保留每週同一時段；booking error：題目描述的是有效的固定安排，不是出錯。"
+    },
+    "other": [
+      [
+        "visitor badge",
+        "訪客識別證"
+      ],
+      [
+        "waiting list",
+        "候補名單"
+      ],
+      [
+        "booking error",
+        "預約錯誤"
+      ]
+    ]
+  },
+  {
+    "id": "campus-20261216-2200-06",
+    "senseId": "open up a slot:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "If I move my visit to next week, will that ___ for somebody this afternoon?",
+      "translation": "如果我把看診改到下週，今天下午能空出一個時段給別人嗎？",
+      "reason": "原本占用的時段因改約而空出。 其他選項：deliver a reminder：提醒不會使原有時段改為可預約；bring forward a deadline：是移動截止日，不是新增可預約的時段；reserve a seat：預留是占用，不是騰出時段。"
+    },
+    "cloze": {
+      "sentence": "If the rehearsal moves to the evening, the booking system can ___ in the studio at eleven for a new group.",
+      "translation": "如果排練改到晚上，預約系統就能在十一點空出一個時段，讓另一組人用排練室。",
+      "reason": "先移走原有安排，新的可預約時段才出現。 其他選項：deliver a reminder：提醒不會使原有時段改為可預約；bring forward a deadline：是移動截止日，不是新增可預約的時段；reserve a seat：預留是占用，不是騰出時段。"
+    },
+    "other": [
+      [
+        "deliver a reminder",
+        "送出提醒"
+      ],
+      [
+        "bring forward a deadline",
+        "提前截止時間"
+      ],
+      [
+        "reserve a seat",
+        "預留座位"
+      ]
+    ]
+  },
+  {
+    "id": "campus-20261216-2200-13",
+    "senseId": "after-hours line:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "The office is closed, but you can call its ___ tonight.",
+      "translation": "櫃檯已經下班了，不過今晚還可以打他們的下班時段聯絡專線。",
+      "reason": "辦公室關門後仍有電話可打，這是非營業時間的專線。 其他選項：daily appointment log：紀錄不能讓人打電話聯絡；walk-up window：是到場窗口，不是非營業時間可打的電話；seasonal price list：只列費用，不提供非營業時間的聯絡方式。"
+    },
+    "cloze": {
+      "sentence": "At nine in the evening, the voicemail gives you this contact option: ___ for questions outside normal desk hours.",
+      "translation": "晚上九點聽到的語音會提供一支下班時段的電話，有問題可以打去問。",
+      "reason": "語音提供的是櫃檯下班後可以詢問的電話，不是現場窗口。 其他選項：daily appointment log：紀錄不能讓人打電話聯絡；walk-up window：是到場窗口，不是非營業時間可打的電話；seasonal price list：只列費用，不提供非營業時間的聯絡方式。"
+    },
+    "other": [
+      [
+        "daily appointment log",
+        "每日預約紀錄"
+      ],
+      [
+        "walk-up window",
+        "現場服務窗口"
+      ],
+      [
+        "seasonal price list",
+        "季節價目表"
+      ]
+    ]
+  },
+  {
+    "id": "campus-20261216-2200-14",
+    "senseId": "same-day cancellation:clinic-appointments",
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aed3511fed7532e67b0bc7215ffa732f7231efad"
+    },
+    "meaning": {
+      "sentence": "A ___ this morning freed up the appointment slot at three this afternoon.",
+      "translation": "今天早上有人取消當天的預約，因此下午三點的看診時段空了出來。",
+      "reason": "當天早上取消同一天下午的預約。 其他選項：duplicate reminder：多發一則提醒不代表預約已取消；double booking：表示同一時段排了不只一筆，並非原預約當天取消；late check-in：仍有到場，只比原定報到時間晚。"
+    },
+    "cloze": {
+      "sentence": "The visit was set for this afternoon, but she called this morning to call it off; the office marked it as a ___.",
+      "translation": "她原本約今天下午，但今天早上打電話取消，診所把這筆記為當天取消。",
+      "reason": "預約原定今天，取消也發生在今天，而且是主動取消，不是沒有到場。 其他選項：duplicate reminder：多發一則提醒不代表預約已取消；double booking：表示同一時段排了不只一筆，並非原預約當天取消；late check-in：仍有到場，只比原定報到時間晚。"
+    },
+    "other": [
+      [
+        "duplicate reminder",
+        "重複的提醒"
+      ],
+      [
+        "double booking",
+        "同一時段重複預約"
+      ],
+      [
+        "late check-in",
+        "遲到報到"
+      ]
+    ]
+  }
+]

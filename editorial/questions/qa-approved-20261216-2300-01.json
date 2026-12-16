@@ -1,0 +1,482 @@
+[
+  {
+    "id": "q2100-01-first-context",
+    "senseId": "leash up:dog-walk-use",
+    "meaning": {
+      "sentence": "The dogs' leads were still on the hook, so we had to ___ before leaving the house.",
+      "translation": "牽繩還掛在掛鉤上，我們出門前得先幫狗狗繫好。",
+      "reason": "線索：狗要出門，牽繩尚未裝上。 open the gate：先處理的是掛在掛鉤上的牽繩，不是開門。 brush the dogs：梳毛無法把牽繩扣到狗身上。 unclip the leads：牽繩還沒繫上，這時不是把扣環解開。"
+    },
+    "cloze": {
+      "sentence": "Both dogs are still running free in the yard, but we'll be on a crowded sidewalk in a moment. It's time to ___ and make sure both clips are fastened.",
+      "translation": "兩隻狗還在院子裡自由跑動，但我們等一下就要走上人多的人行道。該繫上牽繩，確認兩個扣環都扣好了。",
+      "reason": "線索：從院子走到繁忙街上前，把狗由無牽繩改成有牽繩。 open the gate：光把大門打開，狗仍沒有繫牽繩。 brush the dogs：梳毛跟準備牽狗出門是兩個動作。 unclip the leads：狗還沒繫牽繩，這時不可能先解開。"
+    },
+    "other": [
+      [
+        "open the gate",
+        "打開門"
+      ],
+      [
+        "brush the dogs",
+        "幫狗梳毛"
+      ],
+      [
+        "unclip the leads",
+        "解開牽繩的扣環"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-04-first-context",
+    "senseId": "slack in the leash:dog-walk-use",
+    "meaning": {
+      "sentence": "The line hung in a soft curve from the handle to the collar. I noticed ___ between those two points.",
+      "translation": "我發現牽繩有點鬆，從把手到項圈之間自然垂成一道弧線。",
+      "reason": "線索：自然下垂表示沒有拉緊，還留有餘量。 a knot in the leash：垂成弧形不代表繩上打了結。 a tear in the fabric：說的是牽繩的弧度，不是布料破了。 tension in the line：繩子如果被往兩端拉緊，通常不會這樣下垂。"
+    },
+    "cloze": {
+      "sentence": "When we stopped, I let out a little more rope, leaving ___ instead of pulling the line tight.",
+      "translation": "停下來時，我稍微再放長一點牽繩，讓繩子鬆鬆的，而不是拉得緊緊的。",
+      "reason": "線索：放長以及 instead of pulling tight 都指向比原來更鬆。 a knot in the leash：只放長繩子，沒有打結。 a tear in the fabric：動作不涉及撕破任何材料。 tension in the line：題目直接說不把繩子拉緊，和拉力相反。"
+    },
+    "other": [
+      [
+        "a knot in the leash",
+        "牽繩上的結"
+      ],
+      [
+        "a tear in the fabric",
+        "布料上的裂口"
+      ],
+      [
+        "tension in the line",
+        "繩子繃緊的拉力"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-05-first-context",
+    "senseId": "retractable leash:dog-walk-use",
+    "meaning": {
+      "sentence": "The ___ rolls its thin line back into the plastic handle when you release the button.",
+      "translation": "鬆開按鈕時，伸縮牽繩的細繩會捲回塑膠握把裡。",
+      "reason": "線索：繩可從握把伸出，也可由內部機構收回。 fixed-length leash：固定長度的牽繩不靠按鈕收進握把。 padded harness：胸背帶穿在狗身上，並不是有捲線握把的繩子。 reflective collar：反光項圈戴在頸部，沒有讓牽繩捲回的機構。"
+    },
+    "cloze": {
+      "sentence": "I tested a ___ at the shop by letting it wind the long cord back into its handle.",
+      "translation": "我在店裡試用伸縮牽繩，讓長長的繩子捲回握把。",
+      "reason": "線索：收回長繩是伸縮牽繩的關鍵特性。 fixed-length leash：普通固定長度的繩不能收進自己的握把。 padded harness：這裡試的是收繩，不是試穿胸背帶。 reflective collar：重點是長繩被捲收，而不是項圈能反光。"
+    },
+    "other": [
+      [
+        "fixed-length leash",
+        "固定長度的牽繩"
+      ],
+      [
+        "padded harness",
+        "有軟墊的胸背帶"
+      ],
+      [
+        "reflective collar",
+        "有反光功能的項圈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-07-first-context",
+    "senseId": "walk to heel:dog-walk-use",
+    "meaning": {
+      "sentence": "The handler asked the terrier to ___; it stayed close beside her left leg instead of ranging across the field.",
+      "translation": "牽狗的人叫那隻狗緊跟在腳邊，牠就貼著她的左腿走，沒有跑向草地另一頭。",
+      "reason": "線索：狗待在人的腳側，不超前也不拖在後面。 run in circles：牠沿著人的身側走，沒有繞圈。 lag behind：位置是左腿旁，不是在她身後。 pull ahead：狗沒有往前衝，反而貼在腳邊。"
+    },
+    "cloze": {
+      "sentence": "During the demonstration, the dog had to ___, matching the trainer's pace right beside one knee.",
+      "translation": "示範時，狗得走在訓練員膝邊，始終跟著同樣的步調。",
+      "reason": "線索：right beside one knee 表示緊跟著身側。 run in circles：狗跟著人往前走，不是畫圓圈。 lag behind：一直貼在膝邊，並沒有越落越遠。 pull ahead：步調相同，所以不會拉著人往前衝。"
+    },
+    "other": [
+      [
+        "run in circles",
+        "繞著圈跑"
+      ],
+      [
+        "lag behind",
+        "落在後面"
+      ],
+      [
+        "pull ahead",
+        "往前拉著走"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-08-first-context",
+    "senseId": "pick up after your dog:dog-walk-use",
+    "meaning": {
+      "sentence": "The caretaker left free bags beside the trail so it was easy to ___ if your pet fouled the grass.",
+      "translation": "管理員在步道旁備了免費的袋子，狗狗如果在草地上排便，你就能方便地清理。",
+      "reason": "線索：免費袋子用來裝狗便。 fill your dog's bowl：袋子不是用來盛水或裝飼料給狗吃的。 call your dog back：把狗叫回來不會清掉草地上的排泄物。 put your dog on a lead：牽繩不能取代清理已留下的排泄物。"
+    },
+    "cloze": {
+      "sentence": "If your dog leaves a mess on our walk, please ___; you can get a bag from the counter before we leave.",
+      "translation": "散步時如果狗狗排便，請把排泄物清乾淨。出門前可以先在櫃檯拿一個袋子。",
+      "reason": "線索：櫃檯提供袋子，是方便在散步時清理狗便。 fill your dog's bowl：題目拿的是清潔袋，不是裝滿狗碗。 call your dog back：把狗叫回來不需要向櫃檯要袋子。 put your dog on a lead：幫狗繫牽繩要的是繩子，不是袋子。"
+    },
+    "other": [
+      [
+        "fill your dog's bowl",
+        "把狗碗加滿"
+      ],
+      [
+        "call your dog back",
+        "把狗叫回來"
+      ],
+      [
+        "put your dog on a lead",
+        "替狗繫上牽繩"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-09-first-context",
+    "senseId": "bag it and bin it:dog-walk-use",
+    "meaning": {
+      "sentence": "The notice by the waste container uses the phrase “___” to tell walkers to put the mess in a bag and throw it away.",
+      "translation": "垃圾桶旁的標示用這句話提醒散步的人，把髒東西用袋子裝好，再丟進垃圾桶。",
+      "reason": "線索：先用袋子封好，再丟掉。 bag it for later：告示要人丟掉，不是留下來日後再用。 rinse it and dry it：兩個指定動作是裝袋與丟掉，不是清洗和晾乾。 leave it at the gate：有指定的垃圾桶，不是讓人把東西放在門邊。"
+    },
+    "cloze": {
+      "sentence": "The post has a bag dispenser and a rubbish bin. When your dog leaves a mess here, please ___.",
+      "translation": "這根柱子旁有取袋盒和垃圾桶。狗狗如果在這裡排便，請用袋子裝好，再丟進垃圾桶。",
+      "reason": "線索：兩樣設備各對應一個步驟：裝袋與丟垃圾桶。 bag it for later：旁邊有垃圾桶可直接丟，不是鼓勵保留。 rinse it and dry it：現場提供袋子和垃圾桶，不是洗曬設備。 leave it at the gate：題目已提供桶子，不要把東西隨手留在旁邊。"
+    },
+    "other": [
+      [
+        "bag it for later",
+        "裝袋留著以後用"
+      ],
+      [
+        "rinse it and dry it",
+        "沖乾淨再晾乾"
+      ],
+      [
+        "leave it at the gate",
+        "把東西留在門邊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "q2100-10-first-context",
+    "senseId": "cross the street:dog-walk-use",
+    "meaning": {
+      "sentence": "The library is on the opposite side, so you need to ___ to get there from this bus stop.",
+      "translation": "圖書館在馬路對面，你得從這個公車站過馬路才到得了。",
+      "reason": "線索：opposite side 表示目的地在對面，要橫越馬路。 walk along the curb：沿同一側的路邊走，不會到對面。 wait at the corner：在轉角等不會讓人到達另一側。 turn down the alley：題目只說圖書館在對面，不是在巷子裡。"
+    },
+    "cloze": {
+      "sentence": "We wanted to reach the bakery directly opposite us, so we looked for the pedestrian signal before we tried to ___.",
+      "translation": "我們要去正對面的麵包店，所以先找行人號誌再過馬路。",
+      "reason": "線索：店在正對面，並特地找行人號誌。 walk along the curb：這只能沿著原來那一側走。 wait at the corner：等候可能是準備，但題目問的是往正對面移動。 turn down the alley：沒有要進巷子，目的地就在街對面。"
+    },
+    "other": [
+      [
+        "walk along the curb",
+        "沿著路緣走"
+      ],
+      [
+        "wait at the corner",
+        "在轉角等"
+      ],
+      [
+        "turn down the alley",
+        "轉進巷子"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "poop-bag-dispenser-dog-walk-use-20261216-2100",
+    "senseId": "poop bag dispenser:dog-walk-use",
+    "meaning": {
+      "sentence": "I pulled one clean dog-waste bag from the ___ and left the rest of the roll inside.",
+      "translation": "我從狗便袋取袋盒裡抽出一個乾淨的袋子，把剩下的一整捲留在盒裡。",
+      "reason": "本題用法：「poop bag dispenser」表示「供人抽取狗便清潔袋的盒子或裝置」。其他選項：trash bin：抽的是乾淨的袋子，不是把垃圾丟進去；water bowl：題目沒有倒水，而是抽取一個袋子；notice board：公告欄上會貼資訊，不會供人抽出這捲袋子。"
+    },
+    "cloze": {
+      "sentence": "The park worker refilled the ___ so visitors could pull out a fresh bag to clean up after their dogs.",
+      "translation": "公園工作人員把狗便袋裝回取袋盒，遊客就有新袋子可拿來清理狗狗的排泄物。",
+      "reason": "本題用法：「poop bag dispenser」表示「供人抽取狗便清潔袋的盒子或裝置」。其他選項：trash bin：補充的是供人取用的袋子，不是在清垃圾；water bowl：要補的是狗便清潔袋，不是狗喝的水；notice board：遊客拿的是可用來清理的袋子，不是在看公告。"
+    },
+    "other": [
+      [
+        "trash bin",
+        "垃圾桶"
+      ],
+      [
+        "water bowl",
+        "水碗"
+      ],
+      [
+        "notice board",
+        "公告欄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "double-gated-entrance-dog-walk-use-20261216-2100",
+    "senseId": "double-gated entrance:dog-walk-use",
+    "meaning": {
+      "sentence": "The designer added a ___ so there would be a small waiting space between its outer and inner gates.",
+      "translation": "設計者加了一個兩道門的入口，讓內外兩道門之間有個小空間可以稍等。",
+      "reason": "本題用法：「double-gated entrance」表示「有兩道門、需要分別開關的入口」。其他選項：open archway：題目明說有內外兩道門，不是敞開的拱道；single sliding door：門之間有等候空間，不是只有一扇；viewing platform：設計的是供人進入的兩道門，不是站著觀景的平台。"
+    },
+    "cloze": {
+      "sentence": "I passed through the outer gate, paused in the enclosed space, and then opened the inner gate of the ___ to enter the courtyard.",
+      "translation": "我先過外門，在圍起來的空間停了一下，再通過這個兩道門入口的內門進到中庭。",
+      "reason": "本題用法：「double-gated entrance」表示「有兩道門、需要分別開關的入口」。其他選項：open archway：必須先過外門再過內門，並非無門通道；single sliding door：我過了內外兩道門，不是一扇滑門；viewing platform：這是進入中庭的路徑，不是用來觀景的地方。"
+    },
+    "other": [
+      [
+        "open archway",
+        "無門的拱道"
+      ],
+      [
+        "single sliding door",
+        "單扇滑門"
+      ],
+      [
+        "viewing platform",
+        "觀景平台"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "under-close-control-dog-walk-use-20261216-2100",
+    "senseId": "under close control:dog-walk-use",
+    "meaning": {
+      "sentence": "Even with the parade drums, the handler kept her dog ___: he stayed beside her and promptly responded when she called.",
+      "translation": "就算遊行鼓聲很響，訓練員還是把狗看得很緊；牠待在身邊，一叫就有反應。",
+      "reason": "本題用法：「under close control」表示「受到嚴密管控；在遛狗情境指飼主能隨時掌握牠的動向」。其他選項：out of sight：狗一直待在訓練員旁邊，沒有離開視線；free to roam：牠待在訓練員旁邊並聽指令，不是自由走動；left alone：訓練員在旁，一叫狗就有反應。"
+    },
+    "cloze": {
+      "sentence": "During the photo shoot, the dog was ___: each time she started to move away, her owner immediately called her back.",
+      "translation": "拍照時，飼主隨時掌握狗的動向。牠每次一走開，牠的飼主就立刻把牠叫回來。",
+      "reason": "本題用法：「under close control」表示「受到嚴密管控；在遛狗情境指飼主能隨時掌握牠的動向」。其他選項：out of sight：主人看得到狗一離開身邊，才能立刻叫住；free to roam：主人會立即制止牠走開，不是讓牠自行到處走；left alone：主人一直照看，能及時介入。"
+    },
+    "other": [
+      [
+        "out of sight",
+        "不在視線內"
+      ],
+      [
+        "free to roam",
+        "可以自由走動"
+      ],
+      [
+        "left alone",
+        "自個兒待著、無人照看"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "pet-boarding-sitting-and-handover-use-20261216-2100",
+    "senseId": "pet boarding:sitting-and-handover-use",
+    "meaning": {
+      "sentence": "When we toured the kennel, I asked about ___ because the dog would need lodging and care for three nights.",
+      "translation": "參觀犬舍時，我詢問狗狗寄宿的服務，因為牠需要有人照顧，還得住三晚。",
+      "reason": "本題用法：「pet boarding」表示「寵物寄宿；把寵物交給業者留宿照顧」。其他選項：dog walking：題目要求照顧狗狗並讓牠住三晚，不只是遛狗；pet grooming：梳洗服務不等於提供三晚住宿；day care：日間服務不包含題目要求的夜間留宿。"
+    },
+    "cloze": {
+      "sentence": "The facility's ___ service isn't limited to daytime care: cats can sleep there and be looked after throughout their owners' trips.",
+      "translation": "這間店提供的寵物寄宿不只白天照顧；飼主出門旅行時，貓咪可以留宿，也有人照顧。",
+      "reason": "本題用法：「pet boarding」表示「寵物寄宿；把寵物交給業者留宿照顧」。其他選項：dog walking：題目要讓貓咪住宿，不是帶狗散步；pet grooming：貓咪要有人照顧並留宿，不是只整理毛髮；day care：題目明說會留到晚上睡覺，不是只在白天照顧。"
+    },
+    "other": [
+      [
+        "dog walking",
+        "遛狗服務"
+      ],
+      [
+        "pet grooming",
+        "寵物美容"
+      ],
+      [
+        "day care",
+        "日間托育"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "drop-off-window-sitting-and-handover-use-20261216-2100",
+    "senseId": "drop-off window:sitting-and-handover-use",
+    "meaning": {
+      "sentence": "In the booking confirmation, the ___ was listed as eight to nine, the hour when we could bring our rabbit in.",
+      "translation": "預約確認信上寫著送托時段是八點到九點，我們可以在這段時間把兔子送過去。",
+      "reason": "本題用法：「drop-off window」表示「可送達的時段；可送托的時段」。其他選項：pickup time：八點到九點是帶兔子過去，不是把牠接回來；feeding schedule：題目在講到場時間，不是兔子幾點餵食；daily rate：八點到九點是時間範圍，不是金額。"
+    },
+    "cloze": {
+      "sentence": "The sitter asked me to bring Pepper between four and five rather than in the morning; that was today's ___.",
+      "translation": "寵物保母請我下午四點到五點之間把佩珀送過去，不要早上送；那是今天可以送托的時段。",
+      "reason": "本題用法：「drop-off window」表示「可送達的時段；可送托的時段」。其他選項：pickup time：四點到五點要把佩珀送去，不是接回家；feeding schedule：保母交代的是幾點把牠送到，沒提餵食；daily rate：交代四點到五點，並非一天收多少錢。"
+    },
+    "other": [
+      [
+        "pickup time",
+        "接回時間"
+      ],
+      [
+        "feeding schedule",
+        "餵食時間表"
+      ],
+      [
+        "daily rate",
+        "每日費率"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "after-hours-pickup-sitting-and-handover-use-20261216-2100",
+    "senseId": "after-hours pickup:sitting-and-handover-use",
+    "meaning": {
+      "sentence": "By the time our bus arrived, the shop had closed, but we'd already agreed on ___ to collect our carrier that evening.",
+      "translation": "我們搭的公車抵達時店已打烊，不過我們已經約好當晚在營業時間外領回提籠。",
+      "reason": "本題用法：「after-hours pickup」表示「非營業時間接領」。其他選項：early drop-off：店已關門且我們是要領回提籠，不是提早送到；regular collection：店關門後另約，已不是平常領取時段；overnight delivery：我們是當晚去領，不是請人隔夜送達。"
+    },
+    "cloze": {
+      "sentence": "The sitter was done for the day at six, so I asked whether she would make a separate appointment for ___ at eight.",
+      "translation": "寵物保母六點就下班，我問能不能另外約八點，讓我在打烊後接回寵物。",
+      "reason": "本題用法：「after-hours pickup」表示「非營業時間接領」。其他選項：early drop-off：晚上八點已過下班時間，而且要接回，不是送去；regular collection：保母六點結束工作，八點是另外安排的；overnight delivery：我問的是親自去接，不是寄送到目的地。"
+    },
+    "other": [
+      [
+        "early drop-off",
+        "提前送達"
+      ],
+      [
+        "regular collection",
+        "在平常時段領取"
+      ],
+      [
+        "overnight delivery",
+        "隔夜配送"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "a-trial-stay-sitting-and-handover-use-20261216-2100",
+    "senseId": "a trial stay:sitting-and-handover-use",
+    "meaning": {
+      "sentence": "We want to see how our cat acts in a new place before booking a full week, so we're arranging ___.",
+      "translation": "我們想先看看貓咪在新環境裡的反應，再預訂一整週，所以正在安排試住。",
+      "reason": "本題用法：「a trial stay」表示「試住；正式入住前的短期試住」。其他選項：a waiting list：我們要讓貓咪實際先住一小段時間，不只是排候補；a full reservation：整週還未預訂，現在只要先試住；a guided tour：貓咪要實際待在那裡適應，不是參觀走一圈。"
+    },
+    "cloze": {
+      "sentence": "The first night was only ___ to see if Ludo could sleep comfortably there; I decided to book the full week later.",
+      "translation": "第一晚只是試住，看看魯多能不能在那裡睡得舒服；比較長的住宿要等之後再訂。",
+      "reason": "本題用法：「a trial stay」表示「試住；正式入住前的短期試住」。其他選項：a waiting list：魯多已經去住第一晚，不是在等名額；a full reservation：長期預訂要之後才辦，第一晚只是測試；a guided tour：要觀察睡得好不好，並非有人帶著看環境。"
+    },
+    "other": [
+      [
+        "a waiting list",
+        "候補名單"
+      ],
+      [
+        "a full reservation",
+        "完整預訂"
+      ],
+      [
+        "a guided tour",
+        "有人帶領的參觀"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  },
+  {
+    "id": "a-standing-arrangement-sitting-and-handover-use-20261216-2100",
+    "senseId": "a standing arrangement:sitting-and-handover-use",
+    "meaning": {
+      "sentence": "The caretaker comes on the first Monday of every month under ___, so I don't have to book a new visit each time.",
+      "translation": "依照固定約定，照顧者每個月第一個星期一會來，所以不用每次都重新預約。",
+      "reason": "本題用法：「a standing arrangement」表示「長期有效的安排；固定約定」。其他選項：a one-time favor：照顧者每個月都照約定來，不是只來一次；a waiting list：日期已固定，並非要等有空缺才通知；an emergency call：每月固定安排不是突發狀況才打的電話。"
+    },
+    "cloze": {
+      "sentence": "Rather than call separately each morning, we agreed on ___: the neighbor would let the dog out every weekday while I recovered.",
+      "translation": "我們不用每天早上分別打電話，而是先做了固定約定：我休養期間，鄰居每個平日都會來讓狗出去活動。",
+      "reason": "本題用法：「a standing arrangement」表示「長期有效的安排；固定約定」。其他選項：a one-time favor：鄰居每個平日都來，不是只幫一天；a waiting list：鄰居已答應平日過來，不需要排候補；an emergency call：題目明說不每天打電話，而是預先做了固定安排。"
+    },
+    "other": [
+      [
+        "a one-time favor",
+        "只幫一次的忙"
+      ],
+      [
+        "a waiting list",
+        "候補名單"
+      ],
+      [
+        "an emergency call",
+        "緊急求助電話"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb"
+    }
+  }
+]

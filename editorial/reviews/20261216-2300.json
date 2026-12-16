@@ -1,0 +1,620 @@
+{
+  "base": "d618cc814eaf4e3832fbc24fb3f4f14917685eb5",
+  "freeze": "2026-12-16T23:00:00Z",
+  "counts": [
+    {
+      "batch": "2100",
+      "entryCommit": "f7036b869f247338be9eb35a1a9d17ca5e84dbcb",
+      "questionCommit": "361bbf81269c6c73b661570e2a4a2ee1f00dec2c",
+      "intake": 19,
+      "accepted": 15,
+      "held": 4,
+      "files": [
+        "editorial/entries/qa-approved-20261216-2300-01.json",
+        "editorial/questions/qa-approved-20261216-2300-01.json"
+      ]
+    },
+    {
+      "batch": "2130",
+      "entryCommit": "b6ac6dd56052aaa5ebb8e63b456ebece103bdd09",
+      "questionCommit": "2b73df768e62d2e96e1ba32e46e2ebe771a72113",
+      "intake": 17,
+      "accepted": 12,
+      "held": 5,
+      "files": [
+        "editorial/entries/qa-approved-20261216-2300-02.json",
+        "editorial/questions/qa-approved-20261216-2300-02.json"
+      ]
+    },
+    {
+      "batch": "2200",
+      "entryCommit": "aed3511fed7532e67b0bc7215ffa732f7231efad",
+      "questionCommit": "569698957ac8b7793411a9771ef51d55c2e5a99f",
+      "intake": 14,
+      "accepted": 6,
+      "held": 8,
+      "files": [
+        "editorial/entries/qa-approved-20261216-2300-03.json",
+        "editorial/questions/qa-approved-20261216-2300-03.json"
+      ]
+    },
+    {
+      "batch": "2230",
+      "entryCommit": "225d3f0021f9b304331c939514056964c322f165",
+      "questionCommit": "8a79c05b7725a7fd87accb54fa7b244c2f75fa0e",
+      "intake": 17,
+      "accepted": 12,
+      "held": 5,
+      "files": [
+        "editorial/entries/qa-approved-20261216-2300-04.json",
+        "editorial/questions/qa-approved-20261216-2300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "leash up:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-01-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扣上出門用的牽繩而非卸下；用扣環線索排除同時也會開門的可能。"
+    },
+    {
+      "senseId": "give a dog space:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-02-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "give + 對象 + space 是自由替換的句型；狗只是對象。適合作為 give someone space 既有／待新增一般條目的例句。"
+    },
+    {
+      "senseId": "keep the dogs apart:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-03-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "keep + 受詞 + apart 是一般句型；the dogs 並非固定成分，無需另立一條。"
+    },
+    {
+      "senseId": "slack in the leash:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-04-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "此處的 slack 指沒有繃緊的鬆度；去掉與有冠詞錯項形成的語法洩題。"
+    },
+    {
+      "senseId": "retractable leash:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-05-first-context",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有可捲回握把的伸縮機構，非胸背帶、項圈或固定長度繩。"
+    },
+    {
+      "senseId": "get tangled in the leash:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-06-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "可任意替換纏住人的物件，是 get tangled in 的具體例子，不能把 the leash 當作必備片語的一部分。"
+    },
+    {
+      "senseId": "walk to heel:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-07-first-context",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "英式腳側行走說法，不單是把狗牽在繩上，並與超前落後區別。"
+    },
+    {
+      "senseId": "pick up after your dog:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-08-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清理狗便，而非繫繩、叫狗或餵食；補具體清理線索。"
+    },
+    {
+      "senseId": "bag it and bin it:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-09-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有節奏的英式告示語，明確涵蓋把糞便裝袋與丟棄兩步，而非一般清理。"
+    },
+    {
+      "senseId": "cross the street:dog-walk-use",
+      "batch": "2100",
+      "questionId": "q2100-10-first-context",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "從同一側到馬路對面，不是沿路緣走或轉進巷子；仍需全庫確認 cross the road 是否為已教同義。"
+    },
+    {
+      "senseId": "poop bag dispenser:dog-walk-use",
+      "batch": "2100",
+      "questionId": "poop-bag-dispenser-dog-walk-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "抽取乾淨袋子而非丟垃圾或看公告；修掉「狗便清潔袋取袋盒」的重複語感。"
+    },
+    {
+      "senseId": "double-gated entrance:dog-walk-use",
+      "batch": "2100",
+      "questionId": "double-gated-entrance-dog-walk-use-20261216-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "內外兩道門之間有緩衝區，和對開門或單扇滑門區別。"
+    },
+    {
+      "senseId": "under close control:dog-walk-use",
+      "batch": "2100",
+      "questionId": "under-close-control-dog-walk-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "受控不直接規定物理距離；選項依是否任其活動判斷。"
+    },
+    {
+      "senseId": "give the gate a tug:dog-walk-use",
+      "batch": "2100",
+      "questionId": "give-the-gate-a-tug-dog-walk-use-20261216-2100",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "一般 give + 受詞 + a tug 句型，門和測門扣目的均只是語境，宜做例句不另開主條。"
+    },
+    {
+      "senseId": "pet boarding:sitting-and-handover-use",
+      "batch": "2100",
+      "questionId": "pet-boarding-sitting-and-handover-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際留宿加照顧，不是白天照料或梳洗。"
+    },
+    {
+      "senseId": "drop-off window:sitting-and-handover-use",
+      "batch": "2100",
+      "questionId": "drop-off-window-sitting-and-handover-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一段允許送達／送托的時間，不是接回時間或收費。"
+    },
+    {
+      "senseId": "after-hours pickup:sitting-and-handover-use",
+      "batch": "2100",
+      "questionId": "after-hours-pickup-sitting-and-handover-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非正常營業時段親自接回，非隔夜寄送或早送。"
+    },
+    {
+      "senseId": "a trial stay:sitting-and-handover-use",
+      "batch": "2100",
+      "questionId": "a-trial-stay-sitting-and-handover-use-20261216-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "在正式較久入住前短期試住看能否適應；不是單純看場地或候補。"
+    },
+    {
+      "senseId": "a standing arrangement:sitting-and-handover-use",
+      "batch": "2100",
+      "questionId": "a-standing-arrangement-sitting-and-handover-use-20261216-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預先固定持續有效，即使在某段休養後終止，也不必每天重約。"
+    },
+    {
+      "senseId": "fold up the stroller:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-01-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與已收錄 fold up（收折）同義，只換成嬰兒推車這個受詞；可留作搭配練習。"
+    },
+    {
+      "senseId": "hold the lift:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-02-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 hold the elevator 已教相同的等電梯用法；lift 是英式區域變體，不另建卡。"
+    },
+    {
+      "senseId": "ease the door shut:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-03-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Require closing quietly to rule out leaving it open / merely locking."
+    },
+    {
+      "senseId": "prop the door open:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-04-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 keep the door propped open 已教以物件把門撐開；保留既有題，不另建卡。"
+    },
+    {
+      "senseId": "the last one out:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-05-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "The person actually remaining and leaving last is identified by sequence, not first arrival or social role."
+    },
+    {
+      "senseId": "one flight up:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-06-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "take the elevator:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-07-first-context",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Hold as American equivalent of already approved take the lift under lift:elevator in qa-approved-20261209-1500.json (formal runtime also has the example). Add as a cross-reference/use variant instead of an additional shared-building sense if desired."
+    },
+    {
+      "senseId": "slip a note under the door:shared-building-use",
+      "batch": "2130",
+      "questionId": "q2130-08-first-context",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "don't let the door slam:shared-building-use",
+      "batch": "2130",
+      "questionId": "don-t-let-the-door-slam-shared-building-use-20261216-2130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Hold as exact taught phrase of approved let the door slam:main (qa-approved-20261211-1900.json): both pattern and EN/TW study example contain Don’t let the door slam."
+    },
+    {
+      "senseId": "common courtesy:shared-space-use",
+      "batch": "2130",
+      "questionId": "common-courtesy-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "back-to-back bookings:shared-space-use",
+      "batch": "2130",
+      "questionId": "back-to-back-bookings-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "sort at source:shared-space-use",
+      "batch": "2130",
+      "questionId": "sort-at-source-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "a courtesy reminder:shared-space-use",
+      "batch": "2130",
+      "questionId": "a-courtesy-reminder-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "a fair division of labor:shared-space-use",
+      "batch": "2130",
+      "questionId": "a-fair-division-of-labor-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Scope is distribution among group members, not an individual carrying out one pledge."
+    },
+    {
+      "senseId": "do your fair share:shared-space-use",
+      "batch": "2130",
+      "questionId": "do-your-fair-share-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "hold up your end of the bargain:shared-space-use",
+      "batch": "2130",
+      "questionId": "hold-up-your-end-of-the-bargain-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "the onus is on:shared-space-use",
+      "batch": "2130",
+      "questionId": "the-onus-is-on-shared-space-use-20261216-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes reviewed with contextual distractor explanations; improved Taiwanese phrasing or clue."
+    },
+    {
+      "senseId": "keep the morning free:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-01",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "只是 keep [a period] free 的上午替換，沒有新興用法；把上午當例句，而不是再建一個片語義項。"
+    },
+    {
+      "senseId": "have an opening:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-02",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有空檔與騰出空檔有別；M 新增確定尚無人預約，避免『十點打烊』也能成立。"
+    },
+    {
+      "senseId": "get bumped to a later slot:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-03",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非本人決定，被往後改排；C 換修車情境，與 M 看診區分。"
+    },
+    {
+      "senseId": "be seen on a walk-in basis:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-04",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "概念與已收錄 walk-in appointment 的現場看診義重疊；被動完整句可留作語境例句。"
+    },
+    {
+      "senseId": "standing appointment:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-05",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "持續保留的定期預約，不是候補；M 改動非醫療情境，理由說明沒有每隔一週重新約。"
+    },
+    {
+      "senseId": "open up a slot:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-06",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "透過搬走既有安排而騰出空檔，不是單純仍有空；C 更換情境。"
+    },
+    {
+      "senseId": "push an appointment back:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-07",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 push back 已教延後的片語動詞義；appointment 是可加到原卡的受詞搭配。"
+    },
+    {
+      "senseId": "be squeezed in between appointments:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-08",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已收錄 squeeze in a visit 教把活動塞進有限時段；本項是同一用法的被動句與科別替換。"
+    },
+    {
+      "senseId": "have no record of the booking:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-09",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "have no record of + 預約是一般表達的受詞替換，保留作 no record of 的例句不要新增義項。"
+    },
+    {
+      "senseId": "check in at the kiosk:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-10",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "check in + 地點／設備，並非有不同報到動作或新語義；宜併至既有 check in 的例句或搭配。"
+    },
+    {
+      "senseId": "missed-appointment fee:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-11",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 no-show charge 已教未依約到場的同一種費用；不再拆成單獨詞條。"
+    },
+    {
+      "senseId": "have a referral on file:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-12",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "have [文件] on file 只是文件類型替換，適合做 on file 搭配，不建獨立義項。"
+    },
+    {
+      "senseId": "after-hours line:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-13",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不是一般聯絡方式，有在櫃檯下班後仍可來電的限制；修中譯與 C 冠詞造成的排除。"
+    },
+    {
+      "senseId": "same-day cancellation:clinic-appointments",
+      "batch": "2200",
+      "questionId": "campus-20261216-2200-14",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一天取消，非沒出現；M 刪不自然 freed up the visit，改空出隨後的 visit slot。"
+    },
+    {
+      "senseId": "go soft:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-01",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同時用泡湯和暴露空氣區分 go soft，不要整包與 get soggy 同義；字義題改未受潮的質地例。"
+    },
+    {
+      "senseId": "press out the air:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-02",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一般按壓排空，不是用真空封口；明說在封起來前已開袋。"
+    },
+    {
+      "senseId": "at the back of the fridge:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-03",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "地點只是 at the back of + 家用物件的直接組合，例題可移至 at the back of 練習，不立獨立詞卡。"
+    },
+    {
+      "senseId": "pack in single portions:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-04",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一人份對應一盒，不是把所有剩菜按戶分成任意份量。"
+    },
+    {
+      "senseId": "nest the containers:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-05",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 nest 的套疊動詞義已含容器用法，另有 nested bowls；不把一般受詞再切成不同詞條。"
+    },
+    {
+      "senseId": "portion out the leftovers:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-06",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可依戶需求分大小不同的剩菜，與分裝一人份的語意區隔。"
+    },
+    {
+      "senseId": "loose-fitting lid:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-07",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蓋子太鬆會晃，不一定已變形或封口破；修黏在一起的『蓋不緊的蓋子』。"
+    },
+    {
+      "senseId": "freeze in a single layer:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-08",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冷凍時食材不得上下疊，比單純平放、或放進深容器更具體；主要題補冷凍語境。"
+    },
+    {
+      "senseId": "pick up freezer odors:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-09",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "pick up 是冰塊沾到原本沒有的氣味，不是原本氣味久久不散；換 cloze 食材減少重複。"
+    },
+    {
+      "senseId": "intact seal:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-10",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "封口完整未破並非泛稱盒蓋扣緊，也沒暗示能據此判斷食物安全。"
+    },
+    {
+      "senseId": "pack the jars upright:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-11",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "把罐子直立裝好是 pack + jars + upright 的透明臨時組合；若需要可以收為 upright 用例，不立另一張詞卡。"
+    },
+    {
+      "senseId": "line the shelf:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-12",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在架板表面加墊料，而非擦乾或抬高；釐清第一題木面是架板。"
+    },
+    {
+      "senseId": "silicone food cover:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-13",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "彈性蓋套住碗口，不必說所有蓋一定是真空或可防一切氣味。"
+    },
+    {
+      "senseId": "odors linger:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-14",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拿掉來源後仍聞得到，不等於東西沾到另一種味道；兩題各保留。"
+    },
+    {
+      "senseId": "warped lid:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-15",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "warped 必須有形狀翹曲，不只是鬆或裂；修台灣譯語。"
+    },
+    {
+      "senseId": "wrap each piece separately:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-16",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "只是 wrap 的包裹義加上 each / separately，無不同義項；可做現有詞的獨立題境。"
+    },
+    {
+      "senseId": "stick the label on straight:food-storage-use",
+      "batch": "2230",
+      "questionId": "campus-20261216-2230-17",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "straight 和 label 僅描述貼標籤的方式和一般受詞；可改給既有 label 卡作使用情境。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 67,
+  "accepted": 45,
+  "hold": 22,
+  "amended": 38,
+  "tiers": {
+    "beginner": 11,
+    "advanced": 20,
+    "intermediate": 14
+  },
+  "totals": {
+    "senses": 24410,
+    "heads": 21287,
+    "questions": 49308
+  }
+}
