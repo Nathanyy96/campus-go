@@ -1,0 +1,610 @@
+[
+  {
+    "id": "pick-up-a-hold-collect-requested-item-being-held-20261216-0630",
+    "senseId": "pick up a hold:collect-requested-item-being-held",
+    "meaning": {
+      "sentence": "The library reserved a copy for Jin and texted him that it was ready. At the self-service kiosk, he scanned his card to ___.",
+      "translation": "圖書館幫阿晉保留一本書，還傳簡訊說可以來拿。他在自助借書機刷借書證，領取預約的書。",
+      "reason": "本題用法：領取預約書籍。 其他選項：place a new request：已通知取書，不必再申請；return a borrowed book：阿晉去領館方保留的書，不是拿書去還；pay an overdue fine：館方提醒能取書，沒提逾期。"
+    },
+    "cloze": {
+      "sentence": "I received a pickup notice on Friday. Can I ___ at your branch on Monday, before the reservation expires?",
+      "translation": "我星期五收到取書通知。預約失效前，我星期一可以到你們分館領書嗎？",
+      "reason": "本題用法：領取預約書籍。 其他選項：place a new request：只要在保留截止前領回；return a borrowed book：通知是來取書，不是催還書；pay an overdue fine：預約失效不等於有還書罰款。"
+    },
+    "other": [
+      [
+        "place a new request",
+        "提出新申請"
+      ],
+      [
+        "return a borrowed book",
+        "歸還借來的書"
+      ],
+      [
+        "pay an overdue fine",
+        "繳逾期罰款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "public-computer-computer-available-for-public-use-20261216-0630",
+    "senseId": "public computer:computer-available-for-public-use",
+    "meaning": {
+      "sentence": "My laptop died, so I used a ___ that the library makes available to any visitor.",
+      "translation": "我的筆電壞了，所以改用圖書館開放給訪客的公用電腦。",
+      "reason": "本題用法：供民眾使用的電腦。 其他選項：personal tablet：設備開放給每位訪客使用，不屬於個人；private locker：置物櫃不能代替筆電；charging station：需要另一台設備，並非借電源。"
+    },
+    "cloze": {
+      "sentence": "People who don't own a laptop can sign in to a ___ near the front desk to search the internet.",
+      "translation": "沒有筆電的人可以登入櫃台附近的公用電腦上網。",
+      "reason": "本題用法：供民眾使用的電腦。 其他選項：personal tablet：櫃台旁提供的是共用設備；private locker：上網是電腦功能，不是置物櫃；charging station：登入上網，不是幫裝置充電。"
+    },
+    "other": [
+      [
+        "personal tablet",
+        "個人平板"
+      ],
+      [
+        "private locker",
+        "私人置物櫃"
+      ],
+      [
+        "charging station",
+        "充電站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "put-a-book-on-hold-reserve-a-library-item-20261216-0630",
+    "senseId": "put a book on hold:reserve-a-library-item",
+    "meaning": {
+      "sentence": "All copies are checked out. If you ___ now, the library can set the next returned copy aside for you.",
+      "translation": "所有副本都借出去了。現在預約的話，圖書館可以把下一本還回來的留給你。",
+      "reason": "本題用法：預約借一本書。 其他選項：collect your loan：目前沒有可領的副本；report a missing page：副本借出，並沒有缺頁；check out the available copy：所有冊都借出了。"
+    },
+    "cloze": {
+      "sentence": "Before I went anywhere, I logged onto the catalog to ___, since the last copy was still with another reader.",
+      "translation": "那本書最後一冊還在其他讀者手上，所以我出門前先登入館藏目錄預約。",
+      "reason": "本題用法：預約借一本書。 其他選項：collect your loan：現有副本仍有人借用，不可能先領；report a missing page：登入的目的是預約，不是通報損壞；check out the available copy：最後一冊仍在他人手上。"
+    },
+    "other": [
+      [
+        "collect your loan",
+        "領取借閱物"
+      ],
+      [
+        "report a missing page",
+        "通報書頁缺失"
+      ],
+      [
+        "check out the available copy",
+        "辦理借出可借的那冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "renew-a-loan-extend-borrowing-time-20261216-0630",
+    "senseId": "renew a loan:extend-borrowing-time",
+    "meaning": {
+      "sentence": "If no one else has asked for the item, you can ___ and keep it beyond the first due date.",
+      "translation": "如果沒有人預約那份資料，你就可以續借，超過第一次的到期日再還。",
+      "reason": "本題用法：辦理續借。 其他選項：cancel a reservation：要保留手上的資料，不是放棄預約；reserve another title：想多借一段時間的是同一份資料；pay a late fee：動作發生在到期前，目的是延後還期。"
+    },
+    "cloze": {
+      "sentence": "The button extends the existing due date; use it to ___ without returning the item first.",
+      "translation": "這個按鈕會延後現有的到期日，可以直接辦續借，不用先還。",
+      "reason": "本題用法：辦理續借。 其他選項：cancel a reservation：延長已借資料的期限，不是取消取件；reserve another title：不用換書或排另一本；pay a late fee：按鈕是改日期，不是付款。"
+    },
+    "other": [
+      [
+        "cancel a reservation",
+        "取消預約"
+      ],
+      [
+        "reserve another title",
+        "預約另一本書"
+      ],
+      [
+        "pay a late fee",
+        "付逾期費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "display-copy-copy-used-for-exhibition-20261216-0630",
+    "senseId": "display copy:copy-used-for-exhibition",
+    "meaning": {
+      "sentence": "There were copies to borrow on the regular shelf. A separate ___ sat behind glass, turned to the illustrated title page.",
+      "translation": "一般書架上有可借的副本；另外有一本展示用的放在玻璃櫃裡，翻到有插圖的書名頁。",
+      "reason": "本題用法：供展示的那一本或那份。 其他選項：return slip：玻璃櫃裡展出的是一本書；replacement card：翻到書名頁的不是卡片；staff manual：與可借副本是同一版書，並非工作指南。"
+    },
+    "cloze": {
+      "sentence": "The author signed one book for the town's anniversary exhibit. The ___ stayed in the case while other copies were lent out.",
+      "translation": "作者簽了一本給鎮上的週年展。展示用的那本留在玻璃櫃，其他本可以外借。",
+      "reason": "本題用法：供展示的那一本或那份。 其他選項：return slip：簽名留展的是書本，不是單據；replacement card：玻璃櫃保存的是專為展覽準備的書；staff manual：典禮展示的是作家簽的那一本。"
+    },
+    "other": [
+      [
+        "return slip",
+        "還書單"
+      ],
+      [
+        "replacement card",
+        "補發的卡片"
+      ],
+      [
+        "staff manual",
+        "員工手冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "collection-development-planning-and-curating-library-holdings-20261216-0630",
+    "senseId": "collection development:planning-and-curating-library-holdings",
+    "meaning": {
+      "sentence": "The librarians reviewed which subjects to add, which aging manuals to replace, and what to collect next year. The meeting was about ___.",
+      "translation": "館員討論要增加哪些主題、哪些舊手冊需要換掉，以及明年要收哪些資料。會議主題是館藏發展。",
+      "reason": "本題用法：館藏發展；決定館藏收錄方向與取捨。 其他選項：renovation scheduling：討論館藏買入與汰換，不是修建築；visitor registration：主題是書和資料，不是訪客名冊；desk staffing：沒有分派班表，而是在決定收哪些書。"
+    },
+    "cloze": {
+      "sentence": "To serve more teenage readers, the library's ___ plan called for buying current books in three languages and withdrawing outdated test guides.",
+      "translation": "為服務更多青少年，圖書館的館藏發展計畫要添購三種語言的新書，並汰除過時的考試指南。",
+      "reason": "本題用法：館藏發展；決定館藏收錄方向與取捨。 其他選項：renovation scheduling：未安排施工，重點是收錄選擇；visitor registration：增加三語新書並非登記讀者；desk staffing：計畫列出購書和汰書，不談櫃台人手。"
+    },
+    "other": [
+      [
+        "renovation scheduling",
+        "整修排程"
+      ],
+      [
+        "visitor registration",
+        "訪客登記"
+      ],
+      [
+        "desk staffing",
+        "櫃台人力配置"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "union-catalog-shared-catalog-showing-holdings-of-multiple-libraries-20261216-0630",
+    "senseId": "union catalog:shared-catalog-showing-holdings-of-multiple-libraries",
+    "meaning": {
+      "sentence": "Instead of opening five catalogs one by one, Vera looked in a ___ to see which partner libraries owned the title.",
+      "translation": "薇拉不必逐一打開五個目錄，查聯合目錄就知道哪些合作館收藏了這本書。",
+      "reason": "本題用法：多館聯合目錄。 其他選項：visitor log：記讀者來訪，查不到各館持有的書；publication schedule：問題是哪個館有現成的書；single-branch inventory：同一查詢要涵蓋數個合作館。"
+    },
+    "cloze": {
+      "sentence": "The researcher used a ___ to compare holdings across the city's university and public libraries, then chose a location to visit.",
+      "translation": "研究者用聯合目錄比較市內大學圖書館和公共圖書館有哪些館藏，再決定去哪間。",
+      "reason": "本題用法：多館聯合目錄。 其他選項：visitor log：查的是館藏，不是看誰去過；publication schedule：在比較不同圖書館的持有情況，不是出版日期；single-branch inventory：一間分館的清冊無法比較跨機構館藏。"
+    },
+    "other": [
+      [
+        "visitor log",
+        "訪客紀錄"
+      ],
+      [
+        "publication schedule",
+        "出版時程"
+      ],
+      [
+        "single-branch inventory",
+        "單一分館清冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "archival-fonds-body-of-records-accumulated-by-one-originator-20261216-0630",
+    "senseId": "archival fonds:body-of-records-accumulated-by-one-originator",
+    "meaning": {
+      "sentence": "One photographer accumulated these negatives, notebooks, and business letters through her work. The archive kept the records together as one ___.",
+      "translation": "這些底片、筆記和工作書信是同一位攝影師在工作中累積的。檔案館把它們合在同一個全宗保存。",
+      "reason": "本題用法：全宗；同一個人或組織自然累積的整批檔案。 其他選項：thematic anthology：整批資料按創作者保留，不是後來選輯相近題材；item checklist：說的是實際完整資料群，不是一張清單；public exhibition：保存分類不等於公開展示。"
+    },
+    "cloze": {
+      "sentence": "The city records arose from one department's regular business, not from a later search for items about the city. The archivist put one label on the complete body of records: ___.",
+      "translation": "這批市政文件來自同一個部門的日常業務，不是後來為了研究城市才搜集的。檔案館員把完整的一批資料標記為檔案全宗。",
+      "reason": "本題用法：全宗；同一個人或組織自然累積的整批檔案。 其他選項：thematic anthology：館方沒有按同主題另行搜集；item checklist：業務產生的是多件檔案，不是查核用表格；public exhibition：文件自然累積成一批，沒說拿出來展出。"
+    },
+    "other": [
+      [
+        "thematic anthology",
+        "主題選集"
+      ],
+      [
+        "item checklist",
+        "逐項核對表"
+      ],
+      [
+        "public exhibition",
+        "公開展覽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "provenance-note-record-of-ownership-or-custody-history-20261216-0630",
+    "senseId": "provenance note:record-of-ownership-or-custody-history",
+    "meaning": {
+      "sentence": "The catalog's ___ names the first owner of the map and explains how it later entered the museum's custody.",
+      "translation": "目錄的來源沿革備註寫明地圖最早屬於誰，也交代它後來怎麼由博物館保管。",
+      "reason": "本題用法：來源沿革備註。 其他選項：publication date：要交代人物與保管移轉，不只是某天出版；condition report：記錄物品來源，不是說地圖有無破損；room schedule：時間表不載地圖從誰手上轉來。"
+    },
+    "cloze": {
+      "sentence": "To see whether the letters had belonged to the writer's family before they reached the archive, I checked the ___.",
+      "translation": "為了確認書信進檔案館前是否由作者家人保管，我查了來源沿革備註。",
+      "reason": "本題用法：來源沿革備註。 其他選項：publication date：先前持有人不能單靠出版時間查出；condition report：查看的是以前屬於誰，不是紙張有無損傷；room schedule：排程不會說明書信先前的保管者。"
+    },
+    "other": [
+      [
+        "publication date",
+        "出版日期"
+      ],
+      [
+        "condition report",
+        "保存狀況報告"
+      ],
+      [
+        "room schedule",
+        "房間時段表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "storytime-session-scheduled-read-aloud-program-20261216-0630",
+    "senseId": "storytime session:scheduled-read-aloud-program",
+    "meaning": {
+      "sentence": "The librarian led a ___ for preschoolers, with a short picture book and a chance for the children to answer questions about the pictures.",
+      "translation": "館員帶幼兒參加一場說故事活動，念了短繪本，也讓小朋友回答和插圖有關的問題。",
+      "reason": "本題用法：一場說故事活動。 其他選項：silent study period：館員讀出故事，孩子還會回答問題；book repair class：活動是聽繪本，不是修補書頁；library tour：活動中心是一起聽短故事，沒有帶人參觀。"
+    },
+    "cloze": {
+      "sentence": "My neighbor's daughter wants to hear another animal tale, so we signed up for Saturday's ___ at the library.",
+      "translation": "鄰居的女兒還想聽動物故事，所以我們報名了圖書館星期六的說故事活動。",
+      "reason": "本題用法：一場說故事活動。 其他選項：silent study period：孩子希望聽故事，不是安靜自習；book repair class：邀小朋友聽故事，並非教裝訂；library tour：報名目的是聽館員說故事，不是認識館舍。"
+    },
+    "other": [
+      [
+        "silent study period",
+        "安靜自習時段"
+      ],
+      [
+        "book repair class",
+        "修書課"
+      ],
+      [
+        "library tour",
+        "圖書館導覽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "course-reserves-materials-held-for-use-by-a-course-20261216-0630",
+    "senseId": "course reserves:materials-held-for-use-by-a-course",
+    "meaning": {
+      "sentence": "A professor set aside two textbooks at the campus library for students enrolled in her class. The books were placed on ___.",
+      "translation": "教授把兩本教科書留在校圖給修課學生使用。這兩本書被列入課程保留館藏。",
+      "reason": "本題用法：課程指定用書保留區；課程保留館藏。 其他選項：personal hold：供整班學生查閱，不是為一名讀者保留；donation display：特別為一門課提供借閱，不是在展示捐贈品；general sale stock：由校圖保留給修課者，不是可購買的貨品。"
+    },
+    "cloze": {
+      "sentence": "You don't have to purchase the statistics workbook. One copy is on ___ for enrolled students to consult during the semester.",
+      "translation": "你不用買統計練習冊。學期中有一本屬於課程保留館藏，修課學生可以查閱。",
+      "reason": "本題用法：課程指定用書保留區；課程保留館藏。 其他選項：personal hold：修課者都能用，不屬於個人取件；donation display：課程指定教材可以查閱，沒提捐贈展覽；general sale stock：題幹明說不用購買。"
+    },
+    "other": [
+      [
+        "personal hold",
+        "個人預約"
+      ],
+      [
+        "donation display",
+        "捐贈展示區"
+      ],
+      [
+        "general sale stock",
+        "一般販售庫存"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "lift-the-flap-book-book-with-liftable-paper-panels-20261216-0630",
+    "senseId": "lift-the-flap book:book-with-liftable-paper-panels",
+    "meaning": {
+      "sentence": "In the ___, the child had to turn up a small piece of paper to see the mouse hiding underneath it.",
+      "translation": "在這本翻翻書裡，小孩要掀起一小片紙，才看得到底下藏著的老鼠。",
+      "reason": "本題用法：翻翻書。 其他選項：pop-up book：此處須親手掀開小紙片，不是翻頁時自動立起；picture dictionary：動作在找藏起來的老鼠，不是查詞；sticker book：紙片掀起後仍是頁面的一部分，不用撕下貼紙。"
+    },
+    "cloze": {
+      "sentence": "Each picture in the ___ has a little paper window you can lift with a finger to see what's behind it.",
+      "translation": "這本翻翻書的每張圖都有一扇小紙窗，用手指掀起就能看到背後的東西。",
+      "reason": "本題用法：翻翻書。 其他選項：pop-up book：窗戶要另外掀起，重點不是場景立體；picture dictionary：圖畫不是用來對照單字；sticker book：掀窗看圖，無須把內容撕下另貼。"
+    },
+    "other": [
+      [
+        "pop-up book",
+        "立體書"
+      ],
+      [
+        "picture dictionary",
+        "圖解字典"
+      ],
+      [
+        "sticker book",
+        "貼紙書"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "pop-up-book-book-with-paper-shapes-that-rise-20261216-0630",
+    "senseId": "pop-up book:book-with-paper-shapes-that-rise",
+    "meaning": {
+      "sentence": "A folded paper tree stood upright by itself as soon as Grandma opened the ___.",
+      "translation": "奶奶一打開那本立體書，折好的紙樹就自己立起來了。",
+      "reason": "本題用法：立體書。 其他選項：lift-the-flap book：不必用手另外掀小紙片，紙樹會立起；coloring book：紙樹立起來跟塗顏色無關；flat photo album：紙樹有立體結構，不只是照片。"
+    },
+    "cloze": {
+      "sentence": "When the covers of the ___ lie flat, a paper theater rises from the middle of the last spread.",
+      "translation": "立體書的封面攤平時，最後一個跨頁中間會立起一座紙劇場。",
+      "reason": "本題用法：立體書。 其他選項：lift-the-flap book：是攤開書時自動站起的紙劇場，非小翻頁；coloring book：功能是讓紙劇場成形，沒有著色；flat photo album：展開時從紙面立起，不是看平面相片。"
+    },
+    "other": [
+      [
+        "lift-the-flap book",
+        "翻翻書"
+      ],
+      [
+        "coloring book",
+        "著色本"
+      ],
+      [
+        "flat photo album",
+        "平面相簿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "wordless-picture-book-illustrated-story-without-text-20261216-0630",
+    "senseId": "wordless picture book:illustrated-story-without-text",
+    "meaning": {
+      "sentence": "The ___ tells a complete story through its drawings; there are no words on the story pages.",
+      "translation": "這本無字繪本完全靠插圖說故事，故事頁上沒有文字。",
+      "reason": "本題用法：無字繪本。 其他選項：bilingual edition：沒有故事文字，談不上並列兩種語言的內文；blank notebook：有完整插圖故事，不是空白；chapter novel：靠連續畫面而非分章文字。"
+    },
+    "cloze": {
+      "sentence": "The teacher asked the children to tell the story from the drawings because she'd chosen a ___ with illustrated scenes but no printed story text.",
+      "translation": "老師選了一本只有畫面、沒有印故事文字的無字繪本，請孩子只靠圖講出故事。",
+      "reason": "本題用法：無字繪本。 其他選項：bilingual edition：特徵是沒有文字，不是同頁雙語；blank notebook：圖已印好且連成故事，不是給孩子自己記事；chapter novel：孩子用場景說故事，不必讀分章正文。"
+    },
+    "other": [
+      [
+        "bilingual edition",
+        "雙語版本"
+      ],
+      [
+        "blank notebook",
+        "空白筆記本"
+      ],
+      [
+        "chapter novel",
+        "章節小說"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "bilingual-edition-version-containing-two-languages-20261216-0630",
+    "senseId": "bilingual edition:version-containing-two-languages",
+    "meaning": {
+      "sentence": "Every page of the ___ contains the same poem in Spanish and English, so readers can compare the two versions side by side.",
+      "translation": "雙語版本的每一頁都同時印了同一首詩的西文和英文，讀者可以並排比較。",
+      "reason": "本題用法：雙語版本。 其他選項：wordless picture book：書上有兩種語言的詩，並非無字；French-only edition：本題同時有西班牙文和英文；shortened edition：重點是並排兩語，沒有提到刪節。"
+    },
+    "cloze": {
+      "sentence": "Maya needed to see the Arabic text next to its French translation, so she ordered a ___ with both languages in one book.",
+      "translation": "瑪雅想把阿拉伯文原文和法文譯文放在一起看，所以訂了一本同時收錄兩種語言的雙語版。",
+      "reason": "本題用法：雙語版本。 其他選項：wordless picture book：需要看得到原文和譯文；French-only edition：若只印法文就沒有阿拉伯文可對照；shortened edition：要兩種語言收在一本，與長短無關。"
+    },
+    "other": [
+      [
+        "wordless picture book",
+        "無字繪本"
+      ],
+      [
+        "French-only edition",
+        "純法文版"
+      ],
+      [
+        "shortened edition",
+        "刪節版"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "easy-reader-book-for-beginning-readers-20261216-0630",
+    "senseId": "easy reader:book-for-beginning-readers",
+    "meaning": {
+      "sentence": "For Mateo's first attempt at reading an entire book alone, the teacher chose an ___ with short, clear sentences instead of a regular chapter novel.",
+      "translation": "馬特奧第一次試著自己讀完一本書時，老師挑了一本句子短而清楚的初階讀本，而不是一般的章節小說。",
+      "reason": "本題用法：初階讀本。 其他選項：illustrated encyclopedia：老師挑的是能從頭讀到尾的入門讀本；unabridged classic：初次自己讀全書，需要短句和較低難度；empty sketchbook：需要真的有適合閱讀的句子。"
+    },
+    "cloze": {
+      "sentence": "My nephew is just starting to read on his own. I'd like an ___ with simple language and large, readable text.",
+      "translation": "我姪子剛開始自己讀書，我想找一本字詞簡單、字體大而清晰的初階讀本。",
+      "reason": "本題用法：初階讀本。 其他選項：illustrated encyclopedia：不是用來查個別知識條目的書；unabridged classic：給剛開始閱讀的孩子，不是進階讀者；empty sketchbook：素描本沒有給孩子練讀的文字。"
+    },
+    "other": [
+      [
+        "illustrated encyclopedia",
+        "插圖百科全書"
+      ],
+      [
+        "unabridged classic",
+        "未刪節的經典作品"
+      ],
+      [
+        "empty sketchbook",
+        "空白素描本"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "reluctant-reader-person-unwilling-to-read-for-enjoyment-20261216-0630",
+    "senseId": "reluctant reader:person-unwilling-to-read-for-enjoyment",
+    "meaning": {
+      "sentence": "Cal can read fluently when he has to, but he rarely chooses to pick up a book. His teacher calls him a ___.",
+      "translation": "卡爾有需要時讀得很流暢，但平常很少主動拿書來讀。老師說他不太愛閱讀。",
+      "reason": "本題用法：不太想閱讀的人。 其他選項：speed reader：題目說的是意願，不是讀字速度；beginning reader：他已經能流暢閱讀，不是剛開始學；avid reader：他很少主動看書，不符合熱愛閱讀。"
+    },
+    "cloze": {
+      "sentence": "The club suggested choosing a book about something the ___ already enjoys, since she has the skill but seldom wants to read.",
+      "translation": "讀書會建議挑一本跟她已有的興趣有關的書，因為她有閱讀能力，只是不太想讀。",
+      "reason": "本題用法：不太想閱讀的人。 其他選項：speed reader：不想讀和讀得快不快是兩回事；beginning reader：她會讀，只是很少自願閱讀；avid reader：題目明說她通常不想讀。"
+    },
+    "other": [
+      [
+        "speed reader",
+        "閱讀速度很快的人"
+      ],
+      [
+        "beginning reader",
+        "初學閱讀的人"
+      ],
+      [
+        "avid reader",
+        "熱愛閱讀的人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "face-out-display-display-showing-book-covers-20261216-0630",
+    "senseId": "face-out display:display-showing-book-covers",
+    "meaning": {
+      "sentence": "At child height, the shop used a ___ so children saw the cover illustrations instead of a row of spines.",
+      "translation": "店家在小朋友視線高度做了封面朝外的陳列，讓孩子先看到封面上的圖，而不是一排書脊。",
+      "reason": "本題用法：封面朝外的陳列。 其他選項：spine-out arrangement：書脊不再面向讀者；closed cabinet：教小朋友直接看到封面，不是把書遮起來；checkout counter：在談書排法，不是在櫃台辦借出。"
+    },
+    "cloze": {
+      "sentence": "To make the cover art visible from the hallway, the library arranged the four titles in a ___ rather than shelving them sideways.",
+      "translation": "為了讓人從走道上就能看到封面插圖，圖書館把四本書封面朝外展示，而不是側著放在書架上。",
+      "reason": "本題用法：封面朝外的陳列。 其他選項：spine-out arrangement：這次是為了看到封面而非書脊；closed cabinet：題目說的是封面朝向，不是櫃門是否關閉；checkout counter：走道旁要呈現封面，不涉及借閱手續。"
+    },
+    "other": [
+      [
+        "spine-out arrangement",
+        "書脊朝外的排法"
+      ],
+      [
+        "closed cabinet",
+        "關起來的櫃子"
+      ],
+      [
+        "checkout counter",
+        "借出結帳櫃台"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  },
+  {
+    "id": "decodable-reader-reader-matching-phonics-already-taught-20261216-0630",
+    "senseId": "decodable reader:reader-matching-phonics-already-taught",
+    "meaning": {
+      "sentence": "After teaching learners the letter pattern “sh,” the instructor selected a ___ in which most words followed patterns the group had already learned.",
+      "translation": "教過學員 sh 這個字母組合後，老師挑了一本拼讀讀本；裡面大多數單字都符合大家已學過的拼讀規則。",
+      "reason": "本題用法：配合已學拼讀規則的讀本。 其他選項：picture glossary：重點是按照已學字母音規則讀連續文字；general easy reader：只有文字簡單不一定符合已教的拼讀順序；teacher's answer key：學生要讀用指定規則編成的內容，不是看解答。"
+    },
+    "cloze": {
+      "sentence": "The new text was meant for practicing the sound-to-letter rules from that week's lessons. The teacher chose a ___ built around just those patterns.",
+      "translation": "這份新教材是要練習當週教的字母與發音規則。老師選了一本以這些規則編寫的拼讀讀本。",
+      "reason": "本題用法：配合已學拼讀規則的讀本。 其他選項：picture glossary：不是圖文對照詞表，在練用規則拼讀；general easy reader：此處刻意限用老師剛教的字音規則；teacher's answer key：材料讓學生直接拼讀，不是給老師對答案。"
+    },
+    "other": [
+      [
+        "picture glossary",
+        "插圖詞彙表"
+      ],
+      [
+        "general easy reader",
+        "一般初階讀本"
+      ],
+      [
+        "teacher's answer key",
+        "教師用解答"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "cd82c085e42371a0c2e536a5e5190c7c261bd2a2"
+    }
+  }
+]
