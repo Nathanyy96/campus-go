@@ -1,0 +1,629 @@
+{
+  "base": "78e58f583c646f0dfcd9d1e99002dad0586b2de9",
+  "freeze": "2026-12-16T11:00:00Z",
+  "counts": [
+    {
+      "batch": "1000",
+      "entryCommit": "b9d9a4821cdafb90af4365e688d9a5c135a6809e",
+      "questionCommit": "94de6e8512ec6b8b7d826f84a9c25707ecdbcc63",
+      "intake": 19,
+      "accepted": 18,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1100-01.json",
+        "editorial/questions/qa-approved-20261216-1100-01.json"
+      ]
+    },
+    {
+      "batch": "1030",
+      "entryCommit": "d1abf7b6c6a05c58ae436cd117c43c596c83a77a",
+      "questionCommit": "824f2aab83f1fcf18e18daf8ad1fa7d24dc7b521",
+      "intake": 20,
+      "accepted": 19,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1100-02.json",
+        "editorial/questions/qa-approved-20261216-1100-02.json"
+      ]
+    },
+    {
+      "batch": "0900",
+      "entryCommit": "6477c8180e0b8dae52f561f18178d243be14bccc",
+      "questionCommit": "eecc21b36e9eecc04b61ea55de1dfdfc2012c372",
+      "intake": 16,
+      "accepted": 15,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1100-03.json",
+        "editorial/questions/qa-approved-20261216-1100-03.json"
+      ]
+    },
+    {
+      "batch": "0930",
+      "entryCommit": "e72ec932f339cb2d66e7d02ae67755151c1a5700",
+      "questionCommit": "f3acdbf9354fa17d35fb167ac7431f5ee899def2",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261216-1100-04.json",
+        "editorial/questions/qa-approved-20261216-1100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "come empty-handed:arrive-without-bringing-a-gift-or-contribution",
+      "batch": "1000",
+      "questionId": "come-empty-handed-arrive-without-bringing-a-gift-or-contribution-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "要求不帶食物及禮物，排除自備食物仍符合不用買的疑義。"
+    },
+    {
+      "senseId": "it's getting late:it-s-getting-late",
+      "batch": "1000",
+      "questionId": "it-s-getting-late-it-s-getting-late-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "委婉提醒時間不早，長例句用更易理解的關門情境。"
+    },
+    {
+      "senseId": "keep it casual:keep-it-casual",
+      "batch": "1000",
+      "questionId": "keep-it-casual-keep-it-casual-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不拘禮，不等於保密；訂正錯項解釋語意。"
+    },
+    {
+      "senseId": "we're good for now:we-re-good-for-now",
+      "batch": "1000",
+      "questionId": "we-re-good-for-now-we-re-good-for-now-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暫時婉拒額外供應，而非要離席或取消。"
+    },
+    {
+      "senseId": "owe you one:owe-you-one",
+      "batch": "1000",
+      "questionId": "owe-you-one-owe-you-one-20261216-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "回報他人幫忙的口語說法，不是欠金錢。"
+    },
+    {
+      "senseId": "do the honors:do-the-honors",
+      "batch": "1000",
+      "questionId": "do-the-honors-do-the-honors-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "請人主持特定動作；切派和剪綵語境有別，第一題避免語意重覆。"
+    },
+    {
+      "senseId": "be good company:be-good-company",
+      "batch": "1000",
+      "questionId": "be-good-company-be-good-company-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相處愉快不是公司或陪伴者一定要很健談。"
+    },
+    {
+      "senseId": "a social call:a-social-call",
+      "batch": "1000",
+      "questionId": "a-social-call-a-social-call-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "私交拜訪不同公務或通話，不在譯文補上未說明的交情。"
+    },
+    {
+      "senseId": "a token of thanks:a-token-of-thanks",
+      "batch": "1000",
+      "questionId": "a-token-of-thanks-a-token-of-thanks-20261216-1000",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與 token of appreciation 相同，都是為了致謝送的小禮物或表示；保留同義說法，不另開重複卡。"
+    },
+    {
+      "senseId": "the usual crowd:the-usual-crowd",
+      "batch": "1000",
+      "questionId": "the-usual-crowd-the-usual-crowd-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一批常見的人，不等於所有鄰居或現場擁擠。"
+    },
+    {
+      "senseId": "one for the road:one-for-the-road",
+      "batch": "1000",
+      "questionId": "one-for-the-road-one-for-the-road-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "離開前當場喝，與帶走後喝分清楚。"
+    },
+    {
+      "senseId": "turn into a pumpkin:turn-into-a-pumpkin",
+      "batch": "1000",
+      "questionId": "turn-into-a-pumpkin-turn-into-a-pumpkin-20261216-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "灰姑娘的幽默典故，指某時得走或不能再待。"
+    },
+    {
+      "senseId": "put out a spread:put-out-a-spread",
+      "batch": "1000",
+      "questionId": "put-out-a-spread-put-out-a-spread-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "備有豐盛食物讓大家分食，不是個別點餐。"
+    },
+    {
+      "senseId": "a sit-down dinner:a-sit-down-dinner",
+      "batch": "1000",
+      "questionId": "a-sit-down-dinner-a-sit-down-dinner-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "坐著用晚餐而非站著吃點心；不把指定座位當必要條件。"
+    },
+    {
+      "senseId": "raise a glass to:raise-a-glass-to",
+      "batch": "1000",
+      "questionId": "raise-a-glass-to-raise-a-glass-to-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "向人舉杯致意而非真的要求退款；可用非酒精飲料。"
+    },
+    {
+      "senseId": "three's a crowd:three-s-a-crowd",
+      "batch": "1000",
+      "questionId": "three-s-a-crowd-three-s-a-crowd-20261216-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩人需要私人空間，第三人不便加入，並非字面上很擁擠。"
+    },
+    {
+      "senseId": "excuse myself:excuse-myself",
+      "batch": "1000",
+      "questionId": "excuse-myself-excuse-myself-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "禮貌說明自己暫離；調整生硬的告退譯法。"
+    },
+    {
+      "senseId": "what do you say we:offer-a-plan-and-ask-if-the-group-agrees",
+      "batch": "1000",
+      "questionId": "what-do-you-say-we-offer-a-plan-and-ask-if-the-group-agrees-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "提議共同活動接原形動詞；去除雙重句末標點。"
+    },
+    {
+      "senseId": "just the two of us:only-the-speaker-and-one-other-person",
+      "batch": "1000",
+      "questionId": "just-the-two-of-us-only-the-speaker-and-one-other-person-20261216-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只兩人、不加第三人；使用自然的兩人訂位語境。"
+    },
+    {
+      "senseId": "look but don't touch:museum-look-but-don-t-touch",
+      "batch": "1030",
+      "questionId": "look-but-don-t-touch-museum-look-but-don-t-touch-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Clay marks/loose gears exclude handling; viewing authorized in both."
+    },
+    {
+      "senseId": "admission by donation:museum-admission-by-donation",
+      "batch": "1030",
+      "questionId": "admission-by-donation-museum-admission-by-donation-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Amount voluntarily chosen vs fees or screening; second may need explicit visitor contribution."
+    },
+    {
+      "senseId": "study collection:museum-study-collection",
+      "batch": "1030",
+      "questionId": "study-collection-museum-study-collection-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Teaching samples and study bindings, not stock or public exhibition; EN C space construction okay."
+    },
+    {
+      "senseId": "light-sensitive material:museum-light-sensitive-material",
+      "batch": "1030",
+      "questionId": "light-sensitive-material-museum-light-sensitive-material-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "E repeats dyed fabric; M could move print for heat too, state light fades dyes; C plural singular awkward."
+    },
+    {
+      "senseId": "handling session:museum-handling-session",
+      "batch": "1030",
+      "questionId": "handling-session-museum-handling-session-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Touching replica and safe sample handling establish activity."
+    },
+    {
+      "senseId": "family pass:museum-family-pass",
+      "batch": "1030",
+      "questionId": "family-pass-museum-family-pass-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Shared family ticket excludes both adult and parking permits; Taiwanese coverage phrasing."
+    },
+    {
+      "senseId": "worth a visit:museum-worth-a-visit",
+      "batch": "1030",
+      "questionId": "worth-a-visit-museum-worth-a-visit-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Praises view/colors rather than access; M repetition and unnecessary phrasing."
+    },
+    {
+      "senseId": "no food or drink:museum-no-food-or-drink",
+      "batch": "1030",
+      "questionId": "no-food-or-drink-museum-no-food-or-drink-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Drink stays outside and crumbs threaten exhibits. No premise that Omar has no camera, remove inference."
+    },
+    {
+      "senseId": "take it all in:museum-take-it-all-in",
+      "batch": "1030",
+      "questionId": "take-it-all-in-museum-take-it-all-in-20261216-1030",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已審核 take in 的欣賞／把景象盡收眼底義已涵蓋此處；all 是強調，可補進原詞例句，勿另立重複義。"
+    },
+    {
+      "senseId": "squeeze past:museum-squeeze-past",
+      "batch": "1030",
+      "questionId": "squeeze-past-museum-squeeze-past-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Reaching somewhere via narrow passage clear both."
+    },
+    {
+      "senseId": "hard to miss:museum-hard-to-miss",
+      "batch": "1030",
+      "questionId": "hard-to-miss-museum-hard-to-miss-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Physical access could coincide with visible doors; sharpen C focus on conspicuity and Taiwanese TE."
+    },
+    {
+      "senseId": "one-way route:museum-one-way-route",
+      "batch": "1030",
+      "questionId": "one-way-route-museum-one-way-route-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Return loop can be one-way too; make destination/path reversal facts explicit in both."
+    },
+    {
+      "senseId": "photo spot:museum-photo-spot",
+      "batch": "1030",
+      "questionId": "photo-spot-museum-photo-spot-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Both ask framing rather than gathering/transit; context clear."
+    },
+    {
+      "senseId": "fold-out map:museum-fold-out-map",
+      "batch": "1030",
+      "questionId": "fold-out-map-museum-fold-out-map-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reserve paths and printed bike/fountain map, C should mention folding form."
+    },
+    {
+      "senseId": "orientation film:museum-orientation-film",
+      "batch": "1030",
+      "questionId": "orientation-film-museum-orientation-film-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Long film can also orient first-time visitors; add brief running time; a/an leaks some options but schema stable."
+    },
+    {
+      "senseId": "tactile model:museum-tactile-model",
+      "batch": "1030",
+      "questionId": "tactile-model-museum-tactile-model-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Touchable three-dimensional bridge and turtle shell, not original, print or audio."
+    },
+    {
+      "senseId": "relaxed opening:museum-relaxed-opening",
+      "batch": "1030",
+      "questionId": "relaxed-opening-museum-relaxed-opening-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Private preview may also reduce sensory stimulation. Specify public access/no invitation in M and C."
+    },
+    {
+      "senseId": "due to popular demand:museum-due-to-popular-demand",
+      "batch": "1030",
+      "questionId": "due-to-popular-demand-museum-due-to-popular-demand-20261216-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "Popular expressed demand vs availability/materials; both valid."
+    },
+    {
+      "senseId": "off-peak hours:museum-off-peak-hours",
+      "batch": "1030",
+      "questionId": "off-peak-hours-museum-off-peak-hours-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Quiet intended but might during any hours, ensure lower actual demand. Cloze valid."
+    },
+    {
+      "senseId": "piece by piece:museum-piece-by-piece",
+      "batch": "1030",
+      "questionId": "piece-by-piece-museum-piece-by-piece-20261216-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Moved assembled puzzle logically confusing; explain disassembly before transporting."
+    },
+    {
+      "senseId": "roll up the blanket:roll-up-the-blanket",
+      "batch": "0900",
+      "questionId": "roll-up-the-blanket-roll-up-the-blanket-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓袋也可能裝得下對摺，補須成圓柱狀；改自然中文。"
+    },
+    {
+      "senseId": "a patch of grass:a-patch-of-grass",
+      "batch": "0900",
+      "questionId": "a-patch-of-grass-a-patch-of-grass-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "草地與鋪面區及花圃清楚，速寫譯者改自然。"
+    },
+    {
+      "senseId": "along the edge of:along-the-edge-of",
+      "batch": "0900",
+      "questionId": "along-the-edge-of-along-the-edge-of-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小路沿邊與露臺留空皆明確；去除中文重覆。"
+    },
+    {
+      "senseId": "headed this way:headed-this-way",
+      "batch": "0900",
+      "questionId": "headed-this-way-headed-this-way-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "電車與船隊朝向都有指向線索；修語氣。"
+    },
+    {
+      "senseId": "under the tree canopy:under-the-tree-canopy",
+      "batch": "0900",
+      "questionId": "under-the-tree-canopy-under-the-tree-canopy-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只說在山稜上仍可同時在樹下；補散開枝葉而非純地點問句。"
+    },
+    {
+      "senseId": "offer little cover:offer-little-cover",
+      "batch": "0900",
+      "questionId": "offer-little-cover-offer-little-cover-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "風和日照兩個場景區分自然，第一題把欄杆欄條修自然。"
+    },
+    {
+      "senseId": "dappled shade:dappled-shade",
+      "batch": "0900",
+      "questionId": "dappled-shade-dappled-shade-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有局部光點不是整片直曬；光影交錯自然。"
+    },
+    {
+      "senseId": "a permeable surface:a-permeable-surface",
+      "batch": "0900",
+      "questionId": "a-permeable-surface-a-permeable-surface-20261216-0900",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "兩個例句和題目都描述鋪面讓雨水下滲、避免積水，與已候選 permeable pavement 練到同一用法；保留為 permeable 的搭配，不另拆卡。"
+    },
+    {
+      "senseId": "a heat island:a-heat-island",
+      "batch": "0900",
+      "questionId": "a-heat-island-a-heat-island-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "若說較暖無法判定都市熱島，柏油與高於四周補清楚；保留語彙不是熱原因斷言。"
+    },
+    {
+      "senseId": "a swing gate:a-swing-gate",
+      "batch": "0900",
+      "questionId": "a-swing-gate-a-swing-gate-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單鉸鏈轉動與軌道區別清楚；修 maintenance opening。"
+    },
+    {
+      "senseId": "a flush curb:a-flush-curb",
+      "batch": "0900",
+      "questionId": "a-flush-curb-a-flush-curb-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "齊平的路緣不是沒有地形差的任何路口；明確對接車道。"
+    },
+    {
+      "senseId": "a root barrier:a-root-barrier",
+      "batch": "0900",
+      "questionId": "a-root-barrier-a-root-barrier-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保護地下管線及磚牆是不同用途；中文統一阻根板。"
+    },
+    {
+      "senseId": "a dead-end path:a-dead-end-path",
+      "batch": "0900",
+      "questionId": "a-dead-end-path-a-dead-end-path-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原題將指示牌寫成逐字片語不必要；靠盡頭不能通行。"
+    },
+    {
+      "senseId": "a freestanding shade structure:a-freestanding-shade-structure",
+      "batch": "0900",
+      "questionId": "a-freestanding-shade-structure-a-freestanding-shade-structure-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題沒寫遮陽，而 decorative fountain 也可用柱子；加遮陽與有頂。"
+    },
+    {
+      "senseId": "a tree protection zone:a-tree-protection-zone",
+      "batch": "0900",
+      "questionId": "a-tree-protection-zone-a-tree-protection-zone-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標示與維持機具在外是清楚線索；改自然。"
+    },
+    {
+      "senseId": "plant in staggered rows:plant-in-staggered-rows",
+      "batch": "0900",
+      "questionId": "plant-in-staggered-rows-plant-in-staggered-rows-20261216-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "前後錯開可誤成距離前後不同，寫相鄰排左右交錯。"
+    },
+    {
+      "senseId": "take your places:go-to-assigned-starting-positions",
+      "batch": "0930",
+      "questionId": "take-your-places-go-to-assigned-starting-positions-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "imperative 不能在 in other words 後缺明確受話者，改公告句型；就位不是登台本身。"
+    },
+    {
+      "senseId": "face out:turn-to-face-the-audience-or-outside",
+      "batch": "0930",
+      "questionId": "face-out-turn-to-face-the-audience-or-outside-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "維持朝外方向，填空的轉側邊再往觀眾席可能給錯項空間，補胸口面向觀眾；補本題格式。"
+    },
+    {
+      "senseId": "mark it through:rehearse-actions-at-reduced-effort",
+      "batch": "0930",
+      "questionId": "mark-it-through-rehearse-actions-at-reduced-effort-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "區分節省體力的簡化走位與換編舞，改長例句『正式跳時』。"
+    },
+    {
+      "senseId": "stop and start:continue-intermittently-with-repeated-breaks",
+      "batch": "0930",
+      "questionId": "stop-and-start-continue-intermittently-with-repeated-breaks-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門感應器為何打斷旁白不明，改錄音機故障但可反覆重來。"
+    },
+    {
+      "senseId": "call the show:give-technical-cues-throughout-a-performance",
+      "batch": "0930",
+      "questionId": "call-the-show-give-technical-cues-throughout-a-performance-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表演提示是時間點，不是提醒台詞；中文控台和全黑效果用語自然。"
+    },
+    {
+      "senseId": "put it to bed:finish-work-and-set-it-aside",
+      "batch": "0930",
+      "questionId": "put-it-to-bed-finish-work-and-set-it-aside-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "結案與延後、重開明確對照；改與 in another new discussion 同義重覆的台灣譯語。"
+    },
+    {
+      "senseId": "ring down the curtain:bring-a-performance-or-period-to-a-close",
+      "batch": "0930",
+      "questionId": "ring-down-the-curtain-bring-a-performance-or-period-to-a-close-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "moving venue 是之後的計畫，讓空格直接對應為舊場館劃句點。"
+    },
+    {
+      "senseId": "save your voice:save-your-voice",
+      "batch": "0930",
+      "questionId": "save-your-voice-save-your-voice-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題均由他人接手發言少用嗓；第一題簡化台灣說法。"
+    },
+    {
+      "senseId": "know it cold:know-it-cold",
+      "batch": "0930",
+      "questionId": "know-it-cold-know-it-cold-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不看參考資料即可説明內容，較 word-perfect 的逐字精確不同。"
+    },
+    {
+      "senseId": "carry the show:carry-the-show",
+      "batch": "0930",
+      "questionId": "carry-the-show-carry-the-show-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主角不是完全獨演，改成演出成敗主要靠她；支持角色仍在場。"
+    },
+    {
+      "senseId": "be word-perfect:be-word-perfect",
+      "batch": "0930",
+      "questionId": "be-word-perfect-be-word-perfect-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "口白照字句 vs 一般熟悉掌握明確；第二題把『原字句完全重現』改台灣自然語氣。"
+    },
+    {
+      "senseId": "sing in harmony:sing-in-harmony",
+      "batch": "0930",
+      "questionId": "sing-in-harmony-sing-in-harmony-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "和聲不是重複旋律兩遍，明確兩人同唱相同旋律才算 doubling。"
+    },
+    {
+      "senseId": "call for a line:call-for-a-line",
+      "batch": "0930",
+      "questionId": "call-for-a-line-call-for-a-line-20261216-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "經提示者補一句和即興編詞分開；修台灣語氣。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "compatible:able-to-get-along-or-work-well-together",
+      "reason": "同詞多義目前會拆成兩張卡；等待原義與新義同卡驗收。"
+    },
+    {
+      "senseId": "identification:document-or-card-that-proves-identity",
+      "reason": "同詞多義目前會拆成兩張卡；等待原義與新義同卡驗收。"
+    },
+    {
+      "senseId": "usage:amount-or-frequency-with-which-something-is-used",
+      "reason": "同詞多義目前會拆成兩張卡；等待原義與新義同卡驗收。"
+    }
+  ],
+  "intakeNote": "E1044 在本輪截點前無配題，保留待補題；不混入 Q1100。",
+  "intake": 68,
+  "accepted": 65,
+  "hold": 3,
+  "amended": 54,
+  "tiers": {
+    "advanced": 25,
+    "beginner": 19,
+    "intermediate": 21
+  },
+  "totals": {
+    "senses": 23858,
+    "heads": 20735,
+    "questions": 48204
+  }
+}
