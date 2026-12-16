@@ -1,0 +1,642 @@
+[
+  {
+    "id": "q2030-01-first-context",
+    "senseId": "save someone a plate:hosting-use",
+    "meaning": {
+      "sentence": "If a volunteer is still on duty at dinner, we ___ so that a full meal will be waiting later.",
+      "translation": "有志工用餐時間還在值班時，我們會替他留一整份餐點，讓他晚點有飯吃。",
+      "reason": "線索：等的是已留好的一份餐，不是餐具或把全部剩菜收起來。 其他選項：fill the dishwasher：句中在準備晚到者的餐，不是把餐具拿去洗。 set an extra place：多擺餐具並不會留下一份餐。 pack up the leftovers：要特地留一整份給還在值班的人，不是把大家已吃剩的食物打包。"
+    },
+    "cloze": {
+      "sentence": "Before anyone served themselves, the organizers agreed to ___ whenever a member of the crew had to work through dinner.",
+      "translation": "大家還沒開始取餐前，主辦方就說好：有工作人員忙到沒空吃晚餐，要先替他留一份。",
+      "reason": "線索：開吃前就替晚來的人留下特定份量。 其他選項：fill the dishwasher：大家還沒用餐，不是在洗用過的餐具；set an extra place：多擺餐具不能讓錯過晚餐的人有一份食物；pack up the leftovers：還沒開吃就得先留一份，不能等大家吃剩再打包。"
+    },
+    "other": [
+      [
+        "fill the dishwasher",
+        "把餐具放進洗碗機"
+      ],
+      [
+        "set an extra place",
+        "多擺一副餐具"
+      ],
+      [
+        "pack up the leftovers",
+        "把吃剩的食物打包"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-02-first-context",
+    "senseId": "set out the cups:hosting-use",
+    "meaning": {
+      "sentence": "The teacher told me to ___ in a row next to the water dispenser so the children could help themselves.",
+      "translation": "老師叫我把杯子一排擺在飲水機旁，讓孩子自己倒水喝。",
+      "reason": "線索：杯子要排好，孩子才能自己拿。 其他選項：rinse the mugs：老師要我把東西一排擺好，不是沖洗杯子。 pour the lemonade：旁邊是飲水機，沒有要倒檸檬飲。 wrap up the sandwiches：孩子要在飲水機旁拿杯子，不是領包好的食物。"
+    },
+    "cloze": {
+      "sentence": "Since the clean drinking cups were still in the cupboard, I went to ___ before the first guests arrived.",
+      "translation": "乾淨的杯子還在櫃子裡，我在第一批客人到之前先把杯子拿出來擺好。",
+      "reason": "線索：杯子已經乾淨，只差從櫃子拿出來擺好。 其他選項：rinse the mugs：杯子已經洗乾淨，不必再沖。 pour the lemonade：題目沒說要倒飲料，而是杯子還沒拿出來。 wrap up the sandwiches：準備的是櫃裡的杯子，不是包餐點。"
+    },
+    "other": [
+      [
+        "rinse the mugs",
+        "沖洗馬克杯"
+      ],
+      [
+        "pour the lemonade",
+        "倒檸檬飲"
+      ],
+      [
+        "wrap up the sandwiches",
+        "把三明治包起來"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-04-first-context",
+    "senseId": "do a drinks run:hosting-use",
+    "meaning": {
+      "sentence": "When the cooler ran out of soda, Jack asked what flavors we wanted and offered to ___ before the shop across the street closed.",
+      "translation": "冰桶裡的汽水喝完了，傑克問我們想喝什麼口味，打算趁街對面的店還沒關門去幫大家買飲料。",
+      "reason": "線索：跑一趟商店的目的就是買飲料。 其他選項：call a taxi：傑克問的是飲料口味，不是搭車地點。 set the table：缺的是飲料，跑去店裡不是為了擺餐具。 take out the recycling：對街商店和口味都指向去買新的飲料，不是處理空瓶。"
+    },
+    "cloze": {
+      "sentence": "All the food had arrived, but nobody had bought anything to drink, so Lena grabbed her keys to ___.",
+      "translation": "吃的都送到了，卻沒有人買飲料，所以莉娜拿起車鑰匙要去幫大家買。",
+      "reason": "線索：拿車鑰匙解決的是沒飲料的問題。 其他選項：call a taxi：她拿的是自己的車鑰匙，題目要補的是飲料。 set the table：食物已經到，題目特別指出缺飲料。 take out the recycling：沒有飲料這件事不會靠倒回收解決。"
+    },
+    "other": [
+      [
+        "call a taxi",
+        "叫計程車"
+      ],
+      [
+        "set the table",
+        "擺餐具"
+      ],
+      [
+        "take out the recycling",
+        "把回收物拿出去"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-05-first-context",
+    "senseId": "clear away the plates:hosting-use",
+    "meaning": {
+      "sentence": "Once everyone had eaten, Ren began to ___, carrying stacks of used dishes back to the kitchen.",
+      "translation": "大家吃完後，仁開始收盤子，把一疊疊用過的盤子送回廚房。",
+      "reason": "線索：收的是用過的盤子，方向是從桌上拿回廚房。 其他選項：fold the napkins：仁拿的是用過的盤子，不是餐巾。 lay out the cutlery：他正把餐具收回廚房，不是在餐桌上擺新的刀叉。 wipe down the counter：這個動作是搬盤子，沒有擦拭檯面。"
+    },
+    "cloze": {
+      "sentence": "Before we unroll the board-game mat, could you ___? The dishes from lunch are still covering most of the table.",
+      "translation": "把桌遊墊攤開之前，可以先收盤子嗎？午餐的盤子還佔著大半張桌子。",
+      "reason": "線索：先把盤子拿走才有空間攤桌遊墊。 其他選項：fold the napkins：摺餐巾不會移開佔空間的盤子。 lay out the cutlery：加擺刀叉不能把桌面清出來。 wipe down the counter：要清的是桌上已有的盤子，不是擦廚房檯面。"
+    },
+    "other": [
+      [
+        "fold the napkins",
+        "把餐巾摺好"
+      ],
+      [
+        "lay out the cutlery",
+        "擺上刀叉餐具"
+      ],
+      [
+        "wipe down the counter",
+        "把檯面擦乾淨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-06-first-context",
+    "senseId": "lay on refreshments:hosting-use",
+    "meaning": {
+      "sentence": "The organizers decided to ___ in the foyer, with tea, juice, and scones for anyone who arrived early.",
+      "translation": "主辦方決定在門廳準備茶點，讓提早到的人可以喝茶、喝果汁、吃司康。",
+      "reason": "線索：列的都是供賓客享用的茶點。 其他選項：hand out name tags：茶、果汁和司康都是飲食，不是識別用的名牌。 set up a projector：門廳準備的是飲料和點心，不是放映設備。 take minutes：記錄開會內容不會提供任何茶點。"
+    },
+    "cloze": {
+      "sentence": "Instead of asking attendees to bring snacks, the museum offered to ___ during the interval.",
+      "translation": "博物館沒有請觀眾自備點心，而是主動在中場休息時提供茶點。",
+      "reason": "線索：主辦方取代自備點心，答應供應茶點。 其他選項：hand out name tags：分名牌不能取代要自備的點心。 set up a projector：投影機不是中場讓人吃喝的東西。 take minutes：這裡要處理的是休息時的點心，不是寫會議紀錄。"
+    },
+    "other": [
+      [
+        "hand out name tags",
+        "分發名牌"
+      ],
+      [
+        "set up a projector",
+        "架設投影機"
+      ],
+      [
+        "take minutes",
+        "記錄會議內容"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-07-first-context",
+    "senseId": "press food on someone:hosting-use",
+    "meaning": {
+      "sentence": "It's possible to ___ by insisting they take seconds after they've already said that they're full.",
+      "translation": "對方已經說吃飽了，如果還一直堅持叫他再添一份，就是硬要他多吃。",
+      "reason": "線索：已婉拒還堅持對方多吃，重點是盛情中帶有壓力。 其他選項：ask for a recipe：沒有問做法，只是在催對方再吃。 turn down an invitation：婉拒的是被勸吃的人；句中的動作是主人還繼續勸。 set some food aside：不是把食物留在一旁，而是一再堅持要對方當場再添一份。"
+    },
+    "cloze": {
+      "sentence": "An eager host may ___, offering the same dish three more times after hearing a clear no.",
+      "translation": "熱情的主人聽到客人明確表示不要後，還三度勸對方吃同一道菜，會讓人感到盛情難卻。",
+      "reason": "線索：聽到拒絕還重複勸，超出了普通招待。 其他選項：ask for a recipe：主人沒在問食譜，只是反覆勸吃。 turn down an invitation：明確拒絕的是客人；主人是在反覆提出。 set some food aside：留下食物不必一直勸同一個人吃。"
+    },
+    "other": [
+      [
+        "ask for a recipe",
+        "詢問食譜"
+      ],
+      [
+        "turn down an invitation",
+        "婉拒邀請"
+      ],
+      [
+        "set some food aside",
+        "留下一些食物"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-08-first-context",
+    "senseId": "fall to someone to do something:hosting-use",
+    "meaning": {
+      "sentence": "The pattern “___” is illustrated by “It fell to Bea to chair the meeting when the usual chair was absent.”",
+      "translation": "「平常的主席不在，最後由碧雅主持會議」示範的是事情最後由某人負責的句型。",
+      "reason": "線索：主席不在，主持責任落到碧雅身上。 其他選項：leave someone to it：題目沒有不再打擾某人之意，而是在交代工作由誰承擔。 step aside for someone：平常的主席是缺席，不是刻意讓位。 back out of a promise：題目沒人違背承諾；責任只是落到碧雅身上。"
+    },
+    "cloze": {
+      "sentence": "In “It fell to the newest volunteer to thank the donors,” the task landed with that volunteer. The sentence follows this template: “___.”",
+      "translation": "「最後由最新加入的志工去感謝捐款人」表示這項工作落在那位志工身上，本句用的是哪個句型？",
+      "reason": "線索：It fell to + 人 + to + 動詞，交代工作最後由誰負責。 其他選項：leave someone to it：這不是「讓志工繼續做、不去打擾」的意思。 step aside for someone：句子並沒有說有人讓出位置。 back out of a promise：句中無承諾被收回，只說志工接下任務。"
+    },
+    "other": [
+      [
+        "leave someone to it",
+        "讓某人自己繼續做"
+      ],
+      [
+        "step aside for someone",
+        "讓出位置給某人"
+      ],
+      [
+        "back out of a promise",
+        "反悔不履行承諾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-09-first-context",
+    "senseId": "pass the plate round:hosting-use",
+    "meaning": {
+      "sentence": "When the cheese arrived on one plate, we decided to ___ so everyone could try a piece.",
+      "translation": "起司只裝了一盤，我們就把那個盤子依序傳下去，讓每個人都能試一塊。",
+      "reason": "線索：只有一盤，要傳給同桌不同的人。 其他選項：take the plates away：大家還要試吃，不能把盤子收走。 set the plate down：只把盤放下不會讓它依序經過大家。 split the bill：句子重點是分到起司，不是分攤費用。"
+    },
+    "cloze": {
+      "sentence": "At the sampling session, please ___ from left to right instead of reaching for the olives across the table.",
+      "translation": "試吃時請把盤子從左往右傳，這樣大家就不用隔著桌子伸手拿橄欖。",
+      "reason": "線索：from left to right 說的是讓盤子按順序傳過去。 其他選項：take the plates away：目的是讓人拿橄欖，不是結束試吃。 set the plate down：單把盤子放下無法做到從左到右依序傳。 split the bill：沒有付款或帳單，只有怎麼傳食物的指示。"
+    },
+    "other": [
+      [
+        "take the plates away",
+        "把盤子收走"
+      ],
+      [
+        "set the plate down",
+        "把盤子放下"
+      ],
+      [
+        "split the bill",
+        "分攤帳單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "q2030-11-first-context",
+    "senseId": "take someone's coat:hosting-use",
+    "meaning": {
+      "sentence": "A host can ___ at the entrance, hanging it up for a guest who has just arrived.",
+      "translation": "主人可以在門口接過剛到客人的外套，替對方掛起來。",
+      "reason": "線索：接的是來賓的外套，目的是幫忙收好。 其他選項：hang up your own coat：主人掛的是客人的外套，不是自己的。 hold the door open：扶門和替客人拿外套是不同動作。 offer someone a seat：這是在門口替人收外套，不是在招呼人入座。"
+    },
+    "cloze": {
+      "sentence": "Seeing that a guest had taken off a damp jacket, the host offered to ___ so the visitor wouldn't have to carry it upstairs.",
+      "translation": "看到客人脫下有點濕的外套，主人主動要幫忙拿去掛，這樣客人就不用拿著它上樓。",
+      "reason": "線索：不用帶上樓的是外套；主人先收起來。 其他選項：hang up your own coat：外套屬於訪客，不是主人的。 hold the door open：幫忙開門不會讓客人不用拿著外套。 offer someone a seat：請坐不能解決外套還得拿上樓的問題。"
+    },
+    "other": [
+      [
+        "hang up your own coat",
+        "把自己的外套掛起來"
+      ],
+      [
+        "hold the door open",
+        "扶著門讓門保持開著"
+      ],
+      [
+        "offer someone a seat",
+        "請某人坐下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "collect-the-empties-hosting-use-20261216-2030",
+    "senseId": "collect the empties:hosting-use",
+    "meaning": {
+      "sentence": "The cinema attendant came back to ___ after everyone had finished their cans of soda and left the screening room.",
+      "translation": "大家喝完罐裝汽水、離開放映廳後，電影院的工作人員回來收空罐。",
+      "reason": "本題用法：「collect the empties」表示「收走喝完的空瓶或空罐」。其他選項：top up the drinks：觀眾已離開，不是再替他們倒飲料；count the receipts：要處理的是汽水空罐，不是付款單據；wipe down the seats：動作針對喝完留下的空罐，不是椅子。"
+    },
+    "cloze": {
+      "sentence": "Leave the drained juice bottles on the tray; I'll ___ when I clear the breakfast area.",
+      "translation": "喝完的果汁空瓶放在托盤上就好，我整理早餐區時會一起收走。",
+      "reason": "本題用法：「collect the empties」表示「收走喝完的空瓶或空罐」。其他選項：top up the drinks：瓶子已喝空，現在要回收而非補滿；count the receipts：托盤上放的是果汁空瓶，不是收據；wipe down the seats：要拿走早餐區的空瓶，不是在擦座位。"
+    },
+    "other": [
+      [
+        "top up the drinks",
+        "把飲料加滿"
+      ],
+      [
+        "count the receipts",
+        "清點收據"
+      ],
+      [
+        "wipe down the seats",
+        "擦拭座椅"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "spill-over-into-hosting-use-20261216-2030",
+    "senseId": "spill over into:hosting-use",
+    "meaning": {
+      "sentence": "The sign-up line will ___ the courtyard if the lobby runs out of room.",
+      "translation": "如果大廳擠不下，排隊報名的人會一路排到中庭。",
+      "reason": "本題用法：「spill over into」表示「因原本地方容納不下，延伸到另一個空間」。其他選項：move away from：大廳沒空間時，隊伍會延伸到中庭，不是遠離中庭；end before：人多到排出大廳，不是隊伍在中庭之前就結束；make room for：要描述隊伍延伸的地點，不是為中庭騰出空間。"
+    },
+    "cloze": {
+      "sentence": "Once all the seats in the hearing room are taken, the audience may ___ the adjacent corridor.",
+      "translation": "聽證會場一旦坐滿，聽眾可能會多到擠進旁邊的走廊。",
+      "reason": "本題用法：「spill over into」表示「因原本地方容納不下，延伸到另一個空間」。其他選項：move away from：會場坐滿後，聽眾會多到占用走廊，不是遠離它；end before：人多到走廊也有人，不是人群在走廊前止住；make room for：隔壁走廊會被人群占用，不是需要為走廊本身騰出位置。"
+    },
+    "other": [
+      [
+        "move away from",
+        "離開、遠離"
+      ],
+      [
+        "end before",
+        "在……之前結束"
+      ],
+      [
+        "make room for",
+        "騰出空間給……"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "resist-the-urge-to-hosting-use-20261216-2030",
+    "senseId": "resist the urge to:hosting-use",
+    "meaning": {
+      "sentence": "Knowing the ending, I wanted to interrupt, but I had to ___ speak up. I kept quiet and let her finish.",
+      "translation": "我知道結局，很想插話，但我得忍住想開口的衝動。我沒有出聲，讓她把故事說完。",
+      "reason": "本題用法：「resist the urge to」表示「克制住想做某件事的衝動」。 其他選項：give in and：我一直沒出聲，沒有順著衝動插話；look for a chance to：我決定安靜等故事說完，沒有伺機開口；forget to：我不是忘記要說，而是明明很想開口卻刻意忍住。"
+    },
+    "cloze": {
+      "sentence": "The test print was still damp, so I told myself to ___ touch it until it dried.",
+      "translation": "試印的紙還沒乾，我告訴自己，等它乾了再碰，現在要忍住。",
+      "reason": "本題用法：「resist the urge to」表示「克制住想做某件事的衝動」。其他選項：give in and：我提醒自己要等乾，不是好奇就伸手碰；look for a chance to：我刻意等它變乾，沒有找機會碰濕的印樣；forget to：我有意識地讓紙等到乾，不是忘記要碰。"
+    },
+    "other": [
+      [
+        "give in and",
+        "忍不住就……"
+      ],
+      [
+        "look for a chance to",
+        "伺機做……"
+      ],
+      [
+        "forget to",
+        "忘記做……"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "a-thank-you-gift-gift-and-hosting-use-20261216-2030",
+    "senseId": "a thank-you gift:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "We brought ___ to our neighbor because he had repaired the stroller without charging us.",
+      "translation": "鄰居免費幫我們修好嬰兒推車，所以我們帶了份謝禮送他。",
+      "reason": "本題用法：「a thank-you gift」表示「謝禮；為表達感謝而送的禮物」。其他選項：a door prize：鄰居因為幫忙修車而收到禮物，不是被抽中；a bill：鄰居沒收錢，我們帶的是致謝的東西；a replacement part：推車已修好，送去的是謝意，不是零件。"
+    },
+    "cloze": {
+      "sentence": "The handmade candle was ___ for the stagehand who worked late to rescue our show.",
+      "translation": "那支手工蠟燭是送給舞台工作人員的謝禮，感謝對方留下來加班，讓演出順利完成。",
+      "reason": "本題用法：「a thank-you gift」表示「謝禮；為表達感謝而送的禮物」。其他選項：a door prize：蠟燭是指定送給出力幫忙的人，不是抽獎獎品；a bill：蠟燭用來道謝，不是請工作人員付錢；a replacement part：蠟燭送給工作人員，不是拿來換壞掉的舞台零件。"
+    },
+    "other": [
+      [
+        "a door prize",
+        "入場抽獎的獎品"
+      ],
+      [
+        "a bill",
+        "帳單"
+      ],
+      [
+        "a replacement part",
+        "替換零件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "birthday-treat-gift-and-hosting-use-20261216-2030",
+    "senseId": "birthday treat:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "For my niece's ninth birthday, we let her pick a special outing as her ___.",
+      "translation": "姪女九歲生日那天，我們讓她自己選一個特別想去玩的地方，當作慶生安排。",
+      "reason": "本題用法：「birthday treat」表示「為慶生特別安排的餐點、活動或招待」。其他選項：weekly chore：姪女挑的是生日要去玩的行程，不是家務；make-up lesson：家人讓姪女挑出遊地點，不是補上沒上的課；travel delay：活動是刻意安排的生日招待，不是行程出問題。"
+    },
+    "cloze": {
+      "sentence": "On the morning he turned seventy, we surprised him with a ___: breakfast at his favorite diner.",
+      "translation": "他滿七十歲那天早上，我們特別請他到最喜歡的小餐館吃早餐，給他一個生日驚喜。",
+      "reason": "本題用法：「birthday treat」表示「為慶生特別安排的餐點、活動或招待」。其他選項：weekly chore：到餐館吃早餐是慶生，不是打掃或其他家務；make-up lesson：餐館早餐不是為了補上先前缺的課；travel delay：到最愛的餐館是驚喜，不是交通日期或時間延誤。"
+    },
+    "other": [
+      [
+        "weekly chore",
+        "每週例行家事"
+      ],
+      [
+        "make-up lesson",
+        "補課"
+      ],
+      [
+        "travel delay",
+        "行程延誤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "a-party-favor-gift-and-hosting-use-20261216-2030",
+    "senseId": "a party favor:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "At the graduation party, every guest received ___, a small clay star to take home.",
+      "translation": "畢業派對上，每位來賓都收到一份派對小禮物，可以把一顆小陶星帶回家。",
+      "reason": "本題用法：「a party favor」表示「派對上送給來賓的小禮物」。其他選項：an entry ticket：陶星是給來賓帶回家的禮物，不是用來進場；a seating chart：小陶星不會顯示大家坐哪裡；an event invoice：贈送陶星沒有要賓客支付活動費用。"
+    },
+    "cloze": {
+      "sentence": "The host gave each person a little packet of flower seeds as ___ when they left the celebration.",
+      "translation": "聚會結束時，主人送每位來賓一小包花種子當派對小禮物。",
+      "reason": "本題用法：「a party favor」表示「派對上送給來賓的小禮物」。其他選項：an entry ticket：花種子離場時才送，不是進場憑證；a seating chart：一包花種子不是安排座位的圖表；an event invoice：花種子是主人送的，不是收費單據。"
+    },
+    "other": [
+      [
+        "an entry ticket",
+        "入場券"
+      ],
+      [
+        "a seating chart",
+        "座位表"
+      ],
+      [
+        "an event invoice",
+        "活動帳單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "put-on-a-spread-gift-and-hosting-use-20261216-2030",
+    "senseId": "put on a spread:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "The rowing team agreed to ___ for its visitors, with two tables of hot dishes, fruit, and sweets.",
+      "translation": "划船隊決定準備兩桌熱食、水果和甜點，豐盛招待來訪的人。",
+      "reason": "本題用法：「put on a spread」表示「端出一桌好料；準備很豐盛的餐點」。其他選項：clear the dishes：熱食、水果和甜點是擺出來招待，不是在收桌；serve plain water：桌上準備的是多樣餐點，不只白開水；hang decorations：兩張桌子上的重點是食物，不是裝飾品。"
+    },
+    "cloze": {
+      "sentence": "Instead of offering just tea, Pat wanted to ___ with enough dishes to feed everyone after the concert.",
+      "translation": "派特不只想請大家喝茶，還想準備一桌好料，讓大家在音樂會後吃頓豐盛的。",
+      "reason": "本題用法：「put on a spread」表示「端出一桌好料；準備很豐盛的餐點」。其他選項：clear the dishes：派特要把食物準備好給大家吃，不是收拾餐盤；serve plain water：題目強調要準備多道菜，而非只提供飲用水；hang decorations：派特要讓大家吃飽，掛飾本身不能供餐。"
+    },
+    "other": [
+      [
+        "clear the dishes",
+        "收走餐具"
+      ],
+      [
+        "serve plain water",
+        "供應白開水"
+      ],
+      [
+        "hang decorations",
+        "掛裝飾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "the-element-of-surprise-gift-and-hosting-use-20261216-2030",
+    "senseId": "the element of surprise:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "The director kept the last scene out of the trailer to protect ___ for first-time viewers.",
+      "translation": "導演沒把最後一幕放進預告片，想保留觀眾第一次觀看時的驚喜感。",
+      "reason": "本題用法：「the element of surprise」表示「意想不到的效果；驚喜感」。其他選項：the sound quality：沒透露最後一幕是為了保留意外感，不是改善聲音；the seating plan：預告片不關係到觀眾坐在哪裡；the rehearsal schedule：觀眾不知道結局仍可觀看，題目沒談排練。"
+    },
+    "cloze": {
+      "sentence": "Rae hid the bright banner until the doors opened because she didn't want to spoil ___.",
+      "translation": "蕾先藏好亮眼的布條，等門打開才讓大家看到，免得破壞驚喜。",
+      "reason": "本題用法：「the element of surprise」表示「意想不到的效果；驚喜感」。其他選項：the sound quality：藏的是給人看的布條，與音質無關；the seating plan：布條要晚點揭曉，沒提到座位配置；the rehearsal schedule：房門打開才揭曉布條，並非為了修改排練時間。"
+    },
+    "other": [
+      [
+        "the sound quality",
+        "音質"
+      ],
+      [
+        "the seating plan",
+        "座位安排"
+      ],
+      [
+        "the rehearsal schedule",
+        "排練時間表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "a-party-bag-gift-and-hosting-use-20261216-2030",
+    "senseId": "a party bag:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "At the birthday gathering, every child took home ___ filled with two sweets and a small toy.",
+      "translation": "生日聚會上，每個孩子都帶回一個派對禮物袋，裡面裝了兩顆糖和一個小玩具。",
+      "reason": "本題用法：「a party bag」表示「派對禮物袋；給賓客帶回的小禮物袋」。其他選項：a raffle ticket：抽獎券不能裝糖和玩具；a coat check token：孩子帶走的是裝禮物的袋子，不是領外套用的牌子；a place card：座位名牌只標示座位，不能收納兩種禮物。"
+    },
+    "cloze": {
+      "sentence": "As guests left the dance party, Mina handed each of them ___ with a badge and stickers tucked inside.",
+      "translation": "舞會散場時，米娜送每位來賓一個派對禮物袋，裡面裝著徽章和貼紙。",
+      "reason": "本題用法：「a party bag」表示「派對禮物袋；給賓客帶回的小禮物袋」。其他選項：a raffle ticket：徽章和貼紙裝在能帶走的袋子裡，不是一張抽獎券；a coat check token：袋子內是送給賓客的小禮物，不是取回大衣的憑證；a place card：離場拿的是裝小禮物的袋子，並非找位置的名牌。"
+    },
+    "other": [
+      [
+        "a raffle ticket",
+        "抽獎券"
+      ],
+      [
+        "a coat check token",
+        "外套寄放牌"
+      ],
+      [
+        "a place card",
+        "座位名牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "look-a-gift-horse-in-the-mouth-gift-and-hosting-use-20261216-2030",
+    "senseId": "look a gift horse in the mouth:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "With an offer of a perfectly usable desk for free, even a picky collector shouldn't ___ over a mismatch in the drawer handles.",
+      "translation": "有人免費送一張完全能用的書桌，就算很挑剔，也不該嫌抽屜把手長得不一樣。",
+      "reason": "本題用法：「look a gift horse in the mouth」表示「對到手的好處挑三揀四；對別人送的東西嫌東嫌西」。其他選項：thank the person who helped：不禮貌的是嫌免費書桌的抽屜，不是道謝；pay someone back：朋友白送書桌，沒有說欠下款項；make a fair exchange：這是免費贈送，情境不在談交易是否公平。"
+    },
+    "cloze": {
+      "sentence": "“Never ___,” Grandpa said when I nearly complained about the pattern on the jacket a friend had given me for free.",
+      "translation": "我差點嫌朋友免費送我的外套花色不好看，爺爺就說：「別對別人送的東西挑三揀四。」",
+      "reason": "本題用法：「look a gift horse in the mouth」表示「對到手的好處挑三揀四；對別人送的東西嫌東嫌西」。 其他選項：thank the person who helped：外套是朋友送的，爺爺要我別嫌花色，不是叫我別道謝；pay someone back：朋友沒收錢，提醒的是不要挑剔，不是欠錢要還；make a fair exchange：這是免費贈送，不是談把外套拿去公平交換。"
+    },
+    "other": [
+      [
+        "thank the person who helped",
+        "感謝出手幫忙的人"
+      ],
+      [
+        "pay someone back",
+        "償還欠了別人的東西"
+      ],
+      [
+        "make a fair exchange",
+        "公平交換"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  },
+  {
+    "id": "a-parting-gift-gift-and-hosting-use-20261216-2030",
+    "senseId": "a parting gift:gift-and-hosting-use",
+    "meaning": {
+      "sentence": "When our exchange student left for the airport, we gave her ___ so she could remember her semester with us.",
+      "translation": "交換學生要離開去機場時，我們送了她一份告別禮，讓她記得和我們相處的那個學期。",
+      "reason": "本題用法：「a parting gift」表示「告別禮；分別前送的禮物」。其他選項：a welcome packet：交換學生即將離開，不是剛來報到；a refund voucher：送的是留念禮物，不是辦退款；an attendance record：禮物紀念相處的學期，不是在記錄出勤。"
+    },
+    "cloze": {
+      "sentence": "On his last day at the workshop, the interns handed him ___, a small print of the shop to take away.",
+      "translation": "他在工坊的最後一天，實習生送他一張印著工坊的小版畫，當作告別禮。",
+      "reason": "本題用法：「a parting gift」表示「告別禮；分別前送的禮物」。其他選項：a welcome packet：這是在工坊的最後一天，不是第一天的迎新資料；a refund voucher：版畫不是拿去退費的憑證；an attendance record：送的是實習生挑的紀念版畫，不是出席清單。"
+    },
+    "other": [
+      [
+        "a welcome packet",
+        "迎新資料包"
+      ],
+      [
+        "a refund voucher",
+        "退款憑券"
+      ],
+      [
+        "an attendance record",
+        "出席紀錄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d3487deb4bde0d81b1ee8e860d77d9f9d0b63322"
+    }
+  }
+]
