@@ -1,0 +1,258 @@
+[
+  {
+    "id": "electric-meter-lighting-and-power-20261217-1930",
+    "senseId": "electric meter:lighting-and-power",
+    "meaning": {
+      "sentence": "An ___ measures how much electrical energy a customer uses over time.",
+      "translation": "電表會量測用戶一段時間內用了多少電。",
+      "reason": "本題用法：電表；記錄用電量的儀表。其他選項：water meter：量用水量，非用電量；room thermostat：感測或控制室溫，不量累計用電；battery indicator：顯示剩餘電量，不量住戶累計耗電。"
+    },
+    "cloze": {
+      "sentence": "The billing sheet compared last month's reading with the kilowatt-hour reading on this month's ___ to calculate the household's usage.",
+      "translation": "帳單把上個月和這個月電表上以度（千瓦小時）記錄的讀數相比，算出這戶用了多少電。",
+      "reason": "本題用法：電表；記錄用電量的儀表。其他選項：water meter：水表不是以千瓦小時顯示用量；room thermostat：恆溫器不提供帳單所用的度數；battery indicator：裝置的電量圖示不是每月抄錄的用電讀數。"
+    },
+    "other": [
+      [
+        "water meter",
+        "水表"
+      ],
+      [
+        "room thermostat",
+        "室內恆溫器"
+      ],
+      [
+        "battery indicator",
+        "電量指示器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "emergency-lighting-lighting-and-power-20261217-1930",
+    "senseId": "emergency lighting:lighting-and-power",
+    "meaning": {
+      "sentence": "___ is illumination provided when the normal lights stop working.",
+      "translation": "緊急照明是在一般照明失效時提供的光源。",
+      "reason": "本題用法：緊急照明。其他選項：stage lighting：為演出打光，不以一般照明中斷為啟用條件；decorative lanterns：用於裝飾而非照明備援；daylight：自然光不是停電用的照明設備。"
+    },
+    "cloze": {
+      "sentence": "During the theater's blackout drill, only the ___ along the exit corridor remained lit.",
+      "translation": "戲院進行停電演練時，只有出口走廊的緊急照明還亮著。",
+      "reason": "本題用法：緊急照明。其他選項：stage lighting：亮著的是出口走廊，不是舞台；decorative lanterns：演練指出這組燈是在停電狀態供照明；daylight：日光不屬於走廊上維持點亮的設備。"
+    },
+    "other": [
+      [
+        "stage lighting",
+        "舞台燈光"
+      ],
+      [
+        "decorative lanterns",
+        "裝飾燈籠"
+      ],
+      [
+        "daylight",
+        "日光"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "battery-backup-lighting-and-power-20261217-1930",
+    "senseId": "battery backup:lighting-and-power",
+    "meaning": {
+      "sentence": "A device has ___ if stored battery energy can power it when its main supply is unavailable.",
+      "translation": "如果主要電源無法供電時，裝置可改靠電池儲能運作，就具有電池備援。",
+      "reason": "本題用法：電池備援；以電池提供備用電力的機制。其他選項：screen saver：改變畫面，不能供備用電；power switch：控制開關，不能儲電；charging cable：可接供電來源，但本身不儲能。"
+    },
+    "cloze": {
+      "sentence": "When the lab lost power, the logger continued collecting readings on ___ until service returned.",
+      "translation": "實驗室停電後，記錄器靠電池備援繼續收集讀數，直到恢復供電。",
+      "reason": "本題用法：電池備援；以電池提供備用電力的機制。其他選項：screen saver：螢幕保護不能在停電時供應記錄器；power switch：按鈕不能供電持續量測；charging cable：充電線不是斷電後繼續運作的能源。"
+    },
+    "other": [
+      [
+        "screen saver",
+        "螢幕保護程式"
+      ],
+      [
+        "power switch",
+        "電源開關"
+      ],
+      [
+        "charging cable",
+        "充電線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "distribution-grid-lighting-and-power-20261217-1930",
+    "senseId": "distribution grid:lighting-and-power",
+    "meaning": {
+      "sentence": "The ___ carries electricity from local substations to individual customers.",
+      "translation": "配電網從地方變電站把電力送到各個用戶。",
+      "reason": "本題用法：配電網；將電力送到各用戶的電網。其他選項：water network：輸送水，非電力；rail network：供列車行駛；long-distance transmission grid：主要遠距傳輸，不是送到各用戶的末端網路。"
+    },
+    "cloze": {
+      "sentence": "The classroom model used thin blue lines for the ___ that delivered electricity from the neighborhood substation to each house.",
+      "translation": "教室模型用細藍線表示配電網，把電從社區變電站送到每一戶。",
+      "reason": "本題用法：配電網；將電力送到各用戶的電網。其他選項：water network：細線代表住戶供電，不是水管；rail network：變電站與住宅之間不走列車；long-distance transmission grid：這一段是地方變電站到各住戶，不是跨區輸電。"
+    },
+    "other": [
+      [
+        "water network",
+        "供水網"
+      ],
+      [
+        "rail network",
+        "鐵路網"
+      ],
+      [
+        "long-distance transmission grid",
+        "長距離輸電網"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "daylight-sensor-lighting-and-power-20261217-1930",
+    "senseId": "daylight sensor:lighting-and-power",
+    "meaning": {
+      "sentence": "The exhibit model used a ___ to detect how bright the natural light was near the window.",
+      "translation": "展覽模型用日光感測器偵測窗邊的自然光有多亮。",
+      "reason": "本題用法：「daylight sensor」表示「日光感測器；偵測自然光亮度的裝置」。其他選項：motion detector：題目偵測的是日光，不是人的移動；thermostat：不在量溫度；timer switch：按時間切換不等於偵測亮度。"
+    },
+    "cloze": {
+      "sentence": "As clouds passed overhead, the ___ logged the change in daylight even though nobody entered the room.",
+      "translation": "雲飄過時，即使沒有人進房間，日光感測器仍記錄了自然光亮度的變化。",
+      "reason": "本題用法：「daylight sensor」表示「日光感測器；偵測自然光亮度的裝置」。其他選項：motion detector：沒人走動，變化的是室外光線；thermostat：雲使亮度變化，題目沒有記錄溫度；timer switch：依亮度記錄不是照時間表切換。"
+    },
+    "other": [
+      [
+        "motion detector",
+        "動作感測器"
+      ],
+      [
+        "thermostat",
+        "溫控器"
+      ],
+      [
+        "timer switch",
+        "定時開關"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "cord-wrap-lighting-and-power-20261217-1930",
+    "senseId": "cord wrap:lighting-and-power",
+    "meaning": {
+      "sentence": "After the demonstration, the presenter slipped a ___ around the coiled cable to keep it from unwinding.",
+      "translation": "示範結束後，講者用整線帶束住捲好的線，免得線又散開。",
+      "reason": "本題用法：「cord wrap」表示「整線帶；把電線捲好固定的帶子」。其他選項：plug cover：護蓋罩住插頭，不環抱整捲線；wall hook：掛鉤是供懸掛的硬件，不纏住線圈；extension cord：延長線用來延伸供電，不是綁帶。"
+    },
+    "cloze": {
+      "sentence": "The soft fabric ___ held the rolled power cord together neatly inside the display case.",
+      "translation": "展示櫃裡，柔軟的布製整線帶整齊束住捲好的電源線。",
+      "reason": "本題用法：「cord wrap」表示「整線帶；把電線捲好固定的帶子」。其他選項：plug cover：護蓋不會束住捲好的線；wall hook：題目描述軟布束帶，不是掛鉤；extension cord：延長線本身是電線，不是束線配件。"
+    },
+    "other": [
+      [
+        "plug cover",
+        "插頭護蓋"
+      ],
+      [
+        "wall hook",
+        "掛鉤"
+      ],
+      [
+        "extension cord",
+        "延長線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "swivel-plug-lighting-and-power-20261217-1930",
+    "senseId": "swivel plug:lighting-and-power",
+    "meaning": {
+      "sentence": "The product photo showed a ___ whose head could turn relative to the cord.",
+      "translation": "產品照片展示一個可旋轉方向的插頭，插頭端能相對於電線轉動。",
+      "reason": "本題用法：「swivel plug」表示「可旋轉方向的插頭」。其他選項：fixed plug：固定式插頭沒有題目所說可轉向的頭；socket cover：插座蓋是遮蓋插座的零件，不是帶線的插頭；cord wrap：整線帶束起電線，不是插頭。"
+    },
+    "cloze": {
+      "sentence": "The illustrated ___ stayed connected to its cord while its plug head pivoted to show a different orientation.",
+      "translation": "插圖上的可旋轉插頭仍連著電線，插頭端可以轉向另一邊。",
+      "reason": "本題用法：「swivel plug」表示「可旋轉方向的插頭」。其他選項：fixed plug：題目著重插頭端能改變角度，不是固定角度；socket cover：圖上轉動的是插頭端，不是插座保護蓋；cord wrap：旋轉的是頭部，不是用帶子整理線。"
+    },
+    "other": [
+      [
+        "fixed plug",
+        "固定式插頭"
+      ],
+      [
+        "socket cover",
+        "插座蓋"
+      ],
+      [
+        "cord wrap",
+        "整線帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  },
+  {
+    "id": "recessed-light-lighting-and-power-20261217-1930",
+    "senseId": "recessed light:lighting-and-power",
+    "meaning": {
+      "sentence": "A circular ___ sat almost flush with the ceiling, with no base or shade hanging down.",
+      "translation": "圓形嵌燈幾乎和天花板齊平，沒有垂下來的底座或燈罩。",
+      "reason": "本題用法：「recessed light」表示「嵌入式燈具；嵌燈」。其他選項：pendant light：吊燈會往下吊，不與天花板齊平；floor lamp：立燈靠地面支撐，不是天花板內嵌；wall sconce：壁燈固定在牆面，不在天花板。"
+    },
+    "cloze": {
+      "sentence": "In the ceiling drawing, each ___ fitted inside its own opening rather than hanging on a cord.",
+      "translation": "天花板圖上，每盞嵌入式燈具都裝在自己的開孔內，不是用線吊著。",
+      "reason": "本題用法：「recessed light」表示「嵌入式燈具；嵌燈」。其他選項：pendant light：題目明說不是用線吊的燈；floor lamp：立燈不裝進天花板開孔；wall sconce：圖中是在天花板內，不是牆上的燈。"
+    },
+    "other": [
+      [
+        "pendant light",
+        "吊燈"
+      ],
+      [
+        "floor lamp",
+        "立燈"
+      ],
+      [
+        "wall sconce",
+        "壁燈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb"
+    }
+  }
+]

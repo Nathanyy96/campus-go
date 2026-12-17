@@ -1,0 +1,588 @@
+{
+  "base": "390059b490fea225334167e1790ee87a7892e776",
+  "freeze": "2026-12-17T21:00:00Z",
+  "counts": [
+    {
+      "batch": "1900",
+      "entryCommit": "282b64f33e409577a945ab5f0db948af857843fb",
+      "questionCommit": "c8df3ce3b76a9bcd352cbfafae466ab4d4c56f24",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2100-01.json",
+        "editorial/questions/qa-approved-20261217-2100-01.json"
+      ],
+      "sourceEntrySHA256": "67e7294ec2fac5d02a3ba56a022bf6730ff7cbab57d903c1e7618f473b643026",
+      "sourceQuestionSHA256": "15e6b1092c06c14f41bd6e30bf7421352f85c7ca5ffa7e07f2ba36f8bd567d3a"
+    },
+    {
+      "batch": "1930",
+      "entryCommit": "0a80b2f5dfa3d27b70abf09a450fd68169a77bdb",
+      "questionCommit": "874ad433c650acba89320084a594a2a118fe2c4b",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2100-02.json",
+        "editorial/questions/qa-approved-20261217-2100-02.json"
+      ],
+      "sourceEntrySHA256": "4967019fb96cfbf700c7fc6723c6bd130b2f397ed0f9a4d56c67806d9792542f",
+      "sourceQuestionSHA256": "bc4cd850453802fb09a0d74ec11823d1b94b6fb8fdc23ffc41e0f531b305c7ab"
+    },
+    {
+      "batch": "2000",
+      "entryCommit": "b6244dca517af5d318efd6ba832368cf808f185f",
+      "questionCommit": "15b978e75c45460124f97ff7c9b19f1e54d82af7",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2100-03.json",
+        "editorial/questions/qa-approved-20261217-2100-03.json"
+      ],
+      "sourceEntrySHA256": "1c8097ac6c99f44c913be9daa27968ca7efb133eef5fd5c21189987289a0dbd0",
+      "sourceQuestionSHA256": "b9f7b5c0275d509411796fe48970b87ca363ec34be7a1e619cc00d700aa6b637"
+    },
+    {
+      "batch": "2030",
+      "entryCommit": "9d1aa9cdf1b4c938ee9f5ddb842b25155cc2c883",
+      "questionCommit": "bb3b133e6a66a9a92e3b4eb5233079f77c23c1dc",
+      "intake": 32,
+      "accepted": 32,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2100-04.json",
+        "editorial/questions/qa-approved-20261217-2100-04.json"
+      ],
+      "sourceEntrySHA256": "b2528d59508827412e94c33fb9c49243afe6071e39ebb015fdcda88a3fd08c21",
+      "sourceQuestionSHA256": "c3fa95df0adb4f65903ba1995999215416056131be4fcd9f6c7d3000ccbf6b11"
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "beach wheelchair:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "beach-wheelchair-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "寬輪助沙地移動，非地面覆物或靜止摺椅；大型低壓氣胎較準確。"
+    },
+    {
+      "senseId": "beach shower:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "beach-shower-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "戶外沖洗泳後鹽水非飲水、候車或救生員瞭望。"
+    },
+    {
+      "senseId": "changing hut:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "changing-hut-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有隱私的更衣小屋，與存放器材或開放野餐棚不同。"
+    },
+    {
+      "senseId": "sand rake:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "sand-rake-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "耙齒能拉出沙紋；扇狀散開與平行互斥，改成並排。"
+    },
+    {
+      "senseId": "sand sculpture:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "sand-sculpture-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壓實沙塑立體作品，和木雕、銅像或紙上水彩有材料及維度差別。"
+    },
+    {
+      "senseId": "sand fence:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "sand-fence-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "近地風慢下來而積沙，板條非桌面；清除『風吹下落』奇怪比喻可保留已自然中譯。"
+    },
+    {
+      "senseId": "dune grass:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "dune-grass-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "沿海沙坡成叢草，不是海藻、池岸植物或藤本，不誤稱單一物種。"
+    },
+    {
+      "senseId": "dune crossover:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "dune-crossover-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供訪客跨越沙丘的指定通道，非下水坡道或觀鳥掩體；改棧道例的中譯。"
+    },
+    {
+      "senseId": "beach wrack:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "beach-wrack-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "退潮堆積自然木枝海藻，與道路砂石、野餐垃圾及草屑不同。"
+    },
+    {
+      "senseId": "beach cover-up:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "beach-cover-up-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專指泳衣外衣，不是泳帽、毯子、提袋；M 關代指外搭，避免誤指泳衣。"
+    },
+    {
+      "senseId": "sand bucket:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "sand-bucket-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "提把和盛裝功能，與耙子、沙墊和泳圈不同；可作既有 bucket 場景、需查 beach bucket 同義。"
+    },
+    {
+      "senseId": "breaker zone:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "breaker-zone-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "白浪破碎帶，不是潮池、海溝或乾沙；改『浮標漂過』更順。"
+    },
+    {
+      "senseId": "coastal bluff:beach-and-coastal-life",
+      "batch": "1900",
+      "questionId": "coastal-bluff-beach-and-coastal-life-20261217-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "岩土高陡海岸，非平地或人造坡道；與 coastal cliff 既有同義需留意。"
+    },
+    {
+      "senseId": "electric meter:lighting-and-power",
+      "batch": "1930",
+      "questionId": "electric-meter-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "累計用電量而非溫度、水量、剩餘電；讀數比較採同一單位，電錶拼法亦見。"
+    },
+    {
+      "senseId": "emergency lighting:lighting-and-power",
+      "batch": "1930",
+      "questionId": "emergency-lighting-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "一般照明中斷時啟用，非舞台裝飾或天然日光；僅用演練情境。"
+    },
+    {
+      "senseId": "battery backup:lighting-and-power",
+      "batch": "1930",
+      "questionId": "battery-backup-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "停電仍由電池供電，與開關、充電線或螢幕功能不同。"
+    },
+    {
+      "senseId": "distribution grid:lighting-and-power",
+      "batch": "1930",
+      "questionId": "distribution-grid-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "變電站到地方住戶的配電而非跨區輸電，C 原沒有明示電力易被供水網干擾，補上。"
+    },
+    {
+      "senseId": "daylight sensor:lighting-and-power",
+      "batch": "1930",
+      "questionId": "daylight-sensor-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "偵測自然光，非時間、溫度或人員動作；是系統調暗燈，不一定由感測器直接調。"
+    },
+    {
+      "senseId": "cord wrap:lighting-and-power",
+      "batch": "1930",
+      "questionId": "cord-wrap-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "軟帶束線而非插頭護蓋、掛鉤或延長線；與既有 cable wrap/cord organizer 若同一窄物件則合併。"
+    },
+    {
+      "senseId": "swivel plug:lighting-and-power",
+      "batch": "1930",
+      "questionId": "swivel-plug-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可旋轉部件在插頭，相對連接線轉向，非轉安裝插座、不用實作說明。"
+    },
+    {
+      "senseId": "recessed light:lighting-and-power",
+      "batch": "1930",
+      "questionId": "recessed-light-lighting-and-power-20261217-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "齊天花板燈孔，非吊、立或壁燈；長例中文去重。"
+    },
+    {
+      "senseId": "boom mic:audio-and-recording",
+      "batch": "2000",
+      "questionId": "boom-mic-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "長桿從畫面外收音，不是領夾、播放音訊或取影像；注意 boom microphone 全稱同義。"
+    },
+    {
+      "senseId": "sound bed:audio-and-recording",
+      "batch": "2000",
+      "questionId": "sound-bed-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "持續音底而非特定時點提示或收尾；長例『低聲鋪底』語意自然。"
+    },
+    {
+      "senseId": "track marker:audio-and-recording",
+      "batch": "2000",
+      "questionId": "track-marker-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "在軌內標記時間，非處理音量/噪聲，也非檔名；舊 timeline marker 如果同用途要合併。"
+    },
+    {
+      "senseId": "instrumental track:audio-and-recording",
+      "batch": "2000",
+      "questionId": "instrumental-track-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "只有器樂、可留主旋律給現場歌手，不是口語、人聲或靜音。"
+    },
+    {
+      "senseId": "pickup take:audio-and-recording",
+      "batch": "2000",
+      "questionId": "pickup-take-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "只補未完成的一句／兩字，非全段重錄、排練、錄底聲。"
+    },
+    {
+      "senseId": "sync point:audio-and-recording",
+      "batch": "2000",
+      "questionId": "sync-point-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可用共同事件的時間參照，明確不是響度高點；配色不涉時間。"
+    },
+    {
+      "senseId": "earbud tip:audio-and-recording",
+      "batch": "2000",
+      "questionId": "earbud-tip-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可拆矽膠或泡棉套覆入耳式出音管，與耳罩軟墊及其他零部件有別；改 C 難讀撕裂句。"
+    },
+    {
+      "senseId": "headphone cushion:audio-and-recording",
+      "batch": "2000",
+      "questionId": "headphone-cushion-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "耳罩周圍的緩衝，不是入耳耳塞套、頭帶關節、充電孔。"
+    },
+    {
+      "senseId": "mic clip:audio-and-recording",
+      "batch": "2000",
+      "questionId": "mic-clip-audio-and-recording-20261217-2000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "支架頂端固定麥克風主體，非防風罩、束線帶或音量旋鈕。"
+    },
+    {
+      "senseId": "school pickup:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "school-pickup-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "和早上送到校、午餐及課程登記區隔；加明確放學線索。"
+    },
+    {
+      "senseId": "school run:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "school-run-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式例行接送，涵蓋接和送，與只在放學接走的 school pickup 不同。"
+    },
+    {
+      "senseId": "school dismissal:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "school-dismissal-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "學校讓學生放學，與到校、午休、集會不同。"
+    },
+    {
+      "senseId": "authorized pickup:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "authorized-pickup-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聚焦接送許可，不是接送行程本身或以下交通服務。"
+    },
+    {
+      "senseId": "pickup password:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "pickup-password-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接送暗號只是依故事核對安排，不宣稱能證明身分或到場者一定可接走。"
+    },
+    {
+      "senseId": "lunch monitor:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "lunch-monitor-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "觀察午餐時學生狀況與走道秩序，不是司機、圖書館工作或家教。"
+    },
+    {
+      "senseId": "class parent:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "class-parent-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "班級家長代表替老師聯絡及協調，不是去帶隊、拍照或辦借閱。"
+    },
+    {
+      "senseId": "school newsletter:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "school-newsletter-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "定期公告刊物不是投影片，也不是車票、桌牌、考試作答紙。"
+    },
+    {
+      "senseId": "parent portal:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "parent-portal-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可登入查看學生資料的家長專區，不是校園實體場所或目錄。"
+    },
+    {
+      "senseId": "family calendar:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "family-calendar-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "家人共用的日期及行程，不是相片、電聯資料或菜單。"
+    },
+    {
+      "senseId": "rotating chores:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "rotating-chores-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "人員依週期輪替任務而非固定分工、費用分攤或外出採買。"
+    },
+    {
+      "senseId": "empty the dishwasher:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "empty-the-dishwasher-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補出從洗碗機到櫃子的移動，原題 clean and dry 也能接 set the table。"
+    },
+    {
+      "senseId": "load the dishwasher:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "load-the-dishwasher-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指把待洗物放進機器；與取出、擦乾及擺桌分開。"
+    },
+    {
+      "senseId": "toy bin:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "toy-bin-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "玩具收納箱與洗衣籃、碗盤瀝水架及放鞋地墊區分。"
+    },
+    {
+      "senseId": "babysitting swap:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "babysitting-swap-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩戶互換照顧時段，不是付費找人、報名或約小孩同玩。"
+    },
+    {
+      "senseId": "babysitting co-op:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "babysitting-co-op-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多戶有共同輪值的小組；不同於一次或兩戶間的 babysitting swap。"
+    },
+    {
+      "senseId": "care handoff:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "care-handoff-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "交接照顧與相關資訊，不是付款、送餐或導覽。"
+    },
+    {
+      "senseId": "host family:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "host-family-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用自然的寄宿家庭，補屋主讓交換生在自家住的線索，不是旅館或旅行團。"
+    },
+    {
+      "senseId": "welcome packet:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "welcome-packet-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "新人收到一組文件，不是單張收據、識別證或出勤表。"
+    },
+    {
+      "senseId": "sun visor:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "sun-visor-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定車內遮陽板；可朝側窗轉，與後視鏡和座墊區分。"
+    },
+    {
+      "senseId": "stroller organizer:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "stroller-organizer-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "推車掛式收納袋，不是防雨或固定汽座的配件。"
+    },
+    {
+      "senseId": "umbrella stroller:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "umbrella-stroller-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補有輪與推把；旅行床也能摺，但不是推車。"
+    },
+    {
+      "senseId": "travel cot:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "travel-cot-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可攜式床供外出睡覺，限定用途與其他嬰幼兒用品區分。"
+    },
+    {
+      "senseId": "touch-and-feel book:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "touch-and-feel-book-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用容易理解的觸感書，保留觸摸書在同卡，凸起路線和不同材質是核心。"
+    },
+    {
+      "senseId": "homework planner:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "homework-planner-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "比既有泛用 planner:notebook 窄，指定記錄各科作業和繳交期限。"
+    },
+    {
+      "senseId": "take-home folder:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "take-home-folder-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "帶紙本文件往返家校，而非記期限、收文具或貼告示。"
+    },
+    {
+      "senseId": "iron-on label:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "iron-on-label-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補熨斗和無縫線；woven patch 只陳述織法，本身不排除熨燙。"
+    },
+    {
+      "senseId": "washable marker:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "washable-marker-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "墨跡設計為可洗，並非宣稱所有布料都能無痕。"
+    },
+    {
+      "senseId": "reward chart:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "reward-chart-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依完成事情集星貼紙換獎勵，不是課程與購物等行程清單。"
+    },
+    {
+      "senseId": "meal train:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "meal-train-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分天排班把餐送到朋友家，與當天各帶一道菜聚餐不同。"
+    },
+    {
+      "senseId": "arts and crafts:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "arts-and-crafts-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "移除原本 an ___ corner 的語法線索，以做紙偶與書籤的活動指向美勞。"
+    },
+    {
+      "senseId": "cake stall:family-and-school-logistics",
+      "batch": "2030",
+      "questionId": "cake-stall-family-and-school-logistics-20261217-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "烘焙義賣 bake sale 是整個活動，cake stand 是展示架；這一項是販售蛋糕的攤位。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 62,
+  "accepted": 62,
+  "hold": 0,
+  "amended": 44,
+  "tiers": {
+    "intermediate": 29,
+    "beginner": 22,
+    "advanced": 11
+  },
+  "totals": {
+    "senses": 25659,
+    "heads": 22536,
+    "questions": 51806
+  }
+}
