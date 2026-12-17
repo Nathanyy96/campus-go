@@ -1,0 +1,930 @@
+[
+  {
+    "id": "free-throw-line-basketball-play-and-court-20261217-2130",
+    "senseId": "free-throw line:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The ___ marks the spot behind which a player stands for an uncontested foul shot.",
+      "translation": "罰球線標示球員執行無人防守的罰球時站的位置。",
+      "reason": "本題用法：罰球線。其他選項：sideline：界定球場側邊；center line：劃分前後場；baseline：界定球場端部。"
+    },
+    "cloze": {
+      "sentence": "In the drawing, the fouled player stood alone just behind the ___ for one unguarded shot.",
+      "translation": "圖中，被犯規球員獨自站在罰球線後方，投一球無人防守的罰球。",
+      "reason": "本題用法：罰球線。其他選項：sideline：罰球不是從場邊投；center line：投罰球的人不站中場；baseline：底線標邊界，不是罰球位置。"
+    },
+    "other": [
+      [
+        "sideline",
+        "邊線"
+      ],
+      [
+        "center line",
+        "中線"
+      ],
+      [
+        "baseline",
+        "底線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "three-point-line-basketball-play-and-court-20261217-2130",
+    "senseId": "three-point line:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A successful field goal from outside the ___ can be worth three points.",
+      "translation": "從三分線外投進的運動戰進球可算三分。",
+      "reason": "本題用法：三分線。其他選項：free-throw line：只標罰球位置；halfway line：分前後場；sideline：標場地邊界。"
+    },
+    "cloze": {
+      "sentence": "The coach drew the ___ on the whiteboard to show where two-point territory ended and three-point territory began.",
+      "translation": "教練在白板上畫三分線，說明兩分區和三分區的界線。",
+      "reason": "本題用法：三分線。其他選項：free-throw line：罰球線不劃分兩分三分；halfway line：中線與投籃計分區不同；sideline：不是球場外側邊界。"
+    },
+    "other": [
+      [
+        "free-throw line",
+        "罰球線"
+      ],
+      [
+        "halfway line",
+        "中線"
+      ],
+      [
+        "sideline",
+        "邊線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "corner-three-basketball-play-and-court-20261217-2130",
+    "senseId": "corner three:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ is a three-point shot taken from the corner near the baseline.",
+      "translation": "底角三分球是從靠近底線的底角投出的三分球。",
+      "reason": "本題用法：從底角投出的三分球。其他選項：layup：通常靠近籃框完成；free throw：不是運動戰底角出手；midrange jumper：一般在三分線內。"
+    },
+    "cloze": {
+      "sentence": "The guard stayed in the corner beyond the arc and sank a ___ after receiving the pass.",
+      "translation": "後衛站在弧線外的底角，接球後投進一記底角三分球。",
+      "reason": "本題用法：從底角投出的三分球。其他選項：layup：接球位置在外側底角而非籃下；free throw：不是從罰球線出手；midrange jumper：站在三分弧外，不是中距離。"
+    },
+    "other": [
+      [
+        "layup",
+        "上籃"
+      ],
+      [
+        "free throw",
+        "罰球"
+      ],
+      [
+        "midrange jumper",
+        "中距離跳投"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "bounce-pass-basketball-play-and-court-20261217-2130",
+    "senseId": "bounce pass:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ hits the floor before it reaches the receiving player.",
+      "translation": "地板傳球會先碰地板，再到接球者手中。",
+      "reason": "本題用法：地板傳球；擊地傳球。其他選項：chest pass：通常直送到隊友；overhead pass：描述從頭上送出，不以反彈為重點；jump shot：是向籃框投球。"
+    },
+    "cloze": {
+      "sentence": "The ball skipped up off the hardwood into Rui's hands; it was a ___.",
+      "translation": "球先從木地板彈起，再到小瑞手裡；那是一記地板傳球。",
+      "reason": "本題用法：地板傳球；擊地傳球。其他選項：chest pass：先觸地，不是胸口高度直送；overhead pass：線索是彈地而非舉過頭；jump shot：進隊友手中，不是投籃。"
+    },
+    "other": [
+      [
+        "chest pass",
+        "胸前傳球"
+      ],
+      [
+        "overhead pass",
+        "頭上傳球"
+      ],
+      [
+        "jump shot",
+        "跳投"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "chest-pass-basketball-play-and-court-20261217-2130",
+    "senseId": "chest pass:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ sends the ball straight from the passer's chest toward a teammate.",
+      "translation": "胸前傳球是從傳球者胸前直送給隊友。",
+      "reason": "本題用法：胸前傳球。其他選項：bounce pass：先彈地，而非胸前直送；overhead pass：從頭頂上方起手；hook shot：是投籃，不是傳隊友。"
+    },
+    "cloze": {
+      "sentence": "From chest height, Nia pushed the ball forward with both hands in a quick ___.",
+      "translation": "妮雅從胸前用雙手快速把球向前推，做出一記胸前傳球。",
+      "reason": "本題用法：胸前傳球。其他選項：bounce pass：沒有先把球往地板送；overhead pass：起點在胸前而非頭上；hook shot：雙手前推傳球不是單手勾射。"
+    },
+    "other": [
+      [
+        "bounce pass",
+        "地板傳球"
+      ],
+      [
+        "overhead pass",
+        "頭上傳球"
+      ],
+      [
+        "hook shot",
+        "勾射"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "overhead-pass-basketball-play-and-court-20261217-2130",
+    "senseId": "overhead pass:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ starts with the ball held above the passer's head.",
+      "translation": "頭上傳球是先把球舉到傳球者頭頂上方再傳出。",
+      "reason": "本題用法：頭上傳球；雙手從頭上傳出球。其他選項：underhand pass：從下方起手；elbow shot：是特定位置出手投籃；outlet dribble：是運球不是傳球。"
+    },
+    "cloze": {
+      "sentence": "Kai raised the ball above her head and delivered an ___ to the wing.",
+      "translation": "凱把球舉過頭頂，用一記頭上傳球送到側翼。",
+      "reason": "本題用法：頭上傳球；雙手從頭上傳出球。其他選項：underhand pass：從頭頂上方出手，不是低手；elbow shot：球送往側翼，不向籃框投；outlet dribble：把球交給隊友，不是自己運過去。"
+    },
+    "other": [
+      [
+        "underhand pass",
+        "低手傳球"
+      ],
+      [
+        "elbow shot",
+        "罰球線肘區投籃"
+      ],
+      [
+        "outlet dribble",
+        "運球推進"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "shot-clock-violation-basketball-play-and-court-20261217-2130",
+    "senseId": "shot clock violation:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ occurs when a team fails to take a qualifying shot before its allotted shooting time expires.",
+      "translation": "球隊未能在進攻限時內完成符合規定的出手，就會發生進攻時間違例。",
+      "reason": "本題用法：進攻時間違例；限時內未完成符合規定的出手。其他選項：traveling violation：重點是非法腳步；backcourt violation：是把控球不合規帶回後場；double dribble：是再次不合法運球。"
+    },
+    "cloze": {
+      "sentence": "The buzzer sounded at zero while the guard still held the ball, and the official signaled a ___.",
+      "translation": "計時歸零響起蜂鳴時，後衛還握著球，裁判示意進攻時間違例。",
+      "reason": "本題用法：進攻時間違例；限時內未完成符合規定的出手。其他選項：traveling violation：題句的問題是持球到時間歸零；backcourt violation：沒有提到回到後場；double dribble：未出現重新開始運球。"
+    },
+    "other": [
+      [
+        "traveling violation",
+        "走步違例"
+      ],
+      [
+        "backcourt violation",
+        "回場違例"
+      ],
+      [
+        "double dribble",
+        "二次運球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "backcourt-violation-basketball-play-and-court-20261217-2130",
+    "senseId": "backcourt violation:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ can occur when a team with established frontcourt control illegally returns the ball to its own backcourt.",
+      "translation": "球隊已建立前場控球後，非法把球送回自己的後場，可能構成回場違例。",
+      "reason": "本題用法：回場違例；已建立前場控球後不合規地把球帶回後場。其他選項：shot clock violation：和出手時限有關，不是回場；lane violation：和罰球區限制有關；traveling violation：和非法移步有關。"
+    },
+    "cloze": {
+      "sentence": "With control established in the frontcourt, the guard dribbled back across midcourt without a defender touching the ball; the referee called a ___.",
+      "translation": "在前場已建立控球後，後衛運球越過中線回到後場，防守者沒有碰球，裁判吹判回場違例。",
+      "reason": "本題用法：回場違例；已建立前場控球後不合規地把球帶回後場。其他選項：shot clock violation：沒有提到計時歸零；lane violation：沒有執行罰球；traveling violation：題目描述合法運球動作中不合法回場。"
+    },
+    "other": [
+      [
+        "shot clock violation",
+        "進攻時間違例"
+      ],
+      [
+        "lane violation",
+        "罰球踩線違例"
+      ],
+      [
+        "traveling violation",
+        "走步違例"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "held-ball-basketball-play-and-court-20261217-2130",
+    "senseId": "held ball:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The referee can call a ___ when opponents each have such a firm grip that neither can gain control without undue force.",
+      "translation": "對手雙方都牢牢抓住球，任何一方都無法不用過度力量取得控球時，裁判可以吹判爭球。",
+      "reason": "本題用法：爭球；雙方球員牢牢抓住同一顆球的情況。其他選項：loose ball：雙方已抓牢不是球鬆脫；kicked ball：沒有腿腳碰球；missed shot：爭球描述誰握球而非投籃結果。"
+    },
+    "cloze": {
+      "sentence": "After the rebound, opponents gripped opposite sides of the ball and the official stopped play for a ___.",
+      "translation": "籃板球後，兩名對手抓住球的兩側，裁判判定爭球並暫停比賽。",
+      "reason": "本題用法：爭球；雙方球員牢牢抓住同一顆球的情況。其他選項：loose ball：兩人同時抓住，不是沒人控制；kicked ball：沒有踢球動作；missed shot：吹停理由是雙方抓球，不是投丟。"
+    },
+    "other": [
+      [
+        "loose ball",
+        "自由球"
+      ],
+      [
+        "kicked ball",
+        "腳踢球"
+      ],
+      [
+        "missed shot",
+        "投籃未進"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "possession-arrow-basketball-play-and-court-20261217-2130",
+    "senseId": "possession arrow:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The ___ shows which team is next in the alternating-possession sequence.",
+      "translation": "球權箭頭顯示輪替球權下一次輪到哪隊。",
+      "reason": "本題用法：球權箭頭；顯示下一次輪替球權歸屬的指示。其他選項：shot clock：顯示進攻剩餘時間；score display：顯示得分；team foul count：累計犯規。"
+    },
+    "cloze": {
+      "sentence": "At the scorer's table, the indicator showed the home team would get the next alternating throw-in; it was the ___.",
+      "translation": "記錄台上的指示顯示，下次輪替發球權屬於主隊；那是球權箭頭。",
+      "reason": "本題用法：球權箭頭；顯示下一次輪替球權歸屬的指示。其他選項：shot clock：不是在計算出手時限；score display：主隊有下一球權不代表比分；team foul count：犯規次數不直接標示下一次輪替發球。"
+    },
+    "other": [
+      [
+        "shot clock",
+        "進攻計時器"
+      ],
+      [
+        "score display",
+        "比分顯示器"
+      ],
+      [
+        "team foul count",
+        "團隊犯規次數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "inbound-pass-basketball-play-and-court-20261217-2130",
+    "senseId": "inbound pass:basketball-play-and-court",
+    "meaning": {
+      "sentence": "Lin's ___ went from outside the court to a teammate inside, restarting play.",
+      "translation": "阿琳從場外發球給場內隊友，讓比賽重新開始。",
+      "reason": "本題用法：「inbound pass」表示「界外發球的傳球」。其他選項：free throw：這是把球傳回場內，不是罰球投籃；rebound：沒有投籃未進的球可搶；jump shot：小林不是跳起來投向籃框。"
+    },
+    "cloze": {
+      "sentence": "The official handed the ball to Chen beyond the baseline, and her ___ reached the guard on the court.",
+      "translation": "裁判把球交給底線外的小陳，她發的界外球傳到場內後衛手上。",
+      "reason": "本題用法：「inbound pass」表示「界外發球的傳球」。其他選項：free throw：球從底線外傳給隊友，而非投罰球；rebound：不是接投失反彈的球；jump shot：接球的是後衛，不是朝籃框出手。"
+    },
+    "other": [
+      [
+        "free throw",
+        "罰球"
+      ],
+      [
+        "rebound",
+        "籃板球"
+      ],
+      [
+        "jump shot",
+        "跳投"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "baseline-drive-basketball-play-and-court-20261217-2130",
+    "senseId": "baseline drive:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The guard's ___ took her along the end line and under the basket from the corner.",
+      "translation": "後衛從底角沿底線切入，往籃下前進。",
+      "reason": "本題用法：「baseline drive」表示「沿底線切入」。其他選項：jump shot：題意是運球攻進籃下，不是起跳投球；skip pass：球員沿底線移動，不是把球長傳對側；free throw：沒有在罰球線定點出手。"
+    },
+    "cloze": {
+      "sentence": "Instead of dribbling across the middle, Jo began a ___ from the corner, keeping close to the line behind the hoop.",
+      "translation": "喬沒有運球穿過中路，而是從底角沿底線切入，緊靠籃框後方那條線。",
+      "reason": "本題用法：「baseline drive」表示「沿底線切入」。其他選項：jump shot：沿線運球的路徑不是跳投；skip pass：喬自己帶球，沒有向對側傳球；free throw：球從底角運入，不是站在罰球線投籃。"
+    },
+    "other": [
+      [
+        "jump shot",
+        "跳投"
+      ],
+      [
+        "skip pass",
+        "長距離橫傳"
+      ],
+      [
+        "free throw",
+        "罰球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "skip-pass-basketball-play-and-court-20261217-2130",
+    "senseId": "skip pass:basketball-play-and-court",
+    "meaning": {
+      "sentence": "Seeing the far corner open, the guard threw a ___ over the defenders from one wing to the other.",
+      "translation": "看到遠端底角有空檔，後衛把球越過防守球員，從一側側翼長距離橫傳到另一側。",
+      "reason": "本題用法：「skip pass」表示「長距離橫傳；越過一側防守、把球傳到場地另一側」。其他選項：handoff：球長距離越過防守，不是近身交球；tip-in：不是將籃板球直接點進籃框；inbound pass：沒有從界外重新發球。"
+    },
+    "cloze": {
+      "sentence": "The ___ crossed the entire width of the court in one throw and reached the shooter on the opposite side.",
+      "translation": "長距離橫傳一次越過球場整個寬度，把球送到對側的射手手上。",
+      "reason": "本題用法：「skip pass」表示「長距離橫傳；越過一側防守、把球傳到場地另一側」。其他選項：handoff：球橫越全場而非近距離手遞手；tip-in：接球的是對側射手，不是當場補進籃框；inbound pass：題意重在跨側傳球，沒有由界外發球。"
+    },
+    "other": [
+      [
+        "handoff",
+        "手遞手傳球"
+      ],
+      [
+        "tip-in",
+        "補籃"
+      ],
+      [
+        "inbound pass",
+        "界外球傳球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "weak-side-basketball-play-and-court-20261217-2130",
+    "senseId": "weak side:basketball-play-and-court",
+    "meaning": {
+      "sentence": "With the ball on the right wing, the players on the far left were on the ___.",
+      "translation": "球在右側側翼時，左側遠邊的球員處在弱邊。",
+      "reason": "本題用法：「weak side」表示「弱邊；球所在一側的相反側（籃球）」。其他選項：ball side：球在右側，題目問的左側不是有球側；center circle：左側是一整邊，不是中圈；free-throw line：球的相反側不是罰球線。"
+    },
+    "cloze": {
+      "sentence": "Once the ball moved to the left half, the coach pointed to the opposite half and called it the ___.",
+      "translation": "球轉到左半側後，教練指著相反那半側，稱它為弱邊。",
+      "reason": "本題用法：「weak side」表示「弱邊；球所在一側的相反側（籃球）」。其他選項：ball side：有球側是球所在的左半側；center circle：對側不是畫在中央的圓；free-throw line：是在依球所在側辨識另一邊，不是在找罰球線。"
+    },
+    "other": [
+      [
+        "ball side",
+        "有球側"
+      ],
+      [
+        "center circle",
+        "中圈"
+      ],
+      [
+        "free-throw line",
+        "罰球線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "help-defense-basketball-play-and-court-20261217-2130",
+    "senseId": "help defense:basketball-play-and-court",
+    "meaning": {
+      "sentence": "When a teammate was beaten off the dribble, Rae left her own assignment briefly to provide ___ against the driver.",
+      "translation": "隊友被對手運球突破後，蕾暫時離開原本的盯防對象，去協防切入球員。",
+      "reason": "本題用法：「help defense」表示「協防；離開原盯防位置去支援隊友的防守」。其他選項：full-court press：題目是離開原對位支援隊友，不是全場施壓；solo coverage：不只原本一個人處理，而是有人來支援；fast break：是防止對手攻入，不是己方快攻。"
+    },
+    "cloze": {
+      "sentence": "The coach praised the ___ when a second defender stepped across to stop the layup after the primary defender slipped.",
+      "translation": "主要防守者滑了一下，另一名防守者橫移擋下上籃，教練稱讚這次協防。",
+      "reason": "本題用法：「help defense」表示「協防；離開原盯防位置去支援隊友的防守」。其他選項：full-court press：場景只有補上籃防守，沒有描述全場壓迫；solo coverage：第二名球員介入，不是只有一人；fast break：擋上籃是防守，不是快速反攻。"
+    },
+    "other": [
+      [
+        "full-court press",
+        "全場緊迫盯人"
+      ],
+      [
+        "solo coverage",
+        "單人防守"
+      ],
+      [
+        "fast break",
+        "快攻"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "zone-defense-basketball-play-and-court-20261217-2130",
+    "senseId": "zone defense:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The coach installed a ___ in which players remained in assigned areas as opponents cut across them.",
+      "translation": "教練安排區域聯防；對手跑過時，球員仍守著各自分配到的區域。",
+      "reason": "本題用法：「zone defense」表示「區域聯防；各球員主要負責特定區域的防守」。其他選項：man-to-man defense：盯人主要跟特定球員，不留在固定區域；fast break：快攻是攻守轉換時的進攻；double team：幾個人守各自的區域，不是兩個人夾同一人。"
+    },
+    "cloze": {
+      "sentence": "In the team's ___, the two top defenders guarded spaces near the arc instead of following particular players.",
+      "translation": "這隊打區域聯防時，上方兩名防守者負責弧線附近的空間，不跟著特定對手。",
+      "reason": "本題用法：「zone defense」表示「區域聯防；各球員主要負責特定區域的防守」。其他選項：man-to-man defense：題目明說不跟特定球員；fast break：描述防守站位，不是衝向對方籃框；double team：兩人在附近各守空間，不是在夾擊一名對手。"
+    },
+    "other": [
+      [
+        "man-to-man defense",
+        "盯人防守"
+      ],
+      [
+        "fast break",
+        "快攻"
+      ],
+      [
+        "double team",
+        "雙人包夾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "man-to-man-defense-basketball-play-and-court-20261217-2130",
+    "senseId": "man-to-man defense:basketball-play-and-court",
+    "meaning": {
+      "sentence": "The team switched to ___, assigning each defender a specific opponent to track around the court.",
+      "translation": "球隊改打盯人防守，每名防守者都分配到一個對手，在場上跟著他。",
+      "reason": "本題用法：「man-to-man defense」表示「盯人防守；各球員主要盯防一名對手」。其他選項：zone defense：區域聯防主要守空間，並非每人跟一位對手；shot clock：進攻時間是計時規則，不是盯人方式；double team：沒有兩位球員去夾同一人。"
+    },
+    "cloze": {
+      "sentence": "Rather than staying in her corner, Luz followed her assigned player across the lane as part of the team's ___.",
+      "translation": "露茲沒有留在底角，而是依球隊的盯人防守安排，跟著分配給她的對手穿過禁區。",
+      "reason": "本題用法：「man-to-man defense」表示「盯人防守；各球員主要盯防一名對手」。其他選項：zone defense：她跟人離開原區，與固定守區不同；shot clock：題意在防守責任，不在倒數；double team：露茲跟自己的對手，沒有兩人合夾。"
+    },
+    "other": [
+      [
+        "zone defense",
+        "區域聯防"
+      ],
+      [
+        "shot clock",
+        "進攻時鐘"
+      ],
+      [
+        "double team",
+        "雙人包夾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "double-team-basketball-play-and-court-20261217-2130",
+    "senseId": "double team:basketball-play-and-court",
+    "meaning": {
+      "sentence": "A ___ trapped the scorer near the sideline when two defenders converged on her at once.",
+      "translation": "兩名防守者同時靠向得分手，把她困在邊線附近，形成雙人包夾。",
+      "reason": "本題用法：「double team」表示「雙人包夾」。其他選項：solo coverage：題目明說有兩個防守者，不是一名；fast break：是防守包住持球者，不是快速反攻；free throw：沒有人在罰球線出手。"
+    },
+    "cloze": {
+      "sentence": "The guard passed out of a ___ after a second defender joined the first to crowd him.",
+      "translation": "第二名防守者上來和第一人一起逼迫後衛，後衛面對雙人包夾把球傳了出去。",
+      "reason": "本題用法：「double team」表示「雙人包夾」。其他選項：solo coverage：第二名加入，明顯不再是一人防守；fast break：動作是解除防守壓力，不是趁轉換攻擊；free throw：球員在傳球，不是罰球。"
+    },
+    "other": [
+      [
+        "solo coverage",
+        "單人防守"
+      ],
+      [
+        "fast break",
+        "快攻"
+      ],
+      [
+        "free throw",
+        "罰球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "box-out-basketball-play-and-court-20261217-2130",
+    "senseId": "box out:basketball-play-and-court",
+    "meaning": {
+      "sentence": "On every missed shot, the coach wanted the forwards to ___ by getting between their rivals and the basket.",
+      "translation": "每次投籃未進，教練都要求前鋒卡位擋人，站到對手和籃框之間。",
+      "reason": "本題用法：「box out」表示「卡位擋人；投籃後用身體阻擋對手搶籃板」。其他選項：call timeout：題意是用位置阻擋對手，不是向裁判喊停；shoot a three：隊友已投球，現在準備搶籃板；lead a fast break：球還沒掌握，重點不是往另一頭跑。"
+    },
+    "cloze": {
+      "sentence": "When the ball went up, Lina turned to ___ so the player behind her could not reach the rebound first.",
+      "translation": "球一出手，莉娜就轉身卡位擋人，不讓身後球員先搶到籃板。",
+      "reason": "本題用法：「box out」表示「卡位擋人；投籃後用身體阻擋對手搶籃板」。其他選項：call timeout：比賽並未停止，而是在搶位置；shoot a three：她沒有持球，不能投三分；lead a fast break：動作是先擋住身後的對手，不是開始快攻。"
+    },
+    "other": [
+      [
+        "call timeout",
+        "喊暫停"
+      ],
+      [
+        "shoot a three",
+        "投三分"
+      ],
+      [
+        "lead a fast break",
+        "帶頭快攻"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "id": "offensive-rebound-basketball-play-and-court-20261217-2130",
+    "senseId": "offensive rebound:basketball-play-and-court",
+    "meaning": {
+      "sentence": "When her teammate's shot rimmed out, Nell grabbed an ___ and gave her own team another chance to score.",
+      "translation": "隊友的球彈框沒進，妮爾搶下進攻籃板，讓己隊再有一次得分機會。",
+      "reason": "本題用法：「offensive rebound」表示「進攻籃板」。其他選項：defensive rebound：投失的是己隊，因此不是防守籃板；steal：是搶投失反彈球，不是從對手手中抄球；assist：沒有傳給投進的人完成得分。"
+    },
+    "cloze": {
+      "sentence": "The center secured an ___ after his side missed a layup, keeping the ball in the attacking team's possession.",
+      "translation": "中鋒在己方上籃未進後搶到進攻籃板，讓進攻方保有球權。",
+      "reason": "本題用法：「offensive rebound」表示「進攻籃板」。其他選項：defensive rebound：球是己方投失，拿回屬進攻籃板；steal：不是截走對方控球；assist：上籃沒進，不是助攻得分。"
+    },
+    "other": [
+      [
+        "defensive rebound",
+        "防守籃板"
+      ],
+      [
+        "steal",
+        "抄截"
+      ],
+      [
+        "assist",
+        "助攻"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "defensive rebound:basketball-play-and-court",
+    "id": "defensive-rebound-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "Our guard got the ___ after an opposing player’s missed shot and started a fast break.",
+      "translation": "對手投失後，我方後衛搶下防守籃板，隨即發動快攻。",
+      "reason": "offensive rebound：沒投進的是對手，後衛當時是防守方；steal：球是投失後搶到的，不是從持球對手手上抄走；jump ball：後衛沒在裁判拋球後跳起爭球。"
+    },
+    "cloze": {
+      "sentence": "Before Blue could try another shot, a Green player secured the missed ball for a ___ and gave Green possession.",
+      "translation": "藍隊還來不及再投，綠隊球員就搶下防守籃板，把球權轉給綠隊。",
+      "reason": "offensive rebound：藍隊投失後由綠隊拿球，不是藍隊拿回自己的投失球；steal：綠隊搶的是沒投進的球，不是攔掉傳球；jump ball：球權變動是因為投失後搶到球，不是跳球。"
+    },
+    "other": [
+      [
+        "offensive rebound",
+        "進攻籃板"
+      ],
+      [
+        "steal",
+        "抄截"
+      ],
+      [
+        "jump ball",
+        "跳球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "putback layup:basketball-play-and-court",
+    "id": "putback-layup-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "Her teammate’s shot rolled out, but Mei grabbed it and scored a ___ with one soft step to the rim.",
+      "translation": "隊友的球在籃框上滾了出去，但小梅搶到球，向籃框跨了一步，輕巧上籃補進。",
+      "reason": "free throw：小梅是接投失的球後上籃，沒有站上罰球線；three-pointer：她在籃下補進，不是在三分線外投籃；defensive rebound：投失的是隊友，她搶球後還補進得分。"
+    },
+    "cloze": {
+      "sentence": "When his own first shot missed, Lee caught the rebound and went straight back up from beside the basket for a ___.",
+      "translation": "第一球沒進，小李自己搶下籃板，立刻從籃框旁起身上籃補進。",
+      "reason": "free throw：小李搶下籃板後立即出手，沒有停下來罰球；three-pointer：小李在籃框旁把球放進去，沒有退到三分線外；defensive rebound：小李拿回自己投失的球並上籃，不是防守時搶到對手的投失球。"
+    },
+    "other": [
+      [
+        "free throw",
+        "罰球"
+      ],
+      [
+        "three-pointer",
+        "三分球"
+      ],
+      [
+        "defensive rebound",
+        "防守籃板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "air ball:basketball-play-and-court",
+    "id": "air-ball-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "The defender stepped aside and let the ___ fly past; the shot had gone wide of the rim and the backboard.",
+      "translation": "防守球員側身讓麵包球飛過；那球投偏了，籃框和籃板都沒碰到。",
+      "reason": "bank shot：球沒碰到籃板，不能說是擦板出手；blocked shot：防守球員讓開了，沒有碰球；made basket：球投向籃框旁邊，沒有進籃。"
+    },
+    "cloze": {
+      "sentence": "A gust pushed the outdoor shot sideways, and the crowd laughed at his ___ after the ball missed both the rim and the board.",
+      "translation": "一陣風吹偏了戶外球場上的投籃，球沒碰到籃框或籃板，觀眾笑他投了顆麵包球。",
+      "reason": "bank shot：題目明說沒碰到籃板；blocked shot：是風把球吹偏，不是防守球員把球蓋掉；made basket：球被風吹到旁邊，並沒有進籃。"
+    },
+    "other": [
+      [
+        "bank shot",
+        "擦板球"
+      ],
+      [
+        "blocked shot",
+        "遭封阻的投籃"
+      ],
+      [
+        "made basket",
+        "投進的球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "jump shot:basketball-play-and-court",
+    "id": "jump-shot-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "The coach paused the clip at the moment the player released the ___ with both shoes off the floor.",
+      "translation": "球員雙腳離地跳投出手的那一刻，教練把影片按了暫停。",
+      "reason": "set shot：影片顯示出手時雙腳都離地，不是站定投籃；dribble：球員正出手投籃，不是把球往地板拍；chest pass：影片拍的是跳起投籃，不是在把球傳給隊友。"
+    },
+    "cloze": {
+      "sentence": "At the wing, Anna rose straight up and let the ball go at the top of her leap for a ___.",
+      "translation": "安娜在側翼原地跳起，在跳到最高點時投籃出手。",
+      "reason": "set shot：安娜跳起後才出手，沒有雙腳站定；dribble：她在跳起時把球往籃框投，不是在原地拍球；chest pass：她從側翼跳投，沒有要把球傳給別人。"
+    },
+    "other": [
+      [
+        "set shot",
+        "站定不跳的投籃"
+      ],
+      [
+        "dribble",
+        "運球"
+      ],
+      [
+        "chest pass",
+        "胸前傳球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "layup line:basketball-play-and-court",
+    "id": "layup-line-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "The assistant divided the warm-up into a ___ at each basket, where players took turns driving in close to score.",
+      "translation": "助教在兩端籃下各排了一列上籃練習隊伍，球員輪流切到籃下出手。",
+      "reason": "free-throw line：這是輪流跑動上籃的隊伍，不是畫在地板上的罰球線；bench：球員分組練出手，沒有坐在場邊休息；jump-ball circle：兩組在籃下輪流練上籃，不是在圓圈內跳球。"
+    },
+    "cloze": {
+      "sentence": "Milo went to the back of the ___ after his turn, waiting to practice another close-range running shot.",
+      "translation": "米洛練完一次上籃後回到隊伍最後面，等著再跑進籃下練一次。",
+      "reason": "free-throw line：米洛在等下一次跑動上籃，不是站在線上罰球；bench：米洛回到練習隊伍排隊，不是坐板凳；jump-ball circle：米洛等的是下一次上籃練習，不是等裁判拋球。"
+    },
+    "other": [
+      [
+        "free-throw line",
+        "罰球線"
+      ],
+      [
+        "bench",
+        "球員席"
+      ],
+      [
+        "jump-ball circle",
+        "跳球圈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "set shot:basketball-play-and-court",
+    "id": "set-shot-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "For the demonstration, Bea kept both feet on the floor from start to release and made a ___.",
+      "translation": "示範時，小貝從準備到出手都沒讓腳離開地面，站定不跳就把球投進。",
+      "reason": "jump shot：小貝雙腳沒有離地；dunk：她雙腳踩地投球，不是把球直接扣進籃框；bounce pass：她投進的是籃框，沒有讓球彈向隊友。"
+    },
+    "cloze": {
+      "sentence": "Unlike her airborne shots in the earlier drill, Kim took a ___ with her shoes flat on the court the whole time.",
+      "translation": "和剛才的跳投不同，小金這次雙腳一直踩在球場地板上，站定投籃。",
+      "reason": "jump shot：小金這次沒跳，和前面的跳投不同；dunk：她站定出手，不是跳起把球扣進去；bounce pass：小金把球投向籃框，不是在地板反彈傳球。"
+    },
+    "other": [
+      [
+        "jump shot",
+        "跳投"
+      ],
+      [
+        "dunk",
+        "灌籃"
+      ],
+      [
+        "bounce pass",
+        "地板傳球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "practice jersey:basketball-play-and-court",
+    "id": "practice-jersey-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "The coach tossed a plain ___ to the new player so she could join the afternoon scrimmage.",
+      "translation": "教練扔給新球員一件素色練習球衣，好讓她加入下午的隊內對抗練習。",
+      "reason": "team scarf：她需要穿上能參加對抗練習的球衣，不是戴圍巾；formal uniform：重點是加入下午的隊內練習，不是出席正式場合；training whistle：教練給她的是可穿的練習球衣，不是發號施令的哨子。"
+    },
+    "cloze": {
+      "sentence": "Before the drill, we changed into a ___ in our assigned team color; our numbered uniforms stayed in our lockers.",
+      "translation": "練習前，我們換上分配顏色的練習球衣，印有球員號碼的比賽制服還放在置物櫃。",
+      "reason": "team scarf：換穿的是練習時用來區分隊伍的衣服，不是圍巾；formal uniform：正式球衣還在置物櫃，沒有換穿；training whistle：球員要穿上分隊顏色，哨子不能拿來穿。"
+    },
+    "other": [
+      [
+        "team scarf",
+        "球隊圍巾"
+      ],
+      [
+        "formal uniform",
+        "正式制服"
+      ],
+      [
+        "training whistle",
+        "訓練哨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "dead ball:basketball-play-and-court",
+    "id": "dead-ball-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "The referee blew the whistle for an out-of-bounds play, leaving a ___ until play could restart.",
+      "translation": "球出界後裁判吹哨，正式恢復比賽之前是死球。",
+      "reason": "live ball：裁判已因出界吹停比賽，不是活球；fast break：比賽已停，不是在球權轉換時快速進攻；legal shot：題目在說出界後的球狀態，不是在判投籃有效。"
+    },
+    "cloze": {
+      "sentence": "Though a player kept dribbling after the timeout whistle, it was a ___ and nothing he did counted as live play.",
+      "translation": "暫停哨響後，雖然有球員還在運球，但那已經是死球，他做的動作不算在比賽中。",
+      "reason": "live ball：哨響後的運球不算正式比賽動作；fast break：暫停已開始，不能發動正式快攻；legal shot：哨響後球員還在拍球，沒有可判定的正式出手。"
+    },
+    "other": [
+      [
+        "live ball",
+        "活球"
+      ],
+      [
+        "fast break",
+        "快攻"
+      ],
+      [
+        "legal shot",
+        "合法投籃"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  },
+  {
+    "senseId": "run the floor:basketball-play-and-court",
+    "id": "run-the-floor-basketball-play-and-court-20261217-2130",
+    "meaning": {
+      "sentence": "After the turnover, the coach told the wings to ___ and spread out before the other team recovered.",
+      "translation": "對手失誤後，教練要側翼球員趁對方還沒回防，快速跑往前場並拉開間距。",
+      "reason": "hold the ball：教練要快速推進並各跑一路，不是把球拿著等；call a timeout：教練要抓住轉換時機，不是讓比賽停下來；set a screen：教練要求往前場跑，不是先站定幫隊友擋人。"
+    },
+    "cloze": {
+      "sentence": "In transition drills, guards practice how to ___ from end to end without bunching up near the ball.",
+      "translation": "攻守轉換練習中，後衛會練習如何快速跑過整座球場，同時不全擠在球附近。",
+      "reason": "hold the ball：練習重點是整場跑動，不是抱住球不動；call a timeout：規定是跑遍全場，不是停下來集合；set a screen：重點是拉開間距快速前進，不是原地替隊友做掩護。"
+    },
+    "other": [
+      [
+        "hold the ball",
+        "把球拿住"
+      ],
+      [
+        "call a timeout",
+        "喊暫停"
+      ],
+      [
+        "set a screen",
+        "做掩護"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "718de8ce57ef63dfd550df1d7d89da9ca9540d24"
+    }
+  }
+]
