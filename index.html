@@ -83,8 +83,10 @@ header small{color:#506557;font-size:.83rem}nav button{color:var(--ink);border-c
 }
 </style></head><body><a class="skip-main" href="#app">跳至主要內容</a><header><strong>Campus English</strong><small>英文單字與情境練習</small><nav id="nav" aria-label="主要導航"></nav></header><main id="app" tabindex="-1"></main><script type="module">
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
-import {words, senseKey, contexts, questionCount, choicesFor} from './word-bank.js';
-import {withLegacyStudyExamples} from './legacy-study-examples.js';
+import {words as certifiedWords, senseKey, contexts, questionCount as certifiedQuestionCount, choicesFor} from './word-bank.js';
+import {withLegacyStudyExamples, incrementalEditorialRows} from './legacy-study-examples.js';
+const words = [...certifiedWords, ...incrementalEditorialRows];
+const questionCount = certifiedQuestionCount + incrementalEditorialRows.reduce((n,w)=>n+2*contexts(w).length,0);
 const levels=['Level 1','Level 2','Level 3','Level 4','Level 5','Level 6 + TOEIC','TOEFL + IELTS','SAT','Advanced'];
 const tabs=[['home','首頁'],['vocab','單字庫'],['practice','題庫'],['review','複習'],['profile','個人']];
 const entries=new Map(words.map(w=>[senseKey(w),w]));
