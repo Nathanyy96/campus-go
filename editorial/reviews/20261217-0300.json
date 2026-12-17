@@ -1,0 +1,700 @@
+{
+  "base": "c559b12cb4e2ee7f6cb867870c633d72dbbebf09",
+  "freeze": "2026-12-17T03:00:00Z",
+  "counts": [
+    {
+      "batch": "0100",
+      "entryCommit": "866a2f62d0274fd639530057d7ad150ca3987c4f",
+      "questionCommit": "144ba064a1536d3dfefd12a3628bcd176ddcf8cb",
+      "intake": 20,
+      "accepted": 19,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0300-01.json",
+        "editorial/questions/qa-approved-20261217-0300-01.json"
+      ]
+    },
+    {
+      "batch": "0130",
+      "entryCommit": "b5aab1e2753bfbf31c4369cbfe244dee169e8a8b",
+      "questionCommit": "e8a466eb8f6a197da299f0b57ce05036021f8edf",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0300-02.json",
+        "editorial/questions/qa-approved-20261217-0300-02.json"
+      ]
+    },
+    {
+      "batch": "0200",
+      "entryCommit": "92c7cb1184e689f135ff6331b087190bf29a6a3c",
+      "questionCommit": "80140f77e2a813f8000e07a5140d27151a4f1736",
+      "intake": 22,
+      "accepted": 21,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0300-03.json",
+        "editorial/questions/qa-approved-20261217-0300-03.json"
+      ]
+    },
+    {
+      "batch": "0230",
+      "entryCommit": "54356e392178161d987c04728d141d3802e4fafe",
+      "questionCommit": "d9e7dd295975f2375a4c2ee676fc9354703c67fb",
+      "intake": 21,
+      "accepted": 21,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0300-04.json",
+        "editorial/questions/qa-approved-20261217-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "booth map:community-fair-use",
+      "batch": "0100",
+      "questionId": "booth-map:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "位置圖顯示攤號與走道，不是時刻、收據或停車。"
+    },
+    {
+      "senseId": "marked as sold:community-fair-use",
+      "batch": "0100",
+      "questionId": "marked-as-sold:community-fair-use:q0100-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "marked as + 任何狀態是通用語法；sold 是商品狀態。適合作為 mark as 或商品介面例句，不需獨立再開一條。"
+    },
+    {
+      "senseId": "no cash accepted:community-fair-use",
+      "batch": "0100",
+      "questionId": "no-cash-accepted:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "付款原則是拒收任何現金，不是零錢要付剛好或拒刷卡。"
+    },
+    {
+      "senseId": "tap to pay:community-fair-use",
+      "batch": "0100",
+      "questionId": "tap-to-pay:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手錶／手機靠近感應機，不等於掃 QR 碼、簽名或插卡。"
+    },
+    {
+      "senseId": "table fee:community-fair-use",
+      "batch": "0100",
+      "questionId": "table-fee:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "攤商付費取得桌位，修正題幹並未說另有押金的解釋。"
+    },
+    {
+      "senseId": "payment terminal:community-fair-use",
+      "batch": "0100",
+      "questionId": "payment-terminal:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際處理電子付款的設備，不是標籤、集點卡或現金盒。"
+    },
+    {
+      "senseId": "trial size:community-fair-use",
+      "batch": "0100",
+      "questionId": "trial-size:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "少量供試用，不強行等同免費樣品或補充包。"
+    },
+    {
+      "senseId": "display sample:community-fair-use",
+      "batch": "0100",
+      "questionId": "display-sample:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "試用的是展示品，不表示以前已被人退貨。"
+    },
+    {
+      "senseId": "set up shop:community-fair-use",
+      "batch": "0100",
+      "questionId": "set-up-shop:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "開始在某處做生意，非搬住處或季節性停業。"
+    },
+    {
+      "senseId": "stall layout:community-fair-use",
+      "batch": "0100",
+      "questionId": "stall-layout:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "單一攤位內的陳設位置，不同於活動整體地址或攤位圖。"
+    },
+    {
+      "senseId": "no-show fee:community-fair-use",
+      "batch": "0100",
+      "questionId": "no-show-fee:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "維持預約卻沒出席，不是提早取消或服務費。"
+    },
+    {
+      "senseId": "wholesale order:community-fair-use",
+      "batch": "0100",
+      "questionId": "wholesale-order:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "為經銷與轉售下單；同業價是價格而非訂單。"
+    },
+    {
+      "senseId": "test batch:community-fair-use",
+      "batch": "0100",
+      "questionId": "test-batch:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "先試做、量產前評估，非最後出貨或固定訂購。"
+    },
+    {
+      "senseId": "weather hold:community-fair-use",
+      "batch": "0100",
+      "questionId": "weather-hold:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "因突發天候暫停、可復行，明確排除永久取消與預定中場。"
+    },
+    {
+      "senseId": "consignment split:community-fair-use",
+      "batch": "0100",
+      "questionId": "consignment-split:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "成交後才照比例分售款，不是買家的折扣或退款。"
+    },
+    {
+      "senseId": "trade price:community-fair-use",
+      "batch": "0100",
+      "questionId": "trade-price:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同業身分的供貨價格，不等同正在出清，也有別於批發訂單。"
+    },
+    {
+      "senseId": "end-of-day count:community-fair-use",
+      "batch": "0100",
+      "questionId": "end-of-day-count:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "結束時盤點實物，不是開攤檢核或銷量預測。"
+    },
+    {
+      "senseId": "weatherproof signage:community-fair-use",
+      "batch": "0100",
+      "questionId": "weatherproof-signage:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "耐風雨的是告示媒介，非紙本收據或價標；歷史如已有同義 weather-resistant signs 要去重。"
+    },
+    {
+      "senseId": "vendor rotation:community-fair-use",
+      "batch": "0100",
+      "questionId": "vendor-rotation:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主辦安排不同攤商使用同一位置，不是員工換班。"
+    },
+    {
+      "senseId": "folding display rack:community-fair-use",
+      "batch": "0100",
+      "questionId": "folding-display-rack:community-fair-use:q0100-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "展示用途和折收功能都明示，不是可折的一般收納袋。"
+    },
+    {
+      "senseId": "fabric glue:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "fabric-glue:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "knee patch:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "knee-patch:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "elbow patch:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "elbow-patch:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit leather patches are compatible with the definition and cloze."
+    },
+    {
+      "senseId": "extra button:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "extra-button:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "needle case:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "needle-case:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "cuff repair:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "cuff-repair:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "reinforce a seam:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "reinforce-a-seam:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Resewing is completed separately; the question tests strengthening the existing join."
+    },
+    {
+      "senseId": "press the seam flat:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "press-the-seam-flat:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "seat of the trousers:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "seat-of-the-trousers:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "seam tape:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "seam-tape:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Describe purpose-made, heat-bonded garment tape so ordinary waterproof packing tape is not a second answer."
+    },
+    {
+      "senseId": "alterations fitting:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "alterations-fitting:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Separate tailoring fit checks from repair, invoice, and a generic fabric appointment; possible archive relation to fitting appointment."
+    },
+    {
+      "senseId": "dart placement:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "dart-placement:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "seam pucker:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "seam-pucker:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "sleeve vent:clothing-mending-use",
+      "batch": "0130",
+      "questionId": "sleeve-vent:clothing-mending-use:q0130-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both examples and modes with three context reasons reviewed; tightened Taiwan wording or sense without changing IDs/options."
+    },
+    {
+      "senseId": "battery cover:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-01",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蓋住外部開口，托架仍存在；補 C 排除兩個物件同時遺失。"
+    },
+    {
+      "senseId": "outage map:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-02",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圖示位置不等於搶修時程；台灣語序調順。"
+    },
+    {
+      "senseId": "estimated restoration time:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-03",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確切標示的預估、不同於首次停電或承諾；修原例晚午後。"
+    },
+    {
+      "senseId": "battery level indicator:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-04",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "顯示剩餘電量不是燈光亮度；C 改可辨的百分比畫面，與格數區分。"
+    },
+    {
+      "senseId": "emergency lighting circuit:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-05",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辨認用途，未加入施工指示；C 譯明沿電路從電源看到燈。"
+    },
+    {
+      "senseId": "load shedding:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-06",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主動削減電力負載，不同於故障、恢復供電或不斷電的巡檢；C 已具總需求超過供應。"
+    },
+    {
+      "senseId": "voltage sag:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-07",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短暫下陷與完全中斷有別；補 C 電壓未歸零以排除瞬斷。"
+    },
+    {
+      "senseId": "rotating outage:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-08",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 rolling blackout 已教不同區輪流停電，先保留作別名，不增同義卡。"
+    },
+    {
+      "senseId": "critical load:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-09",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "針對用途分類的優先供電負載，不等同設備待機耗電。"
+    },
+    {
+      "senseId": "outage footprint:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-10",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "停電範圍與呈現範圍的 outage map 分開；M 加結束後逐日縮小並具圖示辨識。"
+    },
+    {
+      "senseId": "photoluminescent strip:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-11",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無電線也可能是電池 LED；M 排除任何電源並明示由先前照光蓄光。台灣用語採蓄光、反光。"
+    },
+    {
+      "senseId": "standby draw:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-12",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "文字按物理量修正：功率／電流不是未指時間的累積用電量；C 譯文改成功率。"
+    },
+    {
+      "senseId": "runtime estimate:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-13",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在電池供應的實際情境下剩餘續航預估，不是復電時間或充電時間；M 明示電池供電，排除插電開始充電的解讀。"
+    },
+    {
+      "senseId": "automatic transfer switch:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-14",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自動來源切換不是壓制突波或計量；口語譯避免機器擬人。"
+    },
+    {
+      "senseId": "magnetic work light:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-15",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "磁吸靠適合的導磁表面，不是所有金屬；明示無夾具無黏著。"
+    },
+    {
+      "senseId": "light the way:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-16",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "直接照亮行路跟清除障礙有別；與 feel your way 用觸覺相反。"
+    },
+    {
+      "senseId": "feel your way:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-17",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 換掉與 E 長例幾乎重複的走道摸椅背，改為沿欄杆摸索。"
+    },
+    {
+      "senseId": "tap light:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-18",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接按燈體；C 換裝置所在和取光動機，避免複述層板 E。"
+    },
+    {
+      "senseId": "battery tray:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-19",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "硬式可拆托架與開口蓋不同；C 用多槽托盤，M 明示先抽出托架再把它推回。"
+    },
+    {
+      "senseId": "restoration crew:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-20",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "搶修人員作業使電力恢復，不是只是巡勘；C 譯順。"
+    },
+    {
+      "senseId": "outage history:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-21",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "歷次記錄而非預報；中文時長改每次多久。"
+    },
+    {
+      "senseId": "crank flashlight:power-lighting-use",
+      "batch": "0200",
+      "questionId": "q-20261217-0200-22",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "某些手搖型含充電池；不用另裝電池比不用電池準確。C 補轉動確實發電而非調角度。"
+    },
+    {
+      "senseId": "paper airplane:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-01",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙飛機線索要有紙折的翼及手擲滑翔，否則紙船也可被擲出。"
+    },
+    {
+      "senseId": "construction paper:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-02",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "美勞厚色紙而不是半透明描圖紙；改中文語序。"
+    },
+    {
+      "senseId": "origami paper:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-03",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "為折紙裁好的方形紙與包裝紙不同；保留。"
+    },
+    {
+      "senseId": "dashed line:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-04",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短線段與點線區分清楚，中文補兩個常見稱法。"
+    },
+    {
+      "senseId": "folding diagram:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-05",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "步驟圖是照順序折紙而非只標位置，兩題確立。"
+    },
+    {
+      "senseId": "glue tab:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-06",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙模型舌片可以是插卡用途；題幹上膠則指 glue tab，中文版要說出名稱。"
+    },
+    {
+      "senseId": "score line:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-07",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "淺壓痕與標示線／穿孔不同；收斂中文。"
+    },
+    {
+      "senseId": "alignment mark:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-08",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 責任與透明蓋無關，修掉從 C 帶進來的例子。"
+    },
+    {
+      "senseId": "tuck under:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-09",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原句先填 tuck under 再接 handle，前置的受詞可保留，換 C 無需連續兩個 beneath / under。"
+    },
+    {
+      "senseId": "angle of attack:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-10",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "攻角取決於翼弦相對來流，不是機鼻角度；兩題分別量角及改變來流。"
+    },
+    {
+      "senseId": "mountain fold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-11",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從觀察側凸起，山摺與反摺未混淆。"
+    },
+    {
+      "senseId": "valley fold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-12",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從同一側看的凹摺不是平面上印著 V 型線，改清楚立體截面。"
+    },
+    {
+      "senseId": "reverse fold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-13",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都指定把既有摺線反向並改變尖端方向，不是單道山摺。"
+    },
+    {
+      "senseId": "squash fold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-14",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "先打開紙層再往下壓平；原題讓紙口袋自己打開、壓扁不自然。"
+    },
+    {
+      "senseId": "accordion fold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-15",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "摺痕方向正反交替且平行，不是紙條整條前後移。"
+    },
+    {
+      "senseId": "gatefold:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-16",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩片如門展開的是摺頁而非音樂專輯本身；精準改 album。"
+    },
+    {
+      "senseId": "crease pattern:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-17",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圖上平面配置不一定是方格網，改用 flat map of folds。"
+    },
+    {
+      "senseId": "origami:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-18",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "折紙作品而不是先聽／畫圖，兩題辨識充分。"
+    },
+    {
+      "senseId": "pop-up card:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-19",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "平伏的氣球隨卡片展開而立起來，修『兩半打開』中文。"
+    },
+    {
+      "senseId": "punch out:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-20",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "美勞壓出小形狀，與打孔後丟掉小圓片不同；例句可用造型打孔器。"
+    },
+    {
+      "senseId": "scalloped edge:paper-craft-use",
+      "batch": "0230",
+      "questionId": "q-20261217-0230-21",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一連串圓弧不是尖角鋸齒；用波浪圓弧更自然。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 77,
+  "accepted": 75,
+  "hold": 2,
+  "amended": 64,
+  "tiers": {
+    "beginner": 20,
+    "intermediate": 30,
+    "advanced": 25
+  },
+  "totals": {
+    "senses": 24537,
+    "heads": 21414,
+    "questions": 49562
+  }
+}

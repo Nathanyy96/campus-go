@@ -1,0 +1,674 @@
+[
+  {
+    "id": "q-20261217-0200-01",
+    "senseId": "battery cover:power-lighting-use",
+    "meaning": {
+      "sentence": "Nora hooked a thumbnail under the ___ and slid it off her remote, exposing two batteries.",
+      "translation": "諾拉用指甲勾住遙控器的電池蓋，將它滑開，露出兩顆電池。",
+      "reason": "線索：扣在遙控器背面並遮住兩顆電池。volume button：用來調音量，不能封住裝電池的開口。battery tray：托住電池，不是裝置外面扣上的蓋子。charging port：用來插充電線，不是蓋住電池的部件。"
+    },
+    "cloze": {
+      "sentence": "The batteries still sit in their tray, but the opening is exposed because the plastic ___ is missing.",
+      "translation": "電池仍放在托架裡，但塑膠電池蓋不見了，所以開口露在外面。",
+      "reason": "線索：托架還在，遺失的是外側蓋住開口的零件。volume button：不負責遮住電池開口。battery tray：題目明說托架仍在而且托著電池。charging port：插充電線的孔不會把電池開口蓋起來。"
+    },
+    "other": [
+      [
+        "volume button",
+        "音量鍵"
+      ],
+      [
+        "battery tray",
+        "電池托架"
+      ],
+      [
+        "charging port",
+        "充電孔"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-02",
+    "senseId": "outage map:power-lighting-use",
+    "meaning": {
+      "sentence": "Before crossing town, Mei checked the ___ to see which streets were marked as having no power.",
+      "translation": "美玲要穿過市區，出門前先看了停電分布圖，確認哪些街道停電。",
+      "reason": "線索：出門前看標出的停電街道。road atlas：顯示道路，不標示即時停電區塊。weather chart：顯示天氣，不顯示哪些街區沒電。repair schedule：列工作時間，不以地圖標示地點。"
+    },
+    "cloze": {
+      "sentence": "The utility's ___ uses blue shapes to show where each power cut is happening.",
+      "translation": "電力公司的停電分布圖以藍色區塊顯示各處停電的位置。",
+      "reason": "線索：藍色區塊標出停電地點。road atlas：顯示道路，不標示即時停電區塊。weather chart：顯示天氣，不顯示哪些街區沒電。repair schedule：列工作時間，不以地圖標示地點。"
+    },
+    "other": [
+      [
+        "road atlas",
+        "公路地圖冊"
+      ],
+      [
+        "weather chart",
+        "氣象圖"
+      ],
+      [
+        "repair schedule",
+        "搶修時程表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-03",
+    "senseId": "estimated restoration time:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ said 6 p.m., but the notice warned that power might return later.",
+      "translation": "公告上的預估復電時間是下午六點，但也提醒可能會更晚復電。",
+      "reason": "線索：下午六點是預估，不是承諾。original outage time：指何時開始停電，不是預計何時復電。repair ticket number：用來識別案件，不是時間預估。billing cutoff time：與帳務有關，不是電力服務恢復時間。"
+    },
+    "cloze": {
+      "sentence": "Before packing up the shop, Nina checked the ___ to see when the power company expected service to return.",
+      "translation": "收拾店面之前，妮娜查了預估復電時間，看電力公司預計何時恢復供電。",
+      "reason": "線索：店主想了解何時可能有電可用。original outage time：指何時開始停電，不是預計何時復電。repair ticket number：用來識別案件，不是時間預估。billing cutoff time：與帳務有關，不是電力服務恢復時間。"
+    },
+    "other": [
+      [
+        "original outage time",
+        "最初停電時間"
+      ],
+      [
+        "repair ticket number",
+        "報修單號"
+      ],
+      [
+        "billing cutoff time",
+        "帳務截止時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-04",
+    "senseId": "battery level indicator:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ went from three bars to two during the walk, although the lamp stayed on.",
+      "translation": "走路途中電量顯示從三格掉到兩格，但燈還亮著。",
+      "reason": "線索：一格一格顯示剩餘電量。power switch：切換開關，不顯示剩餘電量。brightness dial：控制燈光強弱，不反映電量。charging cable：傳輸電力，不是顯示電量的部件。"
+    },
+    "cloze": {
+      "sentence": "Ben read the 18 percent on the ___ to tell how much charge the lamp still had.",
+      "translation": "班看了電量顯示上的 18%，確認燈還剩多少電。",
+      "reason": "線索：想確認還剩多少電，不是改變亮度。power switch：切換開關，不顯示剩餘電量。brightness dial：控制燈光強弱，不反映電量。charging cable：傳輸電力，不是顯示電量的部件。"
+    },
+    "other": [
+      [
+        "power switch",
+        "電源開關"
+      ],
+      [
+        "brightness dial",
+        "亮度旋鈕"
+      ],
+      [
+        "charging cable",
+        "充電線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-05",
+    "senseId": "emergency lighting circuit:power-lighting-use",
+    "meaning": {
+      "sentence": "During the building test, only the lights connected to the ___ stayed on along the exit route.",
+      "translation": "大樓測試時，通往出口的路上，只有接在緊急照明電路上的燈保持亮著。",
+      "reason": "線索：測試時維持出口路線上的照明。doorbell circuit：供應門鈴，不負責出口照明。general outlet circuit：供應一般插座，不是緊急照明專用線路。fire alarm loop：傳遞火警訊號，不是供應燈具的電路。"
+    },
+    "cloze": {
+      "sentence": "The inspector traced the ___ from the backup supply to the lamps in both exit stairwells.",
+      "translation": "檢查員沿著緊急照明電路，從備用電源查到兩處出口樓梯間的燈。",
+      "reason": "線索：由備用電源供應兩座出口樓梯間的燈。doorbell circuit：供應門鈴，不負責出口照明。general outlet circuit：供應一般插座，不是緊急照明專用線路。fire alarm loop：傳遞火警訊號，不是供應燈具的電路。"
+    },
+    "other": [
+      [
+        "doorbell circuit",
+        "門鈴電路"
+      ],
+      [
+        "general outlet circuit",
+        "一般插座電路"
+      ],
+      [
+        "fire alarm loop",
+        "火警警報迴路"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-06",
+    "senseId": "load shedding:power-lighting-use",
+    "meaning": {
+      "sentence": "The utility cut power to selected areas on purpose; the report called this ___ rather than an equipment failure.",
+      "translation": "電力公司主動停止對部分地區供電；報告稱這是切除部分用電負載，不是設備故障。",
+      "reason": "線索：刻意停止供應部分區域，而非故障。power restoration：把電送回去，方向與切除負載相反。line inspection：只描述檢查線路，沒有主動減少用電。meter calibration：檢查量測準確度，不是處理供需缺口。"
+    },
+    "cloze": {
+      "sentence": "With demand above what the grid could serve, operators ordered ___ to reduce the amount of power being drawn.",
+      "translation": "用電需求超過電網可供應的量，調度人員下令切除部分負載，以降低用電量。",
+      "reason": "線索：供電不足，調度主動減少負載。power restoration：把電送回去，方向與切除負載相反。line inspection：只描述檢查線路，沒有主動減少用電。meter calibration：檢查量測準確度，不是處理供需缺口。"
+    },
+    "other": [
+      [
+        "power restoration",
+        "恢復供電"
+      ],
+      [
+        "line inspection",
+        "線路巡檢"
+      ],
+      [
+        "meter calibration",
+        "電表校正"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-07",
+    "senseId": "voltage sag:power-lighting-use",
+    "meaning": {
+      "sentence": "The event recorded as a ___ was a momentary drop in voltage; the supply did not fall to zero.",
+      "translation": "紀錄標為電壓下陷的事件是瞬間電壓下降，並未降到零。",
+      "reason": "線索：電壓一度下降，但未降到零。total outage：供電完全中斷，題中仍有電壓。voltage spike：是電壓向上跳，不是下陷。gradual load increase：描述用電負載，不是短暫電壓變化。"
+    },
+    "cloze": {
+      "sentence": "The lights dimmed without going out, and a meter recorded a brief ___: the voltage dropped from its usual level, stayed above zero, and returned to normal within a second.",
+      "translation": "燈光暗了一下但沒有熄滅。電表記下一次短暫的電壓下陷：電壓下降但沒有歸零，一秒內就恢復正常。",
+      "reason": "線索：不到一秒就恢復正常電壓。total outage：供電完全中斷，題中仍有電壓。voltage spike：是電壓向上跳，不是下陷。gradual load increase：描述用電負載，不是短暫電壓變化。"
+    },
+    "other": [
+      [
+        "total outage",
+        "完全停電"
+      ],
+      [
+        "voltage spike",
+        "電壓突升"
+      ],
+      [
+        "gradual load increase",
+        "負載逐漸增加"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-09",
+    "senseId": "critical load:power-lighting-use",
+    "meaning": {
+      "sentence": "The team treated the medicine fridge as a ___ but left the lobby TV off during the outage.",
+      "translation": "團隊把藥品冰箱列為優先維持供電的負載，停電期間則不開大廳電視。",
+      "reason": "線索：藥品冰箱優先，電視可先關掉。spare outlet：是可接用電設備的插座，不是需要優先供電的負載。average demand：是整體統計，不指某項優先設備。standby draw：是設備待機時的耗電，不是供電優先分類。"
+    },
+    "cloze": {
+      "sentence": "On the backup-power plan, each ___ was marked for priority power supply while nonessential devices could remain off.",
+      "translation": "備用電力計畫將每項關鍵負載標為優先供電，非必要設備則可暫時關閉。",
+      "reason": "線索：為停電時必須優先供電的設備分類。spare outlet：是可接用電設備的插座，不是需要優先供電的負載。average demand：是整體統計，不指某項優先設備。standby draw：是設備待機時的耗電，不是供電優先分類。"
+    },
+    "other": [
+      [
+        "spare outlet",
+        "備用插座"
+      ],
+      [
+        "average demand",
+        "平均用電需求"
+      ],
+      [
+        "standby draw",
+        "待機耗電"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-10",
+    "senseId": "outage footprint:power-lighting-use",
+    "meaning": {
+      "sentence": "The report overlaid the areas without electricity on a map to show how the ___ shrank as neighborhoods outside the city got their power back.",
+      "translation": "報告在地圖上標出沒電的地區，說明市外社區陸續復電後，停電範圍如何縮小。",
+      "reason": "線索：比較停電影響跨出市界多遠。outage duration：描述停電多久，不能描述地理帶狀範圍。utility service zone：是平常供電轄區，不等於這次停電所及範圍。repair backlog：描述待完成的工作，不是停電所及的地區。"
+    },
+    "cloze": {
+      "sentence": "The post-storm report described the ___ as a narrow band covering villages along the valley.",
+      "translation": "風暴後的報告說，停電範圍是一條狹長地帶，涵蓋山谷沿線的村落。",
+      "reason": "線索：山谷沿線受影響的地區連成狹長帶。outage duration：描述停電多久，不能描述地理帶狀範圍。utility service zone：是平常供電轄區，不等於這次停電所及範圍。repair backlog：描述待完成的工作，不是停電所及的地區。"
+    },
+    "other": [
+      [
+        "outage duration",
+        "停電時長"
+      ],
+      [
+        "utility service zone",
+        "電力公司供電區"
+      ],
+      [
+        "repair backlog",
+        "待處理的搶修案件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-11",
+    "senseId": "photoluminescent strip:power-lighting-use",
+    "meaning": {
+      "sentence": "After the theater lights went out, the ___ on the step glowed with energy from the earlier lighting; it had neither wires nor a battery.",
+      "translation": "劇院關燈後，階梯上的蓄光標示帶靠先前吸收的光繼續發亮，沒有接線，也沒有電池。",
+      "reason": "線索：沒有接電線，關燈後仍有微光。retroreflective strip：須有光照才反射，不會儲光後自行發亮。powered LED strip：靠電力發光，不是先吸收室內光。rubber grip strip：提供摩擦力，不以吸光後發亮作標示。"
+    },
+    "cloze": {
+      "sentence": "The border by the exit absorbs light when the room is lit and gives off a faint glow later because it is a ___.",
+      "translation": "出口旁的標帶在室內照明時吸收光線，之後會發出微光，因為它是蓄光標示帶。",
+      "reason": "線索：有照明時吸收光能，變暗後才發出微光。retroreflective strip：須有光照才反射，不會儲光後自行發亮。powered LED strip：靠電力發光，不是先吸收室內光。rubber grip strip：提供摩擦力，不以吸光後發亮作標示。"
+    },
+    "other": [
+      [
+        "retroreflective strip",
+        "反光條"
+      ],
+      [
+        "powered LED strip",
+        "通電的 LED 燈條"
+      ],
+      [
+        "rubber grip strip",
+        "橡膠防滑條"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-12",
+    "senseId": "standby draw:power-lighting-use",
+    "meaning": {
+      "sentence": "The plug-in meter detected a small ___ even with the player inactive and its screen dark.",
+      "translation": "播放器沒在運作、螢幕也沒亮時，插座電表仍測到少量待機耗電。",
+      "reason": "線索：播放器未使用，仍有少量用電。peak output：指最大輸出，不是停止運作時的用電。battery capacity：指能儲多少電，不是待機時耗多少電。startup surge：發生在啟動瞬間，不是保持待機時。"
+    },
+    "cloze": {
+      "sentence": "To measure the speaker's ___, the reviewer left it plugged in but inactive and recorded the power it still used.",
+      "translation": "為了測量喇叭的待機功耗，評測人員讓它插著電但不播放，記錄此時仍消耗多少功率。",
+      "reason": "線索：喇叭插電但未播放時的耗電量。peak output：指最大輸出，不是停止運作時的用電。battery capacity：指能儲多少電，不是待機時耗多少電。startup surge：發生在啟動瞬間，不是保持待機時。"
+    },
+    "other": [
+      [
+        "peak output",
+        "最大輸出"
+      ],
+      [
+        "battery capacity",
+        "電池容量"
+      ],
+      [
+        "startup surge",
+        "啟動突波"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-13",
+    "senseId": "runtime estimate:power-lighting-use",
+    "meaning": {
+      "sentence": "The half-charged battery was already powering one lamp. Once Uma plugged a second lamp into the battery, its ___ dropped to 45 minutes.",
+      "translation": "這顆電池剩一半電，原本只供一盞燈。烏瑪把第二盞燈也接上電池後，預估可運作時間就降到四十五分鐘。",
+      "reason": "線索：多插一盞燈後，顯示剩下四十五分鐘。charging time：指要充多久，不是還能用多久。estimated restoration time：指外部供電預計何時恢復，不是設備續航。purchase date：指買入日期，無法表示目前剩餘運作時間。"
+    },
+    "cloze": {
+      "sentence": "The ___ answered our question about the cooler: how much longer would the battery last at its current setting?",
+      "translation": "預估可運作時間回答了我們對冷藏箱的疑問：以目前設定，電池還能撐多久？",
+      "reason": "線索：預估目前設定下能讓冷藏箱繼續運轉多久。charging time：指要充多久，不是還能用多久。estimated restoration time：指外部供電預計何時恢復，不是設備續航。purchase date：指買入日期，無法表示目前剩餘運作時間。"
+    },
+    "other": [
+      [
+        "charging time",
+        "充電所需時間"
+      ],
+      [
+        "estimated restoration time",
+        "預估復電時間"
+      ],
+      [
+        "purchase date",
+        "購買日期"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-14",
+    "senseId": "automatic transfer switch:power-lighting-use",
+    "meaning": {
+      "sentence": "The generator was ready, but it was the ___ that moved the building over to the backup supply without anyone operating a lever.",
+      "translation": "發電機已經備妥；不用人員操作，就能把大樓的供電切到備用電源的是自動切換開關。",
+      "reason": "線索：不用人扳把手就改用備用電源。manual changeover switch：要有人切換，與題目強調自行切換不同。surge protector：主要抑制突波，不選擇供電來源。power meter：量測用電，不切換供電來源。"
+    },
+    "cloze": {
+      "sentence": "The electrician pointed to the ___, which selects the backup source by itself when the normal supply fails.",
+      "translation": "電工指著自動切換開關，說一般電源中斷時，它會自行選用備用電源。",
+      "reason": "線索：正常供電失效時自行選用備用來源。manual changeover switch：要有人切換，與題目強調自行切換不同。surge protector：主要抑制突波，不選擇供電來源。power meter：量測用電，不切換供電來源。"
+    },
+    "other": [
+      [
+        "manual changeover switch",
+        "手動切換開關"
+      ],
+      [
+        "surge protector",
+        "突波保護器"
+      ],
+      [
+        "power meter",
+        "電表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-15",
+    "senseId": "magnetic work light:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ clung to the steel cabinet by its magnetic base, without a clip or adhesive, and lit the screws near the floor.",
+      "translation": "磁吸工作燈沒用夾子就固定在鋼製工具櫃上，照亮靠近地面的螺絲。",
+      "reason": "線索：沒有用夾子卻可固定在鋼櫃上。headlamp：戴在頭上，不靠燈座吸住鋼材。floor lamp：放在地面，不用磁力固定。clamp light：用夾具夾住物體，不是磁力吸附。"
+    },
+    "cloze": {
+      "sentence": "Paz chose a ___ because its base would stick to the steel beam while she worked with both hands.",
+      "translation": "帕絲選了磁吸工作燈，因為燈座可吸在鋼樑上，她就能用雙手工作。",
+      "reason": "線索：燈座吸在鋼樑上，可騰出雙手。headlamp：戴在頭上，不靠燈座吸住鋼材。floor lamp：放在地面，不用磁力固定。clamp light：用夾具夾住物體，不是磁力吸附。"
+    },
+    "other": [
+      [
+        "headlamp",
+        "頭燈"
+      ],
+      [
+        "floor lamp",
+        "立燈"
+      ],
+      [
+        "clamp light",
+        "夾燈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-16",
+    "senseId": "light the way:power-lighting-use",
+    "meaning": {
+      "sentence": "Rui held up the lamp to ___ as everyone stepped off the dark porch.",
+      "translation": "大家從昏暗的門廊走下來時，睿舉起燈照亮前面的路。",
+      "reason": "線索：舉起燈讓大家看見門廊前的路。clear the way：指排除障礙，不是把路面照亮。light up the room：題中的光照在行進路線上，不是整個房間。block the way：會阻礙通行，與帶大家走安全路徑的目的相反。"
+    },
+    "cloze": {
+      "sentence": "We asked Tessa to walk first and use her flashlight to ___ through the unlit passage.",
+      "translation": "我們請泰莎走在前面，用手電筒照亮沒開燈的通道。",
+      "reason": "線索：用手電筒照亮沒開燈的通道。clear the way：指排除障礙，不是把路面照亮。light up the room：題中的光照在行進路線上，不是整個房間。block the way：會阻礙通行，與帶大家走安全路徑的目的相反。"
+    },
+    "other": [
+      [
+        "clear the way",
+        "清出通道"
+      ],
+      [
+        "light up the room",
+        "照亮房間"
+      ],
+      [
+        "block the way",
+        "擋住去路"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-17",
+    "senseId": "feel your way:power-lighting-use",
+    "meaning": {
+      "sentence": "With no light, you can ___ along the wall by keeping your fingertips against it.",
+      "translation": "沒有照明時，你可以把指尖貼著牆，一邊摸一邊走。",
+      "reason": "線索：眼睛看不清，就用指尖沿牆摸索。wave for help：是向別人示意，不是用手沿著表面摸索。lose your way：指不知道方向，不是靠觸覺往前。walk in circles：是繞著走，題中是沿牆或椅背一步步向前。"
+    },
+    "cloze": {
+      "sentence": "The shed was unlit, so I had to ___ to the side door by keeping one hand on the railing.",
+      "translation": "棚屋裡沒有燈，我只好扶著欄杆一路摸索到側門。",
+      "reason": "線索：在暗處靠手沿著欄杆摸索前進。wave for help：手用來摸欄杆，不是揮手求助。lose your way：靠欄杆找得到側門，不是在說迷失方向。walk in circles：是一路沿欄杆走向門口，不是繞圈。"
+    },
+    "other": [
+      [
+        "wave for help",
+        "揮手求助"
+      ],
+      [
+        "lose your way",
+        "迷路"
+      ],
+      [
+        "walk in circles",
+        "原地繞圈"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-18",
+    "senseId": "tap light:power-lighting-use",
+    "meaning": {
+      "sentence": "There was no wall switch: Bo pressed the front of the ___ and the little lamp turned on.",
+      "translation": "牆上沒有開關，柏按了一下按壓式小燈的正面，小燈就亮了。",
+      "reason": "線索：按燈的正面就能點亮。plug timer：依時間控制供電，不是按燈面啟動的小燈。night-light sensor：靠感測控制，並非整盞可按壓的小燈。wall switch：題目說不需要伸手找開關，直接按燈面。"
+    },
+    "cloze": {
+      "sentence": "To read the menu during a blackout, the server pressed the front of a battery-powered ___ to turn it on, without using any separate switch.",
+      "translation": "停電時，店員為了看清楚菜單，直接按了電池式小燈的燈面來開燈，不用另外找開關。",
+      "reason": "線索：按燈面取代伸手找另一個開關。plug timer：依時間控制供電，不是按燈面啟動的小燈。night-light sensor：靠感測控制，並非整盞可按壓的小燈。wall switch：題目說不需要伸手找開關，直接按燈面。"
+    },
+    "other": [
+      [
+        "plug timer",
+        "插座定時器"
+      ],
+      [
+        "night-light sensor",
+        "小夜燈感測器"
+      ],
+      [
+        "wall switch",
+        "牆壁開關"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-19",
+    "senseId": "battery tray:power-lighting-use",
+    "meaning": {
+      "sentence": "Lina pulled the narrow ___ out of the recorder, put both cells into its slots, and slid the whole holder back into the device.",
+      "translation": "莉娜從錄音機抽出狹長的電池托架，把兩顆電池放進槽裡，再把整個托架推回錄音機。",
+      "reason": "線索：零件上的槽位托住兩顆電池。battery cover：封住開口，但題中部件有放電池的槽位。power adapter：轉換或接通外部電源，不是托住電池的部件。storage pouch：用來收納，不是推進裝置的硬式托架。"
+    },
+    "cloze": {
+      "sentence": "He placed each battery in its slot on the removable ___, then pushed the holder into the toy.",
+      "translation": "他把每顆電池放進可拆式電池托架的槽裡，再把托架推進玩具。",
+      "reason": "線索：先把電池放進槽位，再將整個托架推入玩具。battery cover：封住開口，但題中部件有放電池的槽位。power adapter：轉換或接通外部電源，不是托住電池的部件。storage pouch：用來收納，不是推進裝置的硬式托架。"
+    },
+    "other": [
+      [
+        "battery cover",
+        "電池蓋"
+      ],
+      [
+        "power adapter",
+        "電源轉接器"
+      ],
+      [
+        "storage pouch",
+        "收納袋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-20",
+    "senseId": "restoration crew:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ arrived in utility trucks and worked on the damaged lines until electricity returned.",
+      "translation": "搶修人員搭電力公司的工程車抵達，修理受損線路直到復電。",
+      "reason": "線索：修復線路，直到電力恢復。billing team：處理帳單，不負責修復線路。survey crew：量測或勘查地點，不是到場把電修回來。delivery crew：運送物品，不是電力搶修。"
+    },
+    "cloze": {
+      "sentence": "After the tree was removed, the utility sent a ___ to repair the broken connection and bring power back to the block.",
+      "translation": "樹移走後，電力公司派搶修人員修復斷掉的線路，讓這個街區復電。",
+      "reason": "線索：派人修好斷線，讓整個街區復電。billing team：處理帳單，不負責修復線路。survey crew：量測或勘查地點，不是到場把電修回來。delivery crew：運送物品，不是電力搶修。"
+    },
+    "other": [
+      [
+        "billing team",
+        "帳務團隊"
+      ],
+      [
+        "survey crew",
+        "測量小組"
+      ],
+      [
+        "delivery crew",
+        "送貨人員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-21",
+    "senseId": "outage history:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ listed the dates and lengths of three earlier power cuts at the same address.",
+      "translation": "停電紀錄列出同一地址過去三次停電的日期，以及每次停了多久。",
+      "reason": "線索：列出同一地址以前停電的日期和時長。power forecast：面向未來，不列過去停電。meter reading：記錄當下或累積用電量，不是停電事件次數。maintenance checklist：列出要檢查的項目，不是歷次停電。"
+    },
+    "cloze": {
+      "sentence": "To learn how often the building had lost power last year, the manager requested its ___.",
+      "translation": "經理想知道這棟大樓去年停電多少次，因此調閱了停電紀錄。",
+      "reason": "線索：回查大樓一年內曾停電幾次。power forecast：面向未來，不列過去停電。meter reading：記錄當下或累積用電量，不是停電事件次數。maintenance checklist：列出要檢查的項目，不是歷次停電。"
+    },
+    "other": [
+      [
+        "power forecast",
+        "供電預測"
+      ],
+      [
+        "meter reading",
+        "電表讀數"
+      ],
+      [
+        "maintenance checklist",
+        "維護檢查表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  },
+  {
+    "id": "q-20261217-0200-22",
+    "senseId": "crank flashlight:power-lighting-use",
+    "meaning": {
+      "sentence": "The ___ did not need replaceable batteries; turning its fold-out handle provided the power for the beam.",
+      "translation": "手搖手電筒不用另外裝電池；轉動可折疊的把手就能發電，讓手電筒亮起來。",
+      "reason": "線索：手動轉把手就能讓手電筒發光。solar lantern：靠太陽能充電，不靠旋轉把手供電。plug-in work light：依靠插座供電，題中是轉把手讓燈亮。battery-powered torch：靠電池，不是以手動轉動把手為特徵。"
+    },
+    "cloze": {
+      "sentence": "When the light went out, Vera spun the folding handle to generate electricity for the ___ and then read the label by its beam.",
+      "translation": "燈熄了之後，薇拉用折疊把手搖動發電，讓手電筒亮起來，再照著光讀標籤。",
+      "reason": "線索：搖了把手後用手電筒照著標籤看。solar lantern：靠太陽能充電，不靠旋轉把手供電。plug-in work light：依靠插座供電，題中是轉把手讓燈亮。battery-powered torch：靠電池，不是以手動轉動把手為特徵。"
+    },
+    "other": [
+      [
+        "solar lantern",
+        "太陽能提燈"
+      ],
+      [
+        "plug-in work light",
+        "插電式工作燈"
+      ],
+      [
+        "battery-powered torch",
+        "電池式手電筒"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92c7cb1184e689f135ff6331b087190bf29a6a3c"
+    }
+  }
+]
