@@ -1,0 +1,322 @@
+[
+  {
+    "id": "the-stacks:library-access-use:q0000-first",
+    "senseId": "the stacks:library-access-use",
+    "meaning": {
+      "sentence": "The librarian pointed me toward ___, where rows of numbered shelves held thousands of books.",
+      "translation": "館員指了指館藏書架區，那裡一排排有編號的書架放了上千本書。",
+      "reason": "the stacks 在這裡是「圖書館的館藏書架區」。rows of numbered shelves 指一整區用來排放館藏的書架。 其他選項：the circulation desk：辦借書的櫃台不是一排排館藏書架；the study carrels：是讓個人讀書的座位，不是放書的區域；the display cases：用來陳列特定物件，不是大量存放可按索書號找的館藏。"
+    },
+    "cloze": {
+      "sentence": "Instead of asking at the counter, I went straight into ___ to find the volume by its call number.",
+      "translation": "我沒有去櫃台問，而是直接走進館藏書架區，照索書號找那一冊。",
+      "reason": "the stacks 在這裡是「圖書館的館藏書架區」。進入書架區就能依索書號找到實體書。 其他選項：the circulation desk：題幹說沒有去櫃台辦理或詢問；the study carrels：個人座位是閱讀的位置，不是依索書號找書的位置；the display cases：展示櫃供觀看，不能在其中自行依索書號找一般館藏。"
+    },
+    "other": [
+      [
+        "the circulation desk",
+        "借還書櫃台"
+      ],
+      [
+        "the study carrels",
+        "獨立自習座位"
+      ],
+      [
+        "the display cases",
+        "展示櫃"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "library-kiosk:library-access-use:q0000-first",
+    "senseId": "library kiosk:library-access-use",
+    "meaning": {
+      "sentence": "The ___ had a touchscreen and let me scan my library card to check out books without a clerk.",
+      "translation": "圖書館的自助服務機有觸控螢幕，我可以掃借書證自行借書，不用找館員。",
+      "reason": "library kiosk 在這裡是「圖書館的自助服務機」。觸控螢幕、掃卡和自助借書都是自助服務機的功能。 其他選項：book cart：推車用來載書，不會驗卡辦借閱；reading lamp：閱讀燈提供照明，不能處理借閱；bulletin board：公告欄展示資訊，不是給讀者刷卡操作的機器。"
+    },
+    "cloze": {
+      "sentence": "When the circulation desk closed, I used the ___ near the lift to scan my card and check when the borrowed books were due.",
+      "translation": "借還書櫃台關閉後，我用電梯旁的圖書館自助服務機掃描借書證，查詢借來的書何時到期。",
+      "reason": "用自助機掃借書證並查借閱期限。其他選項：book cart：推車用來搬書，無法查借閱紀錄；reading lamp：閱讀燈只提供照明，不能掃借書證；bulletin board：公告欄不會讀取個別借閱帳號或顯示到期日。"
+    },
+    "other": [
+      [
+        "book cart",
+        "運書推車"
+      ],
+      [
+        "reading lamp",
+        "閱讀燈"
+      ],
+      [
+        "bulletin board",
+        "公告欄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "local-history-collection:library-access-use:q0000-first",
+    "senseId": "local history collection:library-access-use",
+    "meaning": {
+      "sentence": "The town's ___ includes donated school registers and photographs from the year its first bridge opened.",
+      "translation": "鎮上的地方史館藏收有民眾捐贈的學校登記簿，以及第一座橋通車那年的照片。",
+      "reason": "local history collection 在這裡是「地方史館藏」。本鎮早期學校名冊和橋梁照片都是地方歷史資料。 其他選項：travel brochure rack：旅遊手冊架陳列遊客資訊，不是保存舊名冊；new arrivals display：新書展示區以新書為主，不是收地方歷史原件；children's activity corner：兒童活動區用於親子活動，不是地方資料的典藏。"
+    },
+    "cloze": {
+      "sentence": "To find out what once stood on the empty lot, I searched the ___ for decades-old building permits and city planning records.",
+      "translation": "為了查出那塊空地以前蓋過什麼，我到地方史館藏翻查數十年前的建照和都市規劃紀錄。",
+      "reason": "這些是用來了解本地土地使用變遷的歷史紀錄。其他選項：travel brochure rack：旅遊手冊不保存數十年前的建照；new arrivals display：要看的不是新書，而是當地的舊公文；children's activity corner：兒童活動區並非典藏都市規劃文件的地方。"
+    },
+    "other": [
+      [
+        "travel brochure rack",
+        "旅遊手冊展示架"
+      ],
+      [
+        "new arrivals display",
+        "新書展示區"
+      ],
+      [
+        "children's activity corner",
+        "兒童活動區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "item-record:library-access-use:q0000-first",
+    "senseId": "item record:library-access-use",
+    "meaning": {
+      "sentence": "The ___ shows the barcode and missing pages for one physical copy, not for every copy of that edition.",
+      "translation": "單件館藏紀錄列出那一本實體書的條碼和缺頁，不是同版本每一本的狀況。",
+      "reason": "item record 在這裡是「單件館藏的資料紀錄」。one physical copy 表明是單冊專屬的紀錄。 其他選項：catalog search log：查詢紀錄只反映有人搜尋過什麼；author profile：作者資料不描述某一冊書的缺頁或條碼；edition description：版本說明描述同一版本共通的資訊，不是單冊狀況。"
+    },
+    "cloze": {
+      "sentence": "Two copies of the same edition sit side by side, but the ___ for copy 2 says it must be repaired.",
+      "translation": "兩本書的書名和出版日期相同，但第二本的單件館藏紀錄註明它需要修理。",
+      "reason": "item record 在這裡是「單件館藏的資料紀錄」。句中刻意區分第二本和同版的另一本，是單件層級。 其他選項：catalog search log：搜尋過這本書不等於記載某一冊待修；author profile：不是作者本人的資料；edition description：版本相同，但需修理的只有其中一冊。"
+    },
+    "other": [
+      [
+        "catalog search log",
+        "館藏查詢紀錄"
+      ],
+      [
+        "author profile",
+        "作者簡介"
+      ],
+      [
+        "edition description",
+        "版本說明"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "oversize-collection:library-access-use:q0000-first",
+    "senseId": "oversize collection:library-access-use",
+    "meaning": {
+      "sentence": "The ___ uses extra-wide shelving for map books that will not fit in a regular bookcase.",
+      "translation": "大型館藏資料專區用加寬的書架存放一般書架塞不下的地圖冊。",
+      "reason": "oversize collection 在這裡是「大型館藏資料專區」。按照實體尺寸另放，是這個專區的特徵。 其他選項：audio collection：有聲館藏依媒介分類，無法解釋加寬的書架；microfilm collection：縮微膠卷把材料縮小，和大型地圖冊正相反；paperback collection：平裝指裝訂方式，不表示需要寬架。"
+    },
+    "cloze": {
+      "sentence": "Even folded, the charts were too large for any ordinary shelf, so the librarian fetched them from the ___.",
+      "translation": "圖表摺起來還是太大，放不進一般書架，所以館員去大型資料專區取出那些圖表。",
+      "reason": "oversize collection 在這裡是「大型館藏資料專區」。尺寸大到一般書架不合適，需放在大型資料區。 其他選項：audio collection：這些是可攤開的圖表，不是聲音資料；microfilm collection：縮微膠卷需要用設備放大，不是比桌面寬的原尺寸圖表；paperback collection：未提到平裝書，分類線索是物件太大。"
+    },
+    "other": [
+      [
+        "audio collection",
+        "有聲資料館藏"
+      ],
+      [
+        "microfilm collection",
+        "縮微膠卷館藏"
+      ],
+      [
+        "paperback collection",
+        "平裝書館藏"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "collection-policy:library-access-use:q0000-first",
+    "senseId": "collection policy:library-access-use",
+    "meaning": {
+      "sentence": "The archive's ___ lists the kinds of diaries it will acquire and the conditions it sets for accepting donations.",
+      "translation": "檔案館的館藏政策列出會收哪些日記，以及收受捐贈的條件。",
+      "reason": "collection policy 在這裡是「館藏政策；決定如何建立和管理館藏的原則」。收什麼資料、何種捐贈會受理，都屬館藏政策。 其他選項：room booking policy：這不是借用房間的條件；staff dress code：規定工作服裝不能決定收哪一種日記；privacy policy：隱私政策處理個資及使用方式，不是決定收哪些資料。"
+    },
+    "cloze": {
+      "sentence": "Before I offered my aunt's recordings, I read the museum's ___ to see whether it collected interviews from outside the county.",
+      "translation": "我想把阿姨的訪談錄音捐給博物館，先看了它的館藏政策，確認館方會不會收藏在這個郡以外錄製的訪談。",
+      "reason": "collection policy 在這裡是「館藏政策；決定如何建立和管理館藏的原則」。查的是新材料能不能收到館裡。 其他選項：room booking policy：沒有預約場地或時間；staff dress code：沒有詢問職員該如何穿著；privacy policy：問題是館藏地理範圍，不是錄音個資如何被處理。"
+    },
+    "other": [
+      [
+        "room booking policy",
+        "場地借用規則"
+      ],
+      [
+        "staff dress code",
+        "職員服儀規定"
+      ],
+      [
+        "privacy policy",
+        "隱私權政策"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "withdrawn-from-circulation:library-access-use:q0000-first",
+    "senseId": "withdrawn from circulation:library-access-use",
+    "meaning": {
+      "sentence": "The damaged board game was ___: it was no longer part of the library's lending stock.",
+      "translation": "那套損壞的桌遊已退出外借館藏，不再是圖書館供人外借的物品。",
+      "reason": "withdrawn from circulation 在這裡是「已停止作為可借館藏流通」。no longer part of the lending stock 表示不只是暫時借不到。 其他選項：put on display：沒有把桌遊拿去展示的資訊，明說的是退出外借；sent out on loan：外借是館藏仍可借，只是別人現在借走；held for pickup：留給某人取件表示仍供借用。"
+    },
+    "cloze": {
+      "sentence": "Staff moved the broken DVD drives to storage and changed their catalog status to show that they had been ___ and could no longer be borrowed.",
+      "translation": "館員把壞掉的光碟機搬進儲藏室，更新館藏系統，註明這些機器已退出可外借館藏，不能再借。",
+      "reason": "機器正式移出可借館藏，放回庫房，並非仍在出借流程。其他選項：put on display：機器收進儲藏室，沒有拿來展示；sent out on loan：機器不會再借給讀者；held for pickup：沒有留給讀者取件，而是停止出借。"
+    },
+    "other": [
+      [
+        "put on display",
+        "拿去展示"
+      ],
+      [
+        "sent out on loan",
+        "已外借"
+      ],
+      [
+        "held for pickup",
+        "已保留等人來領"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "recall-notice:library-access-use:q0000-first",
+    "senseId": "recall notice:library-access-use",
+    "meaning": {
+      "sentence": "The library sent a ___, moving my return deadline from June 24 to June 12 because the book was needed sooner.",
+      "translation": "圖書館寄來提前還書通知，因為書得提早使用，把我的還書期限從 6 月 24 日改到 6 月 12 日。",
+      "reason": "recall notice 在這裡是「通知讀者提前歸還已借館藏的信件或訊息」。館方主動把原期限往前移，不是通知原期限已過。 其他選項：overdue reminder：逾期提醒是在既有期限過後提醒還書，並非改早日期；donation receipt：沒有捐贈或收款證明；pickup reminder：通知的是這本書要提早還，不是有書待領。"
+    },
+    "cloze": {
+      "sentence": "I received a ___ two weeks before my loan ended asking me to bring the record back early for another reader.",
+      "translation": "距離原定借期結束還有兩週，我就收到提前歸還通知：有其他讀者需要那張唱片，館方請我提早還回去。",
+      "reason": "recall notice 在這裡是「通知讀者提前歸還已借館藏的信件或訊息」。在借期未結束時要求提前返還，就是館藏召回。 其他選項：overdue reminder：原期限還沒到，不是逾期；donation receipt：讀者只是借唱片，並未捐出；pickup reminder：唱片在自己手上，館方現在要求歸還。"
+    },
+    "other": [
+      [
+        "overdue reminder",
+        "逾期提醒"
+      ],
+      [
+        "donation receipt",
+        "捐贈收據"
+      ],
+      [
+        "pickup reminder",
+        "取件提醒"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "readers-ticket:library-access-use:q0000-first",
+    "senseId": "reader's ticket:library-access-use",
+    "meaning": {
+      "sentence": "To consult original documents, visitors record their name and show a ___ issued for the archive's research room.",
+      "translation": "訪客要調閱原件，得先登記姓名，再出示可在檔案館閱覽室使用的閱覽證。",
+      "reason": "reader's ticket 在這裡是「檔案館或研究圖書館的閱覽證」。issued for the archive's research room，證件用途是進閱覽室調資料。 其他選項：parking permit：停車許可不授予檔案閱覽資格；exhibition ticket：展覽票只供入場看展，不是憑證調閱原件；printing voucher：列印券只用於設備或列印額度。"
+    },
+    "cloze": {
+      "sentence": "At the London archive, I applied for a ___ before asking the staff to bring census books to my desk.",
+      "translation": "在倫敦的檔案館，我先申請閱覽證，再請館員把人口普查簿送到我的閱覽桌。",
+      "reason": "reader's ticket 在這裡是「檔案館或研究圖書館的閱覽證」。申請證件後由館員送來原件，正是檔案館閱覽證的用途。 其他選項：parking permit：與停車位置無關；exhibition ticket：這是調閱人口普查原冊，不是買票看展；printing voucher：未提到要列印或影印。"
+    },
+    "other": [
+      [
+        "parking permit",
+        "停車許可證"
+      ],
+      [
+        "exhibition ticket",
+        "展覽門票"
+      ],
+      [
+        "printing voucher",
+        "列印兌換券"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  },
+  {
+    "id": "accession-register:library-access-use:q0000-first",
+    "senseId": "accession register:library-access-use",
+    "meaning": {
+      "sentence": "The first entry for each accepted photograph goes in the ___, with the date it joined the museum's permanent collection.",
+      "translation": "每張照片確定入藏後，館方會在入藏登錄簿上記下第一筆資料，以及納入永久館藏的日期。",
+      "reason": "accession register 在這裡是「逐件登錄新入藏物品的簿冊或紀錄」。題目在描述物件第一次正式進入永久館藏的登錄紀錄。 其他選項：visitor register：訪客簿記的是人員到館，不是新物件入藏；insurance inventory：保險清冊主要用來紀錄承保或估價資訊，不是首次入藏紀錄；loan schedule：外借排程記錄調度時段，沒有收錄物件進館的用途。"
+    },
+    "cloze": {
+      "sentence": "The curator needed the tools' original museum entry number and the year they were accepted, not their latest valuation, so she checked the ___.",
+      "translation": "策展人要查的是工具當年正式入藏的年份與原始登錄號，不是最新的估價，所以她查了入藏登錄簿。",
+      "reason": "accession register 在這裡是「逐件登錄新入藏物品的簿冊或紀錄」。入藏時配給的號碼與時間，可從入藏登錄找到。 其他選項：visitor register：訪客登記不會替館藏物件編登錄號；insurance inventory：查詢的不是保值、保單或估價記錄；loan schedule：沒有安排借出工具；問的是它何時正式入藏。"
+    },
+    "other": [
+      [
+        "visitor register",
+        "訪客登記簿"
+      ],
+      [
+        "insurance inventory",
+        "保險用清冊"
+      ],
+      [
+        "loan schedule",
+        "外借排程表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "3997f0fb879ed675ec28515798a0251303f561df"
+    }
+  }
+]

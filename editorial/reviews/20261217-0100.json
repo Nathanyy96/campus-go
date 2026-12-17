@@ -1,0 +1,565 @@
+{
+  "base": "e0971cc851d6e56085202a428f1f8e8e5a94a6f3",
+  "freeze": "2026-12-17T01:00:00Z",
+  "counts": [
+    {
+      "batch": "20261216-2300",
+      "entryCommit": "7ddcc3e2b468f8335a1a796c5e251abfc977fe8c",
+      "questionCommit": "48f39b02e7b4d3a6c65225a71af138c35ff7a847",
+      "intake": 16,
+      "accepted": 14,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0100-01.json",
+        "editorial/questions/qa-approved-20261217-0100-01.json"
+      ]
+    },
+    {
+      "batch": "20261216-2330",
+      "entryCommit": "002e9f83dbe9781fc2e4b2d15b7367efce5587de",
+      "questionCommit": "35cc788db69db6dc7c8116d1148fb170c6bd8229",
+      "intake": 14,
+      "accepted": 12,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0100-02.json",
+        "editorial/questions/qa-approved-20261217-0100-02.json"
+      ]
+    },
+    {
+      "batch": "20261217-0000",
+      "entryCommit": "3997f0fb879ed675ec28515798a0251303f561df",
+      "questionCommit": "92a60987dd2a4c623809a01e665b3526542d6647",
+      "intake": 12,
+      "accepted": 10,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0100-03.json",
+        "editorial/questions/qa-approved-20261217-0100-03.json"
+      ]
+    },
+    {
+      "batch": "20261217-0030",
+      "entryCommit": "9678d703e08abcbc9d6ae5111c9d3fb83747ce24",
+      "questionCommit": "435909c39ed1ce9540c45bb6802c8d94eed0f6c8",
+      "intake": 18,
+      "accepted": 16,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0100-04.json",
+        "editorial/questions/qa-approved-20261217-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "kite tail:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "kite-tail:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "尾巴是飄帶，骨架撐形、捲線器在手上，風箏線是連接之用。"
+    },
+    {
+      "senseId": "catch the wind:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "catch-the-wind:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "迎到風使帆鼓起或風箏起飛，和風推物體偏航不是同一作用。"
+    },
+    {
+      "senseId": "go slack:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "go-slack:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "繩子完整但沒張力，是狀態轉變而非繩子鬆弛的單一事物。"
+    },
+    {
+      "senseId": "steady breeze:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "steady-breeze:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "持續且風力相近，與間歇陣風相反。"
+    },
+    {
+      "senseId": "on-leash area:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "on-leash-area:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示仍可帶狗到草地且繫牽繩；去掉 an/to option cue。"
+    },
+    {
+      "senseId": "designated use:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "designated-use:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "告示規定的用途，不是居民實際使用、舊屋主或月費。"
+    },
+    {
+      "senseId": "veer off course:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "veer-off-course:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "車子急轉後仍繼續騎，排除遇阻就停或加速也可能。"
+    },
+    {
+      "senseId": "come in gusts:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "come-in-gusts:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "樹葉休止再移動，陣風同方向，排除變向或一路不停。"
+    },
+    {
+      "senseId": "left to one's own devices:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "left-to-one-s-own-devices:park-outing-use:q2300-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "慣用語可保留在詞庫候選，但題幹把 one’s 直接接到美紀和 we，填入不自然；適需代名詞映射，不改既定 ID。"
+    },
+    {
+      "senseId": "kite reel:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "kite-reel:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "轉動收放線的器具，和線、骨架、尾巴可明確辨認。"
+    },
+    {
+      "senseId": "field day:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "field-day:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "學校安排的戶外活動日是字面名詞義，與 have a field day 的慣用義不同；仍需跑同詞選項保護。"
+    },
+    {
+      "senseId": "tire swing:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "tire-swing:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "懸吊輪胎作能擺盪的座位，非輪胎內部或彈簧遊具。"
+    },
+    {
+      "senseId": "drift downwind:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "drift-downwind:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清楚指出物體朝風去的方向飄，而非只泛指自然跨過院子。"
+    },
+    {
+      "senseId": "break someone's fall:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "break-someone-s-fall:park-outing-use:q2300-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "慣用語可保留在詞庫候選，但本題要把 someone’s、person 和照應轉為指定對象或通用顯示法，不能把詞典式變數硬塞進原聲填空；先留待引擎／規格確認。"
+    },
+    {
+      "senseId": "batten down the hatches:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "batten-down-the-hatches:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "困難前主動準備，不是被動等候、收工或不顧風險。"
+    },
+    {
+      "senseId": "kite frame:park-outing-use",
+      "batch": "20261216-2300",
+      "questionId": "kite-frame:park-outing-use:q2300-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "骨架維持菱形，橫桿損壞後失去結構，與收線器和飄帶不同。"
+    },
+    {
+      "senseId": "game mat:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "game-mat:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "sand timer:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "sand-timer:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "between rounds:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "between-rounds:tabletop-club-use:q2330-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "可當 round 的自然例句，但只是 between 加可替換名詞，不新增獨立詞頭。"
+    },
+    {
+      "senseId": "the rub of the green:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "the-rub-of-the-green:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Keep familiar British sports idiom versus venue/tactics; do not restrict neutral idiom all uses to luck always positive."
+    },
+    {
+      "senseId": "open play:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "open-play:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "pass-and-play:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "pass-and-play:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "rules as written:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "rules-as-written:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Official printed rule contrasted explicitly with designer intent."
+    },
+    {
+      "senseId": "rules as intended:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "rules-as-intended:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Separate literal and intended rules even when both happen to yield the same answer."
+    },
+    {
+      "senseId": "late entry:tabletop-club-use",
+      "batch": "20261216-2330",
+      "questionId": "late-entry:tabletop-club-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicitly rule out a post-deadline waitlist request."
+    },
+    {
+      "senseId": "a starting hand:tabletop-rules-use",
+      "batch": "20261216-2330",
+      "questionId": "a-starting-hand:tabletop-rules-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A starting hand is actually received by the player, not merely any opening pile."
+    },
+    {
+      "senseId": "bonus points:tabletop-rules-use",
+      "batch": "20261216-2330",
+      "questionId": "bonus-points:tabletop-rules-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "a tiebreak rule:tabletop-rules-use",
+      "batch": "20261216-2330",
+      "questionId": "a-tiebreak-rule:tabletop-rules-use:q2330-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 tie-break 已教平手後決勝的賽制；tiebreak rule 可當搭配，不新增含冠詞的詞頭。"
+    },
+    {
+      "senseId": "a legal move:tabletop-rules-use",
+      "batch": "20261216-2330",
+      "questionId": "a-legal-move:tabletop-rules-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reviewed both examples and both modes with context-specific distractors; improved Taiwan Mandarin."
+    },
+    {
+      "senseId": "call the game:tabletop-rules-use",
+      "batch": "20261216-2330",
+      "questionId": "call-the-game:tabletop-rules-use:q2330-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Officials end play; not play-by-play commentary or waiting through a longer break."
+    },
+    {
+      "senseId": "the stacks:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "the-stacks:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "圖書館專有複數搭配，實體館藏書架而非櫃台或自習座；應歸 stack 既有館藏義如已存在。"
+    },
+    {
+      "senseId": "available for pickup:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "available-for-pickup:library-access-use:q0000-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與 20261210-1444 的 ready for pickup 在此同指已備妥可領；不重複新增首練。"
+    },
+    {
+      "senseId": "reserve a study room:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "reserve-a-study-room:library-access-use:q0000-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "reserve + a study room 是一般預約加房間種類的受詞替換；不單獨建義項，宜留在 reserve 的應用例句。"
+    },
+    {
+      "senseId": "library kiosk:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "library-kiosk:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自助機能掃借書證、處理借閱，與現場報到不同；現有 kiosk 已有圖書館借閱用途時應併回。"
+    },
+    {
+      "senseId": "local history collection:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "local-history-collection:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確按本地歷史目的建立的館藏；改口語並避免兩個街區照片例句過近。"
+    },
+    {
+      "senseId": "item record:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "item-record:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單件實體複本的紀錄，不是書名或版本層級；修複本用法，C 也明說出版版本。"
+    },
+    {
+      "senseId": "oversize collection:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "oversize-collection:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "oversize/oversized collection 同一義，合併為拼法變體不另分卡；C 加上摺好仍過大，才不能用一般書架。"
+    },
+    {
+      "senseId": "collection policy:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "collection-policy:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是館藏收錄管理範圍，不是資料隱私處理；修 donated recording 相關中譯。"
+    },
+    {
+      "senseId": "withdrawn from circulation:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "withdrawn-from-circulation:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 只排除保留等領取，還可能是展示或外借；明寫不再列作外借、存回庫房。"
+    },
+    {
+      "senseId": "recall notice:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "recall-notice:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "期限變提早，未到舊期限，不是逾期通知；C 重補提前還及讀者需要。"
+    },
+    {
+      "senseId": "reader's ticket:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "readers-ticket:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式常見檔案館閱覽證，不是一般付款入場券；說法不把證件核發範圍擴到所有圖書館。"
+    },
+    {
+      "senseId": "accession register:library-access-use",
+      "batch": "20261217-0000",
+      "questionId": "accession-register:library-access-use:q0000-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正式入藏時記年份和編號，不等於捐贈接件或保險清冊；加入 C 任務並非查估價的具體線索。"
+    },
+    {
+      "senseId": "speaker notes:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "speaker-notes:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "講者備註不是投影正文；紙本講義也可讓人私下讀取數字，改明示私用簡報控制畫面。"
+    },
+    {
+      "senseId": "audience view:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "audience-view:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "觀眾端與顯示私人倒數的講者端屬同一活動的兩種畫面；譯文縮短。"
+    },
+    {
+      "senseId": "slide cue:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "slide-cue:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "觸發換頁而非接棒發言；advance the projection 不是慣用指示，改 advance to the next slide。"
+    },
+    {
+      "senseId": "skip ahead:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "skip-ahead:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "必須從較早位置往第六章跳；補第三章，排除 go back。"
+    },
+    {
+      "senseId": "leave time for questions:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "leave-time-for-questions:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "留出會末問答時間不是實際接下提問；報告與午休時序均成立。"
+    },
+    {
+      "senseId": "field questions:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "field-questions:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "將現場接下和回應提問與先在行程中留時間分開；修樣本中文。"
+    },
+    {
+      "senseId": "park a question:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "park-a-question:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是暫擱可回來處理，非丟掉議題；去掉不存在的退款、等人回來和膠著的不定冠詞。"
+    },
+    {
+      "senseId": "read off the slides:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "read-off-the-slides:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題有講稿仍可能只瞄筆記或即興；明說他把背後投影片逐句念出。"
+    },
+    {
+      "senseId": "speaking order:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "speaking-order:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題列順序也可能是成績排名；補 everyone speaks in this order。"
+    },
+    {
+      "senseId": "time check:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "time-check:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "時間提示不是印著時間的投影片；補主持人報剩餘時間。"
+    },
+    {
+      "senseId": "backup deck:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "backup-deck:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整套可替代的備用簡報不同於配色或議程；一份『第二份完整投影片』拗口。"
+    },
+    {
+      "senseId": "handout version:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "handout-version:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "提供給與會者閱讀的是講義版，並非講者操作畫面；修『印下』。"
+    },
+    {
+      "senseId": "presenter handoff:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "presenter-handoff:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已實際移交麥克風與畫面，不是只排發言順序或擬定交接計畫；cloze 去冗語。"
+    },
+    {
+      "senseId": "stay on message:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "stay-on-message:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "圍繞既定核心訊息，不是只維持時程；第二題保留安全穿越的對外立場。"
+    },
+    {
+      "senseId": "share a single window:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "share-a-single-window:group-presentation-use:q0030-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "20261210-0314 的 share a window 已教只分享選定視窗；single 不另建詞頭。"
+    },
+    {
+      "senseId": "presentation slot:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "presentation-slot:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "單個講者可用的報告時段；要和泛指 slot 的既有教學重疊另外核對。"
+    },
+    {
+      "senseId": "prompt card:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "prompt-card:group-presentation-use:q0030-first",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "記關鍵字和提醒下一句是同類提示卡；避免『下一點』語序。"
+    },
+    {
+      "senseId": "talking points memo:group-presentation-use",
+      "batch": "20261217-0030",
+      "questionId": "talking-points-memo:group-presentation-use:q0030-first",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "核心是 talking point 的傳播用法，memo 是可替換文件名詞；先留待在同一詞頭補義。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "既有選項相容性待驗。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "第一人稱大寫顯示待驗。"
+    },
+    {
+      "senseId": "compatible / identification / usage / photo ID supplemental",
+      "reason": "目前尚未完成舊題相容性或同詞分組。"
+    }
+  ],
+  "intake": 60,
+  "accepted": 52,
+  "hold": 8,
+  "amended": 40,
+  "unchanged": 12,
+  "tiers": {
+    "beginner": 13,
+    "intermediate": 20,
+    "advanced": 19
+  },
+  "totals": {
+    "senses": 24462,
+    "heads": 21339,
+    "questions": 49412
+  }
+}
