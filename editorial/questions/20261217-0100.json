@@ -1,0 +1,642 @@
+[
+  {
+    "id": "booth-map:community-fair-use:q0100-first",
+    "senseId": "booth map:community-fair-use",
+    "meaning": {
+      "sentence": "The ___ shows that Lin's stall is number 18, just across the aisle from the soap seller.",
+      "translation": "攤位圖顯示小林在 18 號攤，就在賣肥皂的攤位正對面。",
+      "reason": "booth map 在這裡是「標出各攤位位置的圖」。同時標攤號和走道位置的是攤位圖。 其他選項：parking map：停車場地圖標車位，不是攤位；event timetable：時刻表只安排時間，不交代攤位在哪一側；vendor receipt：收據可記費用，不提供各攤位置。"
+    },
+    "cloze": {
+      "sentence": "I followed the ___ past the food stalls to reach the stand marked B7 near the stairs.",
+      "translation": "我照著攤位圖走過餐飲攤，找到樓梯旁標成 B7 的攤位。",
+      "reason": "booth map 在這裡是「標出各攤位位置的圖」。按走道和攤號找路需要標出攤位的圖。 其他選項：parking map：找的是室內攤號，不是停車格；event timetable：沒有看某個活動幾點開始；vendor receipt：付款紀錄不能用來判斷下一條走道該怎麼走。"
+    },
+    "other": [
+      [
+        "parking map",
+        "停車場地圖"
+      ],
+      [
+        "event timetable",
+        "活動時刻表"
+      ],
+      [
+        "vendor receipt",
+        "攤商收據"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "marked-as-sold:community-fair-use:q0100-first",
+    "senseId": "marked as sold:community-fair-use",
+    "meaning": {
+      "sentence": "The cabinet stayed on the floor until pickup, but it was ___ so nobody assumed it was still available.",
+      "translation": "櫃子在買家取貨前還擺在現場，但已經標示售出，就不會有人以為還能買。",
+      "reason": "marked as sold 在這裡是「已標示售出」。買家稍後取件表示已有人買走，標記讓其他人知道。 其他選項：listed for sale：列為待售表示仍能買；marked as damaged：沒有提到缺損；不能買是因為已有買家；tagged for repair：不是等人維修，而是等買家領回。"
+    },
+    "cloze": {
+      "sentence": "As soon as the customer paid for the chair, it was ___ and held behind the table for her to collect.",
+      "translation": "客人一付完椅子的錢，攤商就把它標示售出，放在桌後等她來拿。",
+      "reason": "marked as sold 在這裡是「已標示售出」。付款成交後貼上售出標示。 其他選項：listed for sale：這筆交易已完成，不是重新刊售；marked as damaged：沒有任何凹痕或破損的資訊；tagged for repair：留著是等付款的人取件，不是留給修理師傅。"
+    },
+    "other": [
+      [
+        "listed for sale",
+        "列為待售"
+      ],
+      [
+        "marked as damaged",
+        "標為有損傷"
+      ],
+      [
+        "tagged for repair",
+        "貼標待修"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "no-cash-accepted:community-fair-use:q0100-first",
+    "senseId": "no cash accepted:community-fair-use",
+    "meaning": {
+      "sentence": "The sign said “___,” so I put my banknotes away and paid by card.",
+      "translation": "告示寫著「不收現金」，我就把鈔票收起來，改刷卡。",
+      "reason": "no cash accepted 在這裡是「不收現金」。不能用紙鈔，卻可刷卡，表示不收現金。 其他選項：cash only：只收現金就不能改刷卡；exact change required：需要剛好的現金仍是用現金，不是改刷卡；no cards accepted：題幹明確說店家接受刷卡。"
+    },
+    "cloze": {
+      "sentence": "At the ticket counter, “___” meant that even the correct amount in coins would not be taken.",
+      "translation": "售票櫃台的「不收現金」表示，即使硬幣湊出的金額剛好也不會收。",
+      "reason": "no cash accepted 在這裡是「不收現金」。硬幣也是現金，金額對仍不能用。 其他選項：cash only：只收現金不會一概拒收現金；exact change required：剛好金額在這種告示下本可支付，題幹卻說不收；no cards accepted：不收卡片沒有排除顧客用硬幣。"
+    },
+    "other": [
+      [
+        "cash only",
+        "只收現金"
+      ],
+      [
+        "exact change required",
+        "請自備剛好的現金"
+      ],
+      [
+        "no cards accepted",
+        "不收卡片付款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "tap-to-pay:community-fair-use:q0100-first",
+    "senseId": "tap to pay:community-fair-use",
+    "meaning": {
+      "sentence": "The clerk said I could ___ by holding my phone near the reader without inserting anything.",
+      "translation": "店員說我只要把手機靠近讀卡機，不必插入任何東西，就能感應付款。",
+      "reason": "tap to pay 在這裡是「感應付款」。手機靠近感應區讓付款完成。 其他選項：insert my card：without inserting anything 排除了插卡；scan a QR code：沒有要用相機掃任何圖碼；sign the receipt：簽收據不是把手機靠近讀卡機的動作。"
+    },
+    "cloze": {
+      "sentence": "I selected the card on my watch, then moved it next to the contactless symbol to ___.",
+      "translation": "我在手錶上選好卡片，接著把手錶移到感應符號旁付款。",
+      "reason": "tap to pay 在這裡是「感應付款」。穿戴裝置靠近感應符號就是感應付款。 其他選項：insert my card：不需要把卡片插到任何插槽；scan a QR code：感應符號是放近的位置，不是要掃的 QR 碼；sign the receipt：付款是在終端機感應，不是在紙上簽名。"
+    },
+    "other": [
+      [
+        "insert my card",
+        "插入我的卡片"
+      ],
+      [
+        "scan a QR code",
+        "掃描 QR 碼"
+      ],
+      [
+        "sign the receipt",
+        "在收據上簽名"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "table-fee:community-fair-use:q0100-first",
+    "senseId": "table fee:community-fair-use",
+    "meaning": {
+      "sentence": "Every seller paid a ___ to rent one display table during the fair; visitors entered for free.",
+      "translation": "市集期間，每位賣家要繳桌位費租用展示桌；逛市集的人可以免費入場。",
+      "reason": "table fee 在這裡是「向活動主辦方繳的桌位費」。款項是賣家取得展售桌的租用費。 其他選項：ticket charge：訪客不用買入場票；delivery charge：沒有把商品送到誰家；table deposit：這筆是桌位租金，題幹另有先繳、符合條件才退的押金；這裡是租用桌位的費用。"
+    },
+    "cloze": {
+      "sentence": "The organizer said our ___ covered one display surface for the afternoon, but we would have to rent the chairs separately.",
+      "translation": "主辦方說，我們繳的桌位費含下午的一張展示桌，椅子則得另外租。",
+      "reason": "table fee 在這裡是「向活動主辦方繳的桌位費」。費用換來下午使用展示桌。 其他選項：ticket charge：沒有支付一般訪客的入場票；delivery charge：沒有約定配送物品；table deposit：是使用桌面的費用，不是活動結束要退還的款項。"
+    },
+    "other": [
+      [
+        "ticket charge",
+        "入場票費"
+      ],
+      [
+        "delivery charge",
+        "運送費"
+      ],
+      [
+        "table deposit",
+        "桌位押金"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "payment-terminal:community-fair-use:q0100-first",
+    "senseId": "payment terminal:community-fair-use",
+    "meaning": {
+      "sentence": "The ___ displayed “Approved” after I inserted my bank card and entered my PIN.",
+      "translation": "我插卡並輸入密碼後，付款終端機顯示「交易核准」。",
+      "reason": "payment terminal 在這裡是「付款終端機；店家用來刷卡或感應的設備」。可讀卡和出現交易結果的是付款終端機。 其他選項：price tag：價格標籤只顯示售價，沒有讀卡；cash box：現金盒裝鈔票和硬幣，不處理卡片密碼；loyalty stamp card：集點卡記消費點數，不核准付款。"
+    },
+    "cloze": {
+      "sentence": "We reconnected the ___ to Wi-Fi when it stopped sending electronic payment requests to the card processor.",
+      "translation": "付款機無法把電子付款請求傳給刷卡服務時，我們把它重新連上 Wi-Fi。",
+      "reason": "payment terminal 在這裡是「付款終端機；店家用來刷卡或感應的設備」。送出卡片交易並需要網路的是刷卡設備。 其他選項：price tag：標價卡不送出付款請求；cash box：裝現金不需要連線；loyalty stamp card：集點卡通常不向刷卡服務送出交易。"
+    },
+    "other": [
+      [
+        "price tag",
+        "價格標籤"
+      ],
+      [
+        "cash box",
+        "現金盒"
+      ],
+      [
+        "loyalty stamp card",
+        "集點卡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "trial-size:community-fair-use:q0100-first",
+    "senseId": "trial size:community-fair-use",
+    "meaning": {
+      "sentence": "I chose the ___ of the lotion because I wanted just enough for a few uses before committing to a full bottle.",
+      "translation": "我挑了乳液的試用小包裝，想先用幾次再決定要不要買整瓶。",
+      "reason": "trial size 在這裡是「試用小包裝」。買少量是為了先試用。 其他選項：family size：家庭包裝目的是裝較大量，不是試幾次；refill pouch：補充袋用來補充容器，不一定比較小；gift wrap：禮品包裝是外包裝，不代表減少乳液用量。"
+    },
+    "cloze": {
+      "sentence": "The coffee stall sold a ___ with enough beans for two cups, so I wouldn't have to buy a whole bag to taste them.",
+      "translation": "咖啡攤有賣只夠沖兩杯的試用小包，想試味道不用先買一整袋。",
+      "reason": "trial size 在這裡是「試用小包裝」。少量包裝讓客人先試。 其他選項：family size：家庭包裝主打較多份量，不是先沖兩杯來試味道；refill pouch：不是幫現有容器補充豆子；gift wrap：題目在說容量，不是送禮的包裝形式。"
+    },
+    "other": [
+      [
+        "family size",
+        "家庭大包裝"
+      ],
+      [
+        "refill pouch",
+        "補充袋"
+      ],
+      [
+        "gift wrap",
+        "禮品包裝"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "display-sample:community-fair-use:q0100-first",
+    "senseId": "display sample:community-fair-use",
+    "meaning": {
+      "sentence": "The seller let me handle the ___ at the front of the table to see how the folding toy worked, but sold me a new one in a box.",
+      "translation": "賣家讓我拿桌前的展示樣品試試摺疊玩具怎麼玩，賣給我的則是盒裝新品。",
+      "reason": "display sample 在這裡是「供展示或試看的樣品」。桌上那件是供人看和試，購買的是另一件。 其他選項：sealed spare：可拿起來操作的樣品不是封著的備品；packing insert：內襯是保護盒中物品，不是摺疊玩具本身；returned item：沒有說有人買過後退回。"
+    },
+    "cloze": {
+      "sentence": "The ___ lets shoppers test the zipper; all jackets that are for sale are still in sealed bags under the table.",
+      "translation": "展示樣品可以讓客人拉拉鍊試試看，桌下袋裝未開封的外套才是販售品。",
+      "reason": "display sample 在這裡是「供展示或試看的樣品」。這件是提供顧客體驗、不是架下待售的庫存。 其他選項：sealed spare：樣品已可試拉鍊，不是封存備品；packing insert：內襯不能示範衣服的拉鍊；returned item：沒有說它是顧客退貨。"
+    },
+    "other": [
+      [
+        "sealed spare",
+        "未拆封的備品"
+      ],
+      [
+        "packing insert",
+        "包裝內襯"
+      ],
+      [
+        "returned item",
+        "退回的商品"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "set-up-shop:community-fair-use:q0100-first",
+    "senseId": "set up shop:community-fair-use",
+    "meaning": {
+      "sentence": "On Sundays the bicycle mechanic likes to ___ at the market and start taking repair orders by eight.",
+      "translation": "星期天修車師會在市集開始營業，八點前就開放大家下單修腳踏車。",
+      "reason": "set up shop 在這裡是「開始營業；在某處開店或擺攤」。在市集建立工作點並開始接單。 其他選項：close for the season：start taking orders 表示開始，不是停業；move house：這是做生意的地點，不是搬住家；walk past the station：不只是經過，會留在市集接單。"
+    },
+    "cloze": {
+      "sentence": "After years of selling online, she decided to ___ in a tiny street-level space and open it to walk-in customers.",
+      "translation": "在網路上賣了好幾年後，她決定在一樓的小空間開店，開放客人直接上門。",
+      "reason": "set up shop 在這裡是「開始營業；在某處開店或擺攤」。從網路銷售轉為在實體空間營業。 其他選項：close for the season：open it to customers 是開門營業；move house：一樓空間拿來接待顧客，不是住家；walk past the station：這裡是開店的決定，不是走過車站。"
+    },
+    "other": [
+      [
+        "close for the season",
+        "本季停業"
+      ],
+      [
+        "move house",
+        "搬家"
+      ],
+      [
+        "walk past the station",
+        "走過車站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "stall-layout:community-fair-use:q0100-first",
+    "senseId": "stall layout:community-fair-use",
+    "meaning": {
+      "sentence": "We adjusted the ___ by moving the tray to the left and leaving room inside our booth for a second chair.",
+      "translation": "我們把托盤移到左邊，並在攤位內留出放第二張椅子的空間，調整了攤位配置。",
+      "reason": "stall layout 在這裡是「攤位內部的配置」。變動的是單一攤位裡設備的放法。 其他選項：market location：沒有移動整場市集；vendor roster：攤商名單並未增減；price list：沒有調整任何售價。"
+    },
+    "cloze": {
+      "sentence": "Our new ___ puts the checkout at the back of the booth and the display shelf right at its front.",
+      "translation": "新的攤位配置把結帳區放在攤位後方、展示架放在最前面。",
+      "reason": "stall layout 在這裡是「攤位內部的配置」。句子描述攤位內的兩個位置安排。 其他選項：market location：場地地址不是結帳桌的位置；vendor roster：不是列出哪幾家來擺攤；price list：不是列商品與售價。"
+    },
+    "other": [
+      [
+        "market location",
+        "市集地點"
+      ],
+      [
+        "vendor roster",
+        "攤商名冊"
+      ],
+      [
+        "price list",
+        "價目表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "no-show-fee:community-fair-use:q0100-first",
+    "senseId": "no-show fee:community-fair-use",
+    "meaning": {
+      "sentence": "I forgot my appointment and never arrived, so the studio charged a ___; I had not contacted them to cancel.",
+      "translation": "我忘了預約，當天沒去，也沒先聯絡取消，所以工作室收了未到場費。",
+      "reason": "no-show fee 在這裡是「預約後未到場而收取的費用」。沒有事先取消且人沒到，是未到場。 其他選項：early booking discount：折扣是減免費用，題目說被收費；service charge：未接受服務，因由未出席；advance cancellation fee：人沒有預先辦理取消。"
+    },
+    "cloze": {
+      "sentence": "The vendor kept the reservation but did not turn up at all, and the organizer billed the ___ stated in the contract.",
+      "translation": "這家攤商沒取消預約，當天也完全沒出現，主辦方就按合約收未到場費。",
+      "reason": "no-show fee 在這裡是「預約後未到場而收取的費用」。保留名額卻未到，符合未到場費。 其他選項：early booking discount：不是因提早預訂享折扣；service charge：付費理由是沒報到，而不是完成某項服務；advance cancellation fee：預約仍保留，沒有提前取消。"
+    },
+    "other": [
+      [
+        "early booking discount",
+        "早鳥折扣"
+      ],
+      [
+        "service charge",
+        "服務費"
+      ],
+      [
+        "advance cancellation fee",
+        "提前取消費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "wholesale-order:community-fair-use:q0100-first",
+    "senseId": "wholesale order:community-fair-use",
+    "meaning": {
+      "sentence": "To stock all three shops for resale, the owner placed a ___ for two hundred boxes.",
+      "translation": "店主為了讓三間店都能進貨轉售，批發訂了兩百盒。",
+      "reason": "wholesale order 在這裡是「批發訂單」。多間店進貨轉售是批發交易。 其他選項：personal gift order：不是個人送禮；delivery inquiry：placed 表示已下單，不只是問有沒有配送；product return：要增加庫存，不是退還貨物。"
+    },
+    "cloze": {
+      "sentence": "The manufacturer requires authorized resellers to buy at least fifty units in each ___.",
+      "translation": "製造商規定，認可的經銷商每筆批發訂單至少買五十件。",
+      "reason": "wholesale order 在這裡是「批發訂單」。對經銷商訂最低進貨量是批發訂單的特徵。 其他選項：personal gift order：有經銷與多件進貨，看不出個人送禮；delivery inquiry：最低買幾件是下單條件，不只是問運送；product return：buy 是買進，不是把貨退回去。"
+    },
+    "other": [
+      [
+        "personal gift order",
+        "個人送禮訂單"
+      ],
+      [
+        "delivery inquiry",
+        "配送詢問"
+      ],
+      [
+        "product return",
+        "商品退貨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "test-batch:community-fair-use:q0100-first",
+    "senseId": "test batch:community-fair-use",
+    "meaning": {
+      "sentence": "Before making a hundred bars, we made a ___ of six to see whether the soap kept its shape overnight.",
+      "translation": "做一百塊肥皂以前，我們先試做六塊，看看放一晚能不能維持形狀。",
+      "reason": "test batch 在這裡是「為了試做或測試而先製作的一批」。小量先做以測試成品表現。 其他選項：finished catalog：型錄是介紹資訊，不是六塊肥皂；final shipment：尚未開始正式大量製作，也不是最後出貨；standing order：沒有約定定期購買。"
+    },
+    "cloze": {
+      "sentence": "The team changed the dye after the ___ faded in sunlight, before committing to a full production run.",
+      "translation": "試做批次在日曬下褪色後，團隊換了染料，再決定要不要正式量產。",
+      "reason": "test batch 在這裡是「為了試做或測試而先製作的一批」。試做批用來發現量產前的問題。 其他選項：finished catalog：褪色的是試做產品，不是型錄；final shipment：正式生產還沒開始，不會已經最後出貨；standing order：不是固定下單，而是先試製。"
+    },
+    "other": [
+      [
+        "finished catalog",
+        "完成的產品型錄"
+      ],
+      [
+        "final shipment",
+        "最後一批出貨"
+      ],
+      [
+        "standing order",
+        "固定訂購"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "weather-hold:community-fair-use:q0100-first",
+    "senseId": "weather hold:community-fair-use",
+    "meaning": {
+      "sentence": "The contest went on a ___ because of lightning and resumed after the weather team gave the all-clear.",
+      "translation": "競賽因雷電而暫停，等負責監看天候的人說安全了，才重新開始。",
+      "reason": "weather hold 在這裡是「因天候而暫停，待狀況許可再恢復」。天氣造成的臨時暫停，安全後照常繼續。 其他選項：permanent cancellation：重新開始證明不是永久取消；planned intermission：休息不是預先排定的，而是雷電導致；ticket refund：沒有提到退票付款。"
+    },
+    "cloze": {
+      "sentence": "A short ___ paused the outdoor performance during the gusts, but everyone was invited to stay in the lobby until it could restart.",
+      "translation": "陣風吹來時，戶外表演因天候短暫暫停；主辦方請大家留在大廳，等可以繼續演出。",
+      "reason": "weather hold 在這裡是「因天候而暫停，待狀況許可再恢復」。暫停的原因是陣風，仍計畫恢復。 其他選項：permanent cancellation：主辦方請觀眾留下等復演；planned intermission：並非正常節目間的中場休息；ticket refund：沒有叫觀眾辦退款。"
+    },
+    "other": [
+      [
+        "permanent cancellation",
+        "永久取消"
+      ],
+      [
+        "planned intermission",
+        "預定中場休息"
+      ],
+      [
+        "ticket refund",
+        "票款退款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "consignment-split:community-fair-use:q0100-first",
+    "senseId": "consignment split:community-fair-use",
+    "meaning": {
+      "sentence": "The gallery keeps 35 percent of each painting sale and passes the rest to the artist under their ___.",
+      "translation": "按照約定的寄售分帳比例，畫廊每賣出一幅畫留三成半，其餘轉給畫家。",
+      "reason": "consignment split 在這裡是「寄售商品售出後，店家與寄售方的分帳比例」。售出後由畫廊和畫家分配售款。 其他選項：cash discount：沒說現金付款能打折；up-front rental charge：沒有事先支付場地租金；refund amount：這是成交後分收入，不是把錢退給買家。"
+    },
+    "cloze": {
+      "sentence": "The jeweler negotiated the ___ before leaving necklaces at the shop; the agreed percentages applied only when a piece sold.",
+      "translation": "珠寶設計師把項鍊留在店裡以前，先談妥寄售分帳比例，約定只有賣出時才按比例拿錢。",
+      "reason": "consignment split 在這裡是「寄售商品售出後，店家與寄售方的分帳比例」。物品先給店家代售，售出才依比例分帳。 其他選項：cash discount：折扣會改變買家付多少，不是賣家兩方分配；up-front rental charge：租金是先付，題目指售出後才算；refund amount：錢是分給店家和創作者，不是退給買家。"
+    },
+    "other": [
+      [
+        "cash discount",
+        "現金折扣"
+      ],
+      [
+        "up-front rental charge",
+        "預付租金"
+      ],
+      [
+        "refund amount",
+        "退款金額"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "trade-price:community-fair-use:q0100-first",
+    "senseId": "trade price:community-fair-use",
+    "meaning": {
+      "sentence": "The supplier quoted a ___ for registered retailers, lower than the amount shown to the public on the website.",
+      "translation": "供應商報給登記零售商的是同業價，比網站上公開給一般消費者的金額低。",
+      "reason": "trade price 在這裡是「賣給同業或經銷商的價格」。針對零售商供貨的價格不同於公開消費價。 其他選項：shelf price：貨架標價是一般客人看得到的價格；ticket total：題目對比的是價格資格，沒有結算整張單據；clearance price：沒有提到要清庫存，低價原因是買方是零售商。"
+    },
+    "cloze": {
+      "sentence": "I could only buy the paper at the ___ after showing that I was purchasing for my store, not for personal use.",
+      "translation": "我證明這批紙是替店裡採購，而不是自己用，才能拿到同業價。",
+      "reason": "trade price 在這裡是「賣給同業或經銷商的價格」。要有經銷或同業身分才有這個供貨價。 其他選項：shelf price：一般貨架標價毋須證明買家有商店；ticket total：不是查整張帳單應付多少；clearance price：折扣來自商業買方資格，不是特價出清。"
+    },
+    "other": [
+      [
+        "shelf price",
+        "貨架標價"
+      ],
+      [
+        "ticket total",
+        "單張交易總額"
+      ],
+      [
+        "clearance price",
+        "出清價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "end-of-day-count:community-fair-use:q0100-first",
+    "senseId": "end-of-day count:community-fair-use",
+    "meaning": {
+      "sentence": "During our ___ after closing, we tallied the candy left on the table and compared it with the morning's inventory.",
+      "translation": "收攤盤點時，我們數了桌上剩下的糖果，再和早上的庫存核對。",
+      "reason": "end-of-day count 在這裡是「一天結束時做的盤點」。店關了以後逐件確認剩貨。 其他選項：opening checklist：題幹說 after closing，不是開賣前；weekly forecast：數的是實物，不是預測；spot price check：沒有抽查售價。"
+    },
+    "cloze": {
+      "sentence": "The stall closed at six, and I stayed behind to finish the ___ of the unsold candles before packing them.",
+      "translation": "攤位六點收攤，我留下來把沒賣掉的蠟燭盤點完才打包。",
+      "reason": "end-of-day count 在這裡是「一天結束時做的盤點」。一天營業結束後清點未售商品。 其他選項：opening checklist：六點已收攤，不是開攤前準備；weekly forecast：不是預估下週銷量；spot price check：確認的是數量，不是標價是否正確。"
+    },
+    "other": [
+      [
+        "opening checklist",
+        "開店前檢查表"
+      ],
+      [
+        "weekly forecast",
+        "每週預估"
+      ],
+      [
+        "spot price check",
+        "抽查標價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "weatherproof-signage:community-fair-use:q0100-first",
+    "senseId": "weatherproof signage:community-fair-use",
+    "meaning": {
+      "sentence": "We put up ___ outside the gate so the directions remained legible through the rain.",
+      "translation": "我們在門外立了耐風雨標示，讓下雨時大家仍看得清指引。",
+      "reason": "weatherproof signage 在這裡是「能承受戶外風吹雨淋的標示」。放在室外的指路內容遇雨也要可讀。 其他選項：paper receipts：收據是交易憑證，不是告示；cloth table covers：桌巾覆蓋桌面，不能直接提供指路；temporary price stickers：價格貼紙非指路標示，也未必耐雨。"
+    },
+    "cloze": {
+      "sentence": "The park asked for ___ along the path, because the notices needed to survive several days of wind and showers.",
+      "translation": "公園要求在步道旁使用耐風雨標示，因為告示得撐過好幾天的風雨。",
+      "reason": "weatherproof signage 在這裡是「能承受戶外風吹雨淋的標示」。告示在戶外且要經得起多日天候。 其他選項：paper receipts：收據不負責讓路人讀公告；cloth table covers：桌巾不是告示媒介；temporary price stickers：臨時標價貼紙用途不符。"
+    },
+    "other": [
+      [
+        "paper receipts",
+        "紙本收據"
+      ],
+      [
+        "cloth table covers",
+        "布桌巾"
+      ],
+      [
+        "temporary price stickers",
+        "臨時價格貼紙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "vendor-rotation:community-fair-use:q0100-first",
+    "senseId": "vendor rotation:community-fair-use",
+    "meaning": {
+      "sentence": "The fair uses a ___ to give different sellers a turn at the corner booth each Saturday.",
+      "translation": "市集讓不同攤商輪流使用轉角攤位，每週六換一家。",
+      "reason": "vendor rotation 在這裡是「讓不同攤商輪流進駐的安排」。輪換的是不同賣家進同一攤位。 其他選項：customer queue：不是顧客排隊等待結帳；shift swap：沒有兩位員工交換班次；renewal deadline：不是最後哪天能續約。"
+    },
+    "cloze": {
+      "sentence": "Instead of offering the same two stalls to one business all month, we introduced a ___ with a different seller each weekend.",
+      "translation": "我們不再讓同一家店一整個月佔用兩個攤位，而是安排攤商輪流進駐，每個週末換一家。",
+      "reason": "vendor rotation 在這裡是「讓不同攤商輪流進駐的安排」。主辦方固定安排不同賣家輪替。 其他選項：customer queue：更換的是店家，不是來買東西的人；shift swap：不是同一組員工輪班；renewal deadline：沒有在說續約期限。"
+    },
+    "other": [
+      [
+        "customer queue",
+        "顧客排隊隊伍"
+      ],
+      [
+        "shift swap",
+        "交換班次"
+      ],
+      [
+        "renewal deadline",
+        "續約截止日"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  },
+  {
+    "id": "folding-display-rack:community-fair-use:q0100-first",
+    "senseId": "folding display rack:community-fair-use",
+    "meaning": {
+      "sentence": "We used a ___ that could hold rows of postcards when open but lie flat in the van when closed.",
+      "translation": "我們用的是可折疊的展示架，打開可放好幾排明信片，收起來就能平放進廂型車。",
+      "reason": "folding display rack 在這裡是「可折疊的展示架」。要能撐起展品，也能折平運走。 其他選項：wall-mounted shelf：壁掛層板裝在牆上，不可這樣開合收起；fixed counter：固定櫃台不能收平裝車；storage bag：收納袋裝東西，不會撐出成排的展示層。"
+    },
+    "cloze": {
+      "sentence": "After the bazaar, we folded the metal legs of the ___ and slid it under the car's back seat.",
+      "translation": "市集結束後，我們把折疊展示架的金屬腳收起來，再把它推進汽車後座底下。",
+      "reason": "folding display rack 在這裡是「可折疊的展示架」。架子有可折的支腳，收起後能放入小空間。 其他選項：wall-mounted shelf：壁掛式不靠可收的金屬腳站立；fixed counter：固定櫃台不是折腳帶走的架子；storage bag：收納袋本身沒有架腳。"
+    },
+    "other": [
+      [
+        "wall-mounted shelf",
+        "壁掛層板"
+      ],
+      [
+        "fixed counter",
+        "固定櫃台"
+      ],
+      [
+        "storage bag",
+        "收納袋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "866a2f62d0274fd639530057d7ad150ca3987c4f"
+    }
+  }
+]
