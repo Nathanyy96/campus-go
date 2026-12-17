@@ -1,0 +1,439 @@
+{
+  "base": "356c1e7b1f98cf436b9728ec90293cedacf15e30",
+  "freeze": "2026-12-17T09:00:00Z",
+  "counts": [
+    {
+      "batch": "0700",
+      "entryCommit": "66e9c95cf42869cc8d0e39da0dc4d1d3f98c7a76",
+      "questionCommit": "63c61a2ff536a642707ad74b8008a7386c8c1cd1",
+      "intake": 11,
+      "accepted": 8,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0900-01.json",
+        "editorial/questions/qa-approved-20261217-0900-01.json"
+      ]
+    },
+    {
+      "batch": "0730",
+      "entryCommit": "71b0f53c44bba63915762b230a09237979a19819",
+      "questionCommit": "c2bbd647c5e5c52bd59047c3ae8816fe120049f3",
+      "intake": 12,
+      "accepted": 11,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0900-02.json",
+        "editorial/questions/qa-approved-20261217-0900-02.json"
+      ]
+    },
+    {
+      "batch": "0800",
+      "entryCommit": "0240f4492f9547bb34f99fcc7db62db1e9f56291",
+      "questionCommit": "1de6964e2c775e428d3aca83de13cc247914261c",
+      "intake": 10,
+      "accepted": 10,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0900-03.json",
+        "editorial/questions/qa-approved-20261217-0900-03.json"
+      ]
+    },
+    {
+      "batch": "0830",
+      "entryCommit": "f9edb95565e9b3637c2ba2adb128ef46acfe4514",
+      "questionCommit": "9aa60526d81cc222bc4c4c7265e40683768df754",
+      "intake": 13,
+      "accepted": 11,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0900-04.json",
+        "editorial/questions/qa-approved-20261217-0900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "door bumper:window-and-door-use",
+      "batch": "0700",
+      "questionId": "door-bumper-window-and-door-use-20261217-0700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已核對上次核准 door buffer:main（QA Dec12 19:00）：同樣是貼於牆面、緩衝門把撞擊的軟墊，不是另一義。"
+    },
+    {
+      "senseId": "jam halfway:window-and-door-use",
+      "batch": "0700",
+      "questionId": "jam-halfway-window-and-door-use-20261217-0700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "jam + halfway + 方向是可自由組成的描述；應收為 jam「卡住」的搭配例句，而非固定詞。"
+    },
+    {
+      "senseId": "rain hood:window-and-door-use",
+      "batch": "0700",
+      "questionId": "rain-hood-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定在開口上方遮雨，與會開合的 vent flap 不同；核對 vent hood/weather hood 的既有義項。"
+    },
+    {
+      "senseId": "tip the sash inward:window-and-door-use",
+      "batch": "0700",
+      "questionId": "tip-the-sash-inward-window-and-door-use-20261217-0700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "窗扇內倒結構真實，但 tip + 受詞 + inward 為一般指令，窗扇只是場景；適合作為窗扇或 tilt-in window 的用法。"
+    },
+    {
+      "senseId": "vent flap:window-and-door-use",
+      "batch": "0700",
+      "questionId": "vent-flap-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "會依排風開合的擋片，和固定通風格柵、遮雨罩有別；若 damper flap/backdraft damper 已教相同部件，避免另立。"
+    },
+    {
+      "senseId": "loft hatch:window-and-door-use",
+      "batch": "0700",
+      "questionId": "loft-hatch-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補英式標示與開口義；若 attic hatch 已教同一物件，作地區別稱並留待合併。"
+    },
+    {
+      "senseId": "threshold seal:window-and-door-use",
+      "batch": "0700",
+      "questionId": "threshold-seal-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "固定在門檻而非附在門扇底側，與 door sweep 有可辨識界線。"
+    },
+    {
+      "senseId": "window well:window-and-door-use",
+      "batch": "0700",
+      "questionId": "window-well-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "挖在地下室窗外的空間，非屋頂採光井或窗台。"
+    },
+    {
+      "senseId": "glazing gasket:window-and-door-use",
+      "batch": "0700",
+      "questionId": "glazing-gasket-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "玻璃與框架間的橡膠密封件，不是用來固定玻璃的壓條；移除填空和長例句重複的縮條轉角。"
+    },
+    {
+      "senseId": "sash stop:window-and-door-use",
+      "batch": "0700",
+      "questionId": "sash-stop-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "物理限制開度的零件，不是吊繩、玻璃壓條或操作搖把。"
+    },
+    {
+      "senseId": "sill pan:window-and-door-use",
+      "batch": "0700",
+      "questionId": "sill-pan-window-and-door-use-20261217-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "窗框下的導水底盤，與窗井或其他配件不同。"
+    },
+    {
+      "senseId": "two to a bench:room-setup",
+      "batch": "0730",
+      "questionId": "two-to-a-bench-room-setup-20261217-0730",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "兩人改成三人、長椅改成桌都不改構式 to a 的意思；適合放在按座位分配的共用構式下，不另立單次人數搭配。"
+    },
+    {
+      "senseId": "chair leg cap:room-setup",
+      "batch": "0730",
+      "questionId": "chair-leg-cap-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "椅腳末端配件與椅背套、地磚可分；第二題排除同為橡膠材質的地板磚。"
+    },
+    {
+      "senseId": "draw names from a hat:room-setup",
+      "batch": "0730",
+      "questionId": "draw-names-from-a-hat-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是抽出姓名，不是投票或指派；修正英文 eyes closed 的主語搭配及紙條語序。"
+    },
+    {
+      "senseId": "fold in quarters:room-setup",
+      "batch": "0730",
+      "questionId": "fold-in-quarters-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "四個等分不是對摺一次；第一題明示只折不剪、保留紙張，兩題自然用「摺」。"
+    },
+    {
+      "senseId": "folding bench:room-setup",
+      "batch": "0730",
+      "questionId": "folding-bench-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多人座位可折起，區別單人摺凳與固定長椅；移除打開鉸鏈的生硬寫法。"
+    },
+    {
+      "senseId": "give each other room:room-setup",
+      "batch": "0730",
+      "questionId": "give-each-other-room-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題皆需彼此讓出實體空間，非輪流說話。修長例「攤開」為「打開折疊長桌」。"
+    },
+    {
+      "senseId": "name tag clip:room-setup",
+      "batch": "0730",
+      "questionId": "name-tag-clip-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "夾口固定、無需刺穿，排除別針與掛繩；詞例用「夾」不寫「別」。"
+    },
+    {
+      "senseId": "part the curtains:room-setup",
+      "batch": "0730",
+      "questionId": "part-the-curtains-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩片沿水平方向向外、原位保留；釋義涵蓋舞台布幕與窗簾，非單指窗簾。"
+    },
+    {
+      "senseId": "pass it down the line:room-setup",
+      "batch": "0730",
+      "questionId": "pass-it-down-the-line-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由前往後逐人交接，不是單人拿到最前；修正 cloze 'pass it down the line to' 的動作範圍。"
+    },
+    {
+      "senseId": "table number stand:room-setup",
+      "batch": "0730",
+      "questionId": "table-number-stand-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "屬於支撐桌號卡的牌座，不是卡片本身或燭台；第二題加入卡槽。"
+    },
+    {
+      "senseId": "stagger the chairs:room-setup",
+      "batch": "0730",
+      "questionId": "stagger-the-chairs-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "隔一排錯開半個椅位，不需移除椅子；修正英文 each second row 不自然。"
+    },
+    {
+      "senseId": "banquet rounds:room-setup",
+      "batch": "0730",
+      "questionId": "banquet-rounds-room-setup-20261217-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "活動場地用語，描述多張整圈有座位的圓桌，非劇院排列、站立招待會或單一會議桌；改善中譯。"
+    },
+    {
+      "senseId": "play tunnel:playground-and-park",
+      "batch": "0800",
+      "questionId": "play-tunnel-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "爬過水平相通管道，對照舊 tube slide（靠滑道下滑）而非同義；C 改雙手雙膝，具體排除可直立穿過的野餐亭。"
+    },
+    {
+      "senseId": "bottle-filling station:playground-and-park",
+      "batch": "0800",
+      "questionId": "bottle-filling-station-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接飲用的舊 drinking fountain 與把水裝進容器的設備不同；M 補明是飲用水，排除乾洗手噴口亦可到水瓶高度。"
+    },
+    {
+      "senseId": "sand digger:playground-and-park",
+      "batch": "0800",
+      "questionId": "sand-digger-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桿控鏟斗使沙移進桶，非舊 toy shovel 或 sand play table；改春彈理由不把所有款式限定於某方向。"
+    },
+    {
+      "senseId": "sand play table:playground-and-park",
+      "batch": "0800",
+      "questionId": "sand-play-table-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "架高桌面盛沙，與舊地面 sandbox 不同；C 明確架高沙盤，而非僅僅不用跪地（人可站著彎腰在地面沙坑玩）。"
+    },
+    {
+      "senseId": "spinning bowl:playground-and-park",
+      "batch": "0800",
+      "questionId": "spinning-bowl-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "碗狀深座整個人坐進去原地轉；比舊 merry-go-round 總稱及靜態 bucket seat 專指特定造型和功能。確認 spinner bowl / spinning cup 若已教同物，則併卡。"
+    },
+    {
+      "senseId": "stepping log:playground-and-park",
+      "batch": "0800",
+      "questionId": "stepping-log-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓截木料為單個踏點，非石或平衡木；stepping stump 若為同樣功能的截斷木樁，不另增。已查舊 E2214 沒有 stepping stump/log。"
+    },
+    {
+      "senseId": "leaning rail:playground-and-park",
+      "batch": "0800",
+      "questionId": "leaning-rail-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特意供人站著依靠的腰高設施，和可能順便斜靠的扶手不同；C 原來可靠長椅靠背，補牆上腰高且專供倚靠。"
+    },
+    {
+      "senseId": "wobble bridge:playground-and-park",
+      "batch": "0800",
+      "questionId": "wobble-bridge-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "踏板逐片晃動而不是滑下去或在固定的平台；wobbly bridge / wobble walkway 若同款，併為別稱。"
+    },
+    {
+      "senseId": "rubber safety tiles:playground-and-park",
+      "batch": "0800",
+      "questionId": "rubber-safety-tiles-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一片片預製緩衝墊與現場澆製橡膠不同，亦是整體式鋪面的具體一款；C 補舊片也是橡膠，否則可能只是把陶磚換成橡膠。"
+    },
+    {
+      "senseId": "ground-level play:playground-and-park",
+      "batch": "0800",
+      "questionId": "ground-level-play-playground-and-park-20261217-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說明活動設在地面不用攀高，不等於特定 sensory panel 或 pretend play；台灣繁中改用地面可玩的遊戲、地面遊戲設施。"
+    },
+    {
+      "senseId": "leash clip:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "leash-clip-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "零件不是扣上牽繩的動作，與既有 clip on the leash 不重複；已改 dog’s end 含混語法。其他選項是腕帶、名牌、防滑握把，不能靠彈簧鉤住項圈環。"
+    },
+    {
+      "senseId": "litter scoop:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "litter-scoop-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鏟結塊、讓未結塊的貓砂落回，和既有飼料勺及貓砂盆不同。三個選項分別收集灰塵、舀飼料和拖地。"
+    },
+    {
+      "senseId": "rattle toy:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "rattle-toy-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "透過內部珠粒撞擊發聲，與擠壓發聲、普通枕頭及網球不符；既有耐咬／動腦玩具的功能與發聲機制不重複。"
+    },
+    {
+      "senseId": "feather wand:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "feather-wand-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "採羽毛與長杆來逗貓；不同於實心球滾彈、雷射光點及取食機關。修改撥動羽毛時的自然中文。"
+    },
+    {
+      "senseId": "leash loop:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "leash-loop-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "牽繩握環在持繩端，不是狗端扣鉤、項圈吊牌或拉鍊拉片；與前一詞為同一物件的不同零件。"
+    },
+    {
+      "senseId": "water bowl stand:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "water-bowl-stand-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水碗架是支撐與固定既有的水碗，不是碗本身、地墊、裝飼料的桶或主動供水的飲水機。"
+    },
+    {
+      "senseId": "clumping litter:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "clumping-litter-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "凝結型是沾濕成團的貓砂子類，和既有普通貓砂不同；不結塊砂、報紙及盆外墊不符合顆粒遇濕成團。"
+    },
+    {
+      "senseId": "pin brush:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "pin-brush-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不是既有 slicker brush；候選教材描述分開較遠的梳針和橢圓墊，已標疏針梳避免和上一批通稱針梳混成同義；刷毛、套手梳和密齒梳皆不同。"
+    },
+    {
+      "senseId": "scratch guard:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "scratch-guard-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "貼在既有表面保護木材，不同於供貓去抓的貓抓板／柱、色卡或底部腳墊。"
+    },
+    {
+      "senseId": "leash sleeve:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "leash-sleeve-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "繩上的可見提示是套片，不是項圈上聲音／識別名牌，也不是人手握處的包布。"
+    },
+    {
+      "senseId": "step-in harness:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "step-in-harness-everyday-pet-care-20261217-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "穿腳式描述穿戴方式，背扣式舊項指定牽繩環所在位置，兩者可同時成立；套頭式、只戴頸部的項圈和座椅罩可由前腳孔排除。"
+    },
+    {
+      "senseId": "grooming loop:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "grooming-loop-everyday-pet-care-20261217-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與 QA0700 的 grooming table loop:main（qa-approved-20261212-2100.json）同一美容桌支架懸掛固定帶，保留舊 ID，不再做第二張卡。兩模式仍已讀，短固定環可排除散步牽繩、水管及毛巾桿。"
+    },
+    {
+      "senseId": "scent-mark:everyday-pet-care",
+      "batch": "0830",
+      "questionId": "scent-mark-everyday-pet-care-20261217-0830",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "原始詞條歸為單一詞目 kind=word；並無已核准詞表的確切來源紀錄。連字號不等於開放多詞片語，暫保留在原候選，待來源確認與分類後再審。"
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 46,
+  "accepted": 40,
+  "hold": 6,
+  "amended": 38,
+  "tiers": {
+    "intermediate": 17,
+    "advanced": 11,
+    "beginner": 12
+  },
+  "totals": {
+    "senses": 24629,
+    "heads": 21506,
+    "questions": 49746
+  }
+}
