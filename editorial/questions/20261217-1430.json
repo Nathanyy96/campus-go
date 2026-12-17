@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "hourly-forecast-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "hourly forecast:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "We checked the ___ to see whether the wind would ease at three or four in the afternoon.",
+      "translation": "我們查看逐小時預報，想知道風會在下午三點還是四點減弱。",
+      "reason": "本題比的是相隔一小時的風勢；seasonal outlook：看幾個月，不分下午三點和四點；annual summary：回顧全年，不報同日下午；daily high：最高氣溫不是風勢時序"
+    },
+    "cloze": {
+      "sentence": "Before booking the outdoor court, Mina compared the nine and ten o’clock temperatures in the ___.",
+      "translation": "米娜預訂戶外球場前，先在逐小時預報裡比較了九點和十點的氣溫。",
+      "reason": "本題逐一比較相鄰時段；seasonal outlook：無法查出九點與十點各幾度；annual summary：回顧年度，不預報訂場時段；daily high：單一最高值不能比較兩個鐘點"
+    },
+    "other": [
+      [
+        "seasonal outlook",
+        "季節展望"
+      ],
+      [
+        "annual summary",
+        "年度摘要"
+      ],
+      [
+        "daily high",
+        "當日最高溫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "extended-forecast-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "extended forecast:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ gave a day-by-day picture for next Tuesday through Sunday, rather than just the coming night.",
+      "translation": "延伸預報逐日列出下週二到週日的天氣，不只預報今晚。",
+      "reason": "本題範圍是未來連續幾天；hourly forecast：此處要下週逐日而非逐小時；current observation：實測不是下週預報；climate normal：多年統計不是指定日期"
+    },
+    "cloze": {
+      "sentence": "To compare conditions across all seven days of their trip next week, Liz pulled up the ___.",
+      "translation": "莉茲打開延伸預報，比較他們下週旅程整整七天的天氣。",
+      "reason": "本題查逐日的較遠預報；hourly forecast：此處看旅程七天而非小時；current observation：當下數據看不出下週變化；climate normal：不是對旅程實際日期的預測"
+    },
+    "other": [
+      [
+        "hourly forecast",
+        "逐小時預報"
+      ],
+      [
+        "current observation",
+        "目前觀測"
+      ],
+      [
+        "climate normal",
+        "氣候常態值"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "seasonal-outlook-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "seasonal outlook:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The agency’s ___ said the coming summer would have higher odds of above-normal temperatures, without naming any dates.",
+      "translation": "氣象機關的季節展望指出，今夏氣溫偏高的機率較大，但沒列出任何日期。",
+      "reason": "本題以季節範圍說明趨勢機率；radar loop：逐幀只看近期回波；daily low：一天的低溫不是整季偏暖機率；rain gauge：儀器只量已下的雨"
+    },
+    "cloze": {
+      "sentence": "Farm visitors read the ___ for a broad indication of whether the next three months might be wetter than usual.",
+      "translation": "參觀農場的人看季節展望，想大致了解接下來三個月的雨量是不是可能比往年多。",
+      "reason": "本題比較未來數月與常態；radar loop：看近期降水移動，不看數月雨量；daily low：最低溫不是三個月雨量；rain gauge：量現地降雨，不預測未來"
+    },
+    "other": [
+      [
+        "radar loop",
+        "雷達連續影像"
+      ],
+      [
+        "daily low",
+        "當日最低溫"
+      ],
+      [
+        "rain gauge",
+        "雨量計"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "weather-alert-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "weather alert:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The county issued a ___ about the expected severe weather and sent the notice to phones across the area.",
+      "translation": "郡政府發布劇烈天氣警報，並把通知傳到當地居民的手機。",
+      "reason": "本題正式針對劇烈天氣發出通知；daily forecast：一般預報不等於當局發出的特別警報；station map：只標測站位置，不發布警報；service reminder：通知內容與帳務或保養無關"
+    },
+    "cloze": {
+      "sentence": "A ___ flashed across Ken’s phone with the affected towns and the expected start time of the snow event.",
+      "translation": "阿健的手機跳出天氣警報，列了受影響的城鎮和預計開始下雪的時間。",
+      "reason": "本題主動提醒受影響範圍與時間；daily forecast：描述全日天氣，不是跳出的專項通知；station map：不列警報對象與起始時間；service reminder：不是續約或保養事項"
+    },
+    "other": [
+      [
+        "daily forecast",
+        "每日預報"
+      ],
+      [
+        "station map",
+        "測站圖"
+      ],
+      [
+        "service reminder",
+        "服務提醒"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "weather-app-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "weather app:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "I installed a ___ on my phone to check forecasts and observations without opening a browser.",
+      "translation": "我在手機裝了天氣 App，不用開瀏覽器就能查預報和觀測資料。",
+      "reason": "本題裝的是查天氣的手機軟體；alarm clock：按時間響，不提供觀測與預報；street atlas：查道路，不顯示氣象資料；camera roll：儲存照片，不主動提供氣象資料"
+    },
+    "cloze": {
+      "sentence": "Owen swiped through the ___ to save three cities and compare their weekend forecasts.",
+      "translation": "歐文在天氣 App 裡滑了幾下，儲存三座城市，再比較各地週末的預報。",
+      "reason": "本題操作軟體存地點及看預報；alarm clock：不能比較各城市週末天氣；street atlas：地圖集沒有週末預報；camera roll：相片列表無法存城市以比較預報"
+    },
+    "other": [
+      [
+        "alarm clock",
+        "鬧鐘"
+      ],
+      [
+        "street atlas",
+        "街道地圖集"
+      ],
+      [
+        "camera roll",
+        "相簿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "weather-map-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "weather map:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "On the ___, icons marked sunshine, clouds and rain in different parts of the country.",
+      "translation": "天氣圖用圖示標出全國各地是晴天、陰天還是下雨。",
+      "reason": "本題把各地氣象放在地圖上；road map：標道路，不畫晴雨分布；league table：列球隊名次，不標各地晴雨；tide table：列潮位與時間，不按地區畫晴雲雨"
+    },
+    "cloze": {
+      "sentence": "Jia looked at a ___ that placed the expected cloud and temperature symbols beside each city name.",
+      "translation": "小佳看了一張天氣圖，每個城市旁都標著預報的雲量和氣溫。",
+      "reason": "本題同一張地圖對照各城市天氣；road map：此圖標雲量及氣溫而非道路；league table：不是按城市顯示雲量的圖；tide table：潮汐資料不提供城市雲量"
+    },
+    "other": [
+      [
+        "road map",
+        "道路圖"
+      ],
+      [
+        "league table",
+        "聯賽排名表"
+      ],
+      [
+        "tide table",
+        "潮汐表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "weather-radar-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "weather radar:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The forecaster watched the ___ pick up a narrow strip of precipitation moving toward the coast.",
+      "translation": "氣象預報員用氣象雷達追蹤一條正往海岸移動的狹長降水帶。",
+      "reason": "本題用探測回波追蹤降水；a rain gauge：只能量落進儀器的雨，無法追蹤雨帶；a wind vane：指示當地風向，不探測降水；a thermometer：量溫度，不追蹤近岸雨帶"
+    },
+    "cloze": {
+      "sentence": "The display showed showers that hadn’t reached any of the town’s gauges yet, because the data came from ___.",
+      "translation": "鎮上的雨量計都還沒量到降雨，畫面卻已顯示附近有陣雨，因為資料來自氣象雷達。",
+      "reason": "本題能探測測站之外的降水；a rain gauge：鎮上的雨量計還沒量到雨；a wind vane：有風向也不能顯示遠處陣雨；a thermometer：氣溫資料不是降水回波"
+    },
+    "other": [
+      [
+        "a rain gauge",
+        "雨量計"
+      ],
+      [
+        "a wind vane",
+        "風向標"
+      ],
+      [
+        "a thermometer",
+        "溫度計"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "weather-vane-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "weather vane:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The little arrow on the barn roof was a ___; it rotated to show the direction the wind came from.",
+      "translation": "穀倉屋頂的小箭頭是風向標，會轉動來顯示風從哪個方向吹來。",
+      "reason": "本題箭頭指示來風方向；rain gauge：量雨量，不指來風方向；thermometer：量氣溫，不會隨風轉向；windspeed sensor：測風快慢，不是指風來向的箭頭"
+    },
+    "cloze": {
+      "sentence": "The museum’s outdoor ___ turned from west to north during our visit; it showed direction but gave no speed reading.",
+      "translation": "參觀時，博物館戶外的風向標從指西轉為指北；它只顯示風向，不顯示風速。",
+      "reason": "本題轉的是風向指示器；rain gauge：沒有西轉北的指針功能；thermometer：氣溫讀數不標東西南北；windspeed sensor：題中沒測風速"
+    },
+    "other": [
+      [
+        "rain gauge",
+        "雨量計"
+      ],
+      [
+        "thermometer",
+        "溫度計"
+      ],
+      [
+        "windspeed sensor",
+        "風速感測器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "thermometer-reading-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "thermometer reading:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ was eighteen degrees when we took the sensor out of the shade.",
+      "translation": "我們把感測器從陰影處拿出來時，溫度計顯示十八度。",
+      "reason": "本題氣溫儀器當下顯示數值；rainfall total：雨量不是十八度；wind speed：風速用速度單位；station name：地點名稱不是溫度數據"
+    },
+    "cloze": {
+      "sentence": "Before the next class arrived, Dan copied the ___, 21.5 degrees Celsius, into the lab notebook.",
+      "translation": "下一班到之前，丹恩把溫度計上的攝氏 21.5 度記進實驗筆記。",
+      "reason": "本題抄錄攝氏溫度讀值；rainfall total：降水量不用攝氏度；wind speed：21.5 °C 不是風速；station name：抄的是數值不是測站名"
+    },
+    "other": [
+      [
+        "rainfall total",
+        "累積雨量"
+      ],
+      [
+        "wind speed",
+        "風速"
+      ],
+      [
+        "station name",
+        "測站名稱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "daily-high-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "daily high:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "Although it was ten degrees at breakfast, the predicted ___ was twenty-three by mid-afternoon.",
+      "translation": "早餐時只有十度，但預報下午會達到今天的最高溫二十三度。",
+      "reason": "本題指出全日最高溫；daily low：下午最暖時不是最低溫；average temperature：預報報的是峰值，不是平均；wind chill：只有實際氣溫預報，並未描述風寒"
+    },
+    "cloze": {
+      "sentence": "After comparing every temperature on Friday’s chart, we found that sixteen degrees, the warmest reading, was the ___.",
+      "translation": "我們比過週五圖表上的所有溫度，發現最暖的十六度就是當天最高溫。",
+      "reason": "本題看週五圖表上最高的讀值；daily low：最低值不是圖中最大值；average temperature：取最大不是算平均；wind chill：比較的是量到的氣溫，不是風寒"
+    },
+    "other": [
+      [
+        "daily low",
+        "當日最低溫"
+      ],
+      [
+        "average temperature",
+        "平均氣溫"
+      ],
+      [
+        "wind chill",
+        "風寒溫度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "daily-low-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "daily low:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The predicted ___ was just before sunrise at two degrees; every later hour was warmer.",
+      "translation": "預報最低溫是日出前的兩度，接下來每個時段都比較暖。",
+      "reason": "本題找出當日最冷讀值；daily high：兩度最冷，不是最高；mean temperature：找單一最冷時刻不是取平均；record low：只比較當天，不與歷年相比"
+    },
+    "cloze": {
+      "sentence": "On the twenty-four-hour chart, Nita circled minus four because every other reading was warmer; she had found the ___.",
+      "translation": "妮塔在二十四小時的圖表上圈出零下四度，因為其他讀數都比較高；她找到了當日最低溫。",
+      "reason": "本題挑出全天最小值；daily high：負四度的提示是低於所有數值；mean temperature：圈的是極低點，不是一天的平均；record low：這張圖只有一天的資料"
+    },
+    "other": [
+      [
+        "daily high",
+        "當日最高溫"
+      ],
+      [
+        "mean temperature",
+        "平均氣溫"
+      ],
+      [
+        "record low",
+        "歷史最低溫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "record-high-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "record high:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The station’s reading of 39 degrees broke its previous all-time maximum, setting a new ___.",
+      "translation": "測站量到三十九度，打破該站歷年最高值，創下新高溫紀錄。",
+      "reason": "本題要與測站歷來最高值比較；daily low：破的是歷年最大值；seasonal average：單次破紀錄讀值不是季節平均；cold spell：說的是更高的氣溫"
+    },
+    "cloze": {
+      "sentence": "The small town had never measured such a hot September day since records began, so the paper reported a September ___.",
+      "translation": "自有紀錄以來，小鎮從沒遇過這麼熱的九月天，所以報紙報導創下九月高溫紀錄。",
+      "reason": "本題指定九月且超過該類所有既往數值；daily low：寫的是歷年九月最熱，不是一天最低；seasonal average：歷來最熱一天不是九月平均；cold spell：最熱日不是連日轉冷"
+    },
+    "other": [
+      [
+        "daily low",
+        "一天的最低溫"
+      ],
+      [
+        "seasonal average",
+        "季節平均值"
+      ],
+      [
+        "cold spell",
+        "一段寒冷天氣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "mild-weather-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "mild weather:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "We had ___ on the island all week: the days were comfortably warm, but there was no intense heat.",
+      "translation": "我們在島上那週天氣很溫和，白天暖得舒服，又不酷熱。",
+      "reason": "本題說的是氣溫適中、沒有極端；a heat wave：沒有酷熱，不能說熱浪；a cold snap：不是突然降溫；violent storms：描述的是溫和氣溫而非猛烈天氣"
+    },
+    "cloze": {
+      "sentence": "May’s ___ made the afternoons pleasant outdoors; temperatures stayed close to eighteen degrees with little variation.",
+      "translation": "五月的天氣溫和，午後待在戶外很舒服；氣溫大多在十八度左右，變化不大。",
+      "reason": "本題說的是舒服、不冷不熱的狀態；a heat wave：十八度而宜人不是高溫熱浪；a cold snap：氣溫穩定且舒適，沒有驟冷；violent storms：午後舒適，沒有暴風雨線索"
+    },
+    "other": [
+      [
+        "a heat wave",
+        "熱浪"
+      ],
+      [
+        "a cold snap",
+        "突然變冷"
+      ],
+      [
+        "violent storms",
+        "猛烈暴風雨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "sunny-spell-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "sunny spell:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "After a gray morning, the village enjoyed a ___ before clouds returned at dusk.",
+      "translation": "早上灰濛濛的，村裡一度出了太陽，到了傍晚雲又回來了。",
+      "reason": "本題陰天之間有一段陽光；cold snap：雲散看到太陽不是氣溫驟降；rain shower：那段時間是出太陽，而不是下雨；fog bank：太陽出來不是一片霧移過來"
+    },
+    "cloze": {
+      "sentence": "The clouds opened for forty minutes and then closed in again; the hikers called it a welcome ___.",
+      "translation": "雲散了四十分鐘，接著又密了起來；對健行的人來說，這段出太陽的時間正好。",
+      "reason": "本題短暫亮晴，之後雲又蓋上；cold snap：沒有任何突然變冷的描述；rain shower：雲散時沒有說下雨；fog bank：雲散後是一段陽光，不是一團霧"
+    },
+    "other": [
+      [
+        "cold snap",
+        "突然變冷"
+      ],
+      [
+        "rain shower",
+        "短暫陣雨"
+      ],
+      [
+        "fog bank",
+        "一大片霧"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "blue-skies-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "blue skies:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The photographs showed ___ above the rooftops, with no clouds anywhere in view.",
+      "translation": "照片裡屋頂上方是一片藍天，放眼看不到一朵雲。",
+      "reason": "本題藍天晴朗、沒有雲層；heavy clouds：題目明說沒看見雲；brown haze：題目說清澈藍天，沒有褐霾；a fog bank：照片裡不是一團擋視線的霧"
+    },
+    "cloze": {
+      "sentence": "With ___ from horizon to horizon, there wasn’t a patch of gray over the baseball field.",
+      "translation": "從這頭到那頭都是藍天，棒球場上方一點灰色雲層都沒有。",
+      "reason": "本題遠近天空都是清澈藍色；heavy clouds：場上連一片灰雲都沒有；brown haze：天際沒有題目所述的霾色；a fog bank：視線一路到地平線，不是一大片霧"
+    },
+    "other": [
+      [
+        "heavy clouds",
+        "厚重的雲"
+      ],
+      [
+        "brown haze",
+        "褐色霾"
+      ],
+      [
+        "a fog bank",
+        "一大片霧"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "relative-humidity-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "relative humidity:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "At a fixed temperature, the lab display put the actual amount of water vapor at sixty percent of saturation; that percentage was the ___.",
+      "translation": "在固定溫度下，實驗室螢幕顯示實際水氣達飽和程度的六成，這個百分比就是相對濕度。",
+      "reason": "本題在同溫下對照水氣達飽和的比例；dew point：是溫度而非百分比；air pressure：題目比的是水氣比例，不是氣壓；chance of rain：當下飽和程度不等同降雨機率"
+    },
+    "cloze": {
+      "sentence": "We tracked the ___ as a percentage during the demonstration; 100 on the display meant the air was saturated at the current temperature.",
+      "translation": "示範時，我們用百分比追蹤相對濕度；螢幕顯示 100 時，表示水氣在當時的溫度達到飽和。",
+      "reason": "本題100% 指當下溫度的飽和；dew point：露點不以 100% 表示；air pressure：空氣達飽和不是氣壓讀值；chance of rain：顯示器描述空氣狀態而非預報"
+    },
+    "other": [
+      [
+        "dew point",
+        "露點"
+      ],
+      [
+        "air pressure",
+        "氣壓"
+      ],
+      [
+        "chance of rain",
+        "降雨機率"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "dew-point-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "dew point:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ was twelve degrees: at that temperature, the parcel of air would just become saturated if cooled without changing its water content.",
+      "translation": "露點是十二度：如果不改變這團空氣中的水氣量，把它冷卻到十二度就剛好飽和。",
+      "reason": "本題冷卻至水氣剛好飽和的溫度；relative humidity：十二度不是濕度百分比；freezing point：題目描述水氣飽和，不是水結冰；daily low：是這團空氣的凝結門檻，不是當天低溫"
+    },
+    "cloze": {
+      "sentence": "During the demonstration, the teacher recorded the temperature where condensation first formed as the ___.",
+      "translation": "老師在示範時，把水氣開始凝結的溫度記為露點。",
+      "reason": "本題水氣開始凝結時對應的溫度；relative humidity：這裡記的是 °C 而非百分比；freezing point：凝結不是結冰；daily low：不是從全天讀值挑最小值"
+    },
+    "other": [
+      [
+        "relative humidity",
+        "相對濕度"
+      ],
+      [
+        "freezing point",
+        "冰點"
+      ],
+      [
+        "daily low",
+        "當日最低溫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "cloud-top-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "cloud top:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The diagram labels the highest point of the cloud as the ___.",
+      "translation": "圖上把雲體的最高處標為雲頂。",
+      "reason": "本題用法：雲頂；一片雲或雲層頂端。其他選項：cloud base：最低處而非頂端；fog bank：指一團霧；ground level：指地面。"
+    },
+    "cloze": {
+      "sentence": "The research plane passed over the ___ without entering the cloud itself.",
+      "translation": "研究飛機飛越雲頂，沒有飛進雲裡。",
+      "reason": "本題用法：雲頂；一片雲或雲層頂端。其他選項：cloud base：不是越過雲體上方的邊界；fog bank：研究飛機飛越的是有頂部的特定雲；ground level：並非低空貼地飛行。"
+    },
+    "other": [
+      [
+        "cloud base",
+        "雲底"
+      ],
+      [
+        "fog bank",
+        "霧團"
+      ],
+      [
+        "ground level",
+        "地面高度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "cumulus-cloud-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "cumulus cloud:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A fluffy mound with a flat underside is a typical ___.",
+      "translation": "底部平坦、上方蓬鬆成堆，是典型的積雲。",
+      "reason": "本題用法：積雲；常呈蓬鬆一團團的雲。其他選項：cirrus cloud：多呈絲狀，不成圓團；stratus cloud：多低矮鋪成片；fog bank：霧團在近地面。"
+    },
+    "cloze": {
+      "sentence": "One white ___ stood alone above the lake, with a flat base and rounded bulges above it.",
+      "translation": "湖上只有一朵白色積雲，底部平坦、上緣鼓起好幾個圓團。",
+      "reason": "本題用法：積雲；常呈蓬鬆一團團的雲。其他選項：cirrus cloud：不符合扁底圓團；stratus cloud：不是單一蓬鬆形狀；fog bank：題目是湖上空的蓬鬆雲。"
+    },
+    "other": [
+      [
+        "cirrus cloud",
+        "卷雲"
+      ],
+      [
+        "stratus cloud",
+        "層雲"
+      ],
+      [
+        "fog bank",
+        "霧團"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "cirrus-cloud-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "cirrus cloud:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ resembles a thin wisp of hair high in the sky.",
+      "translation": "卷雲像高空一縷細髮。",
+      "reason": "本題用法：卷雲；常見於高空、呈細絲或羽毛狀。其他選項：cumulus cloud：呈蓬鬆團狀；stratus cloud：低空鋪展；fog bank：霧團貼近地面。"
+    },
+    "cloze": {
+      "sentence": "In the time-lapse, one ___ curled into a hook high above the thicker clouds.",
+      "translation": "縮時影片裡，一朵卷雲在較厚的雲上方高空彎成鉤形。",
+      "reason": "本題用法：卷雲；常見於高空、呈細絲或羽毛狀。其他選項：cumulus cloud：蓬鬆雲團不是這種高空纖細彎鉤；stratus cloud：層雲不是較高空的鉤狀雲；fog bank：霧團不會飄在厚雲高處。"
+    },
+    "other": [
+      [
+        "cumulus cloud",
+        "積雲"
+      ],
+      [
+        "stratus cloud",
+        "層雲"
+      ],
+      [
+        "fog bank",
+        "霧團"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "stratus-cloud-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "stratus cloud:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The nearly uniform low sheet is a ___, not a collection of separate puffs.",
+      "translation": "這片幾乎均勻的低雲是層雲，不是一朵朵分開的蓬鬆雲團。",
+      "reason": "本題用法：層雲；成片鋪展的低雲。其他選項：cumulus cloud：是一團團隆起的雲；cirrus cloud：是高空絲狀雲；snow band：是下雪區域，不是雲型。"
+    },
+    "cloze": {
+      "sentence": "A broad ___ hung low across the valley like a flat gray ceiling.",
+      "translation": "一整片層雲低低掛在山谷上方，像平坦的灰色天花板。",
+      "reason": "本題用法：層雲；成片鋪展的低雲。其他選項：cumulus cloud：不會呈整片平坦天花板；cirrus cloud：高度與形狀不符；snow band：題目描述雲層，沒說有帶狀降雪。"
+    },
+    "other": [
+      [
+        "cumulus cloud",
+        "積雲"
+      ],
+      [
+        "cirrus cloud",
+        "卷雲"
+      ],
+      [
+        "snow band",
+        "降雪帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "snow-band-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "snow band:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ is a long, narrow strip where snow is actually falling.",
+      "translation": "降雪帶就是正在落雪的狹長區域。",
+      "reason": "本題用法：降雪帶；一條狹長的降雪區。其他選項：fog bank：霧是懸浮水滴，不是落雪；warm front：是氣團交界，不限為降雪狹帶；clear patch：無雲區不是降雪區。"
+    },
+    "cloze": {
+      "sentence": "Radar showed a narrow ___ trailing southeast of the lake, with flakes falling all along that strip.",
+      "translation": "雷達顯示湖泊東南方拖著一條狹長降雪帶，沿著整條區域都在下雪。",
+      "reason": "本題用法：降雪帶；一條狹長的降雪區。其他選項：fog bank：細帶裡有雪花落下；warm front：雷達上描寫的是雪帶而非氣團邊界；clear patch：下雪線索排除無雲區。"
+    },
+    "other": [
+      [
+        "fog bank",
+        "霧團"
+      ],
+      [
+        "warm front",
+        "暖鋒"
+      ],
+      [
+        "clear patch",
+        "無雲區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "squall-line-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "squall line:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ is a chain of thunderstorms arranged in a line rather than isolated cells.",
+      "translation": "颮線是連成一線的雷雨，不是彼此分散的雷雨胞。",
+      "reason": "本題用法：颮線；排列成線的強對流風暴。其他選項：fog bank：霧不等於強對流；snow band：降雪帶不是雷雨線；high pressure system：高壓系統不以雷雨胞排成線定義。"
+    },
+    "cloze": {
+      "sentence": "The radar animation revealed a ___ approaching as a line of thunderstorms with a common leading edge.",
+      "translation": "雷達動畫顯示一條颮線正接近，多個雷雨胞排成一線，共用同一前緣。",
+      "reason": "本題用法：颮線；排列成線的強對流風暴。其他選項：fog bank：雷達描述雷雨胞而非霧團；snow band：不是下雪構成的帶；high pressure system：非沿線串連的雷暴系統。"
+    },
+    "other": [
+      [
+        "fog bank",
+        "霧團"
+      ],
+      [
+        "snow band",
+        "降雪帶"
+      ],
+      [
+        "high pressure system",
+        "高壓系統"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "warm-front-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "warm front:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The chart labels the boundary a ___ because warmer air is advancing into an area of cooler air.",
+      "translation": "圖上的這條氣團界線標為暖鋒，因為暖空氣正向較冷空氣所在區域推進。",
+      "reason": "本題用法：暖鋒；暖空氣向前推進形成的鋒面。其他選項：cold front：冷空氣向前才是冷鋒；stationary front：交界不是停滯的；ridge axis：高壓脊不是此氣團界線。"
+    },
+    "cloze": {
+      "sentence": "The forecaster drew a ___ with red semicircles pointing toward the cooler air it was advancing into.",
+      "translation": "預報員畫出暖鋒，紅色半圓指向正被暖空氣推進的較冷區域。",
+      "reason": "本題用法：暖鋒；暖空氣向前推進形成的鋒面。其他選項：cold front：冷鋒圖通常用三角形；stationary front：滯留鋒不以單排紅半圓表示；ridge axis：不是高壓脊的圖示。"
+    },
+    "other": [
+      [
+        "cold front",
+        "冷鋒"
+      ],
+      [
+        "stationary front",
+        "滯留鋒"
+      ],
+      [
+        "ridge axis",
+        "高壓脊線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "stationary-front-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "stationary front:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ marks a boundary between air masses that is moving little if at all.",
+      "translation": "滯留鋒標出幾乎沒有移動的氣團交界。",
+      "reason": "本題用法：滯留鋒；位置移動很慢或暫時不動的鋒面。其他選項：warm front：暖空氣向前推進；cold front：冷空氣向前推進；pressure ridge：是伸長的高壓區，不是停滯的氣團邊界。"
+    },
+    "cloze": {
+      "sentence": "Warm and cool air met over the plain, but their boundary stalled there overnight, forming a ___.",
+      "translation": "冷暖空氣在平原上交會，交界整晚停留在原地，形成滯留鋒。",
+      "reason": "本題用法：滯留鋒；位置移動很慢或暫時不動的鋒面。其他選項：warm front：暖空氣未向前推；cold front：冷空氣未向前推；pressure ridge：題目描述兩股氣團的交界。"
+    },
+    "other": [
+      [
+        "warm front",
+        "暖鋒"
+      ],
+      [
+        "cold front",
+        "冷鋒"
+      ],
+      [
+        "pressure ridge",
+        "高壓脊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "high-pressure-system-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "high pressure system:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ has a center where air pressure is higher than in surrounding areas.",
+      "translation": "高壓系統的中心氣壓比周圍高。",
+      "reason": "本題用法：高壓系統。其他選項：low pressure system：中心壓力應較低；rain shadow：是地形降雨差，不是壓力中心；cloud deck：是雲覆蓋層，不表示高壓。"
+    },
+    "cloze": {
+      "sentence": "The map's H marked a ___ with 1032 hPa at the center and lower values farther out.",
+      "translation": "圖上的 H 標出一個高壓系統，中央為 1032 百帕、往外數值更低。",
+      "reason": "本題用法：高壓系統。其他選項：low pressure system：H 和高中心值均不符低壓；rain shadow：降雨地形不是圖上 H 的意思；cloud deck：雲層不是中心氣壓標記。"
+    },
+    "other": [
+      [
+        "low pressure system",
+        "低壓系統"
+      ],
+      [
+        "rain shadow",
+        "雨影區"
+      ],
+      [
+        "cloud deck",
+        "雲層"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "low-pressure-system-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "low pressure system:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ is an area whose center has lower pressure than the surroundings.",
+      "translation": "低壓系統的中心氣壓比周圍低。",
+      "reason": "本題用法：低壓系統。其他選項：high pressure system：中心壓力應較高；cloud deck：雲層不是氣壓區域；rain shadow：指地形遮蔽影響降雨。"
+    },
+    "cloze": {
+      "sentence": "On the map, an L marked a ___ whose pressure readings increased outward from the center.",
+      "translation": "圖上的 L 標出一個低壓系統，氣壓讀數從中心往外升高。",
+      "reason": "本題用法：低壓系統。其他選項：high pressure system：L 和向外升高的壓力排除高壓；cloud deck：單純雲層未必有此讀數；rain shadow：雨影不是壓力標示。"
+    },
+    "other": [
+      [
+        "high pressure system",
+        "高壓系統"
+      ],
+      [
+        "cloud deck",
+        "雲層"
+      ],
+      [
+        "rain shadow",
+        "雨影區"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "barometric-pressure-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "barometric pressure:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The air pressure measured by a barometer is called ___.",
+      "translation": "氣壓計測得的大氣壓稱為氣壓。",
+      "reason": "本題用法：大氣壓；氣壓計測得的氣壓。其他選項：relative humidity：濕度不是壓力；ground temperature：溫度不是壓力；wind direction：方向不是壓力。"
+    },
+    "cloze": {
+      "sentence": "The observatory’s calibrated barometer registered a ___ of 1008 hPa.",
+      "translation": "觀測站校正過的氣壓計記錄到 1008 百帕的大氣壓。",
+      "reason": "本題用法：大氣壓；氣壓計測得的氣壓。其他選項：relative humidity：百帕不是濕度單位；ground temperature：氣壓計不量地面溫度；wind direction：百帕不能表示方向。"
+    },
+    "other": [
+      [
+        "relative humidity",
+        "相對濕度"
+      ],
+      [
+        "ground temperature",
+        "地面溫度"
+      ],
+      [
+        "wind direction",
+        "風向"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "pressure-gradient-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "pressure gradient:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ describes how quickly air pressure changes across a given distance.",
+      "translation": "氣壓梯度描述氣壓隨一定距離改變的快慢。",
+      "reason": "本題用法：氣壓梯度；氣壓隨距離改變的程度。其他選項：freezing level：指氣溫達冰點的高度；dew point：露點是溫度；wind direction：風向不是壓力差除以距離。"
+    },
+    "cloze": {
+      "sentence": "Pressure fell by eight hPa over only fifty kilometers, indicating a steep ___ along that route.",
+      "translation": "沿途只有五十公里氣壓就降了八百帕，顯示這段路上的氣壓梯度很陡。",
+      "reason": "本題用法：氣壓梯度；氣壓隨距離改變的程度。其他選項：freezing level：數字是百帕差，不是零度高度；dew point：沒有露點溫度；wind direction：沿路方向是觀測路徑，不是量到的風向。"
+    },
+    "other": [
+      [
+        "freezing level",
+        "零度層高度"
+      ],
+      [
+        "dew point",
+        "露點"
+      ],
+      [
+        "wind direction",
+        "風向"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "freezing-level-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "freezing level:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ marks the altitude where the measured air temperature is zero degrees Celsius.",
+      "translation": "零度層高度指量到氣溫為攝氏零度的位置。",
+      "reason": "本題用法：零度層高度；氣溫降到冰點的高度。其他選項：cloud base：是雲底位置，不必在零度；dew point：指空氣達飽和所需溫度，不是量到零度的高度；sea level：是海面高度。"
+    },
+    "cloze": {
+      "sentence": "The sounding put the ___ at 2,400 meters, the first altitude at which the air temperature reached 0°C.",
+      "translation": "探空顯示零度層高度為 2,400 公尺，那是氣溫首次達到攝氏零度的高度。",
+      "reason": "本題用法：零度層高度；氣溫降到冰點的高度。其他選項：cloud base：探空描述氣溫零度而非雲下緣；dew point：此處是實測氣溫與高度，不是露點計算；sea level：2,400 公尺不是海平面。"
+    },
+    "other": [
+      [
+        "cloud base",
+        "雲底"
+      ],
+      [
+        "dew point",
+        "露點"
+      ],
+      [
+        "sea level",
+        "海平面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "ground-frost-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "ground frost:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A thin coating of ice crystals formed directly on the soil is ___.",
+      "translation": "直接在土表形成的一層薄冰晶是地面結霜。",
+      "reason": "本題用法：地面結霜。其他選項：morning dew：露是液滴，不是冰晶；fresh snowfall：雪是從空中落下；dense fog：霧在空氣中，不是地面冰晶層。"
+    },
+    "cloze": {
+      "sentence": "The weather diary noted ___ after white ice crystals coated the path without any falling snow.",
+      "translation": "步道表面覆上白色冰晶但沒下雪，天氣日誌記下了地面結霜。",
+      "reason": "本題用法：地面結霜。其他選項：morning dew：步道上是冰晶而不是露水；fresh snowfall：明確沒有雪落下；dense fog：霧不等於結在步道上的霜。"
+    },
+    "other": [
+      [
+        "morning dew",
+        "晨露"
+      ],
+      [
+        "fresh snowfall",
+        "新落雪"
+      ],
+      [
+        "dense fog",
+        "濃霧"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "sun-shower-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "sun shower:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ sent drops onto the bright sidewalk while the sun still cast clear shadows.",
+      "translation": "陽光還在明亮的人行道上投下清楚的影子，一陣太陽雨已滴了下來。",
+      "reason": "本題用法：「sun shower」表示「太陽雨」。其他選項：heat wave：重點是日照時落雨，不是多日酷熱；snow flurry：落下的是雨滴，不是雪花；dust storm：地面接到雨滴，不是沙塵。"
+    },
+    "cloze": {
+      "sentence": "We called it a ___ because rain fell across the garden without the afternoon sun disappearing.",
+      "translation": "我們把它叫太陽雨，因為花園在下雨，午後陽光卻沒消失。",
+      "reason": "本題用法：「sun shower」表示「太陽雨」。其他選項：heat wave：題意不是連續高溫；snow flurry：花園降的是雨而不是雪；dust storm：沒有風捲沙塵的情況。"
+    },
+    "other": [
+      [
+        "heat wave",
+        "熱浪"
+      ],
+      [
+        "snow flurry",
+        "短暫飄雪"
+      ],
+      [
+        "dust storm",
+        "沙塵暴"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "wet-snow-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "wet snow:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The flakes landed on our blue mittens as slushy, sticky ___ rather than as dry crystals that we could shake off.",
+      "translation": "雪花落到藍色手套上，成了又濕又黏的濕雪，不是抖一抖就掉的乾雪。",
+      "reason": "題目說雪一落到手套上就又濕又黏，符合 wet snow；powder snow：較乾，題目特別說抖不掉；freezing rain：落下時是雨滴，不是雪花；hail：是硬冰粒，不是濕黏的雪花。"
+    },
+    "cloze": {
+      "sentence": "By the time we shook the branches, the ___ was soft, sticky, and close to melting.",
+      "translation": "我們搖樹枝時，濕雪已經又軟又黏，快融化了。",
+      "reason": "本題用法：「wet snow」表示「濕雪；含較多液態水、容易黏成團的雪」。其他選項：powder snow：粉雪不以又軟又黏、接近融化為特性；freezing rain：凍雨結成冰層，不是題中的黏雪；hail：冰雹不是易於黏成團的雪。"
+    },
+    "other": [
+      [
+        "powder snow",
+        "粉雪"
+      ],
+      [
+        "freezing rain",
+        "凍雨"
+      ],
+      [
+        "hail",
+        "冰雹"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "snow-cover-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "snow cover:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "On the map, white shading showed the extent of ___, not the places where snow was still falling.",
+      "translation": "地圖上的白色陰影表示積雪覆蓋範圍，而不是還在下雪的地方。",
+      "reason": "本題用法：「snow cover」表示「積雪覆蓋；地表覆雪情況」。其他選項：snowfall rate：地圖畫的是地面已有多少範圍覆雪，不是單位時間降下多少雪；ice pellets：冰珠是一種降水粒子，不表示覆雪範圍；cloud cover：雲量衡量天空，不是地表。"
+    },
+    "cloze": {
+      "sentence": "After the thaw, ___ remained on shaded ground but had disappeared from the sunny fields.",
+      "translation": "回暖後，陰涼地面還有積雪覆蓋，向陽田地上的積雪卻已消失。",
+      "reason": "本題用法：「snow cover」表示「積雪覆蓋；地表覆雪情況」。其他選項：snowfall rate：回暖後留在地表的是積雪，而非正在降下的速率；ice pellets：題目並未說殘留物是硬冰珠；cloud cover：雲在空中，不會只留在陰涼地面。"
+    },
+    "other": [
+      [
+        "snowfall rate",
+        "降雪速率"
+      ],
+      [
+        "ice pellets",
+        "冰珠"
+      ],
+      [
+        "cloud cover",
+        "雲量"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "snow-depth-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "snow depth:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The observer measured ___ from the ground to the top of the snowpack, then entered 18 centimeters.",
+      "translation": "觀測員量了地面到積雪頂部的距離，記下積雪深度為十八公分。",
+      "reason": "本題用法：「snow depth」表示「積雪深度」。其他選項：snow density：密度不是雪層高幾公分；air temperature：氣溫不以公分計；snow cover fraction：覆蓋比例不是地面到雪層表面的距離。"
+    },
+    "cloze": {
+      "sentence": "Two spots had snow over all the ground, but the ___ was 5 centimeters at one and 30 at the other.",
+      "translation": "兩處地面都完全覆雪，但一處的積雪深度是五公分，另一處是三十公分。",
+      "reason": "本題用法：「snow depth」表示「積雪深度」。其他選項：snow density：厚度用公分表示，不是質量與體積的比；air temperature：公分不是溫度單位；snow cover fraction：兩邊都完全覆雪，差異不是覆蓋比例。"
+    },
+    "other": [
+      [
+        "snow density",
+        "雪密度"
+      ],
+      [
+        "air temperature",
+        "氣溫"
+      ],
+      [
+        "snow cover fraction",
+        "積雪覆蓋比例"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "snow-flurry-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "snow flurry:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A brief ___ sent a few loose flakes past the window, then the sky cleared before any snow accumulated.",
+      "translation": "一陣短暫飄雪讓幾片雪花飄過窗邊，還沒開始積雪，天空就放晴了。",
+      "reason": "本題用法：「snow flurry」表示「短暫飄雪；一小陣弱降雪」。其他選項：rain shower：飄過的是雪花，不是雨滴；blizzard：只有短時間少量雪花，不是影響能見度的暴風雪；hailstorm：題中沒有冰雹。"
+    },
+    "cloze": {
+      "sentence": "The track was dry again after a single ___ that dropped only a few snowflakes during warm-ups.",
+      "translation": "暖身時只有一陣短暫飄雪，飄下幾片雪花後，跑道又乾了。",
+      "reason": "本題用法：「snow flurry」表示「短暫飄雪；一小陣弱降雪」。其他選項：rain shower：暖身時落的是雪花而非雨；blizzard：量很少、一下就結束，不符合暴風雪；hailstorm：落下的是雪花，不是硬冰塊。"
+    },
+    "other": [
+      [
+        "rain shower",
+        "陣雨"
+      ],
+      [
+        "blizzard",
+        "暴風雪"
+      ],
+      [
+        "hailstorm",
+        "冰雹風暴"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "hail-damage-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "hail damage:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The adjuster photographed ___ after hard balls of ice from a thunderstorm dented the parked cars.",
+      "translation": "雷雨中落下的冰雹把停放的車輛砸凹，理賠人員拍下冰雹造成的損壞。",
+      "reason": "本題用法：「hail damage」表示「冰雹造成的損壞」。其他選項：flood damage：車身凹痕由落冰撞出，不是泡水；wind erosion：不是長時間被風磨蝕造成；heat stress：高溫不會打出撞擊凹點。"
+    },
+    "cloze": {
+      "sentence": "The greenhouse had ___: several panels cracked where hard lumps of ice hit them from above.",
+      "translation": "溫室遭到冰雹破壞：幾片板材被從上方落下的冰塊砸裂。",
+      "reason": "本題用法：「hail damage」表示「冰雹造成的損壞」。其他選項：flood damage：破裂是由上方冰塊擊中，並非淹水；wind erosion：板子突然遭冰撞裂，不是長時間風蝕；heat stress：不是高溫造成的壓力或損傷。"
+    },
+    "other": [
+      [
+        "flood damage",
+        "洪水損害"
+      ],
+      [
+        "wind erosion",
+        "風蝕"
+      ],
+      [
+        "heat stress",
+        "熱緊迫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "storm-track-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "storm track:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The map showed a curved ___ marking where the storm center had passed over the sea during the night.",
+      "translation": "地圖畫了一條彎曲的風暴路徑，標出夜間風暴中心經過的海域。",
+      "reason": "本題用法：「storm track」表示「風暴路徑」。其他選項：rainfall total：曲線描述風暴中心的移動，而不是累計降雨深度；cloud ceiling：不是標示雲底離地高度；evacuation route：該路線走的是風暴，不是撤離人員。"
+    },
+    "cloze": {
+      "sentence": "Each dot on the projected ___ marked the expected position of the cyclone center six hours apart.",
+      "translation": "預測風暴路徑上的每個點，標出氣旋中心每隔六小時的預計位置。",
+      "reason": "本題用法：「storm track」表示「風暴路徑」。其他選項：rainfall total：點顯示氣旋中心的位置，不是雨量；cloud ceiling：時間序列的平面位置不是雲底高度；evacuation route：疏散路線指人要走哪裡，不是氣旋的位置。"
+    },
+    "other": [
+      [
+        "rainfall total",
+        "累積雨量"
+      ],
+      [
+        "cloud ceiling",
+        "雲幕高度"
+      ],
+      [
+        "evacuation route",
+        "疏散路線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "temperature-inversion-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "temperature inversion:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "Rising through the low layer, the balloon measured warmer air above cooler surface air, revealing a ___.",
+      "translation": "探空氣球上升穿過低層空氣時，測到地表冷空氣上方反而較暖，顯示有逆溫。",
+      "reason": "本題用法：「temperature inversion」表示「逆溫；氣溫在一定高度範圍內隨高度升高而上升」。其他選項：cold front：氣球量到上下溫度逆轉，不是在辨認水平移動的冷鋒；diurnal range：比較的是不同高度，不是白天和夜晚；normal lapse rate：正常遞減表示越高越冷，與所測相反。"
+    },
+    "cloze": {
+      "sentence": "The chart showed a ___ between 300 and 600 meters: temperature increased over that part of the ascent.",
+      "translation": "圖表顯示三百到六百公尺之間有逆溫；在那一段上升過程中，氣溫反而升高。",
+      "reason": "本題用法：「temperature inversion」表示「逆溫；氣溫在一定高度範圍內隨高度升高而上升」。其他選項：cold front：圖上描述一段高度內的升溫，不是冷鋒通過；diurnal range：不是同地不同時段的溫差；normal lapse rate：正常遞減不會在上升時出現升溫。"
+    },
+    "other": [
+      [
+        "cold front",
+        "冷鋒"
+      ],
+      [
+        "diurnal range",
+        "日夜溫差"
+      ],
+      [
+        "normal lapse rate",
+        "正常氣溫遞減率"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "marine-layer-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "marine layer:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A cool, damp ___ moved inland from the ocean and left the beachfront under low gray clouds.",
+      "translation": "一層涼而潮濕的海洋邊界層從海上移進陸地，低矮灰雲籠罩著濱海地帶。",
+      "reason": "本題用法：「marine layer」表示「海洋邊界層；濱海低層較涼、較濕的空氣」。其他選項：heat dome：場景是低層涼濕空氣，不是熱穹頂；jet stream：噴射氣流在高空，不是濱海低雲下的氣層；dust plume：沙塵帶會帶起沙塵，題中重點是海上涼濕空氣。"
+    },
+    "cloze": {
+      "sentence": "Although the inland hills were sunny, the harbor remained inside the shallow ___ of moist air next to the ocean.",
+      "translation": "內陸丘陵明明有陽光，港口卻還位於海邊低淺潮濕的海洋邊界層裡。",
+      "reason": "本題用法：「marine layer」表示「海洋邊界層；濱海低層較涼、較濕的空氣」。其他選項：heat dome：港口位在淺層潮濕海氣中，並非高溫熱穹頂；jet stream：題意是緊鄰海面的低空，不是高空強風帶；dust plume：沒有揚塵跡象，主體是海邊濕空氣。"
+    },
+    "other": [
+      [
+        "heat dome",
+        "熱穹頂"
+      ],
+      [
+        "jet stream",
+        "噴射氣流"
+      ],
+      [
+        "dust plume",
+        "沙塵帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "stiff-breeze-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "stiff breeze:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ blew steadily across the deck and kept the flags stretched out without slamming them in bursts.",
+      "translation": "一股有力的風持續吹過甲板，讓旗幟展開，不是一陣陣猛拍。",
+      "reason": "本題用法：「stiff breeze」表示「較強的風；相當有力的風」。其他選項：faint breeze：旗幟持續展開顯示不只是極弱微風；brief gust：風平穩持續，不是短暫的風力突升；dead calm：旗子被撐開表示有風。"
+    },
+    "cloze": {
+      "sentence": "By noon a ___ was pushing hard enough against our jackets to be noticeable, but it came at an even pace.",
+      "translation": "到中午時，一股較強的風明顯推著外套，但吹得很平穩。",
+      "reason": "本題用法：「stiff breeze」表示「較強的風；相當有力的風」。其他選項：faint breeze：能明顯推動外套，不符合極弱微風；brief gust：句中刻意寫風力平穩，而非短時間增強；dead calm：能感受到風壓，就不是無風。"
+    },
+    "other": [
+      [
+        "faint breeze",
+        "極弱的微風"
+      ],
+      [
+        "brief gust",
+        "短暫陣風"
+      ],
+      [
+        "dead calm",
+        "無風"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "gusty-wind-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "gusty wind:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ kept snapping the flag out straight and then letting it sag as short bursts came and went.",
+      "translation": "一陣陣忽強忽弱的風，讓旗子一下啪地拉直，一下又垂下來。",
+      "reason": "本題用法：「gusty wind」表示「陣風頻繁、不時增強的風」。其他選項：steady breeze：旗子反覆伸展再垂下，風力並不穩定；dead calm：旗子被陣陣吹起，不是無風；uniform airflow：一吹一停不符合均勻氣流。"
+    },
+    "cloze": {
+      "sentence": "The report described ___ because the readings swung sharply upward several times between calmer moments.",
+      "translation": "報告描述的是陣風頻繁的風，因為好幾次風速在較平靜的間隔中突然升高。",
+      "reason": "本題用法：「gusty wind」表示「陣風頻繁、不時增強的風」。其他選項：steady breeze：讀值多次迅速上升，不是穩定微風；dead calm：不只偶有風，還有多個明顯風速尖峰；uniform airflow：讀值忽高忽低，不是均勻。"
+    },
+    "other": [
+      [
+        "steady breeze",
+        "穩定微風"
+      ],
+      [
+        "dead calm",
+        "無風"
+      ],
+      [
+        "uniform airflow",
+        "均勻氣流"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "wind-shear-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "wind shear:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The profile showed ___, with the wind changing from weak southerly to strong westerly over a very short height interval.",
+      "translation": "剖面圖顯示有風切：高度只稍微增加，風就從弱南風變成強西風。",
+      "reason": "本題用法：「wind shear」表示「風切；短距離內風速或風向的快速變化」。其他選項：daily temperature range：變化的是風速和風向，不是日夜氣溫；snow drift：題目沒有描述風吹成的雪堆；uniform wind：極短高度內風改向增強，不符合均勻風。"
+    },
+    "cloze": {
+      "sentence": "Two sensors just a short distance apart recorded strikingly different wind directions at the same moment, revealing ___.",
+      "translation": "兩個相距很近的感測器在同一時刻記下差異很大的風向，顯示有風切。",
+      "reason": "本題用法：「wind shear」表示「風切；短距離內風速或風向的快速變化」。其他選項：daily temperature range：同一時刻比較兩地風向，不是量晝夜溫度；snow drift：感測器指出的是風向差，不是地面積雪；uniform wind：近距離風向迥異，不是均勻。"
+    },
+    "other": [
+      [
+        "daily temperature range",
+        "日夜溫差"
+      ],
+      [
+        "snow drift",
+        "吹積雪堆"
+      ],
+      [
+        "uniform wind",
+        "均勻風"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "prevailing-wind-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "prevailing wind:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "From years of records, the town identified its ___ as coming from the northwest more often than any other direction.",
+      "translation": "根據多年紀錄，鎮上確認最常從西北方吹來的是當地的盛行風。",
+      "reason": "本題用法：「prevailing wind」表示「盛行風；某地最常吹的風向」。其他選項：peak gust：比較的是長期最常見的來向，不是最強一次陣風；temporary lull：題目在找常出現的風，不是短暫停歇；wind chill：不是人體感到多冷。"
+    },
+    "cloze": {
+      "sentence": "The chart's longest directional bar was from the west, showing that the local ___ came from that quarter most frequently.",
+      "translation": "圖表上最長的風向長條位於西邊，顯示當地盛行風最常從那個方向吹來。",
+      "reason": "本題用法：「prevailing wind」表示「盛行風；某地最常吹的風向」。其他選項：peak gust：長條代表方向出現頻率，而非最大瞬間風速；temporary lull：最常來的方向不是風勢短暫變弱；wind chill：風寒不是西方出現頻率這類風向資料。"
+    },
+    "other": [
+      [
+        "peak gust",
+        "最大陣風"
+      ],
+      [
+        "temporary lull",
+        "短暫風勢減弱"
+      ],
+      [
+        "wind chill",
+        "風寒效應"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "trade-winds-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "trade winds:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The atlas used arrows on both sides of the equator to show the persistent tropical easterlies called the ___.",
+      "translation": "這本地圖集在赤道兩側用箭頭標出熱帶長年偏東的風，也就是信風。",
+      "reason": "本題用法：「trade winds」表示「信風；熱帶常年偏東的盛行風」。其他選項：polar easterlies：題目在赤道兩側，不是在極區；midlatitude westerlies：中緯度西風從西來，區域也不符；seasonal monsoons：這是常年偏東風，非因季節改變而形成的風系。"
+    },
+    "cloze": {
+      "sentence": "On the tropical ocean chart, the ___ blow generally from east to west, unlike the prevailing winds farther toward the poles.",
+      "translation": "在熱帶海洋圖上，信風大致由東向西吹，和較靠近兩極地區的盛行風不同。",
+      "reason": "本題用法：「trade winds」表示「信風；熱帶常年偏東的盛行風」。其他選項：polar easterlies：題目在熱帶海洋，不是極圈附近；midlatitude westerlies：一般由東向西，並非中緯度西風；seasonal monsoons：句中描述熱帶長期的偏東風，不是季節性風系。"
+    },
+    "other": [
+      [
+        "polar easterlies",
+        "極地東風"
+      ],
+      [
+        "midlatitude westerlies",
+        "中緯度西風"
+      ],
+      [
+        "seasonal monsoons",
+        "季風"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "jet-stream-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "jet stream:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "On the high-altitude chart, a narrow ribbon of very fast wind winding around the hemisphere marked the ___.",
+      "translation": "高空圖上，一道細長的強風帶蜿蜒延伸過半球，標示的就是噴射氣流。",
+      "reason": "本題用法：「jet stream」表示「噴射氣流；高空狹長的強風帶」。其他選項：sea breeze：海風是沿岸低層現象，不是環過半球的高空狹長帶；surface gust：地面陣風不在高空，也非廣域連續風帶；fog bank：霧團是懸浮的水滴，不是強風帶。"
+    },
+    "cloze": {
+      "sentence": "The researcher pointed to the ___ well above the clouds, a slender band of fast-moving air visible on the upper-air analysis.",
+      "translation": "研究員指著高空分析圖上遠在雲層上方的噴射氣流，那是一條狹長且快速流動的空氣帶。",
+      "reason": "本題用法：「jet stream」表示「噴射氣流；高空狹長的強風帶」。其他選項：sea breeze：位置遠高於雲層，不是海岸低空風；surface gust：圖上是高空狹長氣流，不是地面一次突發的風；fog bank：題目指出速度很快的氣流，不是能見度低的霧團。"
+    },
+    "other": [
+      [
+        "sea breeze",
+        "海風"
+      ],
+      [
+        "surface gust",
+        "地面陣風"
+      ],
+      [
+        "fog bank",
+        "霧團"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "air-mass-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "air mass:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A cold, dry ___ moved in from the north and replaced the humid air over the valley.",
+      "translation": "一個乾冷氣團從北方移來，取代山谷上空潮溼的空氣。",
+      "reason": "畫線詞 air mass 的意思是「氣團」。重點是大範圍空氣性質大致相近。cold front：中文是「冷鋒」，是氣團交界，而非整片空氣。heat wave：中文是「熱浪」，指持續偏熱的時段，不是一團空氣。rain band：中文是「降雨帶」，指帶狀的降水區，不是性質相近的大片空氣。"
+    },
+    "cloze": {
+      "sentence": "The class called the vast body of air with similar temperature and moisture throughout an ___.",
+      "translation": "課堂上把這一大片溫度和溼度性質相近的空氣稱為氣團。",
+      "reason": "應填 air mass。重點是大範圍空氣性質大致相近。cold front：放在此處不符，是氣團交界，而非整片空氣。heat wave：放在此處不符，指持續偏熱的時段，不是一團空氣。rain band：放在此處不符，指帶狀的降水區，不是性質相近的大片空氣。"
+    },
+    "other": [
+      [
+        "cold front",
+        "冷鋒"
+      ],
+      [
+        "heat wave",
+        "熱浪"
+      ],
+      [
+        "rain band",
+        "降雨帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "air-quality-alert-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "air quality alert:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The town issued an ___ after particle monitors showed unusually high readings.",
+      "translation": "監測站測到粒狀物濃度異常偏高後，鎮上發布了空氣品質警示。",
+      "reason": "畫線詞 air quality alert 的意思是「空氣品質警示」。公告對象是呼吸環境中的污染。flood warning：中文是「洪水警報」，警告的是積水或河水。wind advisory：中文是「強風注意報」，著重風勢，不是污染濃度。temperature report：中文是「氣溫報告」，提供冷熱資訊，沒有提醒空氣污染。"
+    },
+    "cloze": {
+      "sentence": "A public notice warning that smoke has made the local air unhealthy is an ___.",
+      "translation": "公開提醒煙霧造成當地空氣不健康的公告，是空氣品質警示。",
+      "reason": "應填 air quality alert。公告對象是呼吸環境中的污染。flood warning：放在此處不符，警告的是積水或河水。wind advisory：放在此處不符，著重風勢，不是污染濃度。temperature report：放在此處不符，提供冷熱資訊，沒有提醒空氣污染。"
+    },
+    "other": [
+      [
+        "flood warning",
+        "洪水警報"
+      ],
+      [
+        "wind advisory",
+        "強風注意報"
+      ],
+      [
+        "temperature report",
+        "氣溫報告"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "smoke-plume-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "smoke plume:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A dark ___ rose above the warehouse and curved east in the wind.",
+      "translation": "一道深色煙柱從倉庫上方升起，再被風吹向東方。",
+      "reason": "畫線詞 smoke plume 的意思是「煙柱」。煙從來源成束升起或飄散。rain shaft：中文是「降雨柱」，由雨滴形成而非煙霧。fog bank：中文是「霧團」，由霧構成，題中明說由來源冒煙。cloud shadow：中文是「雲影」，是雲投下的陰影，不是煙霧。"
+    },
+    "cloze": {
+      "sentence": "On the photograph, the narrow stream of smoke spreading downwind from a single source is the ___.",
+      "translation": "照片中由同一出煙點向下風處延伸的狹長煙束，就是煙柱。",
+      "reason": "應填 smoke plume。煙從來源成束升起或飄散。rain shaft：放在此處不符，由雨滴形成而非煙霧。fog bank：放在此處不符，由霧構成，題中明說由來源冒煙。cloud shadow：放在此處不符，是雲投下的陰影，不是煙霧。"
+    },
+    "other": [
+      [
+        "rain shaft",
+        "降雨柱"
+      ],
+      [
+        "fog bank",
+        "霧團"
+      ],
+      [
+        "cloud shadow",
+        "雲影"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "heat-dome-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "heat dome:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "A ___ kept the region unusually hot while the high-pressure pattern remained in place.",
+      "translation": "高壓型態持續不退時，熱穹頂使這一帶異常炎熱。",
+      "reason": "畫線詞 heat dome 的意思是「熱穹頂」。說的是讓熱天持續的高壓型態。cold front：中文是「冷鋒」，指冷氣團推進時的交界。sea breeze：中文是「海風」，是海陸之間的局部風，不是長時間盤踞的高壓。temperature anomaly：中文是「溫度距平」，是偏離平均的數值，不是造成偏熱的高壓型態。"
+    },
+    "cloze": {
+      "sentence": "The presenter used the term ___ for a persistent high-pressure pattern associated with several days of unusual heat.",
+      "translation": "主持人把與連續幾天異常高溫有關的持久高壓型態稱為熱穹頂。",
+      "reason": "應填 heat dome。說的是讓熱天持續的高壓型態。cold front：放在此處不符，指冷氣團推進時的交界。sea breeze：放在此處不符，是海陸之間的局部風，不是長時間盤踞的高壓。temperature anomaly：放在此處不符，是偏離平均的數值，不是造成偏熱的高壓型態。"
+    },
+    "other": [
+      [
+        "cold front",
+        "冷鋒"
+      ],
+      [
+        "sea breeze",
+        "海風"
+      ],
+      [
+        "temperature anomaly",
+        "溫度距平"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "brighten-up-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "brighten up:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The sky started to ___ enough to cast faint shadows, though the clouds never went away.",
+      "translation": "天色開始亮到看得見淡淡的影子，但雲一直沒散。",
+      "reason": "陰天稍微變亮，並不一定完全放晴，這裡用 brighten up；cloud over：指雲量增加，不是亮到能看到影子；darken further：天色會更暗，不是更亮；pour down：指下大雨，跟這裡光線變亮不同。"
+    },
+    "cloze": {
+      "sentence": "The forecast says the afternoon will ___ as breaks develop in the cloud cover and allow more sunlight through.",
+      "translation": "預報說下午雲層會出現空隙，陽光照進來，天色將轉亮。",
+      "reason": "應填 brighten up。雲少了一點，光線變多。cloud over：放在此處不符，表示雲增多。darken further：放在此處不符，與陽光透進來相反。pour down：放在此處不符，描述雨勢，不表示天色轉亮。"
+    },
+    "other": [
+      [
+        "cloud over",
+        "陰起來"
+      ],
+      [
+        "darken further",
+        "更加昏暗"
+      ],
+      [
+        "pour down",
+        "傾盆而下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "rain-out-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "rain out:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The theater can’t simply change venues, so heavy rain may ___ the outdoor performance before anyone takes the stage.",
+      "translation": "劇團沒辦法臨時換場地，所以如果下大雨，戶外演出可能還沒開始就取消。",
+      "reason": "rain out 這裡指因下雨而取消整場演出；briefly delay：只把開演時間往後移，演出還會舉行；interrupt：得先有演出在進行，題目說還沒開演；shorten：縮短的是演出長度，不是讓整場無法舉行。"
+    },
+    "cloze": {
+      "sentence": "A downpour could ___ the parade altogether; the organizers say there will be no parade if it keeps raining.",
+      "translation": "這場大雨可能害遊行整個取消；主辦方說，如果雨一直下，遊行就不會舉行。",
+      "reason": "rain out 填在此指雨下不停，遊行就完全不辦；briefly delay：只是晚一點出發，照樣會遊行；interrupt：是走到一半才打斷，不是整場不辦；shorten：可能少走幾條街，但遊行依然會辦。"
+    },
+    "other": [
+      [
+        "briefly delay",
+        "短暫延後"
+      ],
+      [
+        "interrupt",
+        "打斷；暫停"
+      ],
+      [
+        "shorten",
+        "縮短"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "chance-of-rain-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "chance of rain:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The morning forecast gives a 30 percent ___ for the town.",
+      "translation": "晨間預報說這座小鎮的降雨機率是百分之三十。",
+      "reason": "畫線詞 chance of rain 的意思是「降雨機率」。百分比描述的是會下雨的可能性。annual rainfall：中文是「年降雨量」，計算一年總雨量而不是機率。rain duration：中文是「降雨持續時間」，通常用時間表示，不是下雨可能性。rain intensity：中文是「降雨強度」，表示雨下得多急，不是會不會下。"
+    },
+    "cloze": {
+      "sentence": "The weather page uses a percentage to express the ___, so readers can see how likely rain is.",
+      "translation": "天氣網頁用百分比顯示降雨機率，讓讀者知道下雨的可能性。",
+      "reason": "應填 chance of rain。百分比描述的是會下雨的可能性。annual rainfall：放在此處不符，計算一年總雨量而不是機率。rain duration：放在此處不符，通常用時間表示，不是下雨可能性。rain intensity：放在此處不符，表示雨下得多急，不是會不會下。"
+    },
+    "other": [
+      [
+        "annual rainfall",
+        "年降雨量"
+      ],
+      [
+        "rain duration",
+        "降雨持續時間"
+      ],
+      [
+        "rain intensity",
+        "降雨強度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "annual-rainfall-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "annual rainfall:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The island's ___ rose last year after unusually wet months in spring and autumn.",
+      "translation": "春秋幾個月雨量異常偏多，讓島上去年的年降雨量增加。",
+      "reason": "畫線詞 annual rainfall 的意思是「年降雨量」。加總全年雨量，而非計算單月或機率。daily rainfall：中文是「日降雨量」，只有一天。chance of rain：中文是「降雨機率」，描述可能性，不是實際總量。rainy season：中文是「雨季」，指較多雨的季節，不是全年加總的數值。"
+    },
+    "cloze": {
+      "sentence": "Add up all measured rain over the calendar year to find the area's ___.",
+      "translation": "累計曆年內測得的所有降雨量，就能得到這一區的年降雨量。",
+      "reason": "應填 annual rainfall。加總全年雨量，而非計算單月或機率。daily rainfall：放在此處不符，只有一天。chance of rain：放在此處不符，描述可能性，不是實際總量。rainy season：放在此處不符，指較多雨的季節，不是全年加總的數值。"
+    },
+    "other": [
+      [
+        "daily rainfall",
+        "日降雨量"
+      ],
+      [
+        "chance of rain",
+        "降雨機率"
+      ],
+      [
+        "rainy season",
+        "雨季"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "river-gauge-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "river gauge:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "We checked the ___ beside the bridge to see how far the water had risen overnight.",
+      "translation": "我們查看橋邊的河川水位計，確認河水一夜之間上升多少。",
+      "reason": "畫線詞 river gauge 的意思是「河川水位計」。量的是河水表面高度。rain gauge：中文是「雨量計」，量的是降落的雨水，不是河水高度。thermometer：中文是「溫度計」，量溫度，不是水位。wind vane：中文是「風向標」，顯示風向，不量河水。"
+    },
+    "cloze": {
+      "sentence": "The numbered instrument fixed near the bank measures how high the river is. It is a ___.",
+      "translation": "河岸附近那個有刻度的裝置用來量河水高度，是河川水位計。",
+      "reason": "應填 river gauge。量的是河水表面高度。rain gauge：放在此處不符，量的是降落的雨水，不是河水高度。thermometer：放在此處不符，量溫度，不是水位。wind vane：放在此處不符，顯示風向，不量河水。"
+    },
+    "other": [
+      [
+        "rain gauge",
+        "雨量計"
+      ],
+      [
+        "thermometer",
+        "溫度計"
+      ],
+      [
+        "wind vane",
+        "風向標"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "radar-echo-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "radar echo:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The meteorologist said the bright ___ came from the heavy rain southwest of town.",
+      "translation": "氣象人員說，明亮的雷達回波來自鎮上西南方的大雨。",
+      "reason": "畫線詞 radar echo 的意思是「雷達回波」。指發射後被反射回來的雷達訊號。radar loop：中文是「雷達連續影像」，是一連串畫面的播放，不是單次反射訊號。forecast map：中文是「預報圖」，顯示預測結果，不專指反射回來的訊號。rain gauge reading：中文是「雨量計讀數」，來自地面量測，不是雷達反射。"
+    },
+    "cloze": {
+      "sentence": "A returned signal on the screen from raindrops reflecting a transmitted radar pulse is a ___.",
+      "translation": "畫面上雨滴反射雷達脈衝所傳回的訊號，就是雷達回波。",
+      "reason": "應填 radar echo。指發射後被反射回來的雷達訊號。radar loop：放在此處不符，是一連串畫面的播放，不是單次反射訊號。forecast map：放在此處不符，顯示預測結果，不專指反射回來的訊號。rain gauge reading：放在此處不符，來自地面量測，不是雷達反射。"
+    },
+    "other": [
+      [
+        "radar loop",
+        "雷達連續影像"
+      ],
+      [
+        "forecast map",
+        "預報圖"
+      ],
+      [
+        "rain gauge reading",
+        "雨量計讀數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "radar-loop-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "radar loop:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "I played the ___ several times to see which way the showers had been moving.",
+      "translation": "我重播幾次雷達連續影像，來看陣雨最近往哪個方向移動。",
+      "reason": "畫線詞 radar loop 的意思是「雷達連續影像」。多張雷達畫面依時間重複播放。radar echo：中文是「雷達回波」，是傳回的訊號，不是一連串畫面。single satellite photo：中文是「單張衛星照片」，只有一張，且來源不是雷達。rain gauge chart：中文是「雨量計圖表」，記錄量測雨量，不是雷達動畫。"
+    },
+    "cloze": {
+      "sentence": "Instead of one still radar frame, the weather site displays a repeating ___ made of several frames in time order.",
+      "translation": "天氣網站不只放一張靜態雷達圖，還依時間把幾張圖組成反覆播放的雷達連續影像。",
+      "reason": "應填 radar loop。多張雷達畫面依時間重複播放。radar echo：放在此處不符，是傳回的訊號，不是一連串畫面。single satellite photo：放在此處不符，只有一張，且來源不是雷達。rain gauge chart：放在此處不符，記錄量測雨量，不是雷達動畫。"
+    },
+    "other": [
+      [
+        "radar echo",
+        "雷達回波"
+      ],
+      [
+        "single satellite photo",
+        "單張衛星照片"
+      ],
+      [
+        "rain gauge chart",
+        "雨量計圖表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "ensemble-forecast-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "ensemble forecast:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The ___ showed several possible storm tracks instead of one line through the region.",
+      "translation": "系集預報顯示多條可能的風暴路徑，而不是一條穿過這一帶的路線。",
+      "reason": "畫線詞 ensemble forecast 的意思是「系集預報」。結合多次模擬，反映不同可能結果。single-run forecast：中文是「單次模式預報」，只從一次模擬取得。rainfall record：中文是「降雨紀錄」，記實際雨量，不比較模擬。radar loop：中文是「雷達連續影像」，播放雷達觀測畫面，並非多次模式預報。"
+    },
+    "cloze": {
+      "sentence": "The forecasters compared many simulations with slightly different starting conditions to produce an ___.",
+      "translation": "預報人員比較多次起始條件略有差異的模擬，製作系集預報。",
+      "reason": "應填 ensemble forecast。結合多次模擬，反映不同可能結果。single-run forecast：放在此處不符，只從一次模擬取得。rainfall record：放在此處不符，記實際雨量，不比較模擬。radar loop：放在此處不符，播放雷達觀測畫面，並非多次模式預報。"
+    },
+    "other": [
+      [
+        "single-run forecast",
+        "單次模式預報"
+      ],
+      [
+        "rainfall record",
+        "降雨紀錄"
+      ],
+      [
+        "radar loop",
+        "雷達連續影像"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "forecast-uncertainty-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "forecast uncertainty:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The wide range of predicted rain totals shows considerable ___ for the weekend.",
+      "translation": "預測雨量範圍很寬，顯示這個週末的預報仍有相當大的不確定性。",
+      "reason": "畫線詞 forecast uncertainty 的意思是「預報不確定性」。重點是結果仍有多種可能，不表示已確定。forecast agreement：中文是「預報一致」，和模式結果不同相反。recorded rainfall：中文是「實測雨量」，是已量到的結果，而非對未來的分歧。temperature anomaly：中文是「溫度距平」，比較溫度與參考平均，不表示風暴路徑預報把握度。"
+    },
+    "cloze": {
+      "sentence": "If two models disagree on where the storm will pass, their disagreement is evidence of ___.",
+      "translation": "如果兩個模式對風暴經過哪裡看法不一致，就反映出預報不確定性。",
+      "reason": "應填 forecast uncertainty。重點是結果仍有多種可能，不表示已確定。forecast agreement：放在此處不符，和模式結果不同相反。recorded rainfall：放在此處不符，是已量到的結果，而非對未來的分歧。temperature anomaly：放在此處不符，比較溫度與參考平均，不表示風暴路徑預報把握度。"
+    },
+    "other": [
+      [
+        "forecast agreement",
+        "預報一致"
+      ],
+      [
+        "recorded rainfall",
+        "實測雨量"
+      ],
+      [
+        "temperature anomaly",
+        "溫度距平"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "temperature-anomaly-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "temperature anomaly:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The chart shows a positive ___ because May was warmer than its long-term average.",
+      "translation": "五月比長期平均暖，所以圖上顯示正的溫度距平。",
+      "reason": "畫線詞 temperature anomaly 的意思是「溫度距平」。比較同月份實測值與參考平均值。daily high：中文是「日最高溫」，是單日的最高讀值，不是兩個數值之差。annual rainfall：中文是「年降雨量」，衡量雨水，並非氣溫。forecast uncertainty：中文是「預報不確定性」，是未來預測的把握程度，不是實測和平均的差。"
+    },
+    "cloze": {
+      "sentence": "The difference between this month's observed temperature and the reference-period average for the same month is the ___.",
+      "translation": "本月實測溫度和參考期間同月份平均溫度之差，就是溫度距平。",
+      "reason": "應填 temperature anomaly。比較同月份實測值與參考平均值。daily high：放在此處不符，是單日的最高讀值，不是兩個數值之差。annual rainfall：放在此處不符，衡量雨水，並非氣溫。forecast uncertainty：放在此處不符，是未來預測的把握程度，不是實測和平均的差。"
+    },
+    "other": [
+      [
+        "daily high",
+        "日最高溫"
+      ],
+      [
+        "annual rainfall",
+        "年降雨量"
+      ],
+      [
+        "forecast uncertainty",
+        "預報不確定性"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "dry-season-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "dry season:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The river gets shallower in the ___, when rainfall is usually low for several months.",
+      "translation": "每年連續幾個月很少下雨的乾季，河水會變淺。",
+      "reason": "畫線詞 dry season 的意思是「乾季」。是規律出現且雨量偏少的一段季節。rainy season：中文是「雨季」，通常雨量偏多。afternoon shower：中文是「午後陣雨」，是一次短暫降雨，不是反覆出現的少雨季節。shoulder season：中文是「旅遊平季」，依遊客旺淡季區分，不必少雨。"
+    },
+    "cloze": {
+      "sentence": "The local climate's recurring months of little rainfall, between wetter periods, make up the ___.",
+      "translation": "當地在較溼的時段之間，每年都會有幾個月很少降雨，這段時間就是乾季。",
+      "reason": "應填 dry season。是規律出現且雨量偏少的一段季節。rainy season：放在此處不符，通常雨量偏多。afternoon shower：放在此處不符，是一次短暫降雨，不是反覆出現的少雨季節。shoulder season：放在此處不符，依遊客旺淡季區分，不必少雨。"
+    },
+    "other": [
+      [
+        "rainy season",
+        "雨季"
+      ],
+      [
+        "afternoon shower",
+        "午後陣雨"
+      ],
+      [
+        "shoulder season",
+        "旅遊平季"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "rainy-season-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "rainy season:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The garden fills with fast-growing greenery during the ___, when downpours become frequent.",
+      "translation": "進入雨季後，大雨變得頻繁，花園裡青綠植物迅速長滿。",
+      "reason": "畫線詞 rainy season 的意思是「雨季」。這是一年當中相對多雨的月份。dry season：中文是「乾季」，通常較少降雨。chance of rain：中文是「降雨機率」，是某時段下雨可能性，不是一整個季節。single cloudburst：中文是「一場驟雨」，是單次短時降雨，不是整段多雨季。"
+    },
+    "cloze": {
+      "sentence": "The island receives most of its yearly rainfall during these wet months, known as the ___.",
+      "translation": "這座島一年的降雨大部分集中在這幾個溼潤的月份，也就是雨季。",
+      "reason": "應填 rainy season。這是一年當中相對多雨的月份。dry season：放在此處不符，通常較少降雨。chance of rain：放在此處不符，是某時段下雨可能性，不是一整個季節。single cloudburst：放在此處不符，是單次短時降雨，不是整段多雨季。"
+    },
+    "other": [
+      [
+        "dry season",
+        "乾季"
+      ],
+      [
+        "chance of rain",
+        "降雨機率"
+      ],
+      [
+        "single cloudburst",
+        "一場驟雨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  },
+  {
+    "id": "shoulder-season-weather-forecast-and-conditions-20261217-1430",
+    "senseId": "shoulder season:weather-forecast-and-conditions",
+    "meaning": {
+      "sentence": "The cafés are still open in the ___, but the main rush of summer guests has passed.",
+      "translation": "旅遊平季咖啡館仍營業，但夏天最大的旅客人潮已經過去。",
+      "reason": "畫線詞 shoulder season 的意思是「旅遊平季」。依旅遊人潮區分，旺季和淡季中間的時段。peak season：中文是「旅遊旺季」，是最繁忙的時段。off-season：中文是「旅遊淡季」，是最冷清的時段。rainy season：中文是「雨季」，按降雨量區分，不是旅客多寡。"
+    },
+    "cloze": {
+      "sentence": "Book between the busiest holiday weeks and the quietest months if you want to travel in the ___.",
+      "translation": "想在旅遊平季出遊，就把行程訂在最繁忙的假期和最冷清的月份之間。",
+      "reason": "應填 shoulder season。依旅遊人潮區分，旺季和淡季中間的時段。peak season：放在此處不符，是最繁忙的時段。off-season：放在此處不符，是最冷清的時段。rainy season：放在此處不符，按降雨量區分，不是旅客多寡。"
+    },
+    "other": [
+      [
+        "peak season",
+        "旅遊旺季"
+      ],
+      [
+        "off-season",
+        "旅遊淡季"
+      ],
+      [
+        "rainy season",
+        "雨季"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "72042f21065d3441110ea3f4b564181e995c6d9f"
+    }
+  }
+]
