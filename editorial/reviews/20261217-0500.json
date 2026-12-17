@@ -1,0 +1,292 @@
+{
+  "base": "f72a724941f4d10891849d44c8491a6ebb927a4a",
+  "freeze": "2026-12-17T05:00:00Z",
+  "counts": [
+    {
+      "batch": "0300",
+      "entryCommit": "9072e3395799a129a407a733515b9b7cf23a6f8f",
+      "questionCommit": "aca7656fb6e83c0f9411f95b4c3e7a85497b3782",
+      "intake": 12,
+      "accepted": 10,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0500-01.json",
+        "editorial/questions/qa-approved-20261217-0500-01.json"
+      ]
+    },
+    {
+      "batch": "0330",
+      "entryCommit": "d0cec126f2d223887ae8119ec2f6a2b47fed66aa",
+      "questionCommit": "45b76e2ec83cec11d77abc66174e5c05cf459674",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0500-02.json",
+        "editorial/questions/qa-approved-20261217-0500-02.json"
+      ]
+    },
+    {
+      "batch": "0400",
+      "entryCommit": "33d9c78f304db8ef0ca1cfed21c7b94d99efc28e",
+      "questionCommit": "1beedeb8e6123bbb0a72820bc354828f96d8c667",
+      "intake": 8,
+      "accepted": 7,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0500-03.json",
+        "editorial/questions/qa-approved-20261217-0500-03.json"
+      ]
+    },
+    {
+      "batch": "0430",
+      "entryCommit": "b68bb7a31f64751964d1c3842c4436f31f15fe43",
+      "questionCommit": "418201c870cffc28dec1838bcb6b83fe57d63d7b",
+      "intake": 1,
+      "accepted": 0,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0500-04.json",
+        "editorial/questions/qa-approved-20261217-0500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "touch sample:museum-use",
+      "batch": "0300",
+      "questionId": "touch-sample-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單件可觸摸的展示樣品，與整組 handling collection 不同；自然改寫中譯。"
+    },
+    {
+      "senseId": "visitor route:museum-use",
+      "batch": "0300",
+      "questionId": "visitor-route-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "參觀動線指指定的行走路徑，與整體參觀人流 visitor circulation 有別。"
+    },
+    {
+      "senseId": "backing board:museum-use",
+      "batch": "0300",
+      "questionId": "backing-board-museum-use-20261217-0300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與既有 mounting board 的硬底板義和 mount a print 搭配重疊；待另寫只在背面支撐、不直接裱貼的明確義項。"
+    },
+    {
+      "senseId": "glare control:museum-use",
+      "batch": "0300",
+      "questionId": "glare-control-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "調整反光強度與可閱讀性，和隔音、溫濕度與人流不同。"
+    },
+    {
+      "senseId": "display rotation:museum-use",
+      "batch": "0300",
+      "questionId": "display-rotation-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輪替實際做法與 rotation schedule 的時間表有別；仍需全庫驗證已有展品輪替義。"
+    },
+    {
+      "senseId": "return date:museum-use",
+      "batch": "0300",
+      "questionId": "return-date-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "歸還物件的日期，不是購買或開幕；用更清楚的出借方庫房例子。"
+    },
+    {
+      "senseId": "display cradle:museum-use",
+      "batch": "0300",
+      "questionId": "display-cradle-museum-use-20261217-0300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "display cradle 與既有 cradle mount/support cradle 基本是同一種依外形托住物件的展示支架，適合作為用法別稱，避免另立。"
+    },
+    {
+      "senseId": "custody transfer:museum-use",
+      "batch": "0300",
+      "questionId": "custody-transfer-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改為明示保留所有權；沒有買賣本身不能排除無償轉讓。"
+    },
+    {
+      "senseId": "gallery map:museum-use",
+      "batch": "0300",
+      "questionId": "gallery-map-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "地圖是找不同展廳的媒介，不等於指定路線本身。"
+    },
+    {
+      "senseId": "coat check token:museum-use",
+      "batch": "0300",
+      "questionId": "coat-check-token-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "寄放外套後領回用的號牌，非一般進場或停車；需確認既有 coat check ticket 是否同義。"
+    },
+    {
+      "senseId": "seating alcove:museum-use",
+      "batch": "0300",
+      "questionId": "seating-alcove-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "坐位設在牆面凹進的地方，不必是一面彎曲的牆。"
+    },
+    {
+      "senseId": "light-sensitive pigment:museum-use",
+      "batch": "0300",
+      "questionId": "light-sensitive-pigment-museum-use-20261217-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確定題意是實際變色的顏料，避免把一般藍墨水一概當顏料。"
+    },
+    {
+      "senseId": "clear night:skywatching-use",
+      "batch": "0330",
+      "questionId": "clear-night-skywatching-use-20261217-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Make visibility explicitly cloudless and fog-free, so foggy night cannot be inferred."
+    },
+    {
+      "senseId": "below the horizon:skywatching-use",
+      "batch": "0330",
+      "questionId": "below-the-horizon-skywatching-use-20261217-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Sun or Moon actually crosses the clear, unobstructed horizon; updated competing explanations."
+    },
+    {
+      "senseId": "an observing session:skywatching-use",
+      "batch": "0330",
+      "questionId": "an-observing-session-skywatching-use-20261217-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Rooftop telescope is idiomatic; distinguish active observing session from lecture."
+    },
+    {
+      "senseId": "apparent brightness:skywatching-use",
+      "batch": "0330",
+      "questionId": "apparent-brightness-skywatching-use-20261217-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Observed brightness differs from intrinsic light output; improve English and Taiwanese."
+    },
+    {
+      "senseId": "celestial coordinates:skywatching-use",
+      "batch": "0330",
+      "questionId": "celestial-coordinates-skywatching-use-20261217-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Direction on the sky, not distance or camera exposure; improve idiomatic English."
+    },
+    {
+      "senseId": "pencil extender:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "pencil-extender-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接長短到難握的鉛筆，不是削或裝；C 換課堂用彩鉛，分開使用情境。"
+    },
+    {
+      "senseId": "refill pack:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "refill-pack-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是補充耗材，不是一般包裝；M/C 明確用完現有載具，翻譯不叫『取用盒』。"
+    },
+    {
+      "senseId": "pen grip:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "pen-grip-desktop-paper-tools-20261217-0400",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 pencil grip 是同用途的套式握筆器；新題也以鉛筆為例，先保留筆種變體作搭配。"
+    },
+    {
+      "senseId": "copy stand:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "copy-stand-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "翻拍架固定俯拍，不是壓紙和相機背帶；改 C 平板以免誤會是電子平板。"
+    },
+    {
+      "senseId": "book weight:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "book-weight-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壓書依工具的預定用途；原鉛筆延長器也可能被臨時拿來壓頁，補有寬度有重量且專為壓頁設計。"
+    },
+    {
+      "senseId": "lay-flat binding:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "lay-flat-binding-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "同一種裝訂的 lay-flat / layflat / lay flat 只應併列；使用條件不需按書脊，並非夾上外物。"
+    },
+    {
+      "senseId": "pencil board:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "pencil-board-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄硬片在正在寫的紙下面保護後頁，並非桌面大型墊子；改 C 排除桌曆也可墊的偶然用途。"
+    },
+    {
+      "senseId": "pressure-sensitive label:desktop-paper-tools",
+      "batch": "0400",
+      "questionId": "pressure-sensitive-label-desktop-paper-tools-20261217-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 明示不要水，原只排除刷膠加熱不足以排除遇水啟黏。用繁中『按壓即可貼上的自黏標籤』避免行業詞過度綁定。"
+    },
+    {
+      "senseId": "packed flat:parcel-packaging-use",
+      "batch": "0430",
+      "questionId": "packed-flat-parcel-packaging-use-20261217-0430",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已收 pack flat，既有義包含扁平方式裝箱；這是同義的過去分詞用法，不獨立新增。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 26,
+  "accepted": 22,
+  "hold": 4,
+  "amended": 19,
+  "tiers": {
+    "beginner": 8,
+    "intermediate": 6,
+    "advanced": 8
+  },
+  "totals": {
+    "senses": 24559,
+    "heads": 21436,
+    "questions": 49606
+  }
+}
