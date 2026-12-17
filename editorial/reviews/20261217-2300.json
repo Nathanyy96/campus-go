@@ -1,0 +1,684 @@
+{
+  "base": "f5d5b6bbe9626288826ee160b1443c26fab93660",
+  "freeze": "2026-12-16T23:00:00Z",
+  "counts": [
+    {
+      "batch": "2100",
+      "entryCommit": "dce8ba4119bd476c8d8631e915d5d0ca20453567",
+      "questionCommit": "40e2b2bf4e839da1756612a87caf87597b5d5a3c",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2300-01.json",
+        "editorial/questions/qa-approved-20261217-2300-01.json"
+      ]
+    },
+    {
+      "batch": "2130",
+      "entryCommit": "718de8ce57ef63dfd550df1d7d89da9ca9540d24",
+      "questionCommit": "71e62c9889aa63ecf31b021feda0f2efc8e08fad",
+      "intake": 29,
+      "accepted": 29,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2300-02.json",
+        "editorial/questions/qa-approved-20261217-2300-02.json"
+      ]
+    },
+    {
+      "batch": "2200",
+      "entryCommit": "1466481778941a79b38b056f5fda43bdae69de83",
+      "questionCommit": "4b4c34a6f45a78dee7349dafe6376965d62c3877",
+      "intake": 23,
+      "accepted": 21,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2300-03.json",
+        "editorial/questions/qa-approved-20261217-2300-03.json"
+      ]
+    },
+    {
+      "batch": "2230",
+      "entryCommit": "dd21a6befc6f95bf6c996b9358a12cf6ae419301",
+      "questionCommit": "f6d1ae84fa431d2263ccad82b7309d7f8a40b0a1",
+      "intake": 10,
+      "accepted": 8,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-2300-04.json",
+        "editorial/questions/qa-approved-20261217-2300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "text cursor:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "text-cursor-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "會閃的輸入點和捲軸滑塊、頁碼、滑鼠墊不同；譯『點一下』。"
+    },
+    {
+      "senseId": "zoom level:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "zoom-level-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "放大倍率而非網速、分頁或頁次；『設成……而非』更順。"
+    },
+    {
+      "senseId": "text reflow:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "text-reflow-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依可用寬度重換行，並非存檔、檢查拼字或鎖螢幕；平板用直向語法。"
+    },
+    {
+      "senseId": "reading order:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "reading-order-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多欄閱讀先後 vs 字色、亮度和容量，改自然 TW。"
+    },
+    {
+      "senseId": "accessible name:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "accessible-name-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "供螢幕閱讀器辨識元件、非可按範圍或焦點外觀，證據充足。"
+    },
+    {
+      "senseId": "video transcript:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "video-transcript-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐字稿可不播影片閱讀，但原 C 摘要也能從頭到尾讀，補完整口語內容。"
+    },
+    {
+      "senseId": "skip link:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "skip-link-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "鍵盤跳過同頁重複導覽、焦點跳主區，非外部連結、列印、或搜尋；技術同義須查。"
+    },
+    {
+      "senseId": "text spacing:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "text-spacing-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "字與字及行與行分別加間隔，不是改讀取先後、色彩或字數。"
+    },
+    {
+      "senseId": "menu bar:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "menu-bar-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "檔案／檢視／說明打開各自命令，非標題、狀態或網址。"
+    },
+    {
+      "senseId": "progress bar:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "progress-bar-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "隨步驟或安裝進展增加的指示，非使用者控制的音量或警示。"
+    },
+    {
+      "senseId": "scroll thumb:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "scroll-thumb-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "垂直軌道的位置滑塊隨捲動變化，而非游標、調大小或分頁。"
+    },
+    {
+      "senseId": "full-screen mode:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "full-screen-mode-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "占全畫面讓桌面不可見，非無痕、分屏或變色。"
+    },
+    {
+      "senseId": "picture-in-picture:reading-and-media-interface",
+      "batch": "2100",
+      "questionId": "picture-in-picture-reading-and-media-interface-20261217-2100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小窗覆疊其他應用剛好不同於分屏、全屏或只聽。"
+    },
+    {
+      "senseId": "free-throw line:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "free-throw-line-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "罰球出手位置，和底線、中線、邊線區隔；既有 foul line 為保齡球別義。"
+    },
+    {
+      "senseId": "three-point line:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "three-point-line-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "三分計分區而非進攻半場或出界線。"
+    },
+    {
+      "senseId": "corner three:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "corner-three-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "底角與三分線外都明示，避免把直線段說成弧線。"
+    },
+    {
+      "senseId": "bounce pass:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "bounce-pass-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以球先碰地再到隊友手上區分其他起手和投籃。"
+    },
+    {
+      "senseId": "chest pass:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "chest-pass-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補明不觸地，排除可能同樣從胸前出手的地板傳球。"
+    },
+    {
+      "senseId": "overhead pass:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "overhead-pass-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "避免原題 a overhead 的錯誤及冠詞選答線索；從頭頂傳出。"
+    },
+    {
+      "senseId": "shot clock violation:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "shot-clock-violation-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以時間歸零仍持球區隔其他球權／腳步違例。"
+    },
+    {
+      "senseId": "backcourt violation:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "backcourt-violation-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補清楚己方已在前場控球、球傳到同隊後場。"
+    },
+    {
+      "senseId": "held ball:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "held-ball-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "爭球狀態不是鬆球、腳碰球或投失；不與跳球本身混同。"
+    },
+    {
+      "senseId": "possession arrow:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "possession-arrow-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只描述採輪替球權情形的箭頭，不推廣至所有賽制。"
+    },
+    {
+      "senseId": "inbound pass:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "inbound-pass-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "界外傳球予場內隊友；既有 throw-in 是足球擲界外球。"
+    },
+    {
+      "senseId": "baseline drive:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "baseline-drive-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由底角沿底線運球切籃下，不是傳球或投球。"
+    },
+    {
+      "senseId": "skip pass:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "skip-pass-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "強化對側橫傳，不把對側底角和側翼混為一處。"
+    },
+    {
+      "senseId": "weak side:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "weak-side-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依球的位置定強弱邊，不是固定球場左右。"
+    },
+    {
+      "senseId": "help defense:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "help-defense-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "隊友遭突破時協助防守，與雙人包夾、防守整體配置分開。"
+    },
+    {
+      "senseId": "zone defense:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "zone-defense-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "各人主要負責區域，不暗示整回合都只能固定不動。"
+    },
+    {
+      "senseId": "man-to-man defense:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "man-to-man-defense-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "各人主要對位特定對手，不另假設都不會協防。"
+    },
+    {
+      "senseId": "double team:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "double-team-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩人同時包同一人，而非防守站位或反攻。"
+    },
+    {
+      "senseId": "box out:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "box-out-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "卡住對手搶籃板的路線，與搶到球這個結果不同。"
+    },
+    {
+      "senseId": "offensive rebound:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "offensive-rebound-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "己隊投失後取球，比舊廣義 rebound 更具體。"
+    },
+    {
+      "senseId": "defensive rebound:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "defensive-rebound-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對手投失後取球，不是攔截傳球或跳球，與廣義 rebound 分開。"
+    },
+    {
+      "senseId": "putback layup:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "putback-layup-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "進攻籃板後立刻以上籃方式補進，非僅搶到板或站定罰球。"
+    },
+    {
+      "senseId": "air ball:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "air-ball-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球未碰框和板，與擦板、被封阻或投進分開。"
+    },
+    {
+      "senseId": "jump shot:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "jump-shot-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補英文朝籃框出手，單憑跳起也能傳球。"
+    },
+    {
+      "senseId": "layup line:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "layup-line-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輪流上籃的熱身隊伍，不是場地上的劃線或候補座。"
+    },
+    {
+      "senseId": "set shot:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "set-shot-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雙腳留地投向籃框，需要有投籃線索，非彈地傳隊友。"
+    },
+    {
+      "senseId": "practice jersey:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "practice-jersey-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "更正 each player 搭配 a jersey；練習球衣與正式比賽球衣分開。"
+    },
+    {
+      "senseId": "dead ball:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "dead-ball-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "賽事暫停中的球狀態，不是恢復比賽後的快攻。"
+    },
+    {
+      "senseId": "run the floor:basketball-play-and-court",
+      "batch": "2130",
+      "questionId": "run-the-floor-basketball-play-and-court-20261217-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際在轉換中跑到另一端，與持球停留、喊暫停和原地掩護區隔。"
+    },
+    {
+      "senseId": "flower delivery:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "flower-delivery-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "服務重點是送到指定地點，非代包裝。與 grocery delivery 等同屬配送，但不是同件服務。"
+    },
+    {
+      "senseId": "fresh flowers:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "fresh-flowers-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "fresh 描述採摘後的狀態，不是只要看起來新鮮就算；cuts 有時也可乾燥保存，兩詞不互為別稱。"
+    },
+    {
+      "senseId": "cut flowers:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "cut-flowers-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是剪離母株花梗、無根；與鮮花的狀態區別，改 E/Q 口語。"
+    },
+    {
+      "senseId": "flower arrangement:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "flower-arrangement-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "作品可用花、葉材搭配；與桌中央位置、束成一把是不同分類。C 冠詞不應提示。"
+    },
+    {
+      "senseId": "floral centerpiece:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "floral-centerpiece-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "在餐桌中央擺的花藝作品，可能有不同容器；和一般插花有用途限制。"
+    },
+    {
+      "senseId": "bud vase:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "bud-vase-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "瓶口窄，只放少量花枝。C 原種植箱也能擺一枝，補狹窄瓶口。"
+    },
+    {
+      "senseId": "mixed bouquet:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "mixed-bouquet-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多花種並非多種顏色而已；例句修改。若先前 mixed flower bouquet 已精確教同用法，不另開。"
+    },
+    {
+      "senseId": "hand-tied bouquet:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "hand-tied-bouquet-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點手持排列再綁莖，不等於混合花種或婚禮情境；C 改送禮場景，和 E 長例拉開。"
+    },
+    {
+      "senseId": "bridal bouquet:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "bridal-bouquet-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "手持捧花，非戴身上的腕花、頭紗夾；兩句自然。"
+    },
+    {
+      "senseId": "bouquet wrap:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "bouquet-wrap-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "包住花束的紙材，並非標價或花梗；例句修『在紙面前』語意。"
+    },
+    {
+      "senseId": "floral shears:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "floral-shears-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "花梗/葉材專用剪；不要限定只剪花或泛等同所有修枝剪。C 加明剪切動作。"
+    },
+    {
+      "senseId": "filler flower:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "filler-flower-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "配花以填空為主，不是用於引導視線的主花或線條花材；台灣一律大理花。"
+    },
+    {
+      "senseId": "focal flower:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "focal-flower-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主花依花藝設計的功能，不以品種或位置強制限定；兩題明顯聚焦。"
+    },
+    {
+      "senseId": "line flower:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "line-flower-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用花材建出輪廓或走向，非一定垂直高，又非填補間隙；台灣量詞一枝。"
+    },
+    {
+      "senseId": "floral garland:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "floral-garland-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "串成長條花飾，不是閉合花環或花瓶插花；調整『繞布』。"
+    },
+    {
+      "senseId": "flower crown:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "flower-crown-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "戴頭上的花冠，非腕花。flower head wreath 或 floral crown 若舊條已有完全同義需併。"
+    },
+    {
+      "senseId": "wrist corsage:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "wrist-corsage-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "手腕位置，與別在衣領的花飾不同。wristlet corsage 語義相同不應另收。"
+    },
+    {
+      "senseId": "plant sleeve:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "plant-sleeve-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "將盆栽套入可拿下的包材，非盆底盤或紙卡；簡化繁中重複。"
+    },
+    {
+      "senseId": "care card:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "care-card-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "資訊內容是照護條件，不是單純附卡用途、感謝等；台灣照護小卡自然。"
+    },
+    {
+      "senseId": "ribbon bow:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "ribbon-bow-flower-shop-and-bouquets-20261217-2200",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "限定緞帶材質的 bow，沒有新增固定英義，若需例子保留在 bow 的結飾義，不新開項。"
+    },
+    {
+      "senseId": "flower bucket:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "flower-bucket-flower-shop-and-bouquets-20261217-2200",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "一般可盛放切花的桶，沒有比 bucket + 使用情境更多語義；可在 bucket 或 florist 的例句教，不另建。"
+    },
+    {
+      "senseId": "flower stand:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "flower-stand-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "作為賣花攤位是 stand 店攤義搭配，但不同於苗圃及展示架；如舊 flower stall 同一攤則併。"
+    },
+    {
+      "senseId": "floral arch:flower-shop-and-bouquets",
+      "batch": "2200",
+      "questionId": "floral-arch-flower-shop-and-bouquets-20261217-2200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可走過的花藝裝飾架，而非掛於架上的花串或平面桌花。"
+    },
+    {
+      "senseId": "dry goods:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "dry-goods-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "超市的乾貨義與鮮食、冷藏和冷凍區分；不暗示布匹雜貨舊義。"
+    },
+    {
+      "senseId": "bulk aisle:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "bulk-aisle-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可依重量舀取的散裝區，不是付款/冷凍/客服；短例中文去重。"
+    },
+    {
+      "senseId": "meal prep container:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "meal-prep-container-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "先分裝未來的一份，非購物搬運；與普通午餐盒有備餐用途差。"
+    },
+    {
+      "senseId": "pantry inventory:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "pantry-inventory-pantry-packaging-and-groceries-20261217-2230",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "為檢查手邊食材存量的清單，雖可辨識，但透明 pantry + inventory，既有 inventory 義下加搭配較合理。"
+    },
+    {
+      "senseId": "peel-back lid:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "peel-back-lid-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "撕封非旋轉，C 避免說原來就薄的封膜摺成薄片，再給食品容器語境。"
+    },
+    {
+      "senseId": "spouted pouch:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "spouted-pouch-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "柔軟袋體配出嘴，非無嘴平袋、玻璃罐或紙盒；修生硬出嘴中譯。"
+    },
+    {
+      "senseId": "grocery tote:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "grocery-tote-pantry-packaging-and-groceries-20261217-2230",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "grocery tote 就是裝雜貨的 shopping tote / reusable shopping bag，無須另開以物品用途自由組合的詞條。"
+    },
+    {
+      "senseId": "serving suggestion:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "serving-suggestion-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "圖上選配不代表內容物，不是成分、日期或保存條件。"
+    },
+    {
+      "senseId": "country of origin:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "country-of-origin-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "談商品來源國而非零售國、價格、份量或品牌；無意推定個別法律。"
+    },
+    {
+      "senseId": "drained weight:pantry-packaging-and-groceries",
+      "batch": "2230",
+      "questionId": "drained-weight-pantry-packaging-and-groceries-20261217-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "去掉浸液後固體重量，與含包裝、份數、液體體積區分。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 75,
+  "accepted": 71,
+  "hold": 4,
+  "amended": 51,
+  "tiers": {
+    "beginner": 24,
+    "advanced": 14,
+    "intermediate": 33
+  },
+  "totals": {
+    "senses": 25730,
+    "heads": 22607,
+    "questions": 51948
+  }
+}
