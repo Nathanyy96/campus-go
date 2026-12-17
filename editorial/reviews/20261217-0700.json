@@ -1,0 +1,388 @@
+{
+  "base": "4f3f0d8167752c04264fea82ab0766eb6f4980a4",
+  "freeze": "2026-12-17T07:00:00Z",
+  "counts": [
+    {
+      "batch": "0500",
+      "entryCommit": "4f23b68fa71df8a2a281edafc2fcefdd64b4e907",
+      "questionCommit": "aa611163f618bd4904a22a06da94fcb93813be09",
+      "intake": 7,
+      "accepted": 1,
+      "held": 6,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0700-01.json",
+        "editorial/questions/qa-approved-20261217-0700-01.json"
+      ]
+    },
+    {
+      "batch": "0530",
+      "entryCommit": "9f8190ae4cb6ddbc948a18df472d9a2449911907",
+      "questionCommit": "248afcaef49e9cc734ec4f23efc71d1bcd573013",
+      "intake": 9,
+      "accepted": 7,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0700-02.json",
+        "editorial/questions/qa-approved-20261217-0700-02.json"
+      ]
+    },
+    {
+      "batch": "0600",
+      "entryCommit": "2ae5a276eae262f1d1e576ddf8b3f2fff79848bb",
+      "questionCommit": "7c64b0b915c872f1ec1120aeda8f0fafe83f6088",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0700-03.json",
+        "editorial/questions/qa-approved-20261217-0700-03.json"
+      ]
+    },
+    {
+      "batch": "0630",
+      "entryCommit": "cef5acafbb9f0fa266f595c881b5ddc60b498139",
+      "questionCommit": "b51f0eeb461c061708314e1187dee75cdba606af",
+      "intake": 16,
+      "accepted": 16,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-0700-04.json",
+        "editorial/questions/qa-approved-20261217-0700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "take the drawers out:moving-assembly",
+      "batch": "0500",
+      "questionId": "take-the-drawers-out-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "開放背面加上完整移除確實排除清空，但 take + 受詞 + out 的抽屜只是例子；宜收進 take out 裡。"
+    },
+    {
+      "senseId": "pack the screws separately:moving-assembly",
+      "batch": "0500",
+      "questionId": "pack-the-screws-separately-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "pack + 受詞 + separately 中螺絲可自由代換；屬裝箱句，不獨立詞卡。"
+    },
+    {
+      "senseId": "leave the top box open:moving-assembly",
+      "batch": "0500",
+      "questionId": "leave-the-top-box-open-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "leave + 物件 + open 的最上面的箱子是具體場景，不是固定詞組。"
+    },
+    {
+      "senseId": "turn the desk on its side:moving-assembly",
+      "batch": "0500",
+      "questionId": "turn-the-desk-on-its-side-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "平放、側放與倒放的選項分明，但可複用的結構是 turn something on its side，不應把單一書桌寫成固定詞。"
+    },
+    {
+      "senseId": "wrap the corners:moving-assembly",
+      "batch": "0500",
+      "questionId": "wrap-the-corners-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "泡棉保護角落的包裝指令屬可自由組成；可作 wrap 或 protect the corners 的用法示例。"
+    },
+    {
+      "senseId": "slide it into place:moving-assembly",
+      "batch": "0500",
+      "questionId": "slide-it-into-place-moving-assembly-20261217-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "slide into place 是常用固定結果搭配，保留 it 當句式；蓋子已對準槽且需要沿槽推進，排除留原位與翻面。"
+    },
+    {
+      "senseId": "line up the screw holes:moving-assembly",
+      "batch": "0500",
+      "questionId": "line-up-the-screw-holes-moving-assembly-20261217-0500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有已審核 line up the holes 以兩片金屬板與固定件示範同一孔位對齊；納入既有用法例示，不獨立添詞。"
+    },
+    {
+      "senseId": "push off from shore:small-boat-use",
+      "batch": "0530",
+      "questionId": "push-off-from-shore-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "靠岸起程、碰碎石需先推開，與繫船及上岸有別；修正繁中及第三干擾項坡向。"
+    },
+    {
+      "senseId": "switch paddling sides:small-boat-use",
+      "batch": "0530",
+      "questionId": "switch-paddling-sides-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩模式都明示左、右划槳切換，第二題排除換座，使用 paddle 而非 oar。"
+    },
+    {
+      "senseId": "keep the bow pointed upstream:small-boat-use",
+      "batch": "0530",
+      "questionId": "keep-the-bow-pointed-upstream-small-boat-use-20261217-0530",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "一般 keep + 受詞 + pointed + 方向的造句，加上上游只是情境替換；適合 bow 或 upstream 例句，不單列。"
+    },
+    {
+      "senseId": "ship water:small-boat-use",
+      "batch": "0530",
+      "questionId": "ship-water-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都明示水已進船並積在內部，不是僅打濕甲板或由破洞慢慢滲水；修自然中文。"
+    },
+    {
+      "senseId": "a paddle drip ring:small-boat-use",
+      "batch": "0530",
+      "questionId": "a-paddle-drip-ring-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "擋水環阻的是沿槳桿流動的水，不是槳繩或提把；避免擋水環滑位後的機械推論。"
+    },
+    {
+      "senseId": "float plan:small-boat-use",
+      "batch": "0530",
+      "questionId": "float-plan-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩情境的收件人留在岸上，具目的地及回程時間，不是收據、天氣或器材清點；潤飾長例中文。"
+    },
+    {
+      "senseId": "paddle back to shore:small-boat-use",
+      "batch": "0530",
+      "questionId": "paddle-back-to-shore-small-boat-use-20261217-0530",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "一般 paddle back to + 地點，換成岸邊並無新義；適合放在 paddle 的例句，不另列。"
+    },
+    {
+      "senseId": "a watertight hatch:small-boat-use",
+      "batch": "0530",
+      "questionId": "a-watertight-hatch-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固體蓋板且密封，第一題明示浪花到甲板、儲物艙沒進水；防水袋不封儲物開口。"
+    },
+    {
+      "senseId": "paddle into the wind:small-boat-use",
+      "batch": "0530",
+      "questionId": "paddle-into-the-wind-small-boat-use-20261217-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "迎風、側風、順風和停槳的線索清楚；長例改用不同句型及具體遮風情境。"
+    },
+    {
+      "senseId": "book pocket:book-handling",
+      "batch": "0600",
+      "questionId": "book-pocket-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是舊式借閱卡袋，不是一般夾套。保留在獨立義項的前提是舊詞庫沒有 library card pocket / book card pocket 同義；若有就併成別稱。"
+    },
+    {
+      "senseId": "library barcode:book-handling",
+      "batch": "0600",
+      "questionId": "library-barcode-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "館方分配的單冊識別碼，不等於書商印的 ISBN 或泛指貼紙。核對舊 barcode / bar code label 在何種層次；若已有單冊館藏義則併回，空泛的條碼貼紙不是同義。"
+    },
+    {
+      "senseId": "reshelve:book-handling",
+      "batch": "0600",
+      "questionId": "reshelve-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "就是取下後放回原架；M 換成圖書車搬回實體書架，C 指定志工實際將書放回並排除順便貼標籤。"
+    },
+    {
+      "senseId": "overnight loan:book-handling",
+      "batch": "0600",
+      "questionId": "overnight-loan-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "借閱跨夜，不是館內使用或無中生有地續借。原有跨夜按時計費仍可能，兩題明示免費且可帶離現場。"
+    },
+    {
+      "senseId": "loose-leaf binding:book-handling",
+      "batch": "0600",
+      "questionId": "loose-leaf-binding-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "活頁裝訂的可抽換特徵，不等於平攤式裝訂；glued、stitched、lamination 都另指裝訂或護貝。looseleaf/loose leaf、ring binding 同定義須先檢查，既有一般 ring binding 並非必然同義。"
+    },
+    {
+      "senseId": "fore edge:book-handling",
+      "batch": "0600",
+      "questionId": "fore-edge-book-handling-20261217-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "書脊正對面這一側，不是任意 page edge 或書頂；M 修 fanned the closed book's outer edge 的語病及與 C 同一動作，保留圖案藏在前切口的實際用法。"
+    },
+    {
+      "senseId": "mute switch:audio-use",
+      "batch": "0630",
+      "questionId": "mute-switch-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實體撥桿與靜音、維持裝置開啟相符；電源鍵、充電孔、相機快門用途不同。修正英文動作與繁中撥動一致。"
+    },
+    {
+      "senseId": "pair the earbuds:audio-use",
+      "batch": "0630",
+      "questionId": "pair-the-earbuds-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "藍牙選單建立裝置連線；充電、靜音、置回盒子均無法配對。改掉翻譯中重複的無線傳送說法。"
+    },
+    {
+      "senseId": "turn the bass down:audio-use",
+      "batch": "0630",
+      "questionId": "turn-the-bass-down-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "降低低頻不等於調高高音、全靜音或加總音量。補上排除高音增益的線索，避免原敘述有另一個合理補救方法。"
+    },
+    {
+      "senseId": "wind noise:audio-use",
+      "batch": "0630",
+      "questionId": "wind-noise-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "陣風吹過麥克風，而非室內反射、按鍵或其他音樂串入。校正搭配，以 in a recording 表示錄音內容、on a recording 表示音軌上可聽見。"
+    },
+    {
+      "senseId": "wired headset:audio-use",
+      "batch": "0630",
+      "questionId": "wired-headset-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同時有線、可收聽及可拾音；喇叭、分接器、充電器都缺少必要組合。刪重並避免『收進她的回答』等直譯。"
+    },
+    {
+      "senseId": "ear cup:audio-use",
+      "batch": "0630",
+      "questionId": "ear-cup-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "耳罩外殼和耳墊可區分，也不等於頭帶、線材接頭或音量旋鈕。改寫泡棉與殼體彼此關係，保留耳罩唯一答案。"
+    },
+    {
+      "senseId": "sound leak:audio-use",
+      "batch": "0630",
+      "questionId": "sound-leak-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "音由耳機或隔音間漏出，不是停電、延遲或音色處理。改清楚聲音是從縫隙傳出，不是能『聽到縫隙』。"
+    },
+    {
+      "senseId": "speaker grille:audio-use",
+      "batch": "0630",
+      "questionId": "speaker-grille-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "罩住振膜前方的網是護網，不是承托支架、供電線或遙控器。grille 為合適拼法，兩例分別表面清潔與拆卸。"
+    },
+    {
+      "senseId": "line input:audio-use",
+      "batch": "0630",
+      "questionId": "line-input-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "線路電平輸入和耳機輸出、麥克風輸入、電力接孔有別。避免把線路電平定義成一般功率放大後訊號；端口改成台灣常用的輸入端。"
+    },
+    {
+      "senseId": "mono mix:audio-use",
+      "batch": "0630",
+      "questionId": "mono-mix-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "二支訊號合併為單一聲道，不是立體聲、單一來源的獨立音軌或文字逐字稿。兩例單一聲道重播與電台存檔接受。"
+    },
+    {
+      "senseId": "waveform display:audio-use",
+      "batch": "0630",
+      "questionId": "waveform-display-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "時間域波形用以定位何時出現尖峰，與音軌標題、頻率分布及音量控制明確分離。潤飾通話斷線與拖曳游標的繁中。"
+    },
+    {
+      "senseId": "pickup pattern:audio-use",
+      "batch": "0630",
+      "questionId": "pickup-pattern-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "前後收音差異是指向，而不是電池、播放音量或取樣測量。澄清『感度』為『收音靈敏度』。"
+    },
+    {
+      "senseId": "plosive:audio-use",
+      "batch": "0630",
+      "questionId": "plosive-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "詞義是語音學的爆破音，並非錄音裝置所錄到的麥克風爆音；題幹 cap, go 明確以阻斷及釋放排除母音、摩擦音及鼻音。例句指出 shoe 的對照是摩擦音。"
+    },
+    {
+      "senseId": "compressor threshold:audio-use",
+      "batch": "0630",
+      "questionId": "compressor-threshold-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門檻是訊號電平，與反應/釋放所需時間及最後輸出增益不同；修正儀表與壓縮動作直譯。"
+    },
+    {
+      "senseId": "gain staging:audio-use",
+      "batch": "0630",
+      "questionId": "gain-staging-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐級設定訊號強度與避免過載，不是音高校正、命名或背景音編輯。改成台灣讀者自然可理解的『各段增益／強度適中、不失真』。"
+    },
+    {
+      "senseId": "transient peak:audio-use",
+      "batch": "0630",
+      "questionId": "transient-peak-audio-use-20261217-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "瞬間上衝又掉下來，和無聲、持續音或漸淡有別。繁中改為明確的音量變化。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 38,
+  "accepted": 30,
+  "hold": 8,
+  "amended": 27,
+  "tiers": {
+    "beginner": 12,
+    "advanced": 13,
+    "intermediate": 5
+  },
+  "totals": {
+    "senses": 24589,
+    "heads": 21466,
+    "questions": 49666
+  }
+}
