@@ -1,0 +1,1806 @@
+{
+  "base": "b5a894c25cf7fc9e81defc8c3bdc249121ef0251",
+  "freeze": "2026-12-17T15:00:00Z",
+  "counts": [
+    {
+      "batch": "1300",
+      "entryCommit": "b2c0bbfb047dd325fa216d0fca143cbf77d61c56",
+      "questionCommit": "c53561cda4a26fce21083da47e0629b8e6099ef0",
+      "intake": 64,
+      "accepted": 58,
+      "held": 6,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1500-01.json",
+        "editorial/questions/qa-approved-20261217-1500-01.json"
+      ]
+    },
+    {
+      "batch": "1330",
+      "entryCommit": "e583ea958d8d7e619eccf0351694a8d164f90ee7",
+      "questionCommit": "1df7978d40efa6215fb7cfa3cf628b0e8096f497",
+      "intake": 11,
+      "accepted": 10,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1500-02.json",
+        "editorial/questions/qa-approved-20261217-1500-02.json"
+      ]
+    },
+    {
+      "batch": "1400",
+      "entryCommit": "5b39ebb6f2a780e5d3e09e447d29e143f0fd37ba",
+      "questionCommit": "cccb7480d7eddf24521b1a967037bed4289a4fdf",
+      "intake": 70,
+      "accepted": 70,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1500-03.json",
+        "editorial/questions/qa-approved-20261217-1500-03.json"
+      ]
+    },
+    {
+      "batch": "1430",
+      "entryCommit": "72042f21065d3441110ea3f4b564181e995c6d9f",
+      "questionCommit": "f9578791ca3c4a4edc924932cdaf5906326fd85a",
+      "intake": 63,
+      "accepted": 63,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1500-04.json",
+        "editorial/questions/qa-approved-20261217-1500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "family album:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "family-album-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "相簿可翻頁且收全家照片，用於回顧而非媒體刊登或帳號圖示。"
+    },
+    {
+      "senseId": "school picture:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "school-picture-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "校方安排個人照，M 明說每名學生由校方攝影師拍一張，勿說自己拍。"
+    },
+    {
+      "senseId": "baby photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "baby-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "嬰兒期舊照，和團體/校方/帳號用途區分。"
+    },
+    {
+      "senseId": "profile photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "profile-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "帳號名旁與傳訊旁的小圖均突出頭像用途。"
+    },
+    {
+      "senseId": "team photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "team-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "全隊十二人及助理集體拍攝，非單人頭像或相簿編頁。"
+    },
+    {
+      "senseId": "press photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "press-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "供報社和雜誌報導刊登，與私人相簿/頭像/嬰兒舊照區分。"
+    },
+    {
+      "senseId": "candid photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "candid-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "自然動作、未為鏡頭停下；臨場午餐非棚內擺拍或合成。"
+    },
+    {
+      "senseId": "side profile:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "side-profile-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "一眼與單側鼻頦外形；如已有 profile 同一側面義可併列。"
+    },
+    {
+      "senseId": "waist level:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "waist-level-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "皮帶是相機本身的高度，修改 C 避免螢幕在腰相機未必在腰。"
+    },
+    {
+      "senseId": "street photography:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "street-photography-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "取景公共場域的日常，而非借攤販引申飲食或棚拍；改短例中文。"
+    },
+    {
+      "senseId": "food photography:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "food-photography-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以餐點為拍攝對象，有擺盤與菜單；調整缺角中譯。"
+    },
+    {
+      "senseId": "film photography:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "film-photography-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依底片媒介分類可與食物題材同時成立，M 加分類說明。"
+    },
+    {
+      "senseId": "photo shoot:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "photo-shoot-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "安排攝影時段及換景，不是印製、開幕、沖洗。"
+    },
+    {
+      "senseId": "key light:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "key-light-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主燈直接照臉及決定主影方向，其他燈維持原位。"
+    },
+    {
+      "senseId": "window light:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "window-light-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "光透過玻璃窗，室內燈關著；C 改玻璃杯接到光的不自然說法。"
+    },
+    {
+      "senseId": "soft light:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "soft-light-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "陰影邊緣漸變不同於色彩或打輪廓；改 C 中文。"
+    },
+    {
+      "senseId": "hard light:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "hard-light-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "裸閃使影子邊緣銳利，不是描述環境光來源或主體輪廓。"
+    },
+    {
+      "senseId": "rim lighting:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "rim-lighting-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "後側照出亮輪廓，非正面、補臉暗處、頂燈。"
+    },
+    {
+      "senseId": "lens filter:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "lens-filter-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鏡頭前的透光玻璃，而非遮側光或鏡頭蓋；C 加偏光旋轉。"
+    },
+    {
+      "senseId": "kit lens:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "kit-lens-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "套裝附帶的入門鏡，非租賃或無成像能力的蓋和電池。"
+    },
+    {
+      "senseId": "macro lens:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "macro-lens-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "近距高倍率區別魚眼、觀景窗、柔光罩，改種子紋路比例中譯。"
+    },
+    {
+      "senseId": "interchangeable lens:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "interchangeable-lens-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "能拆換並負責成像，和固定鏡頭或其他可換附件不同。"
+    },
+    {
+      "senseId": "camera body:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "camera-body-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "內有快門/感光元件，外有接環；和雲台、背帶、盒子不同。"
+    },
+    {
+      "senseId": "tripod plate:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "tripod-plate-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小板鎖在機身下扣進夾座；注意與 quick-release plate 歷史同義。"
+    },
+    {
+      "senseId": "zoom ring:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "zoom-ring-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "焦距 35–70 毫米，不是對焦；無須改單位。"
+    },
+    {
+      "senseId": "battery grip:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "battery-grip-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "另裝電池和直式握持，不是手帶、充電器、熱靴蓋。"
+    },
+    {
+      "senseId": "film roll:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "film-roll-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Existing immutable E20261211-1144 roll of film:main already teaches 一卷底片; film roll is the same roll, not a separate sense."
+    },
+    {
+      "senseId": "film strip:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "film-strip-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "剪下沖洗好的多格底片供燈箱檢視，非暗盒、相框。"
+    },
+    {
+      "senseId": "film negative:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "film-negative-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明暗反相，與正片/印好的紙本兩類各別；負片短譯用『那格』。"
+    },
+    {
+      "senseId": "slide film:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "slide-film-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "沖洗後呈正像可投影，非紙本、負片、數位卡。"
+    },
+    {
+      "senseId": "print size:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "print-size-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "英吋或公分表示成品尺寸，與表面、格式、交期不同。"
+    },
+    {
+      "senseId": "borderless print:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "borderless-print-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無白邊與有框、接觸印相屬不同屬性；加清楚範圍修 C。"
+    },
+    {
+      "senseId": "glossy print:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "glossy-print-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "亮面有清晰倒影；接觸樣張也可能光亮，題幹限單張同一畫面。"
+    },
+    {
+      "senseId": "matte print:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "matte-print-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "霧面散射光，和亮面、負片及紙襯墊不同。"
+    },
+    {
+      "senseId": "photo mat:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "photo-mat-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Approved picture mat in QA20261213-1500-1100 already explicitly teaches the same aperture mat surrounding a photograph."
+    },
+    {
+      "senseId": "album page:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "album-page-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "普通 album 的 page、透明口袋只是例句可教的可預測描述，若已有 album 不另開卡。"
+    },
+    {
+      "senseId": "film lab:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "film-lab-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Immutable E20261211-1144 photo lab:main explicitly teaches developing film and returning negatives; the new examples teach the same service, not a film research lab."
+    },
+    {
+      "senseId": "shared album:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "shared-album-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "邀請制也可能算 private，兩題明示專用多人協作相簿，並排除僅個人可看的選項。"
+    },
+    {
+      "senseId": "private album:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "private-album-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "只限本人觀看的未公開相簿；相簿共享關閉，不是刪除。"
+    },
+    {
+      "senseId": "original file:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "original-file-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原檔和縮圖、壓縮版及捷徑不同；補明確『取回裁切前』而非原檔可逆轉第一次裁切。"
+    },
+    {
+      "senseId": "file size:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "file-size-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "MB 容量和像素長寬分開，也非檔名或格式。"
+    },
+    {
+      "senseId": "image size:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "image-size-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩邊像素尺寸和容量、色彩描述檔與副檔名不同；修長例語法與因果。"
+    },
+    {
+      "senseId": "caption text:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "caption-text-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "caption text 的 text 無新增概念且圖說正是 caption；應留作 caption 的搭配。"
+    },
+    {
+      "senseId": "tone curve:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "tone-curve-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可改變輸入明暗對應值，非顯示明暗分布的直方圖。"
+    },
+    {
+      "senseId": "focus stacking:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "focus-stacking-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同對焦距離合取清楚區域，不是角度、曝光或拖影；jeweler 不必譯成攝影師。"
+    },
+    {
+      "senseId": "shutter priority:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "shutter-priority-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "固定快門 1/500 秒、相機選光圈；和光圈先決反向，無單位問題。"
+    },
+    {
+      "senseId": "aperture priority:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "aperture-priority-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定 f/2.8 或 f/8 由相機配快門，非補手抖；澄清背景虛化。"
+    },
+    {
+      "senseId": "live view:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "live-view-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拍前連續主螢幕預覽，非看已拍成品、光學窗或曝光鎖。"
+    },
+    {
+      "senseId": "grid lines:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "grid-lines-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "構圖格線能對齊地平線，九宮格只顯示在預覽中。"
+    },
+    {
+      "senseId": "barrel distortion:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "barrel-distortion-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "畫面外側直線向外鼓，與枕狀向內區別，曝光與拖影無此幾何規律變形。"
+    },
+    {
+      "senseId": "image stabilization:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "image-stabilization-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補償相機晃動，不是辨臉、改色或連拍，改不必要當然不改字的主張。"
+    },
+    {
+      "senseId": "blown highlights:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "blown-highlights-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "全白區失去原有紋理，非暗部、色點、移動痕跡，過曝亮部比高光較自然。"
+    },
+    {
+      "senseId": "digital noise:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "digital-noise-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "隨機彩點不是鏡頭刮痕或輔助線；第二題改成另一拍攝條件。"
+    },
+    {
+      "senseId": "layer mask:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "layer-mask-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "黑遮、白顯，保留原圖層；不是橡皮擦、檔名或色盤。"
+    },
+    {
+      "senseId": "crop tool:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "crop-tool-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "改成品邊界而非縮放檢視、填色或旋轉。"
+    },
+    {
+      "senseId": "snap a photo:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "snap-a-photo-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "趁熱氣在／看到初雪隨手拍照，而非寫圖說或採訪。"
+    },
+    {
+      "senseId": "pose for a picture:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "pose-for-a-picture-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由被攝者擺姿勢，非拍攝者操作；短句不限定站姿。"
+    },
+    {
+      "senseId": "scan negatives:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "scan-negatives-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "負片掃描成數位檔、已非待沖的空白片。"
+    },
+    {
+      "senseId": "frame a picture:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "frame-a-picture-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "木框裝實體圖，與數位改圖框不同。"
+    },
+    {
+      "senseId": "photo collage:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "photo-collage-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "合成一張平面作品，不是影片、文字或單張肖像。"
+    },
+    {
+      "senseId": "gallery wall:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "gallery-wall-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展示牆是成組掛作品，不是一個相框。"
+    },
+    {
+      "senseId": "artist proof:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "artist-proof-photography-and-photo-sharing-20261217-1300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "A/P 版畫慣用拼法為 artist’s proof；此批 ID 為 artist proof，不改 ID 的前提先擱置，之後以合規 canonical 討論。"
+    },
+    {
+      "senseId": "archival paper:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "archival-paper-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "典藏級紙以長期保存為目的，與臨時用紙不同。"
+    },
+    {
+      "senseId": "silver gelatin print:photography-and-photo-sharing",
+      "batch": "1300",
+      "questionId": "silver-gelatin-print-photography-and-photo-sharing-20261217-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暗房以銀鹽明膠乳劑成像，清楚區分墨與碳粉。"
+    },
+    {
+      "senseId": "suede eraser:footwear",
+      "batch": "1330",
+      "questionId": "suede-eraser-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專用乾擦塊，非染色或定型器；修 cloze 中文。"
+    },
+    {
+      "senseId": "leather sole:footwear",
+      "batch": "1330",
+      "questionId": "leather-sole-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主要是皮革的接地外底，與鞋頭或縫在鞋帶下方的鞋舌不同。"
+    },
+    {
+      "senseId": "removable footbed:footwear",
+      "batch": "1330",
+      "questionId": "removable-footbed-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "能抽出鞋內接觸腳底的墊層，非外底或縫入內裡。"
+    },
+    {
+      "senseId": "ankle collar:footwear",
+      "batch": "1330",
+      "questionId": "ankle-collar-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整圈鞋口，不是只有前方的鞋舌、下方的鞋跟墊或鞋帶孔。"
+    },
+    {
+      "senseId": "heel tip:footwear",
+      "batch": "1330",
+      "questionId": "heel-tip-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鞋跟最末端接地可替換小件，不是後跟支撐片；修譯。"
+    },
+    {
+      "senseId": "sole protector:footwear",
+      "batch": "1330",
+      "questionId": "sole-protector-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "另貼片保護原底，保留原皮可見程度與厚薄無直接關係，修例句。"
+    },
+    {
+      "senseId": "patent leather:footwear",
+      "batch": "1330",
+      "questionId": "patent-leather-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "鏡面塗層而非粗毛或未修表面；兩題線索充足。"
+    },
+    {
+      "senseId": "split leather:footwear",
+      "batch": "1330",
+      "questionId": "split-leather-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "下層剖取而非天然最外層，修樣品描述。"
+    },
+    {
+      "senseId": "full-grain leather:footwear",
+      "batch": "1330",
+      "questionId": "full-grain-leather-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "保留原始粒面而非修面或剖下層。"
+    },
+    {
+      "senseId": "instep strap:footwear",
+      "batch": "1330",
+      "questionId": "instep-strap-footwear-20261217-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "跨腳背固定，與繫腳踝或套腳趾的帶不同。"
+    },
+    {
+      "senseId": "monk strap:footwear",
+      "batch": "1330",
+      "questionId": "monk-strap-footwear-20261217-1330",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "Monk strap 通常是以扣帶固定的鞋款；兩模式把詞直接當拆下的零件或雙扣帶結構，會誤教，宜改回鞋款義後重出題。"
+    },
+    {
+      "senseId": "bread slicer:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "bread-slicer-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "機器切烤好麵包，非打麵糰或存放工具。"
+    },
+    {
+      "senseId": "sandwich loaf:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "sandwich-loaf-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "夾餡用規整的整條切片麵包，區別餐包、餅皮和麵包丁。"
+    },
+    {
+      "senseId": "whole wheat bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "whole-wheat-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整粒麥材料包括麩皮、胚芽、胚乳，非精製粉麵包。"
+    },
+    {
+      "senseId": "rye bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "rye-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "黑麥粉為主線索，不把黑色或深色當必要。"
+    },
+    {
+      "senseId": "milk bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "milk-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "牛奶增添組成、質地柔軟，與蒜香、裸麥和扁餅不同。"
+    },
+    {
+      "senseId": "sourdough bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "sourdough-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長期養的發酵種而非蒜味、香蕉或餅乾類。"
+    },
+    {
+      "senseId": "soda bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "soda-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標示以小蘇打膨發，非把蘇打說成汽水。"
+    },
+    {
+      "senseId": "pita bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pita-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "膨開的雙層剖成口袋，不是貝果環孔。"
+    },
+    {
+      "senseId": "garlic bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "garlic-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是加蒜的成品，與原味吐司及鮮奶等不同。"
+    },
+    {
+      "senseId": "banana bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "banana-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自然標出臺灣常稱香蕉蛋糕，且為長條速成麵包。"
+    },
+    {
+      "senseId": "raisin bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "raisin-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "葡萄乾小顆粒，與乳品及蒜味不同。"
+    },
+    {
+      "senseId": "quick bread:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "quick-bread-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "統一速成麵包，化學膨發和酵母長時發酵的不同。"
+    },
+    {
+      "senseId": "cake flour:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cake-flour-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題注明同是低蛋白小麥粉，排除也可讓蛋糕質地變化的米穀粉。"
+    },
+    {
+      "senseId": "rice flour:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "rice-flour-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用米穀粉避免和臺灣稱為米粉的麵條混淆，並不將非糯米限定為唯一原料。"
+    },
+    {
+      "senseId": "almond flour:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "almond-flour-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "磨碎的杏仁和穀物粉／糖不同。"
+    },
+    {
+      "senseId": "baking powder:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "baking-powder-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "強調混合物另含酸性成分，非單一小蘇打；改不自然的預拌粉敘述。"
+    },
+    {
+      "senseId": "baking soda:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "baking-soda-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "唯一碳酸氫鈉，與含酸鹽的泡打粉不同。"
+    },
+    {
+      "senseId": "cream of tartar:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cream-of-tartar-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "化學名與乾酸線索足夠，與鹽及糖漿不同。"
+    },
+    {
+      "senseId": "corn syrup:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "corn-syrup-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "來源是經處理的玉米澱粉，區別取自楓樹的液態糖漿。"
+    },
+    {
+      "senseId": "powdered sugar:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "powdered-sugar-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題加甜味線索，排除也可磨作細粉的海鹽。"
+    },
+    {
+      "senseId": "caster sugar:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "caster-sugar-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "糖晶細小但可見，非糖粉或粗砂糖。"
+    },
+    {
+      "senseId": "vanilla bean:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "vanilla-bean-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "熟成香草果莢與瓶裝液體、肉桂樹皮、檸檬皮不同。"
+    },
+    {
+      "senseId": "simple syrup:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "simple-syrup-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只有糖和水，無玉米澱粉、蜂蜜或檸檬；臺灣自然稱糖水。"
+    },
+    {
+      "senseId": "piping bag:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "piping-bag-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "袋身可擠壓出糖霜，與擠花嘴分義。"
+    },
+    {
+      "senseId": "piping tip:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "piping-tip-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "裝在袋尖、以孔形決定花樣，非袋口封夾。"
+    },
+    {
+      "senseId": "cookie cutter:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cookie-cutter-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在未烤麵糰壓出輪廓，非擠糖霜或稱重。"
+    },
+    {
+      "senseId": "pastry blender:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pastry-blender-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "弧刃切冷奶油進乾粉，不以打散或過篩為主。"
+    },
+    {
+      "senseId": "paddle attachment:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "paddle-attachment-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "寬平攪拌頭，非勾形或鋼絲打蛋頭。"
+    },
+    {
+      "senseId": "cake board:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cake-board-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不拆下的硬紙板底；第二題明示是包箔紙板，排除也能包箔的金屬烤盤。"
+    },
+    {
+      "senseId": "layer cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "layer-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩層以上相疊、夾餡；C 換原 E 例已用覆盆莓。"
+    },
+    {
+      "senseId": "sponge cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "sponge-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "海綿蛋糕的全蛋發泡類型與天使蛋糕全蛋白、磅蛋糕攪打奶油區分，不以全蛋作所有海綿分支的必要條件。"
+    },
+    {
+      "senseId": "sheet cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "sheet-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "淺大方盤烤出一整片；M 翻譯改善，C 避免與 E 全班場景雷同。"
+    },
+    {
+      "senseId": "coffee cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "coffee-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "配咖啡吃，不代表含咖啡；不同於咖啡口味蛋糕。M/C 改台灣常用語和減少 E 重複。"
+    },
+    {
+      "senseId": "pound cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pound-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "磅蛋糕的傳統各一磅有理，不宣稱所有現代版本都相同。"
+    },
+    {
+      "senseId": "angel food cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "angel-food-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "天使蛋糕示例用蛋白支撐而無全蛋或奶油；改英文翻譯的台灣烘焙語序。"
+    },
+    {
+      "senseId": "mug cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "mug-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "馬克杯作容器又是小份，不只是成品用杯裝；M 明示同一杯做成。"
+    },
+    {
+      "senseId": "cream puff:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cream-puff-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "空心泡芙麵糊與炸麵糰、開放式塔皮、餅乾不同；奶油泡芙的確可以填卡士達。"
+    },
+    {
+      "senseId": "puff pastry:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "puff-pastry-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "反覆疊層的麵皮，與酥鬆塔皮、泡芙麵糊及麵包糰區分。"
+    },
+    {
+      "senseId": "shortcrust pastry:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "shortcrust-pastry-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不疊層而酥鬆的甜鹹塔派原料，與 puff/麵包/蛋糕糊分開；台灣一致可用酥鬆塔派皮。"
+    },
+    {
+      "senseId": "lattice crust:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "lattice-crust-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "格狀上層派皮和全覆蓋的上皮不一樣；方孔被交錯麵條限定。"
+    },
+    {
+      "senseId": "tart shell:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "tart-shell-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "塔殼是可吃麵皮，不是塔模或紙杯；C 原 open pastry sides 不合理，改開放上方的凹面。"
+    },
+    {
+      "senseId": "pie plate:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pie-plate-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "斜邊淺圓盤，C 不用『deep rim』與淺盤定義牴觸。"
+    },
+    {
+      "senseId": "pizza peel:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pizza-peel-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "用鏟面托移整張披薩，與只分盛一片的 server 或切片工具不同。"
+    },
+    {
+      "senseId": "bread lame:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "bread-lame-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "烤之前劃口的持柄小刀，不用手拿鋸齒麵包刀切熟麵包。"
+    },
+    {
+      "senseId": "proofing cloth:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "proofing-cloth-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發酵布實例為摺隔長條麵糰；換 M 場景減少與 E 長例重複。"
+    },
+    {
+      "senseId": "deck oven:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "deck-oven-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定爐底而非旋轉架或微波；C 改有複數可獨立烤層的自然說法。"
+    },
+    {
+      "senseId": "cookie dough:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cookie-dough-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "這裡是待烘烤的餅乾麵糰，不討論生食；M/C 材料情境互異。"
+    },
+    {
+      "senseId": "shaggy dough:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "shaggy-dough-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "初拌未揉滑的粗糙麵糰；避免 stem 把 rough、lumpy 與 shaggy 全重覆。"
+    },
+    {
+      "senseId": "doughnut hole:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "doughnut-hole-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可指甜甜圈中心做的點心，也可由小份麵糰另外成形；修 M 本義講太窄。"
+    },
+    {
+      "senseId": "jelly doughnut:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "jelly-doughnut-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "果醬餡炸麵點確切排除原味空心圓環；M 改非與 E 同種果醬。"
+    },
+    {
+      "senseId": "cake doughnut:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cake-doughnut-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "泡打粉膨鬆而非酵母；語境不從形狀推定所有產品。"
+    },
+    {
+      "senseId": "cinnamon roll:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cinnamon-roll-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "肉桂糖螺旋而非普通螺旋酥皮；M 實寫肉桂並改掉重述 E 長例。"
+    },
+    {
+      "senseId": "burger bun:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "burger-bun-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一麵包剖開上下兩半；修 E 英文及台灣用語，不限定是牛肉排。"
+    },
+    {
+      "senseId": "everything bagel:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "everything-bagel-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多種鹹味與種籽配料；冠詞提示收斂且不強行單一標準配方。"
+    },
+    {
+      "senseId": "bake sale:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "bake-sale-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "賣烘焙食品籌款而非試吃；C 語氣簡明。"
+    },
+    {
+      "senseId": "custom cake:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "custom-cake-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依委託要求設計整顆蛋糕，不等於一般切片；M 補整顆和按客人要求。"
+    },
+    {
+      "senseId": "crumb structure:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "crumb-structure-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "切面氣孔及質地組織，與外皮與烤箱參數隔開；C 不把氣孔說成氣室。"
+    },
+    {
+      "senseId": "streusel topping:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "streusel-topping-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "奶油酥粒在上面，非鏡面淋醬、餡或蛋白霜；台灣通常簡稱奶油酥粒。"
+    },
+    {
+      "senseId": "wild yeast:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "wild-yeast-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "酸種膨起部分來自野生酵母，非全由酵母或商用包裝所界定；修主要有一部分。"
+    },
+    {
+      "senseId": "cold proof:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cold-proof-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冷藏下的最後發酵不是冷凍儲存；M/C 改成不同敘事情境並說最後發酵。"
+    },
+    {
+      "senseId": "gluten network:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "gluten-network-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可伸展的蛋白質網絡和氣孔本身區分；將氣室用字改自然。"
+    },
+    {
+      "senseId": "dough divider:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "dough-divider-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "分割等量生麵糰，與烤後切片設備區分。"
+    },
+    {
+      "senseId": "cream together:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "cream-together-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可拆結構 cream X and Y together 更自然；題面改成包含兩項材料的賓語，仍能填固定答案，不教並非所有霜狀混合都需糖粉。"
+    },
+    {
+      "senseId": "slice off:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "slice-off-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "薄切一部分與撕開或壓平不一樣。既有 slice off 如有同一物理義即併。"
+    },
+    {
+      "senseId": "dock the pastry:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "dock-the-pastry-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "烘焙 dock 的打孔義已獨立於其他 dock；全詞若收，以 dock (pastry) 用法註解不擴張成多個同義 head。"
+    },
+    {
+      "senseId": "buttercream frosting:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "buttercream-frosting-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用軟奶油與糖粉打發的例子不限制所有 buttercream；M 補明配方，排除也能擠花的卡士達。"
+    },
+    {
+      "senseId": "mirror glaze:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "mirror-glaze-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "亮面鏡面淋醬特定外觀，不等於所有淋醬；兩題已唯一。"
+    },
+    {
+      "senseId": "bread heel:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "bread-heel-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整條麵包端片，跟一般 bread crust 不同；既有 heel 若已專教此義則作搭配併回。"
+    },
+    {
+      "senseId": "pastry cream:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "pastry-cream-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把蛋奶煮稠的卡士達餡與奶油糖霜分開；M 補用蛋奶煮稠，純香草不能排除糖霜。"
+    },
+    {
+      "senseId": "hand pie:bakery-bread-and-pastries",
+      "batch": "1400",
+      "questionId": "hand-pie-bakery-bread-and-pastries-20261217-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "完整個人份小派，手拿免餐具；和翻折派的交集是部分，不可視為所有 hand pie 都需摺角。"
+    },
+    {
+      "senseId": "hourly forecast:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "hourly-forecast-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐小時預報是時段粒度，和多日逐日、當日高溫、季節機率不同。M 譯文寫成比較預估，不保證何時減弱。"
+    },
+    {
+      "senseId": "extended forecast:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "extended-forecast-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐日的較長展望，而非未來每天每一小時的明細；C 補每日摘要，排除也可看七天的逐時產品。"
+    },
+    {
+      "senseId": "seasonal outlook:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "seasonal-outlook-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整季相對常態的機率，不是指定日期、實況或每日低溫；改善英文用語。"
+    },
+    {
+      "senseId": "weather alert:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "weather-alert-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主動發布的特定氣象警示不等於一般預報；C 換成吹雪事件且標明官方警示。"
+    },
+    {
+      "senseId": "weather app:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "weather-app-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "手機程式具預報觀測與儲存城市功能，與圖表或相簿不重複。"
+    },
+    {
+      "senseId": "weather map:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "weather-map-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在地圖疊加各區氣象資訊，非即時雷達儀器；把雲量符號與氣溫數字譯清楚。"
+    },
+    {
+      "senseId": "weather radar:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "weather-radar-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雨量計資料非遠端探測；M 原固定 the 跟帶 a 的錯項文法錯，改一個通用的資料來源結構讓各項文法都能進空格。"
+    },
+    {
+      "senseId": "weather vane:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "weather-vane-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "風向標表示風吹來方向，不量風速；若舊 wind vane 已教風向標，此為同義別稱而非獨立項；先待同義檢查。"
+    },
+    {
+      "senseId": "thermometer reading:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "thermometer-reading-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "instrument reading 加指定儀器可能是透明搭配，若早期 reading 已用溫度計讀值例句，不另開。M 避免暗示把感測器拿去直曬後的讀值是標準氣溫。"
+    },
+    {
+      "senseId": "daily high:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "daily-high-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從日內各時刻取最高，與平均或最低不同；M 明示 23 為預報的全日最大值。"
+    },
+    {
+      "senseId": "daily low:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "daily-low-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從全天取最小，單日未主張歷史紀錄；M 明示 24 小時不是只有日出後的比較。"
+    },
+    {
+      "senseId": "record high:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "record-high-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以指定月份或完整紀錄為比較；最低、均值、寒冷時段皆不同。"
+    },
+    {
+      "senseId": "mild weather:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "mild-weather-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "氣溫適中而穩定，排除極熱、驟冷、暴雨。"
+    },
+    {
+      "senseId": "sunny spell:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "sunny-spell-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "陰雨之間短暫放晴，非降溫、短雨或霧團。"
+    },
+    {
+      "senseId": "blue skies:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "blue-skies-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整片無雲藍天，不等同既有 patches of blue sky 透出零星藍天；排除雲、霾、霧。"
+    },
+    {
+      "senseId": "relative humidity:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "relative-humidity-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同溫度的飽和比例；露點是溫度、氣壓非比例、降雨機率非觀測濕度。"
+    },
+    {
+      "senseId": "dew point:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "dew-point-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水氣量及氣壓不變時冷卻到飽和；不是濕度、冰點、日間最低溫。"
+    },
+    {
+      "senseId": "cloud top:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "cloud-top-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補同一朵雲的上表面線索，明確區分雲底、霧團與地面。"
+    },
+    {
+      "senseId": "cumulus cloud:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "cumulus-cloud-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扁底蓬鬆隆起，不同於高絲狀、低成片和地面霧。"
+    },
+    {
+      "senseId": "cirrus cloud:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "cirrus-cloud-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高空絲狀或鉤狀，和積雲、平展層雲、近地霧不同。"
+    },
+    {
+      "senseId": "stratus cloud:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "stratus-cloud-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "低空平展成層，非雲團、細絲或線狀降雪。"
+    },
+    {
+      "senseId": "snow band:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "snow-band-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "連續狹長的降雪區，不等於近地霧、鋒面或無雲區；也不等同既有 snow squall 的急劇降雪事件。"
+    },
+    {
+      "senseId": "squall line:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "squall-line-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "排成線的對流，不是濃霧、降雪區或高壓中心。"
+    },
+    {
+      "senseId": "warm front:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "warm-front-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暖氣團前進，半圓朝移動方向，非冷／停滯鋒或壓力脊。"
+    },
+    {
+      "senseId": "stationary front:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "stationary-front-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "交界幾乎停留，不是暖/冷主動推進，也不是高壓區。"
+    },
+    {
+      "senseId": "high pressure system:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "high-pressure-system-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "較周圍高的中心，對照低壓、地形雨影和雲層。"
+    },
+    {
+      "senseId": "low pressure system:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "low-pressure-system-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "L 且中心值較低，排除高壓、雲層及雨影。"
+    },
+    {
+      "senseId": "barometric pressure:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "barometric-pressure-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "百帕的氣壓計讀值，不是百分比、溫度、方向。"
+    },
+    {
+      "senseId": "pressure gradient:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "pressure-gradient-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對照單位距離氣壓變化；零度層、露點及風向不是同一物理量，8 hPa 改為明確 8 百帕。"
+    },
+    {
+      "senseId": "freezing level:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "freezing-level-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "零度氣溫所在的高度，不是雲底、露點或海面。"
+    },
+    {
+      "senseId": "ground frost:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "ground-frost-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "地面遇霜時近地空氣可較暖；已強化位置及讀值，區分一般霜層、露水、落雪、霧。"
+    },
+    {
+      "senseId": "sun shower:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "sun-shower-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同時日照落雨，與高溫、飄雪、沙塵皆不同。"
+    },
+    {
+      "senseId": "wet snow:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "wet-snow-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由雪花形成且濕黏，非粉雪、液態凍雨或硬冰雹。"
+    },
+    {
+      "senseId": "snow cover:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "snow-cover-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "地表已存在的積雪覆蓋，不等於降雪速率、冰珠或天空雲量。"
+    },
+    {
+      "senseId": "snow depth:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "snow-depth-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從地面到雪面的垂直量測，不是密度、溫度和覆蓋面積。"
+    },
+    {
+      "senseId": "snow flurry:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "snow-flurry-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短暫少量飄雪，區分既有 snow squall 的快速強降雪與視線下降；雨、冰雹及暴風雪都非本題。"
+    },
+    {
+      "senseId": "hail damage:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "hail-damage-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以上方冰塊撞出的凹痕與裂縫為線索，不是淹水、磨蝕或過熱。"
+    },
+    {
+      "senseId": "storm track:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "storm-track-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "風暴中心隨時間走的線，不是累積雨量、雲高和人員疏散路。"
+    },
+    {
+      "senseId": "temperature inversion:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "temperature-inversion-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一時刻垂直比較而升溫，非冷鋒、日夜溫差或隨高度降溫。"
+    },
+    {
+      "senseId": "marine layer:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "marine-layer-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "貼海的涼濕低層空氣，不是高空噴射氣流、熱穹頂或捲塵。"
+    },
+    {
+      "senseId": "stiff breeze:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "stiff-breeze-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "較強但平穩，不是輕風、一下加速的陣風或無風。"
+    },
+    {
+      "senseId": "gusty wind:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "gusty-wind-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同地風速一再短暫升高，非穩定、無風及均勻氣流。"
+    },
+    {
+      "senseId": "wind shear:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "wind-shear-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同高度或鄰近空間的風差，非日夜溫差、吹積雪堆或均勻風。"
+    },
+    {
+      "senseId": "prevailing wind:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "prevailing-wind-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長期最常來向，非最大陣風、風停或風寒感受。"
+    },
+    {
+      "senseId": "trade winds:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "trade-winds-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "赤道附近東風，與極地、季風及中緯度西風不同；修正原錯項把西風誤寫成由東向西。"
+    },
+    {
+      "senseId": "jet stream:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "jet-stream-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高空狹長強風帶，和海風、地面陣風及近地霧有差。"
+    },
+    {
+      "senseId": "air mass:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "air-mass-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "大片空氣性質相近，區分交界的鋒、熱的時段、帶狀雨區。"
+    },
+    {
+      "senseId": "air quality alert:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "air-quality-alert-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "通知污染濃度，非針對河水、風力或溫度的一般報告。"
+    },
+    {
+      "senseId": "smoke plume:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "smoke-plume-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "煙源成束延伸，並非落雨、霧及雲投下的影子；補煙的直接線索。"
+    },
+    {
+      "senseId": "heat dome:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "heat-dome-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "阻滯性高壓伴隨異常熱，冷鋒、海風和距平數值不等同，未承諾某地持續多久。"
+    },
+    {
+      "senseId": "brighten up:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "brighten-up-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "光線變亮不必全晴，和雲更多、變暗、下大雨不同。"
+    },
+    {
+      "senseId": "rain out:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "rain-out-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題幹全場不辦，與短暫延後、進行中斷或縮短不同。"
+    },
+    {
+      "senseId": "chance of rain:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "chance-of-rain-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指定時段與地點的可測降雨機率，不是全年量、持續時間或強度。"
+    },
+    {
+      "senseId": "annual rainfall:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "annual-rainfall-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "全曆年合計量，不是單日、未來機率或一個季節。"
+    },
+    {
+      "senseId": "river gauge:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "river-gauge-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "河中水面高度，區分集降水的雨量計、溫度計與風向標。"
+    },
+    {
+      "senseId": "radar echo:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "radar-echo-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "被反射回來的雷達訊號，不是動畫、預報圖和地面雨量讀值。"
+    },
+    {
+      "senseId": "radar loop:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "radar-loop-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多張雷達影像連續重播，不是單個回波、衛星照片、雨量圖表。"
+    },
+    {
+      "senseId": "ensemble forecast:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "ensemble-forecast-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確多次模擬及多種可能；單次、歷史記錄與觀測動畫不是預報集合。"
+    },
+    {
+      "senseId": "forecast uncertainty:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "forecast-uncertainty-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "模型或預測範圍分歧而非一致、既有雨量或度數距平；理由修正成週末雨量。"
+    },
+    {
+      "senseId": "temperature anomaly:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "temperature-anomaly-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同月份實測值減參考均值，區分單日最高、雨量及預測把握度。"
+    },
+    {
+      "senseId": "dry season:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "dry-season-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "規律少雨月份，區別雨季、一次陣雨和旅遊人潮週期。"
+    },
+    {
+      "senseId": "rainy season:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "rainy-season-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相對較多雨的月份，區別乾季、發生機率與單次驟雨。"
+    },
+    {
+      "senseId": "shoulder season:weather-forecast-and-conditions",
+      "batch": "1430",
+      "questionId": "shoulder-season-weather-forecast-and-conditions-20261217-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示介於夏日高峰與最冷清期間，避免『旺季已過』也能答淡季；雨季為另一軸。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "shoe cream:footwear",
+      "batch": "1330",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "rubber outsole:footwear",
+      "batch": "1330",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "lace lock:footwear",
+      "batch": "1330",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "lace eyelet:footwear",
+      "batch": "1330",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "midsole foam:footwear",
+      "batch": "1330",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "bread box:bakery-bread-and-pastries",
+      "batch": "1400",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "baking sheet:bakery-bread-and-pastries",
+      "batch": "1400",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "first rise:bakery-bread-and-pastries",
+      "batch": "1400",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "dense fog:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "fog bank:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "poor visibility:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "gentle breeze:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "sustained wind:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    },
+    {
+      "senseId": "pour down:weather-forecast-and-conditions",
+      "batch": "1430",
+      "reason": "No paired producer questions at frozen cutoff; omit from independent editorial-QA intake."
+    }
+  ],
+  "intake": 208,
+  "accepted": 201,
+  "hold": 7,
+  "amended": 150,
+  "tiers": {
+    "beginner": 90,
+    "intermediate": 67,
+    "advanced": 44
+  },
+  "totals": {
+    "senses": 25230,
+    "heads": 22107,
+    "questions": 50948
+  }
+}
