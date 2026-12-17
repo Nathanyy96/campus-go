@@ -1,0 +1,1575 @@
+{
+  "base": "ac91ed14a8aa752eb3a43df5bba0b89d4fdc0df8",
+  "freeze": "2026-12-17T11:00:00Z",
+  "counts": [
+    {
+      "batch": "0900",
+      "entryCommit": "cdb60aed7848e735b5b3b671b09735c5f4c4b8d7",
+      "questionCommit": "d5c3efab491b51eeba80a3b4406d644652f40641",
+      "intake": 22,
+      "accepted": 21,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1100-01.json",
+        "editorial/questions/qa-approved-20261217-1100-01.json"
+      ]
+    },
+    {
+      "batch": "0930",
+      "entryCommit": "86b9261d6d3811dea2ca062c191cc5b8af037b54",
+      "questionCommit": "420787e466a984b700623ddb2657142112ce1567",
+      "intake": 38,
+      "accepted": 36,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1100-02.json",
+        "editorial/questions/qa-approved-20261217-1100-02.json"
+      ]
+    },
+    {
+      "batch": "1000",
+      "entryCommit": "ee207c74fc3b97c72eda458a5119dc3ad901463c",
+      "questionCommit": "2630668c6b0e8f9fd7f957bf68232e61a40142a5",
+      "intake": 62,
+      "accepted": 60,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1100-03.json",
+        "editorial/questions/qa-approved-20261217-1100-03.json"
+      ]
+    },
+    {
+      "batch": "1030",
+      "entryCommit": "0192d904fa91a59b011f334fcaee744b345caa79",
+      "questionCommit": "28822b18726704e5213342faa6b079dac3dd01b6",
+      "intake": 66,
+      "accepted": 65,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1100-04.json",
+        "editorial/questions/qa-approved-20261217-1100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "ice scraper:cold-weather",
+      "batch": "0900",
+      "questionId": "ice-scraper-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "車玻璃已結薄冰，和刷新雪/鞋底/防護罩分開。"
+    },
+    {
+      "senseId": "snow brush:cold-weather",
+      "batch": "0900",
+      "questionId": "snow-brush-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "寬刷毛掃後照鏡；粉雪不是硬冰，鏟不適於玻璃。"
+    },
+    {
+      "senseId": "boot scraper:cold-weather",
+      "batch": "0900",
+      "questionId": "boot-scraper-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "入口固定凸條刮靴底，但長例句主詞轉換更自然。"
+    },
+    {
+      "senseId": "windshield cover:cold-weather",
+      "batch": "0900",
+      "questionId": "windshield-cover-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "覆蓋外側，與內遮陽板有別；修改被動書面中譯。"
+    },
+    {
+      "senseId": "burn off:cold-weather",
+      "batch": "0900",
+      "questionId": "burn-off-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "日照作用的霧散義可成立；M 原句沒有結果，可能等霧變濃，補回能見度。"
+    },
+    {
+      "senseId": "patchy fog:cold-weather",
+      "batch": "0900",
+      "questionId": "patchy-fog-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原 M 能見度變化也可由陣雨引起；兩題各加霧貼地、無降水線索。"
+    },
+    {
+      "senseId": "rear window defogger:cold-weather",
+      "batch": "0900",
+      "questionId": "rear-window-defogger-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "後窗加熱線特徵正確；改善重複中譯。"
+    },
+    {
+      "senseId": "slush spray:cold-weather",
+      "batch": "0900",
+      "questionId": "slush-spray-cold-weather-20261217-0900",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "自由組合 slush＋spray，兩問無超出構詞的學習增量，可在 slush 例句中教。"
+    },
+    {
+      "senseId": "snow pusher:cold-weather",
+      "batch": "0900",
+      "questionId": "snow-pusher-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "寬鏟面沿地推雪，非雪刷/刮冰器/耙；注意舊 snow shovel 不是同一工具。"
+    },
+    {
+      "senseId": "black ice:cold-weather",
+      "batch": "0900",
+      "questionId": "black-ice-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "透明薄冰可與壓雪、雪泥及砂石清楚區別。"
+    },
+    {
+      "senseId": "grit bin:cold-weather",
+      "batch": "0900",
+      "questionId": "grit-bin-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式用語；取砂鹽撒結冰路，不是回收/貓砂，C 補使用目的。"
+    },
+    {
+      "senseId": "warming hut:cold-weather",
+      "batch": "0900",
+      "questionId": "warming-hut-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 暖氣售票處也可能取暖，加入無窗口器材、設施用途。"
+    },
+    {
+      "senseId": "freezing drizzle:cold-weather",
+      "batch": "0900",
+      "questionId": "freezing-drizzle-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "落下的過冷小液滴不同凍霧、冰粒、粉雪；C 補液態線索。"
+    },
+    {
+      "senseId": "ice pellets:cold-weather",
+      "batch": "0900",
+      "questionId": "ice-pellets-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同於凍毛雨、雪花、鬆脆霰；M 加透明硬冰，C 應說較常/不易壓碎，不稱霰必然碎。"
+    },
+    {
+      "senseId": "snow berm:cold-weather",
+      "batch": "0900",
+      "questionId": "snow-berm-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "推雪造成長堤，和溝槽/靴印/雪花可區分；標推雪堤用詞一致。"
+    },
+    {
+      "senseId": "socked in:cold-weather",
+      "batch": "0900",
+      "questionId": "socked-in-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "低雲霧停飛而非燃料或訂位；航站向旅客說明的非正式形容。"
+    },
+    {
+      "senseId": "freezing fog:cold-weather",
+      "batch": "0900",
+      "questionId": "freezing-fog-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "凍霧為懸浮液滴而非毛雨/霜/飄雪。"
+    },
+    {
+      "senseId": "frost heave:cold-weather",
+      "batch": "0900",
+      "questionId": "frost-heave-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鋪面隆起且土壤凍結，C 補凍結證據、避開題中翻譯自說原因。"
+    },
+    {
+      "senseId": "snow squall:cold-weather",
+      "batch": "0900",
+      "questionId": "snow-squall-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "突發短時強風雪能與持續降雪、沙塵、細雨區分。"
+    },
+    {
+      "senseId": "whiteout:cold-weather",
+      "batch": "0900",
+      "questionId": "whiteout-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "白茫使地平線消失；不同於薄雲/虹/表面薄霜。"
+    },
+    {
+      "senseId": "graupel:cold-weather",
+      "batch": "0900",
+      "questionId": "graupel-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鬆脆白粒，來源雪晶附過冷水滴不同透明冰粒；C 英中冷/過冷精準對齊。"
+    },
+    {
+      "senseId": "hoarfrost:cold-weather",
+      "batch": "0900",
+      "questionId": "hoarfrost-cold-weather-20261217-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水氣直接成晶用凝華而非凝結，與露/薄冰/冰粒區分。"
+    },
+    {
+      "senseId": "umbrella sleeve:rainy-day-use",
+      "batch": "0930",
+      "questionId": "umbrella-sleeve-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定套罩整把折傘，不是帶或用品袋；長句顯示完整字頭。"
+    },
+    {
+      "senseId": "umbrella strap:rainy-day-use",
+      "batch": "0930",
+      "questionId": "umbrella-strap-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "與套和腕帶分工不同，shaft 是傘桿。"
+    },
+    {
+      "senseId": "automatic umbrella:rainy-day-use",
+      "batch": "0930",
+      "questionId": "automatic-umbrella-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按鈕彈開、另一手拿物對照手動傘。"
+    },
+    {
+      "senseId": "bike shelter:rainy-day-use",
+      "batch": "0930",
+      "questionId": "bike-shelter-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有棚頂的停車空間，與裸車架和維修架不同。"
+    },
+    {
+      "senseId": "bubble umbrella:rainy-day-use",
+      "batch": "0930",
+      "questionId": "bubble-umbrella-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "深圓罩是重點，透明常見但非必要；整理冗長中譯。"
+    },
+    {
+      "senseId": "disposable rain poncho:rainy-day-use",
+      "batch": "0930",
+      "questionId": "disposable-rain-poncho-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一次性薄套頭雨衣；C 原文自然，重寫中譯。"
+    },
+    {
+      "senseId": "dripping wet:rainy-day-use",
+      "batch": "0930",
+      "questionId": "dripping-wet-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "仍滴水，對比微濕與快乾；非布破損。"
+    },
+    {
+      "senseId": "golf umbrella:rainy-day-use",
+      "batch": "0930",
+      "questionId": "golf-umbrella-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "球具與人同遮，不是掌中折傘；對照球車罩。"
+    },
+    {
+      "senseId": "hood brim:rainy-day-use",
+      "batch": "0930",
+      "questionId": "hood-brim-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外套帽兜伸出的前簷，非面罩或領襯。"
+    },
+    {
+      "senseId": "rain pants:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rain-pants-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "防雨覆腰至踝，非保暖腿套、短褲、雨靴。"
+    },
+    {
+      "senseId": "umbrella bag dispenser:rainy-day-use",
+      "batch": "0930",
+      "questionId": "umbrella-bag-dispenser-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "供取濕傘套的機架，非收傘架或發票機。"
+    },
+    {
+      "senseId": "umbrella ribs:rainy-day-use",
+      "batch": "0930",
+      "questionId": "umbrella-ribs-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "金屬肋條維持傘面形狀；seam 可重新縫而不用換布，C 說清換斷裂硬條。"
+    },
+    {
+      "senseId": "boot dryer:rainy-day-use",
+      "batch": "0930",
+      "questionId": "boot-dryer-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "送風入靴鞋尖 vs 暖整間；非靴架。"
+    },
+    {
+      "senseId": "boot pull tabs:rainy-day-use",
+      "batch": "0930",
+      "questionId": "boot-pull-tabs-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "靴口固定小環，非鞋帶、鞋墊或鞋底；靴口拉環中譯。"
+    },
+    {
+      "senseId": "floor squeegee:rainy-day-use",
+      "batch": "0930",
+      "questionId": "floor-squeegee-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "橡膠刮條導向排水孔；如已有 squeegee 相同地板用法，列條件式合併。"
+    },
+    {
+      "senseId": "mud flap:rainy-day-use",
+      "batch": "0930",
+      "questionId": "mud-flap-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "前輪後方柔性垂片；不同於中央輪圈蓋。"
+    },
+    {
+      "senseId": "pack cover:rainy-day-use",
+      "batch": "0930",
+      "questionId": "pack-cover-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "包身防雨罩與肩墊／拉片用途不同，修整伸縮描述。"
+    },
+    {
+      "senseId": "rain bonnet:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rain-bonnet-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "防雨頭巾覆住頭髮；visor 可指整頂遮陽帽，不能僅當帽舌。"
+    },
+    {
+      "senseId": "rainwater streaks:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rainwater-streaks-rain-and-wet-weather-20261217-0930",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "rainwater + streaks 的透明搭配，兩題只重複水痕來源；放 streak 或 water streaks 的例句。"
+    },
+    {
+      "senseId": "rubber overshoes:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rubber-overshoes-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "穿在正式鞋外而非替代鞋；統一橡膠鞋套。"
+    },
+    {
+      "senseId": "umbrella canopy:rainy-day-use",
+      "batch": "0930",
+      "questionId": "umbrella-canopy-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "傘骨上張開布料，與傘套和束帶有別。"
+    },
+    {
+      "senseId": "intermittent showers:rainy-day-use",
+      "batch": "0930",
+      "questionId": "intermittent-showers-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有間隔且反覆的陣雨，不是持續降雨。"
+    },
+    {
+      "senseId": "isolated shower:rainy-day-use",
+      "batch": "0930",
+      "questionId": "isolated-shower-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "強調局部而非斷續；鄰近遊樂場未降水。"
+    },
+    {
+      "senseId": "rain chain:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rain-chain-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鏈環導水與濾網、托架有別。"
+    },
+    {
+      "senseId": "rain shell:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rain-shell-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄防雨外層，與保暖內層不同；補足填空的擋雨線索。"
+    },
+    {
+      "senseId": "storm flap:rainy-day-use",
+      "batch": "0930",
+      "questionId": "storm-flap-rain-and-wet-weather-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "布片蓋住拉鍊，網袋不防水；題幹可辨識。"
+    },
+    {
+      "senseId": "covered arcade:rainy-day-use",
+      "batch": "0930",
+      "questionId": "covered-arcade-rainy-day-use-20261217-0930",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "拱廊在此已含有頂的建築語義，covered 未教出另一種拱廊；併入 arcade 建築義。"
+    },
+    {
+      "senseId": "downspout extension:rainy-day-use",
+      "batch": "0930",
+      "questionId": "downspout-extension-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "位於落水管末端的延伸段，不是轉彎接頭或落葉濾網。"
+    },
+    {
+      "senseId": "gutter elbow:rainy-day-use",
+      "batch": "0930",
+      "questionId": "gutter-elbow-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "彎頭使兩段直管轉向，非直通接頭；用管線圖語境。"
+    },
+    {
+      "senseId": "gutter strainer:rainy-day-use",
+      "batch": "0930",
+      "questionId": "gutter-strainer-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "擋雜物在落水口且讓水穿過，非封閉管帽。"
+    },
+    {
+      "senseId": "roof runoff:rainy-day-use",
+      "batch": "0930",
+      "questionId": "roof-runoff-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "屋頂逕流不是從地下或道路上流來；用自然繁中解釋。"
+    },
+    {
+      "senseId": "wind-driven rain:rainy-day-use",
+      "batch": "0930",
+      "questionId": "wind-driven-rain-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "風使雨橫斜，與霧、雪不混淆；修第一題證據與第二題理由。"
+    },
+    {
+      "senseId": "drip edge:rainy-day-use",
+      "batch": "0930",
+      "questionId": "drip-edge-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "凸緣使水滴離開簷板，非挖出的滴水槽。"
+    },
+    {
+      "senseId": "drip groove:rainy-day-use",
+      "batch": "0930",
+      "questionId": "drip-groove-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "底面凹槽阻止水再沿底面內流，非外凸金屬邊。"
+    },
+    {
+      "senseId": "low cloud base:rainy-day-use",
+      "batch": "0930",
+      "questionId": "low-cloud-base-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雲下緣低，非近地霧；翻譯避免生硬低低的雲底。"
+    },
+    {
+      "senseId": "rain band:rainy-day-use",
+      "batch": "0930",
+      "questionId": "rain-band-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "降雨呈條帶，不是繪圖用的風向或等溫線；補第一題降雨線索。"
+    },
+    {
+      "senseId": "stormwater inlet:rainy-day-use",
+      "batch": "0930",
+      "questionId": "stormwater-inlet-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雨水排入地下排水系統的開口，非整條管道；用自然臺灣用語。"
+    },
+    {
+      "senseId": "sheet flow:rainy-day-use",
+      "batch": "0930",
+      "questionId": "sheet-flow-rainy-day-use-20261217-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "淺層水沿地面流動而還沒集中成細流，非積水；補第一題片狀線索。"
+    },
+    {
+      "senseId": "date modified:document-and-interface",
+      "batch": "1000",
+      "questionId": "date-modified-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "欄位是再修改時間而非建立時間；調整時間戳記不自然的理由。"
+    },
+    {
+      "senseId": "duplicate a tab:document-and-interface",
+      "batch": "1000",
+      "questionId": "duplicate-a-tab-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "複製產生第二個分頁，與重新整理、關閉及靜音不同。修正不是各自重新翻譯的誤譯。"
+    },
+    {
+      "senseId": "file extension:document-and-interface",
+      "batch": "1000",
+      "questionId": "file-extension-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "檔名尾碼通常提示格式，但不能靠副檔名保證實際內容；解釋 .csv 含句點的標示方式。"
+    },
+    {
+      "senseId": "highlight color:document-and-interface",
+      "batch": "1000",
+      "questionId": "highlight-color-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題明示底色而非內文文字顏色；第一題也補底色以真正排除改字色。"
+    },
+    {
+      "senseId": "label sheet:document-and-interface",
+      "batch": "1000",
+      "questionId": "label-sheet-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "同張底紙上的可分開撕下貼紙，與護貝膜區別清楚。"
+    },
+    {
+      "senseId": "list view:document-and-interface",
+      "batch": "1000",
+      "questionId": "list-view-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "直列一項一行，非格狀、分割或按地點顯示。"
+    },
+    {
+      "senseId": "on-screen keyboard:document-and-interface",
+      "batch": "1000",
+      "questionId": "on-screen-keyboard-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "畫面可輸入的按鍵而非通知橫幅或放大工具；電話號碼是點按輸入。"
+    },
+    {
+      "senseId": "pin a tab:document-and-interface",
+      "batch": "1000",
+      "questionId": "pin-a-tab-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分頁縮到列的一側固定；避免特定瀏覽器存在未指明快捷鍵的假設。"
+    },
+    {
+      "senseId": "print selection:document-and-interface",
+      "batch": "1000",
+      "questionId": "print-selection-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "列印游標選取範圍，不是依頁碼；用「整個網頁」。"
+    },
+    {
+      "senseId": "reader view:document-and-interface",
+      "batch": "1000",
+      "questionId": "reader-view-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留正文、標題和圖片而非只剩標題及照片；第二題選單與食譜內容對比清楚。"
+    },
+    {
+      "senseId": "reopen a closed tab:document-and-interface",
+      "batch": "1000",
+      "questionId": "reopen-a-closed-tab-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "找回已關閉分頁，並非空白分頁或重整仍開著的頁面；不必限立即剛關掉。"
+    },
+    {
+      "senseId": "save location:document-and-interface",
+      "batch": "1000",
+      "questionId": "save-location-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "值是儲存目的地資料夾或裝置，不是格式或印刷版式。"
+    },
+    {
+      "senseId": "scroll wheel:document-and-interface",
+      "batch": "1000",
+      "questionId": "scroll-wheel-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "滾輪與按鈕、插孔可分；不假定滾動方向設定，臺灣譯為捲軸。"
+    },
+    {
+      "senseId": "details pane:document-and-interface",
+      "batch": "1000",
+      "questionId": "details-pane-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "側邊顯示單一所選檔案的屬性，不是導覽或搜尋；修中譯。"
+    },
+    {
+      "senseId": "extract here:document-and-interface",
+      "batch": "1000",
+      "questionId": "extract-here-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "解壓後留在原位置，非建立捷徑；中文用「解壓縮後」。"
+    },
+    {
+      "senseId": "file picker:document-and-interface",
+      "batch": "1000",
+      "questionId": "file-picker-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "選檔而非選色或套濾鏡，上傳附件兩種情境自然。"
+    },
+    {
+      "senseId": "folder picker:document-and-interface",
+      "batch": "1000",
+      "questionId": "folder-picker-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "選整個資料夾而非檔案或查詢；M 對下載的人稱調整。"
+    },
+    {
+      "senseId": "home screen shortcut:document-and-interface",
+      "batch": "1000",
+      "questionId": "home-screen-shortcut-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "放在手機主畫面的直達項目，不是通知標記或桌布。"
+    },
+    {
+      "senseId": "paper guide:document-and-interface",
+      "batch": "1000",
+      "questionId": "paper-guide-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "側邊定位片負責對齊，與後段 feed roller 負責帶紙進機不同。"
+    },
+    {
+      "senseId": "parent folder:document-and-interface",
+      "batch": "1000",
+      "questionId": "parent-folder-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "是直接上層而非任意祖先目錄；兩題路徑案例明確。"
+    },
+    {
+      "senseId": "preview pane:document-and-interface",
+      "batch": "1000",
+      "questionId": "preview-pane-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "單選即看內容的獨立窗格，與縮圖呈現多個檔案分開。"
+    },
+    {
+      "senseId": "print range:document-and-interface",
+      "batch": "1000",
+      "questionId": "print-range-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "列印頁碼的選擇，不是大小或份數；長例避免最終按鈕逐字翻譯。"
+    },
+    {
+      "senseId": "selection box:document-and-interface",
+      "batch": "1000",
+      "questionId": "selection-box-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "矩形選取控制與套索自由描邊不同；框選範圍可描述結果，選取方框更直接描述部件。"
+    },
+    {
+      "senseId": "tab group:document-and-interface",
+      "batch": "1000",
+      "questionId": "tab-group-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "一組分頁而非分頁排列區；收合例子是正常瀏覽器操作。"
+    },
+    {
+      "senseId": "tab strip:document-and-interface",
+      "batch": "1000",
+      "questionId": "tab-strip-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "承載、排列分頁的區域，與一組可命名的分頁不同。若已有 tab bar 專教瀏覽器同一元件應併。"
+    },
+    {
+      "senseId": "thumbnail view:document-and-interface",
+      "batch": "1000",
+      "questionId": "thumbnail-view-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 只說並排也可開全螢幕畫布；明示每張僅以小圖呈現而非清單。"
+    },
+    {
+      "senseId": "bulk rename:document-and-interface",
+      "batch": "1000",
+      "questionId": "bulk-rename-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改名是一次性批次處理，不是複製後讓新檔增加前綴；英語作動詞例句加標點。"
+    },
+    {
+      "senseId": "context menu:document-and-interface",
+      "batch": "1000",
+      "questionId": "context-menu-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按所選物件提供相關功能，右鍵是例之一，不限右鍵；修一格表格儲存格。"
+    },
+    {
+      "senseId": "drag handle:document-and-interface",
+      "batch": "1000",
+      "questionId": "drag-handle-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專用拖曳區用來調順序，非拖曳調尺寸控制點。C 明示靠點狀拖曳區。"
+    },
+    {
+      "senseId": "first-line indent:document-and-interface",
+      "batch": "1000",
+      "questionId": "first-line-indent-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "只限第一行向內，與凸排相反；普通左邊界設定影響整段。"
+    },
+    {
+      "senseId": "floating toolbar:document-and-interface",
+      "batch": "1000",
+      "questionId": "floating-toolbar-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "浮在內容旁邊的工具列有即時控制，不等於所有快顯選單；C 譯精簡。"
+    },
+    {
+      "senseId": "high contrast mode:document-and-interface",
+      "batch": "1000",
+      "questionId": "high-contrast-mode-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "顏色對比變強，不等於放大或黑白列印；M 改掉 deliberately switched 的主語錯置。"
+    },
+    {
+      "senseId": "lasso tool:document-and-interface",
+      "batch": "1000",
+      "questionId": "lasso-tool-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "套索可自由描邊，與矩形選取分開；兩題以輪廓排除油漆桶或文字操作。"
+    },
+    {
+      "senseId": "paragraph spacing:document-and-interface",
+      "batch": "1000",
+      "questionId": "paragraph-spacing-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "段落上下距離，不是段內行距、字距；修 M 繁中避免空白空隙重說。"
+    },
+    {
+      "senseId": "resize handle:document-and-interface",
+      "batch": "1000",
+      "questionId": "resize-handle-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "控制點會改物件實際尺寸，非旋轉或顯示縮放；修第一題字序。"
+    },
+    {
+      "senseId": "screen magnifier:document-and-interface",
+      "batch": "1000",
+      "questionId": "screen-magnifier-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "輔助讀畫面的放大，非編輯圖像、提高對比或錄影。"
+    },
+    {
+      "senseId": "separator sheet:document-and-interface",
+      "batch": "1000",
+      "questionId": "separator-sheet-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "區分列印批次紙，非頁碼、發票；M 加放入兩組之間，排除內容碰巧可辨。"
+    },
+    {
+      "senseId": "sticky keys:document-and-interface",
+      "batch": "1000",
+      "questionId": "sticky-keys-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "台灣一般用相黏鍵，Sticky Keys 大小寫宜按功能名稱處理；答案定義不依賴品牌。"
+    },
+    {
+      "senseId": "alignment guide:document-and-interface",
+      "batch": "1000",
+      "questionId": "alignment-guide-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "虛線輔助對齊而非輸出邊框、不是尺寸點，更不保證自動吸附。"
+    },
+    {
+      "senseId": "bypass tray:document-and-interface",
+      "batch": "1000",
+      "questionId": "bypass-tray-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分開使用指定進紙位置，不用重裝主紙匣；使用例不保證所有設備都有前置手送匣。"
+    },
+    {
+      "senseId": "collated copies:document-and-interface",
+      "batch": "1000",
+      "questionId": "collated-copies-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐份頁次順序，非最後把頁面按種類混放；改善中文列印順序。"
+    },
+    {
+      "senseId": "disabled state:document-and-interface",
+      "batch": "1000",
+      "questionId": "disabled-state-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按鈕可見但暫不能操作，灰色單獨不能證明停用；M 明示點不了。"
+    },
+    {
+      "senseId": "export preset:document-and-interface",
+      "batch": "1000",
+      "questionId": "export-preset-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "匯出格式/尺寸/品質整組參數，非單來源位置。M 冠詞改為 the 以免用 a/an 給答案。"
+    },
+    {
+      "senseId": "facing pages:document-and-interface",
+      "batch": "1000",
+      "questionId": "facing-pages-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "左右頁是同一組對頁，不是 two facing pages 的直譯「兩個對頁」；兩題把裝訂成冊明寫。"
+    },
+    {
+      "senseId": "feed roller:document-and-interface",
+      "batch": "1000",
+      "questionId": "feed-roller-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "進紙滾輪轉動接觸並送紙，不只是恰巧轉動；避免誤指只能從下面抽紙。"
+    },
+    {
+      "senseId": "filename conflict:document-and-interface",
+      "batch": "1000",
+      "questionId": "filename-conflict-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原 M 沒說新檔也有同名，補明確名稱衝突。"
+    },
+    {
+      "senseId": "hanging indent:document-and-interface",
+      "batch": "1000",
+      "questionId": "hanging-indent-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "後續各行內縮，相反設定是首行縮排；術語凸排/懸掛縮排宜同條。"
+    },
+    {
+      "senseId": "page scaling:document-and-interface",
+      "batch": "1000",
+      "questionId": "page-scaling-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整張輸出比例縮放，與頁碼範圍、方向、紙張尺寸不同；去掉只調整某部分的無關說明。"
+    },
+    {
+      "senseId": "snap to grid:document-and-interface",
+      "batch": "1000",
+      "questionId": "snap-to-grid-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自動吸附與只顯示格線區分；C 把 even coordinates 改成確切落在預定格線交點。"
+    },
+    {
+      "senseId": "sticky header:document-and-interface",
+      "batch": "1000",
+      "questionId": "sticky-header-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "黏住容器頂端的網頁頁首，與印刷 running header 區分。可能和 fixed header 一般使用重合；若舊教材同時教達位置後停住，不另開。"
+    },
+    {
+      "senseId": "tab order:document-and-interface",
+      "batch": "1000",
+      "questionId": "tab-order-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鍵盤 Tab 焦點排序，不是瀏覽器分頁排序；修例句「欄位沒辦法用鍵盤移到」語序。"
+    },
+    {
+      "senseId": "table of figures:document-and-interface",
+      "batch": "1000",
+      "questionId": "table-of-figures-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圖表位置與頁碼列表區分總目錄；M 原可查目錄中的照片名，補具體是逐圖列出。"
+    },
+    {
+      "senseId": "touch target:document-and-interface",
+      "batch": "1000",
+      "questionId": "touch-target-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可觸發控制的有效區，與手勢本身或可見像素分開；兩例都有非視覺邊界提示。"
+    },
+    {
+      "senseId": "aspect-ratio lock:document-and-interface",
+      "batch": "1000",
+      "questionId": "aspect-ratio-lock-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留長寬比例不同於鎖位置；大小寫與連字符變體均應歸同一詞頭。"
+    },
+    {
+      "senseId": "duplex unit:document-and-interface",
+      "batch": "1000",
+      "questionId": "duplex-unit-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "翻面後把紙送回列印路徑"
+    },
+    {
+      "senseId": "font substitution:document-and-interface",
+      "batch": "1000",
+      "questionId": "font-substitution-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "找不到手寫字型就改用另一套"
+    },
+    {
+      "senseId": "gutter margin:document-and-interface",
+      "batch": "1000",
+      "questionId": "gutter-margin-document-and-interface-20261217-1000",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與既有 binding margin（qa-approved-20261211-0700.json）同為裝訂側預留的留白。"
+    },
+    {
+      "senseId": "hover state:document-and-interface",
+      "batch": "1000",
+      "questionId": "hover-state-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指標停在項目上、不用按滑鼠就出現效果"
+    },
+    {
+      "senseId": "metadata panel:document-and-interface",
+      "batch": "1000",
+      "questionId": "metadata-panel-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "要查的是描述檔案的附帶資料"
+    },
+    {
+      "senseId": "running header:document-and-interface",
+      "batch": "1000",
+      "questionId": "running-header-document-and-interface-20261217-1000",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與既有 running head（qa-approved-20261211-0700.json）同為跨頁持續出現的頁首。"
+    },
+    {
+      "senseId": "sidecar file:document-and-interface",
+      "batch": "1000",
+      "questionId": "sidecar-file-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補充資訊另存一檔、與原檔搭配"
+    },
+    {
+      "senseId": "nonbreaking hyphen:document-and-interface",
+      "batch": "1000",
+      "questionId": "nonbreaking-hyphen-document-and-interface-20261217-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留連字號且不讓兩側文字分到不同行"
+    },
+    {
+      "senseId": "hard case:music-practice",
+      "batch": "1030",
+      "questionId": "hard-case-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "硬殼承重，與既有泛稱 instrument case 不同；軟套／樂譜夾／提帶皆無抗壓外殼。"
+    },
+    {
+      "senseId": "cymbal stand:music-practice",
+      "batch": "1030",
+      "questionId": "cymbal-stand-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "支撐並留空間讓鈸擺動；區分小鼓、麥克風、譜架。"
+    },
+    {
+      "senseId": "gig bag:music-practice",
+      "batch": "1030",
+      "questionId": "gig-bag-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "軟質，有襯墊可背整件樂器；區分硬盒、樂譜資料夾、防塵罩。"
+    },
+    {
+      "senseId": "guitar tuner:music-practice",
+      "batch": "1030",
+      "questionId": "guitar-tuner-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "測個別弦音高；節拍器、移調夾及音量計不測音高；既有 clip-on tuner 只是一種型式。"
+    },
+    {
+      "senseId": "instrument cable:music-practice",
+      "batch": "1030",
+      "questionId": "instrument-cable-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "連接樂器音訊輸出與擴音／混音設備；電源線、背帶、分接器不符；既有 patch cable 是設備短接線。"
+    },
+    {
+      "senseId": "instrument stand:music-practice",
+      "batch": "1030",
+      "questionId": "instrument-stand-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "完整架住直立樂器；演奏椅、背帶鎖扣、只托琴頸的支墊不同。"
+    },
+    {
+      "senseId": "instrument strap:music-practice",
+      "batch": "1030",
+      "questionId": "instrument-strap-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扣在樂器上並肩部承重；導線、彈片、防塵套不承擔站姿琴重。"
+    },
+    {
+      "senseId": "keyboard stand:music-practice",
+      "batch": "1030",
+      "questionId": "keyboard-stand-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "撐電子琴的支架，而非譜架、琴椅或腳踏板。"
+    },
+    {
+      "senseId": "nylon string:music-practice",
+      "batch": "1030",
+      "questionId": "nylon-string-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "材質為尼龍，不是鋼／銅或弦軸。改去不必要的 course 專義。"
+    },
+    {
+      "senseId": "piano lid:music-practice",
+      "batch": "1030",
+      "questionId": "piano-lid-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "平台鋼琴琴身上蓋而不是琴鍵蓋、譜架或下方踏板。"
+    },
+    {
+      "senseId": "spare reed:music-practice",
+      "batch": "1030",
+      "questionId": "spare-reed-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "作為吹嘴上替換的發聲簧片，而不是彈簧、擦拭布或吹嘴保護蓋。"
+    },
+    {
+      "senseId": "spare string:music-practice",
+      "batch": "1030",
+      "questionId": "spare-string-music-practice-20261217-1030",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "歷史核准 spare strings:main 已教同一替換弦用途；單數不另立。"
+    },
+    {
+      "senseId": "tone knob:music-practice",
+      "batch": "1030",
+      "questionId": "tone-knob-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改明亮程度而非音量／音高／左右聲道；與本批先前音訊旋鈕有功能差異。"
+    },
+    {
+      "senseId": "bass clef:music-practice",
+      "batch": "1030",
+      "questionId": "bass-clef-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "F 線與兩點特徵；高音 G、中央 C 的中音譜號及調號皆不符合。"
+    },
+    {
+      "senseId": "bass line:music-practice",
+      "batch": "1030",
+      "questionId": "bass-line-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辨識低聲部連續音高，非主旋律、鼓花或速度。"
+    },
+    {
+      "senseId": "bow hair:music-practice",
+      "batch": "1030",
+      "questionId": "bow-hair-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "琴弓兩端間的毛束，非握把金屬纏線、琴身上的弦、硬質指板。"
+    },
+    {
+      "senseId": "chord chart:music-practice",
+      "batch": "1030",
+      "questionId": "chord-chart-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按段列和弦而非曲目／歌詞／座位；為可能兼載和弦的歌詞單補上只列和弦線索。"
+    },
+    {
+      "senseId": "chord shape:music-practice",
+      "batch": "1030",
+      "questionId": "chord-shape-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指板的指法排列，不是速度、持弓或換氣。"
+    },
+    {
+      "senseId": "cover band:music-practice",
+      "batch": "1030",
+      "questionId": "cover-band-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "樂團演別人的已發行歌曲，非舞團、音控或喜劇雙人組。"
+    },
+    {
+      "senseId": "drum head:music-practice",
+      "batch": "1030",
+      "questionId": "drum-head-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鼓面薄膜受敲振動，不是支架、背帶或木框。"
+    },
+    {
+      "senseId": "drum key:music-practice",
+      "batch": "1030",
+      "questionId": "drum-key-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用扳手套合鼓張力螺桿方頭；鈸架、樂譜夾、鈴鼓棒不能做這件事。"
+    },
+    {
+      "senseId": "finger pick:music-practice",
+      "batch": "1030",
+      "questionId": "finger-pick-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特定非拇指手指戴片；拇指撥片、腕帶、弦栓排除。繁中彈／撥片一致。"
+    },
+    {
+      "senseId": "harmony part:music-practice",
+      "batch": "1030",
+      "questionId": "harmony-part-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "作為與主旋律相配的不同音高聲部，不等於既有泛指的 voice part，亦不是口白、鼓段或齊唱。"
+    },
+    {
+      "senseId": "mouthpiece cap:music-practice",
+      "batch": "1030",
+      "questionId": "mouthpiece-cap-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "套住吹嘴而非掛帶、獨立簧片收納盒或擦拭布；與既有 mouthpiece patch 的保護貼區分。"
+    },
+    {
+      "senseId": "open string:music-practice",
+      "batch": "1030",
+      "questionId": "open-string-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "弦未被按住就發聲，不是琴橋、指板或調音器；舊例句出現空弦不等於舊有詞卡。"
+    },
+    {
+      "senseId": "staff line:music-practice",
+      "batch": "1030",
+      "questionId": "staff-line-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "譜表的橫線，不是音符符幹、譜號或反覆記號。"
+    },
+    {
+      "senseId": "strum pattern:music-practice",
+      "batch": "1030",
+      "questionId": "strum-pattern-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "上下刷弦的節奏和次序，不是調號、手指伸展或音量。"
+    },
+    {
+      "senseId": "sustain pedal:music-practice",
+      "batch": "1030",
+      "questionId": "sustain-pedal-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "放開琴鍵後延續音色，不是琴譜架、鍵蓋或座椅。"
+    },
+    {
+      "senseId": "technical exercise:music-practice",
+      "batch": "1030",
+      "questionId": "technical-exercise-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "反覆練單項能力，非門票、曲名或舞台訊號；與既有一般 exercise 和整曲排練不同。"
+    },
+    {
+      "senseId": "thumb pick:music-practice",
+      "batch": "1030",
+      "questionId": "thumb-pick-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "套在拇指而不是食指，並和移調夾、背帶的部位區別。去掉非普遍的最寬手指線索。"
+    },
+    {
+      "senseId": "treble clef:music-practice",
+      "batch": "1030",
+      "questionId": "treble-clef-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "高音譜號繞 G 線，題目清楚區分譜號、拍號及和弦符號。"
+    },
+    {
+      "senseId": "tune down:music-practice",
+      "batch": "1030",
+      "questionId": "tune-down-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "往下調音和提高音量、加快速度及調高音準不同；中文一致。"
+    },
+    {
+      "senseId": "crash cymbal:music-practice",
+      "batch": "1030",
+      "questionId": "crash-cymbal-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "wood block 不是梆子與木魚的同義詞；統一台灣譯名與鈸稱。"
+    },
+    {
+      "senseId": "dotted note:music-practice",
+      "batch": "1030",
+      "questionId": "dotted-note-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題都明示單附點的 1.5 倍時值；斷奏記號位置不同。"
+    },
+    {
+      "senseId": "drum throne:music-practice",
+      "batch": "1030",
+      "questionId": "drum-throne-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題明確為鼓組座椅，非譜架、小鼓架或墊腳凳。"
+    },
+    {
+      "senseId": "half rest:music-practice",
+      "batch": "1030",
+      "questionId": "half-rest-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "黑色長方形擱在第三線，4/4 兩拍的排除邏輯正確。"
+    },
+    {
+      "senseId": "interval practice:music-practice",
+      "batch": "1030",
+      "questionId": "interval-practice-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "純四度和三／五度的兩題都在量兩音關係，非音階與和弦排列。"
+    },
+    {
+      "senseId": "pedal board:music-practice",
+      "batch": "1030",
+      "questionId": "pedal-board-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "常見一字拼法 pedalboard 宜視為同詞別名而非另建條目；例題有效。"
+    },
+    {
+      "senseId": "quarter rest:music-practice",
+      "batch": "1030",
+      "questionId": "quarter-rest-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩個不同拍號的例子分別說明符號辨識和一拍休止。"
+    },
+    {
+      "senseId": "ride cymbal:music-practice",
+      "batch": "1030",
+      "questionId": "ride-cymbal-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "統一 crash cymbal 譯名，避免教成兩個物件；ride/clash 功能不絕對但語境清楚。"
+    },
+    {
+      "senseId": "rush the beat:music-practice",
+      "batch": "1030",
+      "questionId": "rush-the-beat-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小鼓和歌唱都用提前進點區分拖拍與漏拍。"
+    },
+    {
+      "senseId": "soft pedal:music-practice",
+      "batch": "1030",
+      "questionId": "soft-pedal-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "三角鋼琴移位與 una corda 明確證成，未把所有立式鋼琴說成移位。"
+    },
+    {
+      "senseId": "solo break:music-practice",
+      "batch": "1030",
+      "questionId": "solo-break-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聲部突出與全團停下兩個場景皆可；統一班卓琴譯法。"
+    },
+    {
+      "senseId": "string winder:music-practice",
+      "batch": "1030",
+      "questionId": "string-winder-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "上弦工具旋轉弦鈕，移調夾、剪弦器及調音器功能均不相同。"
+    },
+    {
+      "senseId": "weighted keys:music-practice",
+      "batch": "1030",
+      "questionId": "weighted-keys-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "配重是關鍵；舞台鋼琴與合成器的中文比較明確化。"
+    },
+    {
+      "senseId": "whole rest:music-practice",
+      "batch": "1030",
+      "questionId": "whole-rest-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整小節標記與一般四拍無衝突；外形與二分休止符清楚區分。"
+    },
+    {
+      "senseId": "alternate ending:music-practice",
+      "batch": "1030",
+      "questionId": "alternate-ending-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "第一、第二結尾的反覆記譜語境明確；替代結尾與弱起/間奏不重疊。"
+    },
+    {
+      "senseId": "barre chord:music-practice",
+      "batch": "1030",
+      "questionId": "barre-chord-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "橫按的手指跨弦是關鍵，不將琶音說成按法。"
+    },
+    {
+      "senseId": "common time:music-practice",
+      "batch": "1030",
+      "questionId": "common-time-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "C 與劃線 C、複二拍子的區別準確。"
+    },
+    {
+      "senseId": "double time:music-practice",
+      "batch": "1030",
+      "questionId": "double-time-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "選擇題區別半速感、彈性速度、等分節奏；中文改善樂器慣用動詞。"
+    },
+    {
+      "senseId": "downbeat cue:music-practice",
+      "batch": "1030",
+      "questionId": "downbeat-cue-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "首拍提示有手勢與入拍證據，並非小節線本身。"
+    },
+    {
+      "senseId": "dynamic marking:music-practice",
+      "batch": "1030",
+      "questionId": "dynamic-marking-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "fermata 非掛留，修正選項理由。"
+    },
+    {
+      "senseId": "fret marker:music-practice",
+      "batch": "1030",
+      "questionId": "fret-marker-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 誤引用 C 第七格白點，改成第十二格雙點。"
+    },
+    {
+      "senseId": "head voice:music-practice",
+      "batch": "1030",
+      "questionId": "head-voice-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 的胸聲對比不在題幹，理由應以該題實有線索解釋。"
+    },
+    {
+      "senseId": "pickup selector:music-practice",
+      "batch": "1030",
+      "questionId": "pickup-selector-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "切換兩顆拾音器和旋音量、調音及插孔均可區分。"
+    },
+    {
+      "senseId": "pitch pipe:music-practice",
+      "batch": "1030",
+      "questionId": "pitch-pipe-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "音叉靠振動發聲，不必限制特定敲法；吹定音笛足以區分。"
+    },
+    {
+      "senseId": "string gauge:music-practice",
+      "batch": "1030",
+      "questionId": "string-gauge-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 是相同材質不同厚度，C 才有 .010 數值。"
+    },
+    {
+      "senseId": "tap tempo:music-practice",
+      "batch": "1030",
+      "questionId": "tap-tempo-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按拍設定速度和選固定預設/改音量有明確差異。"
+    },
+    {
+      "senseId": "touch sensitivity:music-practice",
+      "batch": "1030",
+      "questionId": "touch-sensitivity-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "電子琴多偵測觸鍵速度，不應教成壓力/aftertouch 的同義詞。"
+    },
+    {
+      "senseId": "vocal blend:music-practice",
+      "batch": "1030",
+      "questionId": "vocal-blend-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "母音與音量調整說明聲部融合，並非獨唱段或樂器平衡。"
+    },
+    {
+      "senseId": "bridge saddle:music-practice",
+      "batch": "1030",
+      "questionId": "bridge-saddle-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "琴橋弦枕支撐琴弦，琴頭上弦枕與部位相反。"
+    },
+    {
+      "senseId": "ledger line:music-practice",
+      "batch": "1030",
+      "questionId": "ledger-line-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題位置與用途明確；長例不把貼近五線譜外空間的所有音誤稱都要加線。"
+    },
+    {
+      "senseId": "legato line:music-practice",
+      "batch": "1030",
+      "questionId": "legato-line-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "legato line 是連奏的旋律線，與斷奏、打擊過門和休止皆明確不同。"
+    },
+    {
+      "senseId": "palm mute:music-practice",
+      "batch": "1030",
+      "questionId": "palm-mute-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題目測名詞用法，例句全為動詞；補名詞例且保留動詞。"
+    },
+    {
+      "senseId": "stage plot:music-practice",
+      "batch": "1030",
+      "questionId": "stage-plot-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "舞台配置圖看人與設備站位，曲目/燈光時間/座位不符。"
+    },
+    {
+      "senseId": "walking bass:music-practice",
+      "batch": "1030",
+      "questionId": "walking-bass-music-practice-20261217-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "行進低音的逐拍連接和固定低音、鼓過門、人聲和聲明確。"
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 188,
+  "accepted": 182,
+  "amended": 124,
+  "tiers": {
+    "beginner": 41,
+    "intermediate": 78,
+    "advanced": 63
+  },
+  "hold": 6,
+  "totals": {
+    "senses": 24811,
+    "heads": 21688,
+    "questions": 50110
+  }
+}
