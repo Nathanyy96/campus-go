@@ -1,0 +1,1936 @@
+{
+  "base": "0b5b3a203053f07e984cbd7ce816033303609a0a",
+  "freeze": "2026-12-17T13:00:00Z",
+  "counts": [
+    {
+      "batch": "1100",
+      "entryCommit": "a82c9118caf56189f6509ecb5f2e261865b0bbdd",
+      "questionCommit": "8e55ced6e35cfd0831d75a6869b267044a16619b",
+      "entrySHA256": "424ee5f96d597ad3c91a27505a041eb9ec0022c3bc2947d5301f62be05ec3ce8",
+      "questionSHA256": "c3c7f4989928d9f025599b8c0027d646cd18473488b4a6bf9dca7d1ab943aa21",
+      "intake": 57,
+      "accepted": 55,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1300-01.json",
+        "editorial/questions/qa-approved-20261217-1300-01.json"
+      ]
+    },
+    {
+      "batch": "1130",
+      "entryCommit": "33823f8b141d030a84e505d1804c6ae996398114",
+      "questionCommit": "5c5e570f4c521309127061167498cfdf6d209eb1",
+      "entrySHA256": "5a52dbb831ec2d1433aa04c1bdac16e04e8830fb22ecec4bfe4157f46c798b33",
+      "questionSHA256": "721a978713b874711ba45f29713ca82996cb465f29158202eca11eb112430104",
+      "intake": 52,
+      "accepted": 49,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1300-02.json",
+        "editorial/questions/qa-approved-20261217-1300-02.json"
+      ]
+    },
+    {
+      "batch": "1200",
+      "entryCommit": "76746961ebddf1b5e72581fd7fa68d5230c0d178",
+      "questionCommit": "9634825949955638300a690278d87c352a6e478f",
+      "entrySHA256": "b2f3d8c25f4b88b504ea47257f92d66587efab3ca0c7edf8e21def8a73639ad8",
+      "questionSHA256": "1a22196ddd6f3db4514ac4ec87c707db2307c86b543d040ce080333c2ae53d56",
+      "intake": 49,
+      "accepted": 48,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1300-03.json",
+        "editorial/questions/qa-approved-20261217-1300-03.json"
+      ]
+    },
+    {
+      "batch": "1230",
+      "entryCommit": "d537a7eeb3ccb491aa8c26891c15d618b3e07b56",
+      "questionCommit": "0646681fbeb335085c48bb896df3d101719ec8f2",
+      "entrySHA256": "d87850185b24bb3824d06e20bae75041351d4285f99977f1e25f6df6abcf91ee",
+      "questionSHA256": "4edad715dfdbf27f0a15600dea221797c36914a884689e07f686fb046ddf09af",
+      "intake": 67,
+      "accepted": 66,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1300-04.json",
+        "editorial/questions/qa-approved-20261217-1300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "bread plate:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "bread-plate-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "個人小盤放餐包，功能和湯盤、共用籃子不同。"
+    },
+    {
+      "senseId": "butter knife:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "butter-knife-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "鈍圓刀面抹奶油，非鋸齒刀、切肉刀和削皮器。"
+    },
+    {
+      "senseId": "can opener:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "can-opener-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "扣罐緣用旋轉切輪，和開瓶、旋蓋、剪切區別。"
+    },
+    {
+      "senseId": "oven mitt:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "oven-mitt-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "戴在手上覆拇指，和拿著鍋墊及檯面的冷卻架不同。"
+    },
+    {
+      "senseId": "reusable lunch bag:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "reusable-lunch-bag-table-and-kitchen-20261217-1100",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "普通 lunch bag 加屬性 reusable 的透明組合，可把布袋洗後再用作例句。"
+    },
+    {
+      "senseId": "salad plate:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "salad-plate-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "生菜配菜另放小平盤，主餐盤未上，優先指專用沙拉盤。"
+    },
+    {
+      "senseId": "salt shaker:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "salt-shaker-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 補白鹽顆粒來源，原句雖可因後文猜，胡椒/糖亦可掉一粒。"
+    },
+    {
+      "senseId": "sandwich bag:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sandwich-bag-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 的封袋線索比餐巾或餐袋明確，M 增加封袋避免餐巾替代。"
+    },
+    {
+      "senseId": "soup ladle:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "soup-ladle-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "深斗舀鍋中液體，量匙容量小，漏勺與叉都留不住液體。"
+    },
+    {
+      "senseId": "vegetable peeler:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "vegetable-peeler-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "薄削果皮、保留完整果肉；sharp slot 指刀槽而非磨碎。"
+    },
+    {
+      "senseId": "wooden spoon:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "wooden-spoon-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整件木製且有匙面，而非金屬絲、刮頭、成對竹筷。"
+    },
+    {
+      "senseId": "apple slicer:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "apple-slicer-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "一壓切八瓣並分離果核，和只去核不同。"
+    },
+    {
+      "senseId": "cheese board:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "cheese-board-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "搭配三種起司、各用一刀，以及木板共食，詞義成立。"
+    },
+    {
+      "senseId": "cream pitcher:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "cream-pitcher-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "咖啡用液態乳品，不是水或茶；改中譯及重複標點。"
+    },
+    {
+      "senseId": "drying mat:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "drying-mat-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "洗後滴水餐具放檯面，不是水槽內底墊或餐桌裝飾。"
+    },
+    {
+      "senseId": "garlic press:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "garlic-press-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小孔受壓擠碎整瓣蒜；C 補獨特動作及效果。"
+    },
+    {
+      "senseId": "knife block:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "knife-block-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "刀刃入個別木槽，區別砧板、碗架、抽屜。"
+    },
+    {
+      "senseId": "lap tray:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "lap-tray-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "軟墊底托盤跨腿用餐；C 補置於腿上，排除其他硬平面。"
+    },
+    {
+      "senseId": "lemon squeezer:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "lemon-squeezer-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手壓檸檬、留下多數籽；C 採雙柄鉸接工具的自然描述。"
+    },
+    {
+      "senseId": "muffin liner:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "muffin-liner-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "摺邊內襯隔開烤模與麵糊，不是出爐隔熱設備。"
+    },
+    {
+      "senseId": "pepper grinder:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "pepper-grinder-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整粒胡椒現磨，M 補胡椒而非泛稱香料。"
+    },
+    {
+      "senseId": "pour spout:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "pour-spout-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "壺緣直接引導液流，和把手、容積線及底腳的功能分開。"
+    },
+    {
+      "senseId": "serving fork:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "serving-fork-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "長叉齒把烤肉分到各盤，不用刀再切、不舀液體。"
+    },
+    {
+      "senseId": "sink mat:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sink-mat-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有孔橡膠墊鋪在水槽底承鍋，不是接滴水的檯面墊。"
+    },
+    {
+      "senseId": "sink strainer:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sink-strainer-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小孔攔碎屑，與阻水塞用途相反。"
+    },
+    {
+      "senseId": "snap-on lid:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "snap-on-lid-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按壓卡合有聲，非旋緊或鬆罩；統一中譯。"
+    },
+    {
+      "senseId": "soup plate:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "soup-plate-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "深度介於碗和平碟，盤中央盛一份湯。"
+    },
+    {
+      "senseId": "spoon rest:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "spoon-rest-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "托住匙面與匙柄，非熱鍋墊或容器蓋；C 刪除無根據的木匙和滴汁細節。"
+    },
+    {
+      "senseId": "steamer basket:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "steamer-basket-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小孔透蒸氣、置於微滾水上，不用食物直接泡水。"
+    },
+    {
+      "senseId": "sugar tongs:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sugar-tongs-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "從兩側夾整顆方糖，三個替代用品皆無夾臂。"
+    },
+    {
+      "senseId": "tea ball:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "tea-ball-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有孔球形濾器盛散茶葉沖泡；精簡中譯以免球狀茶球重疊。"
+    },
+    {
+      "senseId": "box grater:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "box-grater-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "四面立式刨具換細孔面，與平砧板、菜刷、量杯區分。"
+    },
+    {
+      "senseId": "cake dome:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "cake-dome-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "罩住蛋糕而不壓著糖霜，非刀具、餐巾、層架。"
+    },
+    {
+      "senseId": "cookie scoop:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "cookie-scoop-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拉桿分出等量麵糰，非切模或擀平、刷塗。"
+    },
+    {
+      "senseId": "dish wand:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "dish-wand-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Dish wand 常見是握柄可裝洗碗精的洗碗刷；補兩例及兩題的出液特徵以區別普通長柄刷。"
+    },
+    {
+      "senseId": "drink dispenser:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "drink-dispenser-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "龍頭自助裝飲料，非傾倒水瓶；潘趣不必直譯音譯。"
+    },
+    {
+      "senseId": "flour sifter:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "flour-sifter-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "篩鬆麵粉與過篩打散粉塊；修繁中及避免「篩粉會把粉粒磨細」誤解。"
+    },
+    {
+      "senseId": "jar spatula:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "jar-spatula-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "刮刀窄且可彎貼瓶側和底角，非有叉齒或瓶蓋。"
+    },
+    {
+      "senseId": "knife sheath:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "knife-sheath-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保護刀口的貼合刀套，非用布包或握把；短例句加完整字頭。"
+    },
+    {
+      "senseId": "nesting bowls:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "nesting-bowls-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同尺寸套疊以省空間，加強中英順序表達，和同款/同尺寸不同。"
+    },
+    {
+      "senseId": "oil sprayer:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "oil-sprayer-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按壓使油成細霧，非漏斗或敞口油壺倒出液流。"
+    },
+    {
+      "senseId": "pan scraper:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "pan-scraper-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "貼鍋面刮屑的小硬片不是鍋鏟，統一為鍋具刮片。"
+    },
+    {
+      "senseId": "pie server:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "pie-server-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "三角寬扁底托派塊，區分舀湯、刷或打蛋。"
+    },
+    {
+      "senseId": "sink caddy:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sink-caddy-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "收清潔工具與供瀝水的小架，不是晾碗盤；C 補收納清潔物。"
+    },
+    {
+      "senseId": "spaghetti server:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "spaghetti-server-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "麵勺勺面有彎齒可撈長麵，非夾臂或平飯匙。"
+    },
+    {
+      "senseId": "water carafe:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "water-carafe-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供桌上客人自倒的窄口壺，非濾紙或製冰格；潤色釋義。"
+    },
+    {
+      "senseId": "fine-mesh sieve:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "fine-mesh-sieve-table-and-kitchen-20261217-1100",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已核准 strain through a fine sieve:filter-through-fine-mesh（QA Dec10 09:00）明確教同一細篩及濾除細顆粒用途；新詞只是工具名詞重列。"
+    },
+    {
+      "senseId": "silicone baking mat:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "silicone-baking-mat-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可捲開的矽膠烤盤墊與烤紙、冷卻架、紙巾明確可分。"
+    },
+    {
+      "senseId": "spice infuser:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "spice-infuser-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "液體流經孔洞，香料保持整件集中取出；兼容肉桂碎塊。"
+    },
+    {
+      "senseId": "splatter screen:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "splatter-screen-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "網罩架在鍋口同時放出蒸氣、擋油點，完整排除蓋、架及墊。"
+    },
+    {
+      "senseId": "citrus reamer:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "citrus-reamer-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都用帶紋錐頭旋壓柑橘，非削皮、刨絲、堵瓶。"
+    },
+    {
+      "senseId": "oil cruet:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "oil-cruet-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "油與醋依內容與用途而非容器外形區分；修自然繁中。"
+    },
+    {
+      "senseId": "pouring rim:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "pouring-rim-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從成形鍋緣導出細流，非鍋把、鍋底及蓋鈕；修譯。"
+    },
+    {
+      "senseId": "sealing ring:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "sealing-ring-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "橡膠圈封接合處，不是塞一個孔或鉸鏈軸。"
+    },
+    {
+      "senseId": "tart ring:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "tart-ring-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "模具無底；取下側圈後塔皮留在烤盤。修長例修飾關係。"
+    },
+    {
+      "senseId": "tube pan:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "tube-pan-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "中央凸管而非一般長模、瑪芬盤或平烤盤，修中譯。"
+    },
+    {
+      "senseId": "rinse aid dispenser:table-and-kitchen",
+      "batch": "1100",
+      "questionId": "rinse-aid-dispenser-table-and-kitchen-20261217-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小槽靠主洗槽但最後沖洗才釋出，去除題目沒寫的標示與加注口線索。"
+    },
+    {
+      "senseId": "gift box:mail-and-packing",
+      "batch": "1130",
+      "questionId": "gift-box-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有絨布襯裡的送禮盒與其他容器有別。"
+    },
+    {
+      "senseId": "mailing box:mail-and-packing",
+      "batch": "1130",
+      "questionId": "mailing-box-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "紙盒要可封裝寄送，不是展示或原地收納。"
+    },
+    {
+      "senseId": "postage stamp:mail-and-packing",
+      "batch": "1130",
+      "questionId": "postage-stamp-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "郵票證明付郵資，不是提供收件資料。"
+    },
+    {
+      "senseId": "recipient name:mail-and-packing",
+      "batch": "1130",
+      "questionId": "recipient-name-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "表單固定欄位，與寄件人和街道資料區分。"
+    },
+    {
+      "senseId": "sender name:mail-and-packing",
+      "batch": "1130",
+      "questionId": "sender-name-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表單欄位明示寄出者；例句容許商家名稱。"
+    },
+    {
+      "senseId": "cardboard sleeve:mail-and-packing",
+      "batch": "1130",
+      "questionId": "cardboard-sleeve-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外部可滑套拆下，非盒內襯裡或上蓋。"
+    },
+    {
+      "senseId": "document envelope:mail-and-packing",
+      "batch": "1130",
+      "questionId": "document-envelope-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "掛在門把上提供可讀的到訪／配送通知，非門鈴攝影機。"
+    },
+    {
+      "senseId": "door tag:mail-and-packing",
+      "batch": "1130",
+      "questionId": "door-tag-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "布與束口繩都給出實體線索。"
+    },
+    {
+      "senseId": "fabric pouch:mail-and-packing",
+      "batch": "1130",
+      "questionId": "fabric-pouch-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "文字提示包裹裝的是易碎物，區別條碼、價格或退回地址。"
+    },
+    {
+      "senseId": "fragile label:mail-and-packing",
+      "batch": "1130",
+      "questionId": "fragile-label-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "彎成圈的緞帶為裝飾而非郵寄標籤。"
+    },
+    {
+      "senseId": "gift bow:mail-and-packing",
+      "batch": "1130",
+      "questionId": "gift-bow-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "大門面板輸入後連到特定住戶，不用物流碼。"
+    },
+    {
+      "senseId": "intercom number:mail-and-packing",
+      "batch": "1130",
+      "questionId": "intercom-number-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "附贈的小卡寫私人訊息，不是標價或照護說明。"
+    },
+    {
+      "senseId": "message card:mail-and-packing",
+      "batch": "1130",
+      "questionId": "message-card-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "紙帶繞住一疊；去除把紙帶寫成繩的語病。"
+    },
+    {
+      "senseId": "package code:mail-and-packing",
+      "batch": "1130",
+      "questionId": "package-code-mail-and-packing-20261217-1130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "package code 並不固定指領件用代碼，也可指其他識別碼；本義宜用 pickup code，不能保留原答案硬限語意。"
+    },
+    {
+      "senseId": "paper band:mail-and-packing",
+      "batch": "1130",
+      "questionId": "paper-band-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可乾淨撕去，是暫時標示，不等於永久貼紙。"
+    },
+    {
+      "senseId": "removable sticker:mail-and-packing",
+      "batch": "1130",
+      "questionId": "removable-sticker-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "勾選或填寫後寄回，與名片功能不同。"
+    },
+    {
+      "senseId": "reply card:mail-and-packing",
+      "batch": "1130",
+      "questionId": "reply-card-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "鋸齒刀口及固定膠帶捲分別提供線索。"
+    },
+    {
+      "senseId": "ribbon spool:mail-and-packing",
+      "batch": "1130",
+      "questionId": "ribbon-spool-mail-and-packing-20261217-1130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "緞帶＋捲軸屬透明搭配，可在 spool 補一個緞帶例句，不另建詞義。"
+    },
+    {
+      "senseId": "tape dispenser:mail-and-packing",
+      "batch": "1130",
+      "questionId": "tape-dispenser-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩週或辦公室租期內可用，可涵蓋辦公及居住，不限住址。"
+    },
+    {
+      "senseId": "temporary address:mail-and-packing",
+      "batch": "1130",
+      "questionId": "temporary-address-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "能沾墨／蓋印實體地址，不是郵票或日期章。"
+    },
+    {
+      "senseId": "address stamp:mail-and-packing",
+      "batch": "1130",
+      "questionId": "address-stamp-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "成形袋有兩面氣泡層；實心泡棉不能像袋子一樣裝件。"
+    },
+    {
+      "senseId": "bubble pouch:mail-and-packing",
+      "batch": "1130",
+      "questionId": "bubble-pouch-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "重點為隔開盒內物品或區域，不是把單件托在中央。"
+    },
+    {
+      "senseId": "cardboard divider:mail-and-packing",
+      "batch": "1130",
+      "questionId": "cardboard-divider-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題挖孔托住單件，有別於第一類隔片；第一題紙板成形方式需自然。"
+    },
+    {
+      "senseId": "cardboard insert:mail-and-packing",
+      "batch": "1130",
+      "questionId": "cardboard-insert-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "細長紙條反覆折出皺褶，不是紙條本身裁成鋸齒邊。"
+    },
+    {
+      "senseId": "crinkle paper:mail-and-packing",
+      "batch": "1130",
+      "questionId": "crinkle-paper-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "帶子捲成螺旋，兩題分別說明怎麼捲、裝飾效果。"
+    },
+    {
+      "senseId": "curling ribbon:mail-and-packing",
+      "batch": "1130",
+      "questionId": "curling-ribbon-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "細繩掛上的商品資訊，不是縫標或貼紙。"
+    },
+    {
+      "senseId": "hang tag:mail-and-packing",
+      "batch": "1130",
+      "questionId": "hang-tag-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙片折入或勾入卡槽鎖住盒蓋，與撕開條方向相反。"
+    },
+    {
+      "senseId": "locking flap:mail-and-packing",
+      "batch": "1130",
+      "questionId": "locking-flap-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "裝一批平面郵件跨站搬運，非固定置物櫃或淺盤單純分類。"
+    },
+    {
+      "senseId": "mail tub:mail-and-packing",
+      "batch": "1130",
+      "questionId": "mail-tub-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "撕下露出黏膠；不假定保護條一律紙製，區別開封拉片。"
+    },
+    {
+      "senseId": "peel strip:mail-and-packing",
+      "batch": "1130",
+      "questionId": "peel-strip-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暫分不同類別，之後整批處理，非運送中的周轉箱或展示架。"
+    },
+    {
+      "senseId": "ship flat:mail-and-packing",
+      "batch": "1130",
+      "questionId": "ship-flat-mail-and-packing-20261217-1130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與 packed flat 的平放出貨例句高度重合，ship + flat 為透明替換；宜列搭配而不另建需要兩題的獨立卡。"
+    },
+    {
+      "senseId": "sorting tray:mail-and-packing",
+      "batch": "1130",
+      "questionId": "sorting-tray-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "文字進度會變，追蹤編號不變；修退件地址解說。"
+    },
+    {
+      "senseId": "tracking status:mail-and-packing",
+      "batch": "1130",
+      "questionId": "tracking-status-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "審稿核可修訂：使用物件所附更新的語境解析，明確區分運送進度、識別編號、退件地址及運費。"
+    },
+    {
+      "senseId": "envelope liner:mail-and-packing",
+      "batch": "1130",
+      "questionId": "envelope-liner-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "黏附內壁而非插入回覆卡；M 中譯花色紙自然。"
+    },
+    {
+      "senseId": "organza bag:mail-and-packing",
+      "batch": "1130",
+      "questionId": "organza-bag-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄而挺的布袋，M 勿與 E 同是小香皂，C 冠詞統一排除提示。"
+    },
+    {
+      "senseId": "package insert:mail-and-packing",
+      "batch": "1130",
+      "questionId": "package-insert-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "隨附說明紙而非外貼標籤；更換與 E 例句相同洗滌場景。"
+    },
+    {
+      "senseId": "packing station:mail-and-packing",
+      "batch": "1130",
+      "questionId": "packing-station-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 原可到卸貨區裝箱，補專用工作檯線索。"
+    },
+    {
+      "senseId": "recipient signature:mail-and-packing",
+      "batch": "1130",
+      "questionId": "recipient-signature-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "收件簽名可記錄接收者，不自動保證是特定指定人；M 換非重複 E 的電子簽收情境。"
+    },
+    {
+      "senseId": "return kit:mail-and-packing",
+      "batch": "1130",
+      "questionId": "return-kit-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整組退寄用包材，不等於單一退貨標籤或收據；中文採退寄包材組。"
+    },
+    {
+      "senseId": "tape runner:mail-and-packing",
+      "batch": "1130",
+      "questionId": "tape-runner-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "滾動轉印黏膠，不同於刷膠或手扯膠帶。M 剪除沿邊緣轉一圈誤讀。"
+    },
+    {
+      "senseId": "date wheel:mail-and-packing",
+      "batch": "1130",
+      "questionId": "date-wheel-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "日期轉輪與握柄、供墨分開；原長例 Thursday/Friday 易誤以為印章轉星期，改明確數字日期。"
+    },
+    {
+      "senseId": "double-wall box:mail-and-packing",
+      "batch": "1130",
+      "questionId": "double-wall-box-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "紙箱牆體兩道瓦楞芯，非塑膠容器或單層；兩題保留。"
+    },
+    {
+      "senseId": "embossing stamp:mail-and-packing",
+      "batch": "1130",
+      "questionId": "embossing-stamp-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 凸起印記也可能是蠟封，補紙本身變形而無墨無蠟；C 冠詞去提示。"
+    },
+    {
+      "senseId": "glue flap:mail-and-packing",
+      "batch": "1130",
+      "questionId": "glue-flap-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預留塗膠接邊，非撕開；M 明寫上膠後形成接縫。"
+    },
+    {
+      "senseId": "honeycomb wrap:mail-and-packing",
+      "batch": "1130",
+      "questionId": "honeycomb-wrap-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拉開形成六角格網的紙質緩衝材，不同於閉口氣泡；C 已精準。"
+    },
+    {
+      "senseId": "perforated strip:mail-and-packing",
+      "batch": "1130",
+      "questionId": "perforated-strip-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "撕開依打孔列，與加固用條帶或膠襟片分開。"
+    },
+    {
+      "senseId": "single-wall box:mail-and-packing",
+      "batch": "1130",
+      "questionId": "single-wall-box-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "層數是芯紙波浪層，非外側張數；對比雙層明確。"
+    },
+    {
+      "senseId": "weatherproof sleeve:mail-and-packing",
+      "batch": "1130",
+      "questionId": "weatherproof-sleeve-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "耐候套能包住文件，和長尾夾、紙夾、姓名牌不同；M 加未受潮線索。"
+    },
+    {
+      "senseId": "commercial invoice:mail-and-packing",
+      "batch": "1130",
+      "questionId": "commercial-invoice-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一般裝箱單也可能附單價；M/C 明寫交易結帳文件有應付總額，不是裝箱清單。只教詞義，不教清關或合規流程。"
+    },
+    {
+      "senseId": "customs declaration:mail-and-packing",
+      "batch": "1130",
+      "questionId": "customs-declaration-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確提交海關而不是私人清單；文書語境翻海關申報單。"
+    },
+    {
+      "senseId": "orientation arrow:mail-and-packing",
+      "batch": "1130",
+      "questionId": "orientation-arrow-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 換搬運中易倒的不同用品；指出箭頭用作方向標識，不是純粹朝上字樣。"
+    },
+    {
+      "senseId": "outbound shipment:mail-and-packing",
+      "batch": "1130",
+      "questionId": "outbound-shipment-mail-and-packing-20261217-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "倉庫往外出貨，非庫存調整或回收入庫；C 修『訂單裝好』自然譯。"
+    },
+    {
+      "senseId": "practice room:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "practice-room-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專用練樂器空間，不是團練本身或一般自習室；快速樂段用自然台灣用語。"
+    },
+    {
+      "senseId": "bass drum:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "bass-drum-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "低沉鼓聲和小鼓響弦作真正區別，沒有誤稱只有單一聲音。"
+    },
+    {
+      "senseId": "snare drum:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "snare-drum-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 鈸也可發尖銳響聲，補明響弦在下鼓皮振動。"
+    },
+    {
+      "senseId": "speaker cable:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "speaker-cable-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "與 E1014 instrument cable 的樂器訊號進設備不同，是功率放大級到被動喇叭；E 更正把普通混音器當被動喇叭直接輸出。"
+    },
+    {
+      "senseId": "mic cable:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "mic-cable-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "起點是麥克風、終點為混音器輸入；和 instrument cable 或 speaker cable 區分，mic/mike 是同一縮寫變體。"
+    },
+    {
+      "senseId": "mute button:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "mute-button-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "靜音不等於關機或降低單一輸出音量；靜音鍵讓別人聽不到咳嗽。"
+    },
+    {
+      "senseId": "song list:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "song-list-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "普通歌曲清單不保證演出順序，和 setlist 有別；M 加純演練用途。"
+    },
+    {
+      "senseId": "tempo change:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "tempo-change-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改節拍速度，和 E1014 double time 的速度感或 tap tempo 的功能不同；C 說明相同音高和音量才真正排除轉調與音量下降。"
+    },
+    {
+      "senseId": "guitar riff:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "guitar-riff-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Riff 反覆短樂句，不同於 strum pattern 的刷弦節奏；中譯明示反覆。"
+    },
+    {
+      "senseId": "vocal line:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "vocal-line-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "人聲的一串音無須為主旋律，E1014 harmony part、vocal blend 是別的概念；低音聲部選項須明示是女低音而非低音伴奏。"
+    },
+    {
+      "senseId": "hum a tune:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "hum-a-tune-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "哼旋律自然，若既有 hum singing without words 的例子已教 hum a tune，視為搭配，不另創義。"
+    },
+    {
+      "senseId": "burst into song:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "burst-into-song-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 避免與『事先安排的驚喜』重疊，改成自發在非舞台場合；可同原活動率直開唱。"
+    },
+    {
+      "senseId": "miss a note:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "miss-a-note-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以漏奏一個寫好的音為本義，不等於搶拍，或延長音符；改現有中文不自然的丟掉節拍理由。"
+    },
+    {
+      "senseId": "switch instruments:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "switch-instruments-music-rehearsal-and-performance-20261217-1200",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "只是在 switch 後加一般可替換名詞，無另增語義，適合做 switch 的例句。"
+    },
+    {
+      "senseId": "band practice:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "band-practice-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定曲目團練，不是自由即興或受教；採台灣音樂人常用團練。"
+    },
+    {
+      "senseId": "voice lesson:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "voice-lesson-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修『舒服的起音』和『回聽』中文：重點老師教適合的起始音。"
+    },
+    {
+      "senseId": "jam session:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "jam-session-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "多位樂手自由即興，不同於 band practice 按譜走與獨奏段；詞義不需缺少所有譜。"
+    },
+    {
+      "senseId": "guest conductor:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "guest-conductor-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "客席指揮對常任指揮與客席獨奏家；C 指揮者非普通登台者。"
+    },
+    {
+      "senseId": "string section:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "string-section-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "弦樂組對照樂器而非是否購有琴弓；以拉弦樂手情境正確。"
+    },
+    {
+      "senseId": "brass section:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "brass-section-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "法國號小號長號確定是銅管，C 採自然譯『結尾的號角樂段』。"
+    },
+    {
+      "senseId": "rhythm section:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "rhythm-section-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "節奏組可同時維持律動/和聲；與打擊樂組、管樂組不同。"
+    },
+    {
+      "senseId": "house band:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "house-band-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "駐地固定團，而非按樂團演奏曲目分類的舊 cover band；C 補整晚伴奏、非只暖場。"
+    },
+    {
+      "senseId": "house music:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "house-music-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "浩室音樂風格同 house band 完全不同；兩題都芝加哥典型，換 C 獨立的音樂辨識語境。"
+    },
+    {
+      "senseId": "stage manager:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "stage-manager-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舞台監督下提示、調度，與實際混音工程師分工；台灣譯提示本為舞監提示本。"
+    },
+    {
+      "senseId": "clear the stage:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "clear-the-stage-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "手動移開人和物，劇場字面亦可延伸到淨空，與 reset the room 不同標的。若既有 clear sense 已教 clear the stage，可保留為搭配而非新義。"
+    },
+    {
+      "senseId": "sound engineer:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "sound-engineer-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "直接操作聲音音量和混音，非 E1014 舞台配置圖；兩題職責確切。"
+    },
+    {
+      "senseId": "stage volume:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "stage-volume-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舞台音量是台上聲源，不是場地容量、架高或觀眾交談。"
+    },
+    {
+      "senseId": "hot mic:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "hot-mic-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "仍在收音並播送，排除靜音麥克風、提示卡和監聽喇叭。"
+    },
+    {
+      "senseId": "handheld mic:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "handheld-mic-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輪流手持，不同於衣領、頭戴、講台固定。"
+    },
+    {
+      "senseId": "record shop:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "record-shop-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "販賣二手黑膠，非修理、表演或錄製場所。"
+    },
+    {
+      "senseId": "record player:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "record-player-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "唱針、唱臂及轉盤是黑膠播放設備，不是 CD／卡帶／電波接收。"
+    },
+    {
+      "senseId": "side one:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "side-one-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補上明示 A 面，原始『翻面』本身不能判斷順序；標籤、唱片套不是音軌面。"
+    },
+    {
+      "senseId": "record fair:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "record-fair-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加入多攤主線索，區分唱片行與市集，非發表／排練／錄音活動。"
+    },
+    {
+      "senseId": "chord progression:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "chord-progression-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題補足依序四和弦的線索，和鼓點、單一和弦、歌聲音域分開。"
+    },
+    {
+      "senseId": "open chord:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "open-chord-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "至少一條空弦發聲；特意用各指尖按弦而非橫按，排除封閉和弦、悶音和弦與單音樂句。"
+    },
+    {
+      "senseId": "passing note:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "passing-note-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題標出 F–G–A，校正原理由誤提 D；休止、持續音及整組和弦皆不同。"
+    },
+    {
+      "senseId": "eighth rest:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "eighth-rest-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相同歷時但無聲；四分休止兩倍長、延音線維持聲音。"
+    },
+    {
+      "senseId": "major scale:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "major-scale-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "各題使用不同調的實際音級；F 題錯項理由不可借用 C 調音列。"
+    },
+    {
+      "senseId": "relative pitch:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "relative-pitch-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "比較兩音辨音程，能力不同於絕對音感、基準音和節奏。"
+    },
+    {
+      "senseId": "perfect pitch:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "perfect-pitch-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無參考仍辨音名，不同於音程、參考音或聲部融合。"
+    },
+    {
+      "senseId": "reference pitch:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "reference-pitch-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用來比對的指定音，不是人的能力、速度或和弦列。"
+    },
+    {
+      "senseId": "mixing board:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "mixing-board-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以混音台組合多聲道，與麥克風、調音踏板和耳機分接不同。"
+    },
+    {
+      "senseId": "gain knob:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "gain-knob-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輸入增益不等於輸出電平、聲像、速度。"
+    },
+    {
+      "senseId": "signal chain:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "signal-chain-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "描述訊號先後順序，非檔名、供電或器材位置。"
+    },
+    {
+      "senseId": "audio interface:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "audio-interface-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "類比轉數位；排除固定、分流監聽和供電。"
+    },
+    {
+      "senseId": "headphone splitter:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "headphone-splitter-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第一題補上單耳機孔到兩副耳機，不能把混音台也當合理答案。"
+    },
+    {
+      "senseId": "guide track:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "guide-track-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加入未納正式混音與提示段落的條件，區分最終成品、鼓軌、底噪。"
+    },
+    {
+      "senseId": "scratch track:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "scratch-track-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "草錄後需被替換，不是最終母帶、已發行單曲或音效；修正吉他題理由誤稱人聲。"
+    },
+    {
+      "senseId": "noise gate:music-rehearsal-and-performance",
+      "batch": "1200",
+      "questionId": "noise-gate-music-rehearsal-and-performance-20261217-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依低電平門檻而非音準、殘響或頻段作用。"
+    },
+    {
+      "senseId": "flower shop:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "flower-shop-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單店訂製與配送花束；與多攤花市不同，排除自行車／麵包／書店。"
+    },
+    {
+      "senseId": "flower market:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "flower-market-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多家攤主或花農同場販售與比較，不是交通或停車用途。"
+    },
+    {
+      "senseId": "plant nursery:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "plant-nursery-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "育苗供種植，與以零售為主的 garden center 重點不同；排除容器、五金區及水果攤。"
+    },
+    {
+      "senseId": "dried flowers:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "dried-flowers-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "風乾真花與布紙仿花、鮮葉、絲帶清楚區別。"
+    },
+    {
+      "senseId": "preserved flowers:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "preserved-flowers-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "真花經保鮮處理，題幹直接區分單純風乾；塑膠、鮮香草及紙葉都不同。"
+    },
+    {
+      "senseId": "artificial flowers:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "artificial-flowers-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "布或塑膠製成的仿花，不是新鮮、風乾或保鮮的真花。"
+    },
+    {
+      "senseId": "flower stem:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "flower-stem-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "支撐並位於花朵下方，非花瓣末端、根球或種皮。"
+    },
+    {
+      "senseId": "leaf bud:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "leaf-bud-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "枝上展成葉片的芽，不是花芽、根尖或種殼。"
+    },
+    {
+      "senseId": "plant cutting:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "plant-cutting-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "名詞插穗與取材動作及扦插法有別，例句明確指取下的具體物件。"
+    },
+    {
+      "senseId": "feeder root:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "feeder-root-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "吸收功能的細根與固定粗根不同；博物館用圖解展示而非真的吸水。"
+    },
+    {
+      "senseId": "stem rot:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "stem-rot-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "腐爛位置在莖，不是根、葉或花瓣；不含栽培治理建議。"
+    },
+    {
+      "senseId": "floral tape:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "floral-tape-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可纏繞有黏性的帶狀材料，非海綿、金屬或襯紙。"
+    },
+    {
+      "senseId": "floral wire:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "floral-wire-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "細金屬可彎成固定環，排除膠帶、棉線及海綿。"
+    },
+    {
+      "senseId": "floral foam:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "floral-foam-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有孔的濕塊固定花並存水，不等於鐵絲、紙帶或散木屑。"
+    },
+    {
+      "senseId": "pruning saw:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "pruning-saw-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "帶齒鋸片用於一般木質枝條；耙、鏟、澆水棒不具相同功能。"
+    },
+    {
+      "senseId": "hedge trimmer:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "hedge-trimmer-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修整樹籬外形的專用機具，對照吹葉、用水及整土。"
+    },
+    {
+      "senseId": "garden bench:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "garden-bench-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供多人同坐的庭園座椅，不是架、花壇界線或門。"
+    },
+    {
+      "senseId": "seed pod:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "seed-pod-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "裝多粒種子的莢，和葉片、根尖、花瓣不同。"
+    },
+    {
+      "senseId": "seed potato:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "seed-potato-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "栽種用途的馬鈴薯塊莖，和豌豆莢、剝下的洋蔥皮與洋芋片都不同。"
+    },
+    {
+      "senseId": "take a cutting:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "take-a-cutting-florist-and-small-space-gardening-20261217-1230",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "一般剪取動作已由舊 take a softwood cutting 覆蓋，且同批另有具體名詞 plant cutting；保留舊卡。"
+    },
+    {
+      "senseId": "hanging planter:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "hanging-planter-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "橫梁／繩吊有空隙，與窗台花槽、地上花圃、落地盆區別。"
+    },
+    {
+      "senseId": "wall planter:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "wall-planter-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接固定在牆或圍籬，與澆水壺、地面花圃或接水托盤不同。"
+    },
+    {
+      "senseId": "kitchen garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "kitchen-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可採集的廚用香草/蔬菜明確，非花圃棚架。"
+    },
+    {
+      "senseId": "allotment garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "allotment-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "家庭各租一塊的語意明確，若既有 allotment / community garden 要確認不是同一分租義。"
+    },
+    {
+      "senseId": "rock garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "rock-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "以岩石與小型植栽造景，與水生庭園、菜圃區隔。"
+    },
+    {
+      "senseId": "pollinator garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "pollinator-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "香草園也可能提供花蜜，M 補明種植目的是傳粉支持。"
+    },
+    {
+      "senseId": "container garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "container-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "搬家可帶走多盆的判斷明確，非固定高架植床。"
+    },
+    {
+      "senseId": "vertical garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "vertical-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "牆面的多株配置與單一吊盆有清楚區別。"
+    },
+    {
+      "senseId": "water garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "water-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "池塘和水生植栽是設計主體，非只以池塘旁有石頭就判定。"
+    },
+    {
+      "senseId": "strawberry patch:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "strawberry-patch-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小片種植不必是田，修正台灣中文。"
+    },
+    {
+      "senseId": "garden border:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "garden-border-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "植物花帶與 garden edging 實體圍材是兩個不同概念。"
+    },
+    {
+      "senseId": "bedding plant:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "bedding-plant-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "copies 描述生物不自然，改用 plants；修正例句語序。"
+    },
+    {
+      "senseId": "office plant:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "office-plant-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "office plant 是透明場域搭配詞而非新植物分類；語意直白且四選一唯一。"
+    },
+    {
+      "senseId": "lemon balm:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "lemon-balm-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "方莖、圓齒葉分別提供植物辨識線索，四選一唯一。"
+    },
+    {
+      "senseId": "garlic chives:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "garlic-chives-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "扁葉與蒜味、空心細香蔥兩題對比正確。"
+    },
+    {
+      "senseId": "leaf lettuce:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "leaf-lettuce-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 無萵苣類別限定，菠菜也是散葉、可摘葉；補限定。"
+    },
+    {
+      "senseId": "shelling peas:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "shelling-peas-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "剝莢後取豌豆仁，和可整莢吃的甜豆及荷蘭豆有差異。"
+    },
+    {
+      "senseId": "cherry tomato:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "cherry-tomato-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "小尺寸線索與完整番茄兩題明確；小番茄是台灣用法。"
+    },
+    {
+      "senseId": "grafted tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "grafted-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "接穗／砧木確定；幼樹是年齡而非繁殖方式。"
+    },
+    {
+      "senseId": "fruit tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "fruit-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "桃子或蘋果可直接指認，非莓果灌木。"
+    },
+    {
+      "senseId": "shade tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "shade-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "遮蔭傘也可擋正午陽光，C 有 living branches 排除；M broad canopy 解剖詞足夠。"
+    },
+    {
+      "senseId": "street tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "street-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "沿道路公共植穴，位置明確區隔。"
+    },
+    {
+      "senseId": "specimen tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "specimen-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "中文主景樹合適；調整像建築評選文件的句子。"
+    },
+    {
+      "senseId": "evergreen tree:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "evergreen-tree-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "全年保有綠葉與個別葉片更新兼容。"
+    },
+    {
+      "senseId": "bloom time:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "bloom-time-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "避免所有盆一起開完的用詞歧義，時節題判斷明確。"
+    },
+    {
+      "senseId": "afternoon shade:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "afternoon-shade-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "西側牆下午陰影可成立，改掉『完整的陽光』與三點『前』。"
+    },
+    {
+      "senseId": "filtered light:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "filtered-light-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "窗簾透光和遮光網場景都自然，過濾光改以柔和散射／受遮蔽說明。"
+    },
+    {
+      "senseId": "plant shelf:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "plant-shelf-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 不是五盆（那是 C），英文 on the top plant shelf 可用但層架譯名統一。"
+    },
+    {
+      "senseId": "bark chips:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "bark-chips-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題是園藝樹皮屑，不是整片木板；C 去除翻譯詞重複。"
+    },
+    {
+      "senseId": "worm castings:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "worm-castings-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "店售的是排出物本身而非由它另外製造。"
+    },
+    {
+      "senseId": "soil structure:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "soil-structure-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "土粒團聚及孔隙皆在，與酸鹼、葉色、株距明確分離。"
+    },
+    {
+      "senseId": "soil erosion:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "soil-erosion-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "移除缺失的『的』與多餘『上』，四個選項概念無重疊。"
+    },
+    {
+      "senseId": "wet feet:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "wet-feet-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英語較常 has/got wet feet；題意飽和積水而非稍濕，台灣中文更精確。"
+    },
+    {
+      "senseId": "vegetative growth:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "vegetative-growth-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "營養器官和花、種子、成熟果實分開。"
+    },
+    {
+      "senseId": "dormant bud:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "dormant-bud-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "芽膨大表示結束休眠，例文說清楚前後狀態。"
+    },
+    {
+      "senseId": "leaf veins:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "leaf-veins-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "功能和位置區分葉緣、根毛、花瓣；英文複數需檢查是否有單數 alias。"
+    },
+    {
+      "senseId": "leaf margin:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "leaf-margin-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "葉片外緣的平滑／鋸齒與葉柄及葉脈不同。"
+    },
+    {
+      "senseId": "hose connector:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "hose-connector-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "水龍頭接頭兩種語境清楚排除捲管器與兩個無關品。"
+    },
+    {
+      "senseId": "lawn sprinkler:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "lawn-sprinkler-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "大片扇形灑水與滴灌、測雨、浸盆均明確。"
+    },
+    {
+      "senseId": "potting shed:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "potting-shed-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "實際有工作台可換盆，不只是 storage shed；譯用花壇作 garden bed 敗選時的自然詞。"
+    },
+    {
+      "senseId": "trailing plant:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "trailing-plant-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "垂墜植物描述生長習性，未聲稱攀緣與垂墜的物種截然互斥。"
+    },
+    {
+      "senseId": "climbing plant:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "climbing-plant-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "統一攀緣植物譯名，纏繞向上的上下文唯一。"
+    },
+    {
+      "senseId": "living mulch:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "living-mulch-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "用活植物覆地，與單純鋪樹皮、薄膜、碎石明確不同。"
+    },
+    {
+      "senseId": "roof garden:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "roof-garden-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 只說從街上看到，前院小草和窗臺花箱也可見；補明屋頂。"
+    },
+    {
+      "senseId": "picket fence:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "picket-fence-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "picket 可直條非必尖，統一譯成直條木柵欄。"
+    },
+    {
+      "senseId": "garden edging:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "garden-edging-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "確實是連續圍邊材料，不是植物花帶或踏腳石。"
+    },
+    {
+      "senseId": "lattice panel:florist-and-small-space-gardening",
+      "batch": "1230",
+      "questionId": "lattice-panel-florist-and-small-space-gardening-20261217-1230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有交叉空格，實心木板、束帶與路緣皆不同。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "piano stool:music-rehearsal-and-performance",
+      "reason": "既有 piano bench（QA 20261213-1300）就是彈鋼琴時坐的琴椅；新例句未定義另一種座椅。"
+    },
+    {
+      "senseId": "guitar strap:music-rehearsal-and-performance",
+      "reason": "QA1100 既有 instrument strap 已用電吉他站立演奏示範，只有把類別換成吉他。"
+    },
+    {
+      "senseId": "guitar stand:music-rehearsal-and-performance",
+      "reason": "QA1100 既有 instrument stand 已用木吉他直立放置示範，同物同用途。"
+    },
+    {
+      "senseId": "key change:music-rehearsal-and-performance",
+      "reason": "QA 20261210-0500 已透過 change key 教同樣的轉調，這裡只換成名詞描述同一概念。"
+    },
+    {
+      "senseId": "mic feedback:music-rehearsal-and-performance",
+      "reason": "QA 20261215-1100 的 feedback 已教麥克風收回喇叭訊號造成的尖銳回授。"
+    },
+    {
+      "senseId": "lapel mic:music-rehearsal-and-performance",
+      "reason": "QA 20261214-2100 的 lapel microphone 就是同一領夾麥克風，mic 只是簡稱。"
+    },
+    {
+      "senseId": "garden gloves:florist-and-small-space-gardening",
+      "reason": "gardening gloves（QA20261211-2300）同義拼法"
+    },
+    {
+      "senseId": "cell tray:florist-and-small-space-gardening",
+      "reason": "plug tray（QA20261211-2300）同一分格穴盤"
+    },
+    {
+      "senseId": "bamboo stake:florist-and-small-space-gardening",
+      "reason": "garden stakes（QA20261210-0500）已教同用法，僅材質差別"
+    },
+    {
+      "senseId": "plant tag:florist-and-small-space-gardening",
+      "reason": "plant label（QA20261211-2300）同一辨識植物用標籤"
+    },
+    {
+      "senseId": "terracotta pot:florist-and-small-space-gardening",
+      "reason": "terracotta（QA20261211-1100）已有 terracotta planter 及陶盆例"
+    },
+    {
+      "senseId": "compost pile:florist-and-small-space-gardening",
+      "reason": "compost heap（QA20261211-0100）同一堆肥堆"
+    },
+    {
+      "senseId": "stepping stone:florist-and-small-space-gardening",
+      "reason": "stepping stones（QA20261210-0500）單複數差別，踏步石同義"
+    },
+    {
+      "senseId": "tree stake:florist-and-small-space-gardening",
+      "reason": "garden stakes（QA20261210-0500）已教園藝支柱，本例僅限樹幹"
+    }
+  ],
+  "intake": 225,
+  "accepted": 218,
+  "amended": 134,
+  "tiers": {
+    "beginner": 104,
+    "intermediate": 87,
+    "advanced": 27
+  },
+  "hold": 7,
+  "totals": {
+    "senses": 25029,
+    "heads": 21906,
+    "questions": 50546
+  }
+}
