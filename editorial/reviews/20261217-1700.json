@@ -1,0 +1,1988 @@
+{
+  "base": "28f26ef4d1a153610da4a5d68cb11a92eb265f24",
+  "freeze": "2026-12-17T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1500",
+      "entryCommit": "d33f3149cfa9d39f04193a623ca9e018f052747a",
+      "questionCommit": "93b37e81952b90a2d8d7272dbac7e37ab879a5e0",
+      "intake": 68,
+      "accepted": 65,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1700-01.json",
+        "editorial/questions/qa-approved-20261217-1700-01.json"
+      ]
+    },
+    {
+      "batch": "1530",
+      "entryCommit": "5b6f1612869fb736f40d5af2d9ff27009ee1481a",
+      "questionCommit": "5973c66628f7087f836867cc50cd3ed7c7f0dec4",
+      "intake": 62,
+      "accepted": 61,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1700-02.json",
+        "editorial/questions/qa-approved-20261217-1700-02.json"
+      ]
+    },
+    {
+      "batch": "1600",
+      "entryCommit": "0019329097230876fe9139f5cb1a2a58df1b0bd9",
+      "questionCommit": "270b0d2b8621e8e52e8ad75d2ed4ded22d856d0f",
+      "intake": 53,
+      "accepted": 50,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1700-03.json",
+        "editorial/questions/qa-approved-20261217-1700-03.json"
+      ]
+    },
+    {
+      "batch": "1630",
+      "entryCommit": "edb521aa292d3121e80c93fa074a758b44cae1bf",
+      "questionCommit": "234e12662ab817302e689cbc7f17faebfa6a1aeb",
+      "intake": 55,
+      "accepted": 53,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1700-04.json",
+        "editorial/questions/qa-approved-20261217-1700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "school library:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "school-library-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "校內課程時間借還圖書，不是購書或教室。"
+    },
+    {
+      "senseId": "branch library:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "branch-library-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "和總館共用制度的常設小分館，C 補固定館舍。"
+    },
+    {
+      "senseId": "central library:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "central-library-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "管理地方分館、館藏較多；與 main library 若同義則合併。"
+    },
+    {
+      "senseId": "library account:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "library-account-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "帳號登入後查個人借書和續借，非目錄；把全部資料明確譯成借閱項目。"
+    },
+    {
+      "senseId": "library assistant:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "library-assistant-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "教志工分樓層處理還書，是館內員工而非讀者或評論者。"
+    },
+    {
+      "senseId": "reference librarian:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "reference-librarian-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "依研究問題找可靠資料與推薦索引，是參考諮詢工作。"
+    },
+    {
+      "senseId": "checkout machine:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "checkout-machine-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "讀借書證登記外借並印應還日，不是影印或還書入口。"
+    },
+    {
+      "senseId": "document scanner:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "document-scanner-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙變成數位影像而非輸出、碎紙或借閱；改 free 短例。"
+    },
+    {
+      "senseId": "quiet floor:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "quiet-floor-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整層不得喧嘩非單間討論室；換樓層句較自然。"
+    },
+    {
+      "senseId": "group study room:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "group-study-room-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多人可關門使用，非一人隔板座位；去除 C 理由無據的四人。"
+    },
+    {
+      "senseId": "study booth:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "study-booth-library-reading-and-research-20261217-1500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "功能與已上架 study carrel（單人自習隔間）重疊。"
+    },
+    {
+      "senseId": "new arrivals:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "new-arrivals-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題是新館藏，不是還回的書；核對舊新到貨義是否同核心範圍。"
+    },
+    {
+      "senseId": "return chute:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "return-chute-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "牆中斜槽導書進箱，不是能掃描辦理借閱的機台。"
+    },
+    {
+      "senseId": "compact shelving:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "compact-shelving-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "成列滑移讓出一條走道，與固定架/手推車/展櫃不同。"
+    },
+    {
+      "senseId": "aisle marker:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "aisle-marker-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按字母標示整排位置，而非單本或單桌。"
+    },
+    {
+      "senseId": "shelf number:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "shelf-number-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整個架位的編號，非書內頁碼、期別或館藏條碼。"
+    },
+    {
+      "senseId": "comb binding:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "comb-binding-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "連在梳背上的塑膠齒不是一根連續螺旋，也非縫線或膠。"
+    },
+    {
+      "senseId": "preservation copy:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "preservation-copy-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "保全目的與閱覽目的不同，未把保護庫與閱覽室副本混同。"
+    },
+    {
+      "senseId": "access copy:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "access-copy-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "用來聽原始錄音內容的副本，和母本、目錄、捐贈單分開。"
+    },
+    {
+      "senseId": "circulating copy:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "circulating-copy-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "確實可借離館，對照現場查閱本。"
+    },
+    {
+      "senseId": "activity book:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "activity-book-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "動筆做迷宮、連點、配對，不是地圖或字典；改章回小說的中文窄化。"
+    },
+    {
+      "senseId": "early reader:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "early-reader-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "給剛能獨讀的孩子，與成人用書和無字書不同。"
+    },
+    {
+      "senseId": "graded reader:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "graded-reader-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "依語言程度控制詞彙與文法，與簡單兒童獨讀不等同。"
+    },
+    {
+      "senseId": "braille edition:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "braille-edition-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "凸點摸讀，和放大字體、音訊、平裝分類不同。"
+    },
+    {
+      "senseId": "annotated edition:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "annotated-edition-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "附新增的解說，不只是原樣複製、節錄或索引；台灣慣用註釋。"
+    },
+    {
+      "senseId": "critical edition:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "critical-edition-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "校訂比較多份手稿、記錄異文，較註釋版專門。"
+    },
+    {
+      "senseId": "digitized copy:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "digitized-copy-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "源自實體掃描的電子版本，不只是電子原生檔、評論或索引。"
+    },
+    {
+      "senseId": "book series:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "book-series-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "多冊及後續有承接性，不是單一期、獨立小說或目錄。"
+    },
+    {
+      "senseId": "box set:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "box-set-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "共同盒裝銷售，不等於同系列分售，也非數位訂閱或借閱文件。"
+    },
+    {
+      "senseId": "summer reading:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "summer-reading-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "以暑假閱讀標示圖書館學校常見計畫，而非一般讀書的時間描述。"
+    },
+    {
+      "senseId": "story time:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "story-time-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "團體講故事，非個人默讀、修書或館員例會；將靜默 distractor 中譯自然化需保留現有標籤。"
+    },
+    {
+      "senseId": "book signing:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "book-signing-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "讓作者現場簽名，與販售、討論、導覽目的不同；修長例簽名位置。"
+    },
+    {
+      "senseId": "book launch:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "book-launch-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "正式介紹新出版作品，與導覽、寫作練習、二手書活動分開。"
+    },
+    {
+      "senseId": "book exchange:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "book-exchange-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "帶去一本帶走別人的一本，不等於慈善拍賣或捐書。"
+    },
+    {
+      "senseId": "independent bookstore:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "independent-bookstore-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 選書權亦可能下放到連鎖分店，補明確獨立所有權。"
+    },
+    {
+      "senseId": "online catalog:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "online-catalog-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "輸入文字查館藏及分館，不是紙名錄、月曆或讀者證。"
+    },
+    {
+      "senseId": "card catalog:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "card-catalog-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "紙卡依書名或作者編排，帶抽屜而非線上目錄。"
+    },
+    {
+      "senseId": "catalog record:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "catalog-record-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "列出版與架位但沒有全文；若有 catalog entry 同義，合併。"
+    },
+    {
+      "senseId": "keyword search:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "keyword-search-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "比對標題與說明字詞，不是主題權威詞或作者欄。"
+    },
+    {
+      "senseId": "subject search:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "subject-search-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "選定主題詞而非比對書名，C 避免中文重複。"
+    },
+    {
+      "senseId": "advanced search:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "advanced-search-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "多欄位組合不同於回看或重排，使用既有詞義。"
+    },
+    {
+      "senseId": "search result:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "search-result-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "點開回傳的一筆而非輸入查詢或篩選，非靜態書籤。"
+    },
+    {
+      "senseId": "volume number:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "volume-number-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "卷冊次序而非期刊日期、頁碼、出版版本。"
+    },
+    {
+      "senseId": "home branch:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "home-branch-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "預設分館可在帳戶設定，非館內的實體房間或還書孔。"
+    },
+    {
+      "senseId": "branch transfer:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "branch-transfer-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "系統內調撥不是不同系統借書，統一中文分館調撥。"
+    },
+    {
+      "senseId": "loan limit:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "loan-limit-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "二十件的並行上限，與期限、費用或取件日無關。"
+    },
+    {
+      "senseId": "fine waiver:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "fine-waiver-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "免尚未支付的整筆罰款，不是部分退費或延期。"
+    },
+    {
+      "senseId": "hold queue:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "hold-queue-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預約名單依順位調動，非歷史記錄或活動名冊；隊列用等候名單。"
+    },
+    {
+      "senseId": "place a hold:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "place-a-hold-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "先預約待通知，不是歸還、取消或續借。"
+    },
+    {
+      "senseId": "read along:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "read-along-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "與他人同時按原進度讀，不是只聽、超前或事後摘要；修音檔中說話人。"
+    },
+    {
+      "senseId": "read ahead:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "read-ahead-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "進度提前而非重讀、不讀或跟著班上進度；改 C 譯誤。"
+    },
+    {
+      "senseId": "margin note:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "margin-note-library-reading-and-research-20261217-1500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已上架 marginal note 已涵蓋相同頁邊註記。"
+    },
+    {
+      "senseId": "special collection:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "special-collection-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "珍稀研究資料成組，不和外借一般館藏同列；留意 special collections 規則性複數。"
+    },
+    {
+      "senseId": "reference book:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "reference-book-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按條目查特定資訊而非連讀故事；兩題用途符合。"
+    },
+    {
+      "senseId": "primary source:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "primary-source-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "原始紀錄是否為第一手取決於問題；洪水照與出貨原帳兩題都交代情境。"
+    },
+    {
+      "senseId": "secondary source:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "secondary-source-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "後來分析海報及航海/探險日誌，非目擊或原始觀察。"
+    },
+    {
+      "senseId": "review copy:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "review-copy-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "給評論者讀評的新書副本，非收據或借閱文件。"
+    },
+    {
+      "senseId": "sample chapter:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "sample-chapter-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整章試讀而非封底、索引或照片；修用字。"
+    },
+    {
+      "senseId": "subject index:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "subject-index-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按主題串起不同章節的精確頁位，與按章目錄分開。"
+    },
+    {
+      "senseId": "bibliographic citation:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "bibliographic-citation-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "列出完整出處，不是逐字引文；書目引用資料較少誤解。"
+    },
+    {
+      "senseId": "citation manager:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "citation-manager-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可整理專題並按風格自動排參考文獻。"
+    },
+    {
+      "senseId": "journal article:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "journal-article-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "卷期與研究方法符合期刊文章，非發表前企劃或新聞稿。"
+    },
+    {
+      "senseId": "full text:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "full-text-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "完整段落和訪談非摘要、標題或搜尋摘錄。"
+    },
+    {
+      "senseId": "institutional access:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "institutional-access-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "授權屬機構訂閱，非個人、試用或公有領域。"
+    },
+    {
+      "senseId": "newspaper archive:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "newspaper-archive-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按舊報日期存檔或完整舊刊比對訃聞，不是新聞即時更新。"
+    },
+    {
+      "senseId": "bound volume:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "bound-volume-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多期合訂、實體可調閱；『同一副封面』不是自然台灣說法。"
+    },
+    {
+      "senseId": "back issue:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "back-issue-library-reading-and-research-20261217-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "往期非新刊提前校樣或未來期數，改自然短長例。"
+    },
+    {
+      "senseId": "book drive:library-reading-and-research",
+      "batch": "1500",
+      "questionId": "book-drive-library-reading-and-research-20261217-1500",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已上架 donation drive 已涵蓋徵集捐物；此為徵書用途變體。"
+    },
+    {
+      "senseId": "county park:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "county-park-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "郡政府維護及郡徽兩條線索，和市政府、州政府不同"
+    },
+    {
+      "senseId": "park volunteer:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "park-volunteer-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無薪協助不是只來遊園；兼職書店不影響志願服務定義"
+    },
+    {
+      "senseId": "picnic table:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "picnic-table-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "戶外用餐桌面，和門墊、掛衣或指路用品不同"
+    },
+    {
+      "senseId": "pack it out:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "pack-it-out-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "戶外垃圾自己攜離，非撕碎、分發或留置"
+    },
+    {
+      "senseId": "seat wall:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "seat-wall-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "矮牆頂面本身可供人坐，不是扶手"
+    },
+    {
+      "senseId": "backless bench:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "backless-bench-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沒有靠背所以可兩面坐，非長桌及單人座"
+    },
+    {
+      "senseId": "interpretive trail:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "interpretive-trail-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沿路解說自然／歷史，不只是步道指路"
+    },
+    {
+      "senseId": "multiuse trail:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "multiuse-trail-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同路不同活動，與自行車專用排他"
+    },
+    {
+      "senseId": "paved path:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "paved-path-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有鋪設表層，與泥土、草地和階梯區別"
+    },
+    {
+      "senseId": "spur trail:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "spur-trail-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "從主步道分出去的短支線，非主環線或停車動線"
+    },
+    {
+      "senseId": "trail etiquette:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "trail-etiquette-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "讓路與顧及共用者，不是速度訓練"
+    },
+    {
+      "senseId": "trail closure:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "trail-closure-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "原路不准走，與另有替代線的 detour 保持對比"
+    },
+    {
+      "senseId": "trail detour:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "trail-detour-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "實際供繞行再接回主路，非封閉措施"
+    },
+    {
+      "senseId": "trailhead kiosk:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "trailhead-kiosk-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "起點看圖和管制資訊的亭，非零星路標"
+    },
+    {
+      "senseId": "lamp post:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "lamp-post-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主要用來支撐照明，普通旗桿不以此為用"
+    },
+    {
+      "senseId": "water tap:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "water-tap-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 tap 與 public tap 已涵蓋水龍頭與公用情境。"
+    },
+    {
+      "senseId": "public restroom:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "public-restroom-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "對公眾開放的廁間，非飲水或急救設備；比對公共廁所別名"
+    },
+    {
+      "senseId": "handwashing station:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "handwashing-station-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供搓肥皂沖手，不是飲水台或尿布台"
+    },
+    {
+      "senseId": "changing table:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "changing-table-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "放嬰兒換尿布的平台，非洗手站；改動作中譯"
+    },
+    {
+      "senseId": "park permit:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "park-permit-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "書面允許用公園一處場地；不推論各地規定"
+    },
+    {
+      "senseId": "park district:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "park-district-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "管理一組公園的機構而非某園地理分區"
+    },
+    {
+      "senseId": "recreation center:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "recreation-center-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兼容室內運動和公共休閒課程，非單一廳室"
+    },
+    {
+      "senseId": "rope bridge:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "rope-bridge-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "繩索支撐連續橋面與扶手，非垂直繩梯"
+    },
+    {
+      "senseId": "nest swing:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "nest-swing-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "寬圓網籃吊座與窄帶式鞦韆相異"
+    },
+    {
+      "senseId": "swing chain:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "swing-chain-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "吊住座板的是金屬鏈，非安全帶或支柱"
+    },
+    {
+      "senseId": "roller slide:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "roller-slide-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "下滑時腳下滾輪一根根轉，不是繩網攀爬"
+    },
+    {
+      "senseId": "bouldering wall:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "bouldering-wall-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "低矮、抱石路線及地墊區別一般擋土牆；非攀爬建議"
+    },
+    {
+      "senseId": "climbing hold:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "climbing-hold-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手抓及腳踩岩點，區別標示貼紙和繩索滑輪"
+    },
+    {
+      "senseId": "water jets:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "water-jets-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "幫浦從孔中噴細水柱，不是水窪或泡泡"
+    },
+    {
+      "senseId": "play sand:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "play-sand-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "指產品用途標示，非砂漿或培養用"
+    },
+    {
+      "senseId": "talking tube:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "talking-tube-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聲音傳到相通的管口，非哨音或排水功能"
+    },
+    {
+      "senseId": "guided play:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "guided-play-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "成人引導但保留遊戲自主探索與嘗試"
+    },
+    {
+      "senseId": "outdoor learning:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "outdoor-learning-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示庭院實地量測，對應兩題理由而非只帶筆記"
+    },
+    {
+      "senseId": "nature play:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "nature-play-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用自然素材自創玩法，與戶外正式課堂不同"
+    },
+    {
+      "senseId": "engineered wood fiber:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "engineered-wood-fiber-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 補加工木纖維實體線索，不宣稱安全性"
+    },
+    {
+      "senseId": "dog run:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "dog-run-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 補專供狗運動的線索，不是任何有圍欄空間"
+    },
+    {
+      "senseId": "exercise station:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "exercise-station-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單一設器材點，不是整條步道"
+    },
+    {
+      "senseId": "outdoor gym:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "outdoor-gym-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "集中器材且露天，M 強化 open-air"
+    },
+    {
+      "senseId": "parallel bars:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "parallel-bars-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩槓等高，M 明示以排除高低槓"
+    },
+    {
+      "senseId": "fitness trail:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "fitness-trail-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多個器材站由路線串起，非單一站"
+    },
+    {
+      "senseId": "basketball court:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "basketball-court-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "場地兩邊有籃框及罰球，非籃框設備本身"
+    },
+    {
+      "senseId": "pickleball court:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "pickleball-court-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球拍、有孔球及低網指匹克球，不是打擊練習或泳道"
+    },
+    {
+      "senseId": "basketball hoop:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "basketball-hoop-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓框與網，不是後方籃板，也不是地上的中圈"
+    },
+    {
+      "senseId": "soccer field:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "soccer-field-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 明示整段場地兩端球門，排除單一禁區"
+    },
+    {
+      "senseId": "penalty area:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "penalty-area-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "大矩形包住較小球門區，非中圈或場邊線"
+    },
+    {
+      "senseId": "corner flag:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "corner-flag-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "邊底線相交處上方的角旗，非球門柱與哨"
+    },
+    {
+      "senseId": "practice field:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "practice-field-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "日常操練的球場，和正式賽場及看台用途不同"
+    },
+    {
+      "senseId": "artificial turf:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "artificial-turf-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "仿真草葉材質是人造纖維而非活草"
+    },
+    {
+      "senseId": "grounds crew:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "grounds-crew-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修整與清掃同指場地維護團隊，不是票務或客隊"
+    },
+    {
+      "senseId": "water break:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "water-break-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短暫停下補水，不是進餐或開會"
+    },
+    {
+      "senseId": "freeze tag:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "freeze-tag-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "被鬼碰到定格、隊友解凍方可再動，修第二題缺線索"
+    },
+    {
+      "senseId": "shadow tag:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "shadow-tag-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "踩影子就算抓到，無須自己另設得分規則"
+    },
+    {
+      "senseId": "chalk art:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "chalk-art-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接以粉筆描繪，與磁磚拼貼異質"
+    },
+    {
+      "senseId": "balloon toss:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "balloon-toss-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "道具為吹起的氣球而非豆袋，玩法來回拋接"
+    },
+    {
+      "senseId": "disc golf:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "disc-golf-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "飛盤投鏈條接籃且計投擲數，與短洞推桿不同"
+    },
+    {
+      "senseId": "mini golf:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "mini-golf-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短洞推桿與模型障礙，非飛盤投籃"
+    },
+    {
+      "senseId": "bocce court:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "bocce-court-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把球沿專用場地滾向小球，吹具或高爾夫推桿不符"
+    },
+    {
+      "senseId": "lawn bowling:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "lawn-bowling-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球滾動偏轉，並不是球體「呈曲線」；區別十瓶保齡球"
+    },
+    {
+      "senseId": "horseshoe pit:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "horseshoe-pit-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "pit 是目標樁旁單端落地區而非整座場地，修 C 和釋義"
+    },
+    {
+      "senseId": "capture the flag:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "capture-the-flag-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 補搶走對方旗且帶回本方，不只有守圍巾"
+    },
+    {
+      "senseId": "red light green light:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "red-light-green-light-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "口令控制整組移動停住；保留無逗點 ID，慣例標點補在用法"
+    },
+    {
+      "senseId": "obstacle course:park-recreation-and-outdoor-play",
+      "batch": "1530",
+      "questionId": "obstacle-course-park-recreation-and-outdoor-play-20261217-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "完整路線依序通過各障礙，非單一終點或觀眾區"
+    },
+    {
+      "senseId": "laundry cart:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "laundry-cart-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有輪且用來載洗衣物，不是水盆。"
+    },
+    {
+      "senseId": "laundry sink:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "laundry-sink-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "洗衣區深水槽用於容納水與手洗；不等於搬運容器。"
+    },
+    {
+      "senseId": "washer-dryer:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "washer-dryer-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "洗與烘兩種功能整合一台；把 counter 譯為檯面。"
+    },
+    {
+      "senseId": "top loader:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "top-loader-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "頂部投入與機門位置相反，不泛指機器類型。"
+    },
+    {
+      "senseId": "front loader:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "front-loader-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "前門裝衣；譯文移除不自然的『水平放進』。"
+    },
+    {
+      "senseId": "hose clamp:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "hose-clamp-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "管束從軟管外環扣，和接合面內側墊圈有別。"
+    },
+    {
+      "senseId": "vented dryer:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "vented-dryer-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "設備有外排濕熱空氣的管道；不聲稱建築安裝規範。"
+    },
+    {
+      "senseId": "ventless dryer:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "ventless-dryer-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "免外排管的現成設備；部分款式收集濕氣，非所有必有水箱。"
+    },
+    {
+      "senseId": "retractable line:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "retractable-line-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "軟繩不用時縮回盒裡，不是固定繩/硬桿。用洗衣用途限定一般 retractable line。"
+    },
+    {
+      "senseId": "drying net:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drying-net-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "透氣網支撐濕衣物平放；C 排除也可能用墊子平放。"
+    },
+    {
+      "senseId": "drying cycle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drying-cycle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "完整烘衣行程，與洗衣、漂洗步驟、衣量零件可區分。"
+    },
+    {
+      "senseId": "wool cycle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "wool-cycle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "機種可有羊毛專用設定，不假定所有羊毛衣都能機洗。"
+    },
+    {
+      "senseId": "mixed load:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "mixed-load-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原『混合洗衣量』像數量，應是混洗的一批衣物。"
+    },
+    {
+      "senseId": "heavy-duty cycle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "heavy-duty-cycle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "強力洗程提供較強的清洗；非對個人衣物應選設定的承諾。"
+    },
+    {
+      "senseId": "warm wash:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "warm-wash-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "溫水洗是主洗用水溫，不等同冷水漂洗。"
+    },
+    {
+      "senseId": "soak cycle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "soak-cycle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "主洗之前泡水，與漂洗後留水、排水功能不同。"
+    },
+    {
+      "senseId": "rinse hold:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "rinse-hold-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "最後漂洗後先不排掉水，與洗前浸泡清楚區隔。"
+    },
+    {
+      "senseId": "spin speed:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "spin-speed-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "每分鐘轉數指脫水時轉多快，非水溫或時間。"
+    },
+    {
+      "senseId": "drain cycle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drain-cycle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "排掉槽裡的水，並非烘乾或高速甩水本身。"
+    },
+    {
+      "senseId": "load size:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "load-size-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一批衣物的量，與水位或髒污有別；M 補重量／件量線索。"
+    },
+    {
+      "senseId": "delay start:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "delay-start-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "設定整次何時開始，不是中途暫停或短洗。"
+    },
+    {
+      "senseId": "stacking kit:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "stacking-kit-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "用相配支架固定上下兩機，不是增高機底，未給真實安裝指示。"
+    },
+    {
+      "senseId": "detergent cap:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "detergent-cap-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "液態洗衣精的旋蓋能兼量杯，不是粉劑量匙。"
+    },
+    {
+      "senseId": "detergent scoop:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "detergent-scoop-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "粉盒內有刻度與把手，不是液瓶蓋。"
+    },
+    {
+      "senseId": "scent booster:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "scent-booster-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "功能是增添香氣，不是清洗；原 M 重覆 E 長例，可用增香聞香選擇。"
+    },
+    {
+      "senseId": "bleach dispenser:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "bleach-dispenser-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "漂白劑專用投放槽，與柔軟精格分開；兩題不是混用化學品說明。"
+    },
+    {
+      "senseId": "washing soda:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "washing-soda-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "識別碳酸鈉而非碳酸氫鈉；不建議用法或混合。"
+    },
+    {
+      "senseId": "soap flakes:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "soap-flakes-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "從皂塊刨下固體薄片，不是泡沫或增香粒。"
+    },
+    {
+      "senseId": "grease stain:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "grease-stain-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "成因油脂既可烹調油亦可奶油，和鏽、墨及泥土有別。"
+    },
+    {
+      "senseId": "sweat stain:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "sweat-stain-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 單靠腋下淺色位置不排除別種污漬；補汗浸了同部位。"
+    },
+    {
+      "senseId": "wash symbol:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "wash-symbol-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "洗滌資料的符號，不是品牌或尺寸標示。"
+    },
+    {
+      "senseId": "drying symbol:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drying-symbol-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原『洗好後可能發生什麼』也可熨燙；明寫自然晾乾或烘乾。"
+    },
+    {
+      "senseId": "dry cleaner:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "dry-cleaner-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "店家實際提供乾洗，M 原只說正式外套可領，裁縫亦可；直接加乾洗已完工。"
+    },
+    {
+      "senseId": "spray starch:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "spray-starch-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原布料變挺不一定來自噴罐；M 配合衣物漿料噴罐線索並區別香氛。"
+    },
+    {
+      "senseId": "steam nozzle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "steam-nozzle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可見蒸氣自前端噴嘴出，非水箱、開關、把手。"
+    },
+    {
+      "senseId": "press a crease:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "press-a-crease-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "成形一條熨線不是熨平舊摺痕，和裁縫動作不同。"
+    },
+    {
+      "senseId": "lather up:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "lather-up-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "摩擦起泡，不是沖掉、吸乾或擦去；本義往往是人使肥皂起泡。"
+    },
+    {
+      "senseId": "drape over:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drape-over-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "詞條可作 drape X over Y 和不及物 drape over，題組只教後者；一題增加主動搭布。"
+    },
+    {
+      "senseId": "water hardness:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "water-hardness-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鈣、鎂等溶解離子關聯於硬度，不是外觀清澈；修 Q 判斷語法。"
+    },
+    {
+      "senseId": "mineral buildup:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "mineral-buildup-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是累積的礦物質，非任何白垢都能直接判斷；C 補水中成分的因果。"
+    },
+    {
+      "senseId": "sweater comb:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "sweater-comb-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "毛衣或針織物去毛球梳，不等於切線或一般刷絮；具體工具有辨識價值。"
+    },
+    {
+      "senseId": "static cling:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "static-cling-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "衣物乾燥而帶靜電相吸；原 The label called it 指涉不明且同 E 襪子襯衫，M 改不同衣物。"
+    },
+    {
+      "senseId": "load sensor:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "load-sensor-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依估計衣量而非逐一辨認兩條毛巾；C 是估算功能，不是時間流逝。"
+    },
+    {
+      "senseId": "drum paddle:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "drum-paddle-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "凸片把衣物帶起，和固定密封、外部操作零件不同。"
+    },
+    {
+      "senseId": "pump filter:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "pump-filter-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "液路過濾件在對應裝置上攔雜物，不同於烘衣棉絮濾網；修 C 自然中譯。"
+    },
+    {
+      "senseId": "heating element:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "heating-element-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "在例句直接發熱的元件，與探針、開關或風扇功能不同。"
+    },
+    {
+      "senseId": "steam refresh:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "steam-refresh-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展示名稱屬蒸氣整衣，不宣稱消毒或完整洗乾淨。統一 TW 說法。"
+    },
+    {
+      "senseId": "self-service laundry:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "self-service-laundry-laundry-and-clothing-care-20261217-1600",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "定義精確等同常見 laundromat / launderette，自助洗衣店別稱，不獨立當新語義；建議查正式詞庫並作標籤。"
+    },
+    {
+      "senseId": "wash and fold:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "wash-and-fold-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "業者替顧客洗、烘、摺，和顧客自行操作截然不同；wash-and-fold 視語法作同條變體。"
+    },
+    {
+      "senseId": "laundry card:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "laundry-card-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可付款的儲值卡，不是借書證、領取牌；有已教 laundry payment card 則按既有移入。"
+    },
+    {
+      "senseId": "laundromat attendant:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "laundromat-attendant-laundry-and-clothing-care-20261217-1600",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "laundromat attendant 是場所加通用店員字，可在 attendant 的一個例句教，不另開透明義項。"
+    },
+    {
+      "senseId": "detergent vending machine:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "detergent-vending-machine-laundry-and-clothing-care-20261217-1600",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "用途只是販賣機賣洗衣劑，不需另加新詞義；可作 vending machine 的情境例句。"
+    },
+    {
+      "senseId": "utility room:laundry-and-clothing-care",
+      "batch": "1600",
+      "questionId": "utility-room-laundry-and-clothing-care-20261217-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "家務間可比分類為 laundry room 更廣；M 原只有拖把等可放任何房間，加洗衣/清潔用途的專門房間。"
+    },
+    {
+      "senseId": "museum wing:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "museum-wing-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "館舍區域不同於說明牌、門票、會員資格。"
+    },
+    {
+      "senseId": "free admission:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "free-admission-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "免入場費和免費停車、部分票價折扣與會籍不同；和既有 free to get in 用法詞性不同。"
+    },
+    {
+      "senseId": "suggested donation:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "suggested-donation-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "金額可自由決定，與固定價、退款和押金不同；譯文保留美元。"
+    },
+    {
+      "senseId": "advance ticket:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "advance-ticket-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "先付費的票券不是只預留席位的 advance booking，和候補、現場付款及退款分開。"
+    },
+    {
+      "senseId": "membership desk:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "membership-desk-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "會籍續辦和資料更正，非寄衣、商店或失物服務。"
+    },
+    {
+      "senseId": "visitor services:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "visitor-services-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "訪客服務的職能，不是實體中心同義；和布展、維修與銷售分開。"
+    },
+    {
+      "senseId": "visitor center:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "visitor-center-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接待遊客的建築，排除倉房、員廚或停車處。"
+    },
+    {
+      "senseId": "information leaflet:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "information-leaflet-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可領取的紙本簡介，不同於票根、寄衣牌與單張照片。"
+    },
+    {
+      "senseId": "introductory panel:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "introductory-panel-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "全展入口導言，比舊 wall text 更窄；不是單件標牌、出口、價目表。"
+    },
+    {
+      "senseId": "audio commentary:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "audio-commentary-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用影片附軌與製作講評拉開既有 audio guide；排除印刷文案、地圖和收據。"
+    },
+    {
+      "senseId": "group tour:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "group-tour-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多人按路線跟團走，非獨自觀展、私人課或下載。"
+    },
+    {
+      "senseId": "tour stop:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "tour-stop-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "團中一個定點，非費用、地圖、隊伍。"
+    },
+    {
+      "senseId": "curator talk:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "curator-talk-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由策展人說明展覽選擇，不是安全簡報、賣票、教畫。"
+    },
+    {
+      "senseId": "exhibition opening:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "exhibition-opening-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "啟幕而非閉幕、清冊、帶團導覽。"
+    },
+    {
+      "senseId": "exhibition hall:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "exhibition-hall-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展示主空間與售票、卸貨和只存放分開。"
+    },
+    {
+      "senseId": "museum educator:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "museum-educator-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "設計學習活動，非登錄、保全或銷售。"
+    },
+    {
+      "senseId": "guest curator:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "guest-curator-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "臨時受邀策劃，非固定職位、登錄或登台活動。"
+    },
+    {
+      "senseId": "museum registrar:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "museum-registrar-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "館藏登錄與移動文件，非教育、燈光或評論。"
+    },
+    {
+      "senseId": "public program:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "public-program-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對外開放的推廣活動，非員工簡報、預展或盤點。"
+    },
+    {
+      "senseId": "tactile exhibit:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "tactile-exhibit-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "展品可直接摸，不只是觀看、聽聲音或隔窗。"
+    },
+    {
+      "senseId": "sculpture garden:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "sculpture-garden-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "戶外供人沿路欣賞雕塑，非種菜、讀書或暫放。"
+    },
+    {
+      "senseId": "public art:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "public-art-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "共享空間藝術用途，非私人觀看、指路或家具。"
+    },
+    {
+      "senseId": "street art:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "street-art-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以街道牆面貼畫及噴繪為線索，非限定材料、肖像、雕石、路標。"
+    },
+    {
+      "senseId": "tile mural:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "tile-mural-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "方磚鋪拼在牆，排除人像繪畫、窗與織毯。"
+    },
+    {
+      "senseId": "art installation:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "art-installation-museum-visit-and-exhibition-20261217-1630",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 installation:artwork-arranged-within-a-space 已是相同裝置藝術義，留舊卡。"
+    },
+    {
+      "senseId": "site-specific installation:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "site-specific-installation-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "與特定建物或環境不可拆解，排除可巡迴、布告、複印。"
+    },
+    {
+      "senseId": "sound installation:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "sound-installation-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聲音編排本身是藝術媒材，非默片、標牌、燈光。"
+    },
+    {
+      "senseId": "immersive exhibit:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "immersive-exhibit-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "環繞式展覽體驗，和標牌／櫃／圖錄不同。"
+    },
+    {
+      "senseId": "projection mapping:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "projection-mapping-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圖形對準實際曲面，非掃描、平面播放或混音。"
+    },
+    {
+      "senseId": "screening room:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "screening-room-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特定影片放映空間，不是工作室、售票處或衣帽間。"
+    },
+    {
+      "senseId": "art gallery:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "art-gallery-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "視覺藝術展示，非放映、材料銷售、排練。"
+    },
+    {
+      "senseId": "science museum:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "science-museum-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "互動科學原理，區分住宅、藝術或演出場所。"
+    },
+    {
+      "senseId": "natural history museum:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "natural-history-museum-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以化石、動物標本與岩石呈現自然史，非飛機、藝術或舊宅。"
+    },
+    {
+      "senseId": "living history museum:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "living-history-museum-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重現往日生活方式，區分文檔靜態資料、照片和科學館。"
+    },
+    {
+      "senseId": "house museum:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "house-museum-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以原居所與生活物件為主，非住宿、放映、露天雕塑。"
+    },
+    {
+      "senseId": "heritage site:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "heritage-site-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "場址文化史價值，不是售票、商場和暫時用途。"
+    },
+    {
+      "senseId": "permanent exhibition:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "permanent-exhibition-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長期展示而非短檔、單晚、巡展。"
+    },
+    {
+      "senseId": "group exhibition:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "group-exhibition-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多位創作者共同展出，不是個展、放映或演講。"
+    },
+    {
+      "senseId": "retrospective exhibition:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "retrospective-exhibition-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "梳理同一作者不同年代，區分首展、多人展與競價。"
+    },
+    {
+      "senseId": "juried exhibition:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "juried-exhibition-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "評審篩選作品，不是自由參展、常設收藏或座談。"
+    },
+    {
+      "senseId": "call for entries:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "call-for-entries-museum-visit-and-exhibition-20261217-1630",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "同藝文語義與既有 open call:main 的公開募集作品重疊。"
+    },
+    {
+      "senseId": "protective glazing:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "protective-glazing-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "看得見且實體阻隔，區分背板、墊高和解說。"
+    },
+    {
+      "senseId": "velvet rope:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "velvet-rope-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "柱間可解的軟絨繩，不是玻璃、壁標或椅套。"
+    },
+    {
+      "senseId": "floor marker:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "floor-marker-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "腳下定位線索，不是鐘、票、燈。"
+    },
+    {
+      "senseId": "bag locker:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "bag-locker-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鎖起本人包袋，不是掛外套、售票或無主失物。"
+    },
+    {
+      "senseId": "reproduction print:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "reproduction-print-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "印刷複本有原畫圖像，原作不移走，不是空白卡或展標。"
+    },
+    {
+      "senseId": "collection care:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "collection-care-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "日常物件照護（檢查、包材等）非只是環境預防措施或票務、文宣、客流。"
+    },
+    {
+      "senseId": "incoming loan:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "incoming-loan-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接收方暫借，非借出、贈與、退貨。"
+    },
+    {
+      "senseId": "outgoing loan:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "outgoing-loan-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "出借方約定返還，非接收、贈與、退款。"
+    },
+    {
+      "senseId": "lender credit:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "lender-credit-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特指出借者，由借展來源而非創作者簽名、保額或收據；較既有 credit line 窄。"
+    },
+    {
+      "senseId": "courtesy of:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "courtesy-of-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定來源片語，非印製、預留或交換。"
+    },
+    {
+      "senseId": "deaccession policy:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "deaccession-policy-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "館藏永久移除的政策，與既有 deaccession an object 的執行動作分開，且非借展／展示或入場。"
+    },
+    {
+      "senseId": "humidity control:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "humidity-control-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "控制空氣水分，非照明、噪音、計數。"
+    },
+    {
+      "senseId": "gallery turnover:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "gallery-turnover-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拆換兩檔實體展，不是年度盤點、導覽或拍賣。"
+    },
+    {
+      "senseId": "art handler:museum-visit-and-exhibition",
+      "batch": "1630",
+      "questionId": "art-handler-museum-visit-and-exhibition-20261217-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "布展人員實際搬運定位作品，不是評論、售票、撰稿。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 238,
+  "accepted": 229,
+  "hold": 9,
+  "amended": 137,
+  "tiers": {
+    "beginner": 113,
+    "intermediate": 88,
+    "advanced": 28
+  },
+  "totals": {
+    "senses": 25459,
+    "heads": 22336,
+    "questions": 51406
+  }
+}
