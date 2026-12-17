@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "city-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "city bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ provides scheduled public transport within an urban area.",
+      "translation": "市區公車在都市地區提供有班表的大眾運輸服務。",
+      "reason": "本題用法：市區公車。其他選項：charter bus：由特定團體承租；intercity coach：連接不同城市；school bus：服務學生上放學。"
+    },
+    "cloze": {
+      "sentence": "To cross town using regular public transit, Lee caught a local ___ with several stops along Main Street.",
+      "translation": "小李搭一班沿主街停靠好幾站的市區公車，利用大眾運輸穿過市區。",
+      "reason": "本題用法：市區公車。其他選項：charter bus：不是私人團體包車；intercity coach：目的地在同一市區；school bus：一般乘客並非搭校車。"
+    },
+    "other": [
+      [
+        "charter bus",
+        "包租巴士"
+      ],
+      [
+        "intercity coach",
+        "城際客運"
+      ],
+      [
+        "school bus",
+        "校車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "express-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "express bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "An ___ usually reaches its destination faster by stopping at fewer places along the route.",
+      "translation": "快速公車通常沿途停站較少，比一般班車更快抵達。",
+      "reason": "本題用法：快速公車；沿途停站較少的公車。其他選項：all-stops bus：停靠更多站，與題意相反；school bus：接送學生不是少停站服務的定義；park shuttle：公園接駁不以跨區快速為特徵。"
+    },
+    "cloze": {
+      "sentence": "I boarded a scheduled ___ that took public passengers from the civic center to the airport with only one stop in between.",
+      "translation": "我搭了一班從市政中心到機場的快速公車，中間只停一站。",
+      "reason": "本題用法：快速公車；沿途停站較少的公車。其他選項：all-stops bus：中間只有一站，不是站站停；school bus：這是市政中心到機場的服務；park shuttle：兩個端點都不是公園。"
+    },
+    "other": [
+      [
+        "all-stops bus",
+        "站站停公車"
+      ],
+      [
+        "school bus",
+        "校車"
+      ],
+      [
+        "park shuttle",
+        "公園接駁巴士"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "night-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "night bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ is scheduled to carry passengers during hours when most daytime routes have ended.",
+      "translation": "夜間公車在多數白天路線已收班的時段載客。",
+      "reason": "本題用法：夜間公車。其他選項：school bus：不是夜間大眾運輸；day coach：運行時間不同；park shuttle：服務地點不以深夜為特徵。"
+    },
+    "cloze": {
+      "sentence": "After her shift ended at one in the morning, Yun waited for the scheduled ___ downtown.",
+      "translation": "凌晨一點下班後，小芸在市中心等固定班次的夜間公車。",
+      "reason": "本題用法：夜間公車。其他選項：school bus：深夜下班不是上放學；day coach：凌晨不是日間時段；park shuttle：市中心深夜班次未提公園。"
+    },
+    "other": [
+      [
+        "school bus",
+        "校車"
+      ],
+      [
+        "day coach",
+        "日間客運"
+      ],
+      [
+        "park shuttle",
+        "公園接駁巴士"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "school-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "school bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ is a vehicle set aside to take students to and from school.",
+      "translation": "校車是專門接送學生上下學的車。",
+      "reason": "本題用法：校車。其他選項：tour bus：帶遊客遊覽；delivery van：運貨不接學生；moving truck：載家當不載學生。"
+    },
+    "cloze": {
+      "sentence": "When classes ended, the children lined up beside the yellow ___ assigned to carry them home.",
+      "translation": "放學後，孩子們到指定接他們回家的黃色校車旁排隊。",
+      "reason": "本題用法：校車。其他選項：tour bus：放學回家不是觀光；delivery van：等著上車的是學童不是貨物；moving truck：不是要搬物品。"
+    },
+    "other": [
+      [
+        "tour bus",
+        "觀光巴士"
+      ],
+      [
+        "delivery van",
+        "送貨廂型車"
+      ],
+      [
+        "moving truck",
+        "搬家貨車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "charter-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "charter bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A group hires a ___ for its own trip instead of buying seats on a scheduled service.",
+      "translation": "團體為自己的行程租用包車，而非買固定班次的座位。",
+      "reason": "本題用法：包車用遊覽車；由團體專用承租的巴士。其他選項：city bus：開放一般乘客按站搭乘；school bus：專責學生接送；commuter train：是按站通勤的火車。"
+    },
+    "cloze": {
+      "sentence": "The choir rented a ___ just for its members to travel to the festival together.",
+      "translation": "合唱團包了一輛巴士，只載團員一起去音樂節。",
+      "reason": "本題用法：包車用遊覽車；由團體專用承租的巴士。其他選項：city bus：旅程專供團員，不是市區班車；school bus：不是學生上下課的固定接送；commuter train：包的是巴士，不是通勤列車。"
+    },
+    "other": [
+      [
+        "city bus",
+        "市區公車"
+      ],
+      [
+        "school bus",
+        "校車"
+      ],
+      [
+        "commuter train",
+        "通勤列車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "double-decker-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "double-decker bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ carries passengers on two levels, one above the other.",
+      "translation": "雙層巴士上下兩層都可載客。",
+      "reason": "本題用法：雙層巴士。其他選項：articulated bus：兩段車身是前後相接；minibus：小型巴士通常一層；cargo truck：載貨而非兩層乘客。"
+    },
+    "cloze": {
+      "sentence": "Rui climbed the interior stairs of the ___ to find a seat on the upper deck.",
+      "translation": "小瑞走上雙層巴士內的樓梯，到上層找座位。",
+      "reason": "本題用法：雙層巴士。其他選項：articulated bus：車身可彎折不等於有上層；minibus：沒有這種兩層座位；cargo truck：貨車不供乘客上樓找座位。"
+    },
+    "other": [
+      [
+        "articulated bus",
+        "鉸接式公車"
+      ],
+      [
+        "minibus",
+        "小型巴士"
+      ],
+      [
+        "cargo truck",
+        "貨車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "articulated-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "articulated bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The fleet's long ___ has two rigid passenger sections joined by a flexible middle joint.",
+      "translation": "車隊裡的長型鉸接式公車有兩段車身，中間以可彎折的接頭相連。",
+      "reason": "本題用法：鉸接式公車；以可彎折的接頭連起兩段車身。其他選項：double-decker bus：車身分上下層，不是前後鉸接；minibus：通常單段短車身；tram stop：停靠站不是車輛。"
+    },
+    "cloze": {
+      "sentence": "Lina stood near the accordion folds between the two connected sections of the ___.",
+      "translation": "莉娜站在鉸接式公車上，靠近兩段相接車身之間的手風琴狀摺疊處。",
+      "reason": "本題用法：鉸接式公車；以可彎折的接頭連起兩段車身。其他選項：double-decker bus：有摺疊接頭不等於有上層；minibus：小型巴士沒有此連接部位；tram stop：乘客站在車內，不是站牌處。"
+    },
+    "other": [
+      [
+        "double-decker bus",
+        "雙層巴士"
+      ],
+      [
+        "minibus",
+        "小型巴士"
+      ],
+      [
+        "tram stop",
+        "電車停靠站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "trolley-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "trolley bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ draws electricity from overhead wires but travels on tires instead of rails.",
+      "translation": "無軌電車取電於架空電線，但靠輪胎行駛，不需要軌道。",
+      "reason": "本題用法：無軌電車；由頭上架線供電、無須軌道的公車。其他選項：street tram：路面電車通常走軌道；diesel bus：靠柴油，不靠架線；battery bus：通常靠車載電池。"
+    },
+    "cloze": {
+      "sentence": "On the street without tracks, I watched the ___ draw power through its two poles touching the overhead lines.",
+      "translation": "在沒有軌道的街上，我看見無軌電車的兩根集電桿接觸架空線取電。",
+      "reason": "本題用法：無軌電車；由頭上架線供電、無須軌道的公車。其他選項：street tram：這條街沒有軌道；diesel bus：集電桿和架空線不符合柴油供電；battery bus：這輛車正行駛中從架線取電。"
+    },
+    "other": [
+      [
+        "street tram",
+        "路面電車"
+      ],
+      [
+        "diesel bus",
+        "柴油公車"
+      ],
+      [
+        "battery bus",
+        "電池公車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "low-floor-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "low-floor bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The usual entrance floor of a ___ is built closer to street level.",
+      "translation": "低底盤公車的入口地板設計得較接近路面。",
+      "reason": "本題用法：低底盤公車。其他選項：double-decker bus：指座位層數，不指入口高度；high-floor coach：地板高度與題意相反；open-top bus：是車頂設計。"
+    },
+    "cloze": {
+      "sentence": "The brochure showed a ___ with a flat doorway and no raised first step from a standard curb.",
+      "translation": "簡介展示一輛低底盤公車，從一般路緣進車門不必踩高起的第一階。",
+      "reason": "本題用法：低底盤公車。其他選項：double-decker bus：沒有第二層的線索；high-floor coach：高底盤需登階，不符合平坦入口；open-top bus：車頂形式不能解釋低入口。"
+    },
+    "other": [
+      [
+        "double-decker bus",
+        "雙層巴士"
+      ],
+      [
+        "high-floor coach",
+        "高底盤客運"
+      ],
+      [
+        "open-top bus",
+        "敞篷巴士"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "kneeling-bus-public-transit-and-commuting-20261217-1700",
+    "senseId": "kneeling bus:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ can lower one side of its body at a stop to reduce the height of the first step.",
+      "translation": "可降低車身的公車停站時能讓車身一側下降，縮小第一階的高度。",
+      "reason": "本題用法：可降低車身的公車；停站時可降低入口。其他選項：fixed-floor bus：不能主動調降車身；double-decker bus：有兩層不代表會降低入口；bus shelter：是候車設施。"
+    },
+    "cloze": {
+      "sentence": "We watched the front corner of the ___ dip when the driver activated its lowering system at the curb.",
+      "translation": "我們看到可降低車身的公車靠站時，司機啟動下降系統，車頭一角跟著下沉。",
+      "reason": "本題用法：可降低車身的公車；停站時可降低入口。其他選項：fixed-floor bus：系統啟動使車身高度改變；double-decker bus：下沉不是增設上層座位；bus shelter：候車亭不由司機操作。"
+    },
+    "other": [
+      [
+        "fixed-floor bus",
+        "固定高度底盤公車"
+      ],
+      [
+        "double-decker bus",
+        "雙層巴士"
+      ],
+      [
+        "bus shelter",
+        "公車候車亭"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "bus-terminal-public-transit-and-commuting-20261217-1700",
+    "senseId": "bus terminal:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ is a station where bus journeys begin or end and passengers can transfer.",
+      "translation": "公車總站是公車路線的起訖點，乘客也可在此轉乘。",
+      "reason": "本題用法：公車總站；客運站。其他選項：airport runway：供航空器起降；taxi stand：只供計程車候客；street corner：不是多線轉乘場站。"
+    },
+    "cloze": {
+      "sentence": "We left the long-distance coach at the ___ and caught the next city bus from another gate in the same building.",
+      "translation": "我們在客運站下了長途客車，在同一座建築的另一個出入口搭下一班市區公車。",
+      "reason": "本題用法：公車總站；客運站。其他選項：airport runway：用到的是兩班巴士，不是飛機；taxi stand：該處另一道門接續公車，不是計程車區；street corner：同一個館舍內多站口不是街角。"
+    },
+    "other": [
+      [
+        "airport runway",
+        "機場跑道"
+      ],
+      [
+        "taxi stand",
+        "計程車排班區"
+      ],
+      [
+        "street corner",
+        "街角"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "bus-loop-public-transit-and-commuting-20261217-1700",
+    "senseId": "bus loop:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ is a curved roadway that lets a bus turn around and head back.",
+      "translation": "公車迴車環道是讓公車繞行掉頭、折返的環形車道。",
+      "reason": "本題用法：公車迴車環道；供公車繞行調頭的環形動線。其他選項：bus shelter：讓人候車，不供車輛繞行；fare gate：讓乘客驗票通過；bike rack：供停自行車。"
+    },
+    "cloze": {
+      "sentence": "The arriving coach followed the ___ around the planted island until it faced the exit.",
+      "translation": "抵達的客車沿公車迴車環道繞過植栽島，最後轉向出口。",
+      "reason": "本題用法：公車迴車環道；供公車繞行調頭的環形動線。其他選項：bus shelter：不是停在亭子旁等乘客；fare gate：驗票口不是可繞植栽島的道路；bike rack：自行車架不能供客車通行。"
+    },
+    "other": [
+      [
+        "bus shelter",
+        "公車候車亭"
+      ],
+      [
+        "fare gate",
+        "驗票閘門"
+      ],
+      [
+        "bike rack",
+        "自行車架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "route-number-public-transit-and-commuting-20261217-1700",
+    "senseId": "route number:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ identifies the service a bus runs, not the license plate of the vehicle.",
+      "translation": "路線號碼辨識公車行駛的班線，不是辨識車輛的牌照。",
+      "reason": "本題用法：路線號碼。其他選項：registration number：辨識單一車輛；seat number：指座位；departure time：指時刻。"
+    },
+    "cloze": {
+      "sentence": "The map listed 32 as the ___ for the service linking campus and downtown.",
+      "translation": "地圖把連接校園與市中心的公車路線號碼標為 32。",
+      "reason": "本題用法：路線號碼。其他選項：registration number：32 指整條班線而非車輛個體；seat number：地圖標的是服務，不是分配座位；departure time：32 並非時刻。"
+    },
+    "other": [
+      [
+        "registration number",
+        "車輛登記號碼"
+      ],
+      [
+        "seat number",
+        "座位號碼"
+      ],
+      [
+        "departure time",
+        "發車時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "boarding-bay-public-transit-and-commuting-20261217-1700",
+    "senseId": "boarding bay:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ is a designated spot at a terminal where passengers line up to get on a particular bus.",
+      "translation": "上車月台區是客運站內供乘客排隊搭乘特定班車的指定區域。",
+      "reason": "本題用法：上車月台區；在轉運場站供特定班次上車的區域。其他選項：driver lounge：僅供司機休息；repair bay：供維修而非乘客上車；baggage office：辦理行李不是登車處。"
+    },
+    "cloze": {
+      "sentence": "The dispatcher sent us to the ___ marked C to board the bus to the mountains.",
+      "translation": "調度員請我們到標示 C 的上車區，搭往山區的公車。",
+      "reason": "本題用法：上車月台區；在轉運場站供特定班次上車的區域。其他選項：driver lounge：搭山區公車不去司機休息室；repair bay：C 指旅客搭車位置，不是修車；baggage office：工作人員指示上車，不是領行李。"
+    },
+    "other": [
+      [
+        "driver lounge",
+        "司機休息室"
+      ],
+      [
+        "repair bay",
+        "維修車位"
+      ],
+      [
+        "baggage office",
+        "行李服務處"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "transit-island-public-transit-and-commuting-20261217-1700",
+    "senseId": "transit island:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "Riders waited on a raised ___ in the middle of the street, where they could step directly onto the tram.",
+      "translation": "乘客在街道中央抬高的大眾運輸候車島等車，可以直接從島上走進電車。",
+      "reason": "本題用法：「transit island」表示「大眾運輸候車島；設在道路中的候車及上下車島」。其他選項：curbside shelter：乘客在道路中央，不在路緣候車亭；traffic circle：圓環供行車轉向，這裡是電車上下車的抬高平台；bike lane：自行車道供騎乘，不是有高度的電車月台。"
+    },
+    "cloze": {
+      "sentence": "The drawing puts a ___ between two lanes to give bus passengers their own boarding platform away from the curb.",
+      "translation": "圖上把大眾運輸候車島設在兩條車道之間，讓公車乘客有一個遠離路緣的專用上車平台。",
+      "reason": "本題用法：「transit island」表示「大眾運輸候車島；設在道路中的候車及上下車島」。其他選項：curbside shelter：題目明說離開路緣，在兩條車道之間；traffic circle：圓環不是給公車乘客上車的平台；bike lane：自行車道不供候車與上車。"
+    },
+    "other": [
+      [
+        "curbside shelter",
+        "路緣候車亭"
+      ],
+      [
+        "traffic circle",
+        "圓環"
+      ],
+      [
+        "bike lane",
+        "自行車道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "transfer-point-public-transit-and-commuting-20261217-1700",
+    "senseId": "transfer point:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The route map marked Riverside as the ___ where riders could switch from the tram to a local bus.",
+      "translation": "路線圖將河畔站標為轉乘點，乘客可在那裡從電車換搭區間公車。",
+      "reason": "本題用法：「transfer point」表示「轉乘點」。其他選項：ticket counter：題目說換乘兩種交通工具，不是購票；fare zone：河畔站是一個轉車位置，不是費率區域；pedestrian crossing：重點是在同地換搭公車，不是過馬路。"
+    },
+    "cloze": {
+      "sentence": "Our journey had one ___: we left the northbound bus at Pine Square and caught a different service at that same location.",
+      "translation": "這趟旅程有一個轉乘點：我們在松樹廣場下了北向公車，再在同一處搭另一班車。",
+      "reason": "本題用法：「transfer point」表示「轉乘點」。其他選項：ticket counter：敘述沒有櫃檯售票，是在同處換線；fare zone：不是一整區，而是松樹廣場這一點；pedestrian crossing：從一班換上另一班，而非穿越車道。"
+    },
+    "other": [
+      [
+        "ticket counter",
+        "售票櫃檯"
+      ],
+      [
+        "fare zone",
+        "票價區"
+      ],
+      [
+        "pedestrian crossing",
+        "行人穿越道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "transfer-ticket-public-transit-and-commuting-20261217-1700",
+    "senseId": "transfer ticket:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "In the film, the driver handed the rider a ___ to show when boarding the next bus on the same trip.",
+      "translation": "電影中，司機給乘客一張轉乘票，讓他在同一趟旅程搭接續班車時出示。",
+      "reason": "本題用法：「transfer ticket」表示「轉乘票；用於搭接續班車的轉乘憑證」。其他選項：route map：地圖只提供路線，不是准予接續搭乘的票；parking receipt：停車收據不是公車轉乘憑證；fare table：票價表列出金額，不是發給個人的票。"
+    },
+    "cloze": {
+      "sentence": "At the second boarding, Mila showed the ___ issued on her first bus to prove she was continuing her trip.",
+      "translation": "米拉第二次上車時，出示第一輛公車發的轉乘票，證明自己正在接續原本的旅程。",
+      "reason": "本題用法：「transfer ticket」表示「轉乘票；用於搭接續班車的轉乘憑證」。其他選項：route map：路線圖不能證明先搭過頭一班車；parking receipt：停車收據與這次公車接續旅程無關；fare table：票價表沒有乘客這趟的轉乘紀錄。"
+    },
+    "other": [
+      [
+        "route map",
+        "路線圖"
+      ],
+      [
+        "parking receipt",
+        "停車收據"
+      ],
+      [
+        "fare table",
+        "票價表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "transfer-window-public-transit-and-commuting-20261217-1700",
+    "senseId": "transfer window:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The fictional transit app showed ten minutes left in the ___ before the rider would need a separate fare for the next bus.",
+      "translation": "虛構的大眾運輸 App 顯示可轉乘時限只剩十分鐘，逾時搭下一班公車就要另付車資。",
+      "reason": "本題用法：「transfer window」表示「可轉乘時限；票價規則容許某類轉乘的期間」。其他選項：boarding gate：登車口是地點，不是剩十分鐘的票務時限；fare zone：票價區是範圍，不用分鐘計；departure platform：這是票制容許接續搭車多久，不是在哪個月台發車。"
+    },
+    "cloze": {
+      "sentence": "On the sample ticket, the two-hour ___ began with the first boarding and ended at the printed expiry time.",
+      "translation": "範例車票的兩小時可轉乘時限，從首次上車開始，到印出的到期時間為止。",
+      "reason": "本題用法：「transfer window」表示「可轉乘時限；票價規則容許某類轉乘的期間」。其他選項：boarding gate：登車口不會從首次上車起算兩小時；fare zone：票價區不等於有明確到期時間的期間；departure platform：月台是乘車處，不是票券的有效時段。"
+    },
+    "other": [
+      [
+        "boarding gate",
+        "登車口"
+      ],
+      [
+        "fare zone",
+        "票價區"
+      ],
+      [
+        "departure platform",
+        "發車月台"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "fare-table-public-transit-and-commuting-20261217-1700",
+    "senseId": "fare table:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The station displayed a ___ that listed the prices for single rides, return trips, and each fare zone.",
+      "translation": "車站張貼了一份票價表，列出單程、來回和各票價區的金額。",
+      "reason": "本題用法：「fare table」表示「票價表」。其他選項：route map：路線圖畫線路，不一定列各類車資；departure board：發車看板顯示何時出發，不是票價列表；platform diagram：配置圖標出月台位置，不是列價。"
+    },
+    "cloze": {
+      "sentence": "Rather than checking departure times, Nora opened the ___ to compare the cost of trips across two and three zones.",
+      "translation": "諾拉不是查發車時間，而是打開票價表，比較跨兩個和三個票價區搭車要多少錢。",
+      "reason": "本題用法：「fare table」表示「票價表」。其他選項：route map：她要比較金額，而不是看路線怎麼走；departure board：發車時間是題目明確排除的資訊；platform diagram：看的是跨區車資，不是車站月台格局。"
+    },
+    "other": [
+      [
+        "route map",
+        "路線圖"
+      ],
+      [
+        "departure board",
+        "發車看板"
+      ],
+      [
+        "platform diagram",
+        "月台配置圖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "discount-fare-public-transit-and-commuting-20261217-1700",
+    "senseId": "discount fare:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "In the model system, a qualified rider paid a ___ of two tokens instead of the regular four.",
+      "translation": "在這個示範系統裡，符合資格的乘客付兩枚代幣的優惠票價，而不是一般的四枚。",
+      "reason": "本題用法：「discount fare」表示「優惠票價」。其他選項：full fare：兩枚低於一般四枚，不是全額；service surcharge：附加費會另加收，不是折低正常票價；replacement fee：沒有補發票券。"
+    },
+    "cloze": {
+      "sentence": "The practice brochure labeled the lower paid price on the student ticket a ___ and kept the regular price in a separate column.",
+      "translation": "練習用的手冊把學生車票較低的實付金額標為優惠票價，原價放在另一欄。",
+      "reason": "本題用法：「discount fare」表示「優惠票價」。其他選項：full fare：原價另列，這一欄是學生較少付的票價；service surcharge：題目描述減少而非額外加價；replacement fee：不是因遺失票券產生補發費。"
+    },
+    "other": [
+      [
+        "full fare",
+        "全額票價"
+      ],
+      [
+        "service surcharge",
+        "服務附加費"
+      ],
+      [
+        "replacement fee",
+        "補發費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "mobile-ticket-public-transit-and-commuting-20261217-1700",
+    "senseId": "mobile ticket:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "She opened the app and held the ___ on her phone screen under the scanner instead of handing over paper.",
+      "translation": "她打開 App，把螢幕上的電子車票對準掃描器，沒有拿紙票。",
+      "reason": "本題用法：「mobile ticket」表示「手機車票；顯示在手機上的乘車票」。其他選項：paper ticket：她沒拿紙票，使用的是螢幕票；transit brochure：簡介不是付費後給個人的有效票證；platform sign：月台標牌固定在站內，不會在手機出示掃描。"
+    },
+    "cloze": {
+      "sentence": "The ___ appeared on Ben's phone with a barcode the attendant checked as his proof of payment.",
+      "translation": "班的手機上顯示有條碼的手機車票，站務員查驗後把它當作付費憑證。",
+      "reason": "本題用法：「mobile ticket」表示「手機車票；顯示在手機上的乘車票」。其他選項：paper ticket：票券出現在手機，不是印在紙上；transit brochure：簡介提供一般資訊，不能證明他已買票；platform sign：查的是他手機上的條碼，不是站內標牌。"
+    },
+    "other": [
+      [
+        "paper ticket",
+        "紙本車票"
+      ],
+      [
+        "transit brochure",
+        "大眾運輸簡介"
+      ],
+      [
+        "platform sign",
+        "月台標牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "multi-ride-ticket-public-transit-and-commuting-20261217-1700",
+    "senseId": "multi-ride ticket:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The ___ came with six ride credits, and using it once left five rather than unlimited travel.",
+      "translation": "多次乘車票內含六次搭乘額度，用掉一次後還剩五次，並非不限次數。",
+      "reason": "本題用法：「multi-ride ticket」表示「多次乘車票；可使用多趟的票券」。其他選項：single-ride ticket：單次票不會用掉一趟後還剩五次；unlimited pass：題目明說次數有限；parking voucher：停車抵用券不能扣公車搭乘額度。"
+    },
+    "cloze": {
+      "sentence": "For four separate bus trips, Alex bought one ___ that counted down each trip instead of buying four individual tickets.",
+      "translation": "艾力克斯要搭四趟不同的公車，因此買了一張每搭一次就扣一次的多次乘車票，沒另外買四張。",
+      "reason": "本題用法：「multi-ride ticket」表示「多次乘車票；可使用多趟的票券」。其他選項：single-ride ticket：單次票只能搭一趟，不能同一票算四次；unlimited pass：每次搭乘會扣減剩餘次數，不是無限搭乘；parking voucher：抵用的是公車趟次，不是停車。"
+    },
+    "other": [
+      [
+        "single-ride ticket",
+        "單次乘車票"
+      ],
+      [
+        "unlimited pass",
+        "不限次數通票"
+      ],
+      [
+        "parking voucher",
+        "停車抵用券"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "commuter-pass-public-transit-and-commuting-20261217-1700",
+    "senseId": "commuter pass:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The rail company marketed its ___ specifically to people who took the same train to work each weekday.",
+      "translation": "鐵路公司把通勤票推給每個工作日都搭同一班火車上班的人。",
+      "reason": "本題用法：「commuter pass」表示「通勤票；供經常通勤使用的套票或通票」。其他選項：tourist excursion ticket：受眾是規律上班者，不是觀光客；single-ride ticket：通勤方案涵蓋經常搭乘，不只是單程一次；baggage claim tag：行李牌不是車資票。"
+    },
+    "cloze": {
+      "sentence": "Instead of picking up a separate ticket each workday, Eva renewed her ___ for the repeated journey between home and her office.",
+      "translation": "伊娃沒有每個工作日另買一票，而是續用通勤票，讓住家與辦公室之間每天往返更方便。",
+      "reason": "本題用法：「commuter pass」表示「通勤票；供經常通勤使用的套票或通票」。其他選項：tourist excursion ticket：旅程是日常上班，不是一次遊覽；single-ride ticket：題目說不逐日領票，並非再買單次票；baggage claim tag：她續用的是乘車票種，不是領行李的標籤。"
+    },
+    "other": [
+      [
+        "tourist excursion ticket",
+        "觀光遊覽票"
+      ],
+      [
+        "single-ride ticket",
+        "單次乘車票"
+      ],
+      [
+        "baggage claim tag",
+        "行李領取牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "monthly-pass-public-transit-and-commuting-20261217-1700",
+    "senseId": "monthly pass:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "Nina bought a ___ that covered travel from the first to the final day of April.",
+      "translation": "妮娜買了一張月票，四月一號到月底都可以用來搭車。",
+      "reason": "本題用法：「monthly pass」表示「月票」。其他選項：day pass：四月從第一天到月底，不是一日；weekly pass：有效整個四月，不只一週；annual pass：票只適用一個月，不是一整年。"
+    },
+    "cloze": {
+      "sentence": "The cashier explained that this operator's ___ lasts for one specified calendar month and must be renewed for the following month.",
+      "translation": "售票員解釋，月票只適用於指定的一個月，下個月需要續買。",
+      "reason": "本題用法：「monthly pass」表示「月票」。其他選項：day pass：效期不是一天；weekly pass：跨到下一個月才需續買，不是每週；annual pass：一個月就到期，不是十二個月。"
+    },
+    "other": [
+      [
+        "day pass",
+        "日票"
+      ],
+      [
+        "weekly pass",
+        "週票"
+      ],
+      [
+        "annual pass",
+        "年票"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "reloadable-card-public-transit-and-commuting-20261217-1700",
+    "senseId": "reloadable card:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The ___ could be topped up whenever its stored value ran low, so Ravi did not need a fresh card each time.",
+      "translation": "可儲值卡的存值不足時就能加值，所以拉維不用每次都買新卡。",
+      "reason": "本題用法：「reloadable card」表示「可儲值卡；可反覆加值的卡片」。其他選項：disposable ticket：一次性票券不能反覆加值；identity badge：識別證主要證明身分，不是靠加值搭乘的卡；route leaflet：路線簡介不能儲值或搭乘扣款。"
+    },
+    "cloze": {
+      "sentence": "Using the same ___ for a second year, the rider added credit to it again instead of replacing it.",
+      "translation": "乘客第二年還拿同一張可儲值卡使用，繼續往裡面加錢，不必換卡。",
+      "reason": "本題用法：「reloadable card」表示「可儲值卡；可反覆加值的卡片」。其他選項：disposable ticket：同一張第二年還能加值，不是用完就丟；identity badge：題目說能搭乘加值，非只供識別；route leaflet：簡介不是可存交通費的卡。"
+    },
+    "other": [
+      [
+        "disposable ticket",
+        "一次性票券"
+      ],
+      [
+        "identity badge",
+        "識別證"
+      ],
+      [
+        "route leaflet",
+        "路線簡介"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "auto-reload-public-transit-and-commuting-20261217-1700",
+    "senseId": "auto reload:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "In the sample transit app, ___ added stored value as soon as it fell below the threshold, without another tap from the rider.",
+      "translation": "範例交通 App 的自動加值，在儲值金額低於門檻時就會加錢，不用乘客再按一下。",
+      "reason": "本題用法：「auto reload」表示「自動加值」。其他選項：manual top-up：手動加值需要乘客操作，題目明說不用；automatic refund：退款把錢退回，不是補足卡內存值；trip log：紀錄旅程不會加值。"
+    },
+    "cloze": {
+      "sentence": "Yuki turned off ___ because she wanted to choose and confirm every top-up herself rather than have it happen by default.",
+      "translation": "由紀關掉自動加值，因為她想每次自己選擇並確認加值，不希望系統預設代辦。",
+      "reason": "本題用法：「auto reload」表示「自動加值」。其他選項：manual top-up：她想改成親自確認的才是手動加值，不是被關掉的功能；automatic refund：不是自動把已收費用退還，而是自動補錢；trip log：搭乘紀錄與是否自動加值無關。"
+    },
+    "other": [
+      [
+        "manual top-up",
+        "手動加值"
+      ],
+      [
+        "automatic refund",
+        "自動退款"
+      ],
+      [
+        "trip log",
+        "搭乘紀錄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "fare-gate-public-transit-and-commuting-20261217-1700",
+    "senseId": "fare gate:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "I tapped my card at the ___; the barrier opened and I walked onto the station concourse.",
+      "translation": "我在驗票閘門感應乘車卡，閘門打開後走進車站大廳。",
+      "reason": "畫線詞 fare gate 是「驗票閘門」。閘門查驗票卡後才放人通過。ticket machine：中文是「自動售票機」，用來買票，不讓乘客通過。platform screen door：中文是「月台門」，隔開軌道與月台，不查票。exit sign：中文是「出口標誌」，標出方向，不查驗票卡。"
+    },
+    "cloze": {
+      "sentence": "The barrier that opens only after checking your ticket is a ___.",
+      "translation": "查驗車票後才會打開的欄閘，就是驗票閘門。",
+      "reason": "應填 fare gate。閘門查驗票卡後才放人通過。ticket machine：不合句中情境，用來買票，不讓乘客通過。platform screen door：不合句中情境，隔開軌道與月台，不查票。exit sign：不合句中情境，標出方向，不查驗票卡。"
+    },
+    "other": [
+      [
+        "ticket machine",
+        "自動售票機"
+      ],
+      [
+        "platform screen door",
+        "月台門"
+      ],
+      [
+        "exit sign",
+        "出口標誌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "fare-inspector-public-transit-and-commuting-20261217-1700",
+    "senseId": "fare inspector:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ walked through the train asking riders to show their tickets.",
+      "translation": "查票員走過車廂，請乘客出示車票。",
+      "reason": "畫線詞 fare inspector 是「查票員」。角色的職務是核對乘客車票。train driver：中文是「列車駕駛」，負責開車，而非走過車廂查票。station cleaner：中文是「車站清潔員」，負責清潔。ticket seller：中文是「售票員」，負責售票，不是上車查票。"
+    },
+    "cloze": {
+      "sentence": "The person whose job is to check passengers' tickets on board is a ___.",
+      "translation": "工作是在車上查驗乘客車票的人，就是查票員。",
+      "reason": "應填 fare inspector。角色的職務是核對乘客車票。train driver：不合句中情境，負責開車，而非走過車廂查票。station cleaner：不合句中情境，負責清潔。ticket seller：不合句中情境，負責售票，不是上車查票。"
+    },
+    "other": [
+      [
+        "train driver",
+        "列車駕駛"
+      ],
+      [
+        "station cleaner",
+        "車站清潔員"
+      ],
+      [
+        "ticket seller",
+        "售票員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "penalty-fare-public-transit-and-commuting-20261217-1700",
+    "senseId": "penalty fare:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "In the fictional scene, a rider without a valid ticket is charged a ___.",
+      "translation": "在這個虛構情節中，未持有效車票的乘客被加收違規票價。",
+      "reason": "畫線詞 penalty fare 是「違規加收票價」。額外款項是因票證無效或無法出示而產生。standard fare：中文是「標準票價」，指一般收費，不是違規加收。seat reservation fee：中文是「劃位費」，對應保留座位，不是查票結果。refund：中文是「退款」，是把款項退回而非加收。"
+    },
+    "cloze": {
+      "sentence": "Under the invented transit system's rules, the extra amount charged for failing to show a valid ticket is called a ___.",
+      "translation": "按照故事裡虛構運輸系統的規定，未能出示有效票而加收的款項叫作違規加收票價。",
+      "reason": "應填 penalty fare。額外款項是因票證無效或無法出示而產生。standard fare：不合句中情境，指一般收費，不是違規加收。seat reservation fee：不合句中情境，對應保留座位，不是查票結果。refund：不合句中情境，是把款項退回而非加收。"
+    },
+    "other": [
+      [
+        "standard fare",
+        "標準票價"
+      ],
+      [
+        "seat reservation fee",
+        "劃位費"
+      ],
+      [
+        "refund",
+        "退款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "elevated-station-public-transit-and-commuting-20261217-1700",
+    "senseId": "elevated station:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "We took the stairs to the ___ above the intersection.",
+      "translation": "我們走上樓梯，來到十字路口上方的高架車站。",
+      "reason": "畫線詞 elevated station 是「高架車站」。車站和月台位於街道上方。underground station：中文是「地下車站」，位置在地面下。street-level stop：中文是「平面車站」，與道路大致同高。bus shelter：中文是「公車候車亭」，不是高架鐵路車站。"
+    },
+    "cloze": {
+      "sentence": "A rail stop with its passenger platforms up on a bridge over the street is an ___.",
+      "translation": "乘客月台設在道路上方橋面的車站，是高架車站。",
+      "reason": "應填 elevated station。車站和月台位於街道上方。underground station：不合句中情境，位置在地面下。street-level stop：不合句中情境，與道路大致同高。bus shelter：不合句中情境，不是高架鐵路車站。"
+    },
+    "other": [
+      [
+        "underground station",
+        "地下車站"
+      ],
+      [
+        "street-level stop",
+        "平面車站"
+      ],
+      [
+        "bus shelter",
+        "公車候車亭"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "platform-number-public-transit-and-commuting-20261217-1700",
+    "senseId": "platform number:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The departure board changed the ___ from two to five, sending everyone to a different set of stairs to board the same train.",
+      "translation": "同一班車的月台號碼在發車看板上從二號改成五號，大家得改走另一道樓梯去搭車。",
+      "reason": "畫線詞 platform number 是「月台號碼」。數字辨識的是候車月台。seat number：中文是「座位號碼」，指車上座位，不是候車月台。route number：中文是「路線編號」，指運行路線。fare amount：中文是「票價金額」，表示費用，不指位置。"
+    },
+    "cloze": {
+      "sentence": "Check the ___ on your ticket to learn which numbered platform to wait on.",
+      "translation": "查看車票上的月台號碼，確認要去哪一座月台等車。",
+      "reason": "應填 platform number。數字辨識的是候車月台。seat number：不合句中情境，指車上座位，不是候車月台。route number：不合句中情境，指運行路線。fare amount：不合句中情境，表示費用，不指位置。"
+    },
+    "other": [
+      [
+        "seat number",
+        "座位號碼"
+      ],
+      [
+        "route number",
+        "路線編號"
+      ],
+      [
+        "fare amount",
+        "票價金額"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "track-work-public-transit-and-commuting-20261217-1700",
+    "senseId": "track work:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "Night trains were diverted while crews carried out ___ to replace a damaged rail near the junction.",
+      "translation": "工班在鐵路交會處附近更換受損的鋼軌、進行軌道施工，夜間列車因此改道。",
+      "reason": "畫線詞 track work 是「軌道施工或維修」。修理或更換軌道本體及相關部件。fare inspection：中文是「車票查驗」，核對乘車票證，而非修鐵軌。bus boarding：中文是「公車上車」，是乘客登車。station painting：中文是「車站油漆」，處理牆面，而非鋼軌與枕木。"
+    },
+    "cloze": {
+      "sentence": "They are replacing rails and repairing the sleepers, so passengers may see a notice about ___.",
+      "translation": "他們正在更換鋼軌、維修枕木，乘客可能會看到軌道施工公告。",
+      "reason": "應填 track work。修理或更換軌道本體及相關部件。fare inspection：不合句中情境，核對乘車票證，而非修鐵軌。bus boarding：不合句中情境，是乘客登車。station painting：不合句中情境，處理牆面，而非鋼軌與枕木。"
+    },
+    "other": [
+      [
+        "fare inspection",
+        "車票查驗"
+      ],
+      [
+        "bus boarding",
+        "公車上車"
+      ],
+      [
+        "station painting",
+        "車站油漆"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "signal-failure-public-transit-and-commuting-20261217-1700",
+    "senseId": "signal failure:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ near the junction delayed trains while the control system was being restored.",
+      "translation": "交會處附近發生號誌故障，控制系統修復前列車因此延誤。",
+      "reason": "畫線詞 signal failure 是「號誌故障」。指定列車移動許可的號誌設備故障。fare increase：中文是「票價上漲」，費用變動，不是號誌設備故障。seat shortage：中文是「座位不足」，是空間不足。ticket printer jam：中文是「票機卡紙」，不影響列車號誌本身。"
+    },
+    "cloze": {
+      "sentence": "When the equipment that tells trains when to stop or proceed stops working, the disruption is a ___.",
+      "translation": "指示列車何時停、何時能前進的設備失靈時，這種異常就叫號誌故障。",
+      "reason": "應填 signal failure。指定列車移動許可的號誌設備故障。fare increase：不合句中情境，費用變動，不是號誌設備故障。seat shortage：不合句中情境，是空間不足。ticket printer jam：不合句中情境，不影響列車號誌本身。"
+    },
+    "other": [
+      [
+        "fare increase",
+        "票價上漲"
+      ],
+      [
+        "seat shortage",
+        "座位不足"
+      ],
+      [
+        "ticket printer jam",
+        "票機卡紙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "line-closure-public-transit-and-commuting-20261217-1700",
+    "senseId": "line closure:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "Because of the ___, no trains ran between Harbor and Elm on Sunday.",
+      "translation": "由於路線封閉，星期天港口站到榆樹站間沒有列車。",
+      "reason": "畫線詞 line closure 是「路線封閉」。整段路線停止通行，不只是改位置或稍微延誤。platform change：中文是「月台異動」，改候車位置，路線仍可通行。short delay：中文是「短暫延誤」，只稍晚到，不代表封閉。fare refund：中文是「退票退款」，處理票款，與路段通行無關。"
+    },
+    "cloze": {
+      "sentence": "A notice saying an entire stretch of the route is shut to trains describes a ___.",
+      "translation": "公告若說整段路線暫不讓列車通過，就是路線封閉。",
+      "reason": "應填 line closure。整段路線停止通行，不只是改位置或稍微延誤。platform change：不合句中情境，改候車位置，路線仍可通行。short delay：不合句中情境，只稍晚到，不代表封閉。fare refund：不合句中情境，處理票款，與路段通行無關。"
+    },
+    "other": [
+      [
+        "platform change",
+        "月台異動"
+      ],
+      [
+        "short delay",
+        "短暫延誤"
+      ],
+      [
+        "fare refund",
+        "退票退款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "skip-stop-service-public-transit-and-commuting-20261217-1700",
+    "senseId": "skip-stop service:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The ___ alternates between trains that stop at different groups of local stations.",
+      "translation": "跳站停靠服務讓不同列次輪流停靠不同的區間車站。",
+      "reason": "畫線詞 skip-stop service 是「跳站停靠服務」。不同班次停不同的一組中途站。all-stop service：中文是「站站停服務」，各班車都停所有站。replacement bus service：中文是「接駁公車替代服務」，另用公車替代列車，不等於輪流跳站。nonstop express：中文是「直達快車」，不在中途停靠，沒有分組停站。"
+    },
+    "cloze": {
+      "sentence": "Trains marked A and B share the same corridor but serve different sets of intermediate stops in a ___.",
+      "translation": "A 與 B 列車走同一條路，但各停不同的中途站，這種安排叫跳站停靠服務。",
+      "reason": "應填 skip-stop service。不同班次停不同的一組中途站。all-stop service：不合句中情境，各班車都停所有站。replacement bus service：不合句中情境，另用公車替代列車，不等於輪流跳站。nonstop express：不合句中情境，不在中途停靠，沒有分組停站。"
+    },
+    "other": [
+      [
+        "all-stop service",
+        "站站停服務"
+      ],
+      [
+        "replacement bus service",
+        "接駁公車替代服務"
+      ],
+      [
+        "nonstop express",
+        "直達快車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "train-car-public-transit-and-commuting-20261217-1700",
+    "senseId": "train car:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "Our assigned ___ was the third passenger vehicle behind the locomotive.",
+      "translation": "我們搭的火車車廂是機車頭後第三節載客車輛。",
+      "reason": "畫線詞 train car 是「火車車廂」。指組成一整列火車的其中一節車輛。locomotive：中文是「火車機車頭」，提供動力，並非此節載客車。station platform：中文是「車站月台」，是人上下車的固定平臺。train schedule：中文是「列車時刻表」，是行車資訊，不是車輛。"
+    },
+    "cloze": {
+      "sentence": "In this passenger train, one numbered vehicle with seats for travelers is a ___.",
+      "translation": "在這列客車裡，一節有編號、可讓旅客乘坐的車輛就是火車車廂。",
+      "reason": "應填 train car。指組成一整列火車的其中一節車輛。locomotive：不合句中情境，提供動力，並非此節載客車。station platform：不合句中情境，是人上下車的固定平臺。train schedule：不合句中情境，是行車資訊，不是車輛。"
+    },
+    "other": [
+      [
+        "locomotive",
+        "火車機車頭"
+      ],
+      [
+        "station platform",
+        "車站月台"
+      ],
+      [
+        "train schedule",
+        "列車時刻表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "grab-pole-public-transit-and-commuting-20261217-1700",
+    "senseId": "grab pole:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "As the tram turned, I gripped the fixed vertical ___ next to the door instead of using a strap.",
+      "translation": "電車轉彎時，我握著車門旁固定的直扶桿，沒有拉吊環。",
+      "reason": "畫線詞 grab pole 是「立式扶桿」。固定直立、供站立乘客握著。hanging strap：中文是「懸掛拉環」，從上方吊下，不是固定直桿。seat divider：中文是「座椅隔板」，分隔座位，不是握持用直桿。luggage rack：中文是「行李架」，承放行李，不是站立用扶桿。"
+    },
+    "cloze": {
+      "sentence": "The vertical rail that standing riders can hold for balance is a ___.",
+      "translation": "讓站立乘客握住以保持平衡的直桿，就是立式扶桿。",
+      "reason": "應填 grab pole。固定直立、供站立乘客握著。hanging strap：不合句中情境，從上方吊下，不是固定直桿。seat divider：不合句中情境，分隔座位，不是握持用直桿。luggage rack：不合句中情境，承放行李，不是站立用扶桿。"
+    },
+    "other": [
+      [
+        "hanging strap",
+        "懸掛拉環"
+      ],
+      [
+        "seat divider",
+        "座椅隔板"
+      ],
+      [
+        "luggage rack",
+        "行李架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "stop-button-public-transit-and-commuting-20261217-1700",
+    "senseId": "stop button:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The child pressed the red ___ on the bus pole, and the driver’s sign lit up for the next stop.",
+      "translation": "孩子按下公車扶桿上的紅色下車鈴按鈕，司機那邊就亮起下一站停靠的提示。",
+      "reason": "本題線索是實體按鍵用來通知下一站要下車；fare reader：感應器扣票款，不通知司機停車；handrail：用來抓穩，不是可按亮提示的按鈕；route map：看路線，不會在司機那裡亮燈"
+    },
+    "cloze": {
+      "sentence": "I pressed the ___ beside my seat so the bus would stop at the library.",
+      "translation": "我按了座位旁的下車鈴按鈕，通知司機在圖書館那一站停。",
+      "reason": "本題線索是座位旁按下的實體下車鈴；fare reader：圖書館站的提示不是刷卡付款；handrail：抓扶手不會發出下車訊號；route map：看地圖不能通知司機停靠"
+    },
+    "other": [
+      [
+        "fare reader",
+        "票卡感應器"
+      ],
+      [
+        "handrail",
+        "扶手"
+      ],
+      [
+        "route map",
+        "路線圖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "stop-request-public-transit-and-commuting-20261217-1700",
+    "senseId": "stop request:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The screen displayed a ___ after a passenger signaled that she wanted to get off at the next bus stop.",
+      "translation": "一名乘客示意要在下一站下車後，螢幕亮起下車提示。",
+      "reason": "本題線索是螢幕顯示的是通知，不是按鈕；fare receipt：乘客要下車而不是付款；missed connection：下一站要下車不表示已錯過班次；door alarm：不是車門異常，乘客只是示意要下車"
+    },
+    "cloze": {
+      "sentence": "No one used the button near the rear seat, but the driver still received a ___ from the front of the bus.",
+      "translation": "後座附近的下車鈴沒人按，司機還是收到前方乘客發出要下車的訊號。",
+      "reason": "本題線索是司機收到下一站要停的訊號；fare receipt：司機收到的是下車通知，不是收據；missed connection：從車頭傳來的是通知，不是轉乘結果；door alarm：收到了乘客的正常停靠請求，而非車門出問題"
+    },
+    "other": [
+      [
+        "fare receipt",
+        "車資收據"
+      ],
+      [
+        "missed connection",
+        "錯過轉乘"
+      ],
+      [
+        "door alarm",
+        "車門警報"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "feeder-route-public-transit-and-commuting-20261217-1700",
+    "senseId": "feeder route:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The short bus line is a ___ that brings passengers from the villages to the main rail corridor.",
+      "translation": "這條短公車線是接駁路線，把村落的旅客送到鐵路幹線。",
+      "reason": "本題線索是從支線匯入主要運輸線；express route：快車直達較遠站，這一條把人送去轉乘；walking route：這是接客的公車，不是供人走路；overnight route：功能在接上幹線，不是只說營運時段"
+    },
+    "cloze": {
+      "sentence": "The ___ picked up residents in scattered housing areas and brought them to the station for the express service.",
+      "translation": "接駁路線在分散的住宅區載客，再把旅客送到車站轉搭快車。",
+      "reason": "本題線索是集散旅客再接上快車；express route：題目把旅客送到搭快車的地方，本身不是快車；walking route：路線提供載送，不是叫住戶自己走；overnight route：題目未標夜間，重點是轉接快車"
+    },
+    "other": [
+      [
+        "express route",
+        "快車路線"
+      ],
+      [
+        "walking route",
+        "步行路線"
+      ],
+      [
+        "overnight route",
+        "夜間路線"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "kiss-and-ride-public-transit-and-commuting-20261217-1700",
+    "senseId": "kiss and ride:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The sign at the station said “___,” pointing drivers to a short-stop zone for picking up and dropping off passengers.",
+      "translation": "車站的標示寫著「臨停接送區」，指引駕駛短暫停靠，讓乘客上下車。",
+      "reason": "本題線索是臨停供車站接送，而非長時間停放；park and ride：那是停好車再轉搭，不是讓人上下車就開走；bus layover：該區給接送私家車，不是公車待發；overnight parking：指短暫接送，沒有停一晚"
+    },
+    "cloze": {
+      "sentence": "My sister met me at the station’s ___ bay; I got into her car and she drove straight away.",
+      "translation": "姊姊在車站的臨停接送區等我；我一上她的車，她就直接開走。",
+      "reason": "本題線索是短暫靠邊接人後離開；park and ride：姊姊接到人就離開，沒有停車換搭大眾運輸；bus layover：這是姊姊的車接人，不是等公車發車；overnight parking：接到人就走，沒有在車站過夜停放"
+    },
+    "other": [
+      [
+        "park and ride",
+        "停車轉乘"
+      ],
+      [
+        "bus layover",
+        "公車待發休息"
+      ],
+      [
+        "overnight parking",
+        "過夜停車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "bus-rapid-transit-public-transit-and-commuting-20261217-1700",
+    "senseId": "bus rapid transit:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The map labeled the high-capacity bus line ___ because it used dedicated corridors and station-style stops rather than an ordinary street-bus setup.",
+      "translation": "這條高運量公車走專用廊道、採類似車站的停靠設施，地圖上標為公車捷運，而不是一般市區公車。",
+      "reason": "本題線索是仍是公車但運行方式接近快速大眾運輸；light rail：題目說是公車，不是鐵軌車輛；airport shuttle：路線以快速公車設施運作，不是往返機場的服務；taxi service：不是個別乘客叫車，而是固定快速公車幹線"
+    },
+    "cloze": {
+      "sentence": "The reporter rode the city’s ___: at each platform a full-size bus arrived on a separate lane, and there were no rails.",
+      "translation": "記者搭了這座城市的公車捷運：每個月台都有大型公車走專用車道進站，全線沒有鐵軌。",
+      "reason": "本題線索是專用車道進月台的是大型公車；light rail：沒有鐵軌，進月台的是公車；airport shuttle：題目在辨識公車系統，不是機場接駁目的地；taxi service：車輛是按站停靠的大型公車"
+    },
+    "other": [
+      [
+        "light rail",
+        "輕軌"
+      ],
+      [
+        "airport shuttle",
+        "機場接駁"
+      ],
+      [
+        "taxi service",
+        "計程車服務"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "schedule-adherence-public-transit-and-commuting-20261217-1700",
+    "senseId": "schedule adherence:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The audit measured ___ by counting departures that occurred within the agency’s own tolerance of their published times.",
+      "translation": "稽核統計有多少班次在營運單位規定的容許誤差內發車，藉此檢查班次是否符合時刻表。",
+      "reason": "本題線索是比較實際發車與公布班表；service frequency：統計準時程度，不是每小時有幾班；passenger capacity：比較的是時間誤差，不是能載多少人；fare collection：稽核比對班表，不是查繳費"
+    },
+    "cloze": {
+      "sentence": "Two routes carried the same number of passengers, but the audit rated one higher on ___ because its buses left much closer to their listed times.",
+      "translation": "兩條路線搭載人數相同，但其中一條的公車發車時間更接近班表，所以稽核給它較高的班表遵循度。",
+      "reason": "本題線索是判準是發車時間是否接近班表；service frequency：沒有說一條路線班次更多，只說更準時；passenger capacity：人數相同，較高分來自更準時；fare collection：沒有討論車資或收費方式"
+    },
+    "other": [
+      [
+        "service frequency",
+        "班次密度"
+      ],
+      [
+        "passenger capacity",
+        "載客量上限"
+      ],
+      [
+        "fare collection",
+        "車資收取"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "timed-transfer-public-transit-and-commuting-20261217-1700",
+    "senseId": "timed transfer:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The operator built a ___ into the timetable by placing the feeder bus arrival just before the only evening train departure.",
+      "translation": "營運單位把接駁公車的到站時間排在晚間唯一一班列車發車前，做成定時轉乘。",
+      "reason": "本題線索是兩種運具表定抵達和發車刻意接近；random connection：兩班的時間是刻意排好的，不是巧合；direct trip：要由公車轉列車，並非一車到終點；overnight stop：列車接在公車抵達之後不久，不用等隔天"
+    },
+    "cloze": {
+      "sentence": "We made a ___ at the junction: the published schedule had put the second bus just four minutes after our first one arrived.",
+      "translation": "我們在轉運點完成定時轉乘；公布的班表特別把第二班公車安排在第一班到站四分鐘後。",
+      "reason": "本題線索是兩班公車的表定時間事先銜接；random connection：有公布班表配合，不是臨時碰運氣；direct trip：換了第二班公車，不是直達；overnight stop：只等四分鐘，沒有在轉運點過夜"
+    },
+    "other": [
+      [
+        "random connection",
+        "碰巧接上"
+      ],
+      [
+        "direct trip",
+        "直達行程"
+      ],
+      [
+        "overnight stop",
+        "過夜停留"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "schedule-buffer-public-transit-and-commuting-20261217-1700",
+    "senseId": "schedule buffer:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The planner added a ___ of six minutes at the end of the bus loop so minor delays would not carry straight into the next round.",
+      "translation": "排班人員在公車繞完一圈後預留六分鐘當時程緩衝，避免小延誤直接拖到下一趟。",
+      "reason": "本題線索是多排時間吸收前段的小延誤；fare discount：多排的是時間不是減價；transfer charge：六分鐘不是換車要付的費用；route extension：公車路線沒加站，只在時間表留空"
+    },
+    "cloze": {
+      "sentence": "The trip coordinator built a ___ into the plan between the ferry arrival and the start of lunch, in case the boat ran late.",
+      "translation": "行程負責人在渡輪抵達和午餐之間留了時程緩衝，以防船比預定時間晚到。",
+      "reason": "本題線索是為可能延誤預留的時間；fare discount：渡輪晚到要留時間，與折票價無關；transfer charge：午餐前留空檔，不是在收轉乘費；route extension：沒有延長航線，是兩個活動間預留時間"
+    },
+    "other": [
+      [
+        "fare discount",
+        "車資折扣"
+      ],
+      [
+        "transfer charge",
+        "轉乘費用"
+      ],
+      [
+        "route extension",
+        "路線延伸"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "paratransit-service-public-transit-and-commuting-20261217-1700",
+    "senseId": "paratransit service:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The transit brochure describes ___ for eligible passengers who cannot use the regular fixed-route system.",
+      "translation": "交通手冊說明，符合服務資格且無法搭乘一般固定班線的旅客可使用無障礙輔助運輸服務。",
+      "reason": "本題線索是服務對象是無法使用固定班線的合資格乘客；sightseeing service：不是為了看景點，而是補足固定班線無法滿足的需求；rush-hour express：不是依通勤時段或速度分類；bicycle rental：服務是接送乘客，不是租借單車"
+    },
+    "cloze": {
+      "sentence": "The agency classifies its bookable accessible rides for riders unable to use standard routes as ___.",
+      "translation": "交通機構把供無法使用一般班線的旅客預約的無障礙接送，列為無障礙輔助運輸服務。",
+      "reason": "本題線索是為無法用一般路線的人提供的預約接送；sightseeing service：預約目的是無障礙接送，不是觀光；rush-hour express：乘客有特定接送需求，不是上下班快車；bicycle rental：可預約的是無障礙乘車而非借單車"
+    },
+    "other": [
+      [
+        "sightseeing service",
+        "觀光巴士服務"
+      ],
+      [
+        "rush-hour express",
+        "尖峰快車"
+      ],
+      [
+        "bicycle rental",
+        "單車租借"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "real-time-arrivals-public-transit-and-commuting-20261217-1700",
+    "senseId": "real-time arrivals:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The app switched from the scheduled-departure view to ___, showing that the approaching bus would reach this stop in three minutes.",
+      "translation": "App 從表定班次切換到即時到站資訊，顯示那班公車三分鐘後就會抵達本站。",
+      "reason": "本題線索是使用目前運行資訊顯示預估到站；route diagrams：圖只畫行駛路線，不會預估三分鐘到站；ticket prices：三分鐘是到站時間，不是價格；weekly timetables：固定班表不是實際車況估計"
+    },
+    "cloze": {
+      "sentence": "The stop display showed ___ drawn from live vehicle locations rather than copying the times from the schedule.",
+      "translation": "站牌螢幕根據車輛即時位置顯示到站資訊，而不是只照抄班表時間。",
+      "reason": "本題線索是到站預估依車輛最新位置；route diagrams：路線圖不跟著車輛位置刷新；ticket prices：車輛位置不會決定此處顯示的票價；weekly timetables：題目說不是照班表，而是用當下位置"
+    },
+    "other": [
+      [
+        "route diagrams",
+        "路線圖"
+      ],
+      [
+        "ticket prices",
+        "票價"
+      ],
+      [
+        "weekly timetables",
+        "每週班表"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "connecting-train-public-transit-and-commuting-20261217-1700",
+    "senseId": "connecting train:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "After leaving the airport train, Lina crossed the station to catch her ___ toward the coast.",
+      "translation": "莉娜下了機場列車後穿過車站，去搭下一班開往海岸的轉乘列車。",
+      "reason": "本題線索是下第一班車後再搭第二班列車；return ferry：這裡轉乘的是列車，不是回程搭船；final bus stop：要搭的是列車，不是一個公車站點；same coach：莉娜下車去搭另一班，不是留在車廂"
+    },
+    "cloze": {
+      "sentence": "The itinerary listed the ___ from Sora after the first rail leg, with a change of platforms in between.",
+      "translation": "行程表寫明第一段鐵路行程結束後，要換月台搭從索拉出發的轉乘列車。",
+      "reason": "本題線索是鐵路第一段後在月台另換班車；return ferry：行程寫要換鐵路月台，並非換碼頭；final bus stop：另一段鐵路行程需搭車，不是抵達站牌；same coach：行程要換月台和列車，不是繼續坐同一車廂"
+    },
+    "other": [
+      [
+        "return ferry",
+        "回程渡輪"
+      ],
+      [
+        "final bus stop",
+        "最後一個公車站"
+      ],
+      [
+        "same coach",
+        "同一節車廂"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "service-frequency-public-transit-and-commuting-20261217-1700",
+    "senseId": "service frequency:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "The overview used ___ to compare a bus leaving every ten minutes with one leaving only once an hour.",
+      "translation": "總覽用班次密度比較每十分鐘一班的公車和每小時才一班的公車。",
+      "reason": "本題線索是重點是一段時間內有幾班；ridership：比較發車有多常，不是在數乘客；fare level：班表間隔與票價是兩回事；route length：十分鐘一次不是行駛有多遠"
+    },
+    "cloze": {
+      "sentence": "After adding four more departures per hour, the operator reported that ___ had increased on the route.",
+      "translation": "每小時增開四班後，營運單位公布這條路線的班次密度提高了。",
+      "reason": "本題線索是發車密度因每小時班次增加而提高；ridership：增開四班不代表已知道多了多少乘客；fare level：增加的是每小時班次，不是收費；route length：沒增加里程，只增班"
+    },
+    "other": [
+      [
+        "ridership",
+        "搭乘人次"
+      ],
+      [
+        "fare level",
+        "票價水準"
+      ],
+      [
+        "route length",
+        "路線長度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  },
+  {
+    "id": "journey-planner-public-transit-and-commuting-20261217-1700",
+    "senseId": "journey planner:public-transit-and-commuting",
+    "meaning": {
+      "sentence": "A ___ suggested two ways to get there, with walking directions and a bus-to-train change for each route.",
+      "translation": "旅程規劃工具提供兩種走法，列出各自的步行指引和公車轉鐵路的方式。",
+      "reason": "本題線索是依起終點整合步行和轉乘；ticket scanner：不會建議路線或轉法，只驗票；platform sign：標示所在月台，不比較兩套門到門的路線；fare receipt：顯示已付金額，不會建議轉乘"
+    },
+    "cloze": {
+      "sentence": "I entered the clinic and my starting address into the ___, which compared a tram ride with a bus-and-walk option.",
+      "translation": "我把診所和出發地址輸入旅程規劃工具，它幫我比較搭電車和先搭公車再步行的方案。",
+      "reason": "本題線索是輸入兩端地址後比較交通方案；ticket scanner：不是刷票，而是在輸入兩個地址；platform sign：固定標示不能根據診所地址試算方案；fare receipt：尚未付款，題目只是比較如何抵達"
+    },
+    "other": [
+      [
+        "ticket scanner",
+        "驗票掃描器"
+      ],
+      [
+        "platform sign",
+        "月台標示"
+      ],
+      [
+        "fare receipt",
+        "車資收據"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d88baca89b1ccdbb9f6f5336d9894f812085d085"
+    }
+  }
+]

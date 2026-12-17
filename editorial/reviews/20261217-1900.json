@@ -1,0 +1,1228 @@
+{
+  "base": "7494b537edd154328a86e2c42ed96a48847af1bf",
+  "freeze": "2026-12-16T19:00:00Z",
+  "counts": [
+    {
+      "batch": "1700",
+      "entryCommit": "d88baca89b1ccdbb9f6f5336d9894f812085d085",
+      "questionCommit": "8f8a3ecb1ef74120ed75ad67d45cc7102d4b6299",
+      "intake": 52,
+      "accepted": 50,
+      "held": 2,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1900-01.json",
+        "editorial/questions/qa-approved-20261217-1900-01.json"
+      ]
+    },
+    {
+      "batch": "1730",
+      "entryCommit": "88825d75143c3c5d784e3aee556ead6b8b42a021",
+      "questionCommit": "35ecd810276f3f302488494859a1980fc9c22bb8",
+      "intake": 33,
+      "accepted": 30,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1900-02.json",
+        "editorial/questions/qa-approved-20261217-1900-02.json"
+      ]
+    },
+    {
+      "batch": "1800",
+      "entryCommit": "42ca13a62f8c67b8c1294f7302085eba71c66d16",
+      "questionCommit": "975a37ff05e0dcc3a04e12408ab5241dfac34eff",
+      "intake": 34,
+      "accepted": 34,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1900-03.json",
+        "editorial/questions/qa-approved-20261217-1900-03.json"
+      ]
+    },
+    {
+      "batch": "1830",
+      "entryCommit": "720077d5180605f25087a2ced9c1098240eb8b8f",
+      "questionCommit": "f9c951f985aeb4c42d57d83704f282ce866ffa9e",
+      "intake": 24,
+      "accepted": 24,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261217-1900-04.json",
+        "editorial/questions/qa-approved-20261217-1900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "city bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "city-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定班次接都市一般乘客，非包車、城際或校車；長例比較的是與住家距離。"
+    },
+    {
+      "senseId": "express bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "express-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "少停站是辨識點；C 補定期對外開放，避免機場有包車場景。"
+    },
+    {
+      "senseId": "night bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "night-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "凌晨營運的夜間公車，晚班工作不是學生接送。"
+    },
+    {
+      "senseId": "school bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "school-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "車輛專供上下學；黃車只是場景線索，不是定義。"
+    },
+    {
+      "senseId": "charter bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "charter-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "專供承租團體使用、非買班車座位；C 訂車不是校車固定接送。"
+    },
+    {
+      "senseId": "double-decker bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "double-decker-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "樓梯到第二層乘客座位，非前後兩段；不暗示雙層車絕不會鉸接。"
+    },
+    {
+      "senseId": "articulated bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "articulated-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手風琴式鉸節連結前後車身；修過窄的兩段定義避免排除多節。"
+    },
+    {
+      "senseId": "trolley bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "trolley-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "架空線取電但胎行無軌；trolleybus 拼法歷史合併條件。"
+    },
+    {
+      "senseId": "low-floor bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "low-floor-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "入口低是底盤構造不是車頂或層數，兩題皆可分辨。"
+    },
+    {
+      "senseId": "kneeling bus:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "kneeling-bus-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "停站降車身的可操作特性不同於單純固定低地板。"
+    },
+    {
+      "senseId": "bus terminal:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "bus-terminal-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "起訖轉乘站非一個街角，stand 必是計程車排班。"
+    },
+    {
+      "senseId": "bus loop:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "bus-loop-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "客車可繞行調頭，非乘客驗票或候車設備；長例補完整字頭。"
+    },
+    {
+      "senseId": "route number:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "route-number-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "32 識別整條路線而非牌照、座位或時刻。"
+    },
+    {
+      "senseId": "boarding bay:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "boarding-bay-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指定上車區而非修車車位或行李服務；中譯不硬疊月台區。"
+    },
+    {
+      "senseId": "transit island:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "transit-island-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "街中央的上車平台非路緣候車亭、圓環或自行車道。"
+    },
+    {
+      "senseId": "transfer point:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "transfer-point-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "換線的確切地點，而非票價區或過馬路。"
+    },
+    {
+      "senseId": "transfer ticket:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "transfer-ticket-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "司機發接續憑證，非票價或其他服務的收據。"
+    },
+    {
+      "senseId": "transfer window:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "transfer-window-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "轉乘可優惠／接續的時間不是地點，以虛構票券和班次作例。"
+    },
+    {
+      "senseId": "fare table:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "fare-table-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "費用與分區列表不同於發車時間、路線和月台配置。"
+    },
+    {
+      "senseId": "discount fare:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "discount-fare-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "符合資格少付，不是補發費或附加費；刪乏味的『練習用』可不改原。"
+    },
+    {
+      "senseId": "mobile ticket:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "mobile-ticket-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "手機出示條碼不是紙票；M 中文避免重複手機。"
+    },
+    {
+      "senseId": "multi-ride ticket:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "multi-ride-ticket-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有限次數可扣額度，和一次票與不限次有別。"
+    },
+    {
+      "senseId": "commuter pass:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "commuter-pass-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "固定住家工作通勤的票種，與單次票或觀光票不同。"
+    },
+    {
+      "senseId": "monthly pass:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "monthly-pass-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "月票不必然是固定曆月，題幹加本地方案限制，不外推所有。"
+    },
+    {
+      "senseId": "reloadable card:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "reloadable-card-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "儲值快用完可反覆補，不用另買；proof 同功能舊 head 若有則合併。"
+    },
+    {
+      "senseId": "card balance:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "card-balance-public-transit-and-commuting-20261217-1700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "card balance 是 balance 在卡片上的直接應用；若既有 balance=餘額，建議只當搭配。"
+    },
+    {
+      "senseId": "auto reload:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "auto-reload-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "自動低於門檻加款並可關閉，不是退款、紀錄或手動。"
+    },
+    {
+      "senseId": "fare gate:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "fare-gate-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "查驗後穿過；M 補驗票欄杆打開，排除販票機。"
+    },
+    {
+      "senseId": "fare inspector:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "fare-inspector-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "穿過車廂核對乘客票，不是駕駛、清潔或販售。"
+    },
+    {
+      "senseId": "penalty fare:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "penalty-fare-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "未能出示票而加收，虛構方案不聲稱現行規定。"
+    },
+    {
+      "senseId": "elevated station:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "elevated-station-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "路口上方鐵路旅客月台，非候車亭或平面站。"
+    },
+    {
+      "senseId": "platform number:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "platform-number-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "候車月台位置號碼不是路線、費用或車廂座位；M 補指示月台。"
+    },
+    {
+      "senseId": "track work:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "track-work-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "換鋼軌及枕木才是施工；M 補鋼軌明示，不讓單純站區施工也合理。"
+    },
+    {
+      "senseId": "signal failure:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "signal-failure-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "號誌失靈影響移動許可；非票務、座位，C 不用『事故』暗示碰撞。"
+    },
+    {
+      "senseId": "line closure:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "line-closure-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "整個區段在特定時間不通行，不只更換月台或延誤。"
+    },
+    {
+      "senseId": "skip-stop service:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "skip-stop-service-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "A/B 停不同中途站，非站站停、單線不停或替代接駁。"
+    },
+    {
+      "senseId": "boarding queue:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "boarding-queue-public-transit-and-commuting-20261217-1700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "目的在等候上車人龍；一般 queue 的透明用途，不需要另一張卡，且短 C 明示答案。"
+    },
+    {
+      "senseId": "train car:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "train-car-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "第三節客車不同機車頭，英文美式 car；檢查舊 railway carriage 或 railcar 同義。"
+    },
+    {
+      "senseId": "grab pole:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "grab-pole-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 補直向固定桿，原 M 也可握吊環，C 本來明確。"
+    },
+    {
+      "senseId": "stop button:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "stop-button-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "物理按鈕對比停靠請求訊號，非扣車資、握桿或看圖。"
+    },
+    {
+      "senseId": "stop request:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "stop-request-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是通知司機下一站停靠的訊號，不是按鈕或車門警報；修較直譯的停靠請求。"
+    },
+    {
+      "senseId": "feeder route:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "feeder-route-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "替支線旅客接上幹線，不能假設所有快車一定不接駁，題幹用一般接駁。"
+    },
+    {
+      "senseId": "kiss and ride:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "kiss-and-ride-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "短暫接人後立即離開而不轉乘；兩題分別用設施名稱及 bay，連字變體勿再單獨收。"
+    },
+    {
+      "senseId": "bus rapid transit:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "bus-rapid-transit-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "公車用專用廊道和月台，不誤作輕軌；不泛稱所有系統必有全程專用道。"
+    },
+    {
+      "senseId": "schedule adherence:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "schedule-adherence-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "比對實際表定偏差、不是發車幾班或載客／車資；用時刻表遵循情況。"
+    },
+    {
+      "senseId": "timed transfer:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "timed-transfer-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "表定安排兩段銜接，而非無條件保證等車；不等同票務有效時限。"
+    },
+    {
+      "senseId": "schedule buffer:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "schedule-buffer-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "多留時間以吸收延誤，不是票價、路線，與 buffer 時間義若相同可合併。"
+    },
+    {
+      "senseId": "paratransit service:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "paratransit-service-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "是特定無障礙制式用法；資格條件是手冊情境而非各地法律。"
+    },
+    {
+      "senseId": "real-time arrivals:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "real-time-arrivals-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "即時車位動態推算不是公布班表；App 不能直接切換紙本，改表定檢視。"
+    },
+    {
+      "senseId": "connecting train:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "connecting-train-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "下一段同類列車不同於同車廂，轉乘列車更自然、不是固定接駁專線。"
+    },
+    {
+      "senseId": "service frequency:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "service-frequency-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "每小時增發頻率不同於行駛距離、票價或人次。"
+    },
+    {
+      "senseId": "journey planner:public-transit-and-commuting",
+      "batch": "1700",
+      "questionId": "journey-planner-public-transit-and-commuting-20261217-1700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "輸入起訖點比較步行與轉乘方案，與固定月台/驗票/付款憑證不同。"
+    },
+    {
+      "senseId": "microfiber cloth:household-cleaning",
+      "batch": "1730",
+      "questionId": "microfiber-cloth-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "細纖維柔軟方布，非鋼絲及刷毛"
+    },
+    {
+      "senseId": "damp cloth:household-cleaning",
+      "batch": "1730",
+      "questionId": "damp-cloth-household-cleaning-20261217-1730",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "damp + cloth 是可替換材質／物件的一般描述，應放 damp 的清潔例句。"
+    },
+    {
+      "senseId": "toilet brush:household-cleaning",
+      "batch": "1730",
+      "questionId": "toilet-brush-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長柄刷內緣，非馬桶以外用途的滾筒、衣架、畚斗"
+    },
+    {
+      "senseId": "rubber gloves:household-cleaning",
+      "batch": "1730",
+      "questionId": "rubber-gloves-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可完整包覆手指的橡膠材質與手腕佩戴物有別"
+    },
+    {
+      "senseId": "mop head:household-cleaning",
+      "batch": "1730",
+      "questionId": "mop-head-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拖把的接地擦拭件可換，非長柄"
+    },
+    {
+      "senseId": "soap scum:household-cleaning",
+      "batch": "1730",
+      "questionId": "soap-scum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "皂垢是硬水中礦物質與肥皂形成的沉積，與泥及蠟不同"
+    },
+    {
+      "senseId": "water stain:household-cleaning",
+      "batch": "1730",
+      "questionId": "water-stain-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水已乾仍有變色，非積水及油"
+    },
+    {
+      "senseId": "dust bunny:household-cleaning",
+      "batch": "1730",
+      "questionId": "dust-bunny-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "灰、毛與纖維團會被風吹出，異於固定漆斑"
+    },
+    {
+      "senseId": "window squeegee:household-cleaning",
+      "batch": "1730",
+      "questionId": "window-squeegee-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "玻璃刮條是寬平膠條，不是撢灰或窗扣"
+    },
+    {
+      "senseId": "cleaning caddy:household-cleaning",
+      "batch": "1730",
+      "questionId": "cleaning-caddy-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有提把、可一起搬動用品，與固定槽邊 sink caddy 不同"
+    },
+    {
+      "senseId": "scouring pad:household-cleaning",
+      "batch": "1730",
+      "questionId": "scouring-pad-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "平面粗纖維刷硬垢，強調刷洗非吸水"
+    },
+    {
+      "senseId": "grout brush:household-cleaning",
+      "batch": "1730",
+      "questionId": "grout-brush-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "刷頭進入磁磚窄縫，非大面積拖把或黏毛"
+    },
+    {
+      "senseId": "crevice tool:household-cleaning",
+      "batch": "1730",
+      "questionId": "crevice-tool-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "窄扁長頭伸進車門或家具旁，不是集塵杯"
+    },
+    {
+      "senseId": "upholstery attachment:household-cleaning",
+      "batch": "1730",
+      "questionId": "upholstery-attachment-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接觸布面的專用頭，與窄扁管嘴不同"
+    },
+    {
+      "senseId": "dust cup:household-cleaning",
+      "batch": "1730",
+      "questionId": "dust-cup-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無袋吸塵器內的硬式容器，不限制杯狀形狀"
+    },
+    {
+      "senseId": "brush roll:household-cleaning",
+      "batch": "1730",
+      "questionId": "brush-roll-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "刷毛圓柱會轉動，非有容積的杯或光滑輪軸"
+    },
+    {
+      "senseId": "elbow grease:household-cleaning",
+      "batch": "1730",
+      "questionId": "elbow-grease-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "徒手刷擦費力，不是字面上的油或清潔商品"
+    },
+    {
+      "senseId": "spick and span:household-cleaning",
+      "batch": "1730",
+      "questionId": "spick-and-span-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "極整潔但物件本身仍可能舊，兩題增加外觀線索"
+    },
+    {
+      "senseId": "cleaning bucket:household-cleaning",
+      "batch": "1730",
+      "questionId": "cleaning-bucket-household-cleaning-20261217-1730",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "cleaning + bucket 沒有獨特構造或功能，題目測普通水桶；放 bucket 例句。"
+    },
+    {
+      "senseId": "mop handle:household-cleaning",
+      "batch": "1730",
+      "questionId": "mop-handle-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "推動拖布的長桿，第二題明示頭部沒壞"
+    },
+    {
+      "senseId": "surface cleaner:household-cleaning",
+      "batch": "1730",
+      "questionId": "surface-cleaner-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "強調商品標示的硬表面用途、不涉及配方或使用建議"
+    },
+    {
+      "senseId": "scrub off:household-cleaning",
+      "batch": "1730",
+      "questionId": "scrub-off-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "靠刷擦移除附著髒物，不是遮掩或增亮"
+    },
+    {
+      "senseId": "robot vacuum:household-cleaning",
+      "batch": "1730",
+      "questionId": "robot-vacuum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可自行移動及回座，不需操作者拿吸頭"
+    },
+    {
+      "senseId": "stick vacuum:household-cleaning",
+      "batch": "1730",
+      "questionId": "stick-vacuum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長而窄的機身直接連地刷，第二題補可識別的結構"
+    },
+    {
+      "senseId": "handheld vacuum:household-cleaning",
+      "batch": "1730",
+      "questionId": "handheld-vacuum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整台可手持，不是只拿中央吸塵器配件"
+    },
+    {
+      "senseId": "bagless vacuum:household-cleaning",
+      "batch": "1730",
+      "questionId": "bagless-vacuum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可倒空硬式集塵容器，非更換袋"
+    },
+    {
+      "senseId": "wet-dry vacuum:household-cleaning",
+      "batch": "1730",
+      "questionId": "wet-dry-vacuum-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "乾碎屑與液體都能收，從型錄／清冊識別"
+    },
+    {
+      "senseId": "vacuum bag:household-cleaning",
+      "batch": "1730",
+      "questionId": "vacuum-bag-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "集塵袋裝在機內，非真空收納袋或集塵盒"
+    },
+    {
+      "senseId": "extension wand:household-cleaning",
+      "batch": "1730",
+      "questionId": "extension-wand-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "硬管連軟管與吸頭來伸長，非延長電源線"
+    },
+    {
+      "senseId": "feather duster:household-cleaning",
+      "batch": "1730",
+      "questionId": "feather-duster-household-cleaning-20261217-1730",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "保留先前 soft feather duster 既有羽毛撢子教學，這兩題同樣只測羽毛製撢頭，並無新義。"
+    },
+    {
+      "senseId": "pet hair remover:household-cleaning",
+      "batch": "1730",
+      "questionId": "pet-hair-remover-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清理物品上已掉落的寵物毛，不限定用刷子，也不是幫寵物剃毛"
+    },
+    {
+      "senseId": "limescale remover:household-cleaning",
+      "batch": "1730",
+      "questionId": "limescale-remover-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "商品標示目的是移除硬水礦物質沉積，不是增亮或衣物用"
+    },
+    {
+      "senseId": "keep house:household-cleaning",
+      "batch": "1730",
+      "questionId": "keep-house-household-cleaning-20261217-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長期打理家中雜務，不只是記帳或搬家"
+    },
+    {
+      "senseId": "litter mat:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "litter-mat-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "落砂墊在盆外接砂，不是盆內襯或貓砂鏟；若舊 litter-trapping mat 同用途不另開。"
+    },
+    {
+      "senseId": "long line:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "long-line-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是狗訓練用的超長牽繩，和一般短 lead 或活動隔欄不同；改領犬員攤開一條的翻譯。"
+    },
+    {
+      "senseId": "breakaway collar:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "breakaway-collar-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "受拉扣具能脫開，不是僅有追蹤吊牌或胸背帶；經模型示範，未稱一定保護動物。"
+    },
+    {
+      "senseId": "clicker training:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "clicker-training-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聲響用以標記動作，不同於籠內訓練目標；M 明確是響片發出的聲音。"
+    },
+    {
+      "senseId": "cat tunnel:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "cat-tunnel-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "供貓躲藏與雙向穿越的管狀玩具，與舊 play tunnel 供孩子和不通過的貓家具分開；若先前 pet tunnel 定義完全相同則併。"
+    },
+    {
+      "senseId": "house cat:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "house-cat-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "家養與野化之別，不等於一定只住室內；C 人名可採原文，不翻成主人的無花果。"
+    },
+    {
+      "senseId": "outdoor cat:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "outdoor-cat-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是會出去活動的有人照顧的貓，不一定長期無主；M 用 the 讓 a/an 不洩漏答案。"
+    },
+    {
+      "senseId": "working dog:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "working-dog-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "選項 toy dog 仍可能受訓做工作；兩題明確問職責分類而非體型。"
+    },
+    {
+      "senseId": "companion animal:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "companion-animal-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "角色是陪伴，非受訓做工作；M 改較自然的 companionship 搭配。"
+    },
+    {
+      "senseId": "pet barrier:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "pet-barrier-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相對門框安裝的 gate 更廣，車內亦可；C 不能只是重述 E 的載物區，換室內場景。"
+    },
+    {
+      "senseId": "crate cover:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "crate-cover-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "套在外側的罩布，不是籠墊；C 台灣語序自然。"
+    },
+    {
+      "senseId": "play dead:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "play-dead-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表演時裝成已死亡，非真的動物生理狀況。M 原 E 已是同梗犬側躺，換戲劇場景。"
+    },
+    {
+      "senseId": "give paw:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "give-paw-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "此為寵物口令，動作是伸前腳；與 shake/paw 指令同義如果舊教材也已教口令，應合併。"
+    },
+    {
+      "senseId": "litter liner:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "litter-liner-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "罩入砂盆內部承接砂，非盆外落砂墊。確認 litter-box liner 若已教同用品則合併。"
+    },
+    {
+      "senseId": "pet fountain:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "pet-fountain-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "循環水流供寵物喝，和飲水碗或餵食器不同；C 不稱可改善健康。"
+    },
+    {
+      "senseId": "gravity feeder:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "gravity-feeder-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "靠飼料隨重力補充，不依時程，與慢食碗/寵物飲水機分開。"
+    },
+    {
+      "senseId": "timed feeder:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "timed-feeder-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預定時刻出料，不依盤內深度自補；長例中譯修語序。"
+    },
+    {
+      "senseId": "cat grass:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "cat-grass-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "描述供貓啃的穀類幼草，非貓薄荷；不提供餵食健康建議。"
+    },
+    {
+      "senseId": "grooming mitt:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "grooming-mitt-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "戴在手上靠凸點接浮毛，不是一般隔熱手套。M 換寵物，避免與 E 狗背同動作。"
+    },
+    {
+      "senseId": "guard hair:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "guard-hair-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "外層護毛較粗長，不是內層底毛，句中只描述觀察樣品。"
+    },
+    {
+      "senseId": "marker word:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "marker-word-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "動作後用詞標示，不是指示先做；C 換單字與場景，避免複述 E 的目標和 yes。"
+    },
+    {
+      "senseId": "take a shine to:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "take-a-shine-to-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "口語迅速產生好感，不等於所有喜歡需要相互投緣；M 加親近動作排除本來躲鄰居。"
+    },
+    {
+      "senseId": "top dog:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "top-dog-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "口語主導者不必是公司所有者；兩個語境用能拍板限制。"
+    },
+    {
+      "senseId": "a dog in the manger:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "a-dog-in-the-manger-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用不到也拒人使用，與獨來獨往不同；E 避免把粗俗中文當預設翻譯。"
+    },
+    {
+      "senseId": "a shaggy dog story:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "a-shaggy-dog-story-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長鋪陳後故意沒包袱的笑話；不說『笑點卻只剩』，讓反高潮本身有笑效。"
+    },
+    {
+      "senseId": "curiosity killed the cat:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "curiosity-killed-the-cat-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "諺語提醒好奇可能惹事，不限偷看；C 由拆盒改追問他人私事，和 E 分開。"
+    },
+    {
+      "senseId": "play cat and mouse:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "play-cat-and-mouse-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不是合作或輪換，而是持續互相追逐試探；兩題除去 E 相同偵探和遊戲場景。"
+    },
+    {
+      "senseId": "like a cat on a hot tin roof:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "like-a-cat-on-a-hot-tin-roof-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "每個填完情境與舊 EN 自己的例句共用的 8-gram 只有完整固定詞組。M 從同樣等結果踱步改演講前沒辦法坐，C 等門鈴保留；再驗沒有跨邊界重句。；再排除八詞連續重疊，保留題號、答案及選項排列。"
+    },
+    {
+      "senseId": "have kittens:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "have-kittens-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式口語急壞；C 舞台樣例以急得走動排除也可能將問題一笑置之。"
+    },
+    {
+      "senseId": "not enough room to swing a cat:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "not-enough-room-to-swing-a-cat-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "狹小到轉不開，不是真的對動物；原 C 單靠桌間空隙也可光線不夠，明確無法側身。；再排除八詞連續重疊，保留題號、答案及選項排列。"
+    },
+    {
+      "senseId": "purr like a kitten:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "purr-like-a-kitten-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "機器運轉安靜平穩，不是真的貓；M 改重現實際運轉，非音訊修復後的錯覺。"
+    },
+    {
+      "senseId": "one-trick pony:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "one-trick-pony-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "人或裝置只會一項本事；不必字面馬戲團小馬，也不等於人氣或黑馬。"
+    },
+    {
+      "senseId": "go to the dogs:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "go-to-the-dogs-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "明顯每況愈下、功能停擺，非恢復、領先、改善。"
+    },
+    {
+      "senseId": "dog paddle:pets-and-animal-expressions",
+      "batch": "1800",
+      "questionId": "dog-paddle-pets-and-animal-expressions-20261217-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是整段短幅划水，不是仰式或池邊回轉；C 採更自然 did the dog paddle，不對游泳安全作任何保証。"
+    },
+    {
+      "senseId": "broadly speaking:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "broadly-speaking-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說話人先概述整體；既有 in broad terms 著重不講細節的描述方式，教材分別示範句首／插入語與動詞後搭配。"
+    },
+    {
+      "senseId": "roughly speaking:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "roughly-speaking-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "放在估算前，give or take 通常放在數量後補充浮動範圍；不是精確值、比較或履行承諾。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "state the obvious:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "state-the-obvious-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說明講出明擺著的事，不是更新消息、換題或保密。"
+    },
+    {
+      "senseId": "verbal tic:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "verbal-tic-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定比喻義的不自覺口頭禪；不把刻意標語、簽名或暱稱納入。"
+    },
+    {
+      "senseId": "filler word:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "filler-word-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "填補說話停頓而非指出說話者特有的固定語詞習慣；排除術語、名稱、收尾。"
+    },
+    {
+      "senseId": "word salad:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "word-salad-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "口語動作，熟人隨興消磨時間，比社交寒暄 small talk 更不拘方式；不是解決爭執、演說或表決。"
+    },
+    {
+      "senseId": "shoot the breeze:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "shoot-the-breeze-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直問具體疑點且可能讓對方不舒服，不等於問候、泛泛評論或天氣消息。"
+    },
+    {
+      "senseId": "pointed question:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "pointed-question-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重寫兩題，後句明示不是玩笑且是真心話，排除原題 just kidding／as a joke 的敘述轉折歧義。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "in all seriousness:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "in-all-seriousness-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把本人意思講清楚，非保持安靜、轉移話題或刻意含糊；修正英文泛指反身代詞視角。"
+    },
+    {
+      "senseId": "make oneself clear:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "make-oneself-clear-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "很快理解而非立即反對；並不描述生理聽力。"
+    },
+    {
+      "senseId": "quick on the uptake:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "quick-on-the-uptake-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "領會速度慢而非聽力；補語氣提醒，保留與 quick on the uptake 的反義對照。"
+    },
+    {
+      "senseId": "slow on the uptake:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "slow-on-the-uptake-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專注聽每句話，不以眼神本身代替聽覺；兩種有人稱／無人稱形式。"
+    },
+    {
+      "senseId": "hang on every word:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "hang-on-every-word-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留作可插在句中、也可置於句末的插入語；與舊 it goes without saying that + 子句的句型不同。不是意外、假設或猜測。"
+    },
+    {
+      "senseId": "needless to say:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "needless-to-say-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短例句加入已提到的前文；順勢另問相關問題，不是改述、離題或總結。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "speaking of which:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "speaking-of-which-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "親暱稱呼而不是正式職銜、法律條件或辱罵；保留英中例句成對。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "terms of endearment:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "terms-of-endearment-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只顧說而不給對方回話，不同於既有 talk over someone 指對方已在說話時蓋過其聲音；改為雙向對話示範。"
+    },
+    {
+      "senseId": "talk at someone:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "talk-at-someone-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是意外透露，不同於未限定意外的 spill the beans；不是發布更正、刻意發布消息或忍住不笑。"
+    },
+    {
+      "senseId": "let something slip:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "let-something-slip-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把正在形成的想法說出來，較 out loud 單指出聲更具體；不等於照稿、背稿或定案。"
+    },
+    {
+      "senseId": "think out loud:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "think-out-loud-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "趁對方停頓把句尾接完，不是從頭重述、改話題或請對方釐清。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "finish someone's sentence:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "finish-someone-s-sentence-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自行組織答案，不限指定選項；訪談題不是算術或點名。"
+    },
+    {
+      "senseId": "open-ended question:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "open-ended-question-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只能從給定答案選擇；補 closed-ended question 為同卡的變體，不另加卡。；保留原始選項標示及排序。"
+    },
+    {
+      "senseId": "closed question:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "closed-question-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用問句達到強調效果而非真的索取回答；翻譯用自然的「反問」，不等於點名、表決或索取姓名。"
+    },
+    {
+      "senseId": "rhetorical question:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "rhetorical-question-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留當面說的強硬語氣，顯示所有格可以變換，不要透過群組、藏著不說或請人代傳。"
+    },
+    {
+      "senseId": "say it to my face:conversation-and-communication",
+      "batch": "1830",
+      "questionId": "say-it-to-my-face-conversation-and-communication-20261217-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已逐項審核語境與用法；保留原始選項標示及排序。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 143,
+  "accepted": 138,
+  "hold": 5,
+  "amended": 89,
+  "tiers": {
+    "beginner": 45,
+    "advanced": 47,
+    "intermediate": 46
+  },
+  "totals": {
+    "senses": 25597,
+    "heads": 22474,
+    "questions": 51682
+  }
+}
