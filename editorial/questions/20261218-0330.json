@@ -1,0 +1,290 @@
+[
+  {
+    "id": "make-change-cash-and-receipts-20261218-0330",
+    "senseId": "make change:cash-and-receipts",
+    "meaning": {
+      "sentence": "To ___ at a checkout is to give the customer smaller denominations for the amount they are owed back.",
+      "translation": "結帳時找錢，就是把該退給顧客的金額用較小面額交還。",
+      "reason": "本題用法：找錢；用較小面額湊出要找回的金額。其他選項：print a receipt：收據是交易紀錄，不退回差額；ring up a sale：登錄不是交還零錢；refuse a payment：拒收不是收款後找回差額。"
+    },
+    "cloze": {
+      "sentence": "At the bake sale, I could ___ for a customer who gave me ten dollars for a six-dollar pie because I still had four ones.",
+      "translation": "義賣時，有顧客拿十元買六元的派；我還有四張一元鈔，所以找得出錢。",
+      "reason": "本題用法：找錢；用較小面額湊出要找回的金額。其他選項：print a receipt：四張一元是要找回的四元，不是收據；ring up a sale：有小鈔並非為了輸入交易；refuse a payment：顧客的十元沒有被拒收。"
+    },
+    "other": [
+      [
+        "print a receipt",
+        "印收據"
+      ],
+      [
+        "ring up a sale",
+        "把交易登錄進收銀機"
+      ],
+      [
+        "refuse a payment",
+        "拒收付款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "count-back-change-cash-and-receipts-20261218-0330",
+    "senseId": "count back change:cash-and-receipts",
+    "meaning": {
+      "sentence": "To ___ is to give back money while counting upward from the price to the amount handed over.",
+      "translation": "從應付金額開始，邊交還找零邊數到實收金額，就是逐步數找零。",
+      "reason": "本題用法：由應付金額逐步數到實收金額來找錢。其他選項：write down the price：只記錄價格，沒有往上數找零；check the receipt：檢核單據，不逐次交還找零；round the total：調整應付總額，不等於數差額。"
+    },
+    "cloze": {
+      "sentence": "At the pretend shop, the student chose to ___: she started at the eight-dollar price and said “nine, ten” as she handed back two dollar coins.",
+      "translation": "在教室的模擬商店裡，學生從八元的售價往上數，交還兩枚一元硬幣時依序說「九、十」，用這種方式找零。",
+      "reason": "本題用法：由應付金額逐步數到實收金額來找錢。其他選項：write down the price：不是寫原價，而是邊說數字邊給硬幣；check the receipt：沒在查閱收據；round the total：到達原實付金額，不是四捨五入應付額。"
+    },
+    "other": [
+      [
+        "write down the price",
+        "寫下價格"
+      ],
+      [
+        "check the receipt",
+        "核對收據"
+      ],
+      [
+        "round the total",
+        "調整總額尾數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "payee-line-cash-and-receipts-20261218-0330",
+    "senseId": "payee line:cash-and-receipts",
+    "meaning": {
+      "sentence": "The ___ on a check shows the name of the person or organization the payment is for.",
+      "translation": "支票上的收款人欄寫著這筆款項要付給哪位個人或哪個機構。",
+      "reason": "本題用法：收款人欄；支票上填收款人名稱的一行。其他選項：date line：填日期，不是收款方；signature line：由開票人簽署，不寫收款者；memo line：寫用途，不決定收款人。"
+    },
+    "cloze": {
+      "sentence": "In the sample check for the school play, the library's name appeared on the ___ immediately after “Pay to the order of.”",
+      "translation": "學校戲劇道具的支票樣本中，圖書館名稱寫在「支付給」字樣後面的收款人欄。",
+      "reason": "本題用法：收款人欄；支票上填收款人名稱的一行。其他選項：date line：圖書館名稱不是日期；signature line：「支付給」後面不是開票人簽名；memo line：這一行列的是付款對象，不是用途。"
+    },
+    "other": [
+      [
+        "date line",
+        "日期欄"
+      ],
+      [
+        "signature line",
+        "簽名欄"
+      ],
+      [
+        "memo line",
+        "備註欄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "cash-rounding-cash-and-receipts-20261218-0330",
+    "senseId": "cash rounding:cash-and-receipts",
+    "meaning": {
+      "sentence": "___ adjusts a purchase total to an amount payable using the available cash denominations.",
+      "translation": "現金尾數調整是把購物總額約成可用現金面額付清的金額。",
+      "reason": "本題用法：現金尾數調整；將總額約成最接近、可用現金面額支付的金額。其他選項：loyalty discount：因會員資格減價，不是因現金面額；sales tax：加計稅款，不是現金尾數調整；split payment：拆分付款，不是調整應付尾數。"
+    },
+    "cloze": {
+      "sentence": "In the classroom checkout exercise, the cash total moved from $3.02 to $3.00 because the smallest coin in the model was five cents; the teacher called this ___.",
+      "translation": "在教室結帳練習中，因為模擬硬幣最小是五分，現金總額從三元零二分調為三元；老師稱這是現金尾數調整。",
+      "reason": "本題用法：現金尾數調整；將總額約成最接近、可用現金面額支付的金額。其他選項：loyalty discount：題目只因五分是最小幣值，不靠會員資格；sales tax：兩分差額是為了能用硬幣付清，不是加稅；split payment：仍是單筆付款，只有總金額尾數改變。"
+    },
+    "other": [
+      [
+        "loyalty discount",
+        "會員折扣"
+      ],
+      [
+        "sales tax",
+        "銷售稅"
+      ],
+      [
+        "split payment",
+        "分開付款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "coin-sorter-cash-and-receipts-20261218-0330",
+    "senseId": "coin sorter:cash-and-receipts",
+    "meaning": {
+      "sentence": "The ___ separated the mixed coins into different trays according to their denominations.",
+      "translation": "硬幣分類機把混在一起的硬幣按面額分到不同托盤。",
+      "reason": "本題用法：「coin sorter」表示「硬幣分類機；依面額把硬幣分到不同格的機器」。其他選項：coin purse：錢包裝硬幣，不依面額自動分類；receipt printer：印表機出紙，不把硬幣移到各格；cash drawer：抽屜只收納，題意說機器把硬幣分開。"
+    },
+    "cloze": {
+      "sentence": "After the fair, workers poured the loose coins into the ___ and watched quarters and dimes emerge in separate bins.",
+      "translation": "市集結束後，工作人員把散裝硬幣倒進硬幣分類機，看著二十五分和十分硬幣分別落入不同格。",
+      "reason": "本題用法：「coin sorter」表示「硬幣分類機；依面額把硬幣分到不同格的機器」。其他選項：coin purse：零錢包沒有把兩種硬幣分別送出來的機構；receipt printer：題目投入硬幣，並不是印紙本收據；cash drawer：現金抽屜可以用格子存放，不能靠機器將混合硬幣分出。"
+    },
+    "other": [
+      [
+        "coin purse",
+        "零錢包"
+      ],
+      [
+        "receipt printer",
+        "收據印表機"
+      ],
+      [
+        "cash drawer",
+        "收銀抽屜"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "cash-box-cash-and-receipts-20261218-0330",
+    "senseId": "cash box:cash-and-receipts",
+    "meaning": {
+      "sentence": "The ticket sellers locked the day's notes and coins in a portable metal ___ after closing.",
+      "translation": "收攤後，售票人員把當天的鈔票和硬幣鎖進可攜式金屬現金箱。",
+      "reason": "本題用法：「cash box」表示「現金箱；用來收放現金的小箱子」。其他選項：receipt folder：收據夾存文件，不是鎖現金的金屬箱；coin sorter：硬幣分類機分類，不是用來鎖鈔票硬幣；price board：看板顯示售價，沒有上鎖收錢的空間。"
+    },
+    "cloze": {
+      "sentence": "At the charity booth, the organizer lifted the lid of the ___ to put away a roll of coins and a stack of bills.",
+      "translation": "慈善攤位的主辦人掀開現金箱的蓋子，把一卷硬幣和一疊鈔票放進去。",
+      "reason": "本題用法：「cash box」表示「現金箱；用來收放現金的小箱子」。其他選項：receipt folder：題目放的是現金，不是把收據夾起來；coin sorter：有掀蓋放入鈔票和捲好的硬幣，不是在把散幣分類；price board：價目看板不裝鈔票硬幣。"
+    },
+    "other": [
+      [
+        "receipt folder",
+        "收據夾"
+      ],
+      [
+        "coin sorter",
+        "硬幣分類機"
+      ],
+      [
+        "price board",
+        "價目看板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "change-jar-cash-and-receipts-20261218-0330",
+    "senseId": "change jar:cash-and-receipts",
+    "meaning": {
+      "sentence": "Every evening, Kai dropped the loose coins from his pockets into the glass ___ on the shelf.",
+      "translation": "每天晚上，凱都把口袋裡的散幣丟進架上的玻璃零錢罐。",
+      "reason": "本題用法：「change jar」表示「零錢罐」。其他選項：bill clip：鈔票夾不收集散放硬幣；receipt envelope：信封用來收收據，不是玻璃容器；coin wrapper：包裝硬幣的紙是固定數量包成一捲，不是架上罐子。"
+    },
+    "cloze": {
+      "sentence": "The clear ___ beside the kitchen calendar was almost full of small coins saved from shopping.",
+      "translation": "廚房月曆旁透明的零錢罐，快裝滿購物後存下的小硬幣了。",
+      "reason": "本題用法：「change jar」表示「零錢罐」。其他選項：bill clip：罐裡的是硬幣，不是可夾緊的紙鈔；receipt envelope：罐子不是用來放購物收據；coin wrapper：透明容器收攏各種零錢，不是同額硬幣的紙卷。"
+    },
+    "other": [
+      [
+        "bill clip",
+        "紙鈔夾"
+      ],
+      [
+        "receipt envelope",
+        "收據信封"
+      ],
+      [
+        "coin wrapper",
+        "硬幣包裝紙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "amount-tendered-cash-and-receipts-20261218-0330",
+    "senseId": "amount tendered:cash-and-receipts",
+    "meaning": {
+      "sentence": "The register recorded $20 as the ___ because that's what Eli handed over before receiving $3 in change.",
+      "translation": "因為伊萊找零三元前先交了二十元，收銀機就把二十元記為顧客交付款額。",
+      "reason": "本題用法：「amount tendered」表示「顧客交付款額；找零前顧客交給收款方的金額」。其他選項：purchase total：購物總額是十七元，不是交出的二十元；change due：應找零額是三元；cash overage：題目描述一筆交易付款，不是盤點超出帳面的差額。"
+    },
+    "cloze": {
+      "sentence": "On the receipt, the ___ was $50, although the purchase cost only $42 and the cashier returned $8.",
+      "translation": "收據上的顧客交付款額是五十元，但購物只花四十二元，店員找回八元。",
+      "reason": "本題用法：「amount tendered」表示「顧客交付款額；找零前顧客交給收款方的金額」。其他選項：purchase total：購物總額是四十二元；change due：找回的是八元，不是五十元；cash overage：這裡有正常找零，沒有現金盤點溢收。"
+    },
+    "other": [
+      [
+        "purchase total",
+        "購物總額"
+      ],
+      [
+        "change due",
+        "應找零額"
+      ],
+      [
+        "cash overage",
+        "現金溢收"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  },
+  {
+    "id": "cash-overage-cash-and-receipts-20261218-0330",
+    "senseId": "cash overage:cash-and-receipts",
+    "meaning": {
+      "sentence": "The drawer held $102 while the register expected $100, so the cashier noted a $2 ___.",
+      "translation": "錢櫃裡有一百零二元，收銀紀錄原應有一百元，因此收銀員記下一筆兩元的現金溢收。",
+      "reason": "本題用法：「cash overage」表示「現金溢收；盤點時實際現金比帳面金額多出的差額」。其他選項：cash shortage：實收現金比預期多，不是少；sales total：兩元是差額，不是總銷售額；price reduction：兩元並非商品減價。"
+    },
+    "cloze": {
+      "sentence": "At closing, the report showed a ___ because the counted notes and coins added up to more than the system's expected cash figure.",
+      "translation": "打烊時，盤點發現鈔票與硬幣加起來比系統預期的現金多，報表便顯示現金溢收。",
+      "reason": "本題用法：「cash overage」表示「現金溢收；盤點時實際現金比帳面金額多出的差額」。其他選項：cash shortage：盤點較多，與短少相反；sales total：這裡比較現金實際與帳面兩數，不統計全部銷售；price reduction：差異是盤點所得，沒有改商品價格。"
+    },
+    "other": [
+      [
+        "cash shortage",
+        "現金短少"
+      ],
+      [
+        "sales total",
+        "銷售總額"
+      ],
+      [
+        "price reduction",
+        "降價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d0c9366968c32e56d092cf6fa16571665ed88479"
+    }
+  }
+]
