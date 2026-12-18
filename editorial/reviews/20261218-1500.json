@@ -1,0 +1,448 @@
+{
+  "base": "3efe5ec5cb22ece841ca6fd40b6806be4855f91c",
+  "freeze": "2026-12-18T15:00:00Z",
+  "counts": [
+    {
+      "batch": "1300",
+      "entryCommit": "75646603578c6ebe3aa850e1a0ebef2e45c36e67",
+      "questionCommit": "e02f5b8a1df33b75ddda501b62fec22b0941869b",
+      "questionRange": [
+        0,
+        12
+      ],
+      "entrySHA256": "881624d8082e24caf94752ac4801616ae890f34b5f559e1b2de12212c1b9c3e2",
+      "questionSHA256": "27848a2289063f43b6c40d94b84b64fb1e6121efac8feab2b2b0f4cc6c105779",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1500-01.json",
+        "editorial/questions/qa-approved-20261218-1500-01.json"
+      ]
+    },
+    {
+      "batch": "1330",
+      "entryCommit": "9cccc2a42fbfc51c073b8757211267a9ddaf7b52",
+      "questionCommit": "bb79ed18a8e72a0eb1cb500f0508656519547830",
+      "questionRange": [
+        0,
+        6
+      ],
+      "entrySHA256": "bead6d81beea8a62bf13e83bf67fb0eac7a1d148cc6b7e9b1db59efe60546fd5",
+      "questionSHA256": "7d5f175dbaa9e66dd740ffd2db233a5658909e8b00845811d3a3002db976f0e1",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1500-02.json",
+        "editorial/questions/qa-approved-20261218-1500-02.json"
+      ]
+    },
+    {
+      "batch": "1400",
+      "entryCommit": "19ca32f12b2183b26655d24b3fabfa4e97873a97",
+      "questionCommit": "d3558c3e9a1e02758a29c3f2dba917871dd8fcbb",
+      "questionRange": [
+        0,
+        12
+      ],
+      "entrySHA256": "a533f3b259f2644dc25d2d8ce204f6207f2e16eab1bbdbe0a300d2643f6e811d",
+      "questionSHA256": "9f0845e5ee5ca06529f2c76944de1ce80e20fde95a3ae5042d9bf8fd9228d1c6",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1500-03.json",
+        "editorial/questions/qa-approved-20261218-1500-03.json"
+      ]
+    },
+    {
+      "batch": "1430",
+      "entryCommit": "c496fd39d740e73d2516f9c4994fa1776c815249",
+      "questionCommit": "3876a444e4383b77aefb861c0038e44040dfe1c5",
+      "questionRange": [
+        0,
+        9
+      ],
+      "entrySHA256": "e91e72e4b79c0f0ed0a6848e6f515a8aaaed68b9d9789fb4c477dcee1378ace0",
+      "questionSHA256": "76e9a7deda368bd9e59d9cb661424db770ad5d5f2b4c95f5150e7d1ff221ea86",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1500-04.json",
+        "editorial/questions/qa-approved-20261218-1500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "cheese counter:dairy",
+      "batch": "1300",
+      "questionId": "cheese-counter-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有人按份量切起司的販售櫃位，非冷凍櫃、蔬果區及結帳處。"
+    },
+    {
+      "senseId": "cheese wheel:dairy",
+      "batch": "1300",
+      "questionId": "cheese-wheel-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "完整圓輪，不是薄片、外皮或容器。"
+    },
+    {
+      "senseId": "cheese rind:dairy",
+      "batch": "1300",
+      "questionId": "cheese-rind-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "包覆內部的皮，不是整輪、價格貼紙或盛裝板；避免生硬的內部膏體。"
+    },
+    {
+      "senseId": "washed rind:dairy",
+      "batch": "1300",
+      "questionId": "washed-rind-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在熟成期間反覆擦拭，非上蠟、包裝紙或內部；不限定液體只能是鹽水。"
+    },
+    {
+      "senseId": "bloomy rind:dairy",
+      "batch": "1300",
+      "questionId": "bloomy-rind-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由黴菌形成白色表面，非鹽殼、貼紙及薄膜，不涉及可食安全。"
+    },
+    {
+      "senseId": "cream cheese:dairy",
+      "batch": "1300",
+      "questionId": "cream-cheese-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以均勻滑順抹開排除帶顆粒的茅屋乳酪、刨絲與切片；不假定人會壓碎凝乳。"
+    },
+    {
+      "senseId": "cottage cheese:dairy",
+      "batch": "1300",
+      "questionId": "cottage-cheese-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "新鮮、鬆散柔軟凝乳顆粒，不是平滑抹醬、切片或硬起司碎。"
+    },
+    {
+      "senseId": "blue cheese:dairy",
+      "batch": "1300",
+      "questionId": "blue-cheese-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "切開能看到內部藍綠紋，區別表面白黴、優格或起司條纖維。"
+    },
+    {
+      "senseId": "string cheese:dairy",
+      "batch": "1300",
+      "questionId": "string-cheese-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可沿長向撕成絲，不只是長條形，也非零碎凝塊或抹醬。"
+    },
+    {
+      "senseId": "cheese curds:dairy",
+      "batch": "1300",
+      "questionId": "cheese-curds-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一塊塊凝固物與液態乳清形成對比，並非奶油切片或可剝絲長條。"
+    },
+    {
+      "senseId": "cultured butter:dairy",
+      "batch": "1300",
+      "questionId": "cultured-butter-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特點是鮮奶油先經乳酸發酵；sweet cream butter 不表示奶油加糖。"
+    },
+    {
+      "senseId": "clotted cream:dairy",
+      "batch": "1300",
+      "questionId": "clotted-cream-dairy-20261218-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "司康常見搭配的厚實凝脂，非打發、牛奶或奶油糖霜，不斷言只能在英國製作。"
+    },
+    {
+      "senseId": "star projector:observatory",
+      "batch": "1330",
+      "questionId": "star-projector-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Projects a simulated pattern onto a physical surface, does not observe real stars; second example now differentiates setup from effect."
+    },
+    {
+      "senseId": "ecliptic plane:observatory",
+      "batch": "1330",
+      "questionId": "ecliptic-plane-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Orbital plane as ideal geometry, not sky's line, equatorial plane, rotation axis or source of one mandatory display color."
+    },
+    {
+      "senseId": "focus knob:observatory",
+      "batch": "1330",
+      "questionId": "focus-knob-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Turnable focusing control, not image-forming lens or aperture in building; neutral phrasing excludes adjustable-objective ambiguity."
+    },
+    {
+      "senseId": "objective lens:observatory",
+      "batch": "1330",
+      "questionId": "objective-lens-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Context explicitly refractor then microscope to test same objective-lens role across instruments, not a separate telescope-only sense or every objective including mirrors."
+    },
+    {
+      "senseId": "eye relief:observatory",
+      "batch": "1330",
+      "questionId": "eye-relief-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Eye-to-eyepiece distance for full field, not small field size. Cloze identifies axial distance and fixes spacing rather than treating a narrow field as equivalent."
+    },
+    {
+      "senseId": "dome slit:observatory",
+      "batch": "1330",
+      "questionId": "dome-slit-observatory-20261218-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Long observatory roof opening rather than telescope-mounted optics or roof beam, no declaration all domes rotate."
+    },
+    {
+      "senseId": "food truck:food-counter",
+      "batch": "1400",
+      "questionId": "food-truck-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "可自行開走的道路車輛，側窗出餐，非手推攤車、家具或室內場地。"
+    },
+    {
+      "senseId": "food cart:food-counter",
+      "batch": "1400",
+      "questionId": "food-cart-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "攤商用手推、以層板陳列販售，非可駕駛餐車；修『從最上層賣』。"
+    },
+    {
+      "senseId": "street food:food-counter",
+      "batch": "1400",
+      "questionId": "street-food-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "街邊現買小吃，不是客房餐、自備餐或精緻餐飲；長例中文去重。"
+    },
+    {
+      "senseId": "night market:food-counter",
+      "batch": "1400",
+      "questionId": "night-market-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "各店家入夜後成排擺攤，不是早餐店、售票或倉庫；不把戶外當必要條件。"
+    },
+    {
+      "senseId": "order buzzer:food-counter",
+      "batch": "1400",
+      "questionId": "order-buzzer-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "顧客暫拿、閃燈震動提醒領餐、交還裝置，與收據或看板不同；追查餐廳呼叫器 alias。"
+    },
+    {
+      "senseId": "pickup window:food-counter",
+      "batch": "1400",
+      "questionId": "pickup-window-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指定領已點餐點的實體窗口，非點餐付款的窗口；不泛稱所有 pickup window 都限餐飲，亦非時間區間。"
+    },
+    {
+      "senseId": "condiment station:food-counter",
+      "batch": "1400",
+      "questionId": "condiment-station-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "醬料專區仍可能與沙拉吧共站；M/C 補已點餐及不供沙拉的語境。"
+    },
+    {
+      "senseId": "salad bar:food-counter",
+      "batch": "1400",
+      "questionId": "salad-bar-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "客人自行挑多種葉菜組成沙拉，而不是自取佐醬／退盤／付款。"
+    },
+    {
+      "senseId": "sneeze guard:food-counter",
+      "batch": "1400",
+      "questionId": "sneeze-guard-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "透明隔板隔開人和敞開餐盤，不是看板、桌巾或退盤站。"
+    },
+    {
+      "senseId": "steam table:food-counter",
+      "batch": "1400",
+      "questionId": "steam-table-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "熱水槽替上層餐盤保溫，不是炭火烹調、普通盤架或沙拉自助架。"
+    },
+    {
+      "senseId": "tray return:food-counter",
+      "batch": "1400",
+      "questionId": "tray-return-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "交回用完托盤而非領餐，修中文重複。"
+    },
+    {
+      "senseId": "combo meal:food-counter",
+      "batch": "1400",
+      "questionId": "combo-meal-food-counter-20261218-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "櫃檯將主餐、配餐和飲料用單一價格打包，非逐道固定菜單套餐；C 保留英文及補自然中譯。"
+    },
+    {
+      "senseId": "floor tom:drums",
+      "batch": "1430",
+      "questionId": "floor-tom-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "通常置於鼓手旁、鼓身較深且音高較低；以有腳的具體鼓組為例，不排除懸掛式。"
+    },
+    {
+      "senseId": "rack tom:drums",
+      "batch": "1430",
+      "questionId": "rack-tom-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聚焦托架或鼓架上的通鼓；兩題先認架位，再用整套鼓中的相對音高輔助辨識。"
+    },
+    {
+      "senseId": "drum shell:drums",
+      "batch": "1430",
+      "questionId": "drum-shell-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "硬質筒身支撐鼓皮，非張力螺桿、鼓棒或鼓皮。"
+    },
+    {
+      "senseId": "batter head:drums",
+      "batch": "1430",
+      "questionId": "batter-head-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按受擊功能定義，不硬性說一定朝上；與舊泛稱 drum head 的範圍不同。"
+    },
+    {
+      "senseId": "resonant head:drums",
+      "batch": "1430",
+      "questionId": "resonant-head-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對側鼓皮不受直接敲擊而振動；與打擊面和舊鼓皮總稱區分。"
+    },
+    {
+      "senseId": "drum brushes:drums",
+      "batch": "1430",
+      "questionId": "drum-brushes-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "細絲刷頭和沙沙聲為辨識線索，不暗示所有刷絲都由金屬做成。 Drum key 採臺灣常用「鼓鎖」，在選項標明調音用途。"
+    },
+    {
+      "senseId": "bass drum pedal:drums",
+      "batch": "1430",
+      "questionId": "bass-drum-pedal-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用腳帶動槌頭敲大鼓，而非用踏板控制鈸的開合。"
+    },
+    {
+      "senseId": "hi-hat pedal:drums",
+      "batch": "1430",
+      "questionId": "hi-hat-pedal-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一面辨認踩下使兩片合攏，另一面辨認鬆開形成空隙；非一般支架。 Drum key 採臺灣常用「鼓鎖」，在選項標明調音用途。"
+    },
+    {
+      "senseId": "rim shot:drums",
+      "batch": "1430",
+      "questionId": "rim-shot-drums-20261218-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鼓棒一擊同時接觸鼓皮、鼓框，與只敲鼓框不同；rimshot 拼法留同卡。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "plain yogurt:dairy",
+      "reason": "Old certified plain:without-added-flavor explicitly teaches plain yogurt in pattern and both examples (E20261209-0644/QA20261210-0100)."
+    },
+    {
+      "senseId": "milk carton:dairy",
+      "reason": "Old six-bank study enrichment carton explicitly teaches milk carton and has the unfolding/pouring milk paperboard example."
+    },
+    {
+      "senseId": "cheese grater:dairy",
+      "reason": "Transparent same-purpose tool wrapper: old grater is already glossed 刨絲器 in bank options, and approved box grater:table-and-kitchen explicitly teaches shredding cheese (E20261217-1044/QA20261217-1300-01)."
+    },
+    {
+      "senseId": "star wheel:observatory",
+      "reason": "Same rotating date/time sky chart as planisphere:main in E20261211-2244."
+    },
+    {
+      "senseId": "planetarium show:observatory",
+      "reason": "Transparent show wrapper already introduced in approved planetarium (QA20261211-0500; E20261211-0344), whose EN/TW example explicitly books a planetarium show to see winter star patterns."
+    },
+    {
+      "senseId": "last order:food-counter",
+      "reason": "Same service cutoff as approved last orders:final-orders-before-service-ends in QA20261212-1100 (E0844), singular/plural only."
+    },
+    {
+      "senseId": "order ahead:food-counter",
+      "reason": "Earlier preorder a meal:order-food-before-arrival-or-service (E20261212-0844) explicitly covers café lunch ordered before arrival; same taught behavior."
+    },
+    {
+      "senseId": "drum roll:drums",
+      "reason": "Already explicitly taught as a drum roll in the pattern and envelope-opening example of roll:low-continuous-rumbling-sound (E20261209-0914, QA20261210-0300)."
+    },
+    {
+      "senseId": "drum solo:drums",
+      "reason": "Transparent choice of instrument for an already taught solo: drum solo occurs in the approved string section:rehearsal-and-performance study example and historical bank question; previous solo break/trade solos teach the music concept."
+    },
+    {
+      "senseId": "drum riser:drums",
+      "reason": "Transparent instrument-specific use of stage riser:platform-used-to-raise-part-of-a-stage (E20261214-1944/QA20261214-2100-2000), whose examples explicitly raise an instrument (piano) or raise performers into view; no additional physical distinctions in E1414."
+    }
+  ],
+  "intake": 39,
+  "accepted": 39,
+  "hold": 0,
+  "amended": 34,
+  "tiers": {
+    "beginner": 11,
+    "intermediate": 15,
+    "advanced": 13
+  },
+  "totals": {
+    "senses": 26108,
+    "heads": 22985,
+    "questions": 52704
+  }
+}
