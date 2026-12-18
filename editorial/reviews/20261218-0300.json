@@ -1,0 +1,528 @@
+{
+  "base": "e5b338d380e639bc3edc59dff34b80907107cd30",
+  "freeze": "2026-12-18T03:00:00Z",
+  "counts": [
+    {
+      "batch": "0100",
+      "entryCommit": "e8b2c9b4db88382ccb51e8bfade3b108838e8573",
+      "questionCommit": "1392f5656c98cf37838245e475e3ee328123724a",
+      "entrySHA256": "93da45c08d7e8ac25e2f5917f016714e9c93294361aef2779a2a56987c674f04",
+      "questionSHA256": "83a774e886b4a1e60beda38ae82eeb2b6cb156250229d20de6258b4b43801c52",
+      "intake": 18,
+      "accepted": 17,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0300-01.json",
+        "editorial/questions/qa-approved-20261218-0300-01.json"
+      ]
+    },
+    {
+      "batch": "0130",
+      "entryCommit": "c000ed18a3bdbde3bea2b4c6b67a98a7f3ba1f26",
+      "questionCommit": "26288da06bb56867cf8ac45eec6d93b5cf194e64",
+      "entrySHA256": "0395c30372be02651c8440715a1896960245d084575e1244ed0e20e4b03c295d",
+      "questionSHA256": "044b70f5f56b4ddaec8d66fd713034edb82acebf4a413805e606acc918beee5d",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0300-02.json",
+        "editorial/questions/qa-approved-20261218-0300-02.json"
+      ]
+    },
+    {
+      "batch": "0200",
+      "entryCommit": "c822be6cc1217b0ab2d32af9f26d13df89807e4a",
+      "questionCommit": "f69c6fa3e76d2a887943c4efd06ae8aab6b546e3",
+      "entrySHA256": "0ea5253b4dc2aa23c9c1b6aa121f287bf98003585c265bf448e0226c68cb1734",
+      "questionSHA256": "fc4da29feb5ddc6a0d03c65f99dd5245ece95faca3b5245cb3fa2c3e72863c80",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0300-03.json",
+        "editorial/questions/qa-approved-20261218-0300-03.json"
+      ]
+    },
+    {
+      "batch": "0230",
+      "entryCommit": "bb0ef5690aa2efedea842d6de502ea84fd995b26",
+      "questionCommit": "b1462ec4579ade7c3d11ff87e2cb8c60598c17aa",
+      "entrySHA256": "681131e78f17f2e7347f05edd7bae8059034dbdcc0c26495cd9d37278b954b98",
+      "questionSHA256": "096dd33387d19bd4c4c795873503eaed6758ec0b6aa32186903f870153ecd83c",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0300-04.json",
+        "editorial/questions/qa-approved-20261218-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "pull-down faucet:water-fixtures",
+      "batch": "0100",
+      "questionId": "pull-down-faucet-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "垂直下拉軟管噴頭，非整支水龍頭旋轉；改善左右槽中譯。"
+    },
+    {
+      "senseId": "lift rod:water-fixtures",
+      "batch": "0100",
+      "questionId": "lift-rod-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "龍頭後方活動控制桿帶動排水塞，非固定孔緣。"
+    },
+    {
+      "senseId": "pipe sleeve:water-fixtures",
+      "batch": "0100",
+      "questionId": "pipe-sleeve-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "牆內穿管外套，非用來遮縫的飾板。"
+    },
+    {
+      "senseId": "swivel spout:water-fixtures",
+      "batch": "0100",
+      "questionId": "swivel-spout-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只水平旋轉出水嘴，龍頭本體不動。"
+    },
+    {
+      "senseId": "linear drain:water-fixtures",
+      "batch": "0100",
+      "questionId": "linear-drain-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "槽形狹長收集地面水，不是圓孔或供水端。"
+    },
+    {
+      "senseId": "drain flange:water-fixtures",
+      "batch": "0100",
+      "questionId": "drain-flange-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "排水孔周圍凸緣，非管孔牆面飾蓋或活動桿。"
+    },
+    {
+      "senseId": "seat bumper:water-fixtures",
+      "batch": "0100",
+      "questionId": "seat-bumper-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "座圈下的接觸墊，非翻動座圈的鉸鏈。"
+    },
+    {
+      "senseId": "shower arm:water-fixtures",
+      "batch": "0100",
+      "questionId": "shower-arm-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定噴頭後方伸出的管件，非手持軟管。"
+    },
+    {
+      "senseId": "shower niche:water-fixtures",
+      "batch": "0100",
+      "questionId": "shower-niche-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "藏入洗澡間牆面的置物凹槽；用立面圖而非平面圖表達高度與壁面特徵。"
+    },
+    {
+      "senseId": "dual flush:water-fixtures",
+      "batch": "0100",
+      "questionId": "dual-flush-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩按鈕對應兩種沖水量，不是連沖兩次；用自然展示間語境。"
+    },
+    {
+      "senseId": "pipe clamp:water-fixtures",
+      "batch": "0100",
+      "questionId": "pipe-clamp-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從管外夾住並支撐管線，非包在牆孔裡的套管。"
+    },
+    {
+      "senseId": "water hammer:water-fixtures",
+      "batch": "0100",
+      "questionId": "water-hammer-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "閥門關閉的壓力波造成敲擊，非滴水、管壁腐蝕或單指壓降。"
+    },
+    {
+      "senseId": "escutcheon plate:water-fixtures",
+      "batch": "0100",
+      "questionId": "escutcheon-plate-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表面飾蓋遮孔而非用於支撐或穿牆保護。"
+    },
+    {
+      "senseId": "flush handle:water-fixtures",
+      "batch": "0100",
+      "questionId": "flush-handle-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沖水扳桿固定於水箱側面，不是架在水箱旁的獨立物。"
+    },
+    {
+      "senseId": "undermount sink:water-fixtures",
+      "batch": "0100",
+      "questionId": "undermount-sink-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辨識盆緣在檯面下，不是只看盆底位置。"
+    },
+    {
+      "senseId": "let the tap run:water-fixtures",
+      "batch": "0100",
+      "questionId": "let-the-tap-run-water-fixtures-20261218-0100",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "與 QA20261211-0500 已收 leave the tap running 同為讓水龍頭繼續流，不另立詞條。"
+    },
+    {
+      "senseId": "bath panel:water-fixtures",
+      "batch": "0100",
+      "questionId": "bath-panel-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "遮住浴缸外側下方、不覆蓋浴缸上面，與浴簾及浴墊不同。"
+    },
+    {
+      "senseId": "wax ring:water-fixtures",
+      "batch": "0100",
+      "questionId": "wax-ring-water-fixtures-20261218-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "排污接合處的蠟製密封件，與管夾、定位片或沖水部件不同。"
+    },
+    {
+      "senseId": "brooch pin:jewelry",
+      "batch": "0130",
+      "questionId": "brooch-pin-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Sharp garment pin and catch, not a loop, cuff or bracelet closure."
+    },
+    {
+      "senseId": "pendant bail:jewelry",
+      "batch": "0130",
+      "questionId": "pendant-bail-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicitly follows the chain through the pendant loop, not the necklace end closure."
+    },
+    {
+      "senseId": "crimp bead:jewelry",
+      "batch": "0130",
+      "questionId": "crimp-bead-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Flattened metal bead grips doubled-back line; cord, charm, and post back don't perform that job."
+    },
+    {
+      "senseId": "earring post:jewelry",
+      "batch": "0130",
+      "questionId": "earring-post-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Straight piercing post with separate back, contrasted with curved hook."
+    },
+    {
+      "senseId": "tennis bracelet:jewelry",
+      "batch": "0130",
+      "questionId": "tennis-bracelet-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Continuous matched settings contrasted with hanging charms, a plain band and neck jewelry."
+    },
+    {
+      "senseId": "ear cuff:jewelry",
+      "batch": "0130",
+      "questionId": "ear-cuff-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Outer ear without passing through skin; excludes pin, hook and clasp mechanisms."
+    },
+    {
+      "senseId": "signet ring:jewelry",
+      "batch": "0130",
+      "questionId": "signet-ring-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specific specimen rather than claiming every signet ring must have an engraving."
+    },
+    {
+      "senseId": "bead loom:jewelry",
+      "batch": "0130",
+      "questionId": "bead-loom-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Parallel taut threads for rows of beads; other tools don't hold the warp."
+    },
+    {
+      "senseId": "spring ring clasp:jewelry",
+      "batch": "0130",
+      "questionId": "spring-ring-clasp-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Circular clasp with spring-loaded sliding section, distinguished from toggle, box and magnet."
+    },
+    {
+      "senseId": "bead cap:jewelry",
+      "batch": "0130",
+      "questionId": "bead-cap-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Concave cap covers end of bead, distinct from linking or fastening parts."
+    },
+    {
+      "senseId": "box clasp:jewelry",
+      "batch": "0130",
+      "questionId": "box-clasp-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "The spring tongue and box receiver, with differentiated explanations for competitors."
+    },
+    {
+      "senseId": "cable chain:jewelry",
+      "batch": "0130",
+      "questionId": "cable-chain-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Simple interlocking circular or oval links, not spheres, twists or square boxes."
+    },
+    {
+      "senseId": "stone setter:jewelry",
+      "batch": "0130",
+      "questionId": "stone-setter-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Actual gemstone setting, not grading, engraving or cashier duties."
+    },
+    {
+      "senseId": "stacking ring:jewelry",
+      "batch": "0130",
+      "questionId": "stacking-ring-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Designed to be worn beside other finger rings, not a generic material or size wrapper."
+    },
+    {
+      "senseId": "ear wire:jewelry",
+      "batch": "0130",
+      "questionId": "ear-wire-jewelry-20261218-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Curved hook supporting dangling earring, distinct from straight stud post and back."
+    },
+    {
+      "senseId": "elbow room:shared-seating",
+      "batch": "0200",
+      "questionId": "elbow-room-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定實際伸展手臂的空間而非比喻上的自由，並與腿部、站立和收納分開。"
+    },
+    {
+      "senseId": "bar stool:shared-seating",
+      "batch": "0200",
+      "questionId": "bar-stool-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "吧檯旁有腳踏的高腳椅，不是地面坐墊、抽屜或衣帽架。"
+    },
+    {
+      "senseId": "bench seating:shared-seating",
+      "batch": "0200",
+      "questionId": "bench-seating-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用一張長椅多人並排描述座位樣式，不是劃位；和桌椅分開。"
+    },
+    {
+      "senseId": "press box:shared-seating",
+      "batch": "0200",
+      "questionId": "press-box-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留給採訪記者工作的專區；與售票處、更衣室和球員席分開。"
+    },
+    {
+      "senseId": "tiered seating:shared-seating",
+      "batch": "0200",
+      "questionId": "tiered-seating-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "後排逐階升高，與座位同一平面、圓桌或站立區不同。"
+    },
+    {
+      "senseId": "house seats:shared-seating",
+      "batch": "0200",
+      "questionId": "house-seats-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "場館庫存的特殊分類，為嘉賓預留，不是售出後的一般劃位、座位預訂或媒體工作區。"
+    },
+    {
+      "senseId": "usher in:shared-seating",
+      "batch": "0200",
+      "questionId": "usher-in-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "人帶人進場，是實際動作；不是既有 usher 的引座員職稱，也不是 usher in a new era 的比喻。"
+    },
+    {
+      "senseId": "side stage:shared-seating",
+      "batch": "0200",
+      "questionId": "side-stage-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舞臺側方待場而非中央、售票處或觀眾前排。"
+    },
+    {
+      "senseId": "at full capacity:shared-seating",
+      "batch": "0200",
+      "questionId": "at-full-capacity-shared-seating-20261218-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "描述某時刻處於已滿狀態，與 reach capacity 描寫到達上限的過程不同；兩題情境不仰賴安全聲明。"
+    },
+    {
+      "senseId": "come in to land:bird-observation",
+      "batch": "0230",
+      "questionId": "come-in-to-land-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "降落中的接近與落地瞬間不同；修 M 的 about to 雙重時間邏輯以及 C on 的可能離開歧義。"
+    },
+    {
+      "senseId": "barn owl:bird-observation",
+      "batch": "0230",
+      "questionId": "barn-owl-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "淺色心形臉盤 vs 圓形臉盤、耳羽簇；作通用鳥名不做分類支系承諾。"
+    },
+    {
+      "senseId": "barn swallow:bird-observation",
+      "batch": "0230",
+      "questionId": "barn-swallow-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "叉尾和延伸的外側尾羽與紅褐喉同時出現，較其他選項獨特；中文不能把尾絲說成整片尾羽的末端特徵。"
+    },
+    {
+      "senseId": "house sparrow:bird-observation",
+      "batch": "0230",
+      "questionId": "house-sparrow-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雄鳥灰頂、栗色後頸與黑喉胸，和三種其他鳥明確分開；移除無必要餵鳥場景及澀譯。"
+    },
+    {
+      "senseId": "house finch:bird-observation",
+      "batch": "0230",
+      "questionId": "house-finch-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紅額紅胸與條紋體側，跟黑喉麻雀、叉尾燕、斑頸鳩不同；不能用『不在北美』排除引進種。"
+    },
+    {
+      "senseId": "spotted dove:bird-observation",
+      "batch": "0230",
+      "questionId": "spotted-dove-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "白點在頸側黑斑，不是鴿子虹彩、麻雀黑喉或鴞臉。"
+    },
+    {
+      "senseId": "rock pigeon:bird-observation",
+      "batch": "0230",
+      "questionId": "rock-pigeon-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "岩鴿與 rock dove 為同一種的英名；不是獨立兩卡，標籤照片非聲稱所有都市個體有雙帶。"
+    },
+    {
+      "senseId": "tail band:bird-observation",
+      "batch": "0230",
+      "questionId": "tail-band-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "色帶橫跨尾羽，與翼斑帶、過眼紋、喉斑部位不同。"
+    },
+    {
+      "senseId": "egg tooth:bird-observation",
+      "batch": "0230",
+      "questionId": "egg-tooth-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "喙端用來破殼的暫時突起，不是尾羽、翼或趾爪；C 原須由理由猜出喙端，題幹補。"
+    },
+    {
+      "senseId": "fly in formation:bird-observation",
+      "batch": "0230",
+      "questionId": "fly-in-formation-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "V 字或整列轉彎仍保持排列，不是停棲、四散或各自下俯。"
+    },
+    {
+      "senseId": "nesting ledge:bird-observation",
+      "batch": "0230",
+      "questionId": "nesting-ledge-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "外凸岩石面托鳥巢，與洞／樹枝交叉／餵食托盤不同。"
+    },
+    {
+      "senseId": "bird sighting:bird-observation",
+      "batch": "0230",
+      "questionId": "bird-sighting-bird-observation-20261218-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "目擊事件可另外記下；原 M 實為紀錄一次目擊、非 sighting 與 record 同物，中文釐清。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "partial view:shared-seating",
+      "reason": "未納入本輪配對題。"
+    },
+    {
+      "senseId": "flip-up seat:shared-seating",
+      "reason": "未納入本輪配對題。"
+    },
+    {
+      "senseId": "tail feather:bird-observation",
+      "reason": "未納入本輪配對題。"
+    },
+    {
+      "senseId": "spread one's wings:bird-observation",
+      "reason": "未納入本輪配對題。"
+    }
+  ],
+  "intake": 54,
+  "accepted": 53,
+  "hold": 1,
+  "amended": 48,
+  "tiers": {
+    "intermediate": 33,
+    "advanced": 18,
+    "beginner": 2
+  },
+  "totals": {
+    "senses": 25831,
+    "heads": 22708,
+    "questions": 52150
+  }
+}
