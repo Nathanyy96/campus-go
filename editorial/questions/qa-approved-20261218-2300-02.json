@@ -1,0 +1,450 @@
+[
+  {
+    "id": "milk-tea-20261218-2130",
+    "senseId": "milk tea:tea-service",
+    "meaning": {
+      "sentence": "The café added steamed milk to the black tea and served it without toppings as ___.",
+      "translation": "咖啡館在紅茶裡加了蒸熱的牛奶，不另外加料，端出一杯奶茶。",
+      "reason": "black coffee：這杯用紅茶當茶底，不是咖啡；lemon tea：店員加的是牛奶，不是檸檬；hot chocolate：店家把牛奶加進紅茶，沒有可可。"
+    },
+    "cloze": {
+      "sentence": "Lena wanted tea with milk already blended in, so she chose ___ rather than a plain brewed drink.",
+      "translation": "莉娜想喝已經加好奶的茶，所以點了奶茶，沒點不加奶的原味茶。",
+      "reason": "black coffee：莉娜要的是茶，不是咖啡；lemon tea：她想要加奶，不是加檸檬；hot chocolate：她想喝的是帶奶味的茶，不是可可。"
+    },
+    "other": [
+      [
+        "black coffee",
+        "黑咖啡"
+      ],
+      [
+        "lemon tea",
+        "檸檬茶"
+      ],
+      [
+        "hot chocolate",
+        "熱可可"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "bubble-tea-20261218-2130",
+    "senseId": "bubble tea:tea-service",
+    "meaning": {
+      "sentence": "The vendor dropped chewy tapioca pearls into the iced tea before sealing the cup of ___.",
+      "translation": "攤商把有嚼勁的粉圓放進冰茶裡，才把這杯珍珠茶飲封起來。",
+      "reason": "plain iced tea：店家不只有冰茶，還加了粉圓，並非無配料；fruit punch：粉圓配的是茶，不是綜合果汁；black coffee：杯裡不是黑咖啡，而是加粉圓的茶飲。"
+    },
+    "cloze": {
+      "sentence": "Sora got ___ and used the wide straw to sip both the tea and the chewy pearls.",
+      "translation": "索拉買了珍珠茶飲，用粗吸管把茶和有嚼勁的珍珠一起吸上來。",
+      "reason": "plain iced tea：吸管吸得上珍珠，不是只有冰茶；fruit punch：索拉一口吸到的是茶和珍珠，不是果汁；black coffee：她用粗吸管同時吸茶和粉圓，不是喝黑咖啡。"
+    },
+    "other": [
+      [
+        "plain iced tea",
+        "原味冰茶"
+      ],
+      [
+        "fruit punch",
+        "綜合果汁飲"
+      ],
+      [
+        "black coffee",
+        "黑咖啡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "green-tea-20261218-2130",
+    "senseId": "green tea:tea-service",
+    "meaning": {
+      "sentence": "The guide explained that the leaves for ___ are heated soon after picking to limit oxidation.",
+      "translation": "導覽員解釋，綠茶的茶葉採摘後不久就會加熱，以抑制氧化。",
+      "reason": "black tea：紅茶的製程讓茶葉充分氧化，與這裡抑制氧化的目的不同；oolong tea：烏龍茶的重點是部分氧化，不是採後很快抑制氧化；barley tea：這裡處理的是剛採下的茶葉，不是大麥。"
+    },
+    "cloze": {
+      "sentence": "At the tasting, ___ was the tea made by quickly heating the fresh leaves to keep them from oxidizing much.",
+      "translation": "試飲的幾款茶裡，綠茶在採下新鮮茶葉後不久就加熱，目的是減少氧化。",
+      "reason": "black tea：紅茶的茶葉氧化較充分，不符合題中快速加熱、抑制氧化的做法；oolong tea：題中茶葉幾乎不氧化，而不是部分氧化；barley tea：客人試飲的是新鮮茶葉製成的茶，不是烘焙大麥泡的飲品。"
+    },
+    "other": [
+      [
+        "black tea",
+        "紅茶"
+      ],
+      [
+        "oolong tea",
+        "烏龍茶"
+      ],
+      [
+        "barley tea",
+        "麥茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "oolong-tea-20261218-2130",
+    "senseId": "oolong tea:tea-service",
+    "meaning": {
+      "sentence": "The tea seller described ___ as a tea whose leaves are allowed to oxidize partway before that process is stopped.",
+      "translation": "茶商說，烏龍茶的茶葉氧化到一定程度後，就會停止氧化。",
+      "reason": "black tea：紅茶通常氧化較充分，不是題目所說的停在中途；green tea：這裡有意讓茶葉經過部分氧化，不像綠茶的製程重在抑制氧化；mint tea：茶商說的是茶葉氧化程度，沒有用薄荷當線索。"
+    },
+    "cloze": {
+      "sentence": "Of the samples, ___ was the one made by letting the tea leaves oxidize partially, but not as fully as the black tea.",
+      "translation": "這幾款試飲茶裡，烏龍茶的茶葉有經過部分氧化，但沒有紅茶氧化得那麼充分。",
+      "reason": "black tea：題目把紅茶當作氧化更充分的對照組；green tea：綠茶的茶葉不是刻意先進行明顯的部分氧化；mint tea：各款按茶葉氧化程度分，題中沒有薄荷。"
+    },
+    "other": [
+      [
+        "black tea",
+        "紅茶"
+      ],
+      [
+        "green tea",
+        "綠茶"
+      ],
+      [
+        "mint tea",
+        "薄荷茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "barley-tea-20261218-2130",
+    "senseId": "barley tea:tea-service",
+    "meaning": {
+      "sentence": "The drink in the pitcher was ___, made from roasted barley rather than tea leaves.",
+      "translation": "壺裡是烘焙大麥泡的麥茶，不是用茶葉泡的。",
+      "reason": "green tea：壺裡沒有用茶葉，原料是大麥；black coffee：壺裡泡的是烘焙大麥，不是咖啡豆；apple juice：飲料不是果汁，而是用烘焙過的穀粒泡的。"
+    },
+    "cloze": {
+      "sentence": "The café's ___ had a toasted grain aroma because it was brewed from roasted barley.",
+      "translation": "這家咖啡館的麥茶是用烘焙過的大麥泡的，聞起來有烘烤穀物的香氣。",
+      "reason": "green tea：烘烤香來自大麥，不是綠茶葉；black coffee：店家明說烘焙的是大麥，不是咖啡豆；apple juice：烘烤香和大麥成分都不符合蘋果汁。"
+    },
+    "other": [
+      [
+        "green tea",
+        "綠茶"
+      ],
+      [
+        "black coffee",
+        "黑咖啡"
+      ],
+      [
+        "apple juice",
+        "蘋果汁"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "jasmine-tea-20261218-2130",
+    "senseId": "jasmine tea:tea-service",
+    "meaning": {
+      "sentence": "The shop scents the leaves for ___ with jasmine blossoms rather than adding fruit flavor.",
+      "translation": "店家用茉莉花薰出茶香，做的是茉莉花茶，不是加水果香味的茶。",
+      "reason": "peach tea：店家不用水果香，香氣來自茉莉花；mint tea：用來替茶葉增香的是茉莉花，不是薄荷；barley tea：題中用茉莉花替茶葉增香，不是用大麥泡製。"
+    },
+    "cloze": {
+      "sentence": "Rin recognized ___ by the smell of jasmine flowers rising from the warm cup.",
+      "translation": "凜聞到熱茶飄出的茉莉花香，就認出那是茉莉花茶。",
+      "reason": "peach tea：她聞到的是茉莉花香，不是蜜桃香；mint tea：杯裡飄出的是茉莉花香，不是薄荷味；barley tea：辨認線索是茉莉花香，不是烘焙大麥的香氣。"
+    },
+    "other": [
+      [
+        "peach tea",
+        "蜜桃茶"
+      ],
+      [
+        "mint tea",
+        "薄荷茶"
+      ],
+      [
+        "barley tea",
+        "麥茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "herbal-tea-20261218-2130",
+    "senseId": "herbal tea:tea-service",
+    "meaning": {
+      "sentence": "The menu groups chamomile and peppermint under ___ because neither drink uses leaves from a tea plant.",
+      "translation": "菜單把洋甘菊和薄荷飲品歸在花草茶，因為兩款都不含茶樹的葉子。",
+      "reason": "black tea：洋甘菊和薄荷這兩款都沒有紅茶茶葉；green tea：菜單分類的兩款都不使用茶樹葉；milk tea：兩款是用香草或花沖泡，再按原料分類，不是奶茶類。"
+    },
+    "cloze": {
+      "sentence": "Mei asked for ___ made solely from dried hibiscus flowers, with no black or green tea added.",
+      "translation": "美美點了只用乾燥洛神花泡的花草茶，不加紅茶或綠茶。",
+      "reason": "black tea：她特別要求不加紅茶；green tea：飲品只有洛神花，沒有綠茶葉；milk tea：她只要洛神花，沒有奶或一般茶底。"
+    },
+    "other": [
+      [
+        "black tea",
+        "紅茶"
+      ],
+      [
+        "green tea",
+        "綠茶"
+      ],
+      [
+        "milk tea",
+        "奶茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "white-tea-20261218-2130",
+    "senseId": "white tea:tea-service",
+    "meaning": {
+      "sentence": "At the workshop, the instructor identified the tea made chiefly by withering and drying fresh tea leaves as ___.",
+      "translation": "課堂上，老師指出，主要靠新鮮茶葉萎凋與乾燥製成的是白茶。",
+      "reason": "green tea：辨識這批茶要看主要是萎凋和乾燥，不是綠茶製程中的高溫抑制氧化；black tea：沒有提到充分氧化這項紅茶特徵；barley tea：課上加工的是茶樹葉，不是大麥。"
+    },
+    "cloze": {
+      "sentence": "On the handout, ___ was the category made chiefly by withering the leaves and then drying them.",
+      "translation": "講義裡，白茶是主要讓茶葉先萎凋、再乾燥製成的茶類。",
+      "reason": "green tea：講義區分的是主要靠萎凋與乾燥，不是綠茶的殺青步驟；black tea：講義描述的基本加工不以充分氧化為主；barley tea：講義寫的是萎凋茶葉，不是烘焙大麥。"
+    },
+    "other": [
+      [
+        "green tea",
+        "綠茶"
+      ],
+      [
+        "black tea",
+        "紅茶"
+      ],
+      [
+        "barley tea",
+        "麥茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "tea-cozy-20261218-2130",
+    "senseId": "tea cozy:tea-service",
+    "meaning": {
+      "sentence": "The padded ___ slipped over the whole pot to keep the tea warm while everyone finished lunch.",
+      "translation": "大家還在吃午餐，先用有夾層的茶壺保溫套把整個茶壺罩住，讓茶保持溫熱。",
+      "reason": "oven mitt：罩子套住整壺茶，不是套住手；pot lid：物品用軟墊罩住整個壺身，不是蓋住壺口的蓋子；tea tray：茶盤放在壺下，不會罩在整個壺外保溫。"
+    },
+    "cloze": {
+      "sentence": "Nora lifted the knitted ___ off the teapot before pouring a second cup.",
+      "translation": "諾拉倒第二杯茶前，先把針織茶壺保溫套從壺上拿下來。",
+      "reason": "oven mitt：她拿下的是罩住茶壺的套子，不是手上戴的手套；pot lid：她取下的是壺外的針織套，不是鍋蓋；tea tray：她從壺上拿下針織物，不是端起壺下的托盤。"
+    },
+    "other": [
+      [
+        "oven mitt",
+        "隔熱手套"
+      ],
+      [
+        "pot lid",
+        "鍋蓋"
+      ],
+      [
+        "tea tray",
+        "茶盤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "tea-caddy-20261218-2130",
+    "senseId": "tea caddy:tea-service",
+    "meaning": {
+      "sentence": "The ceramic ___ has a tight lid and stores loose tea leaves until they are ready to brew.",
+      "translation": "這個陶瓷茶葉罐有密合的蓋子，可以把散茶收好，等要泡時再拿出來。",
+      "reason": "tea strainer：這個容器收乾茶葉，不是在倒茶時過濾；tea tray：這是能把散茶收在裡面的容器，不是盛茶具的托盤；cream jug：陶瓷容器裡收的是乾茶葉，不是裝奶的。"
+    },
+    "cloze": {
+      "sentence": "Eve opened the ___ to take out a spoonful of dried leaves for her morning tea.",
+      "translation": "伊芙打開茶葉罐，舀出一匙乾茶葉泡早上的茶。",
+      "reason": "tea strainer：她從裡面舀出乾茶葉，不是在過濾茶湯；tea tray：她要打開容器取茶葉，不是拿盤上的茶具；cream jug：裡面舀得出茶葉，不是從奶盅倒奶。"
+    },
+    "other": [
+      [
+        "tea strainer",
+        "濾茶器"
+      ],
+      [
+        "tea tray",
+        "茶盤"
+      ],
+      [
+        "cream jug",
+        "奶盅"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "cream-tea-20261218-2130",
+    "senseId": "cream tea:tea-service",
+    "meaning": {
+      "sentence": "The bakery's ___ combined tea, scones, jam, and clotted cream in a single order.",
+      "translation": "麵包店的英式司康茶點是一組，包含茶、司康、果醬和凝脂奶油。",
+      "reason": "cheese board：餐點的重點是司康和凝脂奶油，不是起司；coffee break：麵包店賣的是一套茶點，不是一段休息時間；cream soda：菜單列的是茶和點心，不是一杯汽水。"
+    },
+    "cloze": {
+      "sentence": "Lee wanted the set with warm scones, jam, thick clotted cream, and a pot of tea, so he chose the ___.",
+      "translation": "李想吃熱司康，配果醬、濃稠的凝脂奶油和一壺茶，所以點了英式司康茶點。",
+      "reason": "cheese board：點的是一套茶配司康，不是起司拼盤；coffee break：李在菜單上選的是一套餐點，不是休息時段；cream soda：凝脂奶油用來配司康，不是汽水口味。"
+    },
+    "other": [
+      [
+        "cheese board",
+        "起司拼盤"
+      ],
+      [
+        "coffee break",
+        "咖啡休息時間"
+      ],
+      [
+        "cream soda",
+        "奶油汽水"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "tea-flight-20261218-2130",
+    "senseId": "tea flight:tea-service",
+    "meaning": {
+      "sentence": "For the ___, the server set four different teas in small cups on a numbered tray so we could taste them side by side.",
+      "translation": "店員把四款茶各倒一小杯，依編號排在托盤上，讓我們一款款試喝比較。",
+      "reason": "tea refill：托盤上是幾款不同的茶，不是把原本那杯續滿；tea blend：茶是分開裝杯來比較，不是混成一款；tea subscription：店員當場端來可比較的四小杯，不是定期寄送。"
+    },
+    "cloze": {
+      "sentence": "Instead of committing to one full cup, Ana picked the ___ and tasted several teas in small pours.",
+      "translation": "安娜不想只點一整杯茶，就選了茶品試飲組，每種茶都試喝一小杯。",
+      "reason": "tea refill：她想試幾款茶，不是把手上那款喝完再續；tea blend：她每次試一小杯不同的茶，不是試同一款混合茶；tea subscription：安娜是當場點餐試喝，沒有訂閱後續配送。"
+    },
+    "other": [
+      [
+        "tea refill",
+        "續茶"
+      ],
+      [
+        "tea blend",
+        "調配茶"
+      ],
+      [
+        "tea subscription",
+        "茶品訂閱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "tea-brick-20261218-2130",
+    "senseId": "tea brick:tea-service",
+    "meaning": {
+      "sentence": "The collection includes a ___, a rectangular block formed by pressing dried tea leaves together.",
+      "translation": "館藏裡有一塊磚茶，是把乾茶葉壓成長方形塊狀製成的。",
+      "reason": "tea bag：一整塊由茶葉壓成，不是茶葉裝在濾袋裡；tea tin：物品本身是壓成塊的茶葉，不是外面的容器；sugar cube：方塊是用乾茶葉壓製，不是用糖。"
+    },
+    "cloze": {
+      "sentence": "The shop sells loose leaves in bags, but the compressed rectangular block on the counter is a ___.",
+      "translation": "這家店有袋裝散茶，但櫃台上那塊壓成長方形的茶是磚茶。",
+      "reason": "tea bag：櫃台上的是壓實的茶塊，不是小袋裝的茶；tea tin：方塊是茶本身，不是拿來裝茶的鐵罐；sugar cube：櫃台上的東西是壓過的茶葉，不是加進茶裡的糖。"
+    },
+    "other": [
+      [
+        "tea bag",
+        "茶包"
+      ],
+      [
+        "tea tin",
+        "茶葉鐵罐"
+      ],
+      [
+        "sugar cube",
+        "方糖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  },
+  {
+    "id": "cold-brew-tea-20261218-2130",
+    "senseId": "cold-brew tea:tea-service",
+    "meaning": {
+      "sentence": "The café makes ___ by steeping tea leaves in cold water from the start, rather than cooling a hot brew.",
+      "translation": "這家咖啡館一開始就用冷水泡茶葉來做冷泡茶，而不是把熱泡的茶放涼。",
+      "reason": "hot tea：葉子一開始就是用冷水泡，並沒有加熱；instant tea：店家是在水裡泡茶葉，不是用粉末即溶；hot-brewed iced tea：題目明說不是先熱泡再放涼。"
+    },
+    "cloze": {
+      "sentence": "Seth chose ___ after the server explained that the leaves for that drink had never been steeped in hot water.",
+      "translation": "店員說那款茶的茶葉沒有用熱水泡過，賽斯就選了冷泡茶。",
+      "reason": "hot tea：店員特別說茶葉沒用熱水泡過；instant tea：他問的是這杯茶的茶葉怎麼泡，不是粉末如何溶解；hot-brewed iced tea：這杯茶不經熱泡，而選項的第一步就是熱泡。"
+    },
+    "other": [
+      [
+        "hot tea",
+        "熱茶"
+      ],
+      [
+        "instant tea",
+        "即溶茶"
+      ],
+      [
+        "hot-brewed iced tea",
+        "熱泡後冰鎮的茶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "17208cd970e563c4614b3686fe5e1f43e2e370ed"
+    }
+  }
+]

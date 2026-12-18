@@ -1,0 +1,362 @@
+{
+  "base": "caf72636a2842c6d2153cf7e54b29faeebb2ca4e",
+  "freeze": "2026-12-18T23:00:00Z",
+  "counts": [
+    {
+      "batch": "2100",
+      "entryCommit": "742809db23773f357cec3351e62192ee63480ec4",
+      "questionCommit": "2611f348ec6159ed4f13d10de2f08937c608db27",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2300-01.json",
+        "editorial/questions/qa-approved-20261218-2300-01.json"
+      ]
+    },
+    {
+      "batch": "2130",
+      "entryCommit": "17208cd970e563c4614b3686fe5e1f43e2e370ed",
+      "questionCommit": "da1e9bfec526fc1a8deb48517e481f4a6d7c29f3",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2300-02.json",
+        "editorial/questions/qa-approved-20261218-2300-02.json"
+      ]
+    },
+    {
+      "batch": "2230",
+      "entryCommit": "d71a6a6fe071747bb4d58151355c80f356a9ea83",
+      "questionCommit": "4d90f414e77ca27f823937bd3e7c419a3f2e02b1",
+      "intake": 9,
+      "accepted": 8,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2300-03.json",
+        "editorial/questions/qa-approved-20261218-2300-03.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "security blanket:childcare",
+      "batch": "2100",
+      "questionId": "security-blanket-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "安撫毯的核心是熟悉的小毯子帶來安全感；保留鞋袋、雨衣與名牌的功能區別，修正翻譯重複。"
+    },
+    {
+      "senseId": "baby monitor:childcare",
+      "batch": "2100",
+      "questionId": "baby-monitor-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "螢幕畫面和隔房收到的聲音指向嬰兒監視器；改善兩個場景的台灣中文，保留鬧鐘、門鈴及手電筒的差異。"
+    },
+    {
+      "senseId": "changing pad:childcare",
+      "batch": "2100",
+      "questionId": "changing-pad-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "換尿布時專門墊在身下的墊子，不是拍嗝巾、外出包或嬰兒床單；英式 changing mat 是同義用法。"
+    },
+    {
+      "senseId": "diaper bag:childcare",
+      "batch": "2100",
+      "questionId": "diaper-bag-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外出裝乾淨尿布和濕紙巾的包，不是尿布桶；填空明示是專裝嬰兒用品的外出包，避免保冷袋或鉛筆盒臨時改裝也成立。"
+    },
+    {
+      "senseId": "potty seat:childcare",
+      "batch": "2100",
+      "questionId": "potty-seat-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確認是裝在成人座圈上的加裝坐墊，不是獨立便盆；調整直譯，踏腳凳、地墊和刷子都沒有縮小座圈的功能。"
+    },
+    {
+      "senseId": "sippy cup:childcare",
+      "batch": "2100",
+      "questionId": "sippy-cup-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "確認是帶飲水嘴的幼兒杯；杯蓋與飲水嘴排除果汁紙盒、湯碗和濾茶器；修正台灣語氣。"
+    },
+    {
+      "senseId": "double stroller:childcare",
+      "batch": "2100",
+      "questionId": "double-stroller-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "共用一個車架的兩個幼兒座位；動物園場景補明推車的乘坐構造，排除也可能被推著走的購物車。"
+    },
+    {
+      "senseId": "pull toy:childcare",
+      "batch": "2100",
+      "questionId": "pull-toy-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拉繩、輪子和隨拉而行的動作區別搖鈴、搖搖馬及益智方塊；改寫詞義場景，不重用木鴨例句，也避免 drag 誤導為拖擦地面。"
+    },
+    {
+      "senseId": "shape sorter:childcare",
+      "batch": "2100",
+      "questionId": "shape-sorter-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "核心是讓形狀相符的立體積木通過開孔；補精準例句並改用不同的找洞場景，區別堆疊塔、繪本與玩具鼓。"
+    },
+    {
+      "senseId": "cloth book:childcare",
+      "batch": "2100",
+      "questionId": "cloth-book-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "書頁本身是布，不只封面；補齊材料線索，排除有軟封面的相簿，改掉較不自然的 paper leaves。"
+    },
+    {
+      "senseId": "nap time:childcare",
+      "batch": "2100",
+      "questionId": "nap-time-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "午睡時間和晚上就寢不同；重寫兩個時段場景，排除閱讀與點心時間；nap time/naptime 同義拼法不應分卡。"
+    },
+    {
+      "senseId": "sleep sack:childcare",
+      "batch": "2100",
+      "questionId": "sleep-sack-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可穿著、有下半身袋形的睡袋，不是推車罩、床單或浴巾；armholes 翻成袖窿／手臂伸出口而非袖口。"
+    },
+    {
+      "senseId": "diaper pail:childcare",
+      "batch": "2100",
+      "questionId": "diaper-pail-childcare-20261218-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專放用過尿布的桶和外出尿布包分工不同；改寫填空避免與例句重複標籤場景，保留洗衣籃及紙類回收桶的區別。"
+    },
+    {
+      "senseId": "milk tea:tea-service",
+      "batch": "2130",
+      "questionId": "milk-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "茶底加奶、無加料不是奶茶必要條件；非檸檬、可可或咖啡。"
+    },
+    {
+      "senseId": "bubble tea:tea-service",
+      "batch": "2130",
+      "questionId": "bubble-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補茶底線索，不單靠看見粉圓；粉圓茶飲可不含奶。"
+    },
+    {
+      "senseId": "green tea:tea-service",
+      "batch": "2130",
+      "questionId": "green-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發熱抑制氧化、非部分或充分氧化／烘焙大麥。"
+    },
+    {
+      "senseId": "oolong tea:tea-service",
+      "batch": "2130",
+      "questionId": "oolong-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "依茶葉部分氧化辨識，焙火香作例而不等於氧化。"
+    },
+    {
+      "senseId": "barley tea:tea-service",
+      "batch": "2130",
+      "questionId": "barley-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "烘大麥沖泡，非茶葉、咖啡或果汁。"
+    },
+    {
+      "senseId": "jasmine tea:tea-service",
+      "batch": "2130",
+      "questionId": "jasmine-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以茉莉花給茶葉增香，非其他香源或大麥。"
+    },
+    {
+      "senseId": "herbal tea:tea-service",
+      "batch": "2130",
+      "questionId": "herbal-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題指花或香草泡製、無茶樹葉，無健康聲稱。"
+    },
+    {
+      "senseId": "white tea:tea-service",
+      "batch": "2130",
+      "questionId": "white-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主要萎凋和乾燥，非不經氧化的絕對描述。"
+    },
+    {
+      "senseId": "tea cozy:tea-service",
+      "batch": "2130",
+      "questionId": "tea-cozy-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "等候時包覆整個壺保溫，非壺下托盤或蓋口，cosy 不另開。"
+    },
+    {
+      "senseId": "tea caddy:tea-service",
+      "batch": "2130",
+      "questionId": "tea-caddy-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "取出待泡的茶葉不等於過濾或倒奶；不限鐵製，查 tea tin 舊義是否等同整體收納。"
+    },
+    {
+      "senseId": "cream tea:tea-service",
+      "batch": "2130",
+      "questionId": "cream-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "茶與司康、果醬和凝脂奶油，不是奶茶或汽水。"
+    },
+    {
+      "senseId": "tea flight:tea-service",
+      "batch": "2130",
+      "questionId": "tea-flight-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多款同時比較、各杯不同，不是續單杯或混茶、訂閱。"
+    },
+    {
+      "senseId": "tea brick:tea-service",
+      "batch": "2130",
+      "questionId": "tea-brick-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "茶材壓成長方塊，不是濾袋、鐵罐或方糖。"
+    },
+    {
+      "senseId": "cold-brew tea:tea-service",
+      "batch": "2130",
+      "questionId": "cold-brew-tea-20261218-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冷水起泡，不等同熱泡後冰鎮或即溶茶。"
+    },
+    {
+      "senseId": "shake out an umbrella:rainwear",
+      "batch": "2230",
+      "questionId": "shake-out-an-umbrella-20261218-2230",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "既有 shake out:shake-to-empty-or-unfold 已教用搖抖除去東西；這裡只是把受詞換成雨傘，可放進既有搭配，不另開義項。"
+    },
+    {
+      "senseId": "umbrella shaft:rainwear",
+      "batch": "2230",
+      "questionId": "umbrella-shaft-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Central rod rather than outward rib, strap or canopy."
+    },
+    {
+      "senseId": "umbrella runner:rainwear",
+      "batch": "2230",
+      "questionId": "umbrella-runner-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Sliding ring along central shaft, not movable grip itself; toward does not require arriving at grip."
+    },
+    {
+      "senseId": "drawstring hood:rainwear",
+      "batch": "2230",
+      "questionId": "drawstring-hood-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Face opening controlled by a drawstring, not separate hat/collar/cuff."
+    },
+    {
+      "senseId": "detachable hood:rainwear",
+      "batch": "2230",
+      "questionId": "detachable-hood-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicitly covers head to distinguish a removable liner that can also snap at neck."
+    },
+    {
+      "senseId": "pit zip:rainwear",
+      "batch": "2230",
+      "questionId": "pit-zip-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Underarm ventilation zipper, no claim mesh is universal."
+    },
+    {
+      "senseId": "waterproof zipper:rainwear",
+      "batch": "2230",
+      "questionId": "waterproof-zipper-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit water-blocking construction differentiates plain zipper, button and hook-and-loop. Don’t infer certified waterproofing or protection solely from coatings."
+    },
+    {
+      "senseId": "vented umbrella:rainwear",
+      "batch": "2230",
+      "questionId": "vented-umbrella-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit fabric and opaque/low canopy excludes clear dome or mesh while distinguishing vented from solid; vented and dome can overlap as abstract categories."
+    },
+    {
+      "senseId": "stick umbrella:rainwear",
+      "batch": "2230",
+      "questionId": "stick-umbrella-20261218-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Non-telescopic shaft of rain umbrella, contrasted with folding umbrella, walking stick, fan."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "E2214:entry-only",
+      "reason": "9 個用語已存候選，本輪凍結時尚未配題；排除平行 Q2300。"
+    },
+    {
+      "senseId": "E2244:entry-only",
+      "reason": "5 個店內用語待出題。"
+    }
+  ],
+  "archive": {
+    "raw": 1028,
+    "approvedBefore": 608,
+    "banks": 6,
+    "sameMinuteQExcluded": true
+  },
+  "intake": 36,
+  "accepted": 35,
+  "hold": 1,
+  "amended": 35,
+  "tiers": {
+    "intermediate": 20,
+    "beginner": 10,
+    "advanced": 5
+  },
+  "totals": {
+    "senses": 26259,
+    "heads": 23136,
+    "questions": 53006
+  }
+}
