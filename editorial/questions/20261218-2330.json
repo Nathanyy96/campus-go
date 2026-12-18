@@ -1,0 +1,162 @@
+[
+  {
+    "id": "reduced-hours-20261218-2330",
+    "senseId": "reduced hours:shop-signs",
+    "meaning": {
+      "sentence": "The museum is on ___ this week: it normally opens at nine and closes at six, but this week it opens at noon and closes at four.",
+      "translation": "這座博物館平常九點到六點開放，這週改成中午到下午四點，開放時間縮短了。",
+      "reason": "extended hours（延長營業時間）：比平常晚開又早關，是縮短，不是延長；regular hours（正常營業時間）：題目把本週和原來的時段分開，並不是照常；appointment-only hours（僅供預約的時段）：公告變動的是開門時數，沒有要求預約。"
+    },
+    "cloze": {
+      "sentence": "The notice says the branch will be on ___ during renovations, with only a two-hour window each day instead of its usual full schedule.",
+      "translation": "公告說，這間分店整修期間會縮短營業時間，從平常整天營業改成每天只開兩小時。",
+      "reason": "extended hours（延長營業時間）：從整天改成兩小時，並沒有多開一段時間；regular hours（正常營業時間）：整修期間只開兩小時，不是原本的時段；appointment-only hours（僅供預約的時段）：題中說每天開兩小時，沒有說只接待預約的人。"
+    },
+    "other": [
+      [
+        "extended hours",
+        "延長營業時間"
+      ],
+      [
+        "regular hours",
+        "正常營業時間"
+      ],
+      [
+        "appointment-only hours",
+        "僅供預約的時段"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9449cdb385b060fdb1cab53e402aca7cf484f106"
+    }
+  },
+  {
+    "id": "open-for-business-20261218-2330",
+    "senseId": "open for business:shop-signs",
+    "meaning": {
+      "sentence": "By lunchtime the new sandwich counter was ___, taking orders from its first customers.",
+      "translation": "到了午餐時間，新開的三明治櫃檯已開始營業，正在接待第一批客人點餐。",
+      "reason": "closed for repairs（整修暫停營業）：櫃檯已開始接單，不是為了維修而停業；open to staff only（僅開放員工進入）：第一批顧客已經能點餐，不是只有員工能進去；not yet open（尚未營業）：櫃檯已在接待顧客，不是還沒開始。"
+    },
+    "cloze": {
+      "sentence": "The florist was finally ___ again after repainting; I walked in and bought a small bouquet.",
+      "translation": "花店重新粉刷後終於恢復營業，我走進去買了一小束花。",
+      "reason": "closed for repairs（整修暫停營業）：我已經進店買花了，不是還在整修關門；open to staff only（僅開放員工進入）：我以顧客身分進店買花，不是員工限定；not yet open（尚未營業）：題目明說已能進店完成購買。"
+    },
+    "other": [
+      [
+        "closed for repairs",
+        "整修暫停營業"
+      ],
+      [
+        "open to staff only",
+        "僅開放員工進入"
+      ],
+      [
+        "not yet open",
+        "尚未營業"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9449cdb385b060fdb1cab53e402aca7cf484f106"
+    }
+  },
+  {
+    "id": "last-pickup-20261218-2330",
+    "senseId": "last pickup:shop-signs",
+    "meaning": {
+      "sentence": "The bakery's ___ is at four: customers who reserved cakes can collect them up to that time, even though the counter keeps selling bread afterward.",
+      "translation": "烘焙坊最晚取貨時間是下午四點，預訂蛋糕的客人可在那之前來拿，之後櫃檯仍會賣麵包。",
+      "reason": "opening time（開門時間）：四點是領蛋糕的最後時間，不是剛開門；order deadline（最後下單時間）：蛋糕已經預訂，現在談的是何時來領；first delivery（第一趟送貨）：客人自己到烘焙坊拿，不是店家送貨。"
+    },
+    "cloze": {
+      "sentence": "Tari had already paid for the framed photo; since she could only come in the evening, she called to find out when the shop's ___ was that day.",
+      "translation": "塔莉已經付了相框照片的錢，但只有晚上能去，就打電話問店家當天最晚可以幾點來領。",
+      "reason": "opening time（開門時間）：她要問的是最晚何時能拿到已付費的物品，不是店家何時開始營業；order deadline（最後下單時間）：照片已買好，並非還要趕著下訂；first delivery（第一趟送貨）：她問的是到店領取的最後時間，不是送出的第一趟。"
+    },
+    "other": [
+      [
+        "opening time",
+        "開門時間"
+      ],
+      [
+        "order deadline",
+        "最後下單時間"
+      ],
+      [
+        "first delivery",
+        "第一趟送貨"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9449cdb385b060fdb1cab53e402aca7cf484f106"
+    }
+  },
+  {
+    "id": "no-outside-food-20261218-2330",
+    "senseId": "no outside food:shop-signs",
+    "meaning": {
+      "sentence": "At the picnic hall, “___” meant the curry we brought from home had to stay outside, though the café's meals could be eaten inside.",
+      "translation": "野餐館的「禁止攜帶外食」是說自家帶的咖哩不能拿進去，但館內咖啡館賣的餐點可以在裡面吃。",
+      "reason": "no eating indoors（室內禁止飲食）：館內買的餐點可以在裡面吃，不是全面禁食；no food on the lawn（草地上禁止飲食）：規定分自備和館內販售，沒有提到草地；food available to go（餐點可外帶）：告示限制外部食物帶進場，不是在宣傳外帶。"
+    },
+    "cloze": {
+      "sentence": "The gallery café allowed its own snacks at the tables, but the sign said “___,” so Min left her supermarket cookies in the car.",
+      "translation": "展館咖啡館座位區可以吃店裡賣的點心，但看見「禁止攜帶外食」的告示後，小敏把超市買的餅乾留在車上。",
+      "reason": "no eating indoors（室內禁止飲食）：店裡的點心可在座位區吃，所以不是禁止一切室內飲食；no food on the lawn（草地上禁止飲食）：餅乾留在車上是因為它從外面買來，不是因為草地不能吃；food available to go（餐點可外帶）：重點是超市點心不能帶進來，不是餐點能不能帶出去。"
+    },
+    "other": [
+      [
+        "no eating indoors",
+        "室內禁止飲食"
+      ],
+      [
+        "no food on the lawn",
+        "草地上禁止飲食"
+      ],
+      [
+        "food available to go",
+        "餐點可外帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9449cdb385b060fdb1cab53e402aca7cf484f106"
+    }
+  },
+  {
+    "id": "contactless-only-20261218-2330",
+    "senseId": "contactless only:shop-signs",
+    "meaning": {
+      "sentence": "The payment terminal marked “___” accepted a tap from my watch but had no slot for a card or for cash.",
+      "translation": "標示「僅接受感應式付款」的付款機可以讓我用手錶感應，卻沒有插卡或投幣的入口。",
+      "reason": "cash only（只收現金）：可以用手錶感應，而且沒有現金入口，不是只收現金；insert card only（僅限插卡付款）：這台機器沒有插卡口，手錶靠近就完成付款；staff payment only（僅限員工付款）：限制的是付款方式，不是誰能付款。"
+    },
+    "cloze": {
+      "sentence": "At the vending stall, “___” meant tapping an enabled card or device was the only way to pay.",
+      "translation": "販賣攤的「僅接受感應式付款」表示只能用有感應功能的卡片或裝置付款。",
+      "reason": "cash only（只收現金）：這裡只接受卡片或裝置感應，沒有現金選項；insert card only（僅限插卡付款）：題目明說靠近感應，並非把卡片插進機器；staff payment only（僅限員工付款）：有感應功能的卡片或裝置才是條件，不要求員工身分。"
+    },
+    "other": [
+      [
+        "cash only",
+        "只收現金"
+      ],
+      [
+        "insert card only",
+        "僅限插卡付款"
+      ],
+      [
+        "staff payment only",
+        "僅限員工付款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9449cdb385b060fdb1cab53e402aca7cf484f106"
+    }
+  }
+]
