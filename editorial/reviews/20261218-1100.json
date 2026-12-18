@@ -1,0 +1,575 @@
+{
+  "base": "39583b3c636bfa6df20042b016784d1c23b759e5",
+  "freeze": "2026-12-18T11:00:00Z",
+  "counts": [
+    {
+      "batch": "0900",
+      "entryCommit": "7b36e9db0bba22242114ea6fd7994985c592b629",
+      "questionCommit": "0fd03cf02a5eb5e7d4d298d1c4199c6a4289389b",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "d160855d1783b9b2621de6a77da722a6d8499c522e9e5aea983b2b2c2e352f59",
+      "questionSHA256": "c2aeda20ba06421bb026907ca510f6b0a3d6b769bbef66f62d4a61579bba025c",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1100-01.json",
+        "editorial/questions/qa-approved-20261218-1100-01.json"
+      ]
+    },
+    {
+      "batch": "0930",
+      "entryCommit": "c78fe12603d7d5a1edddcc84fcd6675a842d3f39",
+      "questionCommit": "dc97f616fd53099711411d74e1fab878b1e5d134",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "1b13a1fceccc883c4e8355668e6094be9907835ff9dd9c6bf6089dae2c4e6bc5",
+      "questionSHA256": "7a9f22a9ec2bba5a5353c94bcd2891e457846e60c920de20dd8175fb1eb0871f",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1100-02.json",
+        "editorial/questions/qa-approved-20261218-1100-02.json"
+      ]
+    },
+    {
+      "batch": "1000",
+      "entryCommit": "e221900ff8b4dffffb064fc5c3088075f28ce373",
+      "questionCommit": "22f9fa6f8de1d3a01f9bcd3ab39e190b62932fc9",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "84d81e293852c1f634bb985da465c6ef72e8be35325a6672252c53e0f5bce2df",
+      "questionSHA256": "cd95d56517bf863c8e0c4c3b0653ae6371364fce4f70ca018aace40303329680",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1100-03.json",
+        "editorial/questions/qa-approved-20261218-1100-03.json"
+      ]
+    },
+    {
+      "batch": "1030",
+      "entryCommit": "2d8425eb0dbe894eae6ec7ac4d30ce49bc56f076",
+      "questionCommit": "98c6853c8ff91afe2f2daf1b59f5a35e78da9966",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "12943cb7daccb4be4cac0a1b29cc558875ee6a85438738745a0e4e15ce22ce16",
+      "questionSHA256": "8f396f0b82f76238a49e32367db5f84268af7c8aafa4a006bc0a435513e77391",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1100-04.json",
+        "editorial/questions/qa-approved-20261218-1100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "ice rink:ice-sports",
+      "batch": "0900",
+      "questionId": "ice-rink-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冰面上的滑冰場所，與游泳池、網球場、休息小屋不同。"
+    },
+    {
+      "senseId": "public skate:ice-sports",
+      "batch": "0900",
+      "questionId": "public-skate-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對一般民眾開放的場次，非隊訓、私課或關閉。"
+    },
+    {
+      "senseId": "rink guard:ice-sports",
+      "batch": "0900",
+      "questionId": "rink-guard-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "穿制服在冰上巡視的是人，不是套在冰刀上的 skate guard。"
+    },
+    {
+      "senseId": "rink glass:ice-sports",
+      "batch": "0900",
+      "questionId": "rink-glass-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冰球撞到透明圍板上緣護板彈回，非網、地墊或記分板。"
+    },
+    {
+      "senseId": "figure skates:ice-sports",
+      "batch": "0900",
+      "questionId": "figure-skates-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "花滑冰鞋整雙鞋與刀，和跑鞋、雪靴或手套不同。"
+    },
+    {
+      "senseId": "toe pick:ice-sports",
+      "batch": "0900",
+      "questionId": "toe-pick-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是冰刀前端的齒，不是跟托、腳踝帶或罩住冰刀的套。"
+    },
+    {
+      "senseId": "ice time:ice-sports",
+      "batch": "0900",
+      "questionId": "ice-time-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "排到幾小時冰場可使用，不是公眾場次、通勤、售票時間或房間。"
+    },
+    {
+      "senseId": "penalty box:ice-sports",
+      "batch": "0900",
+      "questionId": "penalty-box-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "受罰計時期間待的區域，非正常輪換球員席。"
+    },
+    {
+      "senseId": "face-off circle:ice-sports",
+      "batch": "0900",
+      "questionId": "face-off-circle-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小落球點與外圍爭球圈分開，C 三理由對準看得到的特徵。"
+    },
+    {
+      "senseId": "goal crease:ice-sports",
+      "batch": "0900",
+      "questionId": "goal-crease-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球門前一整塊區域，非單一邊線、冰外座位或落球圈。"
+    },
+    {
+      "senseId": "hockey puck:ice-sports",
+      "batch": "0900",
+      "questionId": "hockey-puck-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是硬橡膠扁圓盤，可立邊旋轉，非球、刀或頭盔。"
+    },
+    {
+      "senseId": "slap shot:ice-sports",
+      "batch": "0900",
+      "questionId": "slap-shot-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "先大幅拉桿再揮擊射門，與手腕快射或傳球區分。"
+    },
+    {
+      "senseId": "short program:ice-sports",
+      "batch": "0900",
+      "questionId": "short-program-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "這場較短節目有指定元素，與該場較長的自由滑區分。"
+    },
+    {
+      "senseId": "pair skating:ice-sports",
+      "batch": "0900",
+      "questionId": "pair-skating-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩位搭檔演出拋跳與托舉，與單人、競速、以步法與節奏為主的冰舞區分，未斷言現行規則。"
+    },
+    {
+      "senseId": "ice dance:ice-sports",
+      "batch": "0900",
+      "questionId": "ice-dance-ice-sports-20261218-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是成對舞步與音樂詮釋，避免把某一動作概括成現行禁令。"
+    },
+    {
+      "senseId": "fishing rod:angling",
+      "batch": "0930",
+      "questionId": "fishing-rod-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Long pole carrying visible line, not any gear container or net."
+    },
+    {
+      "senseId": "fishing line:angling",
+      "batch": "0930",
+      "questionId": "fishing-line-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Fine transparent strand, not grip, sinker or float; use artificial lure rather than suggesting a bare line terminates in loose bait."
+    },
+    {
+      "senseId": "fishing hook:angling",
+      "batch": "0930",
+      "questionId": "fishing-hook-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pointed curved hook, not reel, spool or float."
+    },
+    {
+      "senseId": "fishing reel:angling",
+      "batch": "0930",
+      "questionId": "fishing-reel-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Line winding device, not hook, net or bucket."
+    },
+    {
+      "senseId": "landing net:angling",
+      "batch": "0930",
+      "questionId": "landing-net-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Handled net for lifting a fish already hooked, not generic fishing net; new context separated from example."
+    },
+    {
+      "senseId": "tackle box:angling",
+      "batch": "0930",
+      "questionId": "tackle-box-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Compartments holding small spare gear, not electronics or a reel/net."
+    },
+    {
+      "senseId": "bait shop:angling",
+      "batch": "0930",
+      "questionId": "bait-shop-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Dedicated bait storefront; not fish sales, exhibit or ferry service."
+    },
+    {
+      "senseId": "fish finder:angling",
+      "batch": "0930",
+      "questionId": "fish-finder-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Sonar returns are possible targets, not positive fish identification."
+    },
+    {
+      "senseId": "spinning reel:angling",
+      "batch": "0930",
+      "questionId": "spinning-reel-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Open-faced reel subtype with rotor and spool that does not rotate during modeled retrieval; axial oscillation is compatible, unlike an absolute fixed-position claim."
+    },
+    {
+      "senseId": "fishing float:angling",
+      "batch": "0930",
+      "questionId": "fishing-float-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Water-surface bite indicator, not conclusive proof of a bite or synonymously a sinker; bobber same use should group."
+    },
+    {
+      "senseId": "barbless hook:angling",
+      "batch": "0930",
+      "questionId": "barbless-hook-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "No backward projection on pictured hook, contrasted with barbed specimen without implying ordinary hooks must be barbed."
+    },
+    {
+      "senseId": "fishing pier:angling",
+      "batch": "0930",
+      "questionId": "fishing-pier-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pier used for anglers, whether freshwater or sea, not a statement of exclusive use or the structural definition of all piers."
+    },
+    {
+      "senseId": "fly fishing:angling",
+      "batch": "0930",
+      "questionId": "fly-fishing-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Technique characterized by artificial fly and specialized line; corrected natural translation and distinguished exhibit from own example."
+    },
+    {
+      "senseId": "ice fishing:angling",
+      "batch": "0930",
+      "questionId": "ice-fishing-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Fishing through ice opening; corrected inverted fly fishing reason, separated imagery without safety/local rules."
+    },
+    {
+      "senseId": "chest waders:angling",
+      "batch": "0930",
+      "questionId": "chest-waders-angling-20261218-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Waterproof garment reaches chest, unlike simple boots/hat/flotation vest; upper limit described as chest rather than shoulders."
+    },
+    {
+      "senseId": "dance studio:dance",
+      "batch": "1000",
+      "questionId": "dance-studio-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供排舞與教學的教室，和別種場館設施分開。"
+    },
+    {
+      "senseId": "dance partner:dance",
+      "batch": "1000",
+      "questionId": "dance-partner-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "與自己搭檔跳舞的人；不是持票者、舞台監督或教樂器的人。"
+    },
+    {
+      "senseId": "dance recital:dance",
+      "batch": "1000",
+      "questionId": "dance-recital-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "學員公開發表已練成的舞作，而非閉門排練、錄音或義賣。"
+    },
+    {
+      "senseId": "dance notation:dance",
+      "batch": "1000",
+      "questionId": "dance-notation-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用符號保存動作，以沒有錄影但可讀書面記號的情境區分和聲、燈光及票號。"
+    },
+    {
+      "senseId": "ballet barre:dance",
+      "batch": "1000",
+      "questionId": "ballet-barre-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扶手本體與在把桿旁做的練習分開。"
+    },
+    {
+      "senseId": "pointe shoes:dance",
+      "batch": "1000",
+      "questionId": "pointe-shoes-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鞋頭結構能支撐足尖，改用自然中文，不教足尖技法。"
+    },
+    {
+      "senseId": "barre work:dance",
+      "batch": "1000",
+      "questionId": "barre-work-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扶把桿的芭蕾練習，不是把桿本體、試裝或清潔。"
+    },
+    {
+      "senseId": "line of dance:dance",
+      "batch": "1000",
+      "questionId": "line-of-dance-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舞池裡行進舞種共同遵循的方向，不是排舞 line dance 或人排成一列。"
+    },
+    {
+      "senseId": "eight count:dance",
+      "batch": "1000",
+      "questionId": "eight-count-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "練舞用八個拍子組成一組，而非曲速、一段舞蹈或音樂提醒；移除冠詞洩題。"
+    },
+    {
+      "senseId": "social dance:dance",
+      "batch": "1000",
+      "questionId": "social-dance-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "當事人為了交流共舞，不評分也不為正式演出彩排。"
+    },
+    {
+      "senseId": "folk dance:dance",
+      "batch": "1000",
+      "questionId": "folk-dance-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特定社群傳下的舞步，以村莊傳統與地方活動排除即興或健身。"
+    },
+    {
+      "senseId": "tap dance:dance",
+      "batch": "1000",
+      "questionId": "tap-dance-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鞋底敲擊會形成表演節奏，既不是默劇也不是休息。"
+    },
+    {
+      "senseId": "box step:dance",
+      "batch": "1000",
+      "questionId": "box-step-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用腳印形成方框而不是講模糊的走位步序，區分定點轉身及向前弓步。"
+    },
+    {
+      "senseId": "music cue:dance",
+      "batch": "1000",
+      "questionId": "music-cue-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "演出中以特定樂句或和弦觸發上場或做下一動作，限定音樂而非一般可聽音效或舞台燈光。"
+    },
+    {
+      "senseId": "principal dancer:dance",
+      "batch": "1000",
+      "questionId": "principal-dancer-dance-20261218-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用特定舞團的職級說法，與 soloist 分開，未宣稱所有團都一樣。"
+    },
+    {
+      "senseId": "sample vial:fragrance",
+      "batch": "1030",
+      "questionId": "sample-vial-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小瓶裝兩毫升液體以試香，與正裝和紙／緞帶不同；台灣用『正品大瓶／大瓶裝』較自然。"
+    },
+    {
+      "senseId": "travel spray:fragrance",
+      "batch": "1030",
+      "questionId": "travel-spray-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "便攜小噴瓶可噴霧，非漏斗、試紙或展示架；C 補香水以排除其他產品旅行噴瓶。"
+    },
+    {
+      "senseId": "perfume bottle:fragrance",
+      "batch": "1030",
+      "questionId": "perfume-bottle-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "盛香水的專用瓶有實用性，非置皂、印標籤或放珠寶；舊 perfume 同一物件搭配若已正式獨立教過則去重。"
+    },
+    {
+      "senseId": "solid perfume:fragrance",
+      "batch": "1030",
+      "questionId": "solid-perfume-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "膏狀個人香水，非液態洗手乳、噴霧或吸液擴香；C 把『碰展示品』改可見標籤和描述。"
+    },
+    {
+      "senseId": "scented candle:fragrance",
+      "batch": "1030",
+      "questionId": "scented-candle-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "香味及燭芯辨識與其他堆疊香品不同，等待全檔檢查舊 candle 第一例、香氛蠟燭同詞。"
+    },
+    {
+      "senseId": "candle warmer:fragrance",
+      "batch": "1030",
+      "questionId": "candle-warmer-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是加熱整個帶芯蠟燭的裝置，非熄火器或無芯蠟塊；C 補光源及加熱動作、消除其代名詞歧義。"
+    },
+    {
+      "senseId": "wax melt:fragrance",
+      "batch": "1030",
+      "questionId": "wax-melt-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "蠟塊無芯而受熱散香，非容器、蠟燭或加熱器。"
+    },
+    {
+      "senseId": "reed diffuser:fragrance",
+      "batch": "1030",
+      "questionId": "reed-diffuser-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用插在香氛液中的多孔棒吸液散香，和加熱、噴霧不同；改善『棒材』『瓶口上方』的直譯。"
+    },
+    {
+      "senseId": "room spray:fragrance",
+      "batch": "1030",
+      "questionId": "room-spray-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用途是空間空氣，而非布面、護膚或燃香；C 說明要瓶裝噴霧，免線香能達成同樣效果。"
+    },
+    {
+      "senseId": "linen spray:fragrance",
+      "batch": "1030",
+      "questionId": "linen-spray-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "產品打算用於床單和枕套，和空間噴霧的用途劃分；不暗示無通用產品。"
+    },
+    {
+      "senseId": "incense stick:fragrance",
+      "batch": "1030",
+      "questionId": "incense-stick-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有燃香的細棒而非架放器具、吸管或蠟燭；兩題線索和物品層級相符。"
+    },
+    {
+      "senseId": "incense holder:fragrance",
+      "batch": "1030",
+      "questionId": "incense-holder-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "底座承托線香並接灰，實物對比香味層次後調及被支撐的線香。"
+    },
+    {
+      "senseId": "top note:fragrance",
+      "batch": "1030",
+      "questionId": "top-note-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "早期可察覺的階段，不固定數秒；前調可不只一項，改理由避免絕對化。"
+    },
+    {
+      "senseId": "base note:fragrance",
+      "batch": "1030",
+      "questionId": "base-note-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "留到後段較明顯，與較早香氣、實體香座或織品噴霧區分；不寫固定時間。"
+    },
+    {
+      "senseId": "catch a whiff:fragrance",
+      "batch": "1030",
+      "questionId": "catch-a-whiff-fragrance-20261218-1030",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "突然短暫聞到香味，保留之後 of + 氣味來源並視為同一搭配，不另開 catch a whiff of。"
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 60,
+  "accepted": 60,
+  "hold": 0,
+  "amended": 52,
+  "tiers": {
+    "beginner": 17,
+    "intermediate": 28,
+    "advanced": 15
+  },
+  "totals": {
+    "senses": 26029,
+    "heads": 22906,
+    "questions": 52546
+  }
+}
