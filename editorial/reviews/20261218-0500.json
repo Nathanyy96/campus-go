@@ -1,0 +1,502 @@
+{
+  "base": "e62984550a28a7b54ed5778d0f25cb4fdcd9a398",
+  "freeze": "2026-12-18T05:00:00Z",
+  "counts": [
+    {
+      "batch": "0300",
+      "entryCommit": "0bfc1944b358abc54ddaabe777a362aebe7375b2",
+      "questionCommit": "ddec086dec91d568b247613eb5c5d8966298e685",
+      "entrySHA256": "9dcbb0e514933c28a0713fd4f662428c5bd7f743400b507432015754c998496a",
+      "questionSHA256": "502790265caecd9520283bed0eb5751640ba1da656b73c27343a9a09352a2288",
+      "intake": 23,
+      "accepted": 23,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0500-01.json",
+        "editorial/questions/qa-approved-20261218-0500-01.json"
+      ]
+    },
+    {
+      "batch": "0330",
+      "entryCommit": "d0c9366968c32e56d092cf6fa16571665ed88479",
+      "questionCommit": "cf5fbcb39562e49037c4508d156af5452a07bd21",
+      "entrySHA256": "ae370314bb4dd5b9651e1e23eb63498ca23a822f796cf54a571191a8fb30af7d",
+      "questionSHA256": "2184375ec07a18f994699a9f98cb3e4e3fd68a39df64c87d83410db36a90e8ed",
+      "intake": 9,
+      "accepted": 8,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0500-02.json",
+        "editorial/questions/qa-approved-20261218-0500-02.json"
+      ]
+    },
+    {
+      "batch": "0400",
+      "entryCommit": "fe13d8731bcf46cc9905ec7c3a82b2daecfa7d9f",
+      "questionCommit": "f7388bd4820014934a29c9c6f06ee23fbc96d10d",
+      "entrySHA256": "dcba73634f930a5d58f1be4cf65304475ca33a156b2c3e0589e10a46b7028356",
+      "questionSHA256": "886c48875932d2b172cf54cd6676f0f8d36bc28b8ba3f2591953ffb9c3d3f093",
+      "intake": 21,
+      "accepted": 21,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0500-03.json",
+        "editorial/questions/qa-approved-20261218-0500-03.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "snap peas:fresh-produce",
+      "batch": "0300",
+      "questionId": "snap-peas-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓厚可食豆莢vs扁薄荷蘭豆"
+    },
+    {
+      "senseId": "snow peas:fresh-produce",
+      "batch": "0300",
+      "questionId": "snow-peas-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扁薄莢透出小豆粒，非食嫩梢"
+    },
+    {
+      "senseId": "stone fruit:fresh-produce",
+      "batch": "0300",
+      "questionId": "stone-fruit-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單一硬果核及櫻桃杏子例正確，非柑橘或堅果"
+    },
+    {
+      "senseId": "beet greens:fresh-produce",
+      "batch": "0300",
+      "questionId": "beet-greens-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紅色葉柄仍連甜菜根，可食部位是葉而非根"
+    },
+    {
+      "senseId": "broccoli florets:fresh-produce",
+      "batch": "0300",
+      "questionId": "broccoli-florets-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分下的小花球非粗莖，修不自然的青花菜小朵"
+    },
+    {
+      "senseId": "baby spinach:fresh-produce",
+      "batch": "0300",
+      "questionId": "baby-spinach-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 改成午餐捲餅整葉入餡，非另一個包裝上的定義"
+    },
+    {
+      "senseId": "fennel bulb:fresh-produce",
+      "batch": "0300",
+      "questionId": "fennel-bulb-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 明確連到茴香莖葉下方的膨大基部，非僅靠香氣"
+    },
+    {
+      "senseId": "corn silk:fresh-produce",
+      "batch": "0300",
+      "questionId": "corn-silk-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 明示玉米外葉底下的細絲，與 C 的採出場景互補"
+    },
+    {
+      "senseId": "potato eyes:fresh-produce",
+      "batch": "0300",
+      "questionId": "potato-eyes-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "馬鈴薯塊莖表面可冒芽的點，非果核或玉米外葉"
+    },
+    {
+      "senseId": "peach pit:fresh-produce",
+      "batch": "0300",
+      "questionId": "peach-pit-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "果核與果心區別單硬核及多籽硬心，修生硬譯詞"
+    },
+    {
+      "senseId": "celery heart:fresh-produce",
+      "batch": "0300",
+      "questionId": "celery-heart-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內側嫩莖與外側莖，非相鄰的葉菜或花球"
+    },
+    {
+      "senseId": "fennel fronds:fresh-produce",
+      "batch": "0300",
+      "questionId": "fennel-fronds-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球莖上方羽毛狀細葉，非茴香籽"
+    },
+    {
+      "senseId": "pea shoots:fresh-produce",
+      "batch": "0300",
+      "questionId": "pea-shoots-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "嫩梢、嫩葉、捲鬚、未結莢，非豆莢或別種葉"
+    },
+    {
+      "senseId": "flat-leaf parsley:fresh-produce",
+      "batch": "0300",
+      "questionId": "flat-leaf-parsley-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同屬巴西里但葉片較平展，不以表面光滑為硬定義"
+    },
+    {
+      "senseId": "iceberg lettuce:fresh-produce",
+      "batch": "0300",
+      "questionId": "iceberg-lettuce-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "淡色內葉清脆而緊密結球，非鬆軟奶油萵苣"
+    },
+    {
+      "senseId": "butter lettuce:fresh-produce",
+      "batch": "0300",
+      "questionId": "butter-lettuce-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "葉較嫩可彎折且鬆結球，不是緊實脆球"
+    },
+    {
+      "senseId": "romaine hearts:fresh-produce",
+      "batch": "0300",
+      "questionId": "romaine-hearts-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只留下蘿蔓萵苣中心葉，非地下根或整頭菜"
+    },
+    {
+      "senseId": "turnip greens:fresh-produce",
+      "batch": "0300",
+      "questionId": "turnip-greens-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蕪菁食用根與葉分開賣；避免把膨大的根叫鱗莖"
+    },
+    {
+      "senseId": "mustard greens:fresh-produce",
+      "batch": "0300",
+      "questionId": "mustard-greens-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "葉與芥菜籽是同類植物的不同部位，非別種葉菜"
+    },
+    {
+      "senseId": "water spinach:fresh-produce",
+      "batch": "0300",
+      "questionId": "water-spinach-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "C 用中空長莖可直接判別，不依賴較冷門別名 kangkong"
+    },
+    {
+      "senseId": "chive blossoms:fresh-produce",
+      "batch": "0300",
+      "questionId": "chive-blossoms-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "來源明確是細香蔥花序，與南瓜類花及香草葉不同"
+    },
+    {
+      "senseId": "apple core:fresh-produce",
+      "batch": "0300",
+      "questionId": "apple-core-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蘋果中間包籽的果心，非果梗、果皮或橘子瓣"
+    },
+    {
+      "senseId": "squash blossoms:fresh-produce",
+      "batch": "0300",
+      "questionId": "squash-blossoms-fresh-produce-20261218-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "食材是南瓜類可食花而非瓜果本身，含櫛瓜花"
+    },
+    {
+      "senseId": "make change:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "make-change-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicitly separate change after purchase and changing a large bill into equivalent small ones."
+    },
+    {
+      "senseId": "count back change:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "count-back-change-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specific running-count method rather than generic making change; explain and translate with the starting price and ending amount."
+    },
+    {
+      "senseId": "payee line:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "payee-line-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Name of recipient, distinct from date, signature and memo; no validity/advice claims."
+    },
+    {
+      "senseId": "cash rounding:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "cash-rounding-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Fictional classroom rounding, not a universal market policy; natural TW and exact toy denominations."
+    },
+    {
+      "senseId": "coin sorter:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "coin-sorter-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Device sorts mixed coins, unlike storage or print-only options; fix dropped-coin syntax."
+    },
+    {
+      "senseId": "cash box:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "cash-box-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Portable container for banknotes and coins, distinct from sorting device, paper folder and display."
+    },
+    {
+      "senseId": "change jar:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "change-jar-cash-and-receipts-20261218-0330",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已核對本次基準 e6298455 的 editorial/entries/qa-approved-20261211-1700.json：coin jar:main 明確指家中放零錢的罐子、例句與用途相同。保留既有詞條，不新增別名卡。"
+    },
+    {
+      "senseId": "amount tendered:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "amount-tendered-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Cash handed over before change, not basket total or till surplus; make received-change agency explicit."
+    },
+    {
+      "senseId": "cash overage:cash-and-receipts",
+      "batch": "0330",
+      "questionId": "cash-overage-cash-and-receipts-20261218-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Positive till difference, not inferred overcharge, sales, or discount."
+    },
+    {
+      "senseId": "music rest:piano-keyboard",
+      "batch": "0400",
+      "questionId": "music-rest-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "琴上托譜配件，收窄至裝在樂器上的支架，區分既有可獨立摺收的 music stand。"
+    },
+    {
+      "senseId": "hands separately:piano-keyboard",
+      "batch": "0400",
+      "questionId": "hands-separately-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修正 with hands separately；在看譜且先右後左的情境排除背譜和齊奏。"
+    },
+    {
+      "senseId": "key cover:piano-keyboard",
+      "batch": "0400",
+      "questionId": "key-cover-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "闔上遮住鍵盤，不是琴前座椅、地墊或托譜用的配件。"
+    },
+    {
+      "senseId": "black keys:piano-keyboard",
+      "batch": "0400",
+      "questionId": "black-keys-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在鍵盤上找 D/E 和 G/A 之間的凸起黑鍵，與白鍵、踏板、格柵分開。"
+    },
+    {
+      "senseId": "white keys:piano-keyboard",
+      "batch": "0400",
+      "questionId": "white-keys-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用 C 到 B 的七個自然音，與凸起的黑鍵或音量控制區分。"
+    },
+    {
+      "senseId": "octave jump:piano-keyboard",
+      "batch": "0400",
+      "questionId": "octave-jump-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高一個八度的同名音，非同音高、半音連奏或樂曲速度。"
+    },
+    {
+      "senseId": "transpose button:piano-keyboard",
+      "batch": "0400",
+      "questionId": "transpose-button-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "操作後同一鍵的音高整體改變，不只是音量、通電或節拍。"
+    },
+    {
+      "senseId": "cross hands:piano-keyboard",
+      "batch": "0400",
+      "questionId": "cross-hands-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一手越過另一手在對側彈奏，不是換座、數拍或放開踏板。"
+    },
+    {
+      "senseId": "finger substitution:piano-keyboard",
+      "batch": "0400",
+      "questionId": "finger-substitution-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一根手指接替另一根，琴鍵保持按住，非斷奏或踏板動作。"
+    },
+    {
+      "senseId": "key action:piano-keyboard",
+      "batch": "0400",
+      "questionId": "key-action-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限於連桿、槓桿與回位機構，而非手感主觀描述。"
+    },
+    {
+      "senseId": "half pedaling:piano-keyboard",
+      "batch": "0400",
+      "questionId": "half-pedaling-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "使用延音踏板中間深度，不是換指、跨手或看速度記號。"
+    },
+    {
+      "senseId": "sostenuto pedal:piano-keyboard",
+      "batch": "0400",
+      "questionId": "sostenuto-pedal-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只延長踩下時已按住的音，不包含後來彈的音，區分既有 sustain/damper pedal。"
+    },
+    {
+      "senseId": "pedal extender:piano-keyboard",
+      "batch": "0400",
+      "questionId": "pedal-extender-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "坐在琴椅上踩不到原踏板，以較高的連動踏桿操作，非移動腳輪、墊高坐墊或譜架。"
+    },
+    {
+      "senseId": "split point:piano-keyboard",
+      "batch": "0400",
+      "questionId": "split-point-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同八度內 C 移至 G，低音一側獲得更多琴鍵，非音量和速度。"
+    },
+    {
+      "senseId": "finger numbers:piano-keyboard",
+      "batch": "0400",
+      "questionId": "finger-numbers-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以此版本的標記位置為例而不普遍化，並明示以數字指示哪一根手指，不是小節號。"
+    },
+    {
+      "senseId": "piano caster:piano-keyboard",
+      "batch": "0400",
+      "questionId": "piano-caster-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "琴腳底下的轉向輪，非踏板連動件、鉸鏈或固定譜架。"
+    },
+    {
+      "senseId": "piano wire:piano-keyboard",
+      "batch": "0400",
+      "questionId": "piano-wire-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用一捲未安裝的原料對照完成琴弦，不把鋼線原料當成琴弦成品。"
+    },
+    {
+      "senseId": "half note:piano-keyboard",
+      "batch": "0400",
+      "questionId": "half-note-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一題識讀空心符頭、符幹；另一題把兩拍限定為四四拍。"
+    },
+    {
+      "senseId": "quarter note:piano-keyboard",
+      "batch": "0400",
+      "questionId": "quarter-note-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一題看符頭與符尾；另一題把一拍限定為四四拍。"
+    },
+    {
+      "senseId": "eighth note:piano-keyboard",
+      "batch": "0400",
+      "questionId": "eighth-note-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以獨立書寫的單符尾辨認；另一題以四四拍的一拍兩等分辨認。"
+    },
+    {
+      "senseId": "grand staff:piano-keyboard",
+      "batch": "0400",
+      "questionId": "grand-staff-piano-keyboard-20261218-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "大括號連起兩行譜表，非拍號、加線或和弦表。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "cash up:cash-and-receipts",
+      "reason": "與已審核的 reconcile the till 結帳核對流程重疊，保留原詞條。"
+    },
+    {
+      "senseId": "middle c:piano-keyboard",
+      "reason": "照慣例保留顯示名稱 middle C；等待系統將顯示與比對用字分開。"
+    },
+    {
+      "senseId": "sling bag:carried-bags",
+      "reason": "包袋題庫未在凍結前發布，本批不審，下一批繼續。"
+    }
+  ],
+  "intake": 53,
+  "accepted": 52,
+  "hold": 1,
+  "amended": 52,
+  "tiers": {
+    "beginner": 18,
+    "intermediate": 27,
+    "advanced": 7
+  },
+  "totals": {
+    "senses": 25883,
+    "heads": 22760,
+    "questions": 52254
+  }
+}
