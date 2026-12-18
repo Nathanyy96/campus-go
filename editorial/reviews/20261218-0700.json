@@ -1,0 +1,618 @@
+{
+  "base": "321afde19243a91f6ae161e4d8476547b168f5ed",
+  "freeze": "2026-12-18T07:00:00Z",
+  "counts": [
+    {
+      "batch": "0430",
+      "entryCommit": "ad87182f73adbcc15d89e5bf0ed954bc48efe878",
+      "questionCommit": "4d5fe6445e7cbfd683502ab0f8cdd28b87179978",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "970588844ae3d89e8ffd96b0ab7c287ced468e8477a9db6b9692bad1fc9ea6c4",
+      "questionSHA256": "07df6297467416666e79bd66458d8ba77630e8f8ae46a4f7058afb124b4cd0e7",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0700-01.json",
+        "editorial/questions/qa-approved-20261218-0700-01.json"
+      ]
+    },
+    {
+      "batch": "0530",
+      "entryCommit": "43bd44299bb3128e2c6d306291d876fbdb20a7f3",
+      "questionCommit": "1a95316eafa60f21902d93cf7c717b7684ea7470",
+      "questionRange": [
+        0,
+        12
+      ],
+      "entrySHA256": "914725bdcd32a59172c1d3d92e14c2bab494efeb219793768561f990b0445e29",
+      "questionSHA256": "5d88b3fd3a1a58de6b1bd37746238fbb3ac79f9d37fe27a24d8ef90f982d3359",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0700-02.json",
+        "editorial/questions/qa-approved-20261218-0700-02.json"
+      ]
+    },
+    {
+      "batch": "0530",
+      "entryCommit": "665536ee485e2bf18ab7f724176010f8ebd70247",
+      "questionCommit": "1a95316eafa60f21902d93cf7c717b7684ea7470",
+      "questionRange": [
+        12,
+        35
+      ],
+      "entrySHA256": "3b26f6c35cfb99efabe8d9d5445d1555663a7401d35c74e8eca145de53cbcc2a",
+      "questionSHA256": "5d88b3fd3a1a58de6b1bd37746238fbb3ac79f9d37fe27a24d8ef90f982d3359",
+      "intake": 23,
+      "accepted": 23,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0700-03.json",
+        "editorial/questions/qa-approved-20261218-0700-03.json"
+      ]
+    },
+    {
+      "batch": "0600",
+      "entryCommit": "55897e4b4465a57d563846e36e597eabc96d68da",
+      "questionCommit": "7365a2f7dce348464353db64a1b6776df20c8f8c",
+      "questionRange": [
+        0,
+        6
+      ],
+      "entrySHA256": "0c033fcc9d099ddbd0fa4843ee21fec1b0ac1116a76df60a36af5be7c26002da",
+      "questionSHA256": "207d73f3d5ba72ba5a89b9dffc9760475d7ffbf87721887f1c134455dba95d24",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0700-04.json",
+        "editorial/questions/qa-approved-20261218-0700-04.json"
+      ]
+    },
+    {
+      "batch": "0630",
+      "entryCommit": "9e44807302e7636b42d138e8136d63b6a0b04e18",
+      "questionCommit": "a0072e0c07a4cb7cb9c5b7f96cc6f423ceb7f6c9",
+      "questionRange": [
+        0,
+        6
+      ],
+      "entrySHA256": "720960c82a481db042731654e18eb46ba3b43b323b2189d6fd2459730b10252e",
+      "questionSHA256": "9255357c1dc7d85e1e0242bc2fd6918289345f9af73ab0762efd34f93286f0bd",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0700-05.json",
+        "editorial/questions/qa-approved-20261218-0700-05.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "sling bag:carried-bags",
+      "batch": "0430",
+      "questionId": "sling-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小巧貼身、可轉到胸前不脫背帶；與郵差包常見寬翻蓋及垂身側的位置區分。"
+    },
+    {
+      "senseId": "sternum strap:carried-bags",
+      "batch": "0430",
+      "questionId": "sternum-strap-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "橫接兩條肩帶；chest strap 在背包語境為同物，合併為別名。"
+    },
+    {
+      "senseId": "compression strap:carried-bags",
+      "batch": "0430",
+      "questionId": "compression-strap-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "束住包身與內容物，而非連接肩帶；避免緊實像質地的譯法。"
+    },
+    {
+      "senseId": "roll-top bag:carried-bags",
+      "batch": "0430",
+      "questionId": "roll-top-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只捲袋口向下、扣住，不捲整個袋，不暗示防水。"
+    },
+    {
+      "senseId": "shoe compartment:carried-bags",
+      "batch": "0430",
+      "questionId": "shoe-compartment-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鞋子專用帶拉鍊的分隔空間，與文件套或水壺架不同。"
+    },
+    {
+      "senseId": "padded sleeve:carried-bags",
+      "batch": "0430",
+      "questionId": "padded-sleeve-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是容納物件的保護套且有泡棉緩衝，不是只環掛或標示物品。"
+    },
+    {
+      "senseId": "bag feet:carried-bags",
+      "batch": "0430",
+      "questionId": "bag-feet-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把包底墊離接觸面；例句可以是金屬，但通用定義不限制材質。"
+    },
+    {
+      "senseId": "grab handle:carried-bags",
+      "batch": "0430",
+      "questionId": "grab-handle-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短把手供手提及從行李架拿下；若舊 carry handle 已含此用法，合併，不硬切近義。"
+    },
+    {
+      "senseId": "key leash:carried-bags",
+      "batch": "0430",
+      "questionId": "key-leash-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "包內短繫帶的扣環留住鑰匙，能找到但不需另裝入零錢包。"
+    },
+    {
+      "senseId": "hip belt:carried-bags",
+      "batch": "0430",
+      "questionId": "hip-belt-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "繫骨盆附近、將部分重量轉給骨盆；不同於胸帶或提把。"
+    },
+    {
+      "senseId": "load lifter:carried-bags",
+      "batch": "0430",
+      "questionId": "load-lifter-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "斜接肩帶上端／包頂，拉近背包上端，沒有宣稱減少實際重量。"
+    },
+    {
+      "senseId": "handlebar bag:carried-bags",
+      "batch": "0430",
+      "questionId": "handlebar-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定位置是車把，非座墊或車架；英語 bicycle handlebars 自然。"
+    },
+    {
+      "senseId": "duffel bag:carried-bags",
+      "batch": "0430",
+      "questionId": "duffel-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長筒軟質、裝運動或過夜用品，與水桶包不同；兩拼法記於同卡。"
+    },
+    {
+      "senseId": "bucket bag:carried-bags",
+      "batch": "0430",
+      "questionId": "bucket-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直立圓底與束繩顯示桶形，不是橫長筒袋或平信封。"
+    },
+    {
+      "senseId": "messenger bag:carried-bags",
+      "batch": "0430",
+      "questionId": "messenger-bag-carried-bags-20261218-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "郵差包常用較大片翻蓋、包可垂身側，與胸前緊貼的小斜背包不同。"
+    },
+    {
+      "senseId": "beach wagon:coastal-scenes",
+      "batch": "0530",
+      "questionId": "beach-wagon-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Purpose-built sand cart; distinguishes nonwheeled blanket/towel and seat. Long-handle attachment clear."
+    },
+    {
+      "senseId": "sand scoop:coastal-scenes",
+      "batch": "0530",
+      "questionId": "sand-scoop-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Cupped scoop, not a sand mold pressed for a shape; cloze now observable division into leveled scoopfuls."
+    },
+    {
+      "senseId": "sea mist:coastal-scenes",
+      "batch": "0530",
+      "questionId": "sea-mist-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Mist is suspended droplets over/across seawater; smoke, dust, splash don't fit. Sea fog overlaps in common speech; favor alias merge if archive same meaning."
+    },
+    {
+      "senseId": "tidal inlet:coastal-scenes",
+      "batch": "0530",
+      "questionId": "tidal-inlet-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Water route connecting open sea with sheltered body under tidal flow, not rock opening, sand heap or dry path."
+    },
+    {
+      "senseId": "sand drift:coastal-scenes",
+      "batch": "0530",
+      "questionId": "sand-drift-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Windblown localized deposit, not necessarily a stable landform/dune. Define the material pile rather than location."
+    },
+    {
+      "senseId": "land breeze:coastal-scenes",
+      "batch": "0530",
+      "questionId": "land-breeze-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Physical thermal mechanism narrows directional offshore wind; nighttime not mandatory."
+    },
+    {
+      "senseId": "wave trough:coastal-scenes",
+      "batch": "0530",
+      "questionId": "wave-trough-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Lowest water surface between crests, not a tidal stage or sand ridge. Floating marker rides the low surface rather than sinking."
+    },
+    {
+      "senseId": "sand mold:coastal-scenes",
+      "batch": "0530",
+      "questionId": "sand-mold-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Shape-making container, differentiated from scooping or seating; preserve mold/mould as orthographic variants."
+    },
+    {
+      "senseId": "wave crest:coastal-scenes",
+      "batch": "0530",
+      "questionId": "wave-crest-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Highest part at a moment rather than maximum attained over time; counterpoint to trough."
+    },
+    {
+      "senseId": "sea arch:coastal-scenes",
+      "batch": "0530",
+      "questionId": "sea-arch-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Coastal erosion shapes arch; no implication of human cutting or sole universal sequence. Narrow to named sea arch by rock span and through opening."
+    },
+    {
+      "senseId": "beach chair:coastal-scenes",
+      "batch": "0530",
+      "questionId": "beach-chair-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Portable seat intended for beach; can be folding but not synonymous with folding chair. Sitting rather than using cargo transport needs actual seat cue."
+    },
+    {
+      "senseId": "onshore wind:coastal-scenes",
+      "batch": "0530",
+      "questionId": "onshore-wind-coastal-scenes-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Direction from sea to land, independent of whether it was thermally driven; contrast with broad offshore and narrower sea breeze."
+    },
+    {
+      "senseId": "ice chute:cold-drinks",
+      "batch": "0530",
+      "questionId": "ice-chute-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定槽道讓冰順勢滑出，區分水箱、手持冰鏟和下方接水盤。"
+    },
+    {
+      "senseId": "ice scoop:cold-drinks",
+      "batch": "0530",
+      "questionId": "ice-scoop-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有短握柄和凹鏟面的舀冰工具，不是固定出冰槽、杯蓋或攪拌棒。"
+    },
+    {
+      "senseId": "nugget ice:cold-drinks",
+      "batch": "0530",
+      "questionId": "nugget-ice-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冰屑壓成的小顆粒，與硬方冰、刨冰薄片和水果區隔。"
+    },
+    {
+      "senseId": "shaved ice:cold-drinks",
+      "batch": "0530",
+      "questionId": "shaved-ice-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "刨成細片，可作冰品；既不是壓實顆粒也不是完整冰球。"
+    },
+    {
+      "senseId": "fountain drink:cold-drinks",
+      "batch": "0530",
+      "questionId": "fountain-drink-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "販賣處用飲料機直接接進杯子，不是預先裝好的瓶或盒。"
+    },
+    {
+      "senseId": "syrup pump:cold-drinks",
+      "batch": "0530",
+      "questionId": "syrup-pump-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按壓糖漿瓶口取出糖漿，不保證所有型號精確定量。"
+    },
+    {
+      "senseId": "ice sphere:cold-drinks",
+      "batch": "0530",
+      "questionId": "ice-sphere-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同卡提示 ice ball；是完整球狀冰塊，不是方冰或裝飾配料。"
+    },
+    {
+      "senseId": "soda siphon:cold-drinks",
+      "batch": "0530",
+      "questionId": "soda-siphon-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留展示及詞義識別，無加壓或操作細節；區分茶壺、壓頭和杯墊。"
+    },
+    {
+      "senseId": "root beer float:cold-drinks",
+      "batch": "0530",
+      "questionId": "root-beer-float-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用冰淇淋沙士這個自然說法，保留沙士與整球冰淇淋兩個線索。"
+    },
+    {
+      "senseId": "lemon wedge:cold-drinks",
+      "batch": "0530",
+      "questionId": "lemon-wedge-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "三角楔形縱切，而非圓形橫切片或其他杯緣裝飾。"
+    },
+    {
+      "senseId": "mint sprig:cold-drinks",
+      "batch": "0530",
+      "questionId": "mint-sprig-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄荷枝上帶幾片葉，排除糖漿、果皮和吸管。"
+    },
+    {
+      "senseId": "juice concentrate:cold-drinks",
+      "batch": "0530",
+      "questionId": "juice-concentrate-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分開『去掉部分水分』和『加水調回原濃度』兩個練習，不把果肉或果蜜飲料算進。"
+    },
+    {
+      "senseId": "bendy straw:cold-drinks",
+      "batch": "0530",
+      "questionId": "bendy-straw-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把 flexible straw 列為同卡用語；上端彎折而底部仍直。"
+    },
+    {
+      "senseId": "sip lid:cold-drinks",
+      "batch": "0530",
+      "questionId": "sip-lid-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由杯蓋小口直接喝，不需要插吸管，非杯套、杯墊、密封中的蓋子。"
+    },
+    {
+      "senseId": "cup carrier:cold-drinks",
+      "batch": "0530",
+      "questionId": "cup-carrier-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特指外帶時整組搬運數杯，區分既有 cup holder 的座位旁固定放置裝置。"
+    },
+    {
+      "senseId": "ice crusher:cold-drinks",
+      "batch": "0530",
+      "questionId": "ice-crusher-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "由整塊冰打成較小碎塊，與製冰盒、儲冰、舀取分開。"
+    },
+    {
+      "senseId": "dispenser paddle:cold-drinks",
+      "batch": "0530",
+      "questionId": "dispenser-paddle-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "杯子推到板片就出飲料，非放冰、接滴水或顯示費用。"
+    },
+    {
+      "senseId": "frozen lemonade:cold-drinks",
+      "batch": "0530",
+      "questionId": "frozen-lemonade-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "半結凍細冰晶散在檸檬飲中，比一般不定口味 slush 窄，也非只加方冰。"
+    },
+    {
+      "senseId": "filtered water:cold-drinks",
+      "batch": "0530",
+      "questionId": "filtered-water-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只說已通過濾材，不加健康或可安全飲用主張。"
+    },
+    {
+      "senseId": "drink pouch:cold-drinks",
+      "batch": "0530",
+      "questionId": "drink-pouch-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "容器是可彎軟袋且飲料不限果汁；juice pouch 是內容物明確是果汁的情境。"
+    },
+    {
+      "senseId": "bottle crate:cold-drinks",
+      "batch": "0530",
+      "questionId": "bottle-crate-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用有格位的一箱搬運瓶子，不是桌面托盤、杯套或購物袋。"
+    },
+    {
+      "senseId": "fruit cordial:cold-drinks",
+      "batch": "0530",
+      "questionId": "fruit-cordial-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以英式果味濃縮糖漿義為限，與去水濃縮原果汁不同。"
+    },
+    {
+      "senseId": "popping boba:cold-drinks",
+      "batch": "0530",
+      "questionId": "popping-boba-cold-drinks-20261218-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內餡呈液態且咬破會迸出，不是澱粉珍珠或果凍；把 popping pearls 留同卡。"
+    },
+    {
+      "senseId": "hinge cup:furniture",
+      "batch": "0600",
+      "questionId": "hinge-cup-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "杯座是嵌入門板的杯狀鉸鏈零件，不是全部的鉸鏈；C 明示門板鉸鏈剖面。"
+    },
+    {
+      "senseId": "spring shut:furniture",
+      "batch": "0600",
+      "questionId": "spring-shut-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蓋子鬆手後突然彈合而非橫移／鬆脫；動詞片語本身不必限於裝有金屬彈簧。"
+    },
+    {
+      "senseId": "inset cabinet door:furniture",
+      "batch": "0600",
+      "questionId": "inset-cabinet-door-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "關門後嵌於框內，不同於外覆；C 僅看到縫和框也可能是半覆蓋式，補門面和框面齊平。"
+    },
+    {
+      "senseId": "cabinet door stay:furniture",
+      "batch": "0600",
+      "questionId": "cabinet-door-stay-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "撐住抬起的門，不是供旋轉的 hinge、鎖或把手。"
+    },
+    {
+      "senseId": "corner cabinet:furniture",
+      "batch": "0600",
+      "questionId": "corner-cabinet-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "提供轉角收納而非角落任何物品，M 補閉合收納用途。"
+    },
+    {
+      "senseId": "sliding panel:furniture",
+      "batch": "0600",
+      "questionId": "sliding-panel-furniture-20261218-0600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "沿軌推板露出展品，不等於繞鉸鏈的門；可作遮蓋而非出入口。"
+    },
+    {
+      "senseId": "yarn bowl:knitting",
+      "batch": "0630",
+      "questionId": "yarn-bowl-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "碗內放現成線團由槽出線，與線直接捲在線軸、織針盒、繡繃不同。"
+    },
+    {
+      "senseId": "stitch holder:knitting",
+      "batch": "0630",
+      "questionId": "stitch-holder-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "留著整段未收針線圈，非記單一位置的記號扣，更不測針徑、計行或剪斷；修『活線圈』說法。"
+    },
+    {
+      "senseId": "needle gauge:knitting",
+      "batch": "0630",
+      "questionId": "needle-gauge-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "量規以已知孔徑確認織針尺寸，不是織片量針目密度，亦非暫存線圈、收線球或計行。"
+    },
+    {
+      "senseId": "dye lot:knitting",
+      "batch": "0630",
+      "questionId": "dye-lot-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同次染製的一批而非用來辨識批次的標號；降低色差風險不保證。"
+    },
+    {
+      "senseId": "yarn winder:knitting",
+      "batch": "0630",
+      "questionId": "yarn-winder-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "轉柄把錨定的線捲成線團，不是出線碗或捲尺，若既有 yarn ball winder/ball winder 同工具則只並列。"
+    },
+    {
+      "senseId": "button band:knitting",
+      "batch": "0630",
+      "questionId": "button-band-knitting-20261218-0630",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "針織開口邊專裝扣件條帶，非袖口、後片、洗標；與廣義 placket 需保留針織範圍。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "shoulder strap:carried-bags",
+      "reason": "已在 strap 的搭配和例句說明，未重複出題。"
+    },
+    {
+      "senseId": "swing open:furniture",
+      "reason": "swing 已用相同搭配及例句教過；保留舊詞與題目。"
+    }
+  ],
+  "intake": 62,
+  "accepted": 62,
+  "hold": 0,
+  "amended": 57,
+  "tiers": {
+    "beginner": 12,
+    "intermediate": 40,
+    "advanced": 10
+  },
+  "totals": {
+    "senses": 25945,
+    "heads": 22822,
+    "questions": 52378
+  }
+}
