@@ -1,0 +1,370 @@
+{
+  "base": "1d8c45bd002350f202476e820f260a990c95493c",
+  "freeze": "2026-12-18T21:00:00Z",
+  "counts": [
+    {
+      "batch": "1900",
+      "entryCommit": "4f28ab542b4b58691c7433cf4c83d9bf747cb957",
+      "questionCommit": "2e5cc729b233d64f1b9fabbf7c11b757180b866c",
+      "intake": 8,
+      "accepted": 7,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2100-01.json",
+        "editorial/questions/qa-approved-20261218-2100-01.json"
+      ]
+    },
+    {
+      "batch": "1930",
+      "entryCommit": "7400fce0e04581a72b2d5d984282f36b1f87c666",
+      "questionCommit": "2a96cef1b96c0ed25e7a49196b1982ff8f937ab5",
+      "intake": 12,
+      "accepted": 11,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2100-02.json",
+        "editorial/questions/qa-approved-20261218-2100-02.json"
+      ]
+    },
+    {
+      "batch": "2000",
+      "entryCommit": "5c3c9c886b09ef7fcb6d85e532b8c8d4f6157eab",
+      "questionCommit": "1e661af87535a2f50430c59b4c32da839a5c268f",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2100-03.json",
+        "editorial/questions/qa-approved-20261218-2100-03.json"
+      ]
+    },
+    {
+      "batch": "2030",
+      "entryCommit": "9d06413154fce9d34a8311a8dba7f04e34198679",
+      "questionCommit": "daf299d52193be6f16c94bf21a29df3e79453154",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-2100-04.json",
+        "editorial/questions/qa-approved-20261218-2100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "gift-wrapping service:gifting",
+      "batch": "1900",
+      "questionId": "gift-wrapping-service-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "付費讓店員把商品包成禮物，非配送、修理或交換。"
+    },
+    {
+      "senseId": "gift registry:gifting",
+      "batch": "1900",
+      "questionId": "gift-registry-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "收禮方登記並供賓客挑選，已選物可標示，與賓客名單、座位或單品標價不同。"
+    },
+    {
+      "senseId": "gift enclosure card:gifting",
+      "batch": "1900",
+      "questionId": "gift-enclosure-card-gifting-20261218-1900",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "同一功能已見 Dec17 Q1130 的 message card:mail-and-packing（附在禮物包裝、供人留話的小卡）；本批放在盒裡或緞帶下、祝福或署名，都沒增加一個獨立義項。"
+    },
+    {
+      "senseId": "pull bow:gifting",
+      "batch": "1900",
+      "questionId": "pull-bow-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拉內側細繩使平帶聚成圈，與單純靠背膠貼上不同；同產品可能另有背膠，但題目辨認的是成形機構。"
+    },
+    {
+      "senseId": "wired ribbon:gifting",
+      "batch": "1900",
+      "questionId": "wired-ribbon-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩邊細金屬絲能定型，C 加材料排除也可造型的普通緞帶。"
+    },
+    {
+      "senseId": "sealing wax:gifting",
+      "batch": "1900",
+      "questionId": "sealing-wax-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "材料是封印用蠟，與完成的蠟印、印模、蠟燭材料分開。"
+    },
+    {
+      "senseId": "self-inking stamp:gifting",
+      "batch": "1900",
+      "questionId": "self-inking-stamp-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內建印台反覆供墨，不等於不加墨浮凸或輸出貼紙。"
+    },
+    {
+      "senseId": "white elephant gift exchange:gifting",
+      "batch": "1900",
+      "questionId": "white-elephant-gift-exchange-gifting-20261218-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "輪流選或搶，與秘密配對送禮、出價或抽籤決定獎品不同；不把特定場規當普遍規則。"
+    },
+    {
+      "senseId": "warm-up sketch:sketching",
+      "batch": "1930",
+      "questionId": "warm-up-sketch-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正式作畫前兩分鐘畫手練習，非肖像成品、標價或色表。"
+    },
+    {
+      "senseId": "add shading:sketching",
+      "batch": "1930",
+      "questionId": "add-shading-sketching-20261218-1930",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "語義只是 add + shading「加上明暗」，每一個語法位置都允許換其他成分；建議補進 shading 例句而非另開詞卡。"
+    },
+    {
+      "senseId": "horizon line:sketching",
+      "batch": "1930",
+      "questionId": "horizon-line-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "畫面水天相接或畫出地平線，非紙緣、投影或標題；保留透視視平線的次用說明。"
+    },
+    {
+      "senseId": "color study:sketching",
+      "batch": "1930",
+      "questionId": "color-study-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "專門比較橘紫色組合的探索稿，非比明度、列器材或正式壁畫。"
+    },
+    {
+      "senseId": "core shadow:sketching",
+      "batch": "1930",
+      "questionId": "core-shadow-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "物體本身背光區中的暗帶，不是落到別處的投影、高光或地平線。"
+    },
+    {
+      "senseId": "lost edge:sketching",
+      "batch": "1930",
+      "questionId": "lost-edge-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相鄰明暗相近造成局部邊緣隱去，不是硬邊、投影或透視消失點。"
+    },
+    {
+      "senseId": "tonal range:sketching",
+      "batch": "1930",
+      "questionId": "tonal-range-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "亮白至近黑的跨度，不是紙張尺寸、線條粗細或透視。"
+    },
+    {
+      "senseId": "lead holder:sketching",
+      "batch": "1930",
+      "questionId": "lead-holder-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "夾爪夾持粗筆芯，非削芯或遮擦圖面。clutch pencil 同義別名只能同卡。"
+    },
+    {
+      "senseId": "vine charcoal:sketching",
+      "batch": "1930",
+      "questionId": "vine-charcoal-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "炭化藤枝仍有枝條形狀，非壓縮炭粉、白粉筆或墨水。"
+    },
+    {
+      "senseId": "compressed charcoal:sketching",
+      "batch": "1930",
+      "questionId": "compressed-charcoal-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "以炭粉壓製成條，非碳化枝條或散裝石墨。"
+    },
+    {
+      "senseId": "eraser shield:sketching",
+      "batch": "1930",
+      "questionId": "eraser-shield-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄片孔讓局部可擦、保護周圍明暗，不是調色或削尖筆芯。"
+    },
+    {
+      "senseId": "fixative spray:sketching",
+      "batch": "1930",
+      "questionId": "fixative-spray-sketching-20261218-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "留住紙上粉彩或炭粉，不是移除墨、添加炭痕或裝框，無噴塗操作。"
+    },
+    {
+      "senseId": "block out the noise:household-sound",
+      "batch": "2000",
+      "questionId": "block-out-the-noise-household-sound-20261218-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Blocking sound, not amplifying/recording/repeating. Core block out a sound/noise sense would subsume this exact phrase."
+    },
+    {
+      "senseId": "heavy footsteps:household-sound",
+      "batch": "2000",
+      "questionId": "heavy-footsteps-household-sound-20261218-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Boot thuds, not light taps, speech or humming. Transparent collocation; should not be a second footsteps sense if existing head already teaches heavy/loud steps."
+    },
+    {
+      "senseId": "noise limit:household-sound",
+      "batch": "2000",
+      "questionId": "noise-limit-household-sound-20261218-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "An organization-set sound level, cue uses a meter, not a rule tied to a real jurisdiction or advice."
+    },
+    {
+      "senseId": "impact noise:household-sound",
+      "batch": "2000",
+      "questionId": "impact-noise-household-sound-20261218-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Structure receives vibration at source from direct hit, contrasted with sound generated initially in air; not denying that heard sound reaches the listener through air."
+    },
+    {
+      "senseId": "airborne noise:household-sound",
+      "batch": "2000",
+      "questionId": "airborne-noise-household-sound-20261218-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Speech originates in air; distinct from impact-noise example, no claims about all transmission paths."
+    },
+    {
+      "senseId": "school motto:school-assembly",
+      "batch": "2030",
+      "questionId": "school-motto-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "全校簡短校訓，非班級名單、地址或單堂課標題。"
+    },
+    {
+      "senseId": "bell schedule:school-assembly",
+      "batch": "2030",
+      "questionId": "bell-schedule-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "列全校第幾節幾點起訖，不列班級科目；區分既有 class schedule 探索某門課何時上。"
+    },
+    {
+      "senseId": "recess bell:school-assembly",
+      "batch": "2030",
+      "questionId": "recess-bell-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指課間開始或結束的校園鐘聲，兩題涵蓋界定和休息結束，非私人提示音。"
+    },
+    {
+      "senseId": "public address system:school-assembly",
+      "batch": "2030",
+      "questionId": "public-address-system-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一對多廣播擴音，與舊 intercom 的門口或室內雙向對講用途不同；PA 縮寫仍在同卡。"
+    },
+    {
+      "senseId": "class secretary:school-assembly",
+      "batch": "2030",
+      "questionId": "class-secretary-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "記錄班會／整理會議資料的學生幹部，非隊長、公車司機、校護。"
+    },
+    {
+      "senseId": "class treasurer:school-assembly",
+      "batch": "2030",
+      "questionId": "class-treasurer-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "管理班費、經費和收據，不以台灣各校總務職責一概而論。"
+    },
+    {
+      "senseId": "perfect attendance:school-assembly",
+      "batch": "2030",
+      "questionId": "perfect-attendance-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是規定場次都到，不是高分、品行或提早放學；分學期到校和排練例。"
+    },
+    {
+      "senseId": "school spirit:school-assembly",
+      "batch": "2030",
+      "questionId": "school-spirit-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以實際參與、出力、替同學加油說明對學校的投入。"
+    },
+    {
+      "senseId": "school colors:school-assembly",
+      "batch": "2030",
+      "questionId": "school-colors-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "正式代表學校的色組，和口號、規章、名次分開；colours 同卡。"
+    },
+    {
+      "senseId": "pep rally:school-assembly",
+      "batch": "2030",
+      "questionId": "pep-rally-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加油的特定目的異於舊 school assembly 的泛稱和志工報告案例；不是球員自己操練。"
+    },
+    {
+      "senseId": "spirit week:school-assembly",
+      "batch": "2030",
+      "questionId": "spirit-week-school-assembly-20261218-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整週多場主題和校園活動，非單場加油集會、考試週或放假。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "E2044:entry-only",
+      "reason": "本次凍結時 13 義未經本輪出題與審核，不納入；平行 Q2100 也排除。"
+    }
+  ],
+  "archive": {
+    "raw": 1021,
+    "approvedBefore": 600,
+    "banks": 6,
+    "sameMinuteQExcluded": true
+  },
+  "intake": 36,
+  "accepted": 34,
+  "hold": 2,
+  "amended": 31,
+  "tiers": {
+    "intermediate": 14,
+    "advanced": 14,
+    "beginner": 6
+  },
+  "totals": {
+    "senses": 26224,
+    "heads": 23101,
+    "questions": 52936
+  }
+}
