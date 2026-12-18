@@ -1,0 +1,292 @@
+{
+  "base": "3db5079393e14e74a2bfa1d12f5f39ad1bcb4304",
+  "freeze": "2026-12-18T09:00:00Z",
+  "counts": [
+    {
+      "batch": "0700",
+      "entryCommit": "7b17f04c3449786767d9b25749fb97023a05ff5e",
+      "questionCommit": "89b1f386eaeff7c8cb42b565c60e8ecbce7384c7",
+      "questionRange": [
+        0,
+        3
+      ],
+      "entrySHA256": "be62fc4e541530b7b03654eafe565fd8f835f59a97844a435b008a9271e5c71a",
+      "questionSHA256": "430d5db4d6a40a8475bc37809352d62611716f0226dbb58ebeb2ba1cee9cd280",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0900-01.json",
+        "editorial/questions/qa-approved-20261218-0900-01.json"
+      ]
+    },
+    {
+      "batch": "0730",
+      "entryCommit": "74a22650af56567ff422df9840f8e8686af1ff3f",
+      "questionCommit": "49b5db9149079adfccf036895ae83667ba3f1e87",
+      "questionRange": [
+        0,
+        5
+      ],
+      "entrySHA256": "6842b0c9eb3e10ca2318a9c838ee02fd7b22eb615532630edd5fe786f772e7ed",
+      "questionSHA256": "0be1c9448d4ef44194f53f1c3ffa690103887af76d2c635701e86be3d54540ae",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0900-02.json",
+        "editorial/questions/qa-approved-20261218-0900-02.json"
+      ]
+    },
+    {
+      "batch": "0800",
+      "entryCommit": "41b601bbd987c8c4ba7f8fafc7b02a4fe93eb722",
+      "questionCommit": "6bbd728585a4a7e3c966aac71c18cc13dfdb3059",
+      "questionRange": [
+        0,
+        1
+      ],
+      "entrySHA256": "4cb9c2c0cd8627fb08592ffa5b474363210dad8d958631a416644259811d8125",
+      "questionSHA256": "66bb51324b075768bf73f2540cdb79ab193863075e75fde8998de8d499ae5211",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0900-03.json",
+        "editorial/questions/qa-approved-20261218-0900-03.json"
+      ]
+    },
+    {
+      "batch": "0830",
+      "entryCommit": "3407b40369fd8f80a44be2fd5a1ba57241b6c41d",
+      "questionCommit": "0b2b68b38cb6fe2e5c9058886a34538f591bb769",
+      "questionRange": [
+        0,
+        15
+      ],
+      "entrySHA256": "fb1cfdb0f4cf5c2af30f65115a8acdb1104803f9267dedade162e0eef7fb112e",
+      "questionSHA256": "015d501f12b0aa5f814562e423a8abfbad004d9e29f107febe05f6f6c3dfef79",
+      "intake": 15,
+      "accepted": 15,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0900-04.json",
+        "editorial/questions/qa-approved-20261218-0900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "chalk marker:drawing",
+      "batch": "0700",
+      "questionId": "chalk-marker-drawing-20261218-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "液態筆墨乾後像粉筆字，不等於傳統固體粉筆，也不宣稱任何表面均適用；統一術語。"
+    },
+    {
+      "senseId": "chalk dust:drawing",
+      "batch": "0700",
+      "questionId": "chalk-dust-drawing-20261218-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "板擦剛擦過黑板再敲出粉霧，與木屑、墨漬及碎紙不同。"
+    },
+    {
+      "senseId": "chalk holder:drawing",
+      "batch": "0700",
+      "questionId": "chalk-holder-drawing-20261218-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "套住一截粉筆、握外管來畫；托盤只收納，並非書寫時手握的工具。"
+    },
+    {
+      "senseId": "carbonless paper:paperwork",
+      "batch": "0730",
+      "questionId": "carbonless-paper-paperwork-20261218-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pressure-copy without separate carbon sheet, not absorption, tracing or wrapping. Cloze specifies absence of carbon sheet."
+    },
+    {
+      "senseId": "remittance slip:paperwork",
+      "batch": "0730",
+      "questionId": "remittance-slip-paperwork-20261218-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Payment allocation identifier, not invoice requesting money or receipt acknowledging it; particular dues notice uniquely supported."
+    },
+    {
+      "senseId": "paper jogger:paperwork",
+      "batch": "0730",
+      "questionId": "paper-jogger-paperwork-20261218-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Machine vibrates edges into line rather than trimming, punching, or printing; usage example distinct from stapling cue."
+    },
+    {
+      "senseId": "gummed flap:paperwork",
+      "batch": "0730",
+      "questionId": "gummed-flap-paperwork-20261218-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Moistenable pre-applied adhesive narrows to a conventional subtype; plain envelope flap not necessarily gummed. Hold if the old bank already teaches the same moisten-to-seal flap."
+    },
+    {
+      "senseId": "routing slip:paperwork",
+      "batch": "0730",
+      "questionId": "routing-slip-paperwork-20261218-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Names/order direct physical or administrative circulation, rather than only covering or introducing documents; distractors unrelated to review route."
+    },
+    {
+      "senseId": "rinse clean:household",
+      "batch": "0800",
+      "questionId": "rinse-clean-household-20261218-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原 C 問『wondered whether …』又用 but 帶出相反結果，因此 stay sticky 也可成立。改為直接描述一沖就乾淨且不留痕。clean 指結果；rinse off/out 側重沖掉內容物或沖內外，未必表示已完全乾淨；rinse bucket 是容器。"
+    },
+    {
+      "senseId": "lead rope:riding",
+      "batch": "0830",
+      "questionId": "lead-rope-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "連到牽繫馬匹的籠頭的繩子，非固定馬鞍的腹帶或尾部緞帶。"
+    },
+    {
+      "senseId": "saddle rack:riding",
+      "batch": "0830",
+      "questionId": "saddle-rack-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "架子承托卸下來的馬鞍，不是刷蹄、護頭或牽馬工具。"
+    },
+    {
+      "senseId": "hoof pick:riding",
+      "batch": "0830",
+      "questionId": "hoof-pick-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鉤形清潔工具與刷、鞭、勺區分；不教使用方法。"
+    },
+    {
+      "senseId": "riding helmet:riding",
+      "batch": "0830",
+      "questionId": "riding-helmet-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用途是騎馬時護頭，海報線索加上頭部位置；不是裝帽袋。"
+    },
+    {
+      "senseId": "tack room:riding",
+      "batch": "0830",
+      "questionId": "tack-room-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "馬鞍、韁繩、馬勒在這裡集中存放；馬勒不譯為牽繫用籠頭。"
+    },
+    {
+      "senseId": "horse trailer:riding",
+      "batch": "0830",
+      "questionId": "horse-trailer-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可由車輛牽引、內部可載馬，非飼料推車或固定門。"
+    },
+    {
+      "senseId": "mounting block:riding",
+      "batch": "0830",
+      "questionId": "mounting-block-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用展覽模型呈現上馬踏台，移除對踏台高度的暗示。"
+    },
+    {
+      "senseId": "riding arena:riding",
+      "batch": "0830",
+      "questionId": "riding-arena-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供人騎乘練習的場地，不是存裝備、運馬或存飼料的地方。"
+    },
+    {
+      "senseId": "round pen:riding",
+      "batch": "0830",
+      "questionId": "round-pen-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "圓形柵欄圈出馬匹活動區，與長方形小馬欄分開。"
+    },
+    {
+      "senseId": "water trough:riding",
+      "batch": "0830",
+      "questionId": "water-trough-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "盛水給動物喝的槽，不是盛飼料或收馬具的容器。"
+    },
+    {
+      "senseId": "hay net:riding",
+      "batch": "0830",
+      "questionId": "hay-net-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "網眼可見乾草，與實壁桶、飲水槽和馬具箱分開。"
+    },
+    {
+      "senseId": "saddle pad:riding",
+      "batch": "0830",
+      "questionId": "saddle-pad-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "位置在馬鞍和馬背之間，非戴在馬頭的馬勒或馬籠頭，也不是踩踏用馬鐙。"
+    },
+    {
+      "senseId": "trail ride:riding",
+      "batch": "0830",
+      "questionId": "trail-ride-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沿小徑騎馬，而非場內展示、步行導覽或參觀馬房。"
+    },
+    {
+      "senseId": "horse show:riding",
+      "batch": "0830",
+      "questionId": "horse-show-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "觀眾、分組評比、馬種展示共同標示公開馬術展演。"
+    },
+    {
+      "senseId": "hoof print:riding",
+      "batch": "0830",
+      "questionId": "hoof-print-riding-20261218-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留原詞頭與題目 ID，同卡提示 hoofprint 拼法；蹄形凹痕不是車輪、靴子或翅膀印。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "adhesive residue:household",
+      "reason": "舊詞 a sticky residue 的貼紙殘膠例句教的是同一用法，未另出題。"
+    }
+  ],
+  "intake": 24,
+  "accepted": 24,
+  "hold": 0,
+  "amended": 24,
+  "tiers": {
+    "intermediate": 10,
+    "beginner": 6,
+    "advanced": 8
+  },
+  "totals": {
+    "senses": 25969,
+    "heads": 22846,
+    "questions": 52426
+  }
+}
