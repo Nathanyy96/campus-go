@@ -1,0 +1,496 @@
+{
+  "base": "8cceedc05607b6c5aa9d01498b63094233efbc6a",
+  "freeze": "2026-12-18T01:00:00Z",
+  "counts": [
+    {
+      "batch": "2300",
+      "entryCommit": "12c994a6259631b6399877edd15acfdecaee63e8",
+      "questionCommit": "727ba7ec2eb82d46783e993a541200bd1ae73b83",
+      "entrySHA256": "eb3d13f7f6f75867db65507af29f588296295c0b6724a79dd467726f8f6a8b1b",
+      "questionSHA256": "23a810df788530c5dab4c9e37ce4b90fa702c9072c97dde9cf81a5b7111c8465",
+      "intake": 10,
+      "accepted": 10,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0100-01.json",
+        "editorial/questions/qa-approved-20261218-0100-01.json"
+      ]
+    },
+    {
+      "batch": "2330",
+      "entryCommit": "a366a87e3de63da88c16aca070703fa0b1244bef",
+      "questionCommit": "ad1c080d02b121a2c4cbc071ade93697972840b6",
+      "entrySHA256": "847ced25c999589b398222c74b6e5ba5246f70159ac7e004cf44d1e63dc75544",
+      "questionSHA256": "bd380e493bdb3c108f4a91a30722b3ecdb78c196ad86a023a7f61adcc5b89362",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0100-02.json",
+        "editorial/questions/qa-approved-20261218-0100-02.json"
+      ]
+    },
+    {
+      "batch": "0000",
+      "entryCommit": "80454923bd18c9b83604028737eb4c92cb788d4b",
+      "questionCommit": "45d2b18f0d61b19bdf99f423e59baf7a379a3985",
+      "entrySHA256": "95e8177f7bd46a45b1c94a30bd815779d7d991ff6e413a37d0f389c672020694",
+      "questionSHA256": "88a469b75ad3bb35a423449d2a9d223f161a9c8e5110f9fc79f8c3ab5c04eee6",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0100-03.json",
+        "editorial/questions/qa-approved-20261218-0100-03.json"
+      ]
+    },
+    {
+      "batch": "0030",
+      "entryCommit": "e40b81f15344aa2c49faa93243655a6367d50210",
+      "questionCommit": "bf64af296726539b8941889da551e6ab87dd226b",
+      "entrySHA256": "d59737af4406be6232526a357889c154e79b8dd9281ca5a9b91c4a86e0ee52d8",
+      "questionSHA256": "1cc37df8a2d6aaec4f3f33f86c4725abbbb8172c3f76644cdc27aa83b115a9cf",
+      "intake": 22,
+      "accepted": 22,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-0100-04.json",
+        "editorial/questions/qa-approved-20261218-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "paper map:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "paper-map-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以可用鉛筆畫記、可摺疊的印刷載體區分數位地圖與錄音。"
+    },
+    {
+      "senseId": "map scale:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "map-scale-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "數字比例而非圖本身；與用刻度線呈現的 scale bar 區別。"
+    },
+    {
+      "senseId": "north arrow:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "north-arrow-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "M 指出單一 N 箭頭，非含多向方位的 compass rose；不只用『指示北方』作籠統定義。"
+    },
+    {
+      "senseId": "elevation profile:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "elevation-profile-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沿路線畫高低變化，非空間等高線；改用中性冠詞避免直接洩題。"
+    },
+    {
+      "senseId": "contour interval:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "contour-interval-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "求兩條相鄰線的垂直高差，非平面距離、方向或座標。"
+    },
+    {
+      "senseId": "street grid:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "street-grid-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩組街道交錯形成整片路網，非單一環道或死巷。"
+    },
+    {
+      "senseId": "direction of travel:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "direction-of-travel-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表示移動方向，不一定是人或車本身朝向（例如倒退），不表示速度。"
+    },
+    {
+      "senseId": "turn-by-turn directions:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "turn-by-turn-directions-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確是按路口逐一給走法，非總覽或只用照片。"
+    },
+    {
+      "senseId": "distance marker:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "distance-marker-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標的是距離，不一定給轉向；與里程碑僅在功能同義時整合。"
+    },
+    {
+      "senseId": "offline map:maps-and-wayfinding",
+      "batch": "2300",
+      "questionId": "offline-map-maps-and-wayfinding-20261217-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "預先儲存後無網路仍可查，不是動態連線，也不是紙本。"
+    },
+    {
+      "senseId": "clay coil:ceramics",
+      "batch": "2330",
+      "questionId": "clay-coil-ceramics-20261217-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "泥條能繞著器壁堆疊，和木模的輔助定形、刷釉和窯架均不同；把 base 翻成容器底部。 繁中改為「把陶土搓成長條」，不把英文相對子句逐字倒譯。"
+    },
+    {
+      "senseId": "bat pin:ceramics",
+      "batch": "2330",
+      "questionId": "bat-pin-ceramics-20261217-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "托板孔套銷後可隨轉盤固定，區別耐火窯柱和修坯刮片、釉刷；調整重複中譯。"
+    },
+    {
+      "senseId": "kiln post:ceramics",
+      "batch": "2330",
+      "questionId": "kiln-post-ceramics-20261217-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補明陶窯剖面及支撐上層窯板，讓答題不只是猜任意兩層架間的物件；非拉坯盤、攪拌盆或滾筒。 長例句中譯改成先交代窯板架高，再說下層擺放較高陶件的原因。"
+    },
+    {
+      "senseId": "underglaze pencil:ceramics",
+      "batch": "2330",
+      "questionId": "underglaze-pencil-ceramics-20261217-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "能在陶片描細字，透明釉下可見；非滾墨、粉筆或擦掉字的工具；initials 改姓名首字母。"
+    },
+    {
+      "senseId": "folding bracket:fittings",
+      "batch": "0000",
+      "questionId": "folding-bracket-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Folding support, not a dowel, foot, or pull; make the actor and mounting position explicit."
+    },
+    {
+      "senseId": "brush comb:fittings",
+      "batch": "0000",
+      "questionId": "brush-comb-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Dedicated paintbrush comb, not tray, protective cap, or stirring tool; identify paint flakes naturally."
+    },
+    {
+      "senseId": "sash lift:fittings",
+      "batch": "0000",
+      "questionId": "sash-lift-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specialized vertical sash handle, not a hinge pin, glass pane, or screen; tighten TW and canonical pattern."
+    },
+    {
+      "senseId": "wing nut:fittings",
+      "batch": "0000",
+      "questionId": "wing-nut-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Paired wings, internal threads and hand turning distinguish nut from washer, hinge, and cap; remove unsupported metal claim."
+    },
+    {
+      "senseId": "tack cloth:fittings",
+      "batch": "0000",
+      "questionId": "tack-cloth-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Tack cloth is intentionally slightly sticky; a general dust cloth need not be. Explicit tackiness prevents a roller, sticky tape, or brush from explaining the cue."
+    },
+    {
+      "senseId": "countersink bit:fittings",
+      "batch": "0000",
+      "questionId": "countersink-bit-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both modes cue a conical screw-hole recess; sharpen the exhibit translation and avoid passive calque."
+    },
+    {
+      "senseId": "putty knife:fittings",
+      "batch": "0000",
+      "questionId": "putty-knife-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Putty knife is a specific flat blade for spreading/smoothing filler; scraper is a broader tool/function label that can overlap, so do not create a parallel card if same exact filler-spreading sense already exists."
+    },
+    {
+      "senseId": "seam roller:fittings",
+      "batch": "0000",
+      "questionId": "seam-roller-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A blade can also flatten a seam; explicit rotating wheel makes the cloze unique over putty knife."
+    },
+    {
+      "senseId": "hat rack:fittings",
+      "batch": "0000",
+      "questionId": "hat-rack-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Dedicated cap hooks distinguish the rack; cloze needed explicit purpose rather than improvised storage."
+    },
+    {
+      "senseId": "broom holder:fittings",
+      "batch": "0000",
+      "questionId": "broom-holder-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A broom holder grips handles, unlike a hat rack, mirror, or doorstop; clarify Taiwanese phrasing and remove study-example mismatch."
+    },
+    {
+      "senseId": "flat washer:fittings",
+      "batch": "0000",
+      "questionId": "flat-washer-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Continuous thin ring distinguishes it from threaded nut, split spring washer and hinge pin. Soft wood is not necessarily cork or the wood classification 軟木."
+    },
+    {
+      "senseId": "machine screw:fittings",
+      "batch": "0000",
+      "questionId": "machine-screw-fittings-20261218-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Machine screw is intended for matching metal threads or a nut; wood screw can jam into a nut, but a matching machine thread and intended assembly distinguish it."
+    },
+    {
+      "senseId": "return air grille:ventilation",
+      "batch": "0030",
+      "questionId": "return-air-grille-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "室內空氣回到空調，與室內送風、排水和照明分開。"
+    },
+    {
+      "senseId": "window fan:ventilation",
+      "batch": "0030",
+      "questionId": "window-fan-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以窗框內的位置和紗窗後的旋轉扇葉排除吊扇及其他設備。"
+    },
+    {
+      "senseId": "fan speed:ventilation",
+      "batch": "0030",
+      "questionId": "fan-speed-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "轉速用每分鐘轉數，與出風方向、溫度及運轉時間分開。"
+    },
+    {
+      "senseId": "pedestal fan:ventilation",
+      "batch": "0030",
+      "questionId": "pedestal-fan-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "落地底座上的高立柱，與吊扇、窗用風扇及檯燈區分。"
+    },
+    {
+      "senseId": "range hood filter:ventilation",
+      "batch": "0030",
+      "questionId": "range-hood-filter-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改掉 mesh of the filter 的累贅，強化把油脂攔在金屬濾網上的功能。"
+    },
+    {
+      "senseId": "louvered vent:ventilation",
+      "batch": "0030",
+      "questionId": "louvered-vent-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "斜葉片有間隙通氣，也擋直視；不限定必須導風。"
+    },
+    {
+      "senseId": "oscillating fan:ventilation",
+      "batch": "0030",
+      "questionId": "oscillating-fan-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "擺頭來回吹風，不是只朝一邊吹、供暖或過濾。"
+    },
+    {
+      "senseId": "vent cover:ventilation",
+      "batch": "0030",
+      "questionId": "vent-cover-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一般覆在通風開口的蓋板，與具斜葉片的百葉通風口不必同義。"
+    },
+    {
+      "senseId": "exhaust hose:ventilation",
+      "batch": "0030",
+      "questionId": "exhaust-hose-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可彎軟管排暖空氣；進氣、供電、集水三項各以方向或功能區隔。"
+    },
+    {
+      "senseId": "fresh air intake:ventilation",
+      "batch": "0030",
+      "questionId": "fresh-air-intake-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定來源是室外，不是把室內空氣吸回空調或排出。"
+    },
+    {
+      "senseId": "condensate pump:ventilation",
+      "batch": "0030",
+      "questionId": "condensate-pump-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第二題明說所收集的是冷凝水，避免只靠通用送水線索。"
+    },
+    {
+      "senseId": "fan guard:ventilation",
+      "batch": "0030",
+      "questionId": "fan-guard-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "防止接觸扇葉的護網，功能與轉速旋鈕、插頭、支架不同。"
+    },
+    {
+      "senseId": "fan blade:ventilation",
+      "batch": "0030",
+      "questionId": "fan-blade-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在第二組例句重現完整詞頭；扇葉轉動而護網不跟著轉。"
+    },
+    {
+      "senseId": "fan timer:ventilation",
+      "batch": "0030",
+      "questionId": "fan-timer-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "定時到後停機，不是靠速度、感光或格柵。"
+    },
+    {
+      "senseId": "floor register:ventilation",
+      "batch": "0030",
+      "questionId": "floor-register-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "地板內可調送風，和地板上的門檻及裝在天花板的格柵不同。"
+    },
+    {
+      "senseId": "air curtain:ventilation",
+      "batch": "0030",
+      "questionId": "air-curtain-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門上向下形成一道流動的空氣，減少交換而非完全阻隔。"
+    },
+    {
+      "senseId": "air handler:ventilation",
+      "batch": "0030",
+      "questionId": "air-handler-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保持風機循環但暫停冷房功能，並非整套設備已斷電。"
+    },
+    {
+      "senseId": "room sensor:ventilation",
+      "batch": "0030",
+      "questionId": "room-sensor-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "偵測室內溫濕，不暗示每個感測器自己顯示或必定傳輸。"
+    },
+    {
+      "senseId": "box fan:ventilation",
+      "batch": "0030",
+      "questionId": "box-fan-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用自然的箱型電風扇，突出可搬、方框，與塔扇分開。"
+    },
+    {
+      "senseId": "air outlet:ventilation",
+      "batch": "0030",
+      "questionId": "air-outlet-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "設備排出處理後的氣流，與吸入、排水及調溫控制不同。"
+    },
+    {
+      "senseId": "ceiling cassette:ventilation",
+      "batch": "0030",
+      "questionId": "ceiling-cassette-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明說嵌入天花板的是冷氣室內機而非看起來相近的其他設備。"
+    },
+    {
+      "senseId": "stale air:ventilation",
+      "batch": "0030",
+      "questionId": "stale-air-ventilation-20261218-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示久未通風、悶住的空氣，為海風、新鮮氣流或暖風不適切各給原因。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "locator map:maps-and-wayfinding",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "site map:maps-and-wayfinding",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "directional sign:maps-and-wayfinding",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "wire clay cutter:ceramics",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "table leaf:fittings",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "angle bracket:fittings",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "caulk gun:fittings",
+      "reason": "尚未有納入此次審核的配對題。"
+    },
+    {
+      "senseId": "drain pan:ventilation",
+      "reason": "尚未有納入此次審核的配對題。"
+    }
+  ],
+  "intake": 48,
+  "accepted": 48,
+  "hold": 0,
+  "amended": 48,
+  "tiers": {
+    "beginner": 13,
+    "intermediate": 20,
+    "advanced": 15
+  },
+  "totals": {
+    "senses": 25778,
+    "heads": 22655,
+    "questions": 52044
+  }
+}
