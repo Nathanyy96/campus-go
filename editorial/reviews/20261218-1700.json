@@ -1,0 +1,508 @@
+{
+  "base": "0206f254d181585c1ebe9f1e6f793007b4772194",
+  "freeze": "2026-12-18T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1500",
+      "entryCommit": "1d41f7dcd26f646930dbfe858dbf9e6c5498774f",
+      "questionCommit": "0351f0696ee8964ceaf79b713fe36b06ca118705",
+      "questionRange": [
+        0,
+        11
+      ],
+      "entrySHA256": "a8676662a17822033f56bfc8353eb9273bc896a4a2124d82a04f7a88d0e97824",
+      "questionSHA256": "601e830cea562e30f38128dbb121cc4cc5942d516bf6c0ebdb1f76e5fe886565",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1700-01.json",
+        "editorial/questions/qa-approved-20261218-1700-01.json"
+      ]
+    },
+    {
+      "batch": "1530",
+      "entryCommit": "4da2fc73133e0c9ecefb217b218e830d6970b9e9",
+      "questionCommit": "bbbff14f3ca90fb6986de2e4865af2710186b26a",
+      "questionRange": [
+        0,
+        13
+      ],
+      "entrySHA256": "c54179665375556f1f83ec8f3079d0b8084923faa2da3da96991c99a3e4fdaf9",
+      "questionSHA256": "980c5375c373f7087bb20ba9837410d45df4e596e4119fb84c7900719bbe56ac",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1700-02.json",
+        "editorial/questions/qa-approved-20261218-1700-02.json"
+      ]
+    },
+    {
+      "batch": "1600",
+      "entryCommit": "e6d5d35d2c0b8293ef21c18a972b27c5394a689b",
+      "questionCommit": "0ca12a3b7f77defe00f5951908606ff8d7241960",
+      "questionRange": [
+        0,
+        12
+      ],
+      "entrySHA256": "6bb00a3ccc6e6e32e352308d598754b40b9c5f683837970ee4da1fbf0c51e76e",
+      "questionSHA256": "b95e5cef26ba7e12af4e84e2193e3bec2916f72ef7981890facd28deefdba02a",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1700-03.json",
+        "editorial/questions/qa-approved-20261218-1700-03.json"
+      ]
+    },
+    {
+      "batch": "1630",
+      "entryCommit": "3f8f439e45d704f105e971f4673ab44cc1447a9a",
+      "questionCommit": "d2d6c559f13d15468f7333574ad8640d7f738598",
+      "questionRange": [
+        0,
+        14
+      ],
+      "entrySHA256": "724172eb656ad43099f5a9f73a76a2117414ebc33370fd9f72e79848df4f9547",
+      "questionSHA256": "e46a489a4dde114edc73a0b80c1360a48f6d3a7eb7d4acce6cb26eb18038c44b",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1700-04.json",
+        "editorial/questions/qa-approved-20261218-1700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "table tennis:racket-sports",
+      "batch": "1500",
+      "questionId": "table-tennis-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "球在桌面上彈、選手以小球拍打球，非推滑盤或擲鏢。"
+    },
+    {
+      "senseId": "table tennis paddle:racket-sports",
+      "batch": "1500",
+      "questionId": "table-tennis-paddle-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短柄、紅色橡膠面與有拍線的大球拍區別；不把配色當必要。"
+    },
+    {
+      "senseId": "table tennis net:racket-sports",
+      "batch": "1500",
+      "questionId": "table-tennis-net-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "網夾在球桌中央供小球越過，非戶外球場網或記分板。"
+    },
+    {
+      "senseId": "singles match:racket-sports",
+      "batch": "1500",
+      "questionId": "singles-match-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一對一出賽不必搭檔，非接力或雙人表演。"
+    },
+    {
+      "senseId": "doubles match:racket-sports",
+      "batch": "1500",
+      "questionId": "doubles-match-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩邊各兩人；兩題補裁判計分或錦標賽，排除也能兩對兩的熱身。"
+    },
+    {
+      "senseId": "return of serve:racket-sports",
+      "batch": "1500",
+      "questionId": "return-of-serve-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接球方回對手發球的第一拍，不是發球、整段往返或勝負。"
+    },
+    {
+      "senseId": "racket blade:racket-sports",
+      "batch": "1500",
+      "questionId": "racket-blade-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "木質硬拍板與膠皮分開，維修情境只換膠皮。"
+    },
+    {
+      "senseId": "shakehand grip:racket-sports",
+      "batch": "1500",
+      "questionId": "shakehand-grip-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "像握手的持拍法而非站姿、像握筆或雙手持拍。"
+    },
+    {
+      "senseId": "penhold grip:racket-sports",
+      "batch": "1500",
+      "questionId": "penhold-grip-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "像握筆的持拍法，手指位置不是手腕伸展；以臺灣慣稱直拍呈現。"
+    },
+    {
+      "senseId": "service let:racket-sports",
+      "batch": "1500",
+      "questionId": "service-let-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "眼前這球不計分而重發，非發球失誤或交換場地；不以特定比數推論賽末點。"
+    },
+    {
+      "senseId": "feather shuttle:racket-sports",
+      "batch": "1500",
+      "questionId": "feather-shuttle-racket-sports-20261218-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題目依天然羽毛與一根根羽梗辨認，非塑膠球裙或空心桌球。"
+    },
+    {
+      "senseId": "koi pond:water-garden",
+      "batch": "1530",
+      "questionId": "koi-pond-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Ornamental koi enclosure, not bird bath, planted bed or swimmer area."
+    },
+    {
+      "senseId": "pond liner:water-garden",
+      "batch": "1530",
+      "questionId": "pond-liner-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Flexible water-retaining lining, contrasted with collecting debris, railing and shade; no installation guidance."
+    },
+    {
+      "senseId": "pond skimmer:water-garden",
+      "batch": "1530",
+      "questionId": "pond-skimmer-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Surface-debris basket contrasted with bottom drain and liner; no filtration guarantee."
+    },
+    {
+      "senseId": "water lily:water-garden",
+      "batch": "1530",
+      "questionId": "water-lily-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Whole flowering water plant, not an individual pad or lotus; bloom wording natural TW."
+    },
+    {
+      "senseId": "lily pad:water-garden",
+      "batch": "1530",
+      "questionId": "lily-pad-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Single detached-in-meaning floating leaf versus whole plant or bud, explicit leaf in cloze."
+    },
+    {
+      "senseId": "bog garden:water-garden",
+      "batch": "1530",
+      "questionId": "bog-garden-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Cultivated planting in persistently wet soil, not open-water pool, dry rock or small window box."
+    },
+    {
+      "senseId": "wall fountain:water-garden",
+      "batch": "1530",
+      "questionId": "wall-fountain-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Wall-associated fountain fixture, contrasted with water held in rain barrel and flow shape alone."
+    },
+    {
+      "senseId": "fountain basin:water-garden",
+      "batch": "1530",
+      "questionId": "fountain-basin-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Receptacle for returning spray, not nozzle stream, falling sheet or rail."
+    },
+    {
+      "senseId": "fountain jet:water-garden",
+      "batch": "1530",
+      "questionId": "fountain-jet-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Concentrated stream is the key, correct reversed wrong-option explanation for water curtain."
+    },
+    {
+      "senseId": "reflecting pool:water-garden",
+      "batch": "1530",
+      "questionId": "reflecting-pool-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pool meant for image reflection, not general stagnation or no-flow requirement; distractors lack broad open mirror-like surface."
+    },
+    {
+      "senseId": "water curtain:water-garden",
+      "batch": "1530",
+      "questionId": "water-curtain-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Water falls as a coherent curtain-like sheet; strengthens clue against an individual jet."
+    },
+    {
+      "senseId": "arched bridge:water-garden",
+      "batch": "1530",
+      "questionId": "arched-bridge-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Arched bridge opposed to suspended, floating or flat beam structures; arch bridge likely equivalent earlier canonical entry."
+    },
+    {
+      "senseId": "overflow drain:water-garden",
+      "batch": "1530",
+      "questionId": "overflow-drain-water-garden-20261218-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "High bypass outlet for excess water rather than inlet, main drain or fountain nozzle; no plumbing advice."
+    },
+    {
+      "senseId": "research question:school-project",
+      "batch": "1600",
+      "questionId": "research-question-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "研究要回答的原始問題，非文獻清單、結論或圖說。"
+    },
+    {
+      "senseId": "baseline reading:school-project",
+      "batch": "1600",
+      "questionId": "baseline-reading-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "供後續比較的初始讀值，非最終值、平均或器材表；改成展示的溫度系列。"
+    },
+    {
+      "senseId": "independent variable:school-project",
+      "batch": "1600",
+      "questionId": "independent-variable-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改變的是坡度而非測得結果或比較組；用『斜面角度』合乎台灣常用。"
+    },
+    {
+      "senseId": "dependent variable:school-project",
+      "batch": "1600",
+      "questionId": "dependent-variable-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "量的是回想出的單字數，調整的是音量；不是器材查核或分組。"
+    },
+    {
+      "senseId": "tally chart:school-project",
+      "batch": "1600",
+      "questionId": "tally-chart-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "按事件畫記、常五筆一組，不是餅圖、趨勢線或打卡日曆。"
+    },
+    {
+      "senseId": "bar graph:school-project",
+      "batch": "1600",
+      "questionId": "bar-graph-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "分類數量由長條長度呈現，與扇形、散點、逐筆畫記各別；bar chart 若既有完全同義須合併，並不重開 line graph。"
+    },
+    {
+      "senseId": "graduated cylinder:school-project",
+      "batch": "1600",
+      "questionId": "graduated-cylinder-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "器皿有底座及毫升刻線，量體積非量溫度、質量或托試管。"
+    },
+    {
+      "senseId": "lab notebook:school-project",
+      "batch": "1600",
+      "questionId": "lab-notebook-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "逐次有時間、步驟、觀察原始紀錄，非成績、器材型錄或課程表。"
+    },
+    {
+      "senseId": "lab bench:school-project",
+      "batch": "1600",
+      "questionId": "lab-bench-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "置器材的水平工作桌，不是收納櫃、投影幕或公告板；走道須『暢通』不是『清楚』。"
+    },
+    {
+      "senseId": "safety goggles:school-project",
+      "batch": "1600",
+      "questionId": "safety-goggles-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "護目鏡遮眼周、不同防耳、手、身前器材；僅看圖或一般課堂展示。"
+    },
+    {
+      "senseId": "test tube rack:school-project",
+      "batch": "1600",
+      "questionId": "test-tube-rack-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "使多管直立，非量筒或漏斗；長例加尺寸多樣的用途，不用 strangely。 整合檢查發現審校例句跨列，已回填本詞原句或重新寫出對應情境及中文。"
+    },
+    {
+      "senseId": "honorable mention:school-project",
+      "batch": "1600",
+      "questionId": "honorable-mention-school-project-20261218-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "未獲主獎但有正式特別肯定，不只是提名；英制 honourable 拼法同義，譯『佳作』。 整合檢查發現審校例句跨列，已回填本詞原句或重新寫出對應情境及中文。"
+    },
+    {
+      "senseId": "dinosaur skeleton:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "dinosaur-skeleton-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "組裝展示恐龍的骨骼構造，不以『已滅絕爬行動物』等同全部恐龍。"
+    },
+    {
+      "senseId": "dinosaur footprint:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "dinosaur-footprint-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "腳踩過形成的個別印痕，是遺跡的一類，不是蛋、外殼或礦脈。"
+    },
+    {
+      "senseId": "fossil cast:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "fossil-cast-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定人工展示用語，另有自然鑄型義；用樹脂複製品和原件對照，與以石膏製成的一般翻模件不等同。"
+    },
+    {
+      "senseId": "trace fossil:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "trace-fossil-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "活動留下的足跡、洞道或爬痕而非生物本身。"
+    },
+    {
+      "senseId": "body fossil:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "body-fossil-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可保留生物本體或構造，不暗示必須留下原組織；題內 fossil cast 特指人造複製品。"
+    },
+    {
+      "senseId": "fossil record:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "fossil-record-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整體線索不等於單件化石模型、立體展景或門票檔案。"
+    },
+    {
+      "senseId": "fossil bed:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "fossil-bed-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際含化石的一段沉積層，不是跨地區資料總集。"
+    },
+    {
+      "senseId": "excavation site:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "excavation-site-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發掘工作的地點，不是觀看台或後續展出/收存地點；無操作步驟。"
+    },
+    {
+      "senseId": "plaster jacket:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "plaster-jacket-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "貼在含化石岩塊外的運輸保護層，非天然岩料、標籤或展示櫃。"
+    },
+    {
+      "senseId": "rock matrix:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "rock-matrix-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限此處原本圍住化石的母岩材料，與人工護套/模型/架子區分。"
+    },
+    {
+      "senseId": "life-size model:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "life-size-model-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留生物等身的常用說法，物品用原尺寸，並與照片、微縮模型和比例表分開。"
+    },
+    {
+      "senseId": "mass extinction:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "mass-extinction-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "限定地質史尺度和跨大陸的大量物種消失，區別季節移動或地方族群變動。"
+    },
+    {
+      "senseId": "index fossil:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "index-fossil-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以分布廣、地質時間範圍短者比對相對年代，不宣稱單件樣本足以定出精確年份。"
+    },
+    {
+      "senseId": "petrified wood:fossil-exhibit",
+      "batch": "1630",
+      "questionId": "petrified-wood-fossil-exhibit-20261218-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用台灣常見石化木、木化石，區分礦物填入空隙或取代組織，而不是模型、新木料或貝殼。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "stagnant water:water-garden",
+      "reason": "Both candidate contexts teach lack of movement only, the same as previous standing water:main (E20261211-0314), rather than a distinct stale-water nuance."
+    },
+    {
+      "senseId": "line graph:school-project",
+      "reason": "Older graph:main explicitly lists a line graph and illustrates adding readings over time (E20261213-0914)."
+    },
+    {
+      "senseId": "display easel:school-project",
+      "reason": "Easel:main (E20261211-1644) already teaches the same upright board support; the display purpose does not introduce a different mechanism or meaning here."
+    }
+  ],
+  "intake": 50,
+  "accepted": 50,
+  "hold": 0,
+  "amended": 43,
+  "tiers": {
+    "beginner": 15,
+    "intermediate": 19,
+    "advanced": 16
+  },
+  "totals": {
+    "senses": 26158,
+    "heads": 23035,
+    "questions": 52804
+  }
+}
