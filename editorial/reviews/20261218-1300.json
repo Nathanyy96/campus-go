@@ -1,0 +1,432 @@
+{
+  "base": "a9bd58f7a044ef02f02d85717e697f176aef41e0",
+  "freeze": "2026-12-18T13:00:00Z",
+  "counts": [
+    {
+      "batch": "1100",
+      "entryCommit": "8f376608e31baac97712061336177449c9eb8430",
+      "questionCommit": "2d7ba4741fa854624dafafa80a0bd5f4117aca21",
+      "questionRange": [
+        0,
+        8
+      ],
+      "entrySHA256": "058f9bbc3bfd2c95b943ac775846da6e07ec728dde72ff7fb38d4bcebfdeca78",
+      "questionSHA256": "7731dfcc4dfb86fb52d044584f39ad21810d9f5178d8f0c1c3e121197f995291",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1300-01.json",
+        "editorial/questions/qa-approved-20261218-1300-01.json"
+      ]
+    },
+    {
+      "batch": "1130",
+      "entryCommit": "6c1261229eed7221a98923566c4ebb93faa1bbd0",
+      "questionCommit": "5e1169208108843c80203a1ffbd903c65ad3279d",
+      "questionRange": [
+        0,
+        9
+      ],
+      "entrySHA256": "655d030ad27decc20d119653485748caba101857d62771e8a2253fc4df548974",
+      "questionSHA256": "8a8dc9110a5af76e3ffa4d484b70c43c8f3ae03b888563cdf469d38b10fbfe1d",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1300-02.json",
+        "editorial/questions/qa-approved-20261218-1300-02.json"
+      ]
+    },
+    {
+      "batch": "1200",
+      "entryCommit": "d66e73b8ca42d487c3b027f67a226b850d8161a3",
+      "questionCommit": "cceb2d8af1970250fa9d2934c6d8809968bdc526",
+      "questionRange": [
+        0,
+        12
+      ],
+      "entrySHA256": "34acb9d44862000fde0944ea3ca8d5d59379998f1c5d9444044f5aa76aed4912",
+      "questionSHA256": "d51626c418b94614f8b9b7b857591252d90f5d1c1b571b10580ed181f3a072a1",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1300-03.json",
+        "editorial/questions/qa-approved-20261218-1300-03.json"
+      ]
+    },
+    {
+      "batch": "1230",
+      "entryCommit": "c7a8abf646c9d3b21efdf1087cbd842fdfa84e54",
+      "questionCommit": "c530def46c8be3bd02f7efee9af37e7ba3e9d488",
+      "questionRange": [
+        0,
+        11
+      ],
+      "entrySHA256": "b0073e0f97534563cfb30c17bde5099dc22c14ff0424592c79b639c060216496",
+      "questionSHA256": "93d272b5d553ce2ac9b0674e46b37c3815f377faa33a9104d20f6b63198c8dbc",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1300-04.json",
+        "editorial/questions/qa-approved-20261218-1300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "desk clock:timekeeping",
+      "batch": "1100",
+      "questionId": "desk-clock-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌上可獨立直立，非牆鐘或戴在腕上，不只表示計時功能。"
+    },
+    {
+      "senseId": "clock case:timekeeping",
+      "batch": "1100",
+      "questionId": "clock-case-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外殼抬掉露出整套機件，異於分針、聲響和電池接點。"
+    },
+    {
+      "senseId": "clock chime:timekeeping",
+      "batch": "1100",
+      "questionId": "clock-chime-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用來報正午的聲音，非鐘面、分針或門閂。"
+    },
+    {
+      "senseId": "watch clasp:timekeeping",
+      "batch": "1100",
+      "questionId": "watch-clasp-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把錶帶兩頭扣住，解扣可取下手錶，非調時錶冠。"
+    },
+    {
+      "senseId": "watch movement:timekeeping",
+      "batch": "1100",
+      "questionId": "watch-movement-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內部整組計時與驅動顯示，非玻璃、錶帶或單一時標。"
+    },
+    {
+      "senseId": "timer dial:timekeeping",
+      "batch": "1100",
+      "questionId": "timer-dial-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "轉旋鈕到分鐘刻度選倒數長度，不是音量、溫度或純啟動。"
+    },
+    {
+      "senseId": "hour marker:timekeeping",
+      "batch": "1100",
+      "questionId": "hour-marker-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "六點位置上的固定點，而非旁邊未定位的點；同時區別移動指針與電池蓋。"
+    },
+    {
+      "senseId": "backlight button:timekeeping",
+      "batch": "1100",
+      "questionId": "backlight-button-timekeeping-20261218-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短暫照亮讀數，不改時間設定，非鬧鐘開關或重設。"
+    },
+    {
+      "senseId": "kite festival:kite-festival",
+      "batch": "1130",
+      "questionId": "kite-festival-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Event centered on kite displays or flying rather than boat, cinema or flower events; name demonstration to prevent incidental kites."
+    },
+    {
+      "senseId": "kite bridle:kite-festival",
+      "batch": "1130",
+      "questionId": "kite-bridle-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Short cords connecting kite and main line; distinguish bridling hardware from spar and tail, no sectional geometry required."
+    },
+    {
+      "senseId": "kite spar:kite-festival",
+      "batch": "1130",
+      "questionId": "kite-spar-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "One stiff rod supports fabric; the frame is the whole assembly, other choices are flexible or decorative."
+    },
+    {
+      "senseId": "single-line kite:kite-festival",
+      "batch": "1130",
+      "questionId": "single-line-kite-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "One main line on an explicit kite, so a tethered balloon or lantern can no longer fit."
+    },
+    {
+      "senseId": "stunt kite:kite-festival",
+      "batch": "1130",
+      "questionId": "stunt-kite-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Deliberate flying shapes, not fabric flutter or free drift; natural translation."
+    },
+    {
+      "senseId": "box kite:kite-festival",
+      "batch": "1130",
+      "questionId": "box-kite-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Three-dimensional open-cell structure versus planar kite, streamer and balloon."
+    },
+    {
+      "senseId": "delta kite:kite-festival",
+      "batch": "1130",
+      "questionId": "delta-kite-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Swept-back triangular outline versus box, diamond and linked set; avoid implying exclusive style beyond tested choices."
+    },
+    {
+      "senseId": "kite train:kite-festival",
+      "batch": "1130",
+      "questionId": "kite-train-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Multiple distinct kites attached to the same flight line, not merely pointing the same way or a generic string of flags."
+    },
+    {
+      "senseId": "wind window:kite-festival",
+      "batch": "1130",
+      "questionId": "wind-window-kite-festival-20261218-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Area available to kite relative to flier and wind, not a single path or wind vane; distinct simulator cue."
+    },
+    {
+      "senseId": "puppet theater:puppetry",
+      "batch": "1200",
+      "questionId": "puppet-theater-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定座位觀演場館，非可搬小棚、售票亭或置物櫃；去除把室內視作名稱必要條件的翻譯風險。"
+    },
+    {
+      "senseId": "puppet booth:puppetry",
+      "batch": "1200",
+      "questionId": "puppet-booth-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "布幕後方蹲著操偶、上沿見偶，不是永久場館、座位或展示架。"
+    },
+    {
+      "senseId": "hand puppet:puppetry",
+      "batch": "1200",
+      "questionId": "hand-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整隻手 操控頭手 vs 單指或外拉線，幕僅承影。"
+    },
+    {
+      "senseId": "finger puppet:puppetry",
+      "batch": "1200",
+      "questionId": "finger-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "一根食指而非整手、硬桿或戴臉；狐狸跟隨手指晃動。"
+    },
+    {
+      "senseId": "sock puppet:puppetry",
+      "batch": "1200",
+      "questionId": "sock-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "材料為襪而非紙，整手在襪內而非單指或桿件；改 heel/toe 的拗口描述。"
+    },
+    {
+      "senseId": "rod puppet:puppetry",
+      "batch": "1200",
+      "questionId": "rod-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "硬桿由內外連結偶身，不是吊線或手直接套住；實物譯『它』。"
+    },
+    {
+      "senseId": "string puppet:puppetry",
+      "batch": "1200",
+      "questionId": "string-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "戲偶形體由上端控制架與細繩拉動，不是投在幕上的剪影；歷史 marionette 同義需確認。"
+    },
+    {
+      "senseId": "shadow puppet:puppetry",
+      "batch": "1200",
+      "questionId": "shadow-puppet-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "幕與燈是接影、供光，影偶才是可提起置於二者之間的扁平道具。"
+    },
+    {
+      "senseId": "shadow play:puppetry",
+      "batch": "1200",
+      "questionId": "shadow-play-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可見剪影述說劇情，是表演而非單一道具、廣播或看真人服裝。"
+    },
+    {
+      "senseId": "water puppetry:puppetry",
+      "batch": "1200",
+      "questionId": "water-puppetry-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "水池本身為舞台、偶在水面滑行，不靠投影或舞者；無須針對操控技術作額外斷言。"
+    },
+    {
+      "senseId": "ventriloquist's dummy:puppetry",
+      "batch": "1200",
+      "questionId": "ventriloquist-s-dummy-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "演員嘴唇幾乎不動，觀眾像聽到人偶說話；非面具、麥架、投影偶。"
+    },
+    {
+      "senseId": "audience participation:puppetry",
+      "batch": "1200",
+      "questionId": "audience-participation-puppetry-20261218-1200",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "觀眾實際幫忙取名字及發音效，不是選座、排練或燈具；通用活動語用與偶戲無專屬新義，舊 head 若已教則合併。"
+    },
+    {
+      "senseId": "puzzle board:puzzles",
+      "batch": "1230",
+      "questionId": "puzzle-board-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "既有可攤開的拼圖墊與本義可橫跨桌間空隙的硬板不同，換掉原來近似舊例的用餐搬移情境。"
+    },
+    {
+      "senseId": "floor puzzle:puzzles",
+      "batch": "1230",
+      "questionId": "floor-puzzle-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以大塊的拼圖塊在地板上拼，排除需要底板提取的把手拼圖與文字遊戲。"
+    },
+    {
+      "senseId": "peg puzzle:puzzles",
+      "batch": "1230",
+      "questionId": "peg-puzzle-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用台灣口語『把手拼圖』，每塊能抓住小把手拿起，不是沿空格推。"
+    },
+    {
+      "senseId": "sliding puzzle:puzzles",
+      "batch": "1230",
+      "questionId": "sliding-puzzle-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "連續滑動方塊但不拿出板面，區分拿起拼塊、走字迷宮和擲骰。"
+    },
+    {
+      "senseId": "number puzzle:puzzles",
+      "batch": "1230",
+      "questionId": "number-puzzle-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "數列的倍增關係具體區分泛稱邏輯謎題，以及找字、配色和圖片猜謎。"
+    },
+    {
+      "senseId": "cryptic crossword:puzzles",
+      "batch": "1230",
+      "questionId": "cryptic-crossword-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用定義、字母重排提示和字母數構成一條完整線索；BAKER 與 BRAKE 字母相同，非單靠直接定義。"
+    },
+    {
+      "senseId": "word ladder:puzzles",
+      "batch": "1230",
+      "questionId": "word-ladder-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "驗證 COLD→CORD→CARD→WARD→WARM 各步恰換一個字母，同卡用『單字階梯』，不跟一般接龍混用。"
+    },
+    {
+      "senseId": "word bank:puzzles",
+      "batch": "1230",
+      "questionId": "word-bank-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "給候選詞的列表和寫答案、評分、翻頁用的材料各自區分。"
+    },
+    {
+      "senseId": "letter tile:puzzles",
+      "batch": "1230",
+      "questionId": "letter-tile-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以一片印有單一字母的扁平牌辨識，排除同樣可能印字的立體骰子。"
+    },
+    {
+      "senseId": "letter rack:puzzles",
+      "batch": "1230",
+      "questionId": "letter-rack-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自己面前、用淺槽支撐牌，與共用遊戲板、信封和記分表分開。"
+    },
+    {
+      "senseId": "rebus puzzle:puzzles",
+      "batch": "1230",
+      "questionId": "rebus-puzzle-puzzles-20261218-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一題靠詞語相對位置，一題靠圖片和字母的讀音；未把猜謎答案當唯一詞義界定。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "quarter hour:timekeeping",
+      "reason": "Same 15-minute duration as quarter:fifteen-minute-time-interval in E20261209-0714; pattern explicitly teaches a quarter of an hour."
+    },
+    {
+      "senseId": "watch crown:timekeeping",
+      "reason": "Same external watch-setting knob as crown:watch-setting-knob in E20261211-1444; not just a winding stem comparison."
+    },
+    {
+      "senseId": "wind vane:kite-festival",
+      "reason": "Weather vane:weather-forecast-and-conditions (E20261217-1414, QA20261217-1500-04) is exactly the same wind-direction instrument."
+    },
+    {
+      "senseId": "steady wind:kite-festival",
+      "reason": "Steady breeze:park-outing-use (E20261216-2244) explicitly teaches steady = uninterrupted/little variation and already demonstrates that phrase in a kite-flying scenario; wind generalization not a distinct lesson."
+    }
+  ],
+  "intake": 40,
+  "accepted": 40,
+  "hold": 0,
+  "amended": 37,
+  "tiers": {
+    "beginner": 10,
+    "intermediate": 21,
+    "advanced": 9
+  },
+  "totals": {
+    "senses": 26069,
+    "heads": 22946,
+    "questions": 52626
+  }
+}
