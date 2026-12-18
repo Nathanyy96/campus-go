@@ -1,0 +1,354 @@
+{
+  "base": "39311532bd6e8b33de78d537df325826cbfe920c",
+  "freeze": "2026-12-16T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1700",
+      "entryCommit": "55b97897b6de4c36c35dacc699405c1fe73ca617",
+      "questionCommit": "c13851d30d82133387f11386ad9036cc7eed915e",
+      "intake": 8,
+      "accepted": 7,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1900-01.json",
+        "editorial/questions/qa-approved-20261218-1900-01.json"
+      ]
+    },
+    {
+      "batch": "1730",
+      "entryCommit": "c9c1c43678f3ed72560649321e4fb61896eca2ea",
+      "questionCommit": "278dcb34d952983d68c0f6aa1d2a32ac801edf2c",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1900-02.json",
+        "editorial/questions/qa-approved-20261218-1900-02.json"
+      ]
+    },
+    {
+      "batch": "1800",
+      "entryCommit": "f734c955a566f25231fd63f3832269bd0a841eec",
+      "questionCommit": "52116231cb9e6b675bf69b46fdca1951de17a8ee",
+      "intake": 4,
+      "accepted": 3,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1900-03.json",
+        "editorial/questions/qa-approved-20261218-1900-03.json"
+      ]
+    },
+    {
+      "batch": "1830",
+      "entryCommit": "2a353211fdf579534878163f62c784b1e5ea2be6",
+      "questionCommit": "be922f256b951b4db90fe8726c86055d12cece51",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261218-1900-04.json",
+        "editorial/questions/qa-approved-20261218-1900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "pop-up tent:beach-visit",
+      "batch": "1700",
+      "questionId": "pop-up-tent-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "內建支架自行彈開，區別仍須另架營柱的帳篷及睡袋、椅子、墊子。"
+    },
+    {
+      "senseId": "bucket hat:beach-visit",
+      "batch": "1700",
+      "questionId": "bucket-hat-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "柔軟帽沿向四周垂，非只在前方的帽舌，也不是緊貼頭的泳帽。"
+    },
+    {
+      "senseId": "hat brim:beach-visit",
+      "batch": "1700",
+      "questionId": "hat-brim-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是帽身向外突出的部分；加寬可遮光，內裡和下巴帶不行。"
+    },
+    {
+      "senseId": "board shorts:beach-visit",
+      "batch": "1700",
+      "questionId": "board-shorts-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "常見的是寬鬆的及膝戲水短褲，不用長短認定所有款式。"
+    },
+    {
+      "senseId": "snorkel mask:beach-visit",
+      "batch": "1700",
+      "questionId": "snorkel-mask-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "眼鼻同時罩住，提供水下視野，非呼吸管或普通泳鏡；不宣稱適用所有面鏡。"
+    },
+    {
+      "senseId": "outdoor shower:beach-visit",
+      "batch": "1700",
+      "questionId": "outdoor-shower-beach-visit-20261218-1700",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "本批仍是海邊公共沖洗設備，與既有 beach shower:beach-and-coastal-life 重疊；不同場合可再討論，不另立本組。"
+    },
+    {
+      "senseId": "beach flag:beach-visit",
+      "batch": "1700",
+      "questionId": "beach-flag-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有訊息用途的沙灘旗，非柱子、潮汐表或遮棚；不教旗色或地方水域規定。"
+    },
+    {
+      "senseId": "buoy line:beach-visit",
+      "batch": "1700",
+      "questionId": "buoy-line-beach-visit-20261218-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "繩上相連浮標標界線，明示是浮標而非僅畫一條鏈，且非碼頭或錨鏈。"
+    },
+    {
+      "senseId": "fruit crate:orchard",
+      "batch": "1730",
+      "questionId": "fruit-crate-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Sturdy transport container, not planting area, price label or watering vessel; contextual feedback identifies what the vessel holds."
+    },
+    {
+      "senseId": "berry punnet:orchard",
+      "batch": "1730",
+      "questionId": "berry-punnet-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Retail-sized fresh berry container; explicit breathable retail packaging excludes an improvised jam jar; mark British usage without implying exclusivity."
+    },
+    {
+      "senseId": "graft union:orchard",
+      "batch": "1730",
+      "questionId": "graft-union-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Point of union between scion and rootstock vs root tip, leaf node, and bud; no how-to claims."
+    },
+    {
+      "senseId": "fruit set:orchard",
+      "batch": "1730",
+      "questionId": "fruit-set-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Beginning of fruit development and observed proportion, not eventual ripeness; cloze now idiomatic fruit set was high."
+    },
+    {
+      "senseId": "freestone peach:orchard",
+      "batch": "1730",
+      "questionId": "freestone-peach-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Easy pit separation opposed to clingstone and apple/pear-type fruit; fresh whole fruit, not dried slice."
+    },
+    {
+      "senseId": "clingstone peach:orchard",
+      "batch": "1730",
+      "questionId": "clingstone-peach-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Flesh stays attached; avoids overly repetitive demo and unnatural twists-of-halves wording."
+    },
+    {
+      "senseId": "pome fruit:orchard",
+      "batch": "1730",
+      "questionId": "pome-fruit-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pome category distinguished from stone fruit with concrete members; use plural noun after grouped apples and pears."
+    },
+    {
+      "senseId": "orchard ladder:orchard",
+      "batch": "1730",
+      "questionId": "orchard-ladder-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Picking-specific ladder, not seat, bag, or shears; no universal design assumption or practical climbing advice."
+    },
+    {
+      "senseId": "picking bag:orchard",
+      "batch": "1730",
+      "questionId": "picking-bag-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Wearable receptacle used while harvesting, not a display tray that could otherwise hold apples."
+    },
+    {
+      "senseId": "wagon ride:orchard",
+      "batch": "1730",
+      "questionId": "wagon-ride-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Recreational journey in pulled wagon, not walking, riding horseback, or sampling a drink; variant attractions need distinct context."
+    },
+    {
+      "senseId": "cider press:orchard",
+      "batch": "1730",
+      "questionId": "cider-press-orchard-20261218-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Press squeezes juice out of apples; not scale, storage or picking equipment; no assumption cider is always alcoholic."
+    },
+    {
+      "senseId": "key tray:entrance",
+      "batch": "1800",
+      "questionId": "key-tray-entrance-20261218-1800",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "暫緩：既有 catchall tray:main 已教玄關旁用淺盤集中收納隨手放下的小物；本組兩個例句和兩題只把收納物改成鑰匙，沒有不同形制、操作或新搭配，屬薄重複，不另做卡。"
+    },
+    {
+      "senseId": "lever handle:entrance",
+      "batch": "1800",
+      "questionId": "lever-handle-entrance-20261218-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留；舊 door handle 是所有門把的總稱，無下壓／旋轉區分；本組明示長柄與向下移動，與圓形門把分開。"
+    },
+    {
+      "senseId": "door stop molding:entrance",
+      "batch": "1800",
+      "questionId": "door-stop-molding-entrance-20261218-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留；門框內緣抵住門板的窄條，非獨立地面門楔或其他門上五金；moulding 同卡。"
+    },
+    {
+      "senseId": "key cutting machine:entrance",
+      "batch": "1800",
+      "questionId": "key-cutting-machine-entrance-20261218-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留；既有 locksmith 是職業，本組是博物館裡可辨認的店用設備，不加入製作方式。"
+    },
+    {
+      "senseId": "call-in show:radio-listening",
+      "batch": "1830",
+      "questionId": "call-in-show-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "聽眾打進去參與播出，與天氣快訊、預錄音樂及識別歌區分。"
+    },
+    {
+      "senseId": "request line:radio-listening",
+      "batch": "1830",
+      "questionId": "request-line-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "進線要求指定歌曲，不用購票、報路況或提供新聞線索。"
+    },
+    {
+      "senseId": "poor reception:radio-listening",
+      "batch": "1830",
+      "questionId": "poor-reception-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "時有時無加雜訊是接收品質，不只是音量低或固定暫停。"
+    },
+    {
+      "senseId": "lose the signal:radio-listening",
+      "batch": "1830",
+      "questionId": "lose-the-signal-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原來接收得到、現在完全中斷，與 poor reception 有可教語意邊界；舊 lose signal 同義須合併。"
+    },
+    {
+      "senseId": "radio dial:radio-listening",
+      "batch": "1830",
+      "questionId": "radio-dial-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舊式手轉調台並帶刻度指針，不是喇叭布、耳機孔或電源線。"
+    },
+    {
+      "senseId": "preset button:radio-listening",
+      "batch": "1830",
+      "questionId": "preset-button-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單按調回記憶頻道，不是旋轉找頻率或調音量。"
+    },
+    {
+      "senseId": "shortwave radio:radio-listening",
+      "batch": "1830",
+      "questionId": "shortwave-radio-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "短波頻段可收，與 FM-only 或回放唱片區分；兩題型單解。"
+    },
+    {
+      "senseId": "telescopic antenna:radio-listening",
+      "batch": "1830",
+      "questionId": "telescopic-antenna-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "多節套管可伸縮，不像固定天線、格柵和音量旋鈕。"
+    },
+    {
+      "senseId": "public service announcement:radio-listening",
+      "batch": "1830",
+      "questionId": "public-service-announcement-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非營利告知活動或市民資源；換成還書場景避免不必要的醫療暗示。"
+    },
+    {
+      "senseId": "transmitter tower:radio-listening",
+      "batch": "1830",
+      "questionId": "transmitter-tower-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "發射天線的室外高架結構，與纜線、錄音間或儲水塔區分。"
+    },
+    {
+      "senseId": "air check:radio-listening",
+      "batch": "1830",
+      "questionId": "air-check-radio-listening-20261218-1830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "已實播內容的錄音（包括口誤），不是彩排、文字或時刻表；aircheck 拼法同義。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "E1844:entry-only",
+      "reason": "10 個詞義已核對來源候選，未配題，不納入本次。"
+    }
+  ],
+  "archive": {
+    "raw": 1013,
+    "approvedBefore": 592,
+    "banks": 6,
+    "sameMinuteQExcluded": true
+  },
+  "intake": 34,
+  "accepted": 32,
+  "hold": 2,
+  "amended": 28,
+  "tiers": {
+    "intermediate": 14,
+    "beginner": 6,
+    "advanced": 12
+  },
+  "totals": {
+    "senses": 26190,
+    "heads": 23067,
+    "questions": 52868
+  }
+}
