@@ -1,0 +1,145 @@
+{
+  "base": "95d5b2cc4c1627caa7175b062a4151a55198f33e",
+  "freeze": "2026-12-19T17:00:00Z",
+  "counts": [
+    {
+      "batch": "1530",
+      "entryCommit": "34599435f3150e94b491348e51ae61ec68f1ddd0",
+      "questionCommit": "3eb4d453a074f405f996d7d4188b05c01bdd9f4c",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1700-01.json",
+        "editorial/questions/qa-approved-20261219-1700-01.json"
+      ]
+    },
+    {
+      "batch": "1600",
+      "entryCommit": "bdd7da2e17f3036e259370e3bd96025575490f06",
+      "questionCommit": "a0fa98f52140a2830106e5d84b52a5e0f4617c0c",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1700-02.json",
+        "editorial/questions/qa-approved-20261219-1700-02.json"
+      ]
+    },
+    {
+      "batch": "1630",
+      "entryCommit": "b3305a69022e382ae72f116447d4ee9dd16d82c3",
+      "questionCommit": "9fc10f26b17e9e871f754f471d2a7394e89c0352",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1700-03.json",
+        "editorial/questions/qa-approved-20261219-1700-03.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "trolley token:checkout",
+      "batch": "1530",
+      "questionId": "trolley-token-20261219-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "投幣借推車而不是結帳、停車或開置物櫃；中文去掉生硬的倒裝。"
+    },
+    {
+      "senseId": "paper or plastic:checkout",
+      "batch": "1530",
+      "questionId": "paper-or-plastic-20261219-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題均明示紙袋和同尺寸塑膠袋，排除原本也可能指袋子大小的 small or large。"
+    },
+    {
+      "senseId": "bagging scale:checkout",
+      "batch": "1530",
+      "questionId": "bagging-scale-20261219-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "區辨掃條碼、付款、出單與裝袋時的秤重，另用已放到秤重台上的購物袋來換情境。"
+    },
+    {
+      "senseId": "produce lookup:checkout",
+      "batch": "1530",
+      "questionId": "produce-lookup-20261219-1530",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題是依名稱查找蔬果，付款紀錄、袋數與折扣碼均不成立；保留兩個例句。"
+    },
+    {
+      "senseId": "words run together:spoken-delivery",
+      "batch": "1600",
+      "questionId": "words-run-together-20261219-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "詞與詞的界線消失，不等於聲音漸弱、重複或一陣一陣地說；填空增加一組實際聽成單字的例子，避免慣常速度本身不能排除其他選項。"
+    },
+    {
+      "senseId": "swallow the ending:spoken-delivery",
+      "batch": "1600",
+      "questionId": "swallow-the-ending-20261219-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題中是尾音不見，與整體提高音量、重念和加強尾音不同；填空明示最後一個子音幾乎聽不到，消除僅靠前段清楚做推論。"
+    },
+    {
+      "senseId": "fold-down tines:dish-care",
+      "batch": "1630",
+      "questionId": "fold-down-tines-20261219-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Foldable plate-support posts, not whole rack, fixed divider, spray arm or filter. Compare same pivoting rack tines/plate supports; generic dish rack insufficient."
+    },
+    {
+      "senseId": "stemware clip:dish-care",
+      "batch": "1630",
+      "questionId": "stemware-clip-20261219-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Clip acts specifically on glass stem, not supporting shelf, divider or wheel. Compare wineglass clip/stemware holder if old sense describes actual stem grip, not rail/holder generically."
+    },
+    {
+      "senseId": "rinse basin:dish-care",
+      "batch": "1630",
+      "questionId": "rinse-basin-20261219-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Distinct clean-water rinse function, not soaking, drying or disposal; not interchangeable with a generic dish rack. Same dedicated dish-rinsing compartment under rinsing sink/compartment may be duplicate."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "1500",
+      "count": 5,
+      "reason": "五個義項與既有郵務題同義；上游全數保留，未產生題包。"
+    },
+    {
+      "senseId": "line forms here",
+      "reason": "已教 line starts here，保留不重發。"
+    },
+    {
+      "senseId": "leave a beat",
+      "reason": "已教 take a beat 的相同停頓義，不另發。"
+    }
+  ],
+  "intake": 9,
+  "accepted": 9,
+  "hold": 0,
+  "amended": 8,
+  "tiers": {
+    "intermediate": 6,
+    "beginner": 1,
+    "advanced": 2
+  },
+  "totals": {
+    "senses": 26433,
+    "heads": 23310,
+    "questions": 53354
+  }
+}

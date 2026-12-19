@@ -1,0 +1,66 @@
+[
+  {
+    "id": "words-run-together-20261219-1600",
+    "senseId": "words run together:spoken-delivery",
+    "meaning": {
+      "sentence": "In the recorded station announcement, the ___ so much that I couldn't tell where one word stopped and the next began.",
+      "translation": "車站的廣播錄音裡，字與字連在一起，我聽不出一個字在哪裡結束、下一個字從哪裡開始。",
+      "reason": "words fade away（聲音漸漸消失）：問題是字跟字黏在一起，不是音量越來越小；words repeat（字詞重複）：講者沒有反覆說同一個字，是相鄰的字聽起來連在一起；words come out in bursts（字詞一陣一陣冒出）：一陣陣通常有停頓，這裡是字連得太緊、分不開"
+    },
+    "cloze": {
+      "sentence": "I can follow the recipe when you say each word separately, but the ___ at your usual pace, and 'add an egg' sounds like one long word.",
+      "translation": "你把每個字分開念時，我聽得懂食譜；但你用平常的速度念，字跟字就連在一起，add an egg 聽起來像一個很長的字。",
+      "reason": "words fade away（聲音漸漸消失）：用平常速度念時，問題在字的分界，不是聲音慢慢消失；words repeat（字詞重複）：add an egg 裡相鄰的字聽起來合在一起，並不是同一個字念了好幾遍；words come out in bursts（字詞一陣一陣冒出）：問題不是忽快忽停，而是相鄰的字聽不出分界"
+    },
+    "other": [
+      [
+        "words fade away",
+        "聲音漸漸消失"
+      ],
+      [
+        "words repeat",
+        "字詞重複"
+      ],
+      [
+        "words come out in bursts",
+        "字詞一陣一陣冒出"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "bdd7da2e17f3036e259370e3bd96025575490f06"
+    }
+  },
+  {
+    "id": "swallow-the-ending-20261219-1600",
+    "senseId": "swallow the ending:spoken-delivery",
+    "meaning": {
+      "sentence": "In that take, I could hear the start of “helped,” but Jo seemed to ___ and the last sound disappeared.",
+      "translation": "那一遍聽得到喬念 helped 的開頭，但她好像把字尾吞掉了，最後一個音聽不到。",
+      "reason": "stress the final sound（強調最後一個音）：最後一個音沒聽到，不是被特別強調；repeat the word（重念那個字）：喬沒有念第二遍，而是第一遍的尾音沒念清楚；speak more loudly（提高音量）：這裡是特定尾音消失，不是喬整體念得更大聲"
+    },
+    "cloze": {
+      "sentence": "When the host says 'next,' the first part is clear, but the final consonant is barely audible. She tends to ___.",
+      "translation": "主持人念 next 時，前面聽得很清楚，但最後一個子音幾乎聽不到。她常把字尾吞掉。",
+      "reason": "stress the final sound（強調最後一個音）：主持人的字尾不清楚，沒有加強它；repeat the word（重念那個字）：她沒有再念一次 next，問題在尾音；speak more loudly（提高音量）：開頭很清楚，不代表主持人提高音量；問題是尾音不見了"
+    },
+    "other": [
+      [
+        "stress the final sound",
+        "強調最後一個音"
+      ],
+      [
+        "repeat the word",
+        "重念那個字"
+      ],
+      [
+        "speak more loudly",
+        "提高音量"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "bdd7da2e17f3036e259370e3bd96025575490f06"
+    }
+  }
+]
