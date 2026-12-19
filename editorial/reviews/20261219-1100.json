@@ -1,0 +1,228 @@
+{
+  "base": "aac1ec6e10356a011bebb96e32cd765392cced39",
+  "freeze": "2026-12-19T11:00:00Z",
+  "counts": [
+    {
+      "batch": "1000",
+      "entryCommit": "b2082dfee08d27e8ba41f5010ab0203d3b5f52e3",
+      "questionCommit": "485a3d4f7274c5fdb2637deb2a06e2ecd4b0d4c8",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1100-01.json",
+        "editorial/questions/qa-approved-20261219-1100-01.json"
+      ]
+    },
+    {
+      "batch": "1030",
+      "entryCommit": "4deda5cb00dbefdd7c3c5584fb1ec7cff5dd0e7f",
+      "questionCommit": "82b9495e5ffd022e405d3633a83986043b427d84",
+      "intake": 7,
+      "accepted": 7,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1100-02.json",
+        "editorial/questions/qa-approved-20261219-1100-02.json"
+      ]
+    },
+    {
+      "batch": "0900",
+      "entryCommit": "a938e20caa29cd9ab6725494a53cc9d679c8281f",
+      "questionCommit": "018352c79e4cae5c7830fcba2ef605c0a55a19f5",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1100-03.json",
+        "editorial/questions/qa-approved-20261219-1100-03.json"
+      ]
+    },
+    {
+      "batch": "0930",
+      "entryCommit": "fb8728b9a4ac1613bf52070491696d713e039439",
+      "questionCommit": "8e96b56b6b2c3ccca1a4f0c8c09b74771400a6ee",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1100-04.json",
+        "editorial/questions/qa-approved-20261219-1100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "go in order:cooperation",
+      "batch": "1000",
+      "questionId": "go-in-order-20261219-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都以明示編號和起點排除跳號、倒序與任意順序；譯文減少直譯。"
+    },
+    {
+      "senseId": "do right by:cooperation",
+      "batch": "1000",
+      "questionId": "do-right-by-20261219-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "公平、負責地對待他人，不限於補償既有錯誤；補稿費、書面道歉和自費換貨皆指向公平處理，非推卸、拒絕或加收。"
+    },
+    {
+      "senseId": "even things out:cooperation",
+      "batch": "1000",
+      "questionId": "even-things-out-20261219-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把現有資源或人力重新分配，總數不變；修掉英文暗示分店大小卻沒有線索的問題。"
+    },
+    {
+      "senseId": "go to bat for:cooperation",
+      "batch": "1000",
+      "questionId": "go-to-bat-for-20261219-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "北美口語，意在出面維護或爭取，不只是泛泛支持；董事會及學徒兩場景中都排除公開反對、搶功和拒聽。"
+    },
+    {
+      "senseId": "on the dry side:taste-texture",
+      "batch": "1030",
+      "questionId": "on-the-dry-side-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Slightly dry mouthfeel, not grease, juice or excessive sweetness. Scalar on the X side template may already teach same dry usage."
+    },
+    {
+      "senseId": "cut the sweetness:taste-texture",
+      "batch": "1030",
+      "questionId": "cut-the-sweetness-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reduce perceived sweetness without removing sugar, contrasted with making sweeter or thickening. Avoid universal claims about salt."
+    },
+    {
+      "senseId": "fall off the bone:taste-texture",
+      "batch": "1030",
+      "questionId": "fall-off-the-bone-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Meat separates from bone with minimal force, unlike sticking, drying or crisping."
+    },
+    {
+      "senseId": "coat the tongue:taste-texture",
+      "batch": "1030",
+      "questionId": "coat-the-tongue-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A lingering thin physical/tactile layer on tongue, not merely aftertaste, lip sting or drying."
+    },
+    {
+      "senseId": "go down easy:taste-texture",
+      "batch": "1030",
+      "questionId": "go-down-easy-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Easy/smooth to swallow in context; colloquial easy rather than morphosyntactically replacing it with easily."
+    },
+    {
+      "senseId": "give it some bite:taste-texture",
+      "batch": "1030",
+      "questionId": "give-it-some-bite-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Bite as a sharp flavor, contrasted with cooling, blandness and creamy texture; not tooth action or just texture."
+    },
+    {
+      "senseId": "leave a bad taste in your mouth:taste-texture",
+      "batch": "1030",
+      "questionId": "leave-a-bad-taste-in-your-mouth-20261219-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "比喻事情過後仍留下負面感受，不是字面的味道。兩個例句改用不同句型，避免同一句架重複練習。"
+    },
+    {
+      "senseId": "airing cupboard:household-airing",
+      "batch": "0900",
+      "questionId": "airing-cupboard-20261219-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都是溫暖乾燥的英式寢具收納；修正被套所在位置、熱水設備譯名與針對場景的排除理由。"
+    },
+    {
+      "senseId": "not to pry:conversation",
+      "batch": "0930",
+      "questionId": "not-to-pry-20261219-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把說明式單獨引語改為完整的委婉提問；兩題均讀作詢問私事而非換題、提醒或摘要。"
+    },
+    {
+      "senseId": "feel free to say no:conversation",
+      "batch": "0930",
+      "questionId": "feel-free-to-say-no-20261219-0930",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "請託和邀約分別給對方拒絕空間；其他三項都不是允許拒絕，長短例句與兩題皆自然。"
+    },
+    {
+      "senseId": "hadn't thought of it that way:conversation",
+      "batch": "0930",
+      "questionId": "hadn-t-thought-of-it-that-way-20261219-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示主角此前沒有這個觀點，排除『原本也這麼想』，兩題各用車票及攤位角度。"
+    },
+    {
+      "senseId": "not to change the subject:conversation",
+      "batch": "0930",
+      "questionId": "not-to-change-the-subject-20261219-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "中文改成『打岔一下』來表達換題前的緩和功能，而非真的否認換題；兩題各自仍只有一個語用成立答案。"
+    },
+    {
+      "senseId": "that's a story for another day:conversation",
+      "batch": "0930",
+      "questionId": "that-s-a-story-for-another-day-20261219-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短與長例句正確；兩題都延期說明插曲而非結束原敘述，潤飾肖像題中譯。"
+    },
+    {
+      "senseId": "which brings me to:conversation",
+      "batch": "0930",
+      "questionId": "which-brings-me-to-20261219-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "表達從目前資訊推進到下一題；用可觀察的末班車開車時間取代『路線六點結束』。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 18,
+  "accepted": 18,
+  "hold": 0,
+  "amended": 17,
+  "tiers": {
+    "beginner": 2,
+    "advanced": 3,
+    "intermediate": 13
+  },
+  "totals": {
+    "senses": 26402,
+    "heads": 23279,
+    "questions": 53292
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "airing-cupboard-20261219-0900",
+    "senseId": "airing cupboard:household-airing",
+    "meaning": {
+      "sentence": "The British cottage's warm, dry cupboard for fresh towels and bedding was labeled “___” in the guest guide.",
+      "translation": "英國小屋的住宿指南把存放乾淨毛巾和寢具、內部溫暖乾燥的櫃子標為「寢具暖櫃」。",
+      "reason": "unheated linen closet（未加熱的寢具收納櫃）：題目特別說櫃內維持暖而乾，不是泛指放寢具的櫃子；cleaning cupboard（清潔用品櫃）：裡面收的是乾淨床單和毛巾，而非清潔用品；kitchen pantry（廚房食品櫃）：這個暖櫃是收放寢具的，不是放食品。"
+    },
+    "cloze": {
+      "sentence": "The hallway closet was cool, but Nell had left the clean duvet covers in the ___ across from it, where a nearby hot-water tank kept the shelves gently warm.",
+      "translation": "走廊上的一般收納櫃是涼的，但妮爾把乾淨的被套放在對面的寢具暖櫃裡。旁邊的儲水式熱水器讓櫃內的層架保持微溫。",
+      "reason": "unheated linen closet（未加熱的寢具收納櫃）：題目對照了涼的收納櫃和會維持微溫的櫃子，被套放在後者；cleaning cupboard（清潔用品櫃）：被套放在用來保持寢具乾爽的暖櫃，不是清潔用品櫃；kitchen pantry（廚房食品櫃）：題目描述的是放被套的暖櫃，不是收放食品的櫃子。"
+    },
+    "other": [
+      [
+        "unheated linen closet",
+        "未加熱的寢具收納櫃"
+      ],
+      [
+        "cleaning cupboard",
+        "清潔用品櫃"
+      ],
+      [
+        "kitchen pantry",
+        "廚房食品櫃"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a938e20caa29cd9ab6725494a53cc9d679c8281f"
+    }
+  }
+]
