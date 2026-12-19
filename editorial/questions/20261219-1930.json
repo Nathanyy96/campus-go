@@ -1,0 +1,98 @@
+[
+  {
+    "id": "what-name-is-it-under-20261219-1930",
+    "senseId": "what name is it under:appointment-logistics",
+    "meaning": {
+      "sentence": "“I'm here for the table we reserved yesterday.” “___? I'll look for it in our ledger.”",
+      "translation": "「我們是來坐昨天訂的那桌。」「請問是用哪個名字訂的？我查一下訂位簿。」",
+      "reason": "what time is it（現在幾點）：店員要查已有的訂位，不是問現在時間；how many are coming（有幾位要來）：店員要用名字找訂位，並不是問人數；would you like to make a reservation（您要預約嗎）：他們昨天已經訂位，不必再訂"
+    },
+    "cloze": {
+      "sentence": "“Our group already booked a tour.” “___? I can find the reservation if I know the surname.”",
+      "translation": "「我們這一組已經預約導覽了。」「是用哪個名字預約的？知道姓氏我就能找到預約。」",
+      "reason": "what time is it（現在幾點）：對方需要姓氏才能查表，不是在問時間；how many are coming（有幾位要來）：導覽預約已存在，現在是要查登記姓名，不是問團員人數；would you like to make a reservation（您要預約嗎）：團體已預約，店員現在要找到原有紀錄"
+    },
+    "other": [
+      [
+        "what time is it",
+        "現在幾點"
+      ],
+      [
+        "how many are coming",
+        "有幾位要來"
+      ],
+      [
+        "would you like to make a reservation",
+        "您要預約嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ff5e8d9b486715066263a825e3d125f6bb75d4d9"
+    }
+  },
+  {
+    "id": "take-a-name-20261219-1930",
+    "senseId": "take a name:appointment-logistics",
+    "meaning": {
+      "sentence": "Before creating the new repair ticket, the clerk needed to ___ so there would be a person listed on the record.",
+      "translation": "開立新的維修單前，店員得先詢問並記下姓名，這樣單子上才會有人名。",
+      "reason": "look up an appointment（查詢預約）：維修單還沒開，店員是要先記姓名，不是查已有預約；quote a price（報價）：現在要把姓名寫進資料，不是告知費用；assign a time（安排時間）：要填的是維修單上的人名，不是時間"
+    },
+    "cloze": {
+      "sentence": "The receptionist can ___ and add it to the waitlist; she asks how to spell my surname as she opens a blank row.",
+      "translation": "櫃檯人員可以先問我的姓名，再把名字加進候補名單；她開了一筆空白資料，還問我的姓要怎麼拼。",
+      "reason": "look up an appointment（查詢預約）：櫃檯開的是空白資料，要新增姓名，不是查現有預約；quote a price（報價）：櫃檯是在問姓名拼法，沒提到價格；assign a time（安排時間）：這一步是在新增候補人名，還沒安排時段"
+    },
+    "other": [
+      [
+        "look up an appointment",
+        "查詢預約"
+      ],
+      [
+        "quote a price",
+        "報價"
+      ],
+      [
+        "assign a time",
+        "安排時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ff5e8d9b486715066263a825e3d125f6bb75d4d9"
+    }
+  },
+  {
+    "id": "booking-horizon-20261219-1930",
+    "senseId": "booking horizon:appointment-logistics",
+    "meaning": {
+      "sentence": "The hall's ___ is ninety days: you can reserve a date up to ninety days away, but the calendar won't let you choose anything later.",
+      "translation": "場地最遠可以預約到九十天後，行事曆不能選再往後的日期。",
+      "reason": "cancellation deadline（取消期限）：這是從現在起可以預約多遠，不是已預約後何時以前可取消；opening hours（開放時間）：九十天是能往後預約的天數，不是場地每天營業的時間；minimum stay（最低停留時間）：沒要求停留九十天，而是可以提前九十天預約"
+    },
+    "cloze": {
+      "sentence": "The library shortened its ___ from six months to three, so I can't reserve the group room for a date four months away.",
+      "translation": "圖書館把最遠可預約的日期從六個月縮到三個月，所以我不能選四個月後的日期預約討論室。",
+      "reason": "cancellation deadline（取消期限）：改變的是最遠可選的日期，不是何時前要取消；opening hours（開放時間）：月份限制預約可選日期，不是圖書館每天何時開門；minimum stay（最低停留時間）：這裡是場地可選日期的上限，不是討論室必須使用多久"
+    },
+    "other": [
+      [
+        "cancellation deadline",
+        "取消期限"
+      ],
+      [
+        "opening hours",
+        "開放時間"
+      ],
+      [
+        "minimum stay",
+        "最低停留時間"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ff5e8d9b486715066263a825e3d125f6bb75d4d9"
+    }
+  }
+]
