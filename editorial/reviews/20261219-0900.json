@@ -1,0 +1,236 @@
+{
+  "base": "0273748cc48275d8122ffdbff767dd3270f05681",
+  "freeze": "2026-12-19T09:00:00Z",
+  "counts": [
+    {
+      "batch": "20261219-0700",
+      "entryCommit": "94edd518c0cdaf281a57531c369459243476114f",
+      "questionCommit": "3f9df03207a2bc8f8aa96f189d3ef1cbda5f64aa",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0900-01.json",
+        "editorial/questions/qa-approved-20261219-0900-01.json"
+      ]
+    },
+    {
+      "batch": "20261219-0730",
+      "entryCommit": "66b3fb0afbe517c9933d2e8e50e4d9d614e9924b",
+      "questionCommit": "1f54d556e05013d43bb7c28a55446c6cf2a4cc93",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0900-02.json",
+        "editorial/questions/qa-approved-20261219-0900-02.json"
+      ]
+    },
+    {
+      "batch": "20261219-0800",
+      "entryCommit": "25e3fc72bd1cfcbd44d2b47cba0b3981d5281ba2",
+      "questionCommit": "75f3858c76b0512bfd728fa73a9d9caeec2b028e",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0900-03.json",
+        "editorial/questions/qa-approved-20261219-0900-03.json"
+      ]
+    },
+    {
+      "batch": "20261219-0830",
+      "entryCommit": "59c6d36d30316ee1e0965880ef380b80b1a9dc4a",
+      "questionCommit": "7975455f0af847f131397387a848192ba6b09488",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0900-04.json",
+        "editorial/questions/qa-approved-20261219-0900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "press for assistance:reception",
+      "batch": "20261219-0700",
+      "questionId": "press-for-assistance-20261219-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "櫃檯呼叫鈕通知員工、非解鎖、靜音或付款；把不清楚的鈴改成實際呼叫鈕。"
+    },
+    {
+      "senseId": "door release button:reception",
+      "batch": "20261219-0700",
+      "questionId": "door-release-button-20261219-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接待桌上的裝置有解除門鎖這一專門功能，與訪客端離開標示或單純通話、照明不同。"
+    },
+    {
+      "senseId": "work the front desk:reception",
+      "batch": "20261219-0700",
+      "questionId": "work-the-front-desk-20261219-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "實際幫訪客登記、解答，不僅站在櫃檯；非整理用品、布置或導覽。"
+    },
+    {
+      "senseId": "press to exit:reception",
+      "batch": "20261219-0700",
+      "questionId": "press-to-exit-20261219-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "離開者自己使用的室內標示與櫃檯呼叫、進門或保持關門不同；舊相同標牌若已教同義則合併。"
+    },
+    {
+      "senseId": "flip the record:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "flip-the-record-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Turn record rather than only remove it, alter amplification or rotation rate."
+    },
+    {
+      "senseId": "drop the needle:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "drop-the-needle-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Lower stylus into groove to begin; explicit physical cue excludes lift, flip and volume."
+    },
+    {
+      "senseId": "record groove:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "record-groove-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Spiral cut in playing surface, not center hole, label or overhanging arm."
+    },
+    {
+      "senseId": "surface noise:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "surface-noise-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Surface playback noise on disc distinct from tape hiss, reflections, or harmonized voice."
+    },
+    {
+      "senseId": "cue lever:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "cue-lever-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Separate side lever lowers whole tonearm, no touching stylus; distinct from selectors, cartridge and volume."
+    },
+    {
+      "senseId": "tape counter:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "tape-counter-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specific cassette position display vs countdown, level or clock; separate failed readout and rewind position contexts, no blanket units claim."
+    },
+    {
+      "senseId": "picture disc:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "picture-disc-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Artwork in playable area, not merely on center label or sleeve; does not require full-bleed print."
+    },
+    {
+      "senseId": "speed selector:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "speed-selector-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Select platter speed not volume/power/arm height; conventional 33/45 markings rather than mandatory modes."
+    },
+    {
+      "senseId": "record brush:analog-audio",
+      "batch": "20261219-0730",
+      "questionId": "record-brush-20261219-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Wide disc brush for lint, not brush for stylus or packaging."
+    },
+    {
+      "senseId": "herbarium sheet:nature-craft",
+      "batch": "20261219-0800",
+      "questionId": "herbarium-sheet-20261219-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "固定的乾燥實物標本與採集標籤是核心；兩題都排除種子袋、地圖與花盆。修正一個冠詞和地圖的回饋。"
+    },
+    {
+      "senseId": "press a flower:nature-craft",
+      "batch": "20261219-0800",
+      "questionId": "press-a-flower-20261219-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "詞義題看壓平乾燥的成品，填空題看紙與重物的壓花手作，均保存真的花而非畫花、澆水或插花。與 flower press 工具不同，舊壓花動作教學須查核。"
+    },
+    {
+      "senseId": "glassine envelope:nature-craft",
+      "batch": "20261219-0800",
+      "questionId": "glassine-envelope-20261219-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "格拉辛紙的光滑半透明材質區別透明塑膠、牛皮紙和布；刪除顏色依賴，不做無酸或保存年限主張。"
+    },
+    {
+      "senseId": "pool float:swimming",
+      "batch": "20261219-0830",
+      "questionId": "pool-float-20261219-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示水面休閒用而非池畔家具或訓練／認證救生用具；改去重中文。"
+    },
+    {
+      "senseId": "scissor kick:swimming",
+      "batch": "20261219-0830",
+      "questionId": "scissor-kick-20261219-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "側泳剪式腿一前一後分開再合，非輪流上下、雙腿併攏或對稱蛙踢；C 改看台觀察帶滑行，與動畫不同。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "self-seal flap:mailroom",
+      "reason": "同 peel-and-seal flap:main；上游不出題。"
+    },
+    {
+      "senseId": "index page:journaling",
+      "reason": "同已教 index:reference-list 的查頁用法。"
+    },
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 18,
+  "accepted": 18,
+  "hold": 0,
+  "amended": 17,
+  "tiers": {
+    "beginner": 5,
+    "intermediate": 11,
+    "advanced": 2
+  },
+  "totals": {
+    "senses": 26384,
+    "heads": 23261,
+    "questions": 53256
+  }
+}

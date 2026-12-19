@@ -1,0 +1,130 @@
+[
+  {
+    "id": "press-for-assistance-20261219-0700",
+    "senseId": "press for assistance:reception",
+    "meaning": {
+      "sentence": "The information kiosk's “___” label pointed to a button that called a staff member over, rather than opening any door.",
+      "translation": "服務亭的「需要協助請按此鈕」指向一個可以請工作人員過來的按鈕，不是開門用的。",
+      "reason": "press to exit（按下即可離開）：按鈕是叫人過來，不是讓人出去；press to silence（按下即可靜音）：按鈕要發出求助通知，不是關閉聲音；tap to pay（請感應付款）：題中請工作人員前來，沒有付款。"
+    },
+    "cloze": {
+      "sentence": "A sign reading “___” stood beside the call button at the empty reception counter, inviting visitors to summon a clerk.",
+      "translation": "接待櫃檯當時沒人，呼叫鈕旁的告示寫著「需要協助請按此鈕」，讓訪客知道可以請櫃檯人員過來。",
+      "reason": "press to exit（按下即可離開）：按呼叫鈕會通知櫃檯人員，不是打開出口；press to silence（按下即可靜音）：呼叫鈕的作用是提醒工作人員，不是停止通知；tap to pay（請感應付款）：櫃檯的按鈕用來求助，沒有感應讀卡機。"
+    },
+    "other": [
+      [
+        "press to exit",
+        "按下即可離開"
+      ],
+      [
+        "press to silence",
+        "按下即可靜音"
+      ],
+      [
+        "tap to pay",
+        "請感應付款"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "94edd518c0cdaf281a57531c369459243476114f"
+    }
+  },
+  {
+    "id": "door-release-button-20261219-0700",
+    "senseId": "door release button:reception",
+    "meaning": {
+      "sentence": "From the reception desk, the ___ temporarily unlocked the entrance so a waiting guest could push it open.",
+      "translation": "櫃檯的開門按鈕暫時解除入口電鎖，讓等候的訪客可以推門進來。",
+      "reason": "service bell（服務鈴）：這個按鈕使門解鎖，不是用鈴聲叫人；call button（通話按鈕）：訪客可以推開門，不只是開始說話；light switch（電燈開關）：解鎖入口和開燈是兩件事。"
+    },
+    "cloze": {
+      "sentence": "The receptionist used the ___ on her counter to unlock the entrance latch; the switch beside it only turned on the hall light.",
+      "translation": "櫃檯人員按了桌上的開門按鈕，解除入口門鎖；旁邊的開關只用來開走廊的燈。",
+      "reason": "service bell（服務鈴）：設備本身控制門閂，不是呼叫櫃檯人員；call button（通話按鈕）：按下會影響門閂，並非接通對講；light switch（電燈開關）：隔壁那顆才負責走廊照明。"
+    },
+    "other": [
+      [
+        "service bell",
+        "服務鈴"
+      ],
+      [
+        "call button",
+        "通話按鈕"
+      ],
+      [
+        "light switch",
+        "電燈開關"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "94edd518c0cdaf281a57531c369459243476114f"
+    }
+  },
+  {
+    "id": "work-the-front-desk-20261219-0700",
+    "senseId": "work the front desk:reception",
+    "meaning": {
+      "sentence": "During the first shift, Wen will ___ and handle guest check-ins at the entrance counter.",
+      "translation": "第一個班次由小文在櫃檯值班，負責在入口處幫訪客登記。",
+      "reason": "stock the supply room（補充儲藏室用品）：值班內容是在入口處幫訪客登記，不是整理補貨；set up the meeting room（布置會議室）：工作是處理報到，不是擺放會議桌椅；lead the tour（帶團導覽）：題目要在入口櫃檯辦理登記，不是帶遊客走動。"
+    },
+    "cloze": {
+      "sentence": "The hotel needed someone to ___ while the regular receptionist was away, greeting arrivals and answering their questions from the counter.",
+      "translation": "飯店的櫃檯人員不在，需要有人在櫃檯值班，招呼剛到的客人並回答問題。",
+      "reason": "stock the supply room（補充儲藏室用品）：職務在接待櫃檯，而不是去後面的儲藏室補貨；set up the meeting room（布置會議室）：要留在櫃檯回答客人問題，不是布置別的房間；lead the tour（帶團導覽）：櫃檯值班是原地接待，不是帶隊導覽。"
+    },
+    "other": [
+      [
+        "stock the supply room",
+        "補充儲藏室用品"
+      ],
+      [
+        "set up the meeting room",
+        "布置會議室"
+      ],
+      [
+        "lead the tour",
+        "帶團導覽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "94edd518c0cdaf281a57531c369459243476114f"
+    }
+  },
+  {
+    "id": "press-to-exit-20261219-0700",
+    "senseId": "press to exit:reception",
+    "meaning": {
+      "sentence": "The inside of the lobby door had a “___” notice beside the button used to unlock the way out.",
+      "translation": "大廳那扇門的內側，開門按鈕旁有「按下即可離開」的告示。",
+      "reason": "press for assistance（需要協助請按此鈕）：按鈕解鎖向外的門，不是請人來幫忙；push to enter（請推門進入）：告示在門內指示離開，而不是從外面進門；keep door closed（請保持門關閉）：按鈕的作用是放行，告示不是要求門一直關著。"
+    },
+    "cloze": {
+      "sentence": "Heading out after the meeting, I noticed “___” beside the button on the inside of the lobby door. The desk had a separate call button.",
+      "translation": "開完會準備離開時，我看到大廳門內側的按鈕旁寫著「按下即可離開」；呼叫櫃檯用的是另一顆按鈕。",
+      "reason": "press for assistance（需要協助請按此鈕）：題目明說不是呼叫櫃檯的按鈕；push to enter（請推門進入）：給準備離開的人用，不是想進入的人；keep door closed（請保持門關閉）：門邊的標示告訴人怎麼出去，不是提醒人把門關好。"
+    },
+    "other": [
+      [
+        "press for assistance",
+        "需要協助請按此鈕"
+      ],
+      [
+        "push to enter",
+        "請推門進入"
+      ],
+      [
+        "keep door closed",
+        "請保持門關閉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "94edd518c0cdaf281a57531c369459243476114f"
+    }
+  }
+]
