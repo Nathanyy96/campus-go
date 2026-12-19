@@ -1,0 +1,66 @@
+[
+  {
+    "id": "pool-float-20261219-0830",
+    "senseId": "pool float:swimming",
+    "meaning": {
+      "sentence": "The resort put the inflatable ___ in the shallow leisure pool; it was shaped like a chair so a guest could sit and relax on the water.",
+      "translation": "度假村在淺水休閒泳池放了充氣泳池浮具；它做成椅子形，讓客人坐在水面上放鬆。",
+      "reason": "pool ladder（泳池梯）：題中是漂浮的充氣椅，不是固定在池邊的梯子；deck chair（池畔躺椅）：椅形物品在水面供人漂坐，不是放在池畔；swim cap（泳帽）：物品大到能讓人整個坐上去，並非戴在頭上。"
+    },
+    "cloze": {
+      "sentence": "For the poolside catalog photo, Leo reclined on the ___ with his arms behind his head while it rested on the water.",
+      "translation": "為了拍泳池用品型錄，里奧雙手枕在腦後，躺在漂在水面的泳池浮具上。",
+      "reason": "pool ladder（泳池梯）：里奧躺在水面上的浮具，不是在梯子上；deck chair（池畔躺椅）：照片裡他躺的東西在水上，不是池畔地面；swim cap（泳帽）：可供成人躺的物品不是帽子。"
+    },
+    "other": [
+      [
+        "pool ladder",
+        "泳池梯"
+      ],
+      [
+        "deck chair",
+        "池畔躺椅"
+      ],
+      [
+        "swim cap",
+        "泳帽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "59c6d36d30316ee1e0965880ef380b80b1a9dc4a"
+    }
+  },
+  {
+    "id": "scissor-kick-20261219-0830",
+    "senseId": "scissor kick:swimming",
+    "meaning": {
+      "sentence": "In the animation of sidestroke, the swimmer's legs moved apart, one forward and one back, then snapped together in a ___.",
+      "translation": "側泳動畫中，泳者雙腿向前後分開，再像剪刀一樣合攏，這是剪式踢腿。",
+      "reason": "flutter kick（交替打水）：題目描述前後分開再一起合攏，不是兩腳連續交替打水；dolphin kick（海豚踢腿）：兩腿先往相反方向分開，不是併攏一起擺動；breaststroke kick（蛙式踢腿）：雙腿一前一後，不是對稱地向外蹬再合。"
+    },
+    "cloze": {
+      "sentence": "The pool exhibit showed a ___: after the swimmer's top leg reached forward and the other went back, both legs closed together in one sweep.",
+      "translation": "泳池展示呈現剪式踢腿：泳者上方那條腿向前伸、另一條往後，再一次把兩腿收攏。",
+      "reason": "flutter kick（交替打水）：圖中兩條腿分開後一次合攏，不是輪流上下踢；dolphin kick（海豚踢腿）：上方的腿往前、另一腿往後，並非雙腿保持併攏同步動；breaststroke kick（蛙式踢腿）：側泳示意的是腿前後分開，不是蛙式兩腿對稱外蹬。"
+    },
+    "other": [
+      [
+        "flutter kick",
+        "交替打水"
+      ],
+      [
+        "dolphin kick",
+        "海豚踢腿"
+      ],
+      [
+        "breaststroke kick",
+        "蛙式踢腿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "59c6d36d30316ee1e0965880ef380b80b1a9dc4a"
+    }
+  }
+]
