@@ -1,0 +1,151 @@
+{
+  "base": "02229877b60d90939879e96e5f28b5b1a897b0bc",
+  "freeze": "2026-12-19T21:00:00Z",
+  "counts": [
+    {
+      "batch": "1900",
+      "entryCommit": "692f0ed1d41035cb427706bf5a1b65405923a982",
+      "questionCommit": "bed67c642582639052c00235e162704c6f900657",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2100-01.json",
+        "editorial/questions/qa-approved-20261219-2100-01.json"
+      ]
+    },
+    {
+      "batch": "1930",
+      "entryCommit": "ff5e8d9b486715066263a825e3d125f6bb75d4d9",
+      "questionCommit": "cabfa0eb964260fabdb2927257552183b3df7a92",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2100-02.json",
+        "editorial/questions/qa-approved-20261219-2100-02.json"
+      ]
+    },
+    {
+      "batch": "2000",
+      "entryCommit": "39041d1cffc45b04bd89a09bf42e14e762be8b00",
+      "questionCommit": "8b8c17414d3fc608578c1301f21f264375aa2683",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2100-03.json",
+        "editorial/questions/qa-approved-20261219-2100-03.json"
+      ]
+    },
+    {
+      "batch": "2030",
+      "entryCommit": "79fbaeba74ec567f10560054bef7dfbbbe56f441",
+      "questionCommit": "7b4cc65f60af52a644cf41edabf08974b97f6185",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2100-04.json",
+        "editorial/questions/qa-approved-20261219-2100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "cardboard loom:weaving",
+      "batch": "1900",
+      "questionId": "cardboard-loom-20261219-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Notched cardboard holds warp taut, distinct from wooden loom and embroidery/storage gear. Generic loom or named material without same item not automatic duplicate."
+    },
+    {
+      "senseId": "loom waste:weaving",
+      "batch": "1900",
+      "questionId": "loom-waste-20261219-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Warp segments consumed by the loom setup or left unwoven, not leftover yarn on a cone or fringe kept on the work."
+    },
+    {
+      "senseId": "shed stick:weaving",
+      "batch": "1900",
+      "questionId": "shed-stick-20261219-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Opening tool separates warp layers; shuttle carries weft through opening and beater packs weft. Don't infer material from flatness."
+    },
+    {
+      "senseId": "twisted fringe:weaving",
+      "batch": "1900",
+      "questionId": "twisted-fringe-20261219-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Twisted groups of hanging threads contrast with loose fringe, beads and folded hem; concrete textile finish, not incidental generic fringe."
+    },
+    {
+      "senseId": "what name is it under:appointment-logistics",
+      "batch": "1930",
+      "questionId": "what-name-is-it-under-20261219-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示已有訂位按姓名登記，排除原本也可順口先問團體人數；導覽題姓氏線索明確。"
+    },
+    {
+      "senseId": "take a name:appointment-logistics",
+      "batch": "1930",
+      "questionId": "take-a-name-20261219-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "維修單及候補均是新建姓名，而非以姓名查找已有預約；微調中文使問並記下的動作一致。"
+    },
+    {
+      "senseId": "booking horizon:appointment-logistics",
+      "batch": "1930",
+      "questionId": "booking-horizon-20261219-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "九十天與三個月都指現在到最晚可預約日期，並非取消期限、營業時間或使用長度；校準上限與中譯。 另調整繁中釋義為平常說法。"
+    },
+    {
+      "senseId": "gummy crumb:bread-texture",
+      "batch": "2000",
+      "questionId": "gummy-crumb-20261219-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "黏糊的部分是麵包內層，不是外皮有嚼勁，也不是蓬鬆或乾燥。 另調整繁中例句為自然口語。"
+    },
+    {
+      "senseId": "slap and fold:bread-texture",
+      "batch": "2000",
+      "questionId": "slap-and-fold-20261219-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "麵團反覆拍到桌面再摺回是關鍵，與只拉伸摺疊、盤折或擀薄不同。"
+    },
+    {
+      "senseId": "pelleted seed:seed-starting",
+      "batch": "2030",
+      "questionId": "pelleted-seed-20261219-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "丸粒包衣裡有一顆種子；填空也明示有種子，排除表面光滑的肥料顆粒、裸種及紙帶。"
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 10,
+  "accepted": 10,
+  "hold": 0,
+  "amended": 10,
+  "tiers": {
+    "beginner": 3,
+    "advanced": 6,
+    "intermediate": 1
+  },
+  "totals": {
+    "senses": 26453,
+    "heads": 23330,
+    "questions": 53394
+  }
+}
