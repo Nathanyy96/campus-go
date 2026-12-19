@@ -1,0 +1,348 @@
+{
+  "base": "730c2abc2b91f4d1c0e9a6b3b773fdeebf0cbc98",
+  "freeze": "2026-12-19T03:00:00Z",
+  "counts": [
+    {
+      "batch": "20261219-0100",
+      "entryCommit": "6878f155864ca6ec6953f7d999d341af3aaf348a",
+      "questionCommit": "a3717dc2abe7d796918adf8f5aff23d99b075569",
+      "intake": 14,
+      "accepted": 14,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0300-01.json",
+        "editorial/questions/qa-approved-20261219-0300-01.json"
+      ]
+    },
+    {
+      "batch": "20261219-0130",
+      "entryCommit": "e5810a2c173f6396cf81c44576a9ab5397d7ae28",
+      "questionCommit": "680c17afc064dca5b2bc28f20505291510575ca9",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0300-02.json",
+        "editorial/questions/qa-approved-20261219-0300-02.json"
+      ]
+    },
+    {
+      "batch": "20261219-0200",
+      "entryCommit": "d65202453dc4ea61606148ac66bcc0f4f5e686ec",
+      "questionCommit": "63db34a1ad6eb1dc4ecffa00a7b54cc9a262cbf6",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0300-03.json",
+        "editorial/questions/qa-approved-20261219-0300-03.json"
+      ]
+    },
+    {
+      "batch": "20261219-0230",
+      "entryCommit": "65fba7ad0d3a0fb2d29dabaf3942202bdccdff04",
+      "questionCommit": "9c15dc4cfcc8d5382110413f292b312518ce9ad7",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0300-04.json",
+        "editorial/questions/qa-approved-20261219-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "corn flakes:grains",
+      "batch": "20261219-0100",
+      "questionId": "corn-flakes-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄脆玉米片為成品，非燕麥圈、膨米或磨成粉。"
+    },
+    {
+      "senseId": "puffed rice:grains",
+      "batch": "20261219-0100",
+      "questionId": "puffed-rice-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "散粒是單顆米膨大而脆，非米餅或白飯／燕麥片；先前作為錯項不等於完整教學。"
+    },
+    {
+      "senseId": "granola bar:grains",
+      "batch": "20261219-0100",
+      "questionId": "granola-bar-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "成形包裝長條 vs 散裝燕麥脆片或盛入碗杯的其他食品。"
+    },
+    {
+      "senseId": "rolled oats:grains",
+      "batch": "20261219-0100",
+      "questionId": "rolled-oats-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壓扁而不是切塊、磨粉或保留完整粒；既有 rolled oats 若僅錯項，保留首度練習。"
+    },
+    {
+      "senseId": "steel-cut oats:grains",
+      "batch": "20261219-0100",
+      "questionId": "steel-cut-oats-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "切粒但不壓扁，與散粉及完整顆粒不同。"
+    },
+    {
+      "senseId": "overnight oats:grains",
+      "batch": "20261219-0100",
+      "questionId": "overnight-oats-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "低溫隔夜浸泡，和烘烤或熱煮不同；用菜單情境避免過度像食品操作指示。"
+    },
+    {
+      "senseId": "brown rice:grains",
+      "batch": "20261219-0100",
+      "questionId": "brown-rice-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "糠層與胚芽保留，非單獨分出的米糠、稻殼或白米；曾當干擾項不足以再現整粒加工概念。"
+    },
+    {
+      "senseId": "short-grain rice:grains",
+      "batch": "20261219-0100",
+      "questionId": "short-grain-rice-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "米粒天然短圓，而非粉末、破碎或長粒。"
+    },
+    {
+      "senseId": "jasmine rice:grains",
+      "batch": "20261219-0100",
+      "questionId": "jasmine-rice-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "品種原有香味，與加花香的茶不同；C 排除可能也芳香的泰國糯米。"
+    },
+    {
+      "senseId": "rice paddle:grains",
+      "batch": "20261219-0100",
+      "questionId": "rice-paddle-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "扁而寬的盛飯器，非電鍋、攪拌或深勺；若已有 rice spatula 同一器具須合併。"
+    },
+    {
+      "senseId": "grain bowl:grains",
+      "batch": "20261219-0100",
+      "questionId": "grain-bowl-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以藜麥等穀物作餐點底層，而非高湯、水果或薯條配餐。"
+    },
+    {
+      "senseId": "pearl barley:grains",
+      "batch": "20261219-0100",
+      "questionId": "pearl-barley-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "磨去外部麩皮但仍是完整顆粒；不等同只脫殼、壓片或研成粉。"
+    },
+    {
+      "senseId": "buckwheat flour:grains",
+      "batch": "20261219-0100",
+      "questionId": "buckwheat-flour-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原料是蕎麥且已磨粉，非完整粒、小麥粉或米粉。"
+    },
+    {
+      "senseId": "multigrain bread:grains",
+      "batch": "20261219-0100",
+      "questionId": "multigrain-bread-20261219-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不同穀類不一定都是全穀；C 明說精製小麥粉，否則 100% whole-grain bread 也可符合。"
+    },
+    {
+      "senseId": "leisure pool:swimming",
+      "batch": "20261219-0130",
+      "questionId": "leisure-pool-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "池邊水道場館譯名改順。戲水和放鬆是本題用途，與競賽、跳水或看台區別。"
+    },
+    {
+      "senseId": "pool liner:swimming",
+      "batch": "20261219-0130",
+      "questionId": "pool-liner-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "沿池壁和池底的整片防水材料，不是跨池口的罩子、池邊墊或排水格柵；改寫填空讓看見內襯的場景合理。"
+    },
+    {
+      "senseId": "waterline tile:swimming",
+      "batch": "20261219-0130",
+      "questionId": "waterline-tile-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "磁磚沿平常水位貼在池壁，位置有別於池底、池口上緣與浮在水中的分隔線。"
+    },
+    {
+      "senseId": "freestyle relay:swimming",
+      "batch": "20261219-0130",
+      "questionId": "freestyle-relay-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "隊員依序接棒，而且各棒皆為自由式；不同於個人賽、混合式接力與跳水。舊干擾選項不等同直接教過；待全庫確認沒有同義教學項。"
+    },
+    {
+      "senseId": "goggle case:swimming",
+      "batch": "20261219-0130",
+      "questionId": "goggle-case-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題中是為泳鏡鏡片做的硬盒，不是泳帽、鑰匙或毛巾袋；硬殼是場景特徵，不是所有泳鏡盒的必要條件。"
+    },
+    {
+      "senseId": "swimming earplugs:swimming",
+      "batch": "20261219-0130",
+      "questionId": "swimming-earplugs-20261219-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "耳塞配戴在耳內，減少進水，不作完全防水保證；排除鼻夾、泳帽與泳鏡。"
+    },
+    {
+      "senseId": "print in black and white:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "print-in-black-and-white-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit grayscale paper output excludes scanning and double-sided setting; target is verb phrase, not a printed photograph noun."
+    },
+    {
+      "senseId": "cancel printing:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "cancel-printing-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Already-running print job stopped; preview alone cannot stop it, and resumed/new jobs do not fit."
+    },
+    {
+      "senseId": "print settings:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "print-settings-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pre-submission output controls versus queued-job listing; screen or title are not print quantity controls."
+    },
+    {
+      "senseId": "low toner:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "low-toner-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Specific nearly exhausted toner cartridge vs loaded tray, jam, or open cover."
+    },
+    {
+      "senseId": "all-in-one printer:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "all-in-one-printer-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A single scan/print/copy device, not single-function printer, flatbed-only scanner or shredder."
+    },
+    {
+      "senseId": "guest printing:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "guest-printing-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Paper output plus no member login establishes guest printing instead of scanning or preview."
+    },
+    {
+      "senseId": "pay per page:public-printing",
+      "batch": "20261219-0200",
+      "questionId": "pay-per-page-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Same filename/piece count, changing price with number of pages identifies per-page billing; fictional contextual math, no real rate."
+    },
+    {
+      "senseId": "analog watch:timekeeping",
+      "batch": "20261219-0200",
+      "questionId": "analog-watch-20261219-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Hands on a wristwatch distinguish analog display from digital devices or wall clock; no mechanism or battery assumption."
+    },
+    {
+      "senseId": "church bulletin:community-venue",
+      "batch": "20261219-0230",
+      "questionId": "church-bulletin-20261219-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "教會週報是刊登消息及活動的刊物，不是門票、市政簡訊或聖歌集；本題的週刊不代表所有 bulletin 必須每週出刊。"
+    },
+    {
+      "senseId": "church choir:community-venue",
+      "batch": "20261219-0230",
+      "questionId": "church-choir-20261219-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在教會聚會帶領唱詩的團體，和議事小組、敲鐘小組、弦樂演奏者職責不同；填空保留場地及領唱線索。"
+    },
+    {
+      "senseId": "choir robe:community-venue",
+      "batch": "20261219-0230",
+      "questionId": "choir-robe-20261219-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原填空僅說發長袍給歌手，仍可能借用畢業袍；改為專給唱詩班演唱穿著的長袍，保留其餘選項。"
+    },
+    {
+      "senseId": "organ recital:community-venue",
+      "batch": "20261219-0230",
+      "questionId": "organ-recital-20261219-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重點是風琴獨奏而非替人聲伴奏，與鋼琴、合唱、敲鐘均能區分。用「整場」取代直譯「整套」。"
+    },
+    {
+      "senseId": "bell ringer:community-venue",
+      "batch": "20261219-0230",
+      "questionId": "bell-ringer-20261219-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原詞義題只說拉繩，其他職業的人也可能恰好敲鐘；加上值班及每日例行任務，明示職責。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 33,
+  "accepted": 33,
+  "hold": 0,
+  "amended": 33,
+  "tiers": {
+    "beginner": 7,
+    "intermediate": 24,
+    "advanced": 2
+  },
+  "totals": {
+    "senses": 26329,
+    "heads": 23206,
+    "questions": 53146
+  }
+}
