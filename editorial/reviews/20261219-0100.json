@@ -1,0 +1,388 @@
+{
+  "base": "a9ccd11b61666c71c67feac186844d2e3334d02b",
+  "freeze": "2026-12-19T01:00:00Z",
+  "counts": [
+    {
+      "batch": "20261218-2300",
+      "entryCommit": "bf0994e53187ed0e4e0f1b90d9430ee76d813163",
+      "questionCommit": "020749141b3d6fd382ddc60417abd40edf6d8a10",
+      "intake": 9,
+      "accepted": 8,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0100-01.json",
+        "editorial/questions/qa-approved-20261219-0100-01.json"
+      ]
+    },
+    {
+      "batch": "20261218-2330",
+      "entryCommit": "9449cdb385b060fdb1cab53e402aca7cf484f106",
+      "questionCommit": "c7ac26099a8bb968bc872b372c46421e1605d342",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0100-02.json",
+        "editorial/questions/qa-approved-20261219-0100-02.json"
+      ]
+    },
+    {
+      "batch": "20261219-0000",
+      "entryCommit": "ac2d6e359bf8e43b643699f25a40264c1f2100d3",
+      "questionCommit": "53f129e8a3f6bb886f5e3d7cd7702f2aaaa91a44",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0100-03.json",
+        "editorial/questions/qa-approved-20261219-0100-03.json"
+      ]
+    },
+    {
+      "batch": "20261219-0030",
+      "entryCommit": "eff2ca5e981233cd97a74b1165197be35172955e",
+      "questionCommit": "bb375aac2ff5fae4c8312a42446b0af7dfd79aeb",
+      "intake": 12,
+      "accepted": 12,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0100-04.json",
+        "editorial/questions/qa-approved-20261219-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "raise the blinds:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "raise-the-blinds-20261218-2300",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已在舊教學干擾項同樣釋義；本批 tilt the blinds 又直接教升降對照，可放同卡而非再分卡。"
+    },
+    {
+      "senseId": "tilt the blinds:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "tilt-the-blinds-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "轉葉片而不移底桿；兩題有轉動與固定高度，非升降或擦拭。"
+    },
+    {
+      "senseId": "curtain lining:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "curtain-lining-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "縫在花布背面、下襬可略短；不等於束帶、滑軌或窗貼。"
+    },
+    {
+      "senseId": "vertical blinds:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "vertical-blinds-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "葉片從上方垂吊，能各自沿直軸轉，並非橫葉或單片簾布。"
+    },
+    {
+      "senseId": "cellular shade:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "cellular-shade-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "雙壁形成中空格，非單層摺布或竹片；honeycomb 同義如曾教勿重複。"
+    },
+    {
+      "senseId": "cordless blind:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "cordless-blind-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "無外露拉繩，可由底桿或其他機構升降；不是固定紗窗或單塊滑板。"
+    },
+    {
+      "senseId": "blind slat:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "blind-slat-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可替換的狹長葉片，不是緊靠底部橫桿、吊鉤或拉繩。"
+    },
+    {
+      "senseId": "rod pocket:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "rod-pocket-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "上方縫成布管以穿桿而非底襬、掛夾、硬托架。"
+    },
+    {
+      "senseId": "curtain valance:window-covering",
+      "batch": "20261218-2300",
+      "questionId": "curtain-valance-20261218-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "窗頂短裝飾簾，遮配件非窗簾布內層、長簾、硬桿；valance 既有相同範圍則合併。"
+    },
+    {
+      "senseId": "reduced hours:shop-signs",
+      "batch": "20261218-2330",
+      "questionId": "reduced-hours-20261218-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題中縮短時數而非延長、一般班表或增設預約制。"
+    },
+    {
+      "senseId": "open for business:shop-signs",
+      "batch": "20261218-2330",
+      "questionId": "open-for-business-20261218-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門開或員工進出不足，實際接單及賣花才確定對顧客營業。"
+    },
+    {
+      "senseId": "last pickup:shop-signs",
+      "batch": "20261218-2330",
+      "questionId": "last-pickup-20261218-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是到店領已買妥物品的最後時點，而非下單截止、配送或開店。"
+    },
+    {
+      "senseId": "no outside food:shop-signs",
+      "batch": "20261218-2330",
+      "questionId": "no-outside-food-20261218-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "場內出售食品可食用，自備不可帶進，不泛指一切室內禁吃。"
+    },
+    {
+      "senseId": "contactless only:shop-signs",
+      "batch": "20261218-2330",
+      "questionId": "contactless-only-20261218-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "感應支付是付款技術，非驗證員工、只收現金或插卡。"
+    },
+    {
+      "senseId": "concert band:school-band",
+      "batch": "20261219-0000",
+      "questionId": "concert-band-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "舞台定點編制是管樂團；排除弦樂、人聲及本題明示的行進編制，不把完全沒有弦樂當定義。"
+    },
+    {
+      "senseId": "woodwind section:school-band",
+      "batch": "20261219-0000",
+      "questionId": "woodwind-section-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長笛、單簧管、低音管線索指向木管組；不把舊干擾選項算成獨立教學。舊全庫仍須確認無獨立題目或義項。"
+    },
+    {
+      "senseId": "second chair:school-band",
+      "batch": "20261219-0000",
+      "questionId": "second-chair-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "首席之後的正式座次，不是第三席或候補。"
+    },
+    {
+      "senseId": "drum major:school-band",
+      "batch": "20261219-0000",
+      "questionId": "drum-major-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "行進樂隊隊長帶隊並指揮；起步前而非一邊行進一邊等起步。"
+    },
+    {
+      "senseId": "cork grease:school-band",
+      "batch": "20261219-0000",
+      "questionId": "cork-grease-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "軟木膏用於軟木接合處，不是替活塞上油、擦亮按鍵或護唇；改掉錯字。"
+    },
+    {
+      "senseId": "water key:school-band",
+      "batch": "20261219-0000",
+      "questionId": "water-key-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "銅管排水閥用來排出凝結的水分，不是調音管、八度鍵或喇叭口。"
+    },
+    {
+      "senseId": "straight mute:school-band",
+      "batch": "20261219-0000",
+      "questionId": "straight-mute-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "喇叭口內的直形弱音器不同於有杯形罩的競爭選項、吹嘴及活塞蓋；以錐形及無杯罩表述，不以直筒作普遍定義。"
+    },
+    {
+      "senseId": "trombone slide:school-band",
+      "batch": "20261219-0000",
+      "questionId": "trombone-slide-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "推拉的是改變演奏音高的滑管，而非喇叭口、吹嘴或譜架。"
+    },
+    {
+      "senseId": "single reed:school-band",
+      "batch": "20261219-0000",
+      "questionId": "single-reed-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單片簧片在吹嘴開口處振動；非雙簧片、收納盒或防護蓋。"
+    },
+    {
+      "senseId": "double reed:school-band",
+      "batch": "20261219-0000",
+      "questionId": "double-reed-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩片簧片相對振動，和單簧片及喇叭口配件有別；不用含混的互相振動。"
+    },
+    {
+      "senseId": "octave key:school-band",
+      "batch": "20261219-0000",
+      "questionId": "octave-key-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "高音 G 明確比低音 G 高八度；題中是八度鍵，不是排水、吊掛或固定簧片。"
+    },
+    {
+      "senseId": "long tone:school-band",
+      "batch": "20261219-0000",
+      "questionId": "long-tone-20261219-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "長音是一個持續發聲的音，不是音階快句、鼓滾奏或休止；台灣中文改順。"
+    },
+    {
+      "senseId": "ballpoint pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "ballpoint-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Oil-based cartridge and rolling ball, not rollerball's ordinarily more fluid water-based ink or a nib/fiber."
+    },
+    {
+      "senseId": "rollerball pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "rollerball-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Water-based ink fed by ball, not fountain pen nib or fiber."
+    },
+    {
+      "senseId": "erasable pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "erasable-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Ink removed by built-in eraser, not graphite removal or cover-up."
+    },
+    {
+      "senseId": "retractable pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "retractable-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Tip retracts inside barrel, not merely a folding object or cap."
+    },
+    {
+      "senseId": "pen cap:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "pen-cap-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Removable nib cover contrasted with clip, refill and grip."
+    },
+    {
+      "senseId": "paint marker:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "paint-marker-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Liquid paint issuing from the pen, not a separate brush or solid colored medium."
+    },
+    {
+      "senseId": "wet-erase marker:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "wet-erase-marker-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Dry-resistant yet damp removable ink; cloze states both to exclude permanent."
+    },
+    {
+      "senseId": "brush pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "brush-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Flexible brushlike tip, not rigid ball, nib or wax."
+    },
+    {
+      "senseId": "dip pen:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "dip-pen-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Repeatedly dipped external ink vs onboard reservoir; corrected misleading fountain-pen rationale."
+    },
+    {
+      "senseId": "chisel tip:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "chisel-tip-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Flat angled face and narrow edge, not flexible brush or needle."
+    },
+    {
+      "senseId": "pen refill:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "pen-refill-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Replaceable writing unit, not cap, bottled ink or printer cartridge."
+    },
+    {
+      "senseId": "ink swatch:writing-pens",
+      "batch": "20261219-0030",
+      "questionId": "ink-swatch-20261219-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Applied ink patch as color sample, not a code, blank label, or drawing."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 38,
+  "accepted": 37,
+  "hold": 1,
+  "amended": 37,
+  "tiers": {
+    "intermediate": 22,
+    "advanced": 10,
+    "beginner": 5
+  },
+  "totals": {
+    "senses": 26296,
+    "heads": 23173,
+    "questions": 53080
+  }
+}
