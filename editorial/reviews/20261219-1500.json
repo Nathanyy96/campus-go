@@ -1,0 +1,184 @@
+{
+  "base": "cd388459dc1108ff76656b392ffe19dd88e99222",
+  "freeze": "2026-12-19T15:00:00Z",
+  "counts": [
+    {
+      "batch": "1300",
+      "entryCommit": "3184ce800dae8b5bc7d4a3ac331ff2ba01454afe",
+      "questionCommit": "f9fc62430ab3ef307fddd7ea88f38fb942ce0d96",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1500-01.json",
+        "editorial/questions/qa-approved-20261219-1500-01.json"
+      ]
+    },
+    {
+      "batch": "1330",
+      "entryCommit": "8129686fce18c8fe5ffd0ae0fd8bd6053c3984d0",
+      "questionCommit": "b039983e417f22d3a87f664d7bc995eabe0492d6",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1500-02.json",
+        "editorial/questions/qa-approved-20261219-1500-02.json"
+      ]
+    },
+    {
+      "batch": "1400",
+      "entryCommit": "7776d3dfde7f4c0be2a132e3258c44ecbb37f103",
+      "questionCommit": "80820b2ff77d0eebacc08b56a256f25df3671d8f",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1500-03.json",
+        "editorial/questions/qa-approved-20261219-1500-03.json"
+      ]
+    },
+    {
+      "batch": "1430",
+      "entryCommit": "7daf5878b42d4d4ea1f2460cbaa36f374c4aa706",
+      "questionCommit": "df77424cfbb1d6496a6643ce31917cd0c9ce3875",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1500-04.json",
+        "editorial/questions/qa-approved-20261219-1500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "soap saver:grooming",
+      "batch": "1300",
+      "questionId": "soap-saver-20261219-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用束口與皂塊區別皂盤、給皂機、刷子，潤飾泡泡來源的譯文。"
+    },
+    {
+      "senseId": "tube squeezer:grooming",
+      "batch": "1300",
+      "questionId": "tube-squeezer-20261219-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留封尾殘留的線索，改用摸得到避免假設牙膏管可透視；三個選項功能均不同。"
+    },
+    {
+      "senseId": "towel ring:grooming",
+      "batch": "1300",
+      "questionId": "towel-ring-20261219-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改以圓環的寬度、可掛擦手巾來界定，排除橫桿、掛鉤及皂盤。"
+    },
+    {
+      "senseId": "claw clip:grooming",
+      "batch": "1300",
+      "questionId": "claw-clip-20261219-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩排夾齒、開合夾身指向鯊魚夾而非髮圈、細黑髮夾、髮箍；中文改用髮髻及自然動作。"
+    },
+    {
+      "senseId": "shower pouf:grooming",
+      "batch": "1300",
+      "questionId": "shower-pouf-20261219-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題網紗結構與無容皂袋口都能區別普通海綿與肥皂袋，調整網紗及泡泡敘述。"
+    },
+    {
+      "senseId": "recline lever:transport-seating",
+      "batch": "1330",
+      "questionId": "recline-lever-20261219-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "椅背角度與座面高度有明確對比；潤飾填空題譯文。"
+    },
+    {
+      "senseId": "seat belt extender:transport-seating",
+      "batch": "1330",
+      "questionId": "seat-belt-extender-20261219-1330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "原帶加長而非換扣環或保護肩膀，兩題及兩例都清楚，無須加安全使用說明。"
+    },
+    {
+      "senseId": "leaf scoop:yard-cleanup",
+      "batch": "1400",
+      "questionId": "leaf-scoop-20261219-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題的關鍵都是用寬鏟面托起成堆落葉，而非用耙齒聚攏、鋸枝或澆水；也不是普通工作手套。若舊詞已明確教相同功能的落葉鏟／成對手持落葉鏟，須查同義而非重開；排除上游未配題 rake into a pile。"
+    },
+    {
+      "senseId": "a run in your tights:garment-repair",
+      "batch": "1430",
+      "questionId": "a-run-in-your-tights-20261219-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both stems show knit stitches unraveling into a long line, not a mud mark, crease or isolated hole. Run (esp. North America) vs ladder (UK), pronoun and stockings/tights variants potentially same construction."
+    },
+    {
+      "senseId": "thread snips:garment-repair",
+      "batch": "1430",
+      "questionId": "thread-snips-20261219-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit paired blades and spring grip on this tool distinguish trim snips from the disassembly hook, threading aid and large shears, without implying all thread snips use springs."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "producerHolds": [
+    {
+      "batch": "1300",
+      "entry": "hair towel",
+      "reason": "如以一般毛巾包頭髮，現有題已教；專用毛巾產品義未驗。"
+    },
+    {
+      "batch": "1330",
+      "entry": "give up your seat",
+      "reason": "已在 give up 例句教過。"
+    },
+    {
+      "batch": "1400",
+      "entry": "rake into a pile",
+      "reason": "已由 rake up leaves 教同一動作。"
+    },
+    {
+      "batch": "1430",
+      "entry": "pin the hem／hem comes down／gape at the buttons",
+      "reason": "與既有 pin up a hem、loose hem、gape open 的實際教學重疊。"
+    }
+  ],
+  "intake": 10,
+  "accepted": 10,
+  "hold": 0,
+  "amended": 9,
+  "tiers": {
+    "intermediate": 10
+  },
+  "totals": {
+    "senses": 26424,
+    "heads": 23301,
+    "questions": 53336
+  }
+}
