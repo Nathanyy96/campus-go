@@ -1,0 +1,232 @@
+{
+  "base": "25cbd2e520e13e8f70d0c0c06d1bf6f9bec84e7c",
+  "freeze": "2026-12-19T07:00:00Z",
+  "counts": [
+    {
+      "batch": "20261219-0500",
+      "entryCommit": "c8f6ff787c2f5f0cfb43383e3da50339d4062317",
+      "questionCommit": "83329ddb8cde5ac9cfc785c8194aa09df155afe8",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0700-01.json",
+        "editorial/questions/qa-approved-20261219-0700-01.json"
+      ]
+    },
+    {
+      "batch": "20261219-0530",
+      "entryCommit": "03911891c45807f731e7200a4d5e765ec28a1e0a",
+      "questionCommit": "6dba08f32a89096b91c99f8613beef07eb50428e",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0700-02.json",
+        "editorial/questions/qa-approved-20261219-0700-02.json"
+      ]
+    },
+    {
+      "batch": "20261219-0600",
+      "entryCommit": "42014984fd4aa5fb2c4ecb5e3aaab74903dd8208",
+      "questionCommit": "6d30c3df47f565dfa8d1c462689de2748998b8ef",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0700-03.json",
+        "editorial/questions/qa-approved-20261219-0700-03.json"
+      ]
+    },
+    {
+      "batch": "20261219-0630",
+      "entryCommit": "55312d1d12d4228b53fc5080a1b51042ef087675",
+      "questionCommit": "82b5c8c2ce045b2b2bdfdc9d1771b75e8f0dfbbf",
+      "intake": 8,
+      "accepted": 7,
+      "held": 1,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0700-04.json",
+        "editorial/questions/qa-approved-20261219-0700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "fridge door shelf:shared-kitchen",
+      "batch": "20261219-0500",
+      "questionId": "fridge-door-shelf-20261219-0500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "跟著冰箱門一起開合的門架，和箱內層架、抽屜、檯面架都不同；frig/refrigerator door shelf、door bin 若既有同用途須合併。"
+    },
+    {
+      "senseId": "freezer tape:shared-kitchen",
+      "batch": "20261219-0500",
+      "questionId": "freezer-tape-20261219-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可在低溫容器黏住的可寫膠帶，不是普通紙或封箱；改自然貼日期英文場景。"
+    },
+    {
+      "senseId": "filter pitcher:shared-kitchen",
+      "batch": "20261219-0500",
+      "questionId": "filter-pitcher-20261219-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壺內濾芯把水導到下部容器，量水、加熱、排水各非此；water filter pitcher 同物。"
+    },
+    {
+      "senseId": "microwave cover:shared-kitchen",
+      "batch": "20261219-0500",
+      "questionId": "microwave-cover-20261219-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "罩住的是爐內盤子而非鍋、手或底下托盤；用自然 TW 對應飛濺。"
+    },
+    {
+      "senseId": "share shelf:shared-kitchen",
+      "batch": "20261219-0500",
+      "questionId": "share-shelf-20261219-0500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "標自由取用，不是只展示、分配給個人或待認領；free shelf/giveaway shelf 同用途若既有要合併。"
+    },
+    {
+      "senseId": "do not stack:moving-boxes",
+      "batch": "20261219-0530",
+      "questionId": "do-not-stack-20261219-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Conventional packaging command not orientation, dry storage, or opening location. Retains packaging-label scope and typography."
+    },
+    {
+      "senseId": "hand hole:moving-boxes",
+      "batch": "20261219-0530",
+      "questionId": "hand-hole-20261219-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Cut-out serving as a grip rather than any ventilation opening, seam or label holder."
+    },
+    {
+      "senseId": "mattress bag:moving-boxes",
+      "batch": "20261219-0530",
+      "questionId": "mattress-bag-20261219-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Bag covers both faces and edges in context, not a promise of sealing; differentiate fitted sheet and cover blanket."
+    },
+    {
+      "senseId": "first-night box:moving-boxes",
+      "batch": "20261219-0530",
+      "questionId": "first-night-box-20261219-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Open-first kit organized by the first evening after move-in, not donation/return or long-term storage; near synonym first-night essentials box/first night box depends on archive, generic moving essentials box may be broader."
+    },
+    {
+      "senseId": "intercom directory:mailroom",
+      "batch": "20261219-0600",
+      "questionId": "intercom-directory-20261219-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對講機面板內查姓名及聯絡號碼，與通話鍵、開門密碼、紙本名單分開；字母選項不等於以姓氏搜尋，螢幕也不必然是觸控。"
+    },
+    {
+      "senseId": "one line a day:journaling",
+      "batch": "20261219-0630",
+      "questionId": "one-line-a-day-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "每天一行而非每月摘要、每週清單或三頁；改成自然的寫作語序，避免回饋自行加上每天晚上。"
+    },
+    {
+      "senseId": "pen test page:journaling",
+      "batch": "20261219-0630",
+      "questionId": "pen-test-page-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示有專門留給試筆的頁面，排除拿其他頁面空白處臨時試筆；smear 是墨水擦開，不一定是自然暈開。"
+    },
+    {
+      "senseId": "habit tracker:journaling",
+      "batch": "20261219-0630",
+      "questionId": "habit-tracker-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紀錄有沒有做到，不是預先安排；清楚區分預約、採買與支出三個用途。"
+    },
+    {
+      "senseId": "future log:journaling",
+      "batch": "20261219-0630",
+      "questionId": "future-log-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "多月待辦先記在子彈筆記總表，而非當天、過往或支出紀錄；兩場景區分建立版面與臨時記預約。"
+    },
+    {
+      "senseId": "reflection prompt:journaling",
+      "batch": "20261219-0630",
+      "questionId": "reflection-prompt-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "活動或專題後引導回想及整理收穫的題目，不是材料清單、會議邀請、提醒；譯文保留 decision made by speaker。"
+    },
+    {
+      "senseId": "commonplace book:journaling",
+      "batch": "20261219-0630",
+      "questionId": "commonplace-book-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "收集不同來源引文並附個人想法，區分預約、金額、聯絡資料；摘錄簿同義別立卡。"
+    },
+    {
+      "senseId": "nature journal:journaling",
+      "batch": "20261219-0630",
+      "questionId": "nature-journal-20261219-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "實際自然觀察和日期可區別夢境、食譜、小說素材；詞義題加直接觀察，理由吻合線索。"
+    },
+    {
+      "senseId": "index page:journaling",
+      "batch": "20261219-0630",
+      "questionId": "index-page-20261219-0630",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "已審 index:reference-list 的字義與克漏字均教過在書末按字母查找項目及對應頁碼。此題只換成 index page，沒有新的可區分義項；保留舊題、暫不另外收錄。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "self-seal flap:mailroom",
+      "reason": "同 peel-and-seal flap:main；上游不出題。"
+    },
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 18,
+  "accepted": 17,
+  "hold": 1,
+  "amended": 15,
+  "tiers": {
+    "beginner": 3,
+    "intermediate": 12,
+    "advanced": 2
+  },
+  "totals": {
+    "senses": 26366,
+    "heads": 23243,
+    "questions": 53220
+  }
+}
