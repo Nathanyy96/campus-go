@@ -1,0 +1,66 @@
+[
+  {
+    "id": "curb-alert-20261219-2300",
+    "senseId": "curb alert:community-sharing",
+    "meaning": {
+      "sentence": "The neighborhood chat had a ___ about two lamps on the curb marked FREE, with a note to take either one without paying.",
+      "translation": "鄰里群組有則路邊免費物品通知，說路邊有兩盞標著「免費」的燈，可以直接拿走其中一盞，不必付錢。",
+      "reason": "sale listing（出售貼文）：兩盞燈都標明免費，貼文沒有要收錢；trash pickup notice（垃圾清運通知）：通知是請鄰居來拿燈使用，不是在告知清運時間；lost-item post（失物協尋貼文）：貼文已說明燈放在哪裡，並不是找遺失的東西"
+    },
+    "cloze": {
+      "sentence": "Before the free bookcase disappeared from the curb, Nia posted a ___ with its location so a neighbor could come get it.",
+      "translation": "路邊那個免費書櫃還沒被拿走前，妮亞發了一則路邊免費物品通知，附上位置讓鄰居來搬。",
+      "reason": "sale listing（出售貼文）：妮亞是讓鄰居免費搬走書櫃，不是刊登物品要賣錢；trash pickup notice（垃圾清運通知）：位置是給想拿書櫃的鄰居看的，不是宣布垃圾清運安排；lost-item post（失物協尋貼文）：妮亞知道書櫃在哪裡，也不是請人幫忙找回來"
+    },
+    "other": [
+      [
+        "sale listing",
+        "出售貼文"
+      ],
+      [
+        "trash pickup notice",
+        "垃圾清運通知"
+      ],
+      [
+        "lost-item post",
+        "失物協尋貼文"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9c570eac770c350153afedbb840ed64e77c5c3cc"
+    }
+  },
+  {
+    "id": "tear-off-flyer-20261219-2300",
+    "senseId": "tear-off flyer:community-sharing",
+    "meaning": {
+      "sentence": "I left the tutoring notice pinned to the board and took only one strip with an email address from its bottom edge. It was a ___.",
+      "translation": "我把家教公告留在公布欄上，只從下緣撕下一張有電子郵件地址的小紙條。那是一張附可撕聯絡條的傳單。",
+      "reason": "single-sheet handout（單張講義）：我只從公告下緣撕聯絡條，沒有拿走整張可發給人的紙；discount coupon（折價券）：紙條上是家教的電子郵件地址，不是折抵價格用的憑券；framed notice（裱框公告）：公告還釘在公布欄上，而且下緣有能撕下的紙條，不是裝在框裡供觀看"
+    },
+    "cloze": {
+      "sentence": "The choir put up a ___ whose narrow tabs each carried the same phone number, so several people could take the contact details without removing the sign.",
+      "translation": "合唱團貼了一張附可撕聯絡條的傳單，每條窄紙條都印著相同的電話號碼，讓好幾個人都能帶走聯絡方式，不用取下整張公告。",
+      "reason": "single-sheet handout（單張講義）：公告保留在原處，每個人只取一條，不是發一人一張的講義；discount coupon（折價券）：小紙條印的是合唱團電話，不是折價資訊；framed notice（裱框公告）：紙條需要讓人直接撕走，這裡不是把整張公告裝進框裡展示"
+    },
+    "other": [
+      [
+        "single-sheet handout",
+        "單張講義"
+      ],
+      [
+        "discount coupon",
+        "折價券"
+      ],
+      [
+        "framed notice",
+        "裱框公告"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9c570eac770c350153afedbb840ed64e77c5c3cc"
+    }
+  }
+]
