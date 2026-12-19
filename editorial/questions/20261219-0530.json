@@ -1,0 +1,130 @@
+[
+  {
+    "id": "do-not-stack-20261219-0530",
+    "senseId": "do not stack:moving-boxes",
+    "meaning": {
+      "sentence": "The words “___” on the carton meant nothing should be placed on top of it.",
+      "translation": "紙箱上的「請勿堆疊」表示不要把東西放在上面。",
+      "reason": "this side up（此面朝上）：標籤不准上方再放東西，沒有指定要哪面朝上；keep dry（請保持乾燥）：重點是箱頂不能壓東西，不是防水；open here（請從此處開啟）：標籤說的是勿疊放，不是指示開口。"
+    },
+    "cloze": {
+      "sentence": "The display designer wrote “___” under a picture with one box set above another and a red line through both.",
+      "translation": "展場設計師在「一個箱子疊在另一個上方、畫了一條紅線劃掉」的圖下寫了「請勿堆疊」。",
+      "reason": "this side up（此面朝上）：圖上禁止的是箱子上下疊放，沒有指出哪面要朝上；keep dry（請保持乾燥）：圖中只有兩個箱子上下相疊，沒有水滴；open here（請從此處開啟）：畫面是禁止上下堆箱，不是告訴人從哪裡拆封。"
+    },
+    "other": [
+      [
+        "this side up",
+        "此面朝上"
+      ],
+      [
+        "keep dry",
+        "請保持乾燥"
+      ],
+      [
+        "open here",
+        "請從此處開啟"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "03911891c45807f731e7200a4d5e765ec28a1e0a"
+    }
+  },
+  {
+    "id": "hand-hole-20261219-0530",
+    "senseId": "hand hole:moving-boxes",
+    "meaning": {
+      "sentence": "The oblong ___ cut into the side panel left enough room for a palm to reach through and grip the box.",
+      "translation": "側板上切出的長圓形手提孔，大小足以讓手伸進去抓住箱子。",
+      "reason": "vent slot（通風槽）：開口夠大是為了讓手伸進去抓握，不是換氣；tape seam（膠帶封口接縫）：洞是切通讓手伸進的，不是兩片貼合的接縫；label pocket（標籤袋）：洞讓手抓住箱子，不是放識別卡。"
+    },
+    "cloze": {
+      "sentence": "Instead of attaching an external handle, the designer cut the ___ right through the cardboard so fingers could hook inside.",
+      "translation": "設計師沒有加裝外部提把，而是直接在紙板挖出手提孔，讓手指可以伸進去扣住箱子。",
+      "reason": "vent slot（通風槽）：洞的用途是扣住箱子，並非讓空氣流通；tape seam（膠帶封口接縫）：紙板被挖出可伸手的孔，不是用膠帶封起來；label pocket（標籤袋）：沒有另加透明袋，直接挖洞讓手指扣住。"
+    },
+    "other": [
+      [
+        "vent slot",
+        "通風槽"
+      ],
+      [
+        "tape seam",
+        "膠帶封口接縫"
+      ],
+      [
+        "label pocket",
+        "標籤袋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "03911891c45807f731e7200a4d5e765ec28a1e0a"
+    }
+  },
+  {
+    "id": "mattress-bag-20261219-0530",
+    "senseId": "mattress bag:moving-boxes",
+    "meaning": {
+      "sentence": "The transparent ___ was shaped to slide around the whole bed mattress while everything was being moved.",
+      "translation": "搬家時，那個透明床墊防護袋的形狀能套住整張床墊。",
+      "reason": "fitted sheet（床包）：題中是搬運時包住整張床墊的袋，不是睡覺鋪的床包；pillowcase（枕頭套）：包住的是整張床墊，而不是枕頭；moving blanket（搬運防護毯）：題中是有袋型可把床墊套入，不是包覆用的毯子。"
+    },
+    "cloze": {
+      "sentence": "For storage, the thick foam mattress ended up inside the ___, with the entire bedding piece enclosed rather than just its sleeping surface.",
+      "translation": "收納時，厚泡棉床墊放進床墊防護袋裡，是整張包住，而不是只遮蓋睡覺的那一面。",
+      "reason": "fitted sheet（床包）：收納用的是全封住的袋，不是只包睡眠面與四邊的床包；pillowcase（枕頭套）：物品是厚床墊，需要的不是枕頭套；moving blanket（搬運防護毯）：床墊放在可整個裝入的袋內，而非由毯子覆蓋。"
+    },
+    "other": [
+      [
+        "fitted sheet",
+        "床包"
+      ],
+      [
+        "pillowcase",
+        "枕頭套"
+      ],
+      [
+        "moving blanket",
+        "搬運防護毯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "03911891c45807f731e7200a4d5e765ec28a1e0a"
+    }
+  },
+  {
+    "id": "first-night-box-20261219-0530",
+    "senseId": "first-night box:moving-boxes",
+    "meaning": {
+      "sentence": "The box marked ___ held a toothbrush, clean socks and a phone charger so Lila could use them on the evening she moved in.",
+      "translation": "標著「搬家第一晚用品箱」的箱子裝有牙刷、乾淨襪子和手機充電器，莉拉搬進去當晚就能用。",
+      "reason": "donation box（捐贈箱）：莉拉是要自己當晚使用，不是捐出去；long-term storage box（長期收納箱）：牙刷和充電器搬進去當晚就要拿出來；empty return box（空退貨箱）：箱內有當晚會用的必需品，不是空箱。"
+    },
+    "cloze": {
+      "sentence": "Ben set aside a toothbrush and a fresh towel in the ___ for the evening of his move instead of packing them with things he wouldn't need until later in the week.",
+      "translation": "班恩把牙刷和乾淨毛巾放進搬家第一晚用品箱，留著搬家當晚用，不和那週晚點才會用到的東西裝在一起。",
+      "reason": "donation box（捐贈箱）：班恩留著很快要用，不是在整理捐贈品；long-term storage box（長期收納箱）：這些是優先取用的日常用品，不是久放的物品；empty return box（空退貨箱）：牙刷和毛巾留在箱內備用，不是用來辦退貨。"
+    },
+    "other": [
+      [
+        "donation box",
+        "捐贈箱"
+      ],
+      [
+        "long-term storage box",
+        "長期收納箱"
+      ],
+      [
+        "empty return box",
+        "空退貨箱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "03911891c45807f731e7200a4d5e765ec28a1e0a"
+    }
+  }
+]
