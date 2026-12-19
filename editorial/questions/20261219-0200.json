@@ -1,0 +1,258 @@
+[
+  {
+    "id": "print-in-black-and-white-20261219-0200",
+    "senseId": "print in black and white:public-printing",
+    "meaning": {
+      "sentence": "Since the handouts did not need blue or red highlights, the office decided to ___.",
+      "translation": "講義不需要藍色或紅色的標記，所以辦公室決定用黑白列印。",
+      "reason": "print in color（用彩色列印）：不要保留彩色標記，所以不是彩印；scan the pages（掃描頁面）：需要印紙本，不是把紙變成電子檔；print double-sided（雙面列印）：題目決定墨色，不是紙張哪一面要印。"
+    },
+    "cloze": {
+      "sentence": "Mina selected the grayscale option to ___; the diagram's red arrows came out gray on paper.",
+      "translation": "米娜選了灰階模式，用黑白列印，所以圖上的紅箭頭印出來變成灰色。",
+      "reason": "print in color（用彩色列印）：紅色出來是灰色，不是彩色；scan the pages（掃描頁面）：圖已經印到紙上，不是被掃成檔案；print double-sided（雙面列印）：紙上紅箭頭變成灰色，不是正反面設定。"
+    },
+    "other": [
+      [
+        "print in color",
+        "用彩色列印"
+      ],
+      [
+        "scan the pages",
+        "掃描頁面"
+      ],
+      [
+        "print double-sided",
+        "雙面列印"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "cancel-printing-20261219-0200",
+    "senseId": "cancel printing:public-printing",
+    "meaning": {
+      "sentence": "After spotting a private note in the queued file, Kai chose to ___ before the printer fed the next sheet.",
+      "translation": "小凱發現正在等候列印的檔案裡有私人備註，在印表機送出下一張紙前就取消列印。",
+      "reason": "resume printing（繼續列印）：要停止下一頁，不是讓列印接著跑；add a print job（新增列印工作）：檔案已在佇列，要停止它而非再新增；preview the document（預覽文件）：鐵定不讓下一張印出，不是只看看頁面。"
+    },
+    "cloze": {
+      "sentence": "She pressed the red Stop button to ___; two pages had already come out, but the remaining pages were no longer needed.",
+      "translation": "已經印出兩頁，但剩下的不用了，她按下紅色停止鍵取消列印。",
+      "reason": "resume printing（繼續列印）：她不需要剩下的頁面，不會恢復列印；add a print job（新增列印工作）：已經印了兩張，按停止不是加一件工作；preview the document（預覽文件）：她按的是停止鍵，不是看送印預覽。"
+    },
+    "other": [
+      [
+        "resume printing",
+        "繼續列印"
+      ],
+      [
+        "add a print job",
+        "新增列印工作"
+      ],
+      [
+        "preview the document",
+        "預覽文件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "print-settings-20261219-0200",
+    "senseId": "print settings:public-printing",
+    "meaning": {
+      "sentence": "Jin changed the page size and number of copies in the ___ before sending his poster to the printer.",
+      "translation": "小金把海報送印前，先在列印設定裡調整紙張尺寸和份數。",
+      "reason": "document title（文件標題）：份數和紙張不是文件名稱；print queue（列印佇列）：題目說送印前調整選項，不是查已送出的工作；screen settings（螢幕設定）：調整的是輸出紙張，不是螢幕。"
+    },
+    "cloze": {
+      "sentence": "The file looked fine on screen, but the ___ had two copies selected when I wanted only one.",
+      "translation": "檔案在畫面上看起來沒問題，但列印設定選了兩份，我只想印一份。",
+      "reason": "document title（文件標題）：標題無法控制印出幾份；print queue（列印佇列）：份數是在選項裡設的，不是排隊順序；screen settings（螢幕設定）：畫面顯示沒有問題，問題在要印幾份。"
+    },
+    "other": [
+      [
+        "document title",
+        "文件標題"
+      ],
+      [
+        "print queue",
+        "列印佇列"
+      ],
+      [
+        "screen settings",
+        "螢幕設定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "low-toner-20261219-0200",
+    "senseId": "low toner:public-printing",
+    "meaning": {
+      "sentence": "The laser printer's warning read “___”; it still had paper, but the powder that produces the print was nearly gone.",
+      "translation": "雷射印表機顯示「碳粉不足」；裡面還有紙，但用來成像的粉末快用完了。",
+      "reason": "paper out（缺紙）：機器裡還有紙，快沒的是碳粉；paper jam（夾紙）：問題不是紙卡住，而是碳粉剩不多；cover open（機蓋未關）：警訊說粉末快耗盡，不是機蓋開著。"
+    },
+    "cloze": {
+      "sentence": "The help screen for the message “___” described a cartridge with very little toner left, not an empty tray.",
+      "translation": "「碳粉不足」提示的說明頁寫明碳粉匣快空了，不是紙匣沒紙。",
+      "reason": "paper out（缺紙）：說明指碳粉匣，不是空紙匣；paper jam（夾紙）：題中沒有紙卡在路徑上，說的是碳粉庫存；cover open（機蓋未關）：畫面解釋碳粉不足，而非機蓋狀態。"
+    },
+    "other": [
+      [
+        "paper out",
+        "缺紙"
+      ],
+      [
+        "paper jam",
+        "夾紙"
+      ],
+      [
+        "cover open",
+        "機蓋未關"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "all-in-one-printer-20261219-0200",
+    "senseId": "all-in-one printer:public-printing",
+    "meaning": {
+      "sentence": "The tiny studio chose the ___ because one machine could scan its drawings, copy receipts, and print invoices.",
+      "translation": "小工作室選了多功能事務機，一台就能掃描圖稿、影印收據和列印發票。",
+      "reason": "single-function printer（單功能印表機）：同一台也掃描和影印，不只印紙；flatbed scanner（平台式掃描器）：機器不只掃圖，也能印發票與影印；paper shredder（碎紙機）：工作是掃描和輸出紙本，不是碎紙。"
+    },
+    "cloze": {
+      "sentence": "Instead of buying a scanner and a printer separately, Bo picked the ___, which could also make photocopies.",
+      "translation": "小柏沒有分開買掃描器和印表機，而是選了也能影印的多功能事務機。",
+      "reason": "single-function printer（單功能印表機）：除了印表，還要整合掃描與影印；flatbed scanner（平台式掃描器）：單獨掃描器無法列印或直接影印；paper shredder（碎紙機）：要合併掃描與列印功能，不是銷毀紙張。"
+    },
+    "other": [
+      [
+        "single-function printer",
+        "單功能印表機"
+      ],
+      [
+        "flatbed scanner",
+        "平台式掃描器"
+      ],
+      [
+        "paper shredder",
+        "碎紙機"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "guest-printing-20261219-0200",
+    "senseId": "guest printing:public-printing",
+    "meaning": {
+      "sentence": "At the community center, ___ let people without member accounts print a document using a temporary code.",
+      "translation": "社區中心的訪客列印讓沒有會員帳號的人用臨時代碼印文件。",
+      "reason": "staff-only printing（員工專用列印）：服務開放給沒有會員帳號的訪客，不限員工；print preview（列印預覽）：臨時代碼讓人實際印出文件，不是預覽畫面；document scanning（文件掃描）：服務是印出紙本，不是掃進電腦。"
+    },
+    "cloze": {
+      "sentence": "I was visiting the campus for one afternoon and had no university login, so the attendant directed me to ___.",
+      "translation": "我只到校參訪一個下午，也沒有學校帳號，工作人員便帶我去用訪客列印。",
+      "reason": "staff-only printing（員工專用列印）：來訪者沒有教職員身分，這裡提供的是訪客管道；print preview（列印預覽）：工作人員處理的是帳號資格，不是先看版面；document scanning（文件掃描）：需要的是訪客可用的列印服務，不是掃描。"
+    },
+    "other": [
+      [
+        "staff-only printing",
+        "員工專用列印"
+      ],
+      [
+        "print preview",
+        "列印預覽"
+      ],
+      [
+        "document scanning",
+        "文件掃描"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "pay-per-page-20261219-0200",
+    "senseId": "pay per page:public-printing",
+    "meaning": {
+      "sentence": "At this copy counter, customers ___: a ten-page file costs ten times the charge for one page.",
+      "translation": "這間影印店按頁收費，十頁文件的費用是一頁的十倍。",
+      "reason": "pay a flat fee（支付固定費用）：費用隨頁數增加，並非固定一筆；pay by the minute（按分鐘付費）：例子以十頁對一頁算，不是計時；pay per file（按檔案付費）：同為一個檔案，十頁和一頁的價格不同。"
+    },
+    "cloze": {
+      "sentence": "The quote increased from one credit to three when Tia changed the print request from one page to three, so customers clearly ___.",
+      "translation": "提雅把列印需求從一頁改成三頁，報價也從一點變成三點，顯然是按頁付費。",
+      "reason": "pay a flat fee（支付固定費用）：從一頁改三頁之後報價增加，不是固定費；pay by the minute（按分鐘付費）：價差來自頁數變多，而非列印花的時間；pay per file（按檔案付費）：變的是文件內頁數，不是多送兩個檔案。"
+    },
+    "other": [
+      [
+        "pay a flat fee",
+        "支付固定費用"
+      ],
+      [
+        "pay by the minute",
+        "按分鐘付費"
+      ],
+      [
+        "pay per file",
+        "按檔案付費"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  },
+  {
+    "id": "analog-watch-20261219-0200",
+    "senseId": "analog watch:timekeeping",
+    "meaning": {
+      "sentence": "The ___ on Remy's wrist showed the time with a short hand and a long hand on a round face, with no digital display.",
+      "translation": "雷米腕上的指針式手錶靠圓形錶面上的長短針顯示時間，沒有數字螢幕。",
+      "reason": "digital watch（數位手錶）：題中特別說沒有數字螢幕，時間看長短針；wall clock（掛鐘）：題目中的讀時工具是手錶，不是牆上掛鐘；digital timer（數位計時器）：是用長短針顯示時刻，不是數字倒數。"
+    },
+    "cloze": {
+      "sentence": "I recognized the ___ on her wrist because she read the time from two pointers moving around a dial.",
+      "translation": "我認出她手腕上戴的是指針式手錶，因為她看兩根指針在錶盤上的位置來讀時間。",
+      "reason": "digital watch（數位手錶）：讀的是指針位置，不是數字顯示；wall clock（掛鐘）：裝置戴在手腕上，不是掛在牆上；digital timer（數位計時器）：錶盤兩針用來看時間，不是在螢幕上倒數。"
+    },
+    "other": [
+      [
+        "digital watch",
+        "數位手錶"
+      ],
+      [
+        "wall clock",
+        "掛鐘"
+      ],
+      [
+        "digital timer",
+        "數位計時器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d65202453dc4ea61606148ac66bcc0f4f5e686ec"
+    }
+  }
+]
