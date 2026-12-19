@@ -1,0 +1,50 @@
+[
+  {
+    "word": "not at this address",
+    "id": "not at this address:postal-address",
+    "kind": "phrase",
+    "level": 4,
+    "pos": "郵務標示",
+    "zh": "收件人不在此地址；指出信上寫的收件人並不住在或已不再使用這個地址",
+    "pattern": "mark a letter “Not at This Address”",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "The letter was marked “Not at This Address.”",
+        "信上註明「收件人不在此地址」。"
+      ],
+      [
+        "My roommate wrote “Not at This Address” on the envelope because the person named on it had moved out before we arrived.",
+        "我室友在信封上寫了「收件人不在此地址」，因為信上那個人在我們搬進來前就搬走了。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "street suffix",
+    "id": "street suffix:postal-address",
+    "kind": "phrase",
+    "level": 7,
+    "pos": "名詞片語",
+    "zh": "街道名稱後的道路類別，如 Street、Avenue",
+    "pattern": "check the street suffix in an address",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "The street suffix is “Lane,” not “Road.”",
+        "地址的道路類別是 Lane，不是 Road。"
+      ],
+      [
+        "Two streets in the neighborhood share the same name, so the street suffix tells us which one has the library.",
+        "那一帶有兩條路的名稱相同，要看地址最後的道路類別才知道圖書館在哪一條。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  }
+]
