@@ -1,0 +1,66 @@
+[
+  {
+    "id": "not-at-this-address-20261219-1730",
+    "senseId": "not at this address:postal-address",
+    "meaning": {
+      "sentence": "The tenant’s letter was marked “___” in the film, to explain that the person named on it did not live in that apartment.",
+      "translation": "電影裡，那封信寫了「收件人不在此地址」，說明信封上的那個人沒有住在那間公寓。",
+      "reason": "postage due（郵資不足）：信上寫的是收件人不住那裡，不是郵資沒付足；address illegible（地址難以辨認）：公寓地址看得懂；問題是名字對不上住戶；hold for pickup（留待領取）：標示說明收件人不住那裡，不是請他來領信"
+    },
+    "cloze": {
+      "sentence": "Lena recognized the former bookkeeper’s name on the envelope. The note “___” meant he no longer received mail at the firm.",
+      "translation": "莉娜認出公司收到的信封上寫的是前會計的名字。那句「收件人不在此地址」表示他已經不在那裡收信。",
+      "reason": "postage due（郵資不足）：便條說的是收信地點不對，並不是欠郵資；address illegible（地址難以辨認）：前會計不在公司收信，不是地址字跡不清；hold for pickup（留待領取）：前會計已不在那裡收信，不是在等他來領"
+    },
+    "other": [
+      [
+        "postage due",
+        "郵資不足"
+      ],
+      [
+        "address illegible",
+        "地址難以辨認"
+      ],
+      [
+        "hold for pickup",
+        "留待領取"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a6893a31ea075461e2d1a2dd60ba117dde0b4879"
+    }
+  },
+  {
+    "id": "street-suffix-20261219-1730",
+    "senseId": "street suffix:postal-address",
+    "meaning": {
+      "sentence": "In “47 Willow Court,” Court is the ___: it comes after Willow and tells you the type of road.",
+      "translation": "在 47 Willow Court 這個地址中，Court 是接在 Willow 後面的道路類別。",
+      "reason": "house number（門牌號碼）：門牌是數字 47，不是 Court；postal code（郵遞區號）：Court 是道路名稱的一部分，不是郵遞區號；city name（城市名稱）：Court 指道路類別，沒有說這條路在哪個城市"
+    },
+    "cloze": {
+      "sentence": "The form listed Pine Avenue as the street. Wen put Avenue in the box labeled “___.”",
+      "translation": "表格上的街道是 Pine Avenue，小雯把 Avenue 填進「道路類別」欄。",
+      "reason": "house number（門牌號碼）：Avenue 是道路類別，不是門牌數字；postal code（郵遞區號）：Avenue 接在路名後面，不是郵遞區號；city name（城市名稱）：Avenue 是路名的最後一部分，不是所在城市"
+    },
+    "other": [
+      [
+        "house number",
+        "門牌號碼"
+      ],
+      [
+        "postal code",
+        "郵遞區號"
+      ],
+      [
+        "city name",
+        "城市名稱"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a6893a31ea075461e2d1a2dd60ba117dde0b4879"
+    }
+  }
+]
