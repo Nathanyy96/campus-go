@@ -1,0 +1,66 @@
+[
+  {
+    "id": "half-landing-20261219-1830",
+    "senseId": "half landing:home-access",
+    "meaning": {
+      "sentence": "At the ___, the stairway turns back on itself before the upper flight reaches the next floor.",
+      "translation": "樓梯在半層平台轉向折回，再沿上面那段樓梯通往下一層樓。",
+      "reason": "top step（最高一級階梯）：轉彎處是兩段樓梯之間的平台，不是最高一階；ground-floor hall（一樓門廳）：轉折處在兩段樓梯之間，不在一樓進門處；stair rail（樓梯扶手）：轉彎的位置是一塊平面，不是沿樓梯伸展的扶手"
+    },
+    "cloze": {
+      "sentence": "The removal team set a small box down on the ___ between the two flights, not at either floor.",
+      "translation": "搬家的人把小箱子放在兩段樓梯之間的半層平台，沒放在任何一層樓的地板上。",
+      "reason": "top step（最高一級階梯）：箱子放在兩段樓梯之間的平面，不是放在某一級踏階；ground-floor hall（一樓門廳）：箱子不在任一層的樓面，更不是一樓門廳；stair rail（樓梯扶手）：箱子放在平面上，不是擱在扶手上"
+    },
+    "other": [
+      [
+        "top step",
+        "最高一級階梯"
+      ],
+      [
+        "ground-floor hall",
+        "一樓門廳"
+      ],
+      [
+        "stair rail",
+        "樓梯扶手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c232a44aef8174683c43cae50ccd1a072c7138e9"
+    }
+  },
+  {
+    "id": "bath-board-20261219-1830",
+    "senseId": "bath board:home-access",
+    "meaning": {
+      "sentence": "In the catalog, the ___ was a flat seat supported by both rims of the tub, with nothing standing on the bathroom floor.",
+      "translation": "型錄裡的浴缸座板是一塊能坐的平板，由浴缸兩側的邊緣撐住，沒有支腳落在浴室地面。",
+      "reason": "bath mat（浴室墊）：這是架在兩側的坐板，不是鋪在地面或缸底的墊子；transfer bench（浴缸移位椅）：這塊座板不伸到缸外，也沒有外側落地的腳；grab bar（安全扶手）：這是用來坐的平板，不是讓手握住的桿子"
+    },
+    "cloze": {
+      "sentence": "The drawing labels the narrow seat across the tub opening as the ___; its ends stop at the two rims.",
+      "translation": "圖上那塊橫跨浴缸的窄坐板，兩端剛好到浴缸邊緣，標示為浴缸座板。",
+      "reason": "bath mat（浴室墊）：圖中畫的是橫跨浴缸的座板，不是鋪平的墊子；transfer bench（浴缸移位椅）：圖中的坐板只到兩邊缸緣，沒有伸到浴缸外供人移位的椅面；grab bar（安全扶手）：圖中標的是橫跨浴缸的座面，不是用手抓的扶手"
+    },
+    "other": [
+      [
+        "bath mat",
+        "浴室墊"
+      ],
+      [
+        "transfer bench",
+        "浴缸移位椅"
+      ],
+      [
+        "grab bar",
+        "安全扶手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c232a44aef8174683c43cae50ccd1a072c7138e9"
+    }
+  }
+]

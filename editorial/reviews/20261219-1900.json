@@ -1,0 +1,162 @@
+{
+  "base": "129599a1e8c2ac193d590774296f864a1b401806",
+  "freeze": "2026-12-19T19:00:00Z",
+  "counts": [
+    {
+      "batch": "1700",
+      "entryCommit": "c6775825e347f014cbaa7b15cf3ceabaebf0a7bf",
+      "questionCommit": "96105cc197967cb739e63b313ad9ca6cc3ffd028",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1900-01.json",
+        "editorial/questions/qa-approved-20261219-1900-01.json"
+      ]
+    },
+    {
+      "batch": "1730",
+      "entryCommit": "a6893a31ea075461e2d1a2dd60ba117dde0b4879",
+      "questionCommit": "c42f0b0fbc40c187d011c9353354ec763e3858cb",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1900-02.json",
+        "editorial/questions/qa-approved-20261219-1900-02.json"
+      ]
+    },
+    {
+      "batch": "1800",
+      "entryCommit": "08d6c946fea2c24414cbd41c436724202f54f165",
+      "questionCommit": "8634b4eb39bcab9fa1ec0b96943589c396fb3a62",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1900-03.json",
+        "editorial/questions/qa-approved-20261219-1900-03.json"
+      ]
+    },
+    {
+      "batch": "1830",
+      "entryCommit": "c232a44aef8174683c43cae50ccd1a072c7138e9",
+      "questionCommit": "12e4710dd9b3d5572c738cabb1fc75bbee88ae3b",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1900-04.json",
+        "editorial/questions/qa-approved-20261219-1900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "open shade:light-and-shade",
+      "batch": "1700",
+      "questionId": "open-shade-20261219-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示天空光量充足，比僅能看見天空更能排除濃蔭。"
+    },
+    {
+      "senseId": "offset umbrella:light-and-shade",
+      "batch": "1700",
+      "questionId": "offset-umbrella-20261219-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補上傘柱位於傘面邊緣且獨立支撐；只在桌旁不能排除中央柱傘。"
+    },
+    {
+      "senseId": "west-facing window:light-and-shade",
+      "batch": "1700",
+      "questionId": "west-facing-window-20261219-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改用 270 度正西的固定線索，不把日落當成全年必在正西，並以透過玻璃朝室外判別窗。 另順過例句的繁中語序。"
+    },
+    {
+      "senseId": "deep shade:light-and-shade",
+      "batch": "1700",
+      "questionId": "deep-shade-20261219-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題以樹冠或屋頂形成的暗處，排除直射陽光、光斑與反射強光；譯文改用台灣常用的高圍籬。 另順過例句的繁中語序。"
+    },
+    {
+      "senseId": "not at this address:postal-address",
+      "batch": "1730",
+      "questionId": "not-at-this-address-20261219-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是收件人不在這裡的原因標示，不等於要求退回寄件人；與郵資不足、地址字跡難辨、留待領取都不同。"
+    },
+    {
+      "senseId": "street suffix:postal-address",
+      "batch": "1730",
+      "questionId": "street-suffix-20261219-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只指 Court／Avenue 等路名最後的道路類別，不是整個地址的最後一欄；門牌數字、郵遞區號或城市都不符。"
+    },
+    {
+      "senseId": "spine lining:book-repair",
+      "batch": "1800",
+      "questionId": "spine-lining-20261219-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reinforcing cloth across the spine vs exterior wrapping, end ornament, or title sheet; injury/repair procedure not added."
+    },
+    {
+      "senseId": "pastedown endpaper:book-repair",
+      "batch": "1800",
+      "questionId": "pastedown-endpaper-20261219-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Pastedown is the attached portion of the endpaper, distinct from free flyleaf. Merge only if old sense specifically teaches the attached portion; generic endpaper meaning alone broader."
+    },
+    {
+      "senseId": "half landing:home-access",
+      "batch": "1830",
+      "questionId": "half-landing-20261219-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Intermediate stair platform, not highest tread, entry hall or handrail. A reversal is in this example, not required by general definition."
+    },
+    {
+      "senseId": "bath board:home-access",
+      "batch": "1830",
+      "questionId": "bath-board-20261219-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Rim-supported seating board across tub, not mat/grab bar or the illustrated distinction from a bench extending outside tub; no medical or installation claims. Bathing board/bathtub seat board may be aliases, generic bench broader."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "1700",
+      "senseId": "bright indirect light",
+      "reason": "既有 indirect light 已教相同用途，不為強度修飾另設一義。"
+    },
+    {
+      "batch": "1800",
+      "senseId": "crack the spine",
+      "reason": "先前教材已明確教過書脊折裂的用法。"
+    }
+  ],
+  "intake": 10,
+  "accepted": 10,
+  "hold": 0,
+  "amended": 10,
+  "tiers": {
+    "advanced": 5,
+    "intermediate": 3,
+    "beginner": 2
+  },
+  "totals": {
+    "senses": 26443,
+    "heads": 23320,
+    "questions": 53374
+  }
+}
