@@ -1,0 +1,98 @@
+[
+  {
+    "id": "in-round-numbers-20261219-1130",
+    "senseId": "in round numbers:estimates",
+    "meaning": {
+      "sentence": "We expressed the visitor count ___, saying eight thousand instead of 7,984.",
+      "translation": "我們用好記的約數報出參觀人數，把七千九百八十四人說成大約八千人。",
+      "reason": "to the last digit（精確到最後一位）：把七千九百八十四報成八千，就不是原來的精確數字；as fractions（用分數表示）：八千是好記的整數，不是分數寫法；in reverse order（按相反順序）：重點是改用約數，並不是改變數字的排列順序"
+    },
+    "cloze": {
+      "sentence": "The organizer gave the walking distances ___ so the flyers could show about three and about five kilometers, with no decimals.",
+      "translation": "主辦人用好記的約數來表示路程，讓傳單只寫約三公里和約五公里，不列小數。",
+      "reason": "to the last digit（精確到最後一位）：傳單不列小數，沒有保留最後一位的精度；as fractions（用分數表示）：三和五公里都不是用分數呈現；in reverse order（按相反順序）：活動傳單簡化的是數值，不是要把兩段路倒過來排"
+    },
+    "other": [
+      [
+        "to the last digit",
+        "精確到最後一位"
+      ],
+      [
+        "as fractions",
+        "用分數表示"
+      ],
+      [
+        "in reverse order",
+        "按相反順序"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8b77bfbc0bb5ed3cae91b24a0999c067ea0bd825"
+    }
+  },
+  {
+    "id": "half-again-as-much-20261219-1130",
+    "senseId": "half again as much:estimates",
+    "meaning": {
+      "sentence": "The square mold holds ___ as the round one: 450 milliliters instead of 300.",
+      "translation": "方形模具的容量是圓形模具的一點五倍：四百五十毫升，而不是三百毫升。",
+      "reason": "half as much（只有一半）：四百五十不是三百的一半，反而比三百多；twice as much（兩倍）：三百的兩倍是六百，不是四百五十；just as much（一樣多）：兩個模具的容量不同，不是都三百毫升"
+    },
+    "cloze": {
+      "sentence": "Jin ended up using ___ yarn as Tia did, with three balls to her two.",
+      "translation": "阿進用了三團毛線，蒂亞只用了兩團，所以阿進用的量是蒂亞的一點五倍。",
+      "reason": "half as much（只有一半）：三團比兩團多，不是只用了一半；twice as much（兩倍）：兩團的兩倍是四團，不是三團；just as much（一樣多）：兩人用了不同數量，並非都用兩團"
+    },
+    "other": [
+      [
+        "half as much",
+        "只有一半"
+      ],
+      [
+        "twice as much",
+        "兩倍"
+      ],
+      [
+        "just as much",
+        "一樣多"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8b77bfbc0bb5ed3cae91b24a0999c067ea0bd825"
+    }
+  },
+  {
+    "id": "average-out-to-20261219-1130",
+    "senseId": "average out to:estimates",
+    "meaning": {
+      "sentence": "The daily steps ___ 6,000 across the three days: 4,000, 8,000, and 6,000.",
+      "translation": "這三天分別走了四千、八千和六千步，平均下來每天六千步。",
+      "reason": "add up to（加總起來是）：三天加起來是一萬八千步，不是六千步；never exceed（從未超過）：有一天走了八千步，超過了六千步；always equal（一直等於）：只有一天剛好走六千步，並不是每天都一樣"
+    },
+    "cloze": {
+      "sentence": "The five recordings ___ eight minutes apiece: they vary in length but run for forty minutes in total.",
+      "translation": "這五段錄音長短不一，總長四十分鐘，平均每段八分鐘。",
+      "reason": "add up to（加總起來是）：五段總共四十分鐘，不是八分鐘；never exceed（從未超過）：平均八分鐘且各段長短不一，就有錄音超過八分鐘；always equal（一直等於）：錄音長短不一，並非每段都剛好八分鐘"
+    },
+    "other": [
+      [
+        "add up to",
+        "加總起來是"
+      ],
+      [
+        "never exceed",
+        "從未超過"
+      ],
+      [
+        "always equal",
+        "一直等於"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8b77bfbc0bb5ed3cae91b24a0999c067ea0bd825"
+    }
+  }
+]

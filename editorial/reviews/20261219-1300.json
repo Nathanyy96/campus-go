@@ -1,0 +1,202 @@
+{
+  "base": "1049a56bf2c613a216e54d49f937f9523f89b78c",
+  "freeze": "2026-12-19T13:00:00Z",
+  "counts": [
+    {
+      "batch": "1100",
+      "entryCommit": "328fb66c5a38840003d4c590d9e0b9697fbf1ed0",
+      "questionCommit": "44f5c3328ea1dbd4825a8eb22209932bf84d9f0f",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1300-01.json",
+        "editorial/questions/qa-approved-20261219-1300-01.json"
+      ]
+    },
+    {
+      "batch": "1130",
+      "entryCommit": "8b77bfbc0bb5ed3cae91b24a0999c067ea0bd825",
+      "questionCommit": "3b6bbd8d2db0d810abb8666bd2b036ac83f5563e",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1300-02.json",
+        "editorial/questions/qa-approved-20261219-1300-02.json"
+      ]
+    },
+    {
+      "batch": "1200",
+      "entryCommit": "c9ba48559aa23a749a78d0ce3217fdcbf6261a85",
+      "questionCommit": "2d8f974072484c19c61349df3e1bef62ec92cafe",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1300-03.json",
+        "editorial/questions/qa-approved-20261219-1300-03.json"
+      ]
+    },
+    {
+      "batch": "1230",
+      "entryCommit": "7cb829491c40dace3365aa447e0d4edfa88dc049",
+      "questionCommit": "cde7d38f632b68bea57f6329ecf535a61a2d011b",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-1300-04.json",
+        "editorial/questions/qa-approved-20261219-1300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "mental note:memory-learning",
+      "batch": "1100",
+      "questionId": "mental-note-20261219-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "數字沒明說是電話號碼；修正回饋，補上記住資訊的 of 搭配。"
+    },
+    {
+      "senseId": "name the tune:memory-learning",
+      "batch": "1100",
+      "questionId": "name-the-tune-20261219-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只有說出曲名才可得分，補上明確主持台詞，排除依遊戲規則也可能得分的其他音樂動作。"
+    },
+    {
+      "senseId": "memory palace:memory-learning",
+      "batch": "1100",
+      "questionId": "memory-palace-20261219-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用熟悉空間連結資訊，去掉門口種類的假設；譯文讓各處代表行程一站。"
+    },
+    {
+      "senseId": "mind map:memory-learning",
+      "batch": "1100",
+      "questionId": "mind-map-20261219-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "中央主題帶出分支，對比數值、空間和報名表清楚；中文具體指罷工事件。"
+    },
+    {
+      "senseId": "in round numbers:estimates",
+      "batch": "1130",
+      "questionId": "in-round-numbers-20261219-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題確實用易讀的約數，例句譯文改為約數，不把整數當成定義。"
+    },
+    {
+      "senseId": "half again as much:estimates",
+      "batch": "1130",
+      "questionId": "half-again-as-much-20261219-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "450 ÷ 300 與 3 ÷ 2 都是 1.5，比較基準及各錯項清楚。"
+    },
+    {
+      "senseId": "average out to:estimates",
+      "batch": "1130",
+      "questionId": "average-out-to-20261219-1130",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "18000 ÷ 3 和 40 ÷ 5 都算對；錄音長短不一時至少一段超過平均值，其他選項均不成立。"
+    },
+    {
+      "senseId": "in the space provided:instructions",
+      "batch": "1200",
+      "questionId": "in-the-space-provided-20261219-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "答案是表單預留的空格；明示在正面，三個干擾選項都不能滿足填寫位置。"
+    },
+    {
+      "senseId": "where indicated:instructions",
+      "batch": "1200",
+      "questionId": "where-indicated-20261219-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "藍框與虛線標的是動作位置，不是待填空格；改好義項過度限於書寫的問題。"
+    },
+    {
+      "senseId": "hard-and-fast rule:instructions",
+      "batch": "1200",
+      "questionId": "hard-and-fast-rule-20261219-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都明示不得例外，排除可彈性調整的原則、習慣及選配；保留既有選項未更動。"
+    },
+    {
+      "senseId": "fish around in:lost-property",
+      "batch": "1230",
+      "questionId": "fish-around-in-20261219-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Physical searching by feel inside a container distinguishes looking, clearing, or reaching for the container. Prior fish around + in a container may already teach exactly same construction."
+    },
+    {
+      "senseId": "finders keepers:lost-property",
+      "batch": "1230",
+      "questionId": "finders-keepers-20261219-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Playful claim by finder rather than rueful loss, winner prize, or consolation. Not an entitlement; context now shows returning the game piece. Compare comma/long-form proverb as aliases."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "producerHolds": [
+    {
+      "batch": "1100",
+      "entry": "stick in the memory",
+      "reason": "已教過 stick in one’s mind。"
+    },
+    {
+      "batch": "1130",
+      "entry": "a shade under／or thereabouts",
+      "reason": "已教相同用法 just under／give or take。"
+    },
+    {
+      "batch": "1200",
+      "entry": "unless told otherwise",
+      "reason": "先前已教 unless otherwise noted 的預設或例外規則。"
+    },
+    {
+      "batch": "1230",
+      "entry": "feel around for",
+      "reason": "已教 feel for 的觸摸搜尋義。"
+    }
+  ],
+  "intake": 12,
+  "accepted": 12,
+  "hold": 0,
+  "amended": 10,
+  "tiers": {
+    "intermediate": 8,
+    "beginner": 1,
+    "advanced": 3
+  },
+  "totals": {
+    "senses": 26414,
+    "heads": 23291,
+    "questions": 53316
+  }
+}
