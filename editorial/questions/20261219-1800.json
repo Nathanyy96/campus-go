@@ -1,0 +1,66 @@
+[
+  {
+    "id": "spine-lining-20261219-1800",
+    "senseId": "spine lining:book-repair",
+    "meaning": {
+      "sentence": "The cloth strip glued to the backs of the sewn sections was the ___; it reinforced the binding beneath the cover.",
+      "translation": "黏在各疊縫好的書頁背側的布條是書脊襯層，用來補強封面下方的裝訂。",
+      "reason": "dust jacket（書衣）：書衣是可以取下的外層，這條布則黏在書頁背側；headband（書脊頂端飾帶）：布層沿著各疊書頁的背側，不只在書脊兩端；title page（書名頁）：這是補強裝訂的布條，不是印書名的紙頁"
+    },
+    "cloze": {
+      "sentence": "When I peered into the gap behind the cover, the ___ was visible as a fabric layer over the backs of the page sections.",
+      "translation": "我從封面後的縫隙往內看，看到各疊書頁背部蓋著一層布，那就是書脊襯層。",
+      "reason": "dust jacket（書衣）：看到的是藏在封面內的布層，不是套在最外面的書衣；headband（書脊頂端飾帶）：這裡看到的是覆在書頁背部的一層布，不是端部窄窄的飾帶；title page（書名頁）：縫隙中露出的是布層，不是前面的書名頁"
+    },
+    "other": [
+      [
+        "dust jacket",
+        "書衣"
+      ],
+      [
+        "headband",
+        "書脊頂端飾帶"
+      ],
+      [
+        "title page",
+        "書名頁"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "08d6c946fea2c24414cbd41c436724202f54f165"
+    }
+  },
+  {
+    "id": "pastedown-endpaper-20261219-1800",
+    "senseId": "pastedown endpaper:book-repair",
+    "meaning": {
+      "sentence": "The flower pattern was printed on the ___, which was glued flat to the inside of the front cover and did not turn with the loose pages.",
+      "translation": "花紋印在前封面內側貼平的環襯上；這張紙不像其他書頁可以翻動。",
+      "reason": "flyleaf（可翻動的環襯頁）：花紋印在黏住的一面，不是在可以翻動的環襯頁上；dust jacket（書衣）：這張紙黏在前封面內側，並不是可脫下的外套；title page（書名頁）：這張紙黏在封面上，不是印書名、可以翻動的那一頁"
+    },
+    "cloze": {
+      "sentence": "When the librarian opened the back cover, she found the sticker on the ___, the paper bonded to the board rather than the sheet that could swing free.",
+      "translation": "圖書館員翻開後封面，看到貼紙貼在黏在封面硬板上的環襯，不是在那張可以翻動的紙上。",
+      "reason": "flyleaf（可翻動的環襯頁）：貼紙在黏在封面上的紙，不是在可以翻動的那一張；dust jacket（書衣）：貼紙在後封面內的紙上，不是包住封面的書衣；title page（書名頁）：這裡說的是後封面內側黏住的紙，不是書名頁"
+    },
+    "other": [
+      [
+        "flyleaf",
+        "可翻動的環襯頁"
+      ],
+      [
+        "dust jacket",
+        "書衣"
+      ],
+      [
+        "title page",
+        "書名頁"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "08d6c946fea2c24414cbd41c436724202f54f165"
+    }
+  }
+]
