@@ -1,0 +1,130 @@
+[
+  {
+    "id": "trolley-token-20261219-1530",
+    "senseId": "trolley token:checkout",
+    "meaning": {
+      "sentence": "At the cart bay, Neal slipped a ___ into the coin slot instead of using change.",
+      "translation": "在推車區，尼爾把購物車代幣而不是零錢放進投幣口。",
+      "reason": "parking pass（停車證）：要借的是推車，不是登記停車；gift voucher（禮券）：這是在推車區投幣，不是拿禮券結帳；locker key（置物櫃鑰匙）：這裡用的是投幣口，不是置物櫃的鎖"
+    },
+    "cloze": {
+      "sentence": "The shop handed Inez a ___ so she could release a locked shopping cart without a coin.",
+      "translation": "店家給伊內絲一枚購物車代幣，讓她手上沒硬幣也能解鎖購物車。",
+      "reason": "parking pass（停車證）：這是解開推車，不是讓車停進車位；gift voucher（禮券）：店家給的東西要解開推車，不是折抵貨款；locker key（置物櫃鑰匙）：鎖住的是購物車，不是置物櫃"
+    },
+    "other": [
+      [
+        "parking pass",
+        "停車證"
+      ],
+      [
+        "gift voucher",
+        "禮券"
+      ],
+      [
+        "locker key",
+        "置物櫃鑰匙"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "34599435f3150e94b491348e51ae61ec68f1ddd0"
+    }
+  },
+  {
+    "id": "paper-or-plastic-20261219-1530",
+    "senseId": "paper or plastic:checkout",
+    "meaning": {
+      "sentence": "Holding up two kinds of shopping bags, the clerk asked, “___?”",
+      "translation": "店員拿起兩種購物袋，問：「要紙袋還是塑膠袋？」",
+      "reason": "cash or card（現金還是刷卡）：店員拿著袋子問材質，不是問付款方式；pickup or delivery（自取還是外送）：店員比較手上的袋子，沒在確認取貨方式；small or large（小的還是大的）：店員問的是紙袋和塑膠袋，不是在比大小"
+    },
+    "cloze": {
+      "sentence": "“___?” asked the bagger. “The brown bags are here and the plastic ones are under the counter.”",
+      "translation": "裝袋員問：「要紙袋還是塑膠袋？棕色紙袋在這裡，塑膠袋在櫃檯下。」",
+      "reason": "cash or card（現金還是刷卡）：問的是兩種袋子，沒提到怎麼付錢；pickup or delivery（自取還是外送）：重點是裝袋，並不是要安排自取或配送；small or large（小的還是大的）：棕色紙袋和塑膠袋並不是按尺寸區分"
+    },
+    "other": [
+      [
+        "cash or card",
+        "現金還是刷卡"
+      ],
+      [
+        "pickup or delivery",
+        "自取還是外送"
+      ],
+      [
+        "small or large",
+        "小的還是大的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "34599435f3150e94b491348e51ae61ec68f1ddd0"
+    }
+  },
+  {
+    "id": "bagging-scale-20261219-1530",
+    "senseId": "bagging scale:checkout",
+    "meaning": {
+      "sentence": "After scanning the tin, Ella set it on the ___; the checkout terminal sensed its weight there.",
+      "translation": "艾拉掃過鐵罐的條碼後，把它放到裝袋區的秤重台，自助結帳機在那裡感應到重量。",
+      "reason": "barcode reader（條碼掃描器）：鐵罐已掃過，現在要感應重量；card reader（讀卡機）：感應的是鐵罐的重量，不是付款卡片；receipt tray（收據托盤）：這是感應重量的平台，不是接住收據的地方"
+    },
+    "cloze": {
+      "sentence": "The screen told Dan to put his already scanned cereal on the ___ so it could register the load in the bagging area.",
+      "translation": "螢幕請阿丹把掃過條碼的早餐穀片放在裝袋區秤重台上，好偵測裝袋區的重量。",
+      "reason": "barcode reader（條碼掃描器）：早餐穀片已掃過條碼，現在要放進秤重區；card reader（讀卡機）：螢幕不是請阿丹刷卡，而是要量裝袋區重量；receipt tray（收據托盤）：要放的是穀片，不是剛印出的收據"
+    },
+    "other": [
+      [
+        "barcode reader",
+        "條碼掃描器"
+      ],
+      [
+        "card reader",
+        "讀卡機"
+      ],
+      [
+        "receipt tray",
+        "收據托盤"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "34599435f3150e94b491348e51ae61ec68f1ddd0"
+    }
+  },
+  {
+    "id": "produce-lookup-20261219-1530",
+    "senseId": "produce lookup:checkout",
+    "meaning": {
+      "sentence": "Because the loose peaches had no barcode, she opened ___ to find and select the fruit by name.",
+      "translation": "因為散裝桃子沒有條碼，她打開蔬果品項查詢，按名稱找到並選取桃子。",
+      "reason": "payment history（付款紀錄）：她要找未結帳的桃子品項，不是查先前的付款；bag count（購物袋數量）：她在找水果名稱，沒有輸入袋子的數量；coupon code（折扣碼）：她找到的是桃子品項，不是折價券代碼"
+    },
+    "cloze": {
+      "sentence": "At self-checkout, Bo typed “leek” into ___ and selected the matching vegetable from the list.",
+      "translation": "阿博在自助結帳機的蔬果品項查詢裡輸入「韭蔥」，再從清單選出符合的蔬菜。",
+      "reason": "payment history（付款紀錄）：輸入韭蔥是為了選菜的品項，不是查付款紀錄；bag count（購物袋數量）：韭蔥是蔬菜名稱，不是袋子的數量；coupon code（折扣碼）：他從清單選蔬菜，沒有輸入促銷代碼"
+    },
+    "other": [
+      [
+        "payment history",
+        "付款紀錄"
+      ],
+      [
+        "bag count",
+        "購物袋數量"
+      ],
+      [
+        "coupon code",
+        "折扣碼"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "34599435f3150e94b491348e51ae61ec68f1ddd0"
+    }
+  }
+]
