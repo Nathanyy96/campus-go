@@ -1,0 +1,243 @@
+{
+  "base": "4c757c2379e92fe73b54531e65ed72c7bf60e3f1",
+  "freeze": "2026-12-19T05:00:00Z",
+  "counts": [
+    {
+      "batch": "20261219-0300",
+      "entryCommit": "1bad6f6664cc79c6de7240563fffd4e56bb7484c",
+      "questionCommit": "e27432201c8e97ba5a2ccc015108b0a5a5e2174d",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0500-01.json",
+        "editorial/questions/qa-approved-20261219-0500-01.json"
+      ]
+    },
+    {
+      "batch": "20261219-0330",
+      "entryCommit": "d44d1d2c125c5fe824348d03e0662df845b0b7c5",
+      "questionCommit": "866d29e49699b2203969f8388a7e6b467247dc86",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0500-02.json",
+        "editorial/questions/qa-approved-20261219-0500-02.json"
+      ]
+    },
+    {
+      "batch": "20261219-0400",
+      "entryCommit": "1653191b62fc1f9bd86ee75755049b34299db167",
+      "questionCommit": "b1cee9f6f03d99031c12c8593aaec3c33e5a9a41",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0500-03.json",
+        "editorial/questions/qa-approved-20261219-0500-03.json"
+      ]
+    },
+    {
+      "batch": "20261219-0430",
+      "entryCommit": "e58c6d140b8d7d1910f8e15906d27e09c9e50661",
+      "questionCommit": "d5309198977706dc606e1e8e1bfd96102ec0d7c4",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-0500-04.json",
+        "editorial/questions/qa-approved-20261219-0500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "row letter:audience-access",
+      "batch": "20261219-0300",
+      "questionId": "row-letter-20261219-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "D 是整排位置，12 是排內座號；非門號和價格。"
+    },
+    {
+      "senseId": "ticket envelope:audience-access",
+      "batch": "20261219-0300",
+      "questionId": "ticket-envelope-20261219-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示有可折封口的紙製票券信封，不是開口保護套，也不是票根／簿或海報；若舊 ticket sleeve 本身已寫可折封口再合併。"
+    },
+    {
+      "senseId": "companion ticket:audience-access",
+      "batch": "20261219-0300",
+      "questionId": "companion-ticket-20261219-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "票各自給主觀眾和陪同者，非補發、停車或全團共一票；無固定福利規則。"
+    },
+    {
+      "senseId": "seat a party:audience-access",
+      "batch": "20261219-0300",
+      "questionId": "seat-a-party-20261219-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "餐廳先帶幾位客人到同一桌入座，而非問候、接訂位或出餐；若舊 seat 已用 party of … 搭配，請放回其例句。"
+    },
+    {
+      "senseId": "window crank:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "window-crank-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A rotating handle operates side-window glass, not a switch, door release or seat lever. New cloze is distinct from exhibition example."
+    },
+    {
+      "senseId": "vanity mirror:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "vanity-mirror-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reflective surface inside a visor for looking at oneself, not forward/rearward vehicle visibility or storage. Compare earlier broad vanity mirror sense before admitting; automotive placement alone may be contextual."
+    },
+    {
+      "senseId": "trunk liner:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "trunk-liner-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Solid protective floor layer in trunk, not an overhead cover, upholstery cover or cargo restraint."
+    },
+    {
+      "senseId": "ventilated seat:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "ventilated-seat-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Active airflow through upholstery, not heat/recline or dashboard airflow; clearly a feature and not claiming vehicles cannot have both."
+    },
+    {
+      "senseId": "center console:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "center-console-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Front-seat console storage/cupholder component, not dash or door storage; Taiwanese 中央鞍座/中央扶手箱 can refer to whole or part, verify exact prior meaning."
+    },
+    {
+      "senseId": "heated seat:car-cabin",
+      "batch": "20261219-0330",
+      "questionId": "heated-seat-20261219-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Seat upholstery warmed by integrated heater, contrasted with air movement or removable seat cover; heating and ventilation can coexist but this context isolates heating."
+    },
+    {
+      "senseId": "price per load:laundry-labels",
+      "batch": "20261219-0400",
+      "questionId": "price-per-load-20261219-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "按每批計價及兩批加倍鎖定單次洗衣費用，不是月費、容量或押金。"
+    },
+    {
+      "senseId": "cycle complete:laundry-labels",
+      "batch": "20261219-0400",
+      "questionId": "cycle-complete-20261219-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "完成提示同時用在洗衣和烘衣，改用「程序已完成」；停機加計時歸零或進度到底，排除暫停、剩餘時間與門開啟。"
+    },
+    {
+      "senseId": "rinse and spin:laundry-labels",
+      "batch": "20261219-0400",
+      "questionId": "rinse-and-spin-20261219-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用「清水洗清＋脫水」，保留先洗清再脫水的次序，排除只脫水、預洗和烘乾；這裡的脫水不是完全弄乾。"
+    },
+    {
+      "senseId": "prewash compartment:laundry-labels",
+      "batch": "20261219-0400",
+      "questionId": "prewash-compartment-20261219-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "題目問預洗洗劑所在的分格，明示在主洗前使用，排除主洗槽、柔軟精槽和棉絮濾網。"
+    },
+    {
+      "senseId": "peg bag:laundry-labels",
+      "batch": "20261219-0400",
+      "questionId": "peg-bag-20261219-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式 peg bag 指收納曬衣夾的小袋，不是洗衣籃、洗衣粉盒或曬衣架；合併真正同義的 clothespin bag，不當成新義項。"
+    },
+    {
+      "senseId": "flat plug:desk-organization",
+      "batch": "20261219-0430",
+      "questionId": "flat-plug-20261219-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "薄的插頭端留空間，非插座、延長線本體或電線夾；若 low-profile plug 已是同概念則合併。"
+    },
+    {
+      "senseId": "under-desk drawer:desk-organization",
+      "batch": "20261219-0430",
+      "questionId": "under-desk-drawer-20261219-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拉出的是桌面正下方的淺抽屜，非獨立文件櫃或固定層架。"
+    },
+    {
+      "senseId": "desk hook:desk-organization",
+      "batch": "20261219-0430",
+      "questionId": "desk-hook-20261219-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌側專設懸物鉤，而非牆面、抽屜把手或桌面盤；例句與中譯相符。"
+    },
+    {
+      "senseId": "phone cradle:desk-organization",
+      "batch": "20261219-0430",
+      "questionId": "phone-cradle-20261219-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "框式托槽接住手機，有別於僅靠平面支撐的通用架；歷史 phone stand 若原本就含托槽，不另開卡。"
+    },
+    {
+      "senseId": "vertical file holder:desk-organization",
+      "batch": "20261219-0430",
+      "questionId": "vertical-file-holder-20261219-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有隔格讓整個文件夾立在底邊、上方標籤可見；與平疊、插筆、掛衣不同。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "on hand:person-present-and-available-to-help",
+      "reason": "待舊題相容；保留。"
+    },
+    {
+      "senseId": "where do i hand this in:ask-where-to-submit-something",
+      "reason": "固定小寫 I 的顯示待修。"
+    },
+    {
+      "senseId": "compatible / identification / usage supplemental",
+      "reason": "來源已核對，待產品通過同詞單卡。"
+    }
+  ],
+  "intake": 20,
+  "accepted": 20,
+  "hold": 0,
+  "amended": 20,
+  "tiers": {
+    "beginner": 5,
+    "intermediate": 15
+  },
+  "totals": {
+    "senses": 26349,
+    "heads": 23226,
+    "questions": 53186
+  }
+}

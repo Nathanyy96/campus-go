@@ -1,0 +1,162 @@
+[
+  {
+    "id": "price-per-load-20261219-0400",
+    "senseId": "price per load:laundry-labels",
+    "meaning": {
+      "sentence": "The laundry poster listed the ___, the amount charged each time someone washes one batch of clothes.",
+      "translation": "洗衣店海報列著每次洗衣費用，也就是每洗一批衣服要付的金額。",
+      "reason": "monthly fee：這筆錢按洗衣批次收，不是每月一筆；machine size：問的是洗一次的金額，不是放得下多少衣物；deposit amount：告示收的是這次洗衣的錢，不是過後退還的押金。"
+    },
+    "cloze": {
+      "sentence": "After finding that two batches would cost twice the amount shown for one, I understood what the sign meant by ___.",
+      "translation": "看到洗兩批要付一批的兩倍，我才明白告示上的「每次洗衣費用」是怎麼算的。",
+      "reason": "monthly fee：加一批就多算一次，而不是按月收費；machine size：兩批的金額是兩倍，題中在算價格而非容量；deposit amount：費用隨批次加倍，沒有提到押金或退還。"
+    },
+    "other": [
+      [
+        "monthly fee",
+        "月費"
+      ],
+      [
+        "machine size",
+        "機台容量"
+      ],
+      [
+        "deposit amount",
+        "押金金額"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1653191b62fc1f9bd86ee75755049b34299db167"
+    }
+  },
+  {
+    "id": "cycle-complete-20261219-0400",
+    "senseId": "cycle complete:laundry-labels",
+    "meaning": {
+      "sentence": "After the dryer stopped and the progress bar had reached its end, the screen read “___.”",
+      "translation": "烘衣機停下來，進度條也走到底，螢幕顯示「程序已完成」。",
+      "reason": "cycle paused：烘衣程序已到終點，不是暫時停住；time remaining：進度已到終點，題目問的是完成提示；door open：題目依據是程序跑完，沒有提到門打開。"
+    },
+    "cloze": {
+      "sentence": "The timer reached zero and the washer gave a short chime; “___” confirmed that nothing else was running.",
+      "translation": "計時器歸零，洗衣機嗶了一聲；螢幕上的「程序已完成」表示機器已經跑完整個洗程。",
+      "reason": "cycle paused：螢幕確認已完成，不是等著恢復；time remaining：計時已歸零，顯示不是還有多少時間；door open：提示確認不再運轉，不是說門的狀態。"
+    },
+    "other": [
+      [
+        "cycle paused",
+        "程序暫停"
+      ],
+      [
+        "time remaining",
+        "剩餘時間"
+      ],
+      [
+        "door open",
+        "機門開啟"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1653191b62fc1f9bd86ee75755049b34299db167"
+    }
+  },
+  {
+    "id": "rinse-and-spin-20261219-0400",
+    "senseId": "rinse and spin:laundry-labels",
+    "meaning": {
+      "sentence": "The control panel listed ___ as a program with a fresh-water rinse followed by a fast spin, but no main wash.",
+      "translation": "面板上的「洗清＋脫水」會先用清水沖洗，再快速旋轉脫水，不包含主洗。",
+      "reason": "spin only：高速轉動前還有清水沖洗，不只是脫水；prewash：題目說的是漂洗後脫水，不是主洗前的預洗；dry only：水先沖過，再用旋轉甩水，不是直接烘乾。"
+    },
+    "cloze": {
+      "sentence": "On the training display, the label ___ went with two icons in order: water washing away suds, then a drum spinning rapidly.",
+      "translation": "教學面板上，「洗清＋脫水」對應兩個依序出現的圖示：先用水沖掉泡沫，再快速轉動滾筒。",
+      "reason": "spin only：第一個圖是沖掉泡沫，不只有快速旋轉；prewash：圖示最後是快速脫水，不是為主洗做準備；dry only：前一個圖是沖洗，整套不是只有烘乾。"
+    },
+    "other": [
+      [
+        "spin only",
+        "僅脫水"
+      ],
+      [
+        "prewash",
+        "預洗"
+      ],
+      [
+        "dry only",
+        "僅烘乾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1653191b62fc1f9bd86ee75755049b34299db167"
+    }
+  },
+  {
+    "id": "prewash-compartment-20261219-0400",
+    "senseId": "prewash compartment:laundry-labels",
+    "meaning": {
+      "sentence": "The drawer diagram named the little section reserved for detergent used before the main wash the ___.",
+      "translation": "洗劑抽屜的示意圖把放預洗洗劑的小格標為「預洗洗劑槽」。",
+      "reason": "main-wash compartment：題中洗劑在主洗前使用，不是在主洗階段；softener compartment：小格裝預洗用的洗劑，不是柔軟精；lint filter：題目是放洗劑的格子，不是收集棉絮的濾網。"
+    },
+    "cloze": {
+      "sentence": "Although the diagram also showed a place for softener, the arrow marked ___ identified the separate slot for detergent used in the preliminary wash stage.",
+      "translation": "圖上也有柔軟精槽，但標示「預洗洗劑槽」的箭頭指的是預洗階段專用的洗劑格。",
+      "reason": "main-wash compartment：箭頭指的是前段預洗，不是主洗；softener compartment：題目把柔軟精的格子另外標出；lint filter：箭頭指向專用槽，不是過濾棉絮的零件。"
+    },
+    "other": [
+      [
+        "main-wash compartment",
+        "主洗洗劑槽"
+      ],
+      [
+        "softener compartment",
+        "柔軟精槽"
+      ],
+      [
+        "lint filter",
+        "棉絮濾網"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1653191b62fc1f9bd86ee75755049b34299db167"
+    }
+  },
+  {
+    "id": "peg-bag-20261219-0400",
+    "senseId": "peg bag:laundry-labels",
+    "meaning": {
+      "sentence": "The little hanging ___ by the laundry line held the clips that keep clothes from slipping off.",
+      "translation": "曬衣繩旁掛著一個曬衣夾袋，裡面裝著用來夾住衣服的夾子。",
+      "reason": "laundry hamper：小袋裝的是夾子，不是待洗衣服；detergent box：袋裡是曬衣夾，不是清洗用的粉末；drying rack：這是掛著收納夾子的小袋，不是晾衣架。"
+    },
+    "cloze": {
+      "sentence": "Nora brought the ___ out to the yard; it was filled with wooden clothespins rather than clothes or washing powder.",
+      "translation": "諾拉把曬衣夾袋拿到院子。袋裡裝滿木頭曬衣夾，沒放衣服或洗衣粉。",
+      "reason": "laundry hamper：諾拉拿出來的是一袋曬衣夾，沒有裝衣物；detergent box：題目明說不裝洗衣粉；drying rack：裝木夾的是袋子，不是撐起衣物的架子。"
+    },
+    "other": [
+      [
+        "laundry hamper",
+        "洗衣籃"
+      ],
+      [
+        "detergent box",
+        "洗衣粉盒"
+      ],
+      [
+        "drying rack",
+        "曬衣架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1653191b62fc1f9bd86ee75755049b34299db167"
+    }
+  }
+]
