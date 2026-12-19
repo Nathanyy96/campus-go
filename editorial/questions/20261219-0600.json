@@ -1,0 +1,34 @@
+[
+  {
+    "id": "intercom-directory-20261219-0600",
+    "senseId": "intercom directory:mailroom",
+    "meaning": {
+      "sentence": "The entry panel displayed the ___ that paired each resident's name with the number visitors could dial on that panel.",
+      "translation": "入口面板顯示對講機住戶名錄，把每位住戶的姓名和訪客可在面板上撥打的號碼配在一起。",
+      "reason": "call button（通話按鈕）：面板上的內容是一整份姓名和號碼清單，不是按鈕；door code（門禁密碼）：配對的是聯絡住戶的號碼，不是一組開門密碼；paper tenant list（紙本住戶名單）：這份清單顯示在可直接撥號的入口面板，不是紙本。"
+    },
+    "cloze": {
+      "sentence": "At the apartment entrance, Priya chose “A–Z” on the call screen and scrolled through the ___ until she found her friend's unit.",
+      "translation": "在公寓入口，普莉雅在對講機螢幕選了 A 到 Z，滑動住戶名錄直到找到朋友那一戶。",
+      "reason": "call button（通話按鈕）：她滑動查找一筆住戶資料，而非直接按通話；door code（門禁密碼）：畫面按姓氏排列，能查各戶，不是輸入門禁密碼；paper tenant list（紙本住戶名單）：她操作對講機觸控畫面，沒有翻紙本。"
+    },
+    "other": [
+      [
+        "call button",
+        "通話按鈕"
+      ],
+      [
+        "door code",
+        "門禁密碼"
+      ],
+      [
+        "paper tenant list",
+        "紙本住戶名單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "42014984fd4aa5fb2c4ecb5e3aaab74903dd8208"
+    }
+  }
+]
