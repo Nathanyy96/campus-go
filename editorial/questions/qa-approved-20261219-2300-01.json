@@ -1,0 +1,162 @@
+[
+  {
+    "id": "while-you-were-out-20261219-2100",
+    "senseId": "while you were out:phone-messages",
+    "meaning": {
+      "sentence": "Marta returned to her desk and found a slip headed “___” listing two callers who had phoned during her lunch break.",
+      "translation": "瑪塔回到座位，看到一張標著「你不在的時候」的留言條，上面記了午休時打來的兩個人。",
+      "reason": "your payment is due（付款已到期）：紙條記的是午休時的來電，不是帳單；office closed（辦公室已關閉）：辦公室有同事代接電話，只是瑪塔不在；call ended（通話已結束）：留言條特別整理瑪塔不在時的兩通來電，不是畫面顯示掛斷"
+    },
+    "cloze": {
+      "sentence": "The “___” form had spaces for who called and when; the assistant had filled it in during my absence.",
+      "translation": "標題是「你不在的時候」的留言單上，有來電人和來電時間的欄位。助理在我不在時填好了。",
+      "reason": "your payment is due（付款已到期）：欄位要記誰打來和時間，不是付款日期；office closed（辦公室已關閉）：助理仍在辦公室幫忙記來電，不是辦公室關門；call ended（通話已結束）：這是代接電話的紙本紀錄，不是螢幕上的通話結束提示"
+    },
+    "other": [
+      [
+        "your payment is due",
+        "付款已到期"
+      ],
+      [
+        "office closed",
+        "辦公室已關閉"
+      ],
+      [
+        "call ended",
+        "通話已結束"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2"
+    }
+  },
+  {
+    "id": "pocket-dial-20261219-2100",
+    "senseId": "pocket dial:phone-messages",
+    "meaning": {
+      "sentence": "The call in which I heard only fabric rubbing was a ___: Ava's unlocked phone had called from inside her coat.",
+      "translation": "那通電話只聽得到布料摩擦聲，原來是艾娃沒鎖的手機在外套裡誤觸撥號。",
+      "reason": "scheduled call（事先約好的通話）：電話是在外套裡誤撥的，不是安排好的談話；voice message（語音留言）：艾娃沒有錄下任何話，只聽到布料摩擦聲；test call（測試電話）：她沒有主動打電話試功能，是在口袋裡誤觸"
+    },
+    "cloze": {
+      "sentence": "“Sorry about the ___,” said Tien. “My phone called you from inside my jeans pocket without me noticing.”",
+      "translation": "阿田說：「不好意思，那通電話是我的手機在牛仔褲口袋裡誤觸撥出的，我當時完全沒發現。」",
+      "reason": "scheduled call（事先約好的通話）：阿田根本不知道有撥出去，不是事先約好；voice message（語音留言）：這是一通手機誤撥的電話，不是錄好送出的留言；test call（測試電話）：手機自己從褲袋誤撥，不是阿田有意測試"
+    },
+    "other": [
+      [
+        "scheduled call",
+        "事先約好的通話"
+      ],
+      [
+        "voice message",
+        "語音留言"
+      ],
+      [
+        "test call",
+        "測試電話"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2"
+    }
+  },
+  {
+    "id": "number-withheld-20261219-2100",
+    "senseId": "number withheld:phone-messages",
+    "meaning": {
+      "sentence": "Instead of a caller's number, the handset displayed “___” because the caller had chosen to hide it.",
+      "translation": "來電者選擇隱藏號碼，所以話機顯示「號碼未顯示」，沒有列出電話號碼。",
+      "reason": "no signal（沒有訊號）：電話進來了，只是對方沒公開號碼；line busy（線路忙線中）：不是線路被占用，而是不顯示來電號碼；new voicemail（有新的語音留言）：提示是來電當下沒顯示號碼，不是在報新留言"
+    },
+    "cloze": {
+      "sentence": "When the hospital rang, the switchboard was set not to share its outgoing number. On my screen, the incoming call was labeled “___.”",
+      "translation": "醫院打電話來時，總機設定不顯示撥出號碼，所以我的手機來電畫面上寫著「號碼未顯示」。",
+      "reason": "no signal（沒有訊號）：醫院的來電已顯示在手機上，只是沒顯示號碼；line busy（線路忙線中）：電話打得進來，不是線路忙線；new voicemail（有新的語音留言）：沒列出來的是來電號碼，並未提到有人留下語音"
+    },
+    "other": [
+      [
+        "no signal",
+        "沒有訊號"
+      ],
+      [
+        "line busy",
+        "線路忙線中"
+      ],
+      [
+        "new voicemail",
+        "有新的語音留言"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2"
+    }
+  },
+  {
+    "id": "who-shall-i-say-is-calling-20261219-2100",
+    "senseId": "who shall i say is calling:phone-messages",
+    "meaning": {
+      "sentence": "“Let me check if Mr. Wu can speak with you,” said the receptionist. “___?” She needed a name to pass along.",
+      "translation": "櫃檯人員說：「我確認一下吳先生能不能接。請問我該跟他說是哪位來電？」",
+      "reason": "can you hear me（你聽得到嗎）：櫃檯要通報來電者姓名，不是在確認音訊；would you like to call back（你要晚點再打嗎）：櫃檯正在確認吳先生能不能接，沒有請來電者重打；is this a good time（現在方便嗎）：櫃檯需要的是來電者姓名，不是問他現在方不方便"
+    },
+    "cloze": {
+      "sentence": "“I'll go tell my manager someone's on the line. ___?” the clerk asked.",
+      "translation": "店員問：「我去跟經理說有人打電話來。請問您是哪位？我好跟他說一聲。」",
+      "reason": "can you hear me（你聽得到嗎）：店員要把來電者身分告訴經理，不是測試聽不聽得到；would you like to call back（你要晚點再打嗎）：店員現在就要找經理，沒有請對方改天再打；is this a good time（現在方便嗎）：店員要向經理通報誰在線上，不是問是否有空"
+    },
+    "other": [
+      [
+        "can you hear me",
+        "你聽得到嗎"
+      ],
+      [
+        "would you like to call back",
+        "你要晚點再打嗎"
+      ],
+      [
+        "is this a good time",
+        "現在方便嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2"
+    }
+  },
+  {
+    "id": "one-bar-of-signal-20261219-2100",
+    "senseId": "one bar of signal:phone-messages",
+    "meaning": {
+      "sentence": "On the phone’s cellular indicator, just one segment lit up: I had ___ even though the battery was fully charged.",
+      "translation": "手機的行動訊號只剩一格；電池明明是滿的，訊號圖示卻只亮了一格。",
+      "reason": "a full battery（電池滿電）：電池確實是滿的，但亮一格的是行動訊號圖示；a missed call（一通未接來電）：亮一格的是強度圖示，不是未接來電紀錄；no mobile reception（完全沒有行動訊號）：還有一格，並不是完全沒有訊號"
+    },
+    "cloze": {
+      "sentence": "At the far end of the platform my phone had ___; only one notch on the signal icon was lit.",
+      "translation": "走到月台最遠的一端，我的手機只剩一格訊號，行動訊號圖示僅亮一格。",
+      "reason": "a full battery（電池滿電）：題目看的是行動訊號強度，不是電量；a missed call（一通未接來電）：手機顯示的是訊號強度，沒提到有未接來電；no mobile reception（完全沒有行動訊號）：訊號圖示有一格亮著，不是零格"
+    },
+    "other": [
+      [
+        "a full battery",
+        "電池滿電"
+      ],
+      [
+        "a missed call",
+        "一通未接來電"
+      ],
+      [
+        "no mobile reception",
+        "完全沒有行動訊號"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2"
+    }
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "base": "927396334dcb27d0f72e10347b5d48850e41ccd8",
+  "freeze": "2026-12-19T23:00:00Z",
+  "counts": [
+    {
+      "batch": "2100",
+      "entryCommit": "0e5ddc6fe73709bcf63e8ef0692b2253cfa7bbe2",
+      "questionCommit": "16809889e6d783e615397e7c7f0c19fe01d29821",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2300-01.json",
+        "editorial/questions/qa-approved-20261219-2300-01.json"
+      ]
+    },
+    {
+      "batch": "2130",
+      "entryCommit": "8f5223ef2750b9e683980235588d6e674736fa93",
+      "questionCommit": "1d44c8f9b08e3bcf555a96ee0f1cbc333c9a9b2e",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2300-02.json",
+        "editorial/questions/qa-approved-20261219-2300-02.json"
+      ]
+    },
+    {
+      "batch": "2200",
+      "entryCommit": "edc8f5b76e1c689ed1511ff1fbe9b95565314a6a",
+      "questionCommit": "0d3ec720171a7f53f05472b5f7a5841ea241b95e",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2300-03.json",
+        "editorial/questions/qa-approved-20261219-2300-03.json"
+      ]
+    },
+    {
+      "batch": "2230",
+      "entryCommit": "2819c56d7c08549f71c4a14f340b99d88f00b9eb",
+      "questionCommit": "9f3da5c34dabb2ff4dcebc876dddd636be7f6b6c",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261219-2300-04.json",
+        "editorial/questions/qa-approved-20261219-2300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "while you were out:phone-messages",
+      "batch": "2100",
+      "questionId": "while-you-were-out-20261219-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "留言單記錄不在時的兩通電話或代接來電欄位；修正台灣留言單譯文。"
+    },
+    {
+      "senseId": "pocket dial:phone-messages",
+      "batch": "2100",
+      "questionId": "pocket-dial-20261219-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確從牛仔褲口袋無意撥出，不是試打、留話或預約通話。"
+    },
+    {
+      "senseId": "number withheld:phone-messages",
+      "batch": "2100",
+      "questionId": "number-withheld-20261219-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "新增醫院總機隱藏號碼的獨立情境，不暗示必須由個人手動設定，也不把接到來電寫成已接聽。"
+    },
+    {
+      "senseId": "who shall i say is calling:phone-messages",
+      "batch": "2100",
+      "questionId": "who-shall-i-say-is-calling-20261219-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "轉接前禮貌詢問姓名以便向經理通報，改為較自然的說法。"
+    },
+    {
+      "senseId": "one bar of signal:phone-messages",
+      "batch": "2100",
+      "questionId": "one-bar-of-signal-20261219-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用行動訊號圖示排除滿電與未接來電，仍亮一格也排除零格。"
+    },
+    {
+      "senseId": "key cap:key-labels-and-loans",
+      "batch": "2130",
+      "questionId": "key-cap-20261219-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "鑰匙頭套貼合握柄，與垂掛識別、串鑰匙或插入鎖孔的零件不同；中文補足物件稱呼。"
+    },
+    {
+      "senseId": "key reel:key-labels-and-loans",
+      "batch": "2130",
+      "questionId": "key-reel-20261219-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "皮帶或圍裙上的細繩自動回捲是關鍵，不是固定掛繩或單純鑰匙環；中文按動作翻譯。"
+    },
+    {
+      "senseId": "loaner key:key-labels-and-loans",
+      "batch": "2130",
+      "questionId": "loaner-key-20261219-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辦公室或藝文中心暫時出借可用鑰匙並收回，不是私人備用或訪客證；補強最後一項錯誤理由。"
+    },
+    {
+      "senseId": "duckbill clip:hair-styling",
+      "batch": "2200",
+      "questionId": "duckbill-clip-20261219-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "捏尾端張開的兩片細長扁平夾片區別按扣、齒夾和髮圈。"
+    },
+    {
+      "senseId": "spiral hair tie:hair-styling",
+      "batch": "2200",
+      "questionId": "spiral-hair-tie-20261219-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "電話線形的線圈而非布面、扁平帶或梳齒；不是所有髮圈。"
+    },
+    {
+      "senseId": "baby hairs:hair-styling",
+      "batch": "2200",
+      "questionId": "baby-hairs-20261219-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自然生在髮際的短細頭髮，有別於髮尾分岔、接髮及一般捲髮；也不是任何不服貼的飛翹頭髮。"
+    },
+    {
+      "senseId": "braid out:hair-styling",
+      "batch": "2200",
+      "questionId": "braid-out-20261219-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已拆開的辮子留下捲度，與仍留辮子、用髮捲或梳成包頭不同；braid-out 名詞拼法跟原詞同組。"
+    },
+    {
+      "senseId": "hair topper:hair-styling",
+      "batch": "2200",
+      "questionId": "hair-topper-20261219-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只在頭頂補髮量並融合原髮，不是整頂假髮、髮帶或專補額前的瀏海片。"
+    },
+    {
+      "senseId": "roll-away hood:rain-day",
+      "batch": "2230",
+      "questionId": "roll-away-hood-20261219-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both stems key a hood held in a collar compartment when stored, not a separate wearable, liner, or mere removable hood. Same collar-stowed meaning under pack-away/stowaway hood conditionally duplicate."
+    },
+    {
+      "senseId": "wiper streak:rain-day",
+      "batch": "2230",
+      "questionId": "wiper-streak-20261219-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Both stems key a mark formed by a wiper pass and wipeable or visibly dirty water, not scratched glass, impact chip or broad fog. Compare prior windshield-wiper streak/wiper mark by exact residue meaning."
+    },
+    {
+      "senseId": "road spray:rain-day",
+      "batch": "2230",
+      "questionId": "road-spray-20261219-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Droplets lifted from wet road by passing tires, not drizzle, exhaust, or standing water before displacement. Compare tire/tyre spray or road-water spray with same cause."
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 16,
+  "accepted": 16,
+  "hold": 0,
+  "amended": 16,
+  "tiers": {
+    "beginner": 2,
+    "intermediate": 12,
+    "advanced": 2
+  },
+  "totals": {
+    "senses": 26469,
+    "heads": 23346,
+    "questions": 53426
+  }
+}
