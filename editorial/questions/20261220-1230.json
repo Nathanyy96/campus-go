@@ -1,0 +1,194 @@
+[
+  {
+    "id": "take-a-cancellation-slot-20261220-1230",
+    "senseId": "take a cancellation slot:appointment-logistics",
+    "meaning": {
+      "sentence": "The bicycle workshop was booked solid until a participant canceled. I was glad to ___ rather than wait for the next workshop.",
+      "translation": "自行車工作坊原本額滿，後來有人取消。我很高興能補上那個時段，不必等下一次開課。",
+      "reason": "join the waitlist（登記候補）：有人取消後已經空出一個時段，題目是接受這個時段，不只是排候補；request a refund（要求退款）：題目要的是補上工作坊，不是在拿回費用；extend an existing booking（延長原有預約）：重點是接別人取消的時段，不是延長自己的預約"
+    },
+    "cloze": {
+      "sentence": "The evening tour was full until a guest dropped out. The office offered that exact reservation to me, and I decided to ___.",
+      "translation": "晚上的導覽原本額滿，直到有位客人退出。辦公室把原本那一位的預約時段提供給我，我就決定補上。",
+      "reason": "join the waitlist（登記候補）：位子已空出，我要把該時段約下來，不只登記等通知；request a refund（要求退款）：沒有說我先付錢或要取消，反而是要加入導覽；extend an existing booking（延長原有預約）：空下的是另一個人的位子，不是在自己的預約上加時間"
+    },
+    "other": [
+      [
+        "join the waitlist",
+        "登記候補"
+      ],
+      [
+        "request a refund",
+        "要求退款"
+      ],
+      [
+        "extend an existing booking",
+        "延長原有預約"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  },
+  {
+    "id": "one-appointment-per-person-20261220-1230",
+    "senseId": "one appointment per person:appointment-logistics",
+    "meaning": {
+      "sentence": "The sign says ___: you may reserve either the morning session or the evening session, but not both for yourself.",
+      "translation": "牌子寫著每人限約一個時段：早上和晚上擇一，不能兩個都約給自己。",
+      "reason": "two appointments per person（每人可約兩個時段）：牌子明說兩個只能選一個；one appointment per group（每組限約一個時段）：限制是算到每個人，不是整組共用一次；unlimited appointments（不限預約次數）：題目有明確上限，不是不限"
+    },
+    "cloze": {
+      "sentence": "The form rejected my second reservation because the service has a rule: ___. My colleague can still make one under her own name.",
+      "translation": "系統沒有接受我約第二個時段，因為這項服務每人限約一次。同事仍可以用自己的名字約一次。",
+      "reason": "two appointments per person（每人可約兩個時段）：第二個約不到，無法每人約兩個；one appointment per group（每組限約一個時段）：同事還能用自己的名字另約一個，不是整組已用掉名額；unlimited appointments（不限預約次數）：第二次就被擋下，不可能不限次數"
+    },
+    "other": [
+      [
+        "two appointments per person",
+        "每人可約兩個時段"
+      ],
+      [
+        "one appointment per group",
+        "每組限約一個時段"
+      ],
+      [
+        "unlimited appointments",
+        "不限預約次數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  },
+  {
+    "id": "do-a-sanity-check-20261220-1230",
+    "senseId": "do a sanity check:work-review",
+    "meaning": {
+      "sentence": "Before I share the budget estimate, I'll ___ to see whether the total is even plausible. A full audit can come later.",
+      "translation": "分享預算估算前，我會先快速檢查看看總數合不合理，完整稽核之後再做。",
+      "reason": "run a full audit（做完整稽核）：先看總數是否合理，題目把完整稽核留到之後；approve the result（核准結果）：只是確認是否有明顯問題，不是正式批准；delete the original data（刪除原始資料）：題目只要看看加總是否合理，不是刪除資料"
+    },
+    "cloze": {
+      "sentence": "Let's ___ on the pie chart: its slices are supposed to divide the entire budget without overlap, yet their percentages add up to 240%.",
+      "translation": "先快速看看這張圓餅圖合不合理：各區塊應該互不重疊、合起來是整筆預算，但百分比加起來卻有 240%。",
+      "reason": "run a full audit（做完整稽核）：光用加總就能揪出明顯錯誤，還沒逐項查證；approve the result（核准結果）：互不重疊的區塊加起來超過整筆預算，要先查錯，不是核准；delete the original data（刪除原始資料）：發現比例不合理是要回頭確認資料，不是把資料刪掉"
+    },
+    "other": [
+      [
+        "run a full audit",
+        "做完整稽核"
+      ],
+      [
+        "approve the result",
+        "核准結果"
+      ],
+      [
+        "delete the original data",
+        "刪除原始資料"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  },
+  {
+    "id": "work-backward-from-20261220-1230",
+    "senseId": "work backward from:work-review",
+    "meaning": {
+      "sentence": "If your only fixed date is the evening performance, ___ that date to decide when the costumes and rehearsals must be ready.",
+      "translation": "如果唯一確定的是晚間演出的日期，就從那天往回推，決定戲服和排練何時要準備好。",
+      "reason": "plan forward from（從……往後安排）：起點在最後的演出日，要安排更早的工作，不是往後；ask someone to postpone（請人延後）：演出日期是已確定的，不是要請人改日子；ignore（忽略）：恰恰要以演出日作為基準，不能忽略"
+    },
+    "cloze": {
+      "sentence": "We know the train leaves at noon, so let's ___ that time and figure out when we need to leave for the station.",
+      "translation": "我們知道火車中午出發，就從那個時間往回推，算算幾點得出門去車站。",
+      "reason": "plan forward from（從……往後安排）：中午是末端，出門時間只能往前算；ask someone to postpone（請人延後）：我們是配合火車出發時間，不是在要求延後發車；ignore（忽略）：必須用中午發車來算，不能不管發車時間"
+    },
+    "other": [
+      [
+        "plan forward from",
+        "從……往後安排"
+      ],
+      [
+        "ask someone to postpone",
+        "請人延後"
+      ],
+      [
+        "ignore",
+        "忽略"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  },
+  {
+    "id": "close-out-an-issue-20261220-1230",
+    "senseId": "close out an issue:work-review",
+    "meaning": {
+      "sentence": "In this workflow, you can ___ once you've verified the fix, recorded how it was resolved, and confirmed that no related tasks remain open.",
+      "translation": "在這個流程裡，確認修正有效、記下如何處理，並確認沒有相關待辦後，就能把問題正式結案。",
+      "reason": "open a new issue（開立新案件）：原本的問題已處理，現在要的是結案，不是新增；assign the issue for review（把案件交人審查）：修正和相關待辦都已確認，不是剛要送人審查；hide a notification（隱藏通知）：要正式結束案件，不只是把畫面上的提示藏起來"
+    },
+    "cloze": {
+      "sentence": "The faulty sign had been replaced and the corrected version verified. The facilities lead said we could now ___.",
+      "translation": "錯誤的牌子已換掉，修正內容也確認過。設施負責人說，現在可以把問題結案。",
+      "reason": "open a new issue（開立新案件）：牌子已換好，現在是要結案，不是留一件新案待處理；assign the issue for review（把案件交人審查）：修正結果已確認不是剛要送審；hide a notification（隱藏通知）：換牌工作要正式結案，不是把提示藏起來"
+    },
+    "other": [
+      [
+        "open a new issue",
+        "開立新案件"
+      ],
+      [
+        "assign the issue for review",
+        "把案件交人審查"
+      ],
+      [
+        "hide a notification",
+        "隱藏通知"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  },
+  {
+    "id": "review-with-fresh-eyes-20261220-1230",
+    "senseId": "review with fresh eyes:work-review",
+    "meaning": {
+      "sentence": "When I know a draft too well, I step away from it before I ___, trying to notice things I used to skip over.",
+      "translation": "草稿看得太熟時，我會先離開一下，回來再用比較不受原本想法影響的眼光重看，注意先前略過的地方。",
+      "reason": "skim in a hurry（匆匆略讀）：題目是想看見先前漏掉的東西，而不是趕著看過；keep the original assumptions（保留原本的假設）：目的是暫時放下熟悉的觀點，看到原先跳過處；start from scratch（從零重新開始）：原稿還在，只是回來重新檢查"
+    },
+    "cloze": {
+      "sentence": "I had stared at the same poster for weeks. After taking a break, I was ready to ___, and only then did I spot the confusing layout.",
+      "translation": "同一張海報看了好幾週，休息後我換個眼光重新檢視，才看出為什麼版面讓人看不懂。",
+      "reason": "skim in a hurry（匆匆略讀）：休息後是在有意重新看版面，不是趕時間掃過；keep the original assumptions（保留原本的假設）：換個角度才找到問題，不是堅持原本的看法；start from scratch（從零重新開始）：海報沒有砍掉重做，是看出原版哪裡讓人困惑"
+    },
+    "other": [
+      [
+        "skim in a hurry",
+        "匆匆略讀"
+      ],
+      [
+        "keep the original assumptions",
+        "保留原本的假設"
+      ],
+      [
+        "start from scratch",
+        "從零重新開始"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c"
+    }
+  }
+]
