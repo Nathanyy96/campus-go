@@ -1,0 +1,286 @@
+{
+  "base": "aa4bfb0acaafe5ccb5851dbbaffbcd7f6dfac689",
+  "freeze": "2026-12-20T11:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-0900",
+      "entryCommit": "2a9b3b6adde11afd507a1f2d9501124d90467397",
+      "questionCommit": "f1dce8ac7703c53dbf65f9096c56f5dc6f9f9b48",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1100-01.json",
+        "editorial/questions/qa-approved-20261220-1100-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-0930",
+      "entryCommit": "64c8961bd0d599f8ed46a3dcd92fd99d0a5bdf00",
+      "questionCommit": "bf5d9abd2809d43bcfce1b756597a450aa2be9e8",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1100-02.json",
+        "editorial/questions/qa-approved-20261220-1100-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-1000",
+      "entryCommit": "b3ee27814f6cfb7fb73b78cdd0ea3c75aacf95eb",
+      "questionCommit": "133b4ad777a5d6e25a3329adbb4ba74925e62d3a",
+      "intake": 7,
+      "accepted": 7,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1100-03.json",
+        "editorial/questions/qa-approved-20261220-1100-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-1030",
+      "entryCommit": "0924a69f351e6c7049e9c38911ba283bf41f72c9",
+      "questionCommit": "c55c1f08503329bd622bf1b6f3444a2209b72548",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1100-04.json",
+        "editorial/questions/qa-approved-20261220-1100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "paper hinge:paper-crafts",
+      "batch": "20261220-0900",
+      "questionId": "paper-hinge-20261220-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示有另一條紙片作接頭，非只在一邊上膠；金屬插銷、窗孔、膠點都不符合。"
+    },
+    {
+      "senseId": "paper weaving:paper-crafts",
+      "batch": "20261220-0900",
+      "questionId": "paper-weaving-20261220-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "平紙條上下交錯，非捲紙、摺紙、撕紙；移除填空題未提到格子的不必要假設。"
+    },
+    {
+      "senseId": "paper quilling:paper-crafts",
+      "batch": "20261220-0900",
+      "questionId": "paper-quilling-20261220-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小圈紙捲拼成立體圖案，不同於編織、版印與浮水染；修正作品資料表中譯。"
+    },
+    {
+      "senseId": "paper rosette:paper-crafts",
+      "batch": "20261220-0900",
+      "questionId": "paper-rosette-20261220-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙褶繞中心放射形成圓盤，對比紙鍊、立體紙燈籠和緞帶結；潤飾風琴褶中譯。"
+    },
+    {
+      "senseId": "foam tape:paper-crafts",
+      "batch": "20261220-0900",
+      "questionId": "foam-tape-20261220-0900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "辨識泡棉基材及可壓縮，而不以單面或雙面決定；不可把填空題的明示回彈當成釋義題原有線索。"
+    },
+    {
+      "senseId": "wag a finger:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "wag-a-finger-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Raised index finger repeatedly swings side to side, not a point or finger snap; maintain second-person assignment."
+    },
+    {
+      "senseId": "look someone up and down:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "look-someone-up-and-down-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Visual scanning with appraisal, not avoiding gaze, eye contact, or looking beyond a shoulder. Costume-only near-repeat replaced."
+    },
+    {
+      "senseId": "glance sideways:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "glance-sideways-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Brief sideways eye movement without looking behind. Possible older cast a sideways glance if same brief look is taught."
+    },
+    {
+      "senseId": "curl your lip:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "curl-your-lip-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "One upper-lip edge raised vs gathering/puckering both lips and generic pressing; not a claim that those two legacy distractors are identical."
+    },
+    {
+      "senseId": "flare your nostrils:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "flare-your-nostrils-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Wider nostrils via flaring sides, not creasing bridge, moving brows or holding breath."
+    },
+    {
+      "senseId": "draw up your knees:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "draw-up-your-knees-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Bent knees pulled toward body, not mere bending, ankle crossing or standing."
+    },
+    {
+      "senseId": "tuck your chin:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "tuck-your-chin-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Movement bringing chin inward rather than rising, head rotation or shrug; no physical/medical advice."
+    },
+    {
+      "senseId": "put a finger to your lips:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "put-a-finger-to-your-lips-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "One finger on lips to signal quiet, not covering mouth or merely raising hand."
+    },
+    {
+      "senseId": "make air quotes:gesture-motion",
+      "batch": "20261220-0930",
+      "questionId": "make-air-quotes-20261220-0930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Two-finger bends on both raised hands mark a quotation or ironic distancing, not applause or approval."
+    },
+    {
+      "senseId": "get to the good part:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "get-to-the-good-part-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "跳過鋪陳、講到精彩內容，不是泛指向前跳或改話題。"
+    },
+    {
+      "senseId": "throwaway line:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "throwaway-line-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "看似隨口帶過的短句，未必對後文不重要；不是獨白、招牌語或命令。"
+    },
+    {
+      "senseId": "plot point:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "plot-point-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "推進或交代故事因果的事件，可小也可大，未必是轉折。"
+    },
+    {
+      "senseId": "point-of-view character:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "point-of-view-character-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "讀者跟著其經驗、所見所知的故事人物，第三人稱時可不同於敘事者。"
+    },
+    {
+      "senseId": "falling action:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "falling-action-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示高潮過後、尚未收尾，排除高潮前的鋪陳、高潮本身和最終結局。"
+    },
+    {
+      "senseId": "dialogue tag:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "dialogue-tag-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說話動詞交代誰開口或怎麼開口，不是另寫動作或改台詞。"
+    },
+    {
+      "senseId": "action beat:storytelling",
+      "batch": "20261220-1000",
+      "questionId": "action-beat-20261220-1000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對話間插入當下外在動作，暗示說話者或帶出停頓，並非提示語、獨白或背景說明。"
+    },
+    {
+      "senseId": "bounce light off:visual-clarity",
+      "batch": "20261220-1030",
+      "questionId": "bounce-light-off-20261220-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非閃光例句；兩題都靠表面反射把光引到目標，不是穿透、遮光或拍攝；中文刪掉原文沒有的科展。"
+    },
+    {
+      "senseId": "one-way glass:visual-clarity",
+      "batch": "20261220-1030",
+      "questionId": "one-way-glass-20261220-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩室有足夠照明差，調換後效果反轉；一般透明玻璃也能反光，不把用途誤當永遠能遮蔽。"
+    },
+    {
+      "senseId": "etched glass:visual-clarity",
+      "batch": "20261220-1030",
+      "questionId": "etched-glass-20261220-1030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "玻璃本身表面的葉形紋理與貼紙、彩色拼片、紙模板不同；霧面只是加工可產生的外觀。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "tent card:paper-crafts",
+      "batch": "20261220-0900",
+      "reason": "既有 name tent 已教相同摺疊、直立桌卡的結構，這批未再配題。"
+    }
+  ],
+  "intake": 24,
+  "accepted": 24,
+  "hold": 0,
+  "amended": 24,
+  "tiers": {
+    "advanced": 9,
+    "intermediate": 13,
+    "beginner": 2
+  },
+  "lexicalCrossChecks": [
+    {
+      "term": "falling action",
+      "url": "https://www.unr.edu/writing-speaking-center/writing-speaking-resources/creative-writing",
+      "check": "The university writing center distinguishes the conventional post-climax stage from the resolution. A story can use a different structure."
+    },
+    {
+      "term": "one-way glass",
+      "url": "https://www.pilkington.com/en-us/united-states-and-canada/architectural-and-technical-glass/product-categories/special-applications/pilkington-mirropane",
+      "check": "Primary manufacturer confirms the one-way appearance depends on lighting; avoid calling it unconditional. Do not carry over the product-specific ratio to generic examples."
+    },
+    {
+      "term": "etched glass",
+      "url": "https://www.glass.org/sites/default/files/2022-01/FB73-22_Types_of_Decorative_Glass.pdf#page=1",
+      "check": "The trade documentation shows an etched surface can also look frosted. The terms describe different features (surface treatment and appearance), not mutually exclusive materials. Examples and wording remain original."
+    }
+  ],
+  "totals": {
+    "senses": 26589,
+    "heads": 23466,
+    "questions": 53666
+  }
+}
