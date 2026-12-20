@@ -1,0 +1,157 @@
+{
+  "base": "f4882557cdcb05da6e2b8c28f425429fd62effe9",
+  "freeze": "2026-12-20T01:00:00Z",
+  "counts": [
+    {
+      "batch": "20261219-2300",
+      "entryCommit": "9c570eac770c350153afedbb840ed64e77c5c3cc",
+      "questionCommit": "c3ef16882423800aabe9945980f5260d2e7a873c",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0100-01.json",
+        "editorial/questions/qa-approved-20261220-0100-01.json"
+      ]
+    },
+    {
+      "batch": "20261219-2330",
+      "entryCommit": "378703193914f42c56f6c27d9c454ad909ff2634",
+      "questionCommit": "565238f017be764cdcd70ff45d19f9fbccd276eb",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0100-02.json",
+        "editorial/questions/qa-approved-20261220-0100-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-0000",
+      "entryCommit": "72718d9cae5e62ae38a3785d2668380e50caf065",
+      "questionCommit": "215240c46e5e3e0110873de11db8536180fc3096",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0100-03.json",
+        "editorial/questions/qa-approved-20261220-0100-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-0030",
+      "entryCommit": "187d6fb2fe61204054475edd619b2a88e96e8435",
+      "questionCommit": "6bfd4a750843272a13171a3e4bb8c8a577dd180b",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0100-04.json",
+        "editorial/questions/qa-approved-20261220-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "curb alert:community-sharing",
+      "batch": "20261219-2300",
+      "questionId": "curb-alert-20261219-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "物品免費自取、非出售或清運；以主動放出並發文的順序取代事後才知道物品會消失的措辭。"
+    },
+    {
+      "senseId": "tear-off flyer:community-sharing",
+      "batch": "20261219-2300",
+      "questionId": "tear-off-flyer-20261219-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "邊緣可撕聯絡條而公告留原處；修正紙條中譯並在填空句明示可撕。"
+    },
+    {
+      "senseId": "wet edge:paint-finishes",
+      "batch": "20261219-2330",
+      "questionId": "wet-edge-20261219-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "尚濕的交接邊緣，非已乾凸痕、貼膠帶的邊或局部底漆；並非泛指仍濕的任何位置。"
+    },
+    {
+      "senseId": "paint flashing:paint-finishes",
+      "batch": "20261219-2330",
+      "questionId": "paint-flashing-20261219-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同色下局部反光與光澤不同，線索不指顏色、凸起刷痕或剝落。"
+    },
+    {
+      "senseId": "roller nap:paint-finishes",
+      "batch": "20261219-2330",
+      "questionId": "roller-nap-20261219-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "滾筒套外層絨毛及本題毛長，從底布到毛尖，不是滾筒、握柄或支架尺寸；讓圖示呈現量法。"
+    },
+    {
+      "senseId": "paint fan deck:paint-finishes",
+      "batch": "20261219-2330",
+      "questionId": "paint-fan-deck-20261219-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一扣件固定的成疊實體色樣可像扇子打開，與單張、調色表或螢幕工具不同。"
+    },
+    {
+      "senseId": "that would help a lot:favor-responses",
+      "batch": "20261220-0000",
+      "questionId": "that-would-help-a-lot-20261220-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題明確要接受而非婉拒，座位改譯為排隊的位置；潤飾感謝用語。"
+    },
+    {
+      "senseId": "cross your ankles:body-movement",
+      "batch": "20261220-0030",
+      "questionId": "cross-your-ankles-20261220-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "At-ankle crossing explicitly excludes knee overlap, un-crossed flat feet and separation; no claim one ankle moves onto a foot rather than its counterpart."
+    },
+    {
+      "senseId": "shift from foot to foot:body-movement",
+      "batch": "20261220-0030",
+      "questionId": "shift-from-foot-to-foot-20261220-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Repeated left/right/left shift, not a single weight adjustment, forward displacement, sustained one-legged standing or rearward rock."
+    },
+    {
+      "senseId": "shorten your stride:body-movement",
+      "batch": "20261220-0030",
+      "questionId": "shorten-your-stride-20261220-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Reduce per-step distance while maintaining cadence; not pause, stop or lengthen. Less ground covered in same time may affect speed, but requested change is step length."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "save me having to:favor-responses",
+      "sourceBatch": "20261220-0000",
+      "reason": "舊義 spare someone the trouble of 已教免除費事；保留來源詞義，未出題。"
+    }
+  ],
+  "intake": 10,
+  "accepted": 10,
+  "hold": 0,
+  "amended": 10,
+  "tiers": {
+    "intermediate": 6,
+    "advanced": 2,
+    "beginner": 2
+  },
+  "totals": {
+    "senses": 26479,
+    "heads": 23356,
+    "questions": 53446
+  }
+}
