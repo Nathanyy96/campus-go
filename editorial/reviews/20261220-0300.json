@@ -1,0 +1,134 @@
+{
+  "base": "616c2ae44b662729ec9531f5dfbe710e5c63e2d0",
+  "freeze": "2026-12-20T03:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-0100",
+      "entryCommit": "efffcb25cf99092b137868d3c9fc5d8831dffd7c",
+      "questionCommit": "2d8b2e3d78d9925863a54806bddf5cd0c42e1d32",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0300-01.json",
+        "editorial/questions/qa-approved-20261220-0300-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-0130",
+      "entryCommit": "6332b3eb614c03b4e330c426eb30b84ba623f810",
+      "questionCommit": "ceeee046f3d2dbc319d3c1a7dc8f82b087500218",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0300-02.json",
+        "editorial/questions/qa-approved-20261220-0300-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-0200",
+      "entryCommit": "ba4cb1b96b9df7214e254cb22152ceb3924b54d1",
+      "questionCommit": "6bda3e7de2e3e76a905488e97d8f39b96c943002",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0300-03.json",
+        "editorial/questions/qa-approved-20261220-0300-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-0230",
+      "entryCommit": "23df254a32fcbac2361db50118710528990c1fa4",
+      "questionCommit": "0df9647998fcb47a3d1a37c98e888de63707370a",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0300-04.json",
+        "editorial/questions/qa-approved-20261220-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "double-cup:cafe-ordering",
+      "batch": "20261220-0100",
+      "questionId": "double-cup-20261220-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "點明在同一杯飲料外再套紙杯，排除分裝與續杯；中譯不用容易誤會成雙層杯材質的『雙層杯』。"
+    },
+    {
+      "senseId": "half-caf:cafe-ordering",
+      "batch": "20261220-0100",
+      "questionId": "half-caf-20261220-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題皆明示一般咖啡與低咖啡因咖啡等量；不是少裝一半、加倍濃度或改變溫度。"
+    },
+    {
+      "senseId": "flat-bottom filter:cafe-ordering",
+      "batch": "20261220-0100",
+      "questionId": "flat-bottom-filter-20261220-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示是滴漏式咖啡機用的紙濾材，平底與尖錐形對比；濾杯是承托零件、杯蓋不過濾。"
+    },
+    {
+      "senseId": "rotary clothesline:laundry-airing",
+      "batch": "20261220-0130",
+      "questionId": "rotary-clothesline-20261220-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有中央立柱及可繞其旋轉的放射支臂，區別收繩、折疊開合與壁掛；泛稱 umbrella clothesline 僅在同樣可旋轉時才算同義。"
+    },
+    {
+      "senseId": "radiator airer:laundry-airing",
+      "batch": "20261220-0130",
+      "questionId": "radiator-airer-20261220-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "架子本身不加熱，靠掛鉤或卡扣固定在暖氣片；區別自帶加熱的烘衣機、落地架及毛巾環；普通壁掛架不是同義。"
+    },
+    {
+      "senseId": "sock drying rack:laundry-airing",
+      "batch": "20261220-0130",
+      "questionId": "sock-drying-rack-20261220-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特指能同時晾多隻襪子的架子；本例小夾子各夾一隻，區別放夾子的袋、裝衣物的籃及掛浴巾的橫桿；舊多夾圓形晾架若已教同一晾襪用途應覆核。"
+    },
+    {
+      "senseId": "float frame:frame-display",
+      "batch": "20261220-0200",
+      "questionId": "float-frame-20261220-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "The head is a physical frame, not a framing method. Canvas/panel floats visually in a visible gap from the surrounding frame. A float mount is how the piece is supported to show its edges, not necessarily this frame; a mat is an insert, and the stated shadow box is glazed while these specimens are explicitly open-front or unglazed. Retain subject to float/floater/floating frame same-sense archive checks."
+    },
+    {
+      "senseId": "put me down as a maybe:tentative-arrangements",
+      "batch": "20261220-0230",
+      "questionId": "put-me-down-as-a-maybe-20261220-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "A request to record an uncertain RSVP, distinct from yes, no, omission from list, or booking a time/seat. Retain subject to old same-construction checks (put me down as maybe/mark me as a maybe); no promise of holding a spot."
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 8,
+  "accepted": 8,
+  "hold": 0,
+  "amended": 8,
+  "tiers": {
+    "intermediate": 7,
+    "beginner": 1
+  },
+  "totals": {
+    "senses": 26487,
+    "heads": 23364,
+    "questions": 53462
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "double-cup-20261220-0100",
+    "senseId": "double-cup:cafe-ordering",
+    "meaning": {
+      "sentence": "The clerk said she could ___ the tea by sliding a second paper cup over the outside of the first without pouring another drink.",
+      "translation": "店員說可以在原本裝茶的紙杯外再套一個紙杯，不用另外倒一杯茶。",
+      "reason": "split（分裝）：茶留在原杯內，不是分成兩份；refill（續杯）：只加外杯，沒有再加茶；stir（攪拌）：動作是把兩個杯子套在一起，不是攪茶"
+    },
+    "cloze": {
+      "sentence": "At the kiosk, Jo asked the server to ___ her cocoa: she wanted one drink in two cups nested together.",
+      "translation": "喬在小攤請店員幫熱可可多套一個杯子：她只要一杯熱可可，外面再套一個杯子。",
+      "reason": "split（分裝）：她只要原本那一杯，不是把可可分到兩個杯子；refill（續杯）：她要多套一個杯子，不是再倒可可；stir（攪拌）：要求跟裝飲料的杯子有關，不是混合杯裡的可可"
+    },
+    "other": [
+      [
+        "split",
+        "分裝"
+      ],
+      [
+        "refill",
+        "續杯"
+      ],
+      [
+        "stir",
+        "攪拌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "efffcb25cf99092b137868d3c9fc5d8831dffd7c"
+    }
+  },
+  {
+    "id": "half-caf-20261220-0100",
+    "senseId": "half-caf:cafe-ordering",
+    "meaning": {
+      "sentence": "For the tasting, one pot was labeled ___ because it held equal amounts of regular and decaf coffee.",
+      "translation": "試喝用的咖啡中，有一壺標成半咖啡因，因為它是用等量的一般咖啡和低咖啡因咖啡混成的。",
+      "reason": "decaf（低咖啡因的）：壺裡還混有一般咖啡，不是全用低咖啡因咖啡；double-strength（雙倍濃度的）：標示講的是兩種咖啡各占一半，不是把咖啡泡得更濃；extra-hot（特別燙的）：標示講的是咖啡怎麼混合，沒有提溫度"
+    },
+    "cloze": {
+      "sentence": "Nora ordered one full mug of ___ coffee, made with equal parts regular and decaf, rather than half a mug of either kind.",
+      "translation": "諾拉點了一整杯半咖啡因咖啡，要一般咖啡和低咖啡因咖啡各半，而不是把其中一種只裝半杯。",
+      "reason": "decaf（低咖啡因的）：她指明要加一般咖啡，不能全用低咖啡因咖啡；double-strength（雙倍濃度的）：她要兩種咖啡各半，不是要把咖啡泡得更濃；extra-hot（特別燙的）：她要的是有兩種咖啡的混合，並沒要求加熱"
+    },
+    "other": [
+      [
+        "decaf",
+        "低咖啡因的"
+      ],
+      [
+        "double-strength",
+        "雙倍濃度的"
+      ],
+      [
+        "extra-hot",
+        "特別燙的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "efffcb25cf99092b137868d3c9fc5d8831dffd7c"
+    }
+  },
+  {
+    "id": "flat-bottom-filter-20261220-0100",
+    "senseId": "flat-bottom filter:cafe-ordering",
+    "meaning": {
+      "sentence": "The picture on the box shows a paper ___ for a drip coffee maker, with a broad, level base instead of a pointed tip.",
+      "translation": "盒子上畫的是滴漏式咖啡機用的平底濾紙，底部寬而平，不是尖尖的。",
+      "reason": "cone filter（錐形濾紙）：圖中的底部是平的，不是逐漸收窄成尖端；brew basket（濾杯）：畫的是過濾用的濾紙，不是承托濾紙的濾杯；paper lid（紙杯蓋）：圖中物件用來過濾，不是蓋住飲料"
+    },
+    "cloze": {
+      "sentence": "During a demo comparing paper filter shapes, the instructor set a ___ on the table and showed that its broad base sat flush against the wood.",
+      "translation": "為了比較濾紙的形狀，老師把一張平底濾紙放在木桌上，讓大家看它寬寬的底部怎麼平貼著桌面。",
+      "reason": "cone filter（錐形濾紙）：要展示的是整片底部貼平，不是只由一點接觸桌面；brew basket（濾杯）：老師拿來比形狀的是濾紙，不是放濾紙的容器；paper lid（紙杯蓋）：題目是比較濾紙底部，沒有要蓋住杯口"
+    },
+    "other": [
+      [
+        "cone filter",
+        "錐形濾紙"
+      ],
+      [
+        "brew basket",
+        "濾杯"
+      ],
+      [
+        "paper lid",
+        "紙杯蓋"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "efffcb25cf99092b137868d3c9fc5d8831dffd7c"
+    }
+  }
+]
