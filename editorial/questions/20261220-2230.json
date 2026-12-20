@@ -1,0 +1,98 @@
+[
+  {
+    "id": "run-warm-20261220-2230",
+    "senseId": "run warm:operate-with-mild-heat",
+    "meaning": {
+      "sentence": "The temperature log said the display's casing rose a few degrees whenever it was operating. It did not describe a high-temperature warning. In the log, the display tends to ___.",
+      "translation": "溫度紀錄顯示，顯示器每次運轉時，外殼溫度都會升高幾度；紀錄並不是在說高溫警示。照紀錄來看，它運轉時會微微發熱。",
+      "reason": "stay at room temperature（維持室溫）：它每次運轉時溫度會上升幾度，並非一直維持室溫；overheat（過熱）：只說外殼有點溫，沒說溫度超過正常運轉範圍；stop running（停止運轉）：這裡描述的是運轉中的溫度，不是停止運作。"
+    },
+    "cloze": {
+      "sentence": "While showing a timer on the kiosk, the little screen would ___, feeling slightly warm to the touch, but its case felt cool again after it had been switched off for a while.",
+      "translation": "資訊站的小螢幕顯示計時器時會微微發熱，摸起來有點溫，關掉一陣子後，外殼摸起來又涼了。",
+      "reason": "stay at room temperature（維持室溫）：關掉後才又摸起來涼，題目不是說使用中一直涼；overheat（過熱）：使用中只有些微溫度變化，題目沒有指出溫度高到超限；stop running（停止運轉）：螢幕正在顯示計時器，當時並未停機。"
+    },
+    "other": [
+      [
+        "stay at room temperature",
+        "維持室溫"
+      ],
+      [
+        "overheat",
+        "過熱"
+      ],
+      [
+        "stop running",
+        "停止運轉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "68f7bf244e7b1281ebc21ca160e5709729d65c8c"
+    }
+  },
+  {
+    "id": "delayed-finish-20261220-2230",
+    "senseId": "delayed finish:cycle-end-time-control",
+    "meaning": {
+      "sentence": "An appliance menu lets Mei say when the entire programme should be done. She chooses the end time; the machine works out when to begin. That option is ___.",
+      "translation": "家電的選單讓小美選整個行程幾點完成。她只選結束時間，機器自己算幾點開始。那個功能叫預約完成。",
+      "reason": "delayed start（預約開始）：她選的是全部做完的時間，不是開始運轉的時間；quick wash（快速洗程）：題目是在指定時刻完成，不是讓行程本身跑得更快；pause cycle（暫停行程）：機器還是會跑完整個行程，不是在中途暫停。"
+    },
+    "cloze": {
+      "sentence": "I chose ___ to have the washing finish at around seven, rather than telling the machine to start at seven.",
+      "translation": "我選了預約完成，讓洗衣行程在七點左右完成，不是讓洗衣機七點才開始洗。",
+      "reason": "delayed start（預約開始）：我想七點左右洗完，不是七點才開始；quick wash（快速洗程）：題目只說何時要完成，沒有說要縮短洗衣所需的時間；pause cycle（暫停行程）：洗衣機要完成整個行程，不是洗到一半停下來。"
+    },
+    "other": [
+      [
+        "delayed start",
+        "預約開始"
+      ],
+      [
+        "quick wash",
+        "快速洗程"
+      ],
+      [
+        "pause cycle",
+        "暫停行程"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "68f7bf244e7b1281ebc21ca160e5709729d65c8c"
+    }
+  },
+  {
+    "id": "top-rack-only-20261220-2230",
+    "senseId": "top rack only:upper-dishwasher-rack-label",
+    "meaning": {
+      "sentence": "The clear food container’s care label allows dishwasher cleaning in the upper basket and rules out the lower one. The printed restriction is ‘___’.",
+      "translation": "透明保鮮盒上的標示說，可以在洗碗機上層清洗，但不能放入下方的籃架。使用說明是「只能放洗碗機上層」。",
+      "reason": "hand wash only（只能手洗）：標示允許用洗碗機清洗，不是只能手洗；either rack（上下層都可放）：下層明明不能放，不能兩層任選；bottom rack only（只能放洗碗機下層）：標示指的是上層籃架，不是下層。"
+    },
+    "cloze": {
+      "sentence": "The company made the care label for the plastic lid clearer: ‘___’. The diagram has a check mark by the dishwasher’s upper basket and a cross by the lower one.",
+      "translation": "公司把塑膠蓋的清洗標示改得更清楚：「只能放洗碗機上層」。圖示在上層籃架旁打勾、下層旁打叉。",
+      "reason": "hand wash only（只能手洗）：圖上允許放上層清洗，不是要改用手洗；either rack（上下層都可放）：下層打了叉，不能任意選層；bottom rack only（只能放洗碗機下層）：只有上層打勾，下層不是指定位置。"
+    },
+    "other": [
+      [
+        "hand wash only",
+        "只能手洗"
+      ],
+      [
+        "either rack",
+        "上下層都可放"
+      ],
+      [
+        "bottom rack only",
+        "只能放洗碗機下層"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "68f7bf244e7b1281ebc21ca160e5709729d65c8c"
+    }
+  }
+]
