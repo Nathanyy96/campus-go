@@ -1,0 +1,228 @@
+{
+  "base": "818618b942704a50ef76f9803bf8d73a00125d3f",
+  "freeze": "2026-12-20T21:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-1900",
+      "entryCommit": "2dc13de8785aa8ce82faa20f54a05c257b8f3e6f",
+      "questionCommit": "32e603c3f9d7a07d0ce0dd90e8ff3c60eff08d02",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2100-01.json",
+        "editorial/questions/qa-approved-20261220-2100-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-1930",
+      "entryCommit": "e64358148624f793b29ff22004cbfc71176bacf7",
+      "questionCommit": "0b1839539356278938c2044632961ddbbd6df795",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2100-02.json",
+        "editorial/questions/qa-approved-20261220-2100-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-2000",
+      "entryCommit": "b6a30c9a0aee3eb25d0aacd542167f1e279c07fe",
+      "questionCommit": "639844d917a1a55a0eb8078d04b1cde358e15dd3",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2100-03.json",
+        "editorial/questions/qa-approved-20261220-2100-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-2030",
+      "entryCommit": "aaa9137ff475238ebe2d3dc95c52397090c62ebd",
+      "questionCommit": "780dbc6e5fa2482180874f1c1bfe5dc4d2d5596b",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2100-04.json",
+        "editorial/questions/qa-approved-20261220-2100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "set-down only:practical-use",
+      "batch": "20261220-1900",
+      "questionId": "set-down-only-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "停靠讓現有乘客下車，不讓站上等車的人上車，和完全不停靠有別。"
+    },
+    {
+      "senseId": "wave on:signal-to-keep-moving",
+      "batch": "20261220-1900",
+      "questionId": "wave-on-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已審 wave through 說的是查驗關口放行；本題改用跑步與散步續行，只教手勢示意繼續走，不設定關口、許可或查驗。"
+    },
+    {
+      "senseId": "hail and ride:practical-use",
+      "batch": "20261220-1900",
+      "questionId": "hail-and-ride-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "修正原先只教上車的缺漏：指定路段無固定停靠點，允許乘客示意上下車，另補原創下車例句。"
+    },
+    {
+      "senseId": "let it ring out:practical-use",
+      "batch": "20261220-1900",
+      "questionId": "let-it-ring-out-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不接也不按拒接或靜音，讓電話響到停止；不是在描述聲音響徹某處。"
+    },
+    {
+      "senseId": "keypad tone:practical-use",
+      "batch": "20261220-1900",
+      "questionId": "keypad-tone-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "只在按鍵時發出聲音，區別撥號、忙線或來電鈴聲。"
+    },
+    {
+      "senseId": "carpet time:practical-use",
+      "batch": "20261220-1900",
+      "questionId": "carpet-time-20261220-1900",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "全班到地毯上集合的時段，不規定要坐成圓形；繁中用語清楚，不替映射過的詞另開卡。"
+    },
+    {
+      "senseId": "coin slide:community-use",
+      "batch": "20261220-1930",
+      "questionId": "coin-slide-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "整個裝幣滑盤往裡推，不等於將硬幣投進固定孔。"
+    },
+    {
+      "senseId": "cool-down cycle:community-use",
+      "batch": "20261220-1930",
+      "questionId": "cool-down-cycle-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "烘衣停止加熱後仍有一段降溫行程，不是漂洗或預約啟動。"
+    },
+    {
+      "senseId": "tailor's clapper:community-use",
+      "batch": "20261220-1930",
+      "questionId": "tailors-clapper-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是壓住剛燙過布料的木製工具，保留英語職人語域，沒有添加操作流程。"
+    },
+    {
+      "senseId": "two-tier cycle rack:community-use",
+      "batch": "20261220-1930",
+      "questionId": "two-tier-cycle-rack-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "上下兩層分開停放，不是地面交錯或只有遮雨棚。"
+    },
+    {
+      "senseId": "bicycle valet:community-use",
+      "batch": "20261220-1930",
+      "questionId": "bicycle-valet-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有工作人員把同一台車交還原主，不是自助停車、借車或修車。"
+    },
+    {
+      "senseId": "cycle hangar:community-use",
+      "batch": "20261220-1930",
+      "questionId": "cycle-hangar-20261220-1930",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小型有門、可上鎖且由多人共用的保管設施，和單一車架不同。"
+    },
+    {
+      "senseId": "wonky veg:public-life",
+      "batch": "20261220-2000",
+      "questionId": "wonky-veg-20261220-2000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式賣場用語，形狀或大小不規整；不等於腐壞或有機，不承諾安全。"
+    },
+    {
+      "senseId": "amplified handset:louder-phone-receiver",
+      "batch": "20261220-2030",
+      "questionId": "amplified-handset-20261220-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "放大話筒耳邊收到的通話聲，不是提升鈴聲、麥克風或房間音量。"
+    },
+    {
+      "senseId": "announce calls:spoken-caller-identification",
+      "batch": "20261220-2030",
+      "questionId": "announce-calls-20261220-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "接聽前口頭播報來電資訊，不等於顯示號碼或播放語音留言。"
+    },
+    {
+      "senseId": "warm transfer:announced-call-handoff",
+      "batch": "20261220-2030",
+      "questionId": "warm-transfer-20261220-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一通電話轉接前，先聯繫接手的人並說明；沒有把它教成回電或留言。"
+    },
+    {
+      "senseId": "cold transfer:unannounced-call-handoff",
+      "batch": "20261220-2030",
+      "questionId": "cold-transfer-20261220-2030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一通來電直接轉給接手的人，沒有事先聯繫或交代；不表示拒絕接聽。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-2000",
+      "senseId": "shop-soiled:public-life",
+      "reason": "19:14 詞庫草稿的獨立形容詞缺少可核准的確切來源，未進詞庫候選，也未撰題。不宣稱開放來源查無此詞或以變體繞過來源要求。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-20T21:00:00Z",
+    "strictCutoffUtc": "2026-12-20T21:00:00Z",
+    "refs": 1211,
+    "orderedRefSha256": "482db96a0eac5753aafbdceec88e2ac319977c121e39580a7cd138157efc56f5",
+    "priorApprovedPacks": 788,
+    "pinnedBanks": 6
+  },
+  "intake": 17,
+  "accepted": 17,
+  "hold": 0,
+  "amended": 17,
+  "tiers": {
+    "intermediate": 8,
+    "advanced": 8,
+    "beginner": 1
+  },
+  "lexicalCrossChecks": {
+    "hail and ride": "UK Department for Transport official terminology covers both passenger indications to join and leave during the designated section; https://www.gov.uk/government/publications/providing-accessible-information-onboard-local-bus-and-coach-services/providing-accessible-information-onboard-local-bus-and-coach-services#hail-and-ride-sections-on-services . Language context only, not local route or law guidance. Added an original alighting example so it does not teach boarding alone.",
+    "wonky veg": "Morrisons’ own retail category validates irregular shape or size, https://groceries.morrisons.com/categories/fruit-veg/wonky-fruit-veg/wonky-veg/184016 ; Tesco's sustainability page confirms misshapen produce context, https://www.tescoplc.com/sustainability/planet/food-waste/working-with-suppliers . Examples, translations and feedback are original; term does not independently establish spoilage, freshness or certification.",
+    "warm and cold transfer": "Cisco's own device documentation contrasts a blind transfer with speaking privately to the colleague first; https://help.webex.com/en-us/article/dm47scb/Configure-features-for-the-Cisco-IP-6800-and-7800-Series-phones . No operational instructions included, only general vocabulary distinction; other vendors use synonyms.",
+    "announce calls": "Apple's original user guide corroborates spoken caller identification, https://support.apple.com/en-lamr/guide/iphone/iph838fd6fd4/ios . Examples/slugs remain device-neutral, no guarantee a withheld number is read.",
+    "wave on": "Historical card:ask-to-see-identification-to-check-age material (QA-approved 20261214-0300-0230) teaches wave through as passing an ID checkpoint without being checked. This pair removes both entrance and authorization contexts; focuses on continuing movement after a pause on an already accessible route. Similar words are not treated as interchangeable."
+  },
+  "totals": {
+    "senses": 26693,
+    "heads": 23570,
+    "questions": 53874
+  }
+}

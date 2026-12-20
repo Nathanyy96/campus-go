@@ -1,0 +1,130 @@
+[
+  {
+    "id": "amplified-handset-20261220-2030",
+    "senseId": "amplified handset:louder-phone-receiver",
+    "meaning": {
+      "sentence": "The demo phone's earpiece made the person at the other end sound louder, without changing the ring or the sound sent back. This phone uses the ___.",
+      "translation": "展示用電話的聽筒可以把對方的聲音放大，但不影響鈴聲，也不會放大自己傳給對方的聲音。這支電話用的是增音話筒。",
+      "reason": "louder ringer（較大聲的鈴聲）：鈴聲提醒有人來電，不是讓接通後的對話變大聲；boosted microphone（有增音功能的麥克風）：放大自己說話的聲音會改變送給對方的音量，題目說的是自己聽到的音量；speakerphone（免持擴音電話）：這個配件在手上靠近耳朵用，不是把聲音播給整間房間聽。"
+    },
+    "cloze": {
+      "sentence": "When the person on the other end spoke too softly, Mel asked to try the ___ so their voice would sound louder at her ear without being played aloud in the room.",
+      "translation": "電話那頭的人說話太小聲，梅爾想改用可放大通話音量的話筒。這樣貼著耳朵就能聽清楚，不用把聲音播給整個房間的人聽。",
+      "reason": "louder ringer（較大聲的鈴聲）：通話已經接通，現在要放大的是對方說話的聲音，不是來電鈴聲；boosted microphone（有增音功能的麥克風）：梅爾想讓自己聽得大聲一點，不是把自己的聲音放大後傳給對方；speakerphone（免持擴音電話）：她特別要在耳邊聽，不是用擴音把對話播出來。"
+    },
+    "other": [
+      [
+        "louder ringer",
+        "較大聲的鈴聲"
+      ],
+      [
+        "boosted microphone",
+        "有增音功能的麥克風"
+      ],
+      [
+        "speakerphone",
+        "免持擴音電話"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aaa9137ff475238ebe2d3dc95c52397090c62ebd"
+    }
+  },
+  {
+    "id": "announce-calls-20261220-2030",
+    "senseId": "announce calls:spoken-caller-identification",
+    "meaning": {
+      "sentence": "Before Sam answered, the phone read out ‘Call from Jo’ with no caller name shown on the screen. Sam had set it to ___.",
+      "translation": "山姆還沒接電話，手機就念出「喬來電」，螢幕上沒有顯示名字。山姆設定了語音播報來電。",
+      "reason": "raise the ring volume（調大鈴聲）：這裡念出的是打電話的人，不是調大一般鈴聲；display caller ID（顯示來電資訊）：手機在接起前就念出名字，不只是把名字顯示在畫面上；play a voicemail（播放語音留言）：這是報出有誰打來，不是播放對方事後留的語音留言。"
+    },
+    "cloze": {
+      "sentence": "Ari asked the trainer how to make the device ___ so it would read out the number of a caller he hadn't saved, before he picked up.",
+      "translation": "阿里問講師怎麼設定語音播報來電，讓手機在他接聽前，就念出沒存進聯絡人名單的來電號碼。",
+      "reason": "raise the ring volume（調大鈴聲）：把鈴聲調大仍不會念出號碼；display caller ID（顯示來電資訊）：阿里要聽到號碼，不是只想在螢幕上看到；play a voicemail（播放語音留言）：電話還沒接起來，裝置先念的是號碼，不是事後播放留言。"
+    },
+    "other": [
+      [
+        "raise the ring volume",
+        "調大鈴聲"
+      ],
+      [
+        "display caller ID",
+        "顯示來電資訊"
+      ],
+      [
+        "play a voicemail",
+        "播放語音留言"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aaa9137ff475238ebe2d3dc95c52397090c62ebd"
+    }
+  },
+  {
+    "id": "warm-transfer-20261220-2030",
+    "senseId": "warm transfer:announced-call-handoff",
+    "meaning": {
+      "sentence": "At the repair desk, Ben reached a colleague on a separate line, explained what the caller needed, and only then connected them. The handoff was a ___.",
+      "translation": "維修櫃檯的班恩先用另一條線找到同事，說明來電者需要什麼，再把兩邊接通。這是先說明再轉接。",
+      "reason": "transfer without a briefing（不先說明就轉接）：班恩有先向接手同事說明，不是直接把電話轉過去；transfer to voicemail（轉進語音信箱）：電話沒有轉進語音信箱，而是接給同事；scheduled callback（預約稍後回電）：來電最後交由同事接聽，不是原班人員之後再回電。"
+    },
+    "cloze": {
+      "sentence": "The rentals agent arranged a ___: before connecting Tia to the keys desk, he told the colleague taking the call which booking she was asking about.",
+      "translation": "租借櫃檯人員先告訴接手的同事蒂雅想問哪筆預訂，再把她的來電轉給負責鑰匙的同事。",
+      "reason": "transfer without a briefing（不先說明就轉接）：鑰匙櫃檯先知道預訂的事，並不是毫無說明就收到電話；transfer to voicemail（轉進語音信箱）：蒂雅被接到另一個櫃檯，不是留言給語音信箱；scheduled callback（預約稍後回電）：租借人員把這通電話直接交接給另一個櫃檯，不是約好稍後回電。"
+    },
+    "other": [
+      [
+        "transfer without a briefing",
+        "不先說明就轉接"
+      ],
+      [
+        "transfer to voicemail",
+        "轉進語音信箱"
+      ],
+      [
+        "scheduled callback",
+        "預約稍後回電"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aaa9137ff475238ebe2d3dc95c52397090c62ebd"
+    }
+  },
+  {
+    "id": "cold-transfer-20261220-2030",
+    "senseId": "cold transfer:unannounced-call-handoff",
+    "meaning": {
+      "sentence": "In the guest-services training call, the first agent connected Mia straight to another desk without first contacting that desk. That was a ___.",
+      "translation": "在客服訓練的模擬電話裡，第一位人員沒先聯絡另一個櫃檯，就把米雅直接轉過去。這是未先說明就轉接。",
+      "reason": "transfer after a briefing（先說明再轉接）：題目說第一位人員沒先聯絡接手櫃檯，更沒有先說明；transfer to voicemail（轉進語音信箱）：米雅被轉到另一個櫃檯，不是轉給語音信箱留言；scheduled callback（預約稍後回電）：她原本這通電話就被轉過去，不是另外再打給她。"
+    },
+    "cloze": {
+      "sentence": "The event office logged the handoff as a ___: the call landed at the box office with no conversation or message from the first agent to prepare the new recipient.",
+      "translation": "活動辦公室把這通電話記為直接轉接：售票處的同事接起電話前，第一位接聽的人沒有先聯絡對方，也沒有留訊息交代情況。",
+      "reason": "transfer after a briefing（先說明再轉接）：售票處沒有事先收到口頭或書面的說明；transfer to voicemail（轉進語音信箱）：接到電話的是售票處人員，不是語音信箱；scheduled callback（預約稍後回電）：原本那通電話已經接通到售票處，沒安排之後另外回電。"
+    },
+    "other": [
+      [
+        "transfer after a briefing",
+        "先說明再轉接"
+      ],
+      [
+        "transfer to voicemail",
+        "轉進語音信箱"
+      ],
+      [
+        "scheduled callback",
+        "預約稍後回電"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "aaa9137ff475238ebe2d3dc95c52397090c62ebd"
+    }
+  }
+]
