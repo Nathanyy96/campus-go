@@ -1,0 +1,386 @@
+[
+  {
+    "word": "comment-only access",
+    "id": "comment-only access:document-interfaces",
+    "kind": "phrase",
+    "level": 5,
+    "pos": "名詞片語",
+    "zh": "僅能留言的權限；可以留下意見，但不能直接改動共享文件的內文",
+    "pattern": "give someone comment-only access",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I have comment-only access.",
+        "我的權限只有留言。"
+      ],
+      [
+        "We gave the workshop group comment-only access so they could flag unclear instructions without changing the handout itself.",
+        "我們只開放工作坊的成員留言，這樣他們可以指出講義裡不清楚的說明，又不會改到講義本身。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "link expiration",
+    "id": "link expiration:document-interfaces",
+    "kind": "phrase",
+    "level": 7,
+    "pos": "名詞片語",
+    "zh": "連結到期設定；為分享連結設定一個時間，過了就無法再用該連結存取",
+    "pattern": "set link expiration for + 時間",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I set link expiration for Friday.",
+        "我把連結設定成星期五到期。"
+      ],
+      [
+        "The organizer used link expiration so the temporary file link would no longer work once the workshop ended.",
+        "主辦人設定了連結的到期時間，讓這份暫時開放的檔案連結在工作坊結束後就不能再用。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "named version",
+    "id": "named version:document-interfaces",
+    "kind": "phrase",
+    "level": 5,
+    "pos": "名詞片語",
+    "zh": "已命名版本；在版本記錄中加上名稱，方便日後找回那個狀態",
+    "pattern": "save a named version",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "The draft is a named version.",
+        "這份草稿是有命名的版本。"
+      ],
+      [
+        "We saved a named version called ‘Before layout’ so we could easily find the earlier text after changing the page design.",
+        "我們把一個版本命名為「排版前」，改完版面後還是很容易找到之前的文字。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "resolve a comment",
+    "id": "resolve a comment:document-interfaces",
+    "kind": "phrase",
+    "level": 5,
+    "pos": "動詞片語",
+    "zh": "將留言標為已處理；把已答覆或已採納的意見移出待處理的留言列表",
+    "pattern": "resolve a comment after making a change",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "You can resolve a comment after replying.",
+        "回覆後就可以把留言標成已處理。"
+      ],
+      [
+        "I went back to resolve a comment about the date after confirming that the revised handout showed the right day.",
+        "我確認改過的講義寫的是正確日期後，就回去把那則關於日期的留言標為已處理。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "jump to page",
+    "id": "jump to page:document-interfaces",
+    "kind": "phrase",
+    "level": 4,
+    "pos": "介面用語",
+    "zh": "跳到指定頁；在文件檢視中，不必一頁一頁翻就能前往某一頁",
+    "pattern": "use ‘jump to page’ to reach + 頁碼",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I used ‘jump to page’ to find page twelve.",
+        "我用「跳到指定頁」找到第十二頁。"
+      ],
+      [
+        "Instead of dragging the scroll bar through the whole manual, Eva used ‘jump to page’ and entered the number from the index.",
+        "伊娃沒有拖著捲軸把整本手冊翻過去，而是用「跳到指定頁」輸入索引上的頁碼。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "close without saving",
+    "id": "close without saving:document-interfaces",
+    "kind": "phrase",
+    "level": 4,
+    "pos": "動詞片語",
+    "zh": "不儲存就關閉；關閉檔案時，不保留這次尚未儲存的修改",
+    "pattern": "choose to close without saving",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I chose to close without saving.",
+        "我選擇不儲存就關閉。"
+      ],
+      [
+        "The colors in the test copy looked wrong, so I decided to close without saving and keep the original file unchanged.",
+        "測試用副本的顏色看起來不對，我決定不儲存就關閉，讓原來的檔案維持原樣。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "mirror margins",
+    "id": "mirror margins:document-interfaces",
+    "kind": "phrase",
+    "level": 8,
+    "pos": "名詞片語",
+    "zh": "鏡像頁邊距；對開頁的內側留白彼此一致，外側也一致，左右頁的內外位置對調",
+    "pattern": "use mirror margins for facing pages",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "We used mirror margins for the booklet.",
+        "我們在小冊子上用了鏡像頁邊距。"
+      ],
+      [
+        "With mirror margins, the extra space for the binding moved from the right edge of one page to the left edge of the next.",
+        "使用鏡像頁邊距後，前一頁在右邊為裝訂多留的空間，到了下一頁就換到左邊。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "section break",
+    "id": "section break:document-interfaces",
+    "kind": "phrase",
+    "level": 6,
+    "pos": "名詞片語",
+    "zh": "分節符號；把文件分成兩節，讓不同節能用各自的版面或頁碼設定",
+    "pattern": "insert a section break before + 章節",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "Add a section break before the appendix.",
+        "在附錄前插入分節符號。"
+      ],
+      [
+        "We inserted a section break so the wide chart could go on a landscape page without changing the orientation of the rest of the report.",
+        "我們插入分節符號，讓寬圖表可以放在橫向頁面，不必更改報告其他頁面的方向。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "keep with next",
+    "id": "keep with next:document-interfaces",
+    "kind": "phrase",
+    "level": 8,
+    "pos": "介面用語",
+    "zh": "與下一段同頁；段落排版選項，避免這一段落在頁尾、下一段卻被移到下一頁",
+    "pattern": "apply ‘keep with next’ to a heading",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I turned on ‘keep with next’ for the heading.",
+        "我把標題設成「與下一段同頁」。"
+      ],
+      [
+        "The ‘keep with next’ setting kept the recipe title with its first paragraph rather than leaving the title alone at the bottom of a page.",
+        "「與下一段同頁」讓食譜的標題和第一段留在同一頁，不會只剩標題孤零零地掛在頁尾。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "match case",
+    "id": "match case:document-interfaces",
+    "kind": "phrase",
+    "level": 5,
+    "pos": "介面用語",
+    "zh": "區分大小寫；搜尋時，要連英文字母的大小寫都和輸入內容相同才算符合",
+    "pattern": "turn on ‘match case’",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I turned on ‘match case.’",
+        "我開啟了「區分大小寫」。"
+      ],
+      [
+        "With ‘match case’ selected, my search for the name May did not highlight the lowercase word may.",
+        "選了「區分大小寫」之後，我搜尋人名 May 時，小寫的 may 就不會被標示出來。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "find whole words",
+    "id": "find whole words:document-interfaces",
+    "kind": "phrase",
+    "level": 6,
+    "pos": "介面用語",
+    "zh": "只搜尋完整單字；不把查詢字意外出現在另一個較長單字中的部分算作結果",
+    "pattern": "use ‘find whole words’ to search for + 單字",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I selected ‘find whole words.’",
+        "我選了「只搜尋完整單字」。"
+      ],
+      [
+        "I searched for cat with ‘find whole words’ turned on, so my results excluded words such as catch or catfish.",
+        "我搜尋 cat 時開啟「只搜尋完整單字」，因此結果不會包含 catch 或 catfish 這類較長的字。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "repeat header row",
+    "id": "repeat header row:document-interfaces",
+    "kind": "phrase",
+    "level": 6,
+    "pos": "介面用語",
+    "zh": "重複表格標題列；讓跨頁表格在後續頁面也顯示相同的欄位名稱",
+    "pattern": "use ‘repeat header row’ on a multipage table",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I turned on ‘repeat header row.’",
+        "我開啟了「重複表格標題列」。"
+      ],
+      [
+        "I applied ‘repeat header row’ so anyone starting on page three could still tell which column showed the totals.",
+        "我設定了「重複表格標題列」，就算有人從第三頁開始看，也能知道哪一欄是合計。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "outdent a bullet",
+    "id": "outdent a bullet:document-interfaces",
+    "kind": "phrase",
+    "level": 7,
+    "pos": "動詞片語",
+    "zh": "把項目符號往外移一層；減少清單某一項的縮排，而不必刪除這一項",
+    "pattern": "outdent a bullet by one level",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "Could you outdent a bullet here?",
+        "可以把這裡的一個項目往外移一層嗎？"
+      ],
+      [
+        "I had to outdent a bullet to show that ‘Costs’ belonged beside ‘Dates,’ not underneath it.",
+        "我得把「費用」的項目符號往外移一層，顯示它和「日期」並列，不是「日期」的子項目。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "restart numbering",
+    "id": "restart numbering:document-interfaces",
+    "kind": "phrase",
+    "level": 6,
+    "pos": "動詞片語",
+    "zh": "重新編號；讓清單重新從指定號碼開始，通常從 1 開始",
+    "pattern": "restart numbering at one",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "I need to restart numbering here.",
+        "我需要從這裡重新編號。"
+      ],
+      [
+        "The second set of instructions was unrelated to the first, so I chose to restart numbering at one.",
+        "第二組說明跟第一組無關，所以我選擇重新從 1 開始編號。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "split a cell",
+    "id": "split a cell:document-interfaces",
+    "kind": "phrase",
+    "level": 5,
+    "pos": "動詞片語",
+    "zh": "分割儲存格；把表格中原本的一個格子拆成多個格子",
+    "pattern": "split a cell into two columns",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "Can I split a cell in this table?",
+        "這張表裡的儲存格可以分割嗎？"
+      ],
+      [
+        "We needed separate spaces for the day and month, so we chose to split a cell into two side-by-side cells.",
+        "我們需要分開填日和月，所以把一個儲存格分成左右並排的兩格。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  },
+  {
+    "word": "sync pending",
+    "id": "sync pending:document-interfaces",
+    "kind": "phrase",
+    "level": 6,
+    "pos": "介面用語",
+    "zh": "等待同步；畫面上表示本機與線上版本的變更還沒同步完成",
+    "pattern": "the file still shows ‘sync pending’",
+    "register": "一般",
+    "studyExamples": [
+      [
+        "The file still shows ‘sync pending.’",
+        "檔案還顯示「等待同步」。"
+      ],
+      [
+        "While the laptop was reconnecting, ‘sync pending’ stayed beside the document name and disappeared once the changes had synced.",
+        "筆電重新連線時，文件名稱旁一直顯示「等待同步」；變更同步完成後，文字就消失了。"
+      ]
+    ],
+    "provenance": {
+      "selection": "Campus English original",
+      "examples": "Campus English original"
+    }
+  }
+]
