@@ -1,0 +1,294 @@
+{
+  "base": "e457862c3cad1e3fe0adbe76a8ba0c36bf6ddacb",
+  "freeze": "2026-12-20T07:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-0500",
+      "entryCommit": "7887ea3b9b8e101beda4c5f010dd116c46c37b47",
+      "questionCommit": "3befe5aeedf9e0985eccc6712cd55021e124afb1",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0700-01.json",
+        "editorial/questions/qa-approved-20261220-0700-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-0530",
+      "entryCommit": "29d5a39e25eda2be4705bd75cede38d961572756",
+      "questionCommit": "c0f6469f5f54ed26577211c15538faee816923b9",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0700-02.json",
+        "editorial/questions/qa-approved-20261220-0700-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-0600",
+      "entryCommit": "d9ec665d01139dabedce3a049f5b0e9ab316713b",
+      "questionCommit": "87d4bbc8ae4fdc2d9167e835dd1758a561f96b89",
+      "intake": 11,
+      "accepted": 11,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0700-03.json",
+        "editorial/questions/qa-approved-20261220-0700-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-0630",
+      "entryCommit": "87f48828a513c75edadfbf9de6d468bdbfdc7f74",
+      "questionCommit": "3418e5ac0fe2f4f943443f567d6133c0d69fe5a3",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0700-04.json",
+        "editorial/questions/qa-approved-20261220-0700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "real photo postcard:paper-goods",
+      "batch": "20261220-0500",
+      "questionId": "real-photo-postcard-20261220-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "相紙沖印且本身具明信片格式，與油墨複製、手繪、一般相片不同；澄清感光過程用語。"
+    },
+    {
+      "senseId": "divided back:paper-goods",
+      "batch": "20261220-0500",
+      "questionId": "divided-back-20261220-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩區同在背面，寫留言及收件地址；避免 one side 與 other 被理解成正反面。"
+    },
+    {
+      "senseId": "postcard swap:paper-goods",
+      "batch": "20261220-0500",
+      "questionId": "postcard-swap-20261220-0500",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "參加者換明信片，不販售、不只展出、不評選；兩個雙語例句及兩題都能成立。"
+    },
+    {
+      "senseId": "money envelope:paper-goods",
+      "batch": "20261220-0500",
+      "questionId": "money-envelope-20261220-0500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "專門裝現金賀禮且有封口，不泛指任何可以夾鈔票的賀卡；統一釋義與臺灣用語。"
+    },
+    {
+      "senseId": "bed runner:bedding",
+      "batch": "20261220-0530",
+      "questionId": "bed-runner-20261220-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "裝飾布條橫鋪床尾，不是垂在床架邊、包住床墊或套住被子；潤飾實物動詞。"
+    },
+    {
+      "senseId": "wedge pillow:bedding",
+      "batch": "20261220-0530",
+      "questionId": "wedge-pillow-20261220-0530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一端厚一端薄、有寬斜面，明確不同於平面和圓柱或 U 形，不引申療效；靠墊翻譯更準確。"
+    },
+    {
+      "senseId": "push shot:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "push-shot-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌球低而帶下旋的搓球，不是上旋、扣殺或高吊。"
+    },
+    {
+      "senseId": "net kill:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "net-kill-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "羽球近網將球快速往下撲，不是挑高、長發球或高遠球。"
+    },
+    {
+      "senseId": "boast shot:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "boast-shot-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "壁球先借側牆再碰前牆，明示牆面順序及回合；不是直擊前牆或本題所指發球。 釋義不排除較少見的後牆變化；兩題皆考常見的側牆路線。"
+    },
+    {
+      "senseId": "edge guard tape:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "edge-guard-tape-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外緣的自黏護邊膠帶，與握把、拍面保護配件分開。"
+    },
+    {
+      "senseId": "paddle face:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "paddle-face-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "匹克球拍的平面擊球區，不是握把、拍邊或腕帶；用拍面自然表述。"
+    },
+    {
+      "senseId": "third shot drop:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "third-shot-drop-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "發球方接回第二拍後在第三拍輕放到對方網前，不是抽球、吊高或第二拍回發。 網前落點在釋義明列非截擊區。"
+    },
+    {
+      "senseId": "roll shot:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "roll-shot-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "排球柔和揮臂刷出上旋越過攔網，不是指尖推球、重扣或低手墊球。 教練資料亦包含側旋版本；保留題內上旋球，釋義不只限上旋。"
+    },
+    {
+      "senseId": "shooting sleeve:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "shooting-sleeve-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "籃球上臂至手腕長套，不是護腕、投籃手套或護膝。"
+    },
+    {
+      "senseId": "heel pass:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "heel-pass-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "足球／五人制以腳跟傳給隊友，並非以腳尖、腳內側或頭傳。"
+    },
+    {
+      "senseId": "kicking box:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "kicking-box-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "踢球賽本壘旁的明示站立區，非投球位置、休息椅或單條界線。"
+    },
+    {
+      "senseId": "shuffleboard wax:recreational-sports",
+      "batch": "20261220-0600",
+      "questionId": "shuffleboard-wax-20261220-0600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "桌上沙狐球用可撒的蠟粉幫圓盤滑行；不可數用 some，不是止滑、消毒或畫線。"
+    },
+    {
+      "senseId": "catch someone at a bad time:everyday-exchanges",
+      "batch": "20261220-0630",
+      "questionId": "catch-someone-at-a-bad-time-20261220-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Finding person at inconvenient time vs wasting time, running out of own time, or making others wait."
+    },
+    {
+      "senseId": "any chance you could:everyday-exchanges",
+      "batch": "20261220-0630",
+      "questionId": "any-chance-you-could-20261220-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Informal polite request for listener action; not speaker asking permission, stating demand, reproach or prohibition."
+    },
+    {
+      "senseId": "two-finger tap:everyday-exchanges",
+      "batch": "20261220-0630",
+      "questionId": "two-finger-tap-20261220-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Two simultaneous brief touches without sliding/hold/repeat, no universal gesture binding."
+    },
+    {
+      "senseId": "make it a small:everyday-exchanges",
+      "batch": "20261220-0630",
+      "questionId": "make-it-a-small-20261220-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Choose or change to smallest size, not quantity, takeout or larger size."
+    },
+    {
+      "senseId": "look at the time:everyday-exchanges",
+      "batch": "20261220-0630",
+      "questionId": "look-at-the-time-20261220-0630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Exclamation on sudden time awareness, not a time question, reassurance or instruction to slow down."
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-0500",
+      "term": "belly band",
+      "senseId": "belly band:paper-goods",
+      "reason": "裹住紙品的紙帶在較早的 paper band 郵寄包裝義項已教過，不另外重收。"
+    },
+    {
+      "batch": "20261220-0600",
+      "term": "shuttle skirt",
+      "senseId": "shuttle skirt:recreational-sports",
+      "reason": "既有羽毛球語境題已用 skirt／球裙教到同一部位。"
+    },
+    {
+      "batch": "20261220-0630",
+      "term": "whatever works for you",
+      "senseId": "whatever works for you:everyday-exchanges",
+      "reason": "兩個選項皆可、由對方決定的語境已由 up to you 教過。"
+    },
+    {
+      "batch": "20261220-0630",
+      "term": "come down hard",
+      "senseId": "come down hard:everyday-exchanges",
+      "reason": "雨勢很大的口語已由 pour down 和 raining cats and dogs 等既有材料教過。"
+    }
+  ],
+  "intake": 22,
+  "accepted": 22,
+  "hold": 0,
+  "amended": 21,
+  "tiers": {
+    "advanced": 7,
+    "intermediate": 10,
+    "beginner": 5
+  },
+  "lexicalCrossChecks": [
+    {
+      "term": "boast shot",
+      "source": "https://engsquash.accelerate.sport/es_blog_articles/coaching-the-boast/",
+      "use": "核對側牆球路；例句與題幹為原創"
+    },
+    {
+      "term": "roll shot",
+      "source": "https://usavolleyball.org/resource/the-lost-art-of-shot-making-giving-hitters-additional-tools-for-terminating-the-ball/",
+      "use": "核對上旋是常見而非唯一變化；不採用來源例句"
+    },
+    {
+      "term": "third shot drop",
+      "source": "https://usapickleball.org/pickleball-skills/level-three/basics-of-the-third-shot-drop/",
+      "use": "核對第三拍與對方非截擊區；不採用來源例句"
+    },
+    {
+      "term": "push shot",
+      "source": "https://www.ittf.com/2019/12/14/dragon-roars-masterclass-secures-final-place/",
+      "use": "核對桌球推搓技術可帶下旋；非授權詞庫匯入"
+    }
+  ],
+  "totals": {
+    "senses": 26520,
+    "heads": 23397,
+    "questions": 53528
+  }
+}
