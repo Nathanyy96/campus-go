@@ -1,0 +1,514 @@
+[
+  {
+    "id": "comment-only-access-20261220-0830",
+    "senseId": "comment-only access:document-interfaces",
+    "meaning": {
+      "sentence": "The reviewer could attach notes to individual sentences but could not change the text itself because she had ___.",
+      "translation": "審稿人可以在各句加留言，卻不能直接改內文，因為她只有留言權限。",
+      "reason": "view-only access（僅能檢視的權限）：這不讓人加留言；full editing access（完整編輯權限）：她不能直接改內文；ownership rights（擁有者權限）：審稿人不能管理整份檔案"
+    },
+    "cloze": {
+      "sentence": "I wanted the club members to flag errors without rewriting the minutes, so I gave them ___.",
+      "translation": "我想請社團成員指出會議紀錄裡的錯誤，但不讓他們直接改寫，所以只開放留言。",
+      "reason": "view-only access（僅能檢視的權限）：成員需要能加留言；full editing access（完整編輯權限）：題目明說不能改寫；ownership rights（擁有者權限）：這只是讓成員回饋，不是交出所有權"
+    },
+    "other": [
+      [
+        "view-only access",
+        "僅能檢視的權限"
+      ],
+      [
+        "full editing access",
+        "完整編輯權限"
+      ],
+      [
+        "ownership rights",
+        "擁有者權限"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "link-expiration-20261220-0830",
+    "senseId": "link expiration:document-interfaces",
+    "meaning": {
+      "sentence": "The sharing panel calls the cutoff after which the same URL stops opening the file ___.",
+      "translation": "分享面板把這個網址不再能開啟檔案的截止設定稱為「連結到期設定」。",
+      "reason": "file deletion（刪除檔案）：到期的是網址，不是檔案消失；password reset（重設密碼）：題目不需要更新密碼就會使網址失效；storage limit（儲存空間上限）：題目問的是時間，不是容量"
+    },
+    "cloze": {
+      "sentence": "Maya set ___ for Friday night so the workshop URL would stop admitting visitors then.",
+      "translation": "瑪雅把分享連結的到期時間設在星期五晚上，這個工作坊網址之後就不能再讓訪客進入。",
+      "reason": "file deletion（刪除檔案）：瑪雅只要網址失效，不是刪掉內容；password reset（重設密碼）：她設定的是網址何時失效，不是改密碼；storage limit（儲存空間上限）：她選的是星期五晚上，不是容量上限"
+    },
+    "other": [
+      [
+        "file deletion",
+        "刪除檔案"
+      ],
+      [
+        "password reset",
+        "重設密碼"
+      ],
+      [
+        "storage limit",
+        "儲存空間上限"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "named-version-20261220-0830",
+    "senseId": "named version:document-interfaces",
+    "meaning": {
+      "sentence": "Giving Friday's draft a title in the file history created a ___, leaving the document's main title unchanged.",
+      "translation": "替星期五的草稿在版本記錄裡取名，就建立了一個已命名版本，文件本身的標題沒有變。",
+      "reason": "file shortcut（檔案捷徑）：題目在版本記錄裡為特定版本取名，不是建捷徑；new folder（新資料夾）：取名字的不是用來放檔案的資料夾；blank template（空白範本）：星期五的草稿已有內文，不是空白範本"
+    },
+    "cloze": {
+      "sentence": "Tara found the old introduction in the ___ labeled ‘Before the rewrite’ in the history panel.",
+      "translation": "塔拉在版本記錄面板找到名稱是「改寫前」的版本，從裡面找回原本的開場。",
+      "reason": "file shortcut（檔案捷徑）：她從歷史版本找舊段落，不是從捷徑開目前的檔案；new folder（新資料夾）：舊開場在文件的歷史版本，不在另一個資料夾；blank template（空白範本）：她找到的是有舊開場的版本，不會是空白範本"
+    },
+    "other": [
+      [
+        "file shortcut",
+        "檔案捷徑"
+      ],
+      [
+        "new folder",
+        "新資料夾"
+      ],
+      [
+        "blank template",
+        "空白範本"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "resolve-a-comment-20261220-0830",
+    "senseId": "resolve a comment:document-interfaces",
+    "meaning": {
+      "sentence": "Once a suggestion has been addressed, you can ___ to remove its thread from the open list while keeping a record of it.",
+      "translation": "處理完建議後，可以把留言標為已處理，讓它不再出現在待處理列表，同時保留紀錄。",
+      "reason": "delete a comment（刪除留言）：題目要求保留紀錄，不是刪掉；add a comment（新增留言）：要移出的是已處理的留言，不是加新留言；edit a comment（編輯留言）：要改的是處理狀態，不是留言文字"
+    },
+    "cloze": {
+      "sentence": "After correcting the date that Lee had flagged, Omar chose to ___ so the thread would leave the open list but stay in the record.",
+      "translation": "奧馬爾改好李指出的日期後，就把那則留言標為已處理。這樣待處理列表就不再顯示這串留言，也還找得到紀錄。",
+      "reason": "delete a comment（刪除留言）：題目還要留存這串留言的紀錄，不能刪掉；add a comment（新增留言）：日期是現有留言指出的，不必再開一則；edit a comment（編輯留言）：奧馬爾已修改文件內日期，不是在改李的留言文字"
+    },
+    "other": [
+      [
+        "delete a comment",
+        "刪除留言"
+      ],
+      [
+        "add a comment",
+        "新增留言"
+      ],
+      [
+        "edit a comment",
+        "編輯留言"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "jump-to-page-20261220-0830",
+    "senseId": "jump to page:document-interfaces",
+    "meaning": {
+      "sentence": "In this viewer, ___ lets you type a page number and go there directly rather than pressing Next many times.",
+      "translation": "這個文件檢視器的「跳到指定頁」功能可以輸入頁碼直接前往，不用一直按下一頁。",
+      "reason": "print current page（列印目前頁面）：題目是改變畫面目前顯示的頁面，不是印出來；zoom in（放大）：放大不會跳到輸入的頁碼；find text（搜尋文字）：輸入的是目的頁碼，不是要找的內文"
+    },
+    "cloze": {
+      "sentence": "I needed the chart on page 82, so I used ___ and entered 82 instead of scrolling through the whole booklet.",
+      "translation": "我想看第 82 頁的圖表，就用「跳到指定頁」輸入 82，不必把整本冊子滑一遍。",
+      "reason": "print current page（列印目前頁面）：我要直接前往第 82 頁，不是把目前看到的頁面印出來；zoom in（放大）：我輸入 82 是指定頁數，不是在放大圖表；find text（搜尋文字）：要前往第 82 頁，不是在內文找數字 82"
+    },
+    "other": [
+      [
+        "print current page",
+        "列印目前頁面"
+      ],
+      [
+        "zoom in",
+        "放大"
+      ],
+      [
+        "find text",
+        "搜尋文字"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "close-without-saving-20261220-0830",
+    "senseId": "close without saving:document-interfaces",
+    "meaning": {
+      "sentence": "The editor asks whether to ___. If you choose this, the file closes and today's unsaved edits are discarded.",
+      "translation": "編輯器詢問是否「不儲存就關閉」。選這個，檔案會關上，今天還沒存的修改也不會留下。",
+      "reason": "save and close（儲存後關閉）：題目明說未存修改會捨棄；open a copy（開啟副本）：對話框是要關閉目前檔案，不是另開副本；close the help panel（關閉說明面板）：關閉的是文件，不是說明面板"
+    },
+    "cloze": {
+      "sentence": "Lian had only opened the draft to try a different ending. She preferred the original and chose to ___.",
+      "translation": "莉安打開草稿只是想試另一種結尾。她比較喜歡原版，所以選擇不儲存就關閉。",
+      "reason": "save and close（儲存後關閉）：她不想留下剛試的另一個結尾；open a copy（開啟副本）：她不需要另外開檔，只想回到原本的版本；close the help panel（關閉說明面板）：要捨棄的是草稿裡的測試修改，不是關說明面板"
+    },
+    "other": [
+      [
+        "save and close",
+        "儲存後關閉"
+      ],
+      [
+        "open a copy",
+        "開啟副本"
+      ],
+      [
+        "close the help panel",
+        "關閉說明面板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "mirror-margins-20261220-0830",
+    "senseId": "mirror margins:document-interfaces",
+    "meaning": {
+      "sentence": "With ___, the wide inside margin appears on the right of a left-hand page and on the left of a right-hand page.",
+      "translation": "使用鏡像頁邊距時，左頁的內側寬留白在右邊，右頁的內側寬留白則在左邊。",
+      "reason": "line spacing（行距）：題目描述的不是兩行字的距離；a centered title（置中的標題）：置中不會讓左右頁內側留白交替；a fixed left margin（固定的左頁邊距）：每一頁固定放左邊會讓一邊的寬留白跑到外側"
+    },
+    "cloze": {
+      "sentence": "The bound booklet needed extra space next to the fold on both facing pages, so the designer selected ___ rather than widening the same edge on every page.",
+      "translation": "裝訂的小冊子兩張對開頁都要在靠折線的一側多留點空間，所以設計師選了鏡像頁邊距，而不是每頁都加寬同一邊。",
+      "reason": "line spacing（行距）：她指定的是靠折線的頁邊留白，不是行距；a centered title（置中的標題）：題目問全冊整體留白，不是標題位置；a fixed left margin（固定的左頁邊距）：題目明說不能每頁都加寬同一側"
+    },
+    "other": [
+      [
+        "line spacing",
+        "行距"
+      ],
+      [
+        "a centered title",
+        "置中的標題"
+      ],
+      [
+        "a fixed left margin",
+        "固定的左頁邊距"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "section-break-20261220-0830",
+    "senseId": "section break:document-interfaces",
+    "meaning": {
+      "sentence": "A ___ lets the next part of the document use its own page-number format even within the same file.",
+      "translation": "分節符號能讓文件下一部分使用自己的頁碼格式，不必另開檔。",
+      "reason": "line break（換行符號）：只換行不會讓下一部分有獨立的頁碼格式；page number（頁碼）：頁碼是顯示出的數字，不是分開設定的標記；tab stop（定位停駐點）：定位停駐點控制文字在同一行的位置，不控制編號格式"
+    },
+    "cloze": {
+      "sentence": "The appendix had to be landscape while the rest stayed portrait. Jae put a ___ before it to give it a separate layout.",
+      "translation": "附錄要用橫式，其餘內容維持直式。傑就在附錄之前插入分節符號，讓附錄能單獨設定版面。",
+      "reason": "line break（換行符號）：換行不會把附錄變成獨立版面；page number（頁碼）：附錄需要改頁面方向，不是在插頁碼；tab stop（定位停駐點）：橫式和直式是整頁設定，不是行內對齊"
+    },
+    "other": [
+      [
+        "line break",
+        "換行符號"
+      ],
+      [
+        "page number",
+        "頁碼"
+      ],
+      [
+        "tab stop",
+        "定位停駐點"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "keep-with-next-20261220-0830",
+    "senseId": "keep with next:document-interfaces",
+    "meaning": {
+      "sentence": "Choose ___ so the heading follows the opening paragraph onto the next page instead of staying alone at the bottom.",
+      "translation": "選擇「與下一段同頁」，標題會跟著開頭段落移到下一頁，不會單獨留在頁尾。",
+      "reason": "center align（置中對齊）：置中只改左右位置，不會把標題和下一段綁在同頁；double spacing（雙倍行距）：調行距不能指定標題和下一段要同頁；start on a new page（從新頁開始）：只是把標題放到下一頁，並沒有把它和下一段綁在一起"
+    },
+    "cloze": {
+      "sentence": "On the handout I used ___ on a short prompt so it wouldn't be separated from the answer choices immediately beneath it.",
+      "translation": "我把講義上的簡短題幹設成「與下一段同頁」，免得它和緊接在下面的選項分到不同頁。",
+      "reason": "center align（置中對齊）：選項不能跟題幹分頁，跟左右置中無關；double spacing（雙倍行距）：題目問的是跟下一段一起排，不是增加行距；start on a new page（從新頁開始）：題幹不一定得開始於新頁，只要和接續內容同頁"
+    },
+    "other": [
+      [
+        "center align",
+        "置中對齊"
+      ],
+      [
+        "double spacing",
+        "雙倍行距"
+      ],
+      [
+        "start on a new page",
+        "從新頁開始"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "match-case-20261220-0830",
+    "senseId": "match case:document-interfaces",
+    "meaning": {
+      "sentence": "Select ___ when searching if ‘May’ should match the month name but not the lowercase word ‘may’.",
+      "translation": "如果搜尋 May 時只想找到以大寫開頭的月份，不想找到小寫 may，就選「區分大小寫」。",
+      "reason": "replace all（全部取代）：目標只是找出符合大小寫的字，沒有要更改文字；ignore punctuation（忽略標點符號）：May 跟 may 的差別是大寫，不是標點；find similar words（找相似字）：題目要求只有大小寫完全相同才算，不是找近似字"
+    },
+    "cloze": {
+      "sentence": "Only the label ‘ID’ mattered in this list, not ‘Id’ or ‘id’, so we turned on ___ before searching.",
+      "translation": "這份清單只找 ID 這個標籤，不找 Id 或 id，所以我們搜尋前先開啟「區分大小寫」。",
+      "reason": "replace all（全部取代）：題目說的是搜尋哪些標籤，不是全部換掉；ignore punctuation（忽略標點符號）：這些標籤都沒有標點，要分的是字母大小寫；find similar words（找相似字）：Id、id 雖然相似，題目正是要排除它們"
+    },
+    "other": [
+      [
+        "replace all",
+        "全部取代"
+      ],
+      [
+        "ignore punctuation",
+        "忽略標點符號"
+      ],
+      [
+        "find similar words",
+        "找相似字"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "find-whole-words-20261220-0830",
+    "senseId": "find whole words:document-interfaces",
+    "meaning": {
+      "sentence": "To find ‘art’ but not the letters inside ‘cart’, enable ___ in the search options.",
+      "translation": "要搜尋 art 這個完整單字、排除 cart 裡面的 art，就在搜尋選項開啟「只搜尋完整單字」。",
+      "reason": "match case（區分大小寫）：art 和 cart 都是小寫，大小寫設定不會排除字中片段；replace text（取代文字）：題目只想篩選搜尋結果，沒有要改文字；include suggestions（包含搜尋建議）：這裡要排除字中片段，不是加入建議"
+    },
+    "cloze": {
+      "sentence": "Pia wanted ‘port’ by itself, not ‘report’ or ‘portable’; she selected ___ before typing the query.",
+      "translation": "皮雅只找單獨出現的 port，不想找到 report 或 portable，所以輸入前先選了「只搜尋完整單字」。",
+      "reason": "match case（區分大小寫）：舉的例子都是小寫，問題在查詢字嵌進長字；replace text（取代文字）：皮雅要找字，不是把 port 換成別的字；include suggestions（包含搜尋建議）：她要限制結果為獨立單字，不是在加建議"
+    },
+    "other": [
+      [
+        "match case",
+        "區分大小寫"
+      ],
+      [
+        "replace text",
+        "取代文字"
+      ],
+      [
+        "include suggestions",
+        "包含搜尋建議"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "repeat-header-row-20261220-0830",
+    "senseId": "repeat header row:document-interfaces",
+    "meaning": {
+      "sentence": "Select ___ so the column labels appear again at the top of every page occupied by the same long table.",
+      "translation": "選擇「重複表格標題列」，同一張長表格跨到後續頁面時，各欄欄名還會顯示在每頁表格的最上方。",
+      "reason": "add a blank row（新增空白列）：空白列沒有欄位名稱，不能讓欄名重現；repeat page footer（重複頁尾）：欄名是表格每頁頂端的一列，不是頁尾內容；merge columns（合併欄位）：合併會改表格結構，不會讓欄名跨頁重現"
+    },
+    "cloze": {
+      "sentence": "Readers lost track of which numbers were prices on page two, so Dana used ___ to bring back the column labels there.",
+      "translation": "讀者到了第二頁就看不出哪些數字是價格，所以黛娜用「重複表格標題列」讓欄名在那一頁再出現。",
+      "reason": "add a blank row（新增空白列）：讀者需要欄名，不是空白列；repeat page footer（重複頁尾）：要帶回的是表格的欄名，不是頁尾；merge columns（合併欄位）：原來的欄位仍要分清，不能靠合併來看出價格欄"
+    },
+    "other": [
+      [
+        "add a blank row",
+        "新增空白列"
+      ],
+      [
+        "repeat page footer",
+        "重複頁尾"
+      ],
+      [
+        "merge columns",
+        "合併欄位"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "outdent-a-bullet-20261220-0830",
+    "senseId": "outdent a bullet:document-interfaces",
+    "meaning": {
+      "sentence": "To ___ is to move a nested bullet one level left while keeping its text in the list.",
+      "translation": "把項目符號往外移一層，就是把那個次項目往左移一級，保留它原本的文字。",
+      "reason": "indent a bullet（把項目符號往內移）：往內移會增加層級深度，不是往外移；remove a bullet（移除項目符號）：題目要保留為清單的一項，不是移除符號；bold the bullet text（把項目文字加粗）：字體加粗不會改變清單層級"
+    },
+    "cloze": {
+      "sentence": "‘Funding’ had become a subpoint of ‘Schedule’ by mistake. I needed to ___ so those two points would be on the same level.",
+      "translation": "「經費」不小心排在「時程」底下成了子項目。我得把它的項目符號往外移一層，讓兩項同級。",
+      "reason": "indent a bullet（把項目符號往內移）：經費要升回和時程同級，不是再往裡面縮；remove a bullet（移除項目符號）：經費要成為同級清單項目，仍需要有項目符號；bold the bullet text（把項目文字加粗）：這兩項是層級不對，不是粗體不夠顯眼"
+    },
+    "other": [
+      [
+        "indent a bullet",
+        "把項目符號往內移"
+      ],
+      [
+        "remove a bullet",
+        "移除項目符號"
+      ],
+      [
+        "bold the bullet text",
+        "把項目文字加粗"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "restart-numbering-20261220-0830",
+    "senseId": "restart numbering:document-interfaces",
+    "meaning": {
+      "sentence": "Choose ___ if a new numbered list should begin at 1 instead of carrying on from the previous list's last number.",
+      "translation": "如果新的編號清單要從 1 開始、不接續前一份清單，就選「重新編號」。",
+      "reason": "continue numbering（接續編號）：這會延續舊清單，正是題目想避免的；sort alphabetically（按字母排序）：排序改項目順序，不指定起始數字；remove numbering（移除編號）：移除後就沒有數字，不會從 1 開始"
+    },
+    "cloze": {
+      "sentence": "A new practice set began with item 9 by mistake. We used ___ so the first item would show 1.",
+      "translation": "新一組練習題誤從第 9 題開始。我們用「重新編號」把第一題改回顯示 1。",
+      "reason": "continue numbering（接續編號）：第 9 題就是錯誤延續的結果，需要改回從 1 開始；sort alphabetically（按字母排序）：題目不要求重新排列題目，只是更正起始號碼；remove numbering（移除編號）：第一題仍要顯示數字 1，不是隱藏全部編號"
+    },
+    "other": [
+      [
+        "continue numbering",
+        "接續編號"
+      ],
+      [
+        "sort alphabetically",
+        "按字母排序"
+      ],
+      [
+        "remove numbering",
+        "移除編號"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "split-a-cell-20261220-0830",
+    "senseId": "split a cell:document-interfaces",
+    "meaning": {
+      "sentence": "To ___ in a table is to divide the space currently occupied by one box into several separate boxes.",
+      "translation": "在表格中「分割儲存格」就是把原本一個格子占用的空間，拆成幾個不同的格子。",
+      "reason": "merge cells（合併儲存格）：合併是把多格變成一格，跟分割相反；delete the row（刪除整列）：刪除整列會移除內容所在的列，不是拆格；resize the table（調整表格大小）：改大小不會增加獨立格數"
+    },
+    "cloze": {
+      "sentence": "The Tuesday slot in the roster was one wide box, but we needed two separate boxes in that slot. I chose to ___.",
+      "translation": "值班表星期二那格原本是一個寬格子，但那個位置需要兩個分開的格子，我就選擇分割儲存格。",
+      "reason": "merge cells（合併儲存格）：要從一個寬格變兩格，不是把兩格合在一起；delete the row（刪除整列）：星期二的位置要保留，不是整列刪除；resize the table（調整表格大小）：不是縮放整張表，而是在同一個位置做出兩格"
+    },
+    "other": [
+      [
+        "merge cells",
+        "合併儲存格"
+      ],
+      [
+        "delete the row",
+        "刪除整列"
+      ],
+      [
+        "resize the table",
+        "調整表格大小"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  },
+  {
+    "id": "sync-pending-20261220-0830",
+    "senseId": "sync pending:document-interfaces",
+    "meaning": {
+      "sentence": "The status ___ means the latest local edits have not yet finished updating the online copy.",
+      "translation": "「等待同步」表示本機上的最新修改還沒同步到線上版本。",
+      "reason": "sync complete（同步完成）：題目說線上副本還沒更新完；file deleted（檔案已刪除）：題目只是兩處版本未一致，不是檔案不存在；storage full（儲存空間已滿）：狀態描述更新還沒完成，沒有說容量不足"
+    },
+    "cloze": {
+      "sentence": "I saved my changes on the train, but the online copy still had the earlier draft and the app showed ___.",
+      "translation": "我在火車上存了修改，但線上仍是先前的草稿，App 顯示「等待同步」。",
+      "reason": "sync complete（同步完成）：線上還是舊草稿，不能算同步完成；file deleted（檔案已刪除）：線上還能看到舊草稿，題目沒說檔案被刪了；storage full（儲存空間已滿）：看到舊草稿只能知道同步還沒完成，不能據此說容量滿了"
+    },
+    "other": [
+      [
+        "sync complete",
+        "同步完成"
+      ],
+      [
+        "file deleted",
+        "檔案已刪除"
+      ],
+      [
+        "storage full",
+        "儲存空間已滿"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "1d878c0c863d90a6f5dc291be526dc005a1d5a51"
+    }
+  }
+]
