@@ -1,0 +1,284 @@
+{
+  "base": "d50c18eda1b07828a31d11a4579abb566e3f2753",
+  "freeze": "2026-12-20T19:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-1700",
+      "entryCommit": "f0b7a8f23d9f5c7d1709d9fc508705159877c3d6",
+      "questionCommit": "fa86179f921cae0130c5660e0e6e8b78a7abc301",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1900-01.json",
+        "editorial/questions/qa-approved-20261220-1900-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-1730",
+      "entryCommit": "059551cc4ac43e98f1d47b2f25d00b0bd926b8ac",
+      "questionCommit": "085ac75d4ab74eff3be014e7fe5338a952749f1b",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1900-02.json",
+        "editorial/questions/qa-approved-20261220-1900-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-1800",
+      "entryCommit": "792d5c8b925ffeac3931c87e67f95b218949ffa7",
+      "questionCommit": "0a35d08d4f414637c7fdc4ef5e641d7a07e398de",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1900-03.json",
+        "editorial/questions/qa-approved-20261220-1900-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-1830",
+      "entryCommit": "de83a367c4bf69d4ff7eb02b3af29417b7e7a4a6",
+      "questionCommit": "4796644737c2bf900108ac53a57033d2f0c56feb",
+      "intake": 9,
+      "accepted": 9,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1900-04.json",
+        "editorial/questions/qa-approved-20261220-1900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "hard water mark:daily-usage",
+      "batch": "20261220-1700",
+      "questionId": "hard-water-mark-20261220-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "標出硬水礦物質乾後的痕跡，不只一般水漬；分清可見水痕與成因。"
+    },
+    {
+      "senseId": "double-barrelled surname:daily-usage",
+      "batch": "20261220-1700",
+      "questionId": "double-barrelled-surname-20261220-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確是採用兩部分作為同一個姓氏，保留常見拼寫與口語譯名。"
+    },
+    {
+      "senseId": "word-by-word filing:daily-usage",
+      "batch": "20261220-1700",
+      "questionId": "word-by-word-filing-20261220-1700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用可實際驗算的排序例子區分逐字與逐字母，不泛稱所有圖書館都採相同規則。"
+    },
+    {
+      "senseId": "puzzle dust:activity-usage",
+      "batch": "20261220-1730",
+      "questionId": "puzzle-dust-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把使用情境限定在拼圖盒中的細紙屑，不指一般灰塵或可放回的拼圖片。"
+    },
+    {
+      "senseId": "false fit:activity-usage",
+      "batch": "20261220-1730",
+      "questionId": "false-fit-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外形看似可接不代表位置正確，題幹加入圖案無法接起來的線索。"
+    },
+    {
+      "senseId": "ribbon cut:activity-usage",
+      "batch": "20261220-1730",
+      "questionId": "ribbon-cut-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "規則的拼圖片切法，不一概宣稱尺寸相同或品質較差。"
+    },
+    {
+      "senseId": "random cut:activity-usage",
+      "batch": "20261220-1730",
+      "questionId": "random-cut-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拼圖片形與接合位置變化多，不是把完成的拼圖隨便拆開。"
+    },
+    {
+      "senseId": "two abreast:side-by-side-pairs",
+      "batch": "20261220-1730",
+      "questionId": "two-abreast-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清楚是兩人並排前進，而不是兩人前後或兩個隊伍。"
+    },
+    {
+      "senseId": "fall in behind:activity-usage",
+      "batch": "20261220-1730",
+      "questionId": "fall-in-behind-20261220-1730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加入人或隊伍後方、隨隊前進，不等於落後。"
+    },
+    {
+      "senseId": "inverted umbrella:daily-details",
+      "batch": "20261220-1800",
+      "questionId": "inverted-umbrella-20261220-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "反向折疊設計把濕面收在裡頭，不是被風吹翻；全卡譯名一致。"
+    },
+    {
+      "senseId": "crack a smile:daily-details",
+      "batch": "20261220-1800",
+      "questionId": "crack-a-smile-20261220-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原本板著臉，嘴角短暫上揚；不靠大聲或露齒推測。"
+    },
+    {
+      "senseId": "snort of laughter:daily-details",
+      "batch": "20261220-1800",
+      "questionId": "snort-of-laughter-20261220-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有明確笑聲從鼻子短促冒出的情境，不等於吃驚時的吸氣。"
+    },
+    {
+      "senseId": "sheepish grin:daily-details",
+      "batch": "20261220-1800",
+      "questionId": "sheepish-grin-20261220-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "可由本人說錯而不好意思、垂眼和笑容判斷，不是只看一個動作。"
+    },
+    {
+      "senseId": "spring contact:daily-details",
+      "batch": "20261220-1800",
+      "questionId": "spring-contact-20261220-1800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "靠有彈性的導體壓住端子維持導通，區別蓋扣、焊點或一般接點。"
+    },
+    {
+      "senseId": "paper-thin walls:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "paper-thin-walls-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用隔壁說話、手機震動與按筆聲例子說明隔音差，不以真實厚度作硬條件。"
+    },
+    {
+      "senseId": "acoustic underlay:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "acoustic-underlay-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在地板面材下減少聲音傳到底層，區別表面地毯、門縫和牆面；不保證全隔音。"
+    },
+    {
+      "senseId": "revise and resubmit:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "revise-and-resubmit-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示要修正申請表上圈出的錯誤再送件，後續會審查而非已核准。"
+    },
+    {
+      "senseId": "comment bank:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "comment-bank-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "評語可重複改寫給不同學生，與成績、點名或參考答案不同。"
+    },
+    {
+      "senseId": "marking code:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "marking-code-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "批改代碼代表錯誤類別，用對照表讀懂、不直接改好；不等於指定補字位置。"
+    },
+    {
+      "senseId": "insertion mark:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "insertion-mark-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特定符號指出加字或標點的位置，不是泛指校訂記號，不是刪除或對調。"
+    },
+    {
+      "senseId": "tea bag rest:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "tea-bag-rest-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用來暫放沖泡過的茶包，不是杯墊或沖泡工具；修正繁中語序。"
+    },
+    {
+      "senseId": "tea filter bag:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "tea-filter-bag-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用來裝散茶葉的空濾袋，不是已裝茶葉的茶包或成品杯墊。"
+    },
+    {
+      "senseId": "second steep:everyday-places",
+      "batch": "20261220-1830",
+      "questionId": "second-steep-20261220-1830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一批茶葉加新水再泡一次，與回煮舊茶、新茶葉混合或第一泡分開。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-1700",
+      "senseId": "wipe clear:restore-visibility",
+      "reason": "用法是 wipe + 物件 + clear，現有單格不能自然呈現物件位置；上游仍暫緩，不以只有字義或改寫正解取代完整克漏字。"
+    },
+    {
+      "batch": "20261220-1730",
+      "senseId": "tail walker:activity-usage",
+      "reason": "已核准 bring up the rear 的題目教過指定壓尾步行員及避免同伴落單；詞性不同不足以在現有題幹成為第二個考點。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-20T19:00:00Z",
+    "strictCutoffUtc": "2026-12-20T19:00:00Z",
+    "refs": 1203,
+    "orderedRefSha256": "d6b745fbacc8e80fb596b45a97b34ca32578e04412ad1ebb3d4893d0058324b9",
+    "priorApprovedPacks": 780,
+    "pinnedBanks": 6
+  },
+  "intake": 23,
+  "accepted": 23,
+  "hold": 0,
+  "amended": 23,
+  "tiers": {
+    "intermediate": 12,
+    "advanced": 10,
+    "beginner": 1
+  },
+  "lexicalCrossChecks": {
+    "hard water mark": "USGS Water Science School, hard-water residue appears as film or spots. https://www.usgs.gov/water-science-school/science/hardness-water ; does not infer residue solely from appearance.",
+    "double-barrelled surname": "HM Passport Office first-party example of two surname elements including hyphen or space, wording reference only; not legal guidance. https://www.gov.uk/government/publications/change-of-name-passport-applications-caseworker-guidance/names-change-of-name-passport-applications-accessible",
+    "word-by-word filing": "American Library Association distinguishes from letter-by-letter sorting; https://libguides.ala.org/filing-rules/basic ; NISO original specific recommendation for index arrangement (space precedes letter), https://www.niso.org/sites/default/files/2017-08/tr02.pdf#page=39 . Both exercise examples are independently constructed, not copied; premise not generalized to every library.",
+    "false fit, ribbon cut, random cut": "Boardwalk Puzzles directly describes false fit and differences between regular and non-grid cuts, https://boardwalkpuzzles.com/blogs/puzzle-blog/shaping-a-better-puzzle-experience ; Cobble Hill first-party pattern contrast https://www.cobblehillpuzzles.com/blogs/new-blog/random-cut-vs-ribbon-cut . Reference only; examples original; no difficulty/quality guarantee.",
+    "acoustic underlay": "Bona installation terminology, underlay below floor covering to limit footfall transmission: https://www.bona.com/en/professional/installation-renovation/bona-u300 . No product directions incorporated.",
+    "revise and resubmit": "Journal editor’s separately published discussion of revisions and no guaranteed acceptance: https://bucholtz.linguistics.ucsb.edu/sites/secure.lsit.ucsb.edu.ling.d7_b/files/sitefiles/research/publications/Bucholtz2010-JEngL.pdf#page=7 ; reference only, no text reused.",
+    "comment bank": "Dartmouth's own teaching-resource description distinguishes repeatable feedback from grades, https://sites.dartmouth.edu/teachremote/developing-online-assessments-of-student-learning/ . Exercises are original.",
+    "tea filter bag and second steep": "Finum manufacturer documents filling an empty filter with loose tea; https://www.finum.com/tea-filter/teaflip-tea-filters-s/ . Tea Spot's guide confirms repeat steeping uses the same leaves; https://www.theteaspot.com/pages/how-to-brew . No process instructions or source sentences reused."
+  },
+  "totals": {
+    "senses": 26676,
+    "heads": 23553,
+    "questions": 53840
+  }
+}
