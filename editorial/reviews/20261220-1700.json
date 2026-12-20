@@ -1,0 +1,285 @@
+{
+  "base": "de9b2957046c3c2bb0b1434009b8d4cd84c9f35b",
+  "freeze": "2026-12-20T17:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-1500",
+      "entryCommit": "920c9c3912cbd6fa7c295c9d263ce3258d55285d",
+      "questionCommit": "51abd794f4450b21d5cc91f7ace0b6a19a37f8ad",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1700-01.json",
+        "editorial/questions/qa-approved-20261220-1700-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-1530",
+      "entryCommit": "0436fb1731b3a8738e1e06b1f1d712d3511e3eb0",
+      "questionCommit": "096d3aaf984011a9495fd477a97e2b611a5a701b",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1700-02.json",
+        "editorial/questions/qa-approved-20261220-1700-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-1600",
+      "entryCommit": "8555ef6e9e171775e97259c30cb13a2558119f16",
+      "questionCommit": "8aa869df19feb5bf69436d0ad2612727d01edb39",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1700-03.json",
+        "editorial/questions/qa-approved-20261220-1700-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-1630",
+      "entryCommit": "076a89e3105960b78c98cf8a849377886c9d7fd2",
+      "questionCommit": "5f424a08961075b8b2ee19ddd4458a1cd357b0ad",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1700-04.json",
+        "editorial/questions/qa-approved-20261220-1700-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "habit stacking:everyday-context",
+      "batch": "20261220-1500",
+      "questionId": "habit-stacking-20261220-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "做完原本固定的事立刻接著做新習慣；不是只用任何一個提醒、購物計畫或獎勵。"
+    },
+    {
+      "senseId": "let a habit slip:everyday-context",
+      "batch": "20261220-1500",
+      "questionId": "let-a-habit-slip-20261220-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "原有習慣逐漸沒維持，題中已錯過多次；不是只少做一次、洩漏祕密或開始新習慣。"
+    },
+    {
+      "senseId": "by lamplight:everyday-context",
+      "batch": "20261220-1500",
+      "questionId": "by-lamplight-20261220-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用燈來照明做事，兩題都明示是檯燈或電池燈，與燭光、陽光及月光有別。"
+    },
+    {
+      "senseId": "pool of light:everyday-context",
+      "batch": "20261220-1500",
+      "questionId": "pool-of-light-20261220-1500",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指的是暗處被光照亮的那一片區域，不是光源本身、陰影或積水；不限定光源種類、正圓或固定大小。"
+    },
+    {
+      "senseId": "draw through:skills-context",
+      "batch": "20261220-1530",
+      "questionId": "draw-through-20261220-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "車身遮住的輪廓也是建構線，不是只描外緣、加陰影或擦掉；中譯點出輪廓相接。"
+    },
+    {
+      "senseId": "contrastive stress:skills-context",
+      "batch": "20261220-1530",
+      "questionId": "contrastive-stress-20261220-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "重音凸顯對比而非整句問法或平讀。耳語也能做對比，不以音量一律排除；這兩題沒有說是在用耳語。"
+    },
+    {
+      "senseId": "citation form:skills-context",
+      "batch": "20261220-1530",
+      "questionId": "citation-form-20261220-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "攤位實際問單獨怎麼念，網站另外和片語比較；不是拼字或整句音調。"
+    },
+    {
+      "senseId": "weak form:skills-context",
+      "batch": "20261220-1530",
+      "questionId": "weak-form-20261220-1530",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "of 的 /əv/ 是題中個人的念法，不概括各口音；for 以不受重音、母音弱化對照對比重音及單讀。"
+    },
+    {
+      "senseId": "sniff walk:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "sniff-walk-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以讓狗探索氣味為主，不是操練口令、追求距離或玩拋接。"
+    },
+    {
+      "senseId": "leash coupler:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "leash-coupler-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是將單一牽繩接至兩個項圈的分岔配件，不是普通牽繩、胸背帶或名牌。"
+    },
+    {
+      "senseId": "full overlay:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "full-overlay-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "門板從正面覆蓋大部分櫃框，不是嵌入框內、只覆蓋部分或無門。"
+    },
+    {
+      "senseId": "edge pull:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "edge-pull-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從門板／抽屜板邊緣勾住把手，區別旋鈕、按壓門扣與內部滑軌。"
+    },
+    {
+      "senseId": "follow-through marks:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "follow-through-marks-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "特定評分規則允許把錯誤的前值正確帶入才可能得分；不是普遍保證，也有別於僅看方法。"
+    },
+    {
+      "senseId": "method marks:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "method-marks-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對符合給分條件的解法或過程給分，不要求把錯誤前值帶入，也不單看最終數值。"
+    },
+    {
+      "senseId": "in exact form:mathematical-answer",
+      "batch": "20261220-1600",
+      "questionId": "in-exact-form-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分數、根式保留原值，不是近似或四捨五入；本題所求也不是百分比。"
+    },
+    {
+      "senseId": "page intentionally left blank:functional-context",
+      "batch": "20261220-1600",
+      "questionId": "page-intentionally-left-blank-20261220-1600",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "文件明說這頁有意留空，不是印錯、作答區或下頁續文。"
+    },
+    {
+      "senseId": "tray freezing:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "tray-freezing-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "冷凍時分散擺放、防止結塊，不定義為快速冷凍；展示情境以散開的成品連回做法。"
+    },
+    {
+      "senseId": "frost-free freezer:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "frost-free-freezer-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自動定期除霜，不保證永不結霜；出冰機的用途是出冰，不必販售。"
+    },
+    {
+      "senseId": "come off mute:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "come-off-mute-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "說明已關麥克風而非只等候獨唱，聲音需復原，鏡頭或文字不會傳歌聲。"
+    },
+    {
+      "senseId": "share computer sound:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "share-computer-sound-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "直接傳送裝置播放的音訊，與現場麥克風收音不同；修正原文沒說是語言課。"
+    },
+    {
+      "senseId": "spotlight a participant:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "spotlight-a-participant-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主持人調整所有人主畫面，個人釘選只改自己的主畫面；不指定不同平台的按鈕或所有人必然都看向畫面。"
+    },
+    {
+      "senseId": "tease out the roots:home-and-work",
+      "batch": "20261220-1630",
+      "questionId": "tease-out-the-roots-20261220-1630",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "描述輕輕撥開根而非剪掉、沖洗或壓緊；中譯補齊目的並不把換盆做法當通則。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-1500",
+      "senseId": "no-host dinner:everyday-context",
+      "reason": "與 go Dutch 既有練習重疊於各付各的；保留邀請語域差異，但目前沒有新的可驗收練習焦點。"
+    },
+    {
+      "batch": "20261220-1530",
+      "senseId": "bear down on:apply-pressure",
+      "reason": "先前已核准的 press down 練習教過同一個向下施力動作；館藏其他 bear down on 用法不因此刪除。"
+    },
+    {
+      "batch": "20261220-1600",
+      "senseId": "mark allocation:functional-context",
+      "reason": "與既有核准 mark scheme 練習中的各小題配分重疊，保持上游暫緩，不改已核准選項或教材。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-20T17:02:10Z",
+    "strictCutoffUtc": "2026-12-20T17:00:00Z",
+    "refs": 1195,
+    "orderedRefSha256": "792662ad99f1e5a81791752161d3067ee28d1b5ad70d91f41c5a184dd6165785",
+    "priorApprovedPacks": 772,
+    "pinnedBanks": 6
+  },
+  "intake": 22,
+  "accepted": 22,
+  "hold": 0,
+  "amended": 22,
+  "tiers": {
+    "advanced": 11,
+    "intermediate": 10,
+    "beginner": 1
+  },
+  "lexicalCrossChecks": {
+    "habit stacking": "James Clear, first-party description of attaching a new behavior to an existing routine; https://jamesclear.com/habit-stacking ; factual wording reference only, not an empirical promise and no imported examples.",
+    "draw through": "BYU–Idaho ART 110 construction examples, hidden contours in form construction; https://courses.byui.edu/art110_new/art110/week03/construction_examples.html ; no borrowed examples.",
+    "citation form, weak form": "Cambridge University Press & Assessment excerpt, connected-speech pronunciations; https://assets.cambridge.org/97811084/27869/excerpt/9781108427869_excerpt.pdf#page=10 ; reviewed linguistics only, meanings and examples original.",
+    "sniff walk": "American Kennel Club, scent-focused walk; https://www.akc.org/expert-advice/health/is-sniffing-a-dog-s-version-of-social-media/",
+    "leash coupler": "American Kennel Club, dual leash and one-to-two splitter; https://www.akc.org/expert-advice/training/choosing-right-dog-leash/",
+    "full overlay": "Blum, door relative to frame vs inset; https://shop-sg.blum.com/img/manager/1cb081b7eb93bb4b65053e82c2040332e52653b7.pdf#page=7",
+    "method marks, follow-through marks": "Cambridge International, FT exception and method criteria; https://www.cambridgeinternational.org/Images/567729-june-2022-mark-scheme-paper-21.pdf#page=4 ; Pearson, course-specific method marks; https://qualifications.pearson.com/content/dam/pdf/A%20Level/Mathematics/2017/Teaching%20and%20learning%20materials/a-level-maths-marking-guidance-faqs.pdf#page=2 ; no official test prompts or marking rule presented as universal.",
+    "contrastive stress": "Baruch College/CUNY, stress that distinguishes compared alternatives; https://tfcs.baruch.cuny.edu/contrasting-and-clarifying/ ; no imported sample phrases.",
+    "tray freezing": "Penn State Extension, tray freezing keeps fruit separate; https://extension.psu.edu/freezing-strawberries ; no recipe or wording transferred.",
+    "spotlight a participant": "Zoom Support, host/cohost spotlight in shared primary speaker view contrasted with local pin; https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066300 ; availability varies by platform.",
+    "tease out the roots": "Virginia Tech Cooperative Extension, gently loosen circling roots as distinct from trimming; https://www.pubs.ext.vt.edu/426/426-100/426-100.html ; original content.",
+    "alias checks": "Old approved dual dog leash teaches the complete leash (QA20261212-2100), while new detachable coupler distinctly affixes to existing leash; old finger pull is recessed while edge pull is added hardware; mark scheme is general, not FT/M criteria; on mute is state, come off mute action; personal pin vs host spotlight. No old decisions or choices modified."
+  },
+  "totals": {
+    "senses": 26653,
+    "heads": 23530,
+    "questions": 53794
+  }
+}
