@@ -1,0 +1,267 @@
+{
+  "base": "119a99930725b0bedc44d8ab625a1a67695af102",
+  "freeze": "2026-12-20T15:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-1300",
+      "entryCommit": "c99dd44b956647fb7a3ff8a0ea176198aea3ea53",
+      "questionCommit": "c2db9a0a0ec82878205e6a1ea13b498cee4478c8",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1500-01.json",
+        "editorial/questions/qa-approved-20261220-1500-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-1330",
+      "entryCommit": "9a1e11c713bc4a4001a5c69b16696807af1a82ef",
+      "questionCommit": "7c8b27b4f15f4d79b32e9410da7b37e2649f7cf9",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1500-02.json",
+        "editorial/questions/qa-approved-20261220-1500-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-1400",
+      "entryCommit": "793311963dc10ec74ccb6082073172d0284c1c05",
+      "questionCommit": "c388f1e1507442554bcc9109c3590c81a409946e",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1500-03.json",
+        "editorial/questions/qa-approved-20261220-1500-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-1430",
+      "entryCommit": "1dbfff93596521e329e69e679d15c3de3bcf6d3f",
+      "questionCommit": "71373d194f6a8361a129164740cc02a46fe16930",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1500-04.json",
+        "editorial/questions/qa-approved-20261220-1500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "send someone my love:keeping-in-touch",
+      "batch": "20261220-1300",
+      "questionId": "send-someone-my-love-20261220-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改用不特定親友收件人的節日卡片情境，someone 可自然指尚未指定的人；假日期間寄卡與請朋友代為轉達是兩個不同情境，三個錯項均有排除線索。舊庫若已教 send/give someone my love 同搭配與用途，仍須排除。 入冊前需再比對現存同一問候語義和完整句指紋。"
+    },
+    {
+      "senseId": "press while damp:fabric-care",
+      "batch": "20261220-1300",
+      "questionId": "press-while-damp-20261220-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "補上字條上明確指示保留濕氣，排除待熨但之後可能要全乾的讀法；場景限標籤或布料，不推廣成通用建議。"
+    },
+    {
+      "senseId": "bag out at the knees:fabric-care",
+      "batch": "20261220-1300",
+      "questionId": "bag-out-at-the-knees-20261220-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "膝部松鼓與腰縮、膝破、褲腳變短不同；改自然譯文及不當的『窺見』用詞。"
+    },
+    {
+      "senseId": "lint transfer:fabric-care",
+      "batch": "20261220-1300",
+      "questionId": "lint-transfer-20261220-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "毛絮實際從毯子沾到衣物，非染色、起球或靜電電擊；以毛絮補足纖維不一定是棉。"
+    },
+    {
+      "senseId": "use every last drop:practical-reuse",
+      "batch": "20261220-1300",
+      "questionId": "use-every-last-drop-20261220-1300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把液體用到一滴不剩，非僅一般消耗，也不是留一點、打翻或換成新液體；中文明確說要用完剩餘墨水。"
+    },
+    {
+      "senseId": "have some give:clothing-fit",
+      "batch": "20261220-1330",
+      "questionId": "have-some-give-20261220-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Small mechanical yield, not rigidity, structural breakup, or overall shrinkage. Don't equate all give with full elastic recovery."
+    },
+    {
+      "senseId": "bring up the lights:rehearsal-language",
+      "batch": "20261220-1330",
+      "questionId": "bring-up-the-lights-20261220-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Light level rises; clarity of programs or performers, not darkening, masking with curtain or increasing audio."
+    },
+    {
+      "senseId": "in whatever order:task-sequencing",
+      "batch": "20261220-1330",
+      "questionId": "in-whatever-order-20261220-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Any arrangement permitted, even if it happens to be numerical, chronological or reversed; correct key is absence of requirement."
+    },
+    {
+      "senseId": "you're on:rehearsal-language",
+      "batch": "20261220-1330",
+      "questionId": "youre-on-20261220-1330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Cue indicates one's turn now to perform or speak; no delay, exit, end-of-show, acceptance of a challenge, or requirement to stand on tape."
+    },
+    {
+      "senseId": "on the turn:daily-precision",
+      "batch": "20261220-1400",
+      "questionId": "on-the-turn-20261220-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "食物本身開始變質，與零售即期不同；補酸味與初期變質線索，不把單純變軟當決定性證據。"
+    },
+    {
+      "senseId": "short-dated:daily-precision",
+      "batch": "20261220-1400",
+      "questionId": "short-dated-20261220-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指距離包裝標示期限不遠，不表示已過期或已變質；現有三個干擾項分別是不符日期、時間或有無標示。"
+    },
+    {
+      "senseId": "stand proud of:daily-precision",
+      "batch": "20261220-1400",
+      "questionId": "stand-proud-of-20261220-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "技術語境下指高於相鄰面，並非一定要凸出特定幅度，也不是沿邊排列、齊平或下凹。"
+    },
+    {
+      "senseId": "shadow gap:daily-precision",
+      "batch": "20261220-1400",
+      "questionId": "shadow-gap-20261220-1400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "有意保留的窄縫產生暗線，不是意外裂痕、齊平貼合或用漆畫出的色帶。"
+    },
+    {
+      "senseId": "take a straw poll:practical-context",
+      "batch": "20261220-1430",
+      "questionId": "take-a-straw-poll-20261220-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題皆為了解傾向，正式決定另作；選場地譯文指出比較支持哪個。"
+    },
+    {
+      "senseId": "cross against the light:practical-context",
+      "batch": "20261220-1430",
+      "questionId": "cross-against-the-light-20261220-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "描述不依號誌的行為，不建議仿效；用持續亮著的禁止通行訊號排除閃爍階段解讀，釋義場景也與片頭例句區分。"
+    },
+    {
+      "senseId": "pedestrian cut-through:practical-context",
+      "batch": "20261220-1430",
+      "questionId": "pedestrian-cut-through-20261220-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "連通平行街道，縮短步行距離，而非單獨穿越馬路、車用坡道或觀景點。"
+    },
+    {
+      "senseId": "continuous footway:practical-context",
+      "batch": "20261220-1430",
+      "questionId": "continuous-footway-20261220-1430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "主路步行鋪面同高、不間斷地跨過支路口，並非單有標線、庇護島或天橋；未概括習慣、法律或任何抬高的穿越道。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-1300",
+      "senseId": "level scoop:practical-reuse",
+      "reason": "現有 level spoonful 已教內容齊平量具口及刮除多餘材料，同核心教學。"
+    },
+    {
+      "batch": "20261220-1300",
+      "senseId": "glad you could make it:keeping-in-touch",
+      "reason": "make it 的原義已用排除到場障礙的情境練習；新句僅換成歡迎語。"
+    },
+    {
+      "batch": "20261220-1330",
+      "senseId": "stand on your mark:rehearsal-language",
+      "reason": "舊 take your places 已在排練題教站到各自點名或地面膠帶標出的定位點；不另收近義。"
+    },
+    {
+      "batch": "20261220-1400",
+      "senseId": "ease an edge:daily-precision",
+      "reason": "現有 round off 的練習已教將邊和角磨順；本例沒有增加足以獨立練習的動作。"
+    },
+    {
+      "batch": "20261220-1400",
+      "senseId": "at a slant:daily-precision",
+      "reason": "現有 at an angle 已教「斜著」，且核准的 cut on the bias 練習已有 at a slant 用例。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-20T15:00:19Z",
+    "strictCutoffUtc": "2026-12-20T15:00:00Z",
+    "refs": 1187,
+    "orderedRefSha256": "8e7a45fecf729ac0d553328ec91f975601dd29f36ae827eee9f05b76e18f01e1",
+    "priorApprovedPacks": 764,
+    "pinnedBanks": 6
+  },
+  "intake": 17,
+  "accepted": 17,
+  "hold": 0,
+  "amended": 17,
+  "tiers": {
+    "intermediate": 9,
+    "advanced": 6,
+    "beginner": 2
+  },
+  "lexicalCrossChecks": [
+    {
+      "senseId": "continuous footway:practical-context",
+      "url": "https://activetravelengland.gov.uk/planning-active-places/side-road-crossings",
+      "publisher": "Active Travel England",
+      "use": "Reference only: a UK design where the footway's level and visible surface continue across a side-road entrance. Do not generalize a rule of priority or reproduce source wording."
+    },
+    {
+      "senseId": "continuous footway:practical-context",
+      "url": "https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas",
+      "publisher": "FHWA",
+      "use": "Reference only: a pedestrian refuge island is a separate median waiting/protection area, not a footway kept at the same level."
+    },
+    {
+      "senseId": "take a straw poll:practical-context",
+      "url": "https://web.stanford.edu/class/symsys271/Consensus-Document-Davies-2016.html",
+      "publisher": "Stanford course-hosted original process document",
+      "use": "Reference only: distinguish a nonbinding temperature check from a formal decision. Examples and explanations are original."
+    },
+    {
+      "senseId": "short-dated:daily-precision",
+      "url": "https://www.manchester.gov.uk/environmental-problems/food-hygiene-and-safety/food-labels/use-by-and-best-before-dates",
+      "publisher": "Manchester City Council",
+      "use": "Reference only for separating a near printed date in the chosen retail context from confirmed spoilage and avoiding guarantees about safety."
+    }
+  ],
+  "totals": {
+    "senses": 26631,
+    "heads": 23508,
+    "questions": 53750
+  }
+}
