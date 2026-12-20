@@ -1,0 +1,258 @@
+[
+  {
+    "id": "sniff-walk-20261220-1600",
+    "senseId": "sniff walk:functional-context",
+    "meaning": {
+      "sentence": "The aim was to let Pepper investigate outdoor smells, not to cover a set distance. Mina called the outing a ___.",
+      "translation": "米娜這趟帶佩珀出門，是想讓牠到處聞聞，不是要走完固定的距離。她把這趟叫作嗅聞散步。",
+      "reason": "training session（訓練課）：他們沒練習任何口令；distance run（長跑）：重點不是跑多遠，而是讓狗聞味道；game of fetch（丟東西讓狗撿回來的遊戲）：全程沒有玩接球。"
+    },
+    "cloze": {
+      "sentence": "At the park, Raj turned a quick trip outside into a ___, stopping whenever his dog wanted to smell something new.",
+      "translation": "拉傑本來只是帶狗出門一下，到了公園就改成讓牠慢慢嗅聞的散步；只要牠想聞新味道，他就停下。",
+      "reason": "training session（訓練課）：拉傑停下來是讓狗聞東西，不是在練口令；distance run（長跑）：他停下來讓狗聞，而不是一路跑；game of fetch（丟東西讓狗撿回來的遊戲）：他沒有丟球讓狗撿回來。"
+    },
+    "other": [
+      [
+        "training session",
+        "訓練課"
+      ],
+      [
+        "distance run",
+        "長跑"
+      ],
+      [
+        "game of fetch",
+        "丟東西讓狗撿回來的遊戲"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "leash-coupler-20261220-1600",
+    "senseId": "leash coupler:functional-context",
+    "meaning": {
+      "sentence": "At the pet shop, Leo asked for the Y-shaped piece that clips two dogs onto the end of one leash. The clerk brought him a ___.",
+      "translation": "里歐在寵物店問，有沒有一種 Y 字形配件，可扣在一條牽繩末端再分接兩隻狗。店員拿出一個雙犬牽繩分接頭。",
+      "reason": "standard leash（一般牽繩）：他要的是分岔接頭，不是整條單犬牽繩；dog harness（狗狗胸背帶）：胸背帶穿在狗身上，不是他要的分岔配件；name tag（名牌）：名牌是識別用的，不是拿來接兩個扣環。"
+    },
+    "cloze": {
+      "sentence": "Our dog-walking gear tray holds a ___ that branches to two clips so both collars can connect to the same leash.",
+      "translation": "我們放遛狗用品的托盤上有一個牽繩分接頭，上面分成兩個扣環，能讓兩條項圈接到同一條牽繩。",
+      "reason": "standard leash（一般牽繩）：普通牽繩本身沒有這個分成兩個扣環的功能；dog harness（狗狗胸背帶）：這件配件接在牽繩上，不是穿在狗身上；name tag（名牌）：狗狗名牌沒有題目說的兩個分岔扣環。"
+    },
+    "other": [
+      [
+        "standard leash",
+        "一般牽繩"
+      ],
+      [
+        "dog harness",
+        "狗狗胸背帶"
+      ],
+      [
+        "name tag",
+        "名牌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "full-overlay-20261220-1600",
+    "senseId": "full overlay:functional-context",
+    "meaning": {
+      "sentence": "When the doors are shut, almost none of the cabinet frame can be seen because the doors cover it. The cabinet has a ___.",
+      "translation": "櫃門關起來後，幾乎完全遮住櫃體邊框。這個櫃子用的是全蓋式櫃門配置。",
+      "reason": "inset door（嵌入式櫃門）：門板不是嵌在框內，因為它蓋住框的正面；partial overlay（半蓋式櫃門配置）：只蓋住一部分的門還會露出更多邊框；set of open shelves（一組開放式層架）：這個櫃子有門能關起來，不是開放層架。"
+    },
+    "cloze": {
+      "sentence": "Nia chose the ___ from the diagram where the doors sit over the cabinet frame, leaving just a thin strip of that frame visible.",
+      "translation": "妮亞選了圖上那種全蓋式櫃門：門板蓋在櫃框正面，只露出一條細細的框邊。",
+      "reason": "inset door（嵌入式櫃門）：嵌入式門板放在框內，框還看得到；partial overlay（半蓋式櫃門配置）：她選的是幾乎把框蓋住的款式，不是露出較多邊框的款式；set of open shelves（一組開放式層架）：她在比較有門的款式，不是沒有門的層架。"
+    },
+    "other": [
+      [
+        "inset door",
+        "嵌入式櫃門"
+      ],
+      [
+        "partial overlay",
+        "半蓋式櫃門配置"
+      ],
+      [
+        "set of open shelves",
+        "一組開放式層架"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "edge-pull-20261220-1600",
+    "senseId": "edge pull:functional-context",
+    "meaning": {
+      "sentence": "Sal slid his fingertips under the metal lip fastened along the top edge of the drawer front and pulled it open. The lip was the ___.",
+      "translation": "薩爾用指尖勾住抽屜面板上緣那條金屬把手，把抽屜拉開。那是邊緣式把手。",
+      "reason": "round knob（圓形旋鈕）：圓形旋鈕不是沿著面板頂端的一條金屬邊；push latch（按壓式門扣）：按壓式門扣是用按的，薩爾是勾住把手往外拉；drawer slide（抽屜滑軌）：抽屜滑軌在裡面支撐抽屜，不是面板上緣的把手。"
+    },
+    "cloze": {
+      "sentence": "The cupboard front stayed flat after they fitted the ___: a narrow lip fastened to the bottom edge, not a recess cut into the face.",
+      "translation": "櫃門裝了邊緣式把手後，正面仍是平的；把手是一條固定在下緣的窄凸邊，不是挖在正面的凹槽。",
+      "reason": "round knob（圓形旋鈕）：旋鈕會凸在門板正面，不是供人從下緣勾住的那一條；push latch（按壓式門扣）：門扣要按壓，題目說的是從門板下緣用手勾住；drawer slide（抽屜滑軌）：題目說的是櫃門的把手，不是抽屜使用的滑軌。"
+    },
+    "other": [
+      [
+        "round knob",
+        "圓形旋鈕"
+      ],
+      [
+        "push latch",
+        "按壓式門扣"
+      ],
+      [
+        "drawer slide",
+        "抽屜滑軌"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "follow-through-marks-20261220-1600",
+    "senseId": "follow-through marks:functional-context",
+    "meaning": {
+      "sentence": "Devon miscounted in the first box but correctly doubled his own result in the second. The key awarded these points only for carrying his personal result forward correctly. The credit was ___.",
+      "translation": "德文在這張小考的第一格數錯了，但第二格正確把自己算出的數字乘以二。評分表怎麼稱呼正確沿用前一步結果而給的分數？那是後續步驟分。",
+      "reason": "method marks（方法分）：這裡得分的線索不是單獨認定某種解法，而是正確沿用前一步的數字；accuracy marks（答案正確分）：這裡是根據德文自己的數字往下算，不是因為他寫出的數值和標準答案相同；bonus marks（額外加分）：分數來自題目指定的後續計算，並非額外加分。"
+    },
+    "cloze": {
+      "sentence": "The sample key allowed ___ when a student plotted their own earlier total accurately on the graph, even though the original total was wrong.",
+      "translation": "範例解答說，如果學生雖然一開始算錯總數，卻把自己算出的數字正確標在圖上，仍可拿到後續步驟分。",
+      "reason": "method marks（方法分）：分數的重點是用同一個先前算出的數字，不是單看選了哪種解法；accuracy marks（答案正確分）：原來總數不對，因此不是答對數值才得的分；bonus marks（額外加分）：把自己的結果標在圖上是題目要求的步驟，不是額外題。"
+    },
+    "other": [
+      [
+        "method marks",
+        "方法分"
+      ],
+      [
+        "accuracy marks",
+        "答案正確分"
+      ],
+      [
+        "bonus marks",
+        "額外加分"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "method-marks-20261220-1600",
+    "senseId": "method marks:functional-context",
+    "meaning": {
+      "sentence": "Mika used the required formula and substituted the right values, but copied her final number incorrectly. Under this rubric, which marks specifically rewarded the way she worked? Those were the ___.",
+      "translation": "美香照要求用了正確公式，也代入了正確數值，但抄錯最後的答案。這份評分表上，專門肯定解法的分數叫什麼？那是方法分。",
+      "reason": "follow-through marks（後續步驟分）：這裡肯定的是列出解法；並沒有把前面算錯的數字帶進後一題；accuracy marks（答案正確分）：最後的數字抄錯了，並不是靠答案正確得分；bonus marks（額外加分）：按指定解法作答是本題原有的評分項目，不是另外加分。"
+    },
+    "cloze": {
+      "sentence": "On a geometry rubric, two ___ were reserved for drawing the required construction lines, regardless of a mistake in the final measurement.",
+      "translation": "這份幾何題的評分表把兩分方法分留給有畫出指定作圖線的人，即使最後量出的數值有誤也一樣。",
+      "reason": "follow-through marks（後續步驟分）：沒有沿用上一題的計算結果，這兩分看的是作圖方法；accuracy marks（答案正確分）：指定線畫對就能得這兩分，不看最後量出的數值是否正確；bonus marks（額外加分）：作圖線原本就在這題的配分裡，不是額外加分。"
+    },
+    "other": [
+      [
+        "follow-through marks",
+        "後續步驟分"
+      ],
+      [
+        "accuracy marks",
+        "答案正確分"
+      ],
+      [
+        "bonus marks",
+        "額外加分"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "in-exact-form-20261220-1600",
+    "senseId": "in exact form:mathematical-answer",
+    "meaning": {
+      "sentence": "The instruction says to write one seventh as a fraction, not to cut its decimal to a fixed number of places. Write it ___.",
+      "translation": "題目要求把七分之一寫成分數，不要只取小數到某個位數。請用精確形式寫出來。",
+      "reason": "to two decimal places（取到小數點後兩位）：寫成 0.14 是取到小數點後兩位，不能保留七分之一的精確值；as an estimate（以估算值表示）：估算只求接近的數值，這題要求的是原值；as a percentage（以百分比表示）：題目指定分數，不是百分比。"
+    },
+    "cloze": {
+      "sentence": "For the side of the square, I left the answer ___ as √2 instead of changing it to 1.41.",
+      "translation": "我把正方形的邊長直接保留為 √2 這個精確形式，沒有改成 1.41。",
+      "reason": "to two decimal places（取到小數點後兩位）：√2 沒有改寫成兩位小數；as an estimate（以估算值表示）：直接寫 √2 保留原值，不只是估算；as a percentage（以百分比表示）：√2 是根式，不是百分比。"
+    },
+    "other": [
+      [
+        "to two decimal places",
+        "取到小數點後兩位"
+      ],
+      [
+        "as an estimate",
+        "以估算值表示"
+      ],
+      [
+        "as a percentage",
+        "以百分比表示"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  },
+  {
+    "id": "page-intentionally-left-blank-20261220-1600",
+    "senseId": "page intentionally left blank:functional-context",
+    "meaning": {
+      "sentence": "A proofreader checks a page with no article text and finds a notice saying the empty space is deliberate. The printed notice reads ‘___’.",
+      "translation": "校稿人員看到某頁沒有文章內容，但上面有句話說這是刻意留空的。印的是「本頁刻意留白」。",
+      "reason": "printing error（印刷錯誤）：這頁是刻意空著，沒有發生印刷錯誤；write your answer here（請在此作答）：標示沒有請讀者寫答案，這裡也不是作答區；continued on the next page（續下頁）：沒有說內容在下一頁接著印，只說這一頁故意空著。"
+    },
+    "cloze": {
+      "sentence": "In the council packet, a spacer separates the maps from the minutes. The tiny label ‘___’ tells readers that the empty spacer is supposed to be there.",
+      "translation": "議會資料用一頁隔開地圖和會議紀錄。頁上小字寫著「本頁刻意留白」，讓讀者知道中間這頁本來就是空著的。",
+      "reason": "printing error（印刷錯誤）：用來隔開兩份資料的空頁是預先安排的，不是印錯；write your answer here（請在此作答）：空頁用來分隔資料，不是要人填寫；continued on the next page（續下頁）：這頁並沒有把一段未完的內容接到下一頁。"
+    },
+    "other": [
+      [
+        "printing error",
+        "印刷錯誤"
+      ],
+      [
+        "write your answer here",
+        "請在此作答"
+      ],
+      [
+        "continued on the next page",
+        "續下頁"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "8555ef6e9e171775e97259c30cb13a2558119f16"
+    }
+  }
+]
