@@ -1,0 +1,479 @@
+{
+  "base": "ce0165e593aae4d8ef1ecb05c112b486fb59de12",
+  "freeze": "2026-12-20T09:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-0700",
+      "entryCommit": "0503e0d2e4b96b00921e5ada98a13cb6e0fbfaef",
+      "questionCommit": "fd88cc5c818ab385373ed2e044d1291e188bd672",
+      "intake": 13,
+      "accepted": 13,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0900-01.json",
+        "editorial/questions/qa-approved-20261220-0900-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-0730",
+      "entryCommit": "2c93b3b95838cc7b8947299fab838218990842c5",
+      "questionCommit": "471ccf7c7f06e3a3453c05b47b311dfdf100185c",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0900-02.json",
+        "editorial/questions/qa-approved-20261220-0900-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-0800",
+      "entryCommit": "362831cb5818ae3ed52588cb9d5b280a6bdacb85",
+      "questionCommit": "af3c627ffedab1e19256a6b3236ab7ec87fa9d43",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0900-03.json",
+        "editorial/questions/qa-approved-20261220-0900-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-0830",
+      "entryCommit": "1d878c0c863d90a6f5dc291be526dc005a1d5a51",
+      "questionCommit": "33d4bbadd22d709f9c83bb2ce9a11ce9bc79ec7e",
+      "intake": 16,
+      "accepted": 16,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0900-04.json",
+        "editorial/questions/qa-approved-20261220-0900-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "tent vestibule:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "tent-vestibule-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "外帳遮蔽空間，不是內帳、窗或布料；釐清內帳門位置及底布排除理由。"
+    },
+    {
+      "senseId": "pole sleeve:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "pole-sleeve-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "縫在帳布上的長通道包住營柱，不是單點扣件、拉鍊或底布縫。"
+    },
+    {
+      "senseId": "tent hub:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "tent-hub-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "數根營柱共用接頭，譯文以插孔取代生硬孔座。"
+    },
+    {
+      "senseId": "stake puller:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "stake-puller-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "拔出而非敲入；橡膠槌通常供敲擊，避免描述成所有槌子都不能拔釘。"
+    },
+    {
+      "senseId": "guyline tensioner:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "guyline-tensioner-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "沿繩調節鬆緊，對照地面錨點、拉鍊拉片與提帶。"
+    },
+    {
+      "senseId": "gear loft:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "gear-loft-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "帳頂懸掛網架放小物，不是地布、開口或側袋。"
+    },
+    {
+      "senseId": "pot gripper:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "pot-gripper-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改用裝備借用場景；鍋夾可拆並夾住鍋緣，非固定握把或隔熱布。"
+    },
+    {
+      "senseId": "mess kit:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "mess-kit-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題明確限定個人戶外用餐組；某些軍用或戶外套組也含炊具，但答案未要求其他傳統都一致。"
+    },
+    {
+      "senseId": "tablecloth clip:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "tablecloth-clip-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "每角各一夾，避免一夾固定所有桌角；靠夾力而非圖釘穿孔。"
+    },
+    {
+      "senseId": "cooler divider:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "cooler-divider-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "箱內隔板移除後兩格合併，對照箱蓋、排水塞及冰磚。"
+    },
+    {
+      "senseId": "dishwashing station:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "dishwashing-station-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "用後餐具清洗，而非洗手、供餐或資源回收。"
+    },
+    {
+      "senseId": "comfort station:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "comfort-station-20261220-0700",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "北美公園標示的公共廁所，其他附設設施非必要；潤飾隔間譯法。"
+    },
+    {
+      "senseId": "carabiner gate:outdoor-facilities-and-gear",
+      "batch": "20261220-0700",
+      "questionId": "carabiner-gate-20261220-0700",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "指鉸接的可動扣門，不是整個快扣、固定脊或穿入的圈。"
+    },
+    {
+      "senseId": "dockless bike:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "dockless-bike-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Zone return without docking equipment; no implication any parking place is allowed."
+    },
+    {
+      "senseId": "side platform:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "side-platform-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Outer platform with tracks on one side vs island between tracks; not a path or hall."
+    },
+    {
+      "senseId": "boarding only:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "boarding-only-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Boarding not alighting or restricted to staff; vessel and bus share label."
+    },
+    {
+      "senseId": "take the exit marked:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "take-the-exit-marked-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Follow the named exit physically, not wait/map/skip. Repeated example wording replaced."
+    },
+    {
+      "senseId": "outbound platform:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "outbound-platform-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Direction is relative to the named route origin, not all stations or all departures."
+    },
+    {
+      "senseId": "audible stop announcement:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "audible-stop-announcement-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Spoken stop identity, not written display, diagram or chime; compare older station announcement only if stop naming purpose was taught, not incidental examples."
+    },
+    {
+      "senseId": "pickup pin:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "pickup-pin-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Digital marker (pickup pin) vs physical meetup point and destination marker; fare and entire route not point."
+    },
+    {
+      "senseId": "foot passenger:urban-trips",
+      "batch": "20261220-0730",
+      "questionId": "foot-passenger-20261220-0730",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Passenger boarding without a vehicle or riding in someone else’s vehicle vs crew, guide, or vehicle passenger; route detail illustrative only."
+    },
+    {
+      "senseId": "egg tray:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "egg-tray-20261220-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "冰箱凹槽分顆托住雞蛋，不是製冰、放蔬果或架瓶。"
+    },
+    {
+      "senseId": "freezer basket:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "freezer-basket-20261220-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "有提把並可整籃提起，讓袋裝冷凍食物集中，非冰桶、隔板或蔬果抽屜。"
+    },
+    {
+      "senseId": "broiler drawer:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "broiler-drawer-20261220-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加入由上方把食物烤上色，明確排除同有熱源的保溫抽屜。"
+    },
+    {
+      "senseId": "oven door seal:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "oven-door-seal-20261220-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "密封條就是柔軟長條，去除『密封條的軟條』重複；功能是貼住門縫。"
+    },
+    {
+      "senseId": "defrost button:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "defrost-button-20261220-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "面板啟用解凍而非保溫、照明或設時間。"
+    },
+    {
+      "senseId": "steam vent:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "steam-vent-20261220-0800",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "蒸氣經蓋上的開口被動排出，不需假定蓋子一定有邊緣密封圈。"
+    },
+    {
+      "senseId": "crinkle cutter:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "crinkle-cutter-20261220-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "波浪刀刃讓切面呈規律波紋，並非削皮或壓成泥。"
+    },
+    {
+      "senseId": "heat diffuser:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "questionId": "heat-diffuser-20261220-0800",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "鍋底和熱源間分散爐熱，不是做完料理後的散熱架或鍋口遮網。"
+    },
+    {
+      "senseId": "comment-only access:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "comment-only-access-20261220-0830",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "能留言，不能直接編輯；與只能看、可改文、擁有者三種權限不同。"
+    },
+    {
+      "senseId": "link expiration:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "link-expiration-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "失效的是分享連結，不是刪檔、重設密碼或儲存容量；調整中文語序。 撰寫設定用語和網址失效的明確情境，不暗示其他權限一併撤銷。"
+    },
+    {
+      "senseId": "named version:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "named-version-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "為既有歷史狀態加名稱，不是更改整份文件標題、建立新檔或新資料夾。 首例指向版本記錄中可辨識的歷史版本。"
+    },
+    {
+      "senseId": "resolve a comment:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "resolve-a-comment-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "在保留留言記錄的前提下改變處理狀態，不是刪除、新增或改留言內容。"
+    },
+    {
+      "senseId": "jump to page:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "jump-to-page-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用頁碼前往指定位置，而不是印出、放大或在內文中搜尋數字。"
+    },
+    {
+      "senseId": "close without saving:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "close-without-saving-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "不保留本次未存修改而關閉；原檔不等於用來測試的副本，修正第二例。"
+    },
+    {
+      "senseId": "mirror margins:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "mirror-margins-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對開頁的內外側留白對稱配置，不是固定每頁同一側，也不是行距或置中。"
+    },
+    {
+      "senseId": "section break:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "section-break-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "分節後才可單獨設定編號或頁面方向；換行、頁碼、定位點本身不會分節。 釋義改為標記相鄰兩節的交界，不限定整份文件只有兩節。"
+    },
+    {
+      "senseId": "keep with next:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "keep-with-next-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留題幹與緊接其後的一段同頁；新頁、置中或增行距不等同維持相鄰段落。"
+    },
+    {
+      "senseId": "match case:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "match-case-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "匹配字母大小寫，不涉及取代或相似字；不是語義辨識，仍可能找到其他同樣大小寫的字。"
+    },
+    {
+      "senseId": "find whole words:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "find-whole-words-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "僅比對完整單字，不包含較長字中的片段，且與區分大小寫不同。"
+    },
+    {
+      "senseId": "repeat header row:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "repeat-header-row-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同一張表跨頁時重複欄名，不是畫面捲動時固定表頭、更不是頁尾。"
+    },
+    {
+      "senseId": "outdent a bullet:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "outdent-a-bullet-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "升的是清單項目層級，不只是移動符號；不刪項目、不增加縮排或改粗體。"
+    },
+    {
+      "senseId": "restart numbering:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "restart-numbering-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指定重新開始的序號；不是延續前一份清單、移除數字或依字母排序。"
+    },
+    {
+      "senseId": "split a cell:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "split-a-cell-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "把單一位置的一格拆成多格，與合併、刪列或縮放整張表不同。"
+    },
+    {
+      "senseId": "sync pending:document-interfaces",
+      "batch": "20261220-0830",
+      "questionId": "sync-pending-20261220-0830",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "本機可能已存，但線上尚未更新；等待本身不表示刪檔、容量不足或特定連線故障。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "bike dock:urban-trips",
+      "batch": "20261220-0730",
+      "reason": "既有詞庫已教同一種共享單車還車座，未配新題。"
+    },
+    {
+      "senseId": "stop requested:urban-trips",
+      "batch": "20261220-0730",
+      "reason": "既有內容已教車內下車請求指示，未配新題。"
+    },
+    {
+      "senseId": "stretch lid:kitchen-hardware-and-prep",
+      "batch": "20261220-0800",
+      "reason": "既有材質與用途相同的矽膠食物蓋，未配新題。"
+    }
+  ],
+  "intake": 45,
+  "accepted": 45,
+  "hold": 0,
+  "amended": 32,
+  "tiers": {
+    "advanced": 12,
+    "intermediate": 26,
+    "beginner": 7
+  },
+  "lexicalCrossChecks": [
+    {
+      "term": "comfort station",
+      "url": "https://home.nps.gov/subjects/camping/frontcountry-camping.htm",
+      "check": "National Park Service uses the term for campground restrooms; it does not imply a shower."
+    },
+    {
+      "term": "foot passenger",
+      "url": "https://www.bcferries.com/travel-boarding/foot-passenger-check-in",
+      "check": "BC Ferries describes a passenger fare and boarding distinct from bringing a motor vehicle."
+    },
+    {
+      "term": "broiler drawer",
+      "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23789",
+      "check": "The manufacturer documents an actual broil function on some models, distinct from a warming drawer."
+    },
+    {
+      "term": "mirror margins",
+      "url": "https://support.microsoft.com/en-us/word/set-mirror-margins-for-facing-pages",
+      "check": "Microsoft documents mirrored inside/outside margins on facing pages."
+    },
+    {
+      "term": "repeat header row",
+      "url": "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages",
+      "check": "Microsoft distinguishes repeated table row headers from the document page header."
+    },
+    {
+      "term": "find whole words",
+      "url": "https://support.microsoft.com/en-us/office/collab-files/find-text-in-an-office-file-on-a-mobile-device",
+      "check": "Whole-word matching and match-case filter separate aspects; vendor documentation used only as a terminology check."
+    }
+  ],
+  "totals": {
+    "senses": 26565,
+    "heads": 23442,
+    "questions": 53618
+  }
+}
