@@ -1,0 +1,98 @@
+[
+  {
+    "id": "boundary-mic-20261220-2200",
+    "senseId": "boundary mic:microphone-placed-on-surface",
+    "meaning": {
+      "sentence": "The tiny mic was built to sit flush against a flat tabletop so it could pick up the discussion without a stand. It was the ___.",
+      "translation": "這支小麥克風設計成貼著平坦的桌面收音，不用支架也能錄下討論。它是界面麥克風。",
+      "reason": "clip-on lavalier（領夾式麥克風）：領夾式麥克風是夾在衣服上，題目要放在平桌面收音；handheld microphone（手持式麥克風）：手持式麥克風設計成拿在手裡，這支要貼著桌面用；contact pickup（接觸式拾音器）：接觸式拾音器收的是物體本身的振動，題目要錄的是桌邊的說話聲。"
+    },
+    "cloze": {
+      "sentence": "For a radio play, the technician put the ___ flat on the studio floor. It was built for that position and recorded the sound in the room, not vibrations inside the boards.",
+      "translation": "錄廣播劇時，技師把界面麥克風平放在錄音室地板上。這支麥克風本來就是設計成貼地使用，錄下的是室內的聲音，不是地板裡的振動。",
+      "reason": "clip-on lavalier（領夾式麥克風）：這支要貼地放，不是夾在演員衣服上；handheld microphone（手持式麥克風）：技師明說器材要平放在地上，沒有人拿在手上；contact pickup（接觸式拾音器）：題目要錄室內聽到的聲音，不是收錄地板板材本身的振動。"
+    },
+    "other": [
+      [
+        "clip-on lavalier",
+        "領夾式麥克風"
+      ],
+      [
+        "handheld microphone",
+        "手持式麥克風"
+      ],
+      [
+        "contact pickup",
+        "接觸式拾音器"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "138f66e9f5d39cd476fff19ad8bc8eed7a956848"
+    }
+  },
+  {
+    "id": "slapback-echo-20261220-2200",
+    "senseId": "slapback echo:single-short-delayed-repeat",
+    "meaning": {
+      "sentence": "The editor played a sample in which each drum hit came back once almost immediately, with no long tail or second repeat. The effect was ___.",
+      "translation": "剪輯師播了一段示範：每敲一下鼓，幾乎立刻就聽到一次重複聲，沒有長長的尾音，也不會再重複第二次。那是短延遲回音。",
+      "reason": "long reverb（長殘響）：題目是原聲後立刻出現一次清楚的重複聲，不是拖長的空間殘響；series of echoes（一連串回音）：每次只回一次，不是一連串逐漸變小的回音；noise gate（噪音閘）：噪音閘是把低於設定門檻的訊號壓低或靜音，不會讓每一下鼓聲再出現一次。"
+    },
+    "cloze": {
+      "sentence": "On the trailer soundtrack, the actor’s line came back as one short, distinct repeat, then stopped. The director kept the ___ because she didn’t want a trail of fading repeats.",
+      "translation": "預告片的聲軌中，演員說完一句台詞後，很快就聽到一次清楚的重複聲，接著就停了。導演保留這個短延遲回音，因為她不想要一連串慢慢變小的重複聲。",
+      "reason": "long reverb（長殘響）：台詞只回來一次，不會像長殘響一樣拖著尾音；series of echoes（一連串回音）：題目說回音一次就停了，不是一路重複下去；noise gate（噪音閘）：噪音閘會把低於設定門檻的訊號壓低或靜音，不會把台詞重複一次。"
+    },
+    "other": [
+      [
+        "long reverb",
+        "長殘響"
+      ],
+      [
+        "series of echoes",
+        "一連串回音"
+      ],
+      [
+        "noise gate",
+        "噪音閘"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "138f66e9f5d39cd476fff19ad8bc8eed7a956848"
+    }
+  },
+  {
+    "id": "rough-mix-20261220-2200",
+    "senseId": "rough mix:draft-audio-mix",
+    "meaning": {
+      "sentence": "The student combined the interview and music tracks at tentative levels so the group could review the balance before locking it in. The result was a ___.",
+      "translation": "學生先把訪談和配樂音軌試著混在一起、暫定音量，讓大家在定稿前聽聽各音軌的音量平不平衡。學生做的是初步混音。",
+      "reason": "raw take（未混音的原始錄音）：學生已經把幾條音軌混在一起，不只是一段剛錄下來的素材；final mix（定稿混音）：大家還要聽過後調整，不是定稿；release master（發行用母帶）：這份音檔是為了討論混音，不是已做完母帶、可以發行的成品。"
+    },
+    "cloze": {
+      "sentence": "The podcast team listened to a ___ of the episode to judge whether the intro music drowned out the guest. They could still move the levels around before the final version.",
+      "translation": "Podcast 團隊先聽這一集的初步混音，判斷片頭音樂會不會蓋過來賓的聲音。定稿前，還可以調整各音軌的音量。",
+      "reason": "raw take（未混音的原始錄音）：音樂和談話已被混在一起，不是一段沒混過的錄音；final mix（定稿混音）：團隊還在決定音量，混音還沒定稿；release master（發行用母帶）：他們還在試聽、調整，這份不是已做完可發行的母帶。"
+    },
+    "other": [
+      [
+        "raw take",
+        "未混音的原始錄音"
+      ],
+      [
+        "final mix",
+        "定稿混音"
+      ],
+      [
+        "release master",
+        "發行用母帶"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "138f66e9f5d39cd476fff19ad8bc8eed7a956848"
+    }
+  }
+]
