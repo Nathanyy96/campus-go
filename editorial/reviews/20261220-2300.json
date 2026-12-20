@@ -1,0 +1,198 @@
+{
+  "base": "12c74552251e663ed1114184d273ec59d1d736a5",
+  "freeze": "2026-12-20T23:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-2100",
+      "entryCommit": "1cbefaf379fbb768749e4bfee01edc22a950be9c",
+      "questionCommit": "5957066a88facbce216cabfcff5f85493e3a4e16",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2300-01.json",
+        "editorial/questions/qa-approved-20261220-2300-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-2130",
+      "entryCommit": "4db5e9d76ceec7f9eaec7a90bc435bc410447850",
+      "questionCommit": "b7f97222680c0590f6a48914d78da4ff669e5dc0",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2300-02.json",
+        "editorial/questions/qa-approved-20261220-2300-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-2200",
+      "entryCommit": "138f66e9f5d39cd476fff19ad8bc8eed7a956848",
+      "questionCommit": "0803237341b2e79a35551584c801d200d98e68c3",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2300-03.json",
+        "editorial/questions/qa-approved-20261220-2300-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-2230",
+      "entryCommit": "68f7bf244e7b1281ebc21ca160e5709729d65c8c",
+      "questionCommit": "ba76c5768791e635fb8b3ad552af7653231decac",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-2300-04.json",
+        "editorial/questions/qa-approved-20261220-2300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "sand back:abrade-existing-coating",
+      "batch": "20261220-2100",
+      "questionId": "sand-back-20261220-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "逐步磨去既有塗層直到露出指定下層，非除塵、拋亮或再塗一層；英式工坊用法。"
+    },
+    {
+      "senseId": "soft jaws:protective-clamp-faces",
+      "batch": "20261220-2100",
+      "questionId": "soft-jaws-20261220-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "強調相較原夾面較軟，不要求本身像橡膠可變形，也不保證不留痕；夾面、手柄和螺栓功能不同。"
+    },
+    {
+      "senseId": "factory edge:original-manufactured-edge",
+      "batch": "20261220-2100",
+      "questionId": "factory-edge-20261220-2100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "板材原本出廠的邊，不是後來才裁的邊，亦非中線或額外保護件。"
+    },
+    {
+      "senseId": "spit with rain:very-light-rain-starting",
+      "batch": "20261220-2130",
+      "questionId": "spit-with-rain-20261220-2130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是英式口語固定天氣用法，有別於普通 drizzle 或 a few drops of rain 的透明名詞表達。釋義題保留開始飄雨，填空題改為仍在飄雨，避免誤判為一定是雨開始。雨滴及雨勢弱，排除冰雹、大雨與放晴。概念核對：https://dictionary.cambridge.org/dictionary/english/spit ；未借用例句或定義措辭。"
+    },
+    {
+      "senseId": "boundary mic:microphone-placed-on-surface",
+      "batch": "20261220-2200",
+      "questionId": "boundary-mic-20261220-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "貼近平面收環境中的聲音，不是拿在手上、夾在衣服上或量物體振動。"
+    },
+    {
+      "senseId": "slapback echo:single-short-delayed-repeat",
+      "batch": "20261220-2200",
+      "questionId": "slapback-echo-20261220-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "短延遲後只聽到一次明顯重複，區別長殘響、多次回音和低電平抑制。"
+    },
+    {
+      "senseId": "rough mix:draft-audio-mix",
+      "batch": "20261220-2200",
+      "questionId": "rough-mix-20261220-2200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已混合音軌並做初步音量平衡，但仍可調整；不是未混原始錄音、定稿或發行母帶。"
+    },
+    {
+      "senseId": "run warm:operate-with-mild-heat",
+      "batch": "20261220-2230",
+      "questionId": "run-warm-20261220-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "溫度只小幅升高，與維持室溫、過熱、停機意思不同；僅描述溫度，不認定安全。"
+    },
+    {
+      "senseId": "delayed finish:cycle-end-time-control",
+      "batch": "20261220-2230",
+      "questionId": "delayed-finish-20261220-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "設定完成而非啟動、加速或暫停；中文貼近台灣家電選單和口語。"
+    },
+    {
+      "senseId": "top rack only:upper-dishwasher-rack-label",
+      "batch": "20261220-2230",
+      "questionId": "top-rack-only-20261220-2230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題均為特定標示的洗碗機上籃限制，非手洗、任一層或下層；更正印字標示非符號。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "donor machine:machine-supplies-parts",
+      "reason": "已有 for parts:repair-condition 涵蓋以物品零件修另一件的學習區分；Q2100 未納入。"
+    },
+    {
+      "senseId": "bus a table:remove-used-dishes",
+      "reason": "已有 clear the table:remove-things-after-meal 涵蓋餐後移除杯盤；Q2130 未納入。"
+    },
+    {
+      "senseId": "load sensing:automatic-load-based-adjustment",
+      "reason": "既有 load sensor:laundry-and-clothing-care 的 Meaning 已教透過偵測衣物量調整行程；Q2230 不重複出題。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-20T23:00:26Z",
+    "strictCutoffUtc": "2026-12-20T23:00:00Z",
+    "refs": 1219,
+    "orderedRefSha256": "261f7904207e8bcb62fc0a76c7144647dc692656ce69d41a188211daac022459",
+    "priorApprovedPacks": 796,
+    "pinnedBanks": 6
+  },
+  "intake": 10,
+  "accepted": 10,
+  "hold": 0,
+  "amended": 10,
+  "tiers": {
+    "advanced": 6,
+    "intermediate": 4
+  },
+  "lexicalCrossChecks": [
+    {
+      "senseId": "spit with rain:very-light-rain-starting",
+      "source": "Cambridge Dictionary, spit (RAIN)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/spit",
+      "role": "corroborates British informal very-light-rain weather use, no quote or examples reused"
+    },
+    {
+      "group": "recording",
+      "sources": [
+        "Shure",
+        "Roland BOSS",
+        "Berklee"
+      ],
+      "role": "source usage checked by entries reviewer; no outside definitions or examples copied"
+    },
+    {
+      "group": "appliance",
+      "sources": [
+        "Solid State Logic",
+        "Samsung",
+        "Whirlpool",
+        "Rubbermaid"
+      ],
+      "role": "label usage checked by entries reviewer; no material imported"
+    }
+  ],
+  "totals": {
+    "senses": 26703,
+    "heads": 23580,
+    "questions": 53894
+  }
+}
