@@ -1,0 +1,34 @@
+[
+  {
+    "id": "bag-sizer-20261220-0330",
+    "senseId": "bag sizer:venue-storage",
+    "meaning": {
+      "sentence": "At the gate, a traveler lowered her carry-on into the empty metal ___ to see whether any part of the bag extended beyond its frame.",
+      "translation": "登機口有個空的金屬尺寸框，一位旅客把隨身行李試放進去，看有沒有哪一部分超出框的邊緣。",
+      "reason": "luggage scale（行李秤）：這裡是看箱子能不能放進框內，不是秤重量；baggage conveyor（行李輸送帶）：框只用來比尺寸，不會把箱子往前送；security scanner（安檢掃描機）：這裡檢查外部尺寸，不是掃描行李裡的物品"
+    },
+    "cloze": {
+      "sentence": "Even though the suitcase was light, its wheels stuck out when Mark placed it in the ___ to check its dimensions.",
+      "translation": "行李箱雖然很輕，但馬克把它放進隨身行李尺寸框時，輪子還是突出框外。",
+      "reason": "luggage scale（行李秤）：判斷依據是箱子有沒有超出框緣，不是重量讀數；baggage conveyor（行李輸送帶）：箱子放進固定框內比大小，沒有被輸送走；security scanner（安檢掃描機）：旅客是看外側的輪子是否超出尺寸框，不是在檢查箱內物品"
+    },
+    "other": [
+      [
+        "luggage scale",
+        "行李秤"
+      ],
+      [
+        "baggage conveyor",
+        "行李輸送帶"
+      ],
+      [
+        "security scanner",
+        "安檢掃描機"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "c4dfac3fbe38eac8c1a7cdf5dc9f54f47c60dbcd"
+    }
+  }
+]

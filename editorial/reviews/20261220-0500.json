@@ -1,0 +1,159 @@
+{
+  "base": "242235db19f68d48c88a33f48e12714bfbf8bd6d",
+  "freeze": "2026-12-20T05:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-0300",
+      "entryCommit": "6b5acadbf8bde11bd1c74ffe3d225cbe41e9272f",
+      "questionCommit": "abfdac05b4ac0b5e299bfc59e0ac9aeb1aed3e39",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0500-01.json",
+        "editorial/questions/qa-approved-20261220-0500-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-0330",
+      "entryCommit": "c4dfac3fbe38eac8c1a7cdf5dc9f54f47c60dbcd",
+      "questionCommit": "2312c8745ddc261c3cce4bf569089f5071d62612",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0500-02.json",
+        "editorial/questions/qa-approved-20261220-0500-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-0400",
+      "entryCommit": "4532f50b235d0f244f3277a0651c3f4f63524c1e",
+      "questionCommit": "f1f46ac20d75e616a5617e79314baa877e55a997",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0500-03.json",
+        "editorial/questions/qa-approved-20261220-0500-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-0430",
+      "entryCommit": "ced14713c0c138c33add74de85135d0759af8319",
+      "questionCommit": "792039f49d5d1fcf97b703a525221fc0504b6b62",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-0500-04.json",
+        "editorial/questions/qa-approved-20261220-0500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "for parts:repair-condition",
+      "batch": "20261220-0300",
+      "questionId": "for-parts-20261220-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都是留下或出售無法正常使用的整件物品，為了取用可用零件，排除展示、運作和保固；中文指明自行車社。"
+    },
+    {
+      "senseId": "bag sizer:venue-storage",
+      "batch": "20261220-0330",
+      "questionId": "bag-sizer-20261220-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用金屬框及突出框外的輪子判斷尺寸，不是重量、輸送或安檢；譯文和釋義避免暗示通用航空規則。"
+    },
+    {
+      "senseId": "mic runner:live-discussion",
+      "batch": "20261220-0400",
+      "questionId": "mic-runner-20261220-0400",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "遞麥克風給坐在席間的發言者，與主持、調音、驗票職責區別；修正譯文及音控比較。"
+    },
+    {
+      "senseId": "press-on nails:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "press-on-nails-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "甲片預先成形並戴上，排除柔軟薄膜、局部裝飾和只能看色澤的展示樣品。"
+    },
+    {
+      "senseId": "nail wrap:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "nail-wrap-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "本題明示全甲薄膜與局部小貼紙分開使用，不限制商家用詞；排除硬甲片和試色樣。"
+    },
+    {
+      "senseId": "nail swatch:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "nail-swatch-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "是塗了指甲油的展示甲片，非貼紙、瓶子或銼刀；不是拿來戴的假甲。"
+    },
+    {
+      "senseId": "nail sticker:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "nail-sticker-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩題都是只點綴一角的小圖案，排除本題所指全甲貼膜、硬甲片、試色片；保留不同商家可能用 sticker 指全甲膜的用法提醒。"
+    },
+    {
+      "senseId": "nail stamping plate:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "nail-stamping-plate-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Metal plate retains engraved design; separate stamper lifts pattern, not buffer or stencil. Check nail art stamping plate as alias."
+    },
+    {
+      "senseId": "twist-up tube:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "twist-up-tube-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Turn mechanism moves a solid stick as a unit; distinct from squeezing, pumping, or drawing up liquid. Compare twist-up container if same retractable solid-stick sense."
+    },
+    {
+      "senseId": "refill pan:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "refill-pan-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Replaceable pressed powder pan inserts into existing case, not outer case or applicator. Compare makeup refill pan by exact sense."
+    },
+    {
+      "senseId": "compact mirror:grooming-items",
+      "batch": "20261220-0430",
+      "questionId": "compact-mirror-20261220-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Portable personal mirror, not mirror fixed in room/vehicle or brush. Pocket mirror may cover identical taught sense, depending on folding detail."
+    }
+  ],
+  "upstreamDeferred": [],
+  "intake": 11,
+  "accepted": 11,
+  "hold": 0,
+  "amended": 11,
+  "tiers": {
+    "intermediate": 9,
+    "beginner": 1,
+    "advanced": 1
+  },
+  "totals": {
+    "senses": 26498,
+    "heads": 23375,
+    "questions": 53484
+  }
+}
