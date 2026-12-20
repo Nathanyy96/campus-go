@@ -1,0 +1,258 @@
+[
+  {
+    "id": "dockless-bike-20261220-0730",
+    "senseId": "dockless bike:urban-trips",
+    "meaning": {
+      "sentence": "The rental in this story is a ___: riders return it in a permitted zone without locking it into a fixed stand.",
+      "translation": "故事裡借的是無樁共享單車，在允許的區域還車，不必把車鎖進固定車樁。",
+      "reason": "docked bike（有樁共享單車）：題目明說要借還的車不用鎖進固定車樁；private bike（私人單車）：說的是在系統裡借還共享車，不是自己的單車；bike trailer（單車拖車）：題目說借的是能騎的共享單車，不是車後的拖車"
+    },
+    "cloze": {
+      "sentence": "I ended my ___ rental in the marked return zone. The app accepted the return even though there was no docking stand there.",
+      "translation": "我在有標線的還車區還了無樁共享單車。那裡沒有車樁，App 還是顯示還車成功。",
+      "reason": "docked bike（有樁共享單車）：現場沒有車樁，依然能完成還車；private bike（私人單車）：用 App 結束的是租借，不是停自己的車；bike trailer（單車拖車）：還的是租來騎的單車，不是裝東西的拖車"
+    },
+    "other": [
+      [
+        "docked bike",
+        "有樁共享單車"
+      ],
+      [
+        "private bike",
+        "私人單車"
+      ],
+      [
+        "bike trailer",
+        "單車拖車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "side-platform-20261220-0730",
+    "senseId": "side platform:urban-trips",
+    "meaning": {
+      "sentence": "On the plan, the ___ runs along the outside of the eastern track. There are no tracks on its other side.",
+      "translation": "圖上的側式月台沿著東側軌道的外緣，另一邊沒有鐵軌。",
+      "reason": "island platform（島式月台）：島式月台在兩條軌道中間，這裡只有一側有軌道；ticket hall（售票大廳）：空格是沿著鐵軌的月台，不是售票空間；pedestrian crossing（行人穿越道）：空格沿軌道平行延伸，不是供人橫越的路線"
+    },
+    "cloze": {
+      "sentence": "From the footbridge I could see both tracks beside each other, with a ___ on each outer edge and no platform in the middle.",
+      "translation": "從天橋上可以看到兩條鐵軌並排，兩側外緣各有一座側式月台，中間沒有月台。",
+      "reason": "island platform（島式月台）：題目明說月台不在中間，而在軌道外側；ticket hall（售票大廳）：外緣看到的是列車停靠的月台，不是售票區；pedestrian crossing（行人穿越道）：橋下說的是兩座月台，沒有在描述過馬路的設施"
+    },
+    "other": [
+      [
+        "island platform",
+        "島式月台"
+      ],
+      [
+        "ticket hall",
+        "售票大廳"
+      ],
+      [
+        "pedestrian crossing",
+        "行人穿越道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "boarding-only-20261220-0730",
+    "senseId": "boarding only:urban-trips",
+    "meaning": {
+      "sentence": "The ferry gate sign reads ___. People joining the ferry use this gate, while people leaving it use a separate one.",
+      "translation": "渡輪閘門上寫著「只供上船」；要搭船的人走這一門，下船的人另走一門。",
+      "reason": "exit only（只供離開）：這一門給要上船的人，不是給下船的人；no boarding（禁止上車）：告示是允許搭乘的人從此進去，不是禁止上船；staff only（限工作人員）：題目分的是乘客上船和下船的動線，不是工作人員身分"
+    },
+    "cloze": {
+      "sentence": "Buses use Bay 4 to take on passengers and never drop anyone off there, so the notice over the bay reads ___.",
+      "translation": "公車在四號月台只讓乘客上車，不會讓人在那裡下車，所以上方的告示寫著「只供上車」。",
+      "reason": "exit only（只供離開）：四號月台用來上車，不是下車出口；no boarding（禁止上車）：這個月台正是乘客上車的地方；staff only（限工作人員）：使用這裡的是上車的乘客，不限工作人員"
+    },
+    "other": [
+      [
+        "exit only",
+        "只供離開"
+      ],
+      [
+        "no boarding",
+        "禁止上車"
+      ],
+      [
+        "staff only",
+        "限工作人員"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "take-the-exit-marked-20261220-0730",
+    "senseId": "take the exit marked:urban-trips",
+    "meaning": {
+      "sentence": "The directions say to ___ “Library”: the same word is printed above the door you should go out through.",
+      "translation": "指示說從標有「圖書館」的出口出去；應該走的那扇門上方就印著相同的字。",
+      "reason": "wait by the sign marked（在標有……的牌子旁等）：指示要穿過出口，不是留在牌子旁邊等；look for the map marked（找標有……的地圖）：文字印在該走出去的門上，不是在找地圖；skip the exit marked（跳過標有……的出口）：標有圖書館的門正是要走的門，不是要跳過的"
+    },
+    "cloze": {
+      "sentence": "I asked which way out would put me on Linden Street. Ina said, “___ ‘Linden Street’ and I'll meet you outside.”",
+      "translation": "我問從哪裡出去會到林登街。伊娜說：「從標有『林登街』的出口出去，我在外面等你。」",
+      "reason": "wait by the sign marked（在標有……的牌子旁等）：伊娜要對方到外面會合，不是留在站內牌子旁；look for the map marked（找標有……的地圖）：問題是在問走哪個出口，不是在找地圖；skip the exit marked（跳過標有……的出口）：標有林登街的出口就是會合用的出口，不是要避開"
+    },
+    "other": [
+      [
+        "wait by the sign marked",
+        "在標有……的牌子旁等"
+      ],
+      [
+        "look for the map marked",
+        "找標有……的地圖"
+      ],
+      [
+        "skip the exit marked",
+        "跳過標有……的出口"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "outbound-platform-20261220-0730",
+    "senseId": "outbound platform:urban-trips",
+    "meaning": {
+      "sentence": "On this route, trains heading away from Central Station use the ___, and trains towards Central use the one opposite.",
+      "translation": "這條路線上，往遠離中央車站方向的列車停靠外向列車月台，朝中央車站開的則停對面。",
+      "reason": "inbound platform（內向列車月台）：內向在這條路線是朝中央車站，題目要找離開中央車站的一側；bus bay（公車停靠區）：這裡等的是軌道列車，不是公車；station concourse（車站大廳）：題目問的是指定行車方向的停靠月台，不是大廳"
+    },
+    "cloze": {
+      "sentence": "To visit a suburb further from downtown, we waited on the ___ at Hill Road. The sign pointed away from the city center.",
+      "translation": "要去離市中心更遠的郊區，我們在山路站的外向列車月台等車，指標標示的方向是離開市中心。",
+      "reason": "inbound platform（內向列車月台）：指標朝離開市中心的方向，不是進城；bus bay（公車停靠區）：山路站這裡要選的是列車方向，不是在選公車停靠區；station concourse（車站大廳）：大廳不專供某個方向的列車停靠"
+    },
+    "other": [
+      [
+        "inbound platform",
+        "內向列車月台"
+      ],
+      [
+        "bus bay",
+        "公車停靠區"
+      ],
+      [
+        "station concourse",
+        "車站大廳"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "audible-stop-announcement-20261220-0730",
+    "senseId": "audible stop announcement:urban-trips",
+    "meaning": {
+      "sentence": "The train's ___ says the next station's name through the speakers so passengers don't have to read it.",
+      "translation": "列車的語音報站透過喇叭播出下一站站名，乘客不用看文字也能知道。",
+      "reason": "route diagram（路線圖）：路線圖是給人看的，不會從喇叭念下一站；text-only display（純文字顯示器）：題目說不用看文字，是從喇叭聽到站名；door chime（車門提示音）：提示音提醒車門動作，不會念出下一站的名稱"
+    },
+    "cloze": {
+      "sentence": "The display froze on the previous station, but Mara still heard “East Park” through the train speaker in the ___.",
+      "translation": "螢幕還停在上一站，但瑪拉仍從車廂喇叭的語音報站聽到「東公園站」。",
+      "reason": "route diagram（路線圖）：瑪拉是用耳朵聽到站名，不是從路線圖看到；text-only display（純文字顯示器）：螢幕卡住了，站名是透過聲音播出的；door chime（車門提示音）：聽到的是「東公園站」這個站名，不是車門提示音"
+    },
+    "other": [
+      [
+        "route diagram",
+        "路線圖"
+      ],
+      [
+        "text-only display",
+        "純文字顯示器"
+      ],
+      [
+        "door chime",
+        "車門提示音"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "pickup-pin-20261220-0730",
+    "senseId": "pickup pin:urban-trips",
+    "meaning": {
+      "sentence": "The ___ is the map marker that tells the ride driver exactly where to collect the passenger.",
+      "translation": "叫車地圖上的上車定位點，會告訴司機要在哪裡接乘客。",
+      "reason": "destination pin（目的地標記）：空格標的是接人的起點，不是乘客要前往的地方；fare estimate（預估車資）：預估車資顯示金額，不是地圖上的接人位置；route line（路線線條）：空格指單一上車點，不是沿途的整條線"
+    },
+    "cloze": {
+      "sentence": "My destination stayed the same, but I moved the ___ to the library entrance because that was where I'd be waiting for the ride.",
+      "translation": "目的地沒變，但我把上車定位點移到圖書館入口，因為我會在那裡等司機來接。",
+      "reason": "destination pin（目的地標記）：目的地沒變，移動的是等司機來接的位置；fare estimate（預估車資）：改的是地圖上的位置，不是車資金額；route line（路線線條）：把一個接人點移到入口，不是在改畫整條路線"
+    },
+    "other": [
+      [
+        "destination pin",
+        "目的地標記"
+      ],
+      [
+        "fare estimate",
+        "預估車資"
+      ],
+      [
+        "route line",
+        "路線線條"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  },
+  {
+    "id": "foot-passenger-20261220-0730",
+    "senseId": "foot passenger:urban-trips",
+    "meaning": {
+      "sentence": "The ticket marked ___ is for someone boarding the ferry without a vehicle.",
+      "translation": "標有「徒步乘客」的票，是給不帶車搭渡輪的人用的。",
+      "reason": "vehicle passenger（隨車乘客）：票種說明是不帶車搭船，不是隨車上船；crew member（船員）：題目講的是乘客買的票，不是船上工作的人；tour guide（導遊）：票種按是否帶車區分，不是在標示導覽職務"
+    },
+    "cloze": {
+      "sentence": "Milo parked the car on the mainland and boarded the ferry as a ___, carrying just a small backpack.",
+      "translation": "米洛把車停在出發地，只背了個小背包，以徒步乘客的身分搭上渡輪。",
+      "reason": "vehicle passenger（隨車乘客）：車留在出發地，人是自己走上船的；crew member（船員）：米洛是搭船的人，沒有在船上工作；tour guide（導遊）：題目是說米洛沒帶車上船，不是說他帶團"
+    },
+    "other": [
+      [
+        "vehicle passenger",
+        "隨車乘客"
+      ],
+      [
+        "crew member",
+        "船員"
+      ],
+      [
+        "tour guide",
+        "導遊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "2c93b3b95838cc7b8947299fab838218990842c5"
+    }
+  }
+]
