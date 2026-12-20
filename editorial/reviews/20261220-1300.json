@@ -1,0 +1,349 @@
+{
+  "base": "2fd97db04bf0bad6bad15c51cacd20b77a43ce0c",
+  "freeze": "2026-12-20T13:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-1100",
+      "entryCommit": "a00e85628fc6704623619ad6a372549b00d3b0f5",
+      "questionCommit": "8b9987d4ac2e223c88e8a3e3a2307577299bd62b",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1300-01.json",
+        "editorial/questions/qa-approved-20261220-1300-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-1130",
+      "entryCommit": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95",
+      "questionCommit": "12ee935ca895cbf67f60e9e00fcd3fbd52245285",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1300-02.json",
+        "editorial/questions/qa-approved-20261220-1300-02.json"
+      ]
+    },
+    {
+      "batch": "20261220-1200",
+      "entryCommit": "6549d68f2ca5eb2973fa54529df0ece9e5147f94",
+      "questionCommit": "72df15a991bc3c3cbffc0fe4f481ed69e0e24127",
+      "intake": 5,
+      "accepted": 5,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1300-03.json",
+        "editorial/questions/qa-approved-20261220-1300-03.json"
+      ]
+    },
+    {
+      "batch": "20261220-1230",
+      "entryCommit": "b08ea39af193b5867b4aa3e20a85e2ac6b71c85c",
+      "questionCommit": "88e4171d2286d0101b8b0f98102b521ca13dedfe",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261220-1300-04.json",
+        "editorial/questions/qa-approved-20261220-1300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "hollow knock:everyday-sound",
+      "batch": "20261220-1100",
+      "questionId": "hollow-knock-20261220-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以中空容器的敲擊與共鳴對照刮擦、連續聲及短促喀聲；不把 click 限縮成卡扣。"
+    },
+    {
+      "senseId": "cut through the noise:everyday-sound",
+      "batch": "20261220-1100",
+      "questionId": "cut-through-the-noise-20261220-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "噪音持續但目標聲清楚，不是讓機器停下、融入背景或變小；中譯改成可聞的鐘聲。"
+    },
+    {
+      "senseId": "trail off:everyday-sound",
+      "batch": "20261220-1100",
+      "questionId": "trail-off-20261220-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "後幾字逐漸變小而停住，非突然切斷、變大或重新響起；中譯保留未完語意。"
+    },
+    {
+      "senseId": "wouldn't go that far:polite-replies",
+      "batch": "20261220-1100",
+      "questionId": "wouldnt-go-that-far-20261220-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "先引出對方稱完美的強評語，再用仍然太小的標籤限縮；不是否定全部或問詳細資訊。"
+    },
+    {
+      "senseId": "swish it around:everyday-cleanup",
+      "batch": "20261220-1100",
+      "questionId": "swish-it-around-20261220-1100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "讓液體沿杯壁流動，非靜置、立刻倒出或擦乾；改用果汁與果肉使場景自然。"
+    },
+    {
+      "senseId": "freshen up:everyday-cleanup",
+      "batch": "20261220-1100",
+      "questionId": "freshen-up-20261220-1100",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "拍照前或只花幾分鐘整理衣領頭髮，可見非洗澡限定、正式打扮、休息或打包。"
+    },
+    {
+      "senseId": "take the next customer:service-counter",
+      "batch": "20261220-1130",
+      "questionId": "take-the-next-customer-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Front of queue means new customer; not closing, stock check, or repeating service."
+    },
+    {
+      "senseId": "bag it separately:service-counter",
+      "batch": "20261220-1130",
+      "questionId": "bag-it-separately-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Own bag explicitly required, excluding simply no packaging."
+    },
+    {
+      "senseId": "swipe to dismiss:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "swipe-to-dismiss-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Current banner disappears without scheduling return, unlike snooze, expand or turning screen off."
+    },
+    {
+      "senseId": "back out of the menu:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "back-out-of-the-menu-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Return to prior page without quitting/saving/deeper submenu."
+    },
+    {
+      "senseId": "app switcher:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "app-switcher-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Recent app view used to switch; does not guarantee all cards still running or specific gestures."
+    },
+    {
+      "senseId": "force-quit:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "force-quit-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Explicit force termination distinct from hiding, bookmarking, updating."
+    },
+    {
+      "senseId": "snooze notifications:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "snooze-notifications-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Temporary muting with later resumption; not a promise all missed notifications will replay."
+    },
+    {
+      "senseId": "tap outside the box:mobile-actions",
+      "batch": "20261220-1130",
+      "questionId": "tap-outside-the-box-20261220-1130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "Tap area outside dialog, not its title/border/close icon; behavior particular to depicted UI."
+    },
+    {
+      "senseId": "write in full sentences:classroom-directions",
+      "batch": "20261220-1200",
+      "questionId": "write-in-full-sentences-20261220-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示以書面寫成完整陳述，區別列字、選答及口答。"
+    },
+    {
+      "senseId": "write one word per blank:classroom-directions",
+      "batch": "20261220-1200",
+      "questionId": "write-one-word-per-blank-20261220-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "兩個空格各容一個字，不是完整句、只填數字或留白。"
+    },
+    {
+      "senseId": "read it back to yourself:classroom-directions",
+      "batch": "20261220-1200",
+      "questionId": "read-it-back-to-yourself-20261220-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "自己把文字讀出聲來檢查，不是只看標題、傳給他人或劃掉。"
+    },
+    {
+      "senseId": "back it off a turn:ordinary-assembly",
+      "batch": "20261220-1200",
+      "questionId": "back-it-off-a-turn-20261220-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "指定往鬆的方向整整一圈，仍不拆下；排除鎖緊、取出和只鬆半圈。"
+    },
+    {
+      "senseId": "alignment peg:ordinary-assembly",
+      "batch": "20261220-1200",
+      "questionId": "alignment-peg-20261220-1200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "小銷插入配合孔使零件互相對準，不是封邊裝飾、量距或墊面，也不排除支撐用途。"
+    },
+    {
+      "senseId": "take a cancellation slot:appointment-logistics",
+      "batch": "20261220-1230",
+      "questionId": "take-a-cancellation-slot-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "已空出的名額由候補者接下；不教登記候補或只是看到有空位。修正夜間導覽的預約用語。"
+    },
+    {
+      "senseId": "one appointment per person:appointment-logistics",
+      "batch": "20261220-1230",
+      "questionId": "one-appointment-per-person-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "以同一組同事仍可各自約，排除整組只限一個時段的解讀。"
+    },
+    {
+      "senseId": "do a sanity check:work-review",
+      "batch": "20261220-1230",
+      "questionId": "do-a-sanity-check-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "快篩明顯不合理，非正式完成稽核；把百分比題限定為互不重疊的完整分配。"
+    },
+    {
+      "senseId": "work backward from:work-review",
+      "batch": "20261220-1230",
+      "questionId": "work-backward-from-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "從已知日期或時間往前推安排，以正常台灣用語區分延後及忽略。"
+    },
+    {
+      "senseId": "close out an issue:work-review",
+      "batch": "20261220-1230",
+      "questionId": "close-out-an-issue-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明確區別確認修好、未結事項查清後的正式結案與重新開單。"
+    },
+    {
+      "senseId": "review with fresh eyes:work-review",
+      "batch": "20261220-1230",
+      "questionId": "review-with-fresh-eyes-20261220-1230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "暫離後再檢查同一個成品，並非匆匆瀏覽、保留成見或砍掉重做。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261220-1100",
+      "senseId": "sudden hush:everyday-sound",
+      "reason": "舊 go quiet 已教群眾突然安靜的同一功能。"
+    },
+    {
+      "batch": "20261220-1100",
+      "senseId": "that was on me:polite-replies",
+      "reason": "舊 on me 的責任義已實際教同一認錯句型。"
+    },
+    {
+      "batch": "20261220-1100",
+      "senseId": "brush out the tangles:everyday-cleanup",
+      "reason": "舊 detangle 已透過梳解打結的情境教相同動作。"
+    },
+    {
+      "batch": "20261220-1130",
+      "senseId": "wait off to the side:service-counter",
+      "reason": "舊 stand aside 已包含為讓出通道而到一旁短暫等待。"
+    },
+    {
+      "batch": "20261220-1130",
+      "senseId": "switch weeks:shared-home",
+      "reason": "舊 switch 或 swap shifts 已教相同的互換分工，這裡只有週期改變。"
+    },
+    {
+      "batch": "20261220-1130",
+      "senseId": "cover my turn:shared-home",
+      "reason": "舊 cover a shift 或 cover for 已教相同的暫代，而不是對調。"
+    },
+    {
+      "batch": "20261220-1200",
+      "senseId": "put a star next to:classroom-directions",
+      "reason": "舊 draw a star next to + 受詞已教用星號標示需注意之處。"
+    },
+    {
+      "batch": "20261220-1200",
+      "senseId": "trailing stem:plant-description",
+      "reason": "舊 trailing plant 已明確教莖往下垂或沿地面長。"
+    },
+    {
+      "batch": "20261220-1200",
+      "senseId": "sit squarely on:ordinary-assembly",
+      "reason": "舊 sit flat 已用杯碗情境教穩穩、平平地放著，並非指的位置必須居中。"
+    },
+    {
+      "batch": "20261220-1230",
+      "senseId": "no appointment necessary:appointment-logistics",
+      "reason": "舊 walk-ins welcome 已用不預約直接到場的場合教相同意思。"
+    },
+    {
+      "batch": "20261220-1230",
+      "senseId": "drop-off instructions:parcel-logistics",
+      "reason": "舊 delivery instructions 已用快遞按指定地點放置包裹的場合教相同指示。"
+    }
+  ],
+  "intake": 25,
+  "accepted": 25,
+  "hold": 0,
+  "amended": 24,
+  "tiers": {
+    "intermediate": 14,
+    "beginner": 7,
+    "advanced": 4
+  },
+  "lexicalCrossChecks": [
+    {
+      "term": "trail off",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/trail-away-off",
+      "check": "In the speech sense the voice fades until it stops; it does not describe changing topic. Examples remain original."
+    },
+    {
+      "term": "snooze notifications",
+      "url": "https://support.google.com/android/answer/9079661?hl=en",
+      "check": "A specific notification may be deferred where supported; do not promise this control universally or confuse it with settings that suppress future alerts."
+    },
+    {
+      "term": "switch between apps",
+      "url": "https://support.apple.com/en-euro/guide/iphone/iph1a1f981ad/ios",
+      "check": "Changing the active app is distinct from quitting the app. Examples use generic hardware-independent action."
+    },
+    {
+      "term": "force quit the app",
+      "url": "https://support.apple.com/guide/iphone/quit-and-reopen-an-app-iph83bfec492/ios",
+      "check": "Closing an app actively is not merely bringing a different one into view; examples do not prescribe a universal gesture."
+    }
+  ],
+  "totals": {
+    "senses": 26614,
+    "heads": 23491,
+    "questions": 53716
+  }
+}
