@@ -1,0 +1,258 @@
+[
+  {
+    "id": "take-the-next-customer-20261220-1130",
+    "senseId": "take the next customer:service-counter",
+    "meaning": {
+      "sentence": "Now that my register is open, I can ___: the person at the front of the queue.",
+      "translation": "我的收銀台開了，可以服務排在最前面的下一位顧客。",
+      "reason": "close the counter（關閉櫃台）：收銀台才剛開，要叫人過去，不是關起來；serve the last person again（再服務上一位）：要接的是隊首新顧客，不是已服務過的人；check the stockroom（查看庫房）：正在開收銀台接顧客，不是去庫房"
+    },
+    "cloze": {
+      "sentence": "When the last shopper had paid, Mira waved to the person waiting first and told her coworker, ‘I can ___.’",
+      "translation": "上一位客人結完帳後，米拉向隊首先等著的人招手，並告訴同事：「下一位我可以接。」",
+      "reason": "close the counter（關閉櫃台）：米拉招呼下一位，不是要關櫃；serve the last person again（再服務上一位）：上一位已經付完錢，米拉招手的是排隊的人；check the stockroom（查看庫房）：她招呼的是等待結帳的人，不是在查存貨"
+    },
+    "other": [
+      [
+        "close the counter",
+        "關閉櫃台"
+      ],
+      [
+        "serve the last person again",
+        "再服務上一位"
+      ],
+      [
+        "check the stockroom",
+        "查看庫房"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "bag-it-separately-20261220-1130",
+    "senseId": "bag it separately:service-counter",
+    "meaning": {
+      "sentence": "The clay ornament is fragile, so please ___ rather than putting it in with the tins.",
+      "translation": "陶製吊飾容易碎，請把它另外裝一袋，不要跟罐頭放一起。",
+      "reason": "put it in the same bag（把它放進同一袋）：題目明說不能跟罐頭一起裝；leave it unwrapped（就這樣不包裝）：顧客要求有獨立袋，不是不要包；take it off the bill（把它從帳單刪掉）：還是要買吊飾，只是換個袋"
+    },
+    "cloze": {
+      "sentence": "The block of strong-smelling cheese was for the picnic. I asked the clerk to ___ so it wouldn't share a bag with my scarf.",
+      "translation": "那塊氣味很重的起司是野餐要吃的，我請店員另外裝一袋，不要跟圍巾放一起。",
+      "reason": "put it in the same bag（把它放進同一袋）：我不想跟圍巾放同一袋；leave it unwrapped（就這樣不包裝）：我要起司用另一袋裝，不是完全不裝；take it off the bill（把它從帳單刪掉）：起司照買，要求分裝不是取消購買"
+    },
+    "other": [
+      [
+        "put it in the same bag",
+        "把它放進同一袋"
+      ],
+      [
+        "leave it unwrapped",
+        "就這樣不包裝"
+      ],
+      [
+        "take it off the bill",
+        "把它從帳單刪掉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "swipe-to-dismiss-20261220-1130",
+    "senseId": "swipe to dismiss:mobile-actions",
+    "meaning": {
+      "sentence": "On this mock screen, you can ___: drag the banner sideways so it disappears from view now.",
+      "translation": "在這個模擬畫面，將橫幅往旁邊滑一下就能關掉，讓它現在從畫面上消失。",
+      "reason": "tap to expand（點一下展開）：題目要橫幅消失，不是點一下放大；snooze the alert（把通知延後）：題目要現在從畫面關掉，沒有設定稍後再提醒；turn off the screen（關閉螢幕）：只是讓橫幅消失，整個畫面還要用"
+    },
+    "cloze": {
+      "sentence": "The practice app says to ___ when the pop-up covers the map. Slide it offscreen instead of setting it to return later.",
+      "translation": "練習 App 說彈出訊息擋住地圖時，滑一下就能關掉；把它滑出畫面，而不是設定稍後再出現。",
+      "reason": "tap to expand（點一下展開）：展開會讓內容占更多空間，不是把它滑走；snooze the alert（把通知延後）：題目明說不要設定晚點再出現；turn off the screen（關閉螢幕）：要看地圖，不能把整個螢幕關掉"
+    },
+    "other": [
+      [
+        "tap to expand",
+        "點一下展開"
+      ],
+      [
+        "snooze the alert",
+        "把通知延後"
+      ],
+      [
+        "turn off the screen",
+        "關閉螢幕"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "back-out-of-the-menu-20261220-1130",
+    "senseId": "back out of the menu:mobile-actions",
+    "meaning": {
+      "sentence": "If you opened settings by mistake, ___ to return to the page you were on without closing the app.",
+      "translation": "如果不小心開到設定，退出選單就能回到原頁，不必關掉 App。",
+      "reason": "open a submenu（開啟子選單）：應回原頁，不是繼續進入下一層；close the app（關閉 App）：題目明說不必關 App，只退選單；save the page（儲存頁面）：題目是退出設定，不是儲存頁面"
+    },
+    "cloze": {
+      "sentence": "‘Don't open another settings screen. ___ and look for Next on the page underneath,’ Cam told me.",
+      "translation": "卡姆告訴我：「別再開另一個設定畫面。先退出這個選單，到原本的頁面找『下一步』。」",
+      "reason": "open a submenu（開啟子選單）：要找的是選單底下原來的頁面，不是再開一層；close the app（關閉 App）：要繼續用原本的頁面，不用關掉整個 App；save the page（儲存頁面）：儲存不會把畫面從設定切回原頁"
+    },
+    "other": [
+      [
+        "open a submenu",
+        "開啟子選單"
+      ],
+      [
+        "close the app",
+        "關閉 App"
+      ],
+      [
+        "save the page",
+        "儲存頁面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "app-switcher-20261220-1130",
+    "senseId": "app switcher:mobile-actions",
+    "meaning": {
+      "sentence": "The ___ shows a card for each recently used program so you can choose which program to bring to the front.",
+      "translation": "App 切換器會顯示近期使用過的程式卡片，讓你挑一個切回前景。",
+      "reason": "app store（App 商店）：題目是切換已用過的程式，不是在找新程式下載；settings menu（設定選單）：這張卡片清單是用來切換程式，不是在改設定；notification panel（通知面板）：顯示的是最近用過的程式卡片，不是各程式傳來的通知"
+    },
+    "cloze": {
+      "sentence": "Without returning to the home screen, Jo picked the browser's preview card from the ___ and went back to reading.",
+      "translation": "喬沒回主畫面，直接在 App 切換器點選瀏覽器的預覽卡片，繼續閱讀。",
+      "reason": "app store（App 商店）：喬是回到已開過的瀏覽器，不是去商店下載；settings menu（設定選單）：喬要繼續閱讀，不是在變更設定；notification panel（通知面板）：瀏覽器的預覽卡片不是通知，點它要切回程式"
+    },
+    "other": [
+      [
+        "app store",
+        "App 商店"
+      ],
+      [
+        "settings menu",
+        "設定選單"
+      ],
+      [
+        "notification panel",
+        "通知面板"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "force-quit-20261220-1130",
+    "senseId": "force-quit:mobile-actions",
+    "meaning": {
+      "sentence": "The test app is frozen. To actually stop it instead of just switching away, use the command to ___ it.",
+      "translation": "測試用 App 當掉了。想真正結束執行而不只是切到別處，要用指令強制結束它。",
+      "reason": "minimize（縮到最小）：縮小視窗不會要求程式停止執行；bookmark（加入書籤）：書籤用來記位置，不能讓當掉的程式停止；update（更新）：更新是改版，題目要的是立即停止執行"
+    },
+    "cloze": {
+      "sentence": "The trainer asked the class to ___ the demo app: let it end entirely before reopening it, rather than leaving it hidden in the background.",
+      "translation": "講師請全班強制結束示範用的 App：先讓它完整結束再開一次，不要只把視窗藏到背景。",
+      "reason": "minimize（縮到最小）：這樣只會把視窗藏起來，題目要求結束執行；bookmark（加入書籤）：講師不是要保存頁面捷徑，而是結束再開；update（更新）：這裡只要求結束再開；沒有要求安裝新版"
+    },
+    "other": [
+      [
+        "minimize",
+        "縮到最小"
+      ],
+      [
+        "bookmark",
+        "加入書籤"
+      ],
+      [
+        "update",
+        "更新"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "snooze-notifications-20261220-1130",
+    "senseId": "snooze notifications:mobile-actions",
+    "meaning": {
+      "sentence": "To get these alerts again in half an hour instead of hearing them now, you can ___.",
+      "translation": "想讓這些通知半小時後再出現，而不是現在響，可以先延後通知。",
+      "reason": "dismiss the current alert（關閉目前這則通知）：只關掉眼前這一則，沒有安排半小時後再恢復；disable all alerts permanently（永久關閉所有提醒）：題目說半小時後還要收到；raise the alert volume（調高提醒音量）：題目要晚點再響，不是讓提醒現在更大聲"
+    },
+    "cloze": {
+      "sentence": "I used the option to ___ until my lunch break, when I wanted the reminders to resume on their own.",
+      "translation": "我把通知延後到午休，想讓提醒屆時自己恢復。",
+      "reason": "dismiss the current alert（關閉目前這則通知）：題目要設定時段，不是在移除眼前單一提示；disable all alerts permanently（永久關閉所有提醒）：午休時要恢復，不是永久關掉；raise the alert volume（調高提醒音量）：要改的是恢復時間，不是音量"
+    },
+    "other": [
+      [
+        "dismiss the current alert",
+        "關閉目前這則通知"
+      ],
+      [
+        "disable all alerts permanently",
+        "永久關閉所有提醒"
+      ],
+      [
+        "raise the alert volume",
+        "調高提醒音量"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  },
+  {
+    "id": "tap-outside-the-box-20261220-1130",
+    "senseId": "tap outside the box:mobile-actions",
+    "meaning": {
+      "sentence": "To leave the popup without touching anything in it, ___ by tapping a blank area of the page beyond its border.",
+      "translation": "要離開彈出方框又不碰裡面的東西，請點一下框線以外的頁面空白處。",
+      "reason": "tap the title（點標題）：標題在框裡，題目要求點框外；drag the border（拖動框線）：題目說點一下空白區，不是拖框線；tap the close icon（點關閉圖示）：題目要點框線之外，並不是指定圖示"
+    },
+    "cloze": {
+      "sentence": "The mock-up has no close icon. If you want the box to go away, the instructions say to ___ in the shaded space surrounding it.",
+      "translation": "模擬畫面沒有關閉圖示。要關掉方框，操作說明叫你點方框外那圈較暗的地方。",
+      "reason": "tap the title（點標題）：要點周圍暗色處，不是點框內標題；drag the border（拖動框線）：沒有要移動框線，是在框外點一下；tap the close icon（點關閉圖示）：模擬畫面沒有關閉圖示可按"
+    },
+    "other": [
+      [
+        "tap the title",
+        "點標題"
+      ],
+      [
+        "drag the border",
+        "拖動框線"
+      ],
+      [
+        "tap the close icon",
+        "點關閉圖示"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "b63c3c697b2c470c3d7b8ee594a4c4b863d41d95"
+    }
+  }
+]
