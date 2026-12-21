@@ -1,0 +1,236 @@
+{
+  "base": "9cfde28df870fb96b3843a91e8077a9bc0d94b15",
+  "freezeSlot": "2026-12-21T19:00:00Z",
+  "counts": [
+    {
+      "slot": "1700",
+      "questionsSnapshot": {
+        "sha": "60a4bcd2c0efa0adf2a1f1bb85e5a8b93be02eeb",
+        "blob": "045395e569e5b098b224f63ac1761fbc70bf2a70",
+        "sha256": "31c9d2c971695641613c8da6f15ecaabf8be4093b389bc6b25ff1abacb3936b4"
+      },
+      "entriesSnapshot": {
+        "sha": "c7e2f7eef2561dbe0a4ed7029ce1ae1aec9eb6ae",
+        "blob": "bcd838a9d59c2165a2630e302b738f5de5d33808",
+        "sha256": "d53898e44cdf3d841ba9f7a097867b7b3bffee5628f48110142a0dcec70bb5db"
+      },
+      "files": [
+        "editorial/entries/20261221-1644.json",
+        "editorial/questions/20261221-1700.json"
+      ],
+      "eligible": 9,
+      "accepted": 6
+    },
+    {
+      "slot": "1730",
+      "questionsSnapshot": {
+        "sha": "52570b7f3a5b8a837d9da5cb08dc8c972b65f152",
+        "blob": "5b3f74b9bd4d2d8c69b3eb1c7bbb7ed38e980ca8",
+        "sha256": "0f6dd18f72604a0867ba83c697c4fe8d113a06c8dfcf984a4af408c8ae5c2c9f"
+      },
+      "entriesSnapshot": {
+        "sha": "223d92358a16b47169341b2dc0b8fea404de9ebc",
+        "blob": "e2fbdf582528b7780c8c3baa9933a2549acf7543",
+        "sha256": "f2614dab6074b996d60e831eb635e82b1ee1c975a36e692f15e64bcd72db3201"
+      },
+      "files": [
+        "editorial/entries/20261221-1714.json",
+        "editorial/questions/20261221-1730.json"
+      ],
+      "eligible": 5,
+      "accepted": 4
+    },
+    {
+      "slot": "1800",
+      "questionsSnapshot": {
+        "sha": "6c3f8083ae05b482de2aae2d97d942cdb1a730f6",
+        "blob": "c8c01249cd90674c16130fd0aeabe04613958bc9",
+        "sha256": "bf20210c9c89ef43c228ab650d55f36f69b7ec784711089919ae96f1dbe1007e"
+      },
+      "entriesSnapshot": {
+        "sha": "0089e39f66bab8b626451367878c4d77c82afbe1",
+        "blob": "7530aaed0dac13145fcfc6fa13c2885d49d377b9",
+        "sha256": "f5620a80774ac39d2c4bd2c4bdd8d19d717aa27b379536dbbb5a401d854d870f"
+      },
+      "files": [
+        "editorial/entries/20261221-1744.json",
+        "editorial/questions/20261221-1800.json"
+      ],
+      "eligible": 7,
+      "accepted": 7
+    },
+    {
+      "slot": "1830",
+      "questionsSnapshot": {
+        "sha": "d294c474588b849c53c9eb3deaf69ef3a467ebf4",
+        "blob": "2ffb9719d23f1e717cecf8e86c45b07f60dbdd3d",
+        "sha256": "5df31c00236f98747da7e1d1418758a40f66bd790450e07f01b4ecabdec0832e"
+      },
+      "entriesSnapshot": {
+        "sha": "b3f89df50bf60e225ac621a8008cbd2de27c57bf",
+        "blob": "d3edfc2e8ffd5fab4716323fdb977eb04e959789",
+        "sha256": "6d4fd8a3988a5c1af5d810f6a04ce4f77ee2190a47841649e7a10fab75d97e64"
+      },
+      "files": [
+        "editorial/entries/20261221-1814.json",
+        "editorial/questions/20261221-1830.json"
+      ],
+      "eligible": 6,
+      "accepted": 6
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "shape by hand:form-an-object-manually",
+      "status": "approved_amended",
+      "reason": "Manual shaping, rather than mold, cutting or surface decoration; do not infer there were no molds available."
+    },
+    {
+      "senseId": "stamp a pattern:press-a-repeated-design-onto-a-surface",
+      "status": "approved_amended",
+      "reason": "Impress a design into a soft material or transfer with ink; distinct from manual drawing, smoothing or cutting."
+    },
+    {
+      "senseId": "stay after class:remain-when-a-lesson-has-finished",
+      "status": "approved_unchanged",
+      "reason": "Stay once class ends, not arrive early, leave or skip."
+    },
+    {
+      "senseId": "start with a clean surface:begin-work-on-a-clean-area",
+      "status": "hold",
+      "reason": "No extra lexical meaning beyond the productive start with + ordinary clean surface; use as a study example for start with rather than add separate coverage."
+    },
+    {
+      "senseId": "a thin coat of glaze:a-light-layer-of-ceramic-glaze",
+      "status": "hold",
+      "reason": "和既有 apply a thin coat 共用相同的分量與塗層知識；釉料只是換用一種材料，適合改為既有例句，不另開固定片語。"
+    },
+    {
+      "senseId": "pull up the walls:raise-the-sides-of-wheel-thrown-clay",
+      "status": "approved_amended",
+      "reason": "Pulling upward targets the vessel wall, not rim or base; Taiwan 陶輪 wording."
+    },
+    {
+      "senseId": "leave the foot unglazed:keep-glaze-off-the-ceramic-base",
+      "status": "approved_amended",
+      "reason": "Bare foot only, not removing it or leaving entire piece bare; explicitly rule out optional removal by retaining the intact ring."
+    },
+    {
+      "senseId": "ship the finished piece:send-the-completed-handmade-item-to-someone",
+      "status": "hold",
+      "reason": "Transparent ship + the finished piece, which adds no distinct sense or fixed expression; no need to establish a separate head for ordinary logistics."
+    },
+    {
+      "senseId": "it's not dry yet:tell-someone-an-object-is-still-wet",
+      "status": "approved_amended",
+      "reason": "Not dry yet contrasts with ready-to-store, dirty or damaged; two different surfaces and causes."
+    },
+    {
+      "senseId": "is this machine taken:ask-if-an-idle-machine-is-claimed",
+      "status": "hold",
+      "reason": "既有 is this seat taken 包含詢問空著的位置是否被預留；machine 只換物件，適合做同一問句的語境延伸。"
+    },
+    {
+      "senseId": "my load is still in:say-laundry-is-still-inside-machine",
+      "status": "approved_unchanged",
+      "reason": "Still inside specifically denotes the speaker's existing completed load, not ownership by someone else or an unstarted wash."
+    },
+    {
+      "senseId": "can i use that dryer next:request-next-turn-on-a-dryer",
+      "status": "approved_amended",
+      "reason": "Asks for next use of a dryer only, not a washer, others' clothing or cutting in."
+    },
+    {
+      "senseId": "the machine ate my quarters:report-coin-machine-kept-quarters-without-service",
+      "status": "approved_amended",
+      "reason": "Ate metaphor means coins retained without the service; both washer and dryer examples support it."
+    },
+    {
+      "senseId": "a load of whites:one-washer-load-of-white-laundry",
+      "status": "approved_unchanged",
+      "reason": "Whites is the white clothing category, and both loads exclude darker/colored pieces."
+    },
+    {
+      "senseId": "once per turn:one-occurrence-during-each-turn",
+      "status": "approved_amended",
+      "reason": "Per-turn permission resets after transfer of play, not required or per game."
+    },
+    {
+      "senseId": "resolve the effect:carry-out-a-game-effect-in-full",
+      "status": "approved_amended",
+      "reason": "Apply instructions, not merely trigger, recite or ignore effect."
+    },
+    {
+      "senseId": "trigger an effect:cause-a-game-effect-to-activate",
+      "status": "approved_amended",
+      "reason": "Condition initiates effect, which may resolve immediately or later under rules."
+    },
+    {
+      "senseId": "end-of-round scoring:score-calculation-after-each-round",
+      "status": "approved_amended",
+      "reason": "Round scoring vs immediate, setup, or end-of-game only."
+    },
+    {
+      "senseId": "teach as we go:explain-rules-during-play",
+      "status": "approved_amended",
+      "reason": "Teach as rules arise during play, not skip instruction or explain everything up front."
+    },
+    {
+      "senseId": "play with an open hand:play-with-your-cards-visible",
+      "status": "approved_amended",
+      "reason": "Intentional exposure of player’s own hand, not rendering whole deck visible, hiding or discarding. Second-person distractor pronouns now align."
+    },
+    {
+      "senseId": "catch-up mechanism:game-rule-that-helps-trailing-players-close-gap",
+      "status": "approved_amended",
+      "reason": "Lagging player benefit can close gap, no guarantee of catching leader or winning."
+    },
+    {
+      "senseId": "spoken for:already-promised-to-another-person",
+      "status": "approved_amended",
+      "reason": "Already promised to another person, not picked up or reserved for the addressee. Counterpart identity made explicit."
+    },
+    {
+      "senseId": "leave it out for you:put-the-item-outside-for-someone-to-collect",
+      "status": "approved_amended",
+      "reason": "Put item out in advance for collector, rather than handoff, mail or leave inside."
+    },
+    {
+      "senseId": "porch pickup:collection-from-a-home-porch",
+      "status": "approved_amended",
+      "reason": "Location-specific self pickup at porch, not curb, lobby handoff or delivery."
+    },
+    {
+      "senseId": "take what you need:allow-people-to-take-only-what-is-useful-to-them",
+      "status": "approved_amended",
+      "reason": "Take based on individual need, not fixed count, nothing or everything."
+    },
+    {
+      "senseId": "keep me as a backup:keep-someone-as-an-alternative-not-current-recipient",
+      "status": "approved_amended",
+      "reason": "Backup depends on original choice falling through; not guaranteed spot or first priority."
+    },
+    {
+      "senseId": "free pile:pile-of-items-offered-free-for-others-to-take",
+      "status": "approved_amended",
+      "reason": "Freely take-home pile, not storage, rentals or returns."
+    }
+  ],
+  "eligible": 27,
+  "accepted": 23,
+  "modes": 46,
+  "bilingualExamples": 46,
+  "wrongOptionReasons": 138,
+  "bands": [
+    11,
+    6,
+    6
+  ],
+  "sourceScope": "Campus English original; current published candidate sources, no release or answer-book write from producer. Exact/head/article/EN/ZH/8-token and semantic review of 2,173 non-source frames, exact bytes of 8 proposals excluded as their own review input.",
+  "upstreamDeferred": [
+    "start with a clean surface:begin-work-on-a-clean-area",
+    "a thin coat of glaze:a-light-layer-of-ceramic-glaze",
+    "ship the finished piece:send-the-completed-handmade-item-to-someone",
+    "is this machine taken:ask-if-an-idle-machine-is-claimed"
+  ]
+}

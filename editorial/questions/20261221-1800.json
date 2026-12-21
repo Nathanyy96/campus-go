@@ -1,0 +1,226 @@
+[
+  {
+    "id": "once-per-turn-20261221-1800",
+    "senseId": "once per turn:one-occurrence-during-each-turn",
+    "meaning": {
+      "sentence": "Nia has already moved a token. The rule allows only one such move before she hands over play, but she can do it again on her next turn. It’s allowed ___.",
+      "translation": "妮雅這回合已經移過一次指示物，不能再移，但下回合輪到她就可以再移。這個動作每回合限一次。",
+      "reason": "twice per turn（每回合兩次）：規則只讓她移一次，不能再移第二次；once per game（每場遊戲一次）：她下次輪到時又能移，不是整場只能移一次；whenever you like（想做就做）：她本回合已用掉機會，不能隨時再移。"
+    },
+    "cloze": {
+      "sentence": "‘You can swap two tiles ___,’ Ravi said. ‘You’ve used your one swap, so you’ll have to wait until it’s your turn again.’",
+      "translation": "拉維說：「每回合只能交換一次，一次換兩片板塊。你這回合已經換過，得等下次輪到你。」",
+      "reason": "twice per turn（每回合兩次）：這回合只許換一次，沒有第二次機會；once per game（每場遊戲一次）：等待的是下個回合，不是下一場遊戲；whenever you like（想做就做）：已經交換過，現在不能想換就換。"
+    },
+    "other": [
+      [
+        "twice per turn",
+        "每回合兩次"
+      ],
+      [
+        "once per game",
+        "每場遊戲一次"
+      ],
+      [
+        "whenever you like",
+        "想做就做"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "resolve-the-effect-20261221-1800",
+    "senseId": "resolve the effect:carry-out-a-game-effect-in-full",
+    "meaning": {
+      "sentence": "The card says to return a red token and then take a blue one. Before doing anything else, Malik has to ___ by carrying out both instructions.",
+      "translation": "牌上寫著先交回一枚紅色指示物，再拿一枚藍色的。馬利克得先照這兩個步驟結算效果，才能做別的事。",
+      "reason": "ignore the card（不理這張牌）：牌上的兩個指示都要執行；end the game（結束遊戲）：得先換指示物，不是直接結束遊戲；read the card aloud（把牌上的字念出來）：他得實際交回紅色指示物、拿走藍色的，不是光念文字。"
+    },
+    "cloze": {
+      "sentence": "‘This card makes you give one of your tokens to each neighbor. ___ before you draw again; they both need to receive a token.’",
+      "translation": "「這張牌要你各給兩旁的玩家一枚指示物。再抽牌之前，要先把效果結算完，讓兩個人都拿到。」",
+      "reason": "ignore the card（不理這張牌）：兩旁的玩家都要收到指示物，不能把牌上的效果略過；end the game（結束遊戲）：給完指示物還要再抽牌，遊戲沒結束；read the card aloud（把牌上的字念出來）：把字念出來不等於把指示物交到兩個人手上。"
+    },
+    "other": [
+      [
+        "ignore the card",
+        "不理這張牌"
+      ],
+      [
+        "end the game",
+        "結束遊戲"
+      ],
+      [
+        "read the card aloud",
+        "把牌上的字念出來"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "trigger-an-effect-20261221-1800",
+    "senseId": "trigger an effect:cause-a-game-effect-to-activate",
+    "meaning": {
+      "sentence": "Landing on the bell square automatically opens the nearby gate. A single move onto that square can ___.",
+      "translation": "棋子一走到有鈴鐺的格子，旁邊的門就會自動打開。走到這一格的動作會觸發效果。",
+      "reason": "cancel a rule（取消一條規則）：門照格子的規則打開，沒有哪條規則被取消；start a new round（開始新的一輪）：移動只會讓門打開，沒有重開一輪；prevent the next action（阻止下一個動作）：移到那格會讓開門效果發生，不會阻止它。"
+    },
+    "cloze": {
+      "sentence": "The rule says drawing the orange symbol will ___: everyone must reveal one tile as soon as it appears.",
+      "translation": "規則說抽到橘色符號就會觸發效果：符號一出現，每個人就得翻開一片板塊。",
+      "reason": "cancel a rule（取消一條規則）：翻開板塊正是照規則做，不是取消規則；start a new round（開始新的一輪）：橘色符號會讓大家翻板塊，並沒有開啟新一輪；prevent the next action（阻止下一個動作）：抽到符號後反而要立刻翻板塊，不是阻止接下來的動作。"
+    },
+    "other": [
+      [
+        "cancel a rule",
+        "取消一條規則"
+      ],
+      [
+        "start a new round",
+        "開始新的一輪"
+      ],
+      [
+        "prevent the next action",
+        "阻止下一個動作"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "end-of-round-scoring-20261221-1800",
+    "senseId": "end-of-round scoring:score-calculation-after-each-round",
+    "meaning": {
+      "sentence": "Players collect shells during play, but the group tallies their points only after everyone has finished the current round. That tally is ___.",
+      "translation": "玩家在過程中收集貝殼，但要等大家都玩完這一輪，才一起算這些貝殼值幾分。這就是每輪結束時的計分。",
+      "reason": "the starting setup（開始前的布置）：貝殼是在這輪結束時計分，不是開場布置；immediate scoring（立即計分）：貝殼收下時沒有立刻算分；final scoring（整場結束後的總計分）：每一輪結束就算一次，不用等整場遊戲結束。"
+    },
+    "cloze": {
+      "sentence": "‘Leave your green cubes where they are. We’ll include them in ___ after the last player in this round finishes.’",
+      "translation": "「綠色方塊先放著。等這一輪最後一位玩家玩完，再把它們算進這輪結束時的分數。」",
+      "reason": "the starting setup（開始前的布置）：數方塊要等到這一輪結束，不是遊戲剛開始；immediate scoring（立即計分）：方塊先留著，題目明說現在不算；final scoring（整場結束後的總計分）：下一輪開始前就會算，不是等所有回合結束才計分。"
+    },
+    "other": [
+      [
+        "the starting setup",
+        "開始前的布置"
+      ],
+      [
+        "immediate scoring",
+        "立即計分"
+      ],
+      [
+        "final scoring",
+        "整場結束後的總計分"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "teach-as-we-go-20261221-1800",
+    "senseId": "teach as we go:explain-rules-during-play",
+    "meaning": {
+      "sentence": "Instead of giving a full rules talk first, Priya suggests starting the game and explaining each move when someone takes it. ‘Let’s ___,’ she says.",
+      "translation": "普莉雅提議先開玩，等有人要做某個動作再解釋，不用一開始就把規則全講完。她說：「我們邊玩邊講解吧。」",
+      "reason": "review every rule first（先把每條規則都看一遍）：她提議先開始玩，不用先看遍規則；keep the rules secret（把規則保密）：普莉雅會在動作發生時解釋，並不保密；skip teaching altogether（完全不教）：她會在遊戲進行時教，不是完全略過。"
+    },
+    "cloze": {
+      "sentence": "‘We’ll ___,’ Dad said. ‘For now, just pick a piece. I’ll explain the bridge rule the first time we reach it.’",
+      "translation": "爸爸說：「我們邊玩邊講解。現在先選一個棋子，第一次走到橋那裡時，我再講橋的規則。」",
+      "reason": "review every rule first（先把每條規則都看一遍）：爸爸會等走到橋上再講，沒有先講完每條規則；keep the rules secret（把規則保密）：爸爸會在走到橋時說明規則，不是故意不告訴大家；skip teaching altogether（完全不教）：他只是把解釋留到用得上時，沒有取消講解。"
+    },
+    "other": [
+      [
+        "review every rule first",
+        "先把每條規則都看一遍"
+      ],
+      [
+        "keep the rules secret",
+        "把規則保密"
+      ],
+      [
+        "skip teaching altogether",
+        "完全不教"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "play-with-an-open-hand-20261221-1800",
+    "senseId": "play with an open hand:play-with-your-cards-visible",
+    "meaning": {
+      "sentence": "During the demonstration, the instructor wants Luis’s partner to see every card in Luis’s hand. ‘Luis, please ___ for this example,’ she says.",
+      "translation": "示範時，老師希望路易斯的搭檔能看見他手上每一張牌，便說：「路易斯，這個示範請把手牌攤開來玩。」",
+      "reason": "hide your hand（把手牌藏起來）：搭檔要看清他手上的牌，不能藏起來；discard your whole hand（把所有手牌都丟掉）：他還要用手上的牌示範，不是把牌全丟掉；turn the deck over（把整副牌翻面）：要公開的是路易斯自己的手牌，不是牌堆。"
+    },
+    "cloze": {
+      "sentence": "‘If you want advice from your teammates,’ the coach told Bea, ‘you can ___ in this practice round so everyone can see your cards.’",
+      "translation": "教練對碧亞說：「這一輪只是練習。如果想請隊友給建議，可以把手牌攤開來玩，讓大家看得到你的牌。」",
+      "reason": "hide your hand（把手牌藏起來）：碧亞希望隊友看得到牌，才能一起選；discard your whole hand（把所有手牌都丟掉）：她還要從手上的牌選一張，不是要全丟掉；turn the deck over（把整副牌翻面）：她要跟隊友分享自己手上的牌，不是公開牌堆。"
+    },
+    "other": [
+      [
+        "hide your hand",
+        "把手牌藏起來"
+      ],
+      [
+        "discard your whole hand",
+        "把所有手牌都丟掉"
+      ],
+      [
+        "turn the deck over",
+        "把整副牌翻面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  },
+  {
+    "id": "catch-up-mechanism-20261221-1800",
+    "senseId": "catch-up mechanism:game-rule-that-helps-trailing-players-close-gap",
+    "meaning": {
+      "sentence": "The player in last place gets an extra map tile each round, which gives them a way to narrow the lead. The designer added this as a ___.",
+      "translation": "最後一名每輪都能多拿一片地圖板塊，有機會縮小和領先者的差距。設計者特地加了這項追趕機制。",
+      "reason": "leader bonus（領先者獎勵）：多拿板塊的是最後一名，不是領先的人；random penalty（隨機處罰）：最後一名拿到的是額外資源，不是隨機被扣東西；victory condition（獲勝條件）：多拿板塊是幫助落後者，並不代表誰已經獲勝。"
+    },
+    "cloze": {
+      "sentence": "This game has a ___: if you’re behind by at least five points, you get one extra action that can help you close the gap.",
+      "translation": "這款遊戲有追趕機制：如果你落後至少五分，就能多做一個動作，有助於縮小差距。",
+      "reason": "leader bonus（領先者獎勵）：多一次行動的是落後者，不是領先者；random penalty（隨機處罰）：落後達到特定分數才會有額外動作，不是隨機處罰；victory condition（獲勝條件）：額外動作可以幫忙縮小差距，但不會直接決定誰贏。"
+    },
+    "other": [
+      [
+        "leader bonus",
+        "領先者獎勵"
+      ],
+      [
+        "random penalty",
+        "隨機處罰"
+      ],
+      [
+        "victory condition",
+        "獲勝條件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "0089e39f66bab8b626451367878c4d77c82afbe1"
+    }
+  }
+]
