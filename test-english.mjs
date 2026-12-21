@@ -16,7 +16,11 @@ const qa1900Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/2026
 const qa1900Ids=new Set(qa1900Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
 const qa2100Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-2100.json',import.meta.url)));
 const qa2100Ids=new Set(qa2100Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
-const wordsBeforeQA2100=currentWords.filter(row=>!qa2100Ids.has(senseKey(row)));
+const qa2300Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-2300.json',import.meta.url)));
+const qa2300Ids=new Set(qa2300Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
+const wordsBeforeQA2300=currentWords.filter(row=>!qa2300Ids.has(senseKey(row)));
+const beforeQA2300Count=wordsBeforeQA2300.reduce((n,row)=>n+2*contexts(row).length,0);
+const wordsBeforeQA2100=wordsBeforeQA2300.filter(row=>!qa2100Ids.has(senseKey(row)));
 const beforeQA2100Count=wordsBeforeQA2100.reduce((n,row)=>n+2*contexts(row).length,0);
 const wordsBeforeQA1900=wordsBeforeQA2100.filter(row=>!qa1900Ids.has(senseKey(row)));
 const beforeQA1900Count=wordsBeforeQA1900.reduce((n,row)=>n+2*contexts(row).length,0);
@@ -4925,9 +4929,35 @@ test('QA2100 保留 54,320 題，只新增個別審核通過的詞義與雙題�
   assert.equal(beforeQA2100Count,54320);
   assert.equal(qa2100Manifest.decisions.length,50);
   assert.equal(qa2100Ids.size,34);
-  assert.equal(currentQuestionCount,54388);
+  assert.equal(beforeQA2300Count,54388);
   const lookup=new Map(currentWords.map(row=>[senseKey(row),row]));
   for(const d of qa2100Manifest.decisions){
+    const row=lookup.get(d.senseId);
+    if(d.status==='hold'){assert.equal(row,undefined,d.senseId);continue;}
+    assert.ok(row,d.senseId);
+    assert.equal(row.studyExamples.length,2,d.senseId);
+    assert.equal(contexts(row).length,1,d.senseId);
+    for(const mode of ['meaning','cloze']){
+      const quiz=contexts(row)[0].quiz[mode];
+      const choices=choicesFor(row,mode,contexts(row)[0]);
+      assert.equal(choices.length,4,d.senseId);
+      assert.equal(new Set(choices.map(x=>x[mode==='meaning'?1:0])).size,4,d.senseId);
+      assert.equal(choices.filter(x=>x[0]===row.word).length,1,d.senseId);
+      assert.equal(quiz.sentence.split('___').length,2,d.senseId);
+      const wrong=choices.filter(x=>x[0]!==row.word);
+      assert.equal(wrong.length,3,d.senseId);
+      for(const [en,zh] of wrong) assert.equal(quiz.reason.split(en+'（'+zh+'）：').length,2,d.senseId);
+    }
+  }
+});
+
+test('QA2300 保留 54,388 題，只新增個別審核通過的詞義與雙題型',()=>{
+  assert.equal(beforeQA2300Count,54388);
+  assert.equal(qa2300Manifest.decisions.length,67);
+  assert.equal(qa2300Ids.size,57);
+  assert.equal(currentQuestionCount,54502);
+  const lookup=new Map(currentWords.map(row=>[senseKey(row),row]));
+  for(const d of qa2300Manifest.decisions){
     const row=lookup.get(d.senseId);
     if(d.status==='hold'){assert.equal(row,undefined,d.senseId);continue;}
     assert.ok(row,d.senseId);

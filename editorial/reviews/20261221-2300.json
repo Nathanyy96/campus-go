@@ -1,0 +1,444 @@
+{
+  "base": "307d6dc66ca74117c885ef3b9130846bc4feba1c",
+  "freezeSlot": "2026-12-21T23:00:00Z",
+  "counts": [
+    {
+      "slot": "2100",
+      "entriesSnapshot": {
+        "sha": "a255f57e451bbed61efca4dd1315fd0f031d7186",
+        "blob": "aa294fef0d420bea14def46fbb730e2973fd132d",
+        "sha256": "e5bfd9584171ecdfa33d19eb1796d592c7ddd7636a2327c7e953e4c023f2982a"
+      },
+      "questionsSnapshot": {
+        "sha": "c78c527a7e43f5516087a62d67a1a4aa3845d806",
+        "blob": "576fd624887d45869580afbc22fcc715ca106fdb",
+        "sha256": "ce6d6ed24c2c02492d8ee4cd8e9a179e051e1c8927646b49a7f87d854439a07e"
+      },
+      "files": [
+        "editorial/entries/20261221-2044.json",
+        "editorial/questions/20261221-2100.json"
+      ],
+      "eligible": 15,
+      "accepted": 13
+    },
+    {
+      "slot": "2130",
+      "entriesSnapshot": {
+        "sha": "e72db9dbb5f3a792ee3565f502ab80d94b3a43c2",
+        "blob": "c4a41e86cb7d4610a8ae57f9ac59058fd87630c8",
+        "sha256": "ade0ba0d9370e0abc00422e4d8f8bc64969eb6e93d948d11f191fd24ea6d84c7"
+      },
+      "questionsSnapshot": {
+        "sha": "14d0d5bf33f5a03f67b7a09e8b7db165205c4bac",
+        "blob": "5c3b69685ec467918b51de0cdc139762099ff2ee",
+        "sha256": "fe97067f952fa90e93c98a37c9e8ae6250d84abec18cb553fa0032202a8c618a"
+      },
+      "files": [
+        "editorial/entries/20261221-2114.json",
+        "editorial/questions/20261221-2130.json"
+      ],
+      "eligible": 14,
+      "accepted": 12
+    },
+    {
+      "slot": "2200",
+      "entriesSnapshot": {
+        "sha": "856af22aefd43072434f8df9ad5db56021c5145a",
+        "blob": "58482007cddad2b05aff81cdeab37759f13b2692",
+        "sha256": "101a6d19b716c714fc27af40e31a5d77a9967f3dfd0c44d8b03521b4b75518fb"
+      },
+      "questionsSnapshot": {
+        "sha": "5bc51f2f4fe99df66694d11fcf9a5fd294f3bbf0",
+        "blob": "99b88c9ce3087c0ec597a877dac46f8380498414",
+        "sha256": "bae030fdd90689b6e3f26f156e0a3b8c74a7f72ae0f115a8097ce798623451c6"
+      },
+      "files": [
+        "editorial/entries/20261221-2144.json",
+        "editorial/questions/20261221-2200.json"
+      ],
+      "eligible": 19,
+      "accepted": 15
+    },
+    {
+      "slot": "2230",
+      "entriesSnapshot": {
+        "sha": "beae299347efad885806d1ba4afd19fce917d104",
+        "blob": "4f5803f05207badf4790a1ad11a2eeb9ea679d2c",
+        "sha256": "d82ea17c5e6af990c9d1a660c24c059c3b1c2fa2bf0ac35d52de080b160e60b7"
+      },
+      "questionsSnapshot": {
+        "sha": "9aef4f022e52ce1f5b3c2185eaee512b6564dadb",
+        "blob": "2b16210cbb4cd5872e2edc1ec6a7473afb815d20",
+        "sha256": "a5a93d029fa1d9651603ef5a3269402a920bcc99643bc53196be8c20a2ec3329"
+      },
+      "files": [
+        "editorial/entries/20261221-2214.json",
+        "editorial/questions/20261221-2230.json"
+      ],
+      "eligible": 19,
+      "accepted": 17
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "am i in the right line:check-queue",
+      "status": "approved_unchanged",
+      "reason": "Queue for specific service."
+    },
+    {
+      "senseId": "where do i sign:ask-where-to-sign",
+      "status": "approved_unchanged",
+      "reason": "Signature location."
+    },
+    {
+      "senseId": "just these today:checkout-only-selected-items",
+      "status": "approved_unchanged",
+      "reason": "Checkout without optional extras."
+    },
+    {
+      "senseId": "who's last in line:ask-who-is-last-in-queue",
+      "status": "approved_amended",
+      "reason": "Find tail rather than who goes first."
+    },
+    {
+      "senseId": "be seen in order of arrival:receive-service-in-arrival-order",
+      "status": "approved_amended",
+      "reason": "Check-in time, not names or random."
+    },
+    {
+      "senseId": "hold up the line:delay-the-queue",
+      "status": "approved_unchanged",
+      "reason": "Delay not order change."
+    },
+    {
+      "senseId": "marshal the crowd:coordinate-crowd-movement",
+      "status": "approved_unchanged",
+      "reason": "Organized crowd movement."
+    },
+    {
+      "senseId": "balk at the wait:back-out-at-the-prospect-of-waiting",
+      "status": "hold",
+      "reason": "balk at 可接不願接受的條件，the wait 是可換名詞；不新建完整詞頭，保留作使用情境。"
+    },
+    {
+      "senseId": "queue around the block:form-a-queue-past-the-corner",
+      "status": "approved_amended",
+      "reason": "Line extends past corner, check line up around the block."
+    },
+    {
+      "senseId": "with a wave of the hand:signal-with-hand-gesture",
+      "status": "approved_unchanged",
+      "reason": "Hand gesture rather than audible or printed sign."
+    },
+    {
+      "senseId": "open another register:start-another-cashier-station",
+      "status": "approved_unchanged",
+      "reason": "Checkout station opens, not the whole store."
+    },
+    {
+      "senseId": "which counter do i go to:ask-for-the-right-service-counter",
+      "status": "approved_unchanged",
+      "reason": "Which counter, not hours/forms."
+    },
+    {
+      "senseId": "step up to the counter:approach-the-service-counter",
+      "status": "hold",
+      "reason": "例句中的 step up 指向前走到櫃台，不能把特定位置另算一個詞頭/義項。"
+    },
+    {
+      "senseId": "unclaimed property:items-or-assets-not-collected",
+      "status": "approved_amended",
+      "reason": "No one has claimed the unattended item."
+    },
+    {
+      "senseId": "a ripple of impatience:spreading-impatience-in-a-group",
+      "status": "approved_unchanged",
+      "reason": "Impatience spreads beyond one person."
+    },
+    {
+      "senseId": "could you say that last part again:could-you-say-that-last-part-again-everyday-speech",
+      "status": "approved_unchanged",
+      "reason": "Repeat final detail only."
+    },
+    {
+      "senseId": "my hands are full:my-hands-are-full-everyday-speech",
+      "status": "approved_unchanged",
+      "reason": "Literal full hands; check prior literal versus figurative versions."
+    },
+    {
+      "senseId": "not a sound out of:not-a-sound-out-of-everyday-speech",
+      "status": "approved_unchanged",
+      "reason": "Silent source construction, no audible utterance."
+    },
+    {
+      "senseId": "a hush falls over the room:a-hush-falls-over-the-room-everyday-speech",
+      "status": "hold",
+      "reason": "Previously held meaning go quiet/sudden hush teaches the same group transition; hold."
+    },
+    {
+      "senseId": "ringing in my ears:ringing-in-my-ears-everyday-speech",
+      "status": "approved_unchanged",
+      "reason": "Figurative remembered wording, not tinnitus; check prior ring in one's ears."
+    },
+    {
+      "senseId": "leave the mic on:keep-the-microphone-switched-on",
+      "status": "hold",
+      "reason": "Transparent leave + mic + on, no distinct lexical meaning; hold."
+    },
+    {
+      "senseId": "a captive audience:listeners-unable-to-leave",
+      "status": "approved_amended",
+      "reason": "Unable to readily leave rather than actively forced to listen."
+    },
+    {
+      "senseId": "an awkward lull:uncomfortable-pause-in-conversation-or-activity",
+      "status": "approved_unchanged",
+      "reason": "Unplanned awkward pause distinct from a planned break."
+    },
+    {
+      "senseId": "can this wait until later:ask-to-delay-the-current-matter",
+      "status": "approved_unchanged",
+      "reason": "Postpone rather than cancel."
+    },
+    {
+      "senseId": "i'll get that for you:offer-to-fetch-an-item",
+      "status": "approved_unchanged",
+      "reason": "Offer to fetch, not already put away."
+    },
+    {
+      "senseId": "take this somewhere quieter:continue-discussion-in-a-quieter-place",
+      "status": "approved_unchanged",
+      "reason": "Move the conversation, not change the subject."
+    },
+    {
+      "senseId": "a murmur of agreement:quiet-sounds-of-agreement-from-a-group",
+      "status": "approved_amended",
+      "reason": "Quiet assent, not cheering or objection."
+    },
+    {
+      "senseId": "hit a nerve:touch-a-personal-sensitive-point",
+      "status": "approved_amended",
+      "reason": "Sensitive reaction need not be elicited accidentally; check touch/strike a nerve aliases."
+    },
+    {
+      "senseId": "pierce the silence:make-a-sharp-sound-in-a-quiet-place",
+      "status": "approved_amended",
+      "reason": "Sharp sudden noise, not continuation or fading."
+    },
+    {
+      "senseId": "the door won't latch:door-will-not-catch-closed",
+      "status": "approved_amended",
+      "reason": "Door shuts but latch does not catch; not lock state, secure close or inability to open."
+    },
+    {
+      "senseId": "where does this path lead:ask-where-a-path-goes",
+      "status": "approved_unchanged",
+      "reason": "Destination of a path, not width, builder or closing time."
+    },
+    {
+      "senseId": "the gate swings out:gate-opens-outward-on-hinges",
+      "status": "hold",
+      "reason": "為 swing out 描述門的例句，不要把主詞 gate 當新詞頭。重用原創情境而非獨立詞條。"
+    },
+    {
+      "senseId": "can you hold this end:ask-for-help-holding-one-end",
+      "status": "hold",
+      "reason": "可用的生活句，但 this end 是一般指稱，不獨立計為固定片語；先排入 hold 的應用。"
+    },
+    {
+      "senseId": "where did i go wrong:ask-where-one-made-a-mistake",
+      "status": "approved_unchanged",
+      "reason": "Find the speaker's error, not ask timeline or attribute it to changed rules."
+    },
+    {
+      "senseId": "keep within the marked area:stay-inside-signposted-boundaries",
+      "status": "hold",
+      "reason": "keep within + 指定界線的透明搭配；marked area 不是新義。先排作舊詞搭配。"
+    },
+    {
+      "senseId": "a break in the fence:gap-in-a-line-of-fencing",
+      "status": "approved_unchanged",
+      "reason": "Actual opening in continuous fence, not new post, lock or paint."
+    },
+    {
+      "senseId": "a hair's breadth from:extremely-close-to-a-point-or-outcome",
+      "status": "approved_amended",
+      "reason": "Extremely close to physical edge or event, opposite all distant/non-imminent alternatives."
+    },
+    {
+      "senseId": "slip through the gap:pass-nimbly-through-a-narrow-opening",
+      "status": "approved_amended",
+      "reason": "Pass directly through narrow opening, not over, around or getting stuck; old slip-through gap usage may duplicate if already taught."
+    },
+    {
+      "senseId": "in the immediate vicinity:very-close-to-the-place",
+      "status": "approved_amended",
+      "reason": "Extremely near the named point; restrict at-grade location so another floor cannot also fit."
+    },
+    {
+      "senseId": "be hemmed in:space-constrained-by-surroundings",
+      "status": "approved_amended",
+      "reason": "Surrounded or constrained, not open space or able to stretch; room-to-stretch ambiguity removed by explicit rejection."
+    },
+    {
+      "senseId": "the lay of the land:general-layout-of-an-area",
+      "status": "approved_unchanged",
+      "reason": "Learn broad relative layout, not hours, budget or elevation."
+    },
+    {
+      "senseId": "this is as far as we go:state-the-limit-of-current-travel",
+      "status": "approved_unchanged",
+      "reason": "A point beyond which group will not proceed; may be choice or constraint."
+    },
+    {
+      "senseId": "i think we missed the turn:note-an-intended-turn-was-passed",
+      "status": "approved_amended",
+      "reason": "Already passed required turn, not still approaching, correct exit or arrival."
+    },
+    {
+      "senseId": "a setback from the sidewalk:distance-between-a-building-and-sidewalk",
+      "status": "approved_amended",
+      "reason": "Measured horizontal separation from sidewalk to building face; setback line is a boundary rather than the distance."
+    },
+    {
+      "senseId": "down a ways:some-distance-further-along",
+      "status": "approved_unchanged",
+      "reason": "Further along the same route, not right here, behind or on another floor."
+    },
+    {
+      "senseId": "a frontage road:local-road-running-parallel-to-major-road",
+      "status": "approved_amended",
+      "reason": "Parallel local-access road off main expressway; no claim that every frontage road is identical or access guaranteed."
+    },
+    {
+      "senseId": "a pedestrian bottleneck:constriction-delaying-foot-traffic",
+      "status": "hold",
+      "reason": "bottleneck 流量／通過量受限的既有概念在行人情境的直接搭配，移入例句或搭配，不另開卡。"
+    },
+    {
+      "senseId": "at the mercy of:dependent-on-uncontrollable-circumstances",
+      "status": "approved_unchanged",
+      "reason": "Outside factor controls outcome; not unaffected or in control."
+    },
+    {
+      "senseId": "is this still a good time:check-whether-current-moment-still-suits",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "i'll be a few minutes late:give-advance-notice-of-a-short-delay",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "how late are you open:ask-when-a-place-closes",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "i'm here for my appointment:tell-reception-you-have-arrived-for-a-booked-time",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "could we do it over the phone:ask-to-switch-to-a-phone-call",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "let's leave it for now:suggest-setting-something-aside-temporarily",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "can you transfer me to:ask-to-be-connected-to-someone-else-by-phone",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "book up:have-all-available-slots-taken-quickly",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "run behind:say-current-work-is-later-than-planned",
+      "status": "hold",
+      "reason": "此批把 run behind 當作 behind schedule / fall behind schedule 同義再教，先放入既有義項作動詞搭配，避免重複卡。"
+    },
+    {
+      "senseId": "i can make that work:agree-that-a-proposed-option-is-manageable",
+      "status": "approved_unchanged",
+      "reason": "短句與長句、字義及克漏字各一題、唯一答案與三項錯因均審過。"
+    },
+    {
+      "senseId": "wide open:have-many-appointment-times-free",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "a tentative yes:a-positive-answer-that-is-not-yet-firm",
+      "status": "approved_unchanged",
+      "reason": "短句與長句、字義及克漏字各一題、唯一答案與三項錯因均審過。"
+    },
+    {
+      "senseId": "shuffle things around:rearrange-existing-plans-to-make-room",
+      "status": "approved_unchanged",
+      "reason": "短句與長句、字義及克漏字各一題、唯一答案與三項錯因均審過。"
+    },
+    {
+      "senseId": "an outside chance:a-small-but-real-possibility",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "a prior commitment:an-obligation-already-agreed-to-before-this-invitation",
+      "status": "hold",
+      "reason": "同義 prior engagement 已收錄，皆指接受邀約前就答應的安排。放入既有義項的搭配即可，不另開卡。"
+    },
+    {
+      "senseId": "spring something on someone:surprise-someone-with-an-unexpected-request-or-announcement",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "on alternate weeks:every-other-week",
+      "status": "approved_amended",
+      "reason": "修正定義、首練情境或臺灣繁中語氣；保留原鍵和選項。"
+    },
+    {
+      "senseId": "preempt:take-over-a-usual-slot-for-something-of-higher-priority",
+      "status": "approved_unchanged",
+      "reason": "短句與長句、字義及克漏字各一題、唯一答案與三項錯因均審過。"
+    },
+    {
+      "senseId": "bottleneck:a-processing-step-that-limits-throughput",
+      "status": "approved_unchanged",
+      "reason": "短句與長句、字義及克漏字各一題、唯一答案與三項錯因均審過。"
+    }
+  ],
+  "upstreamDeferred": [
+    "form a single line:line-up-single-file",
+    "show someone to a seat:escort-person-to-seating",
+    "swallow the end of a word:pronounce-the-final-sounds-unclearly",
+    "veer off to the left:turn-away-towards-the-left",
+    "walk the last stretch:complete-the-final-section-on-foot",
+    "do you take walk-ins:ask-if-no-appointment-is-needed",
+    "hard stop:nonnegotiable-end-time-for-a-meeting"
+  ],
+  "pipeline": {
+    "rawRefs": 1315,
+    "approvedPriorPacks": 892,
+    "frozenBanks": 6,
+    "repositoryFrames": 2213,
+    "provenance": "All selected entries and questions are original; no new supplemental-source rows. The audit compares exact records and near-duplicates against available corpus; it does not assert global clearance.",
+    "reviewed": 67,
+    "accepted": 57,
+    "modeCount": 54502,
+    "priorModes": 54388,
+    "levelBands": [
+      21,
+      15,
+      21
+    ]
+  }
+}
