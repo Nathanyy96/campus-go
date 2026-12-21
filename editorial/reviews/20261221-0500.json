@@ -1,0 +1,172 @@
+{
+  "base": "d0966c5cd5dbfce3c370fd0c40d744edc0664ca2",
+  "freeze": "2026-12-21T05:00:00Z",
+  "counts": [
+    {
+      "batch": "20261221-0300",
+      "entryCommit": "6e1b76a37659574ed23aae6e41540dc1e1a21787",
+      "questionCommit": "9b75d3b8b1d6f5afc31c035fcffec127584c96c2",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0500-01.json",
+        "editorial/questions/qa-approved-20261221-0500-01.json"
+      ]
+    },
+    {
+      "batch": "20261221-0330",
+      "entryCommit": "f99f2f5772914521664c671671fa86173d9c64d9",
+      "questionCommit": "fc79f94b40b7bcc16cfb36d90363b5441274c026",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0500-02.json",
+        "editorial/questions/qa-approved-20261221-0500-02.json"
+      ]
+    },
+    {
+      "batch": "20261221-0400",
+      "entryCommit": "997875a9233bb2a29a29937d05293e367d75b894",
+      "questionCommit": "d372c4f7052eacac5477a66c119a32dbf85650fe",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0500-03.json",
+        "editorial/questions/qa-approved-20261221-0500-03.json"
+      ]
+    },
+    {
+      "batch": "20261221-0430",
+      "entryCommit": "a5a49a1720c08414b2385af3a638839e79e4d99d",
+      "questionCommit": "098809649cd7978384731199034cedd696662536",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0500-04.json",
+        "editorial/questions/qa-approved-20261221-0500-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "ghost touch:touch-input-without-contact",
+      "batch": "20261221-0300",
+      "questionId": "ghost-touch-20261221-0300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "第三方設備記錄與攝影證據說明無接觸輸入；和漏接、延遲或真的誤觸不同。把英文寫為 log recorded a tap 以明確表達是輸入記錄，也讓繁中自然。"
+    },
+    {
+      "senseId": "gutter shadow:dark-band-in-book-scan",
+      "batch": "20261221-0330",
+      "questionId": "gutter-shadow-20261221-0330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "紙張沒有透出背面墨跡，陰影位在中縫彎下去處；改清楚掃描檔與紙本的對比，和反光或摺痕不同。"
+    },
+    {
+      "senseId": "tipped-in plate:separately-attached-book-illustration",
+      "batch": "20261221-0330",
+      "questionId": "tipped-in-plate-20261221-0330",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "獨立印製後只沿一側貼入；和夾放、印在原書頁上、縫入區分明確。不把能不能摺開視為識別條件。"
+    },
+    {
+      "senseId": "come and get it:call-people-to-eat",
+      "batch": "20261221-0400",
+      "questionId": "come-and-get-it-20261221-0400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "兩題都明示食物已備妥，要叫家人過來吃；不是叫人收拾、冷藏或再等。口語用法自然。"
+    },
+    {
+      "senseId": "go one better:exceed-an-earlier-example",
+      "batch": "20261221-0400",
+      "questionId": "go-one-better-20261221-0400",
+      "status": "accept",
+      "editorial": "unchanged",
+      "reason": "分別以擴大送書服務與四題進步到六題說明比先前做得好，非剛好多一個。其他選項分別表示持平、縮減或交給別人。"
+    },
+    {
+      "senseId": "bring something to the table:contribute-a-useful-strength",
+      "batch": "20261221-0430",
+      "questionId": "bring-something-to-the-table-20261221-0430",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "一題用估價經驗、一題用日照紀錄，都是為團隊提供可用的專長或資源，沒有代班或決策權。填空明確讓她只是提供資訊的非小組成員，排除核准計畫的解讀；繁中用「社區菜園籌備小組」。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "senseId": "who am i kidding:admit-my-claim-is-unrealistic",
+      "reason": "候選顯示大寫方案尚未納入審核版，維持暫留。"
+    },
+    {
+      "senseId": "much as i'd like to:polite-wish-contrasted-with-obstacle",
+      "reason": "候選顯示待處理；另和已收 concessive 語義做去重。"
+    },
+    {
+      "senseId": "not if i can help it:intend-to-prevent-occurrence",
+      "reason": "候選顯示未納入；維持原小寫鍵，不提前發布。"
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-21T05:00:08Z",
+    "strictCutoffUtc": "2026-12-21T05:00:00Z",
+    "refs": 1243,
+    "orderedRefSha256": "3fd7fd0630a843c534f95553edfa2e870b7e120907b061ef700690d4a94429dd",
+    "priorApprovedPacks": 820,
+    "pinnedBanks": 6
+  },
+  "lexicalCrossChecks": [
+    {
+      "scope": "20261221-0300",
+      "references": [
+        "https://support.microsoft.com/en-us/surface/screen/how-to-fix-touch-issues-on-your-surface-touchscreen"
+      ],
+      "use": "只交叉查核 ghost／phantom touches 的現象，不複製例句；候選不另收同義拼法。"
+    },
+    {
+      "scope": "20261221-0330",
+      "references": [
+        "https://www.ohio.edu/sites/default/files/sites/chillicothe/files/2016LiDE120ScannerManualWinv01.pdf#page=176",
+        "https://library.alaska.gov/documents/hist/convservation-manual.pdf#page=70"
+      ],
+      "use": "掃描及裝訂機構資料只用來核對用法，所有教材例句與題幹另寫。"
+    },
+    {
+      "scope": "20261221-0400",
+      "references": [
+        "https://www.collinsdictionary.com/dictionary/english/come-and-get-it",
+        "https://dictionary.cambridge.org/dictionary/english/go-one-better"
+      ],
+      "use": "只核對慣用語的範圍，不複用第三方釋義或例句。"
+    },
+    {
+      "scope": "20261221-0430",
+      "references": [
+        "https://dictionary.cambridge.org/us/dictionary/english/bring-to-the-table"
+      ],
+      "use": "僅核對提供專長、經驗或資源的慣用語義；新例句與題幹不取自字典。"
+    }
+  ],
+  "intake": 6,
+  "accepted": 6,
+  "hold": 0,
+  "amended": 3,
+  "tiers": {
+    "advanced": 3,
+    "beginner": 1,
+    "intermediate": 2
+  },
+  "totals": {
+    "senses": 26737,
+    "heads": 23614,
+    "questions": 53962
+  }
+}

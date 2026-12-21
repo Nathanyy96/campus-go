@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ghost-touch-20261221-0300",
+    "senseId": "ghost touch:touch-input-without-contact",
+    "meaning": {
+      "sentence": "At the repair bench, Jia recorded the screen while keeping both hands off the device. The input log registered a tap near the edge, even though no finger or stylus touched the display. The technician logged the event as a ___.",
+      "translation": "佳佳在維修台前錄下螢幕的狀況，雙手都沒碰到裝置。明明沒有手指或觸控筆碰到螢幕，系統卻記下螢幕邊緣有一次點按。技師記錄這是一次觸控亂跳。",
+      "reason": "missed touch（未偵測到的點按）：這次沒有真的點按，螢幕卻有記錄，和漏掉真實的點按剛好相反；delayed touch（延遲偵測到的點按）：不是先碰到螢幕再晚一點收到反應，這次根本沒人碰；stray tap（不小心點到）：這是螢幕自行記錄的點按，不是有人手滑點錯。"
+    },
+    "cloze": {
+      "sentence": "On the self-checkout screen, a ___ selected the receipt option while the customer was still reaching for a bag. The input log showed a tap, but the security footage confirmed that nothing had touched the screen.",
+      "translation": "顧客還在伸手拿袋子，自助結帳螢幕就因為觸控亂跳選了收據選項。系統有點按記錄，但監視器畫面證實沒有任何物體碰到螢幕。",
+      "reason": "missed touch（未偵測到的點按）：系統有記錄，還選了收據選項，不是沒偵測到；delayed touch（延遲偵測到的點按）：監視器畫面證實沒有實際接觸，不是先有點按、之後才反應；stray tap（不小心點到）：顧客正在拿袋子，沒有碰到螢幕。"
+    },
+    "other": [
+      [
+        "missed touch",
+        "未偵測到的點按"
+      ],
+      [
+        "delayed touch",
+        "延遲偵測到的點按"
+      ],
+      [
+        "stray tap",
+        "不小心點到"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "6e1b76a37659574ed23aae6e41540dc1e1a21787"
+    }
+  }
+]
