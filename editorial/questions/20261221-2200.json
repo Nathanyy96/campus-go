@@ -1,0 +1,610 @@
+[
+  {
+    "id": "the-door-wont-latch-20261221-2200",
+    "senseId": "the door won't latch:door-will-not-catch-closed",
+    "meaning": {
+      "sentence": "The door looks shut, but it swings open as soon as I let go. ‘___,’ I said: the latch isn't catching.",
+      "translation": "門看起來關了，但手一放就彈開。我說：「門閂扣不住。」",
+      "reason": "the door won’t open（門打不開）：一放手就開，不是打不開；the door closes securely（門關得很牢）：門一放手就彈開，並沒有關牢；the door is locked（門上鎖了）：門沒有扣住，並非上鎖。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ Sam called from the studio. ‘It closes all the way, but nothing holds it shut.’",
+      "translation": "山姆從工作室喊：「門閂扣不住。門可以完全闔上，但闔上後固定不住。」",
+      "reason": "the door won’t open（門打不開）：門可以開關，只是闔上後固定不住；the door closes securely（門關得很牢）：山姆明說闔上後固定不住；the door is locked（門上鎖了）：問題是沒東西把門扣住，不是已經鎖上。"
+    },
+    "other": [
+      [
+        "the door won’t open",
+        "門打不開"
+      ],
+      [
+        "the door closes securely",
+        "門關得很牢"
+      ],
+      [
+        "the door is locked",
+        "門上鎖了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "where-does-this-path-lead-20261221-2200",
+    "senseId": "where does this path lead:ask-where-a-path-goes",
+    "meaning": {
+      "sentence": "There's no destination on the park map for the gravel route I'm looking at. I point to it and ask the ranger, ‘___?’",
+      "translation": "公園地圖沒有標出眼前這條碎石路通往哪裡。我指著那條路問管理員：「這條路通到哪裡？」",
+      "reason": "how wide is this path（這條路有多寬）：想知道目的地，不是路寬；who built this path（這條路是誰建的）：地圖沒標的是路通到哪裡，不是建造者；when does the park close（公園幾點關門）：問題是碎石路通往哪裡，不是營業時間。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Alex asked, pointing to the route along the canal. ‘Does it end at the market or keep going to the station?’",
+      "translation": "艾力克斯指著運河旁的路問：「這條路通到哪裡？是到市場就沒了，還是一路通到車站？」",
+      "reason": "how wide is this path（這條路有多寬）：市場和車站是目的地，不是寬度；who built this path（這條路是誰建的）：他想知道終點，不是在問誰建的；when does the park close（公園幾點關門）：在問路會不會通往車站，不是在問關門時間。"
+    },
+    "other": [
+      [
+        "how wide is this path",
+        "這條路有多寬"
+      ],
+      [
+        "who built this path",
+        "這條路是誰建的"
+      ],
+      [
+        "when does the park close",
+        "公園幾點關門"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "the-gate-swings-out-20261221-2200",
+    "senseId": "the gate swings out:gate-opens-outward-on-hinges",
+    "meaning": {
+      "sentence": "When the gate opens on its hinges, it moves toward the visitors standing outside, not into the garden. The guide explains, ‘___.’",
+      "translation": "大門一打開就會朝站在外面的遊客那邊轉過去，而不是往花園裡開。導覽員說：「這扇門是往外開的。」",
+      "reason": "the gate slides sideways（門是往側邊滑開的）：門沿鉸鏈轉動，不是側滑；the gate opens inward（門往裡開）：門往遊客那一側，也就是往外；the gate is fixed shut（門固定住、打不開）：門可以打開，重點是方向。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ Mina said. ‘Watch where it pivots: it moves toward the street when I open it.’",
+      "translation": "米娜說：「門是往外開的。看它怎麼轉，我一開，門就朝街上那側轉出去。」",
+      "reason": "the gate slides sideways（門是往側邊滑開的）：米娜說門會沿著鉸鏈轉，不是滑開；the gate opens inward（門往裡開）：朝街上移動就是往外，不是往裡；the gate is fixed shut（門固定住、打不開）：米娜正打開門，門沒固定死。"
+    },
+    "other": [
+      [
+        "the gate slides sideways",
+        "門是往側邊滑開的"
+      ],
+      [
+        "the gate opens inward",
+        "門往裡開"
+      ],
+      [
+        "the gate is fixed shut",
+        "門固定住、打不開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "can-you-hold-this-end-20261221-2200",
+    "senseId": "can you hold this end:ask-for-help-holding-one-end",
+    "meaning": {
+      "sentence": "I can carry one end of the long cardboard tube, but the other end keeps dragging. I point to it and ask, ‘___?’",
+      "translation": "我拿得住長紙筒的一端，但另一端一直拖在地上。我指著那端問：「可以幫我拿住這一端嗎？」",
+      "reason": "can you drop it（你能把它放掉嗎）：他要人接住另一端，不是放掉；can you shorten it（你能把它弄短一點嗎）：問題是另一端拖地，不是在要求裁短；can you carry it all yourself（你能自己把整個拿走嗎）：說話的人會拿自己這端，只要別人幫忙另一端。"
+    },
+    "cloze": {
+      "sentence": "‘___ while I tape down the other side?’ Mia asked, pointing to the edge of the model that kept lifting.",
+      "translation": "模型的一頭一直翹起來，米雅指著那頭問：「我用膠帶固定另一邊時，你可以幫我按住這一端嗎？」",
+      "reason": "can you drop it（你能把它放掉嗎）：她要人按住翹起的一端，不是鬆手；can you shorten it（你能把它弄短一點嗎）：米雅要固定模型，不是改短尺寸；can you carry it all yourself（你能自己把整個拿走嗎）：米雅要接著貼另一邊，不是請對方整個拿走。"
+    },
+    "other": [
+      [
+        "can you drop it",
+        "你能把它放掉嗎"
+      ],
+      [
+        "can you shorten it",
+        "你能把它弄短一點嗎"
+      ],
+      [
+        "can you carry it all yourself",
+        "你能自己把整個拿走嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "where-did-i-go-wrong-20261221-2200",
+    "senseId": "where did i go wrong:ask-where-one-made-a-mistake",
+    "meaning": {
+      "sentence": "My budget should have balanced, but the totals are different. I show a friend my calculations and ask, ‘___?’",
+      "translation": "預算本來應該收支相抵，兩邊的總額卻不一樣。我拿給朋友看我的計算，問：「我是哪一步弄錯了？」",
+      "reason": "when did you finish（你什麼時候做完的）：在找自己算錯的地方，不是在問朋友何時做完；which page should we start on（我們要從哪頁開始）：他已經算過一遍，現在想找出錯處；why did you change the rules（你為什麼改規則）：他懷疑自己算錯，沒說別人改了規則。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Theo asked, opening the diagram he had drawn. ‘It should match the original, but I must have swapped two labels at some point.’",
+      "translation": "西奧打開自己畫的圖問：「我是哪裡弄錯了？本來應該跟原圖一樣，但我一定在哪一步把兩個標籤對調了。」",
+      "reason": "when did you finish（你什麼時候做完的）：西奧想找畫錯的步驟，不是在問別人幾點完工；which page should we start on（我們要從哪頁開始）：圖已經畫好，只是要找出標籤在哪裡弄反；why did you change the rules（你為什麼改規則）：西奧懷疑自己對調標籤，不是在怪別人改規則。"
+    },
+    "other": [
+      [
+        "when did you finish",
+        "你什麼時候做完的"
+      ],
+      [
+        "which page should we start on",
+        "我們要從哪頁開始"
+      ],
+      [
+        "why did you change the rules",
+        "你為什麼改規則"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "keep-within-the-marked-area-20261221-2200",
+    "senseId": "keep within the marked area:stay-inside-signposted-boundaries",
+    "meaning": {
+      "sentence": "The chalk rectangle shows exactly where the players may move. The coach tells them to ___.",
+      "translation": "粉筆畫的長方形就是球員可以移動的範圍。教練要他們留在標示範圍內。",
+      "reason": "cross the boundary（跨過邊界）：粉筆線是不能越出的界線，不是叫人跨過去；remove the markings（把標記清除）：粉筆線是用來遵守的，沒要求擦掉；stand anywhere you like（想站哪就站哪）：球員只能在長方形內移動。"
+    },
+    "cloze": {
+      "sentence": "‘___ during the demonstration,’ says the sign. ‘The yellow tape shows where visitors may stand.’",
+      "translation": "告示寫著：「示範期間，請留在標示範圍內。黃膠帶框起的是訪客可以站的地方。」",
+      "reason": "cross the boundary（跨過邊界）：黃膠帶界定可站的區域，不是要人跨出去；remove the markings（把標記清除）：膠帶是給訪客辨認範圍用的，不是叫人撕掉；stand anywhere you like（想站哪就站哪）：有明確標示範圍，不是隨便站哪都行。"
+    },
+    "other": [
+      [
+        "cross the boundary",
+        "跨過邊界"
+      ],
+      [
+        "remove the markings",
+        "把標記清除"
+      ],
+      [
+        "stand anywhere you like",
+        "想站哪就站哪"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "a-break-in-the-fence-20261221-2200",
+    "senseId": "a break in the fence:gap-in-a-line-of-fencing",
+    "meaning": {
+      "sentence": "Most of the panels are in place, but one is missing, leaving ___.",
+      "translation": "圍籬大部分都還在，但少了一片，留下了一個缺口。",
+      "reason": "a new lock on the gate（大門上的新鎖）：少一片圍籬留下的是缺口，不是新鎖；an extra fence post（多出來的圍籬柱）：有一片不見了，沒有多一根柱子；a coat of fresh paint（新刷的一層漆）：少的是圍籬的一片，不是在說刷漆。"
+    },
+    "cloze": {
+      "sentence": "Through ___ where a panel had fallen, I could see straight into the orchard.",
+      "translation": "有一片圍籬倒了，我從那個缺口直接看進果園裡。",
+      "reason": "a new lock on the gate（大門上的新鎖）：能看進去是因為少了圍籬，不是大門換鎖；an extra fence post（多出來的圍籬柱）：能看到果園是因為有空隙，不是因為加了柱子；a coat of fresh paint（新刷的一層漆）：漆不會造成缺口讓人看進果園。"
+    },
+    "other": [
+      [
+        "a new lock on the gate",
+        "大門上的新鎖"
+      ],
+      [
+        "an extra fence post",
+        "多出來的圍籬柱"
+      ],
+      [
+        "a coat of fresh paint",
+        "新刷的一層漆"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "a-hairs-breadth-from-20261221-2200",
+    "senseId": "a hair's breadth from:extremely-close-to-a-point-or-outcome",
+    "meaning": {
+      "sentence": "The skater recovered her balance just before falling. She was ___ taking a spill.",
+      "translation": "滑冰的人眼看就要摔倒，最後一刻才站穩。她差一點點就跌倒了。",
+      "reason": "a long way from（離……還很遠）：她就在快跌倒時才站穩；in no danger of（完全不可能……）：她差點失去平衡，不是完全不會跌倒；nowhere near（根本還不到……的地步）：她差點就摔了，不是毫無接近。"
+    },
+    "cloze": {
+      "sentence": "We watched the ball stop ___ crossing the line; there was only a sliver of space left.",
+      "translation": "我們看著球停在差一點就過線的位置，只剩下極小的距離。",
+      "reason": "a long way from（離……還很遠）：球和線只隔一點點，不是還很遠；in no danger of（完全不可能……）：球本來非常接近過線，不是完全不可能；nowhere near（根本還不到……的地步）：只剩極小空隙，並非離線還很遠。"
+    },
+    "other": [
+      [
+        "a long way from",
+        "離……還很遠"
+      ],
+      [
+        "in no danger of",
+        "完全不可能……"
+      ],
+      [
+        "nowhere near",
+        "根本還不到……的地步"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "slip-through-the-gap-20261221-2200",
+    "senseId": "slip through the gap:pass-nimbly-through-a-narrow-opening",
+    "meaning": {
+      "sentence": "The puppy squeezed between the two boxes and reached the other side. We watched it ___.",
+      "translation": "小狗從兩個箱子中間擠了過去，到了另一邊。我們看著牠從縫隙鑽過。",
+      "reason": "climb over the barrier（爬過障礙物）：牠從箱子中間過去，不是爬到上面；get stuck halfway（卡在半路）：小狗到達了另一邊，沒有卡住；go around the outside（從外圍繞過去）：牠走兩箱之間，不是從外面繞。"
+    },
+    "cloze": {
+      "sentence": "The narrow space beside the stacked chairs was just wide enough for Jin to ___ without moving any of them.",
+      "translation": "疊好的椅子旁只有一點空間，但剛好夠阿晉從縫裡側身鑽過，不用搬椅子。",
+      "reason": "climb over the barrier（爬過障礙物）：阿晉走的是椅子旁的小縫，沒有爬過椅子；get stuck halfway（卡在半路）：空間剛好夠他穿過去，不用卡在中間；go around the outside（從外圍繞過去）：阿晉直接從椅子旁那道縫過去。"
+    },
+    "other": [
+      [
+        "climb over the barrier",
+        "爬過障礙物"
+      ],
+      [
+        "get stuck halfway",
+        "卡在半路"
+      ],
+      [
+        "go around the outside",
+        "從外圍繞過去"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "in-the-immediate-vicinity-20261221-2200",
+    "senseId": "in the immediate vicinity:very-close-to-the-place",
+    "meaning": {
+      "sentence": "We only need somewhere within a minute’s walk of the rehearsal hall. Is there a pharmacy ___?",
+      "translation": "我們只需要找個離排練廳走路不到一分鐘的地方。這附近有藥局嗎？",
+      "reason": "across town（在城鎮的另一端）：要找走路一分鐘內的地方，不是城鎮另一頭；on a different floor（在不同樓層）：題目問離排練廳多近，不是限定樓層；outside city limits（在市區界線之外）：走路一分鐘的附近範圍不是市區以外。"
+    },
+    "cloze": {
+      "sentence": "Stay near the ticket kiosk. The person meeting you is ___: in fact, she’s standing just behind the kiosk.",
+      "translation": "請留在售票機附近。要跟你碰面的人就在這一帶，其實她就站在售票機正後方。",
+      "reason": "across town（在城鎮的另一端）：她就在售票機後方，不是城鎮另一頭；on a different floor（在不同樓層）：兩人同在售票機附近，不是在別的樓層；outside city limits（在市區界線之外）：她就在眼前的售票機後面，不是在市界之外。"
+    },
+    "other": [
+      [
+        "across town",
+        "在城鎮的另一端"
+      ],
+      [
+        "on a different floor",
+        "在不同樓層"
+      ],
+      [
+        "outside city limits",
+        "在市區界線之外"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "be-hemmed-in-20261221-2200",
+    "senseId": "be hemmed in:space-constrained-by-surroundings",
+    "meaning": {
+      "sentence": "After the stalls were set up around us, we had almost no space to move. With tables on every side, it's easy to ___.",
+      "translation": "攤位架好後，桌子圍在四周，我們幾乎沒有活動空間，很容易被困在中間、動彈不得。",
+      "reason": "have room to stretch（有空間伸展）：桌子把空間擠得幾乎沒有，不能伸展；be out in the open（待在開闊處）：四周都被桌子圍住，並不開闊；stand well apart（彼此隔很遠地站）：問題是被桌子包圍，沒有足夠空間拉開距離。"
+    },
+    "cloze": {
+      "sentence": "‘I don’t want to ___ between those storage racks,’ Leo said. ‘I’d like a little room to move.’",
+      "translation": "里歐說：「我不想被那些置物架擠在中間。我想留點活動空間。」",
+      "reason": "have room to stretch（有空間伸展）：里歐想要活動空間，正因為架子中間太擠；be out in the open（待在開闊處）：置物架會把人夾在中間，不是在空曠處；stand well apart（彼此隔很遠地站）：他談的是架子阻礙活動，不是要大家隔很遠站。"
+    },
+    "other": [
+      [
+        "have room to stretch",
+        "有空間伸展"
+      ],
+      [
+        "be out in the open",
+        "待在開闊處"
+      ],
+      [
+        "stand well apart",
+        "彼此隔很遠地站"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "the-lay-of-the-land-20261221-2200",
+    "senseId": "the lay of the land:general-layout-of-an-area",
+    "meaning": {
+      "sentence": "On my first day at the outdoor market, I walked around to learn how the stalls, gates, and lanes were arranged. I wanted to get ___.",
+      "translation": "第一次到露天市集時，我走了一圈，了解攤位、出入口和通道怎麼分布，好掌握整個地方的配置。",
+      "reason": "the opening hours（開放時間）：他在看攤位和通道的位置，不是在找時間；the event budget（活動預算）：他在弄清市集布局，不是在算經費；the exact elevation（精確海拔高度）：他要知道的是通道和攤位大致在哪，不是在測海拔。"
+    },
+    "cloze": {
+      "sentence": "Before we set up the garden signs, let's get ___: where the paths run and which beds are closest to the entrance.",
+      "translation": "先看清整個地方的配置再立花園標牌，弄清小徑怎麼走、哪幾個花圃離入口最近。",
+      "reason": "the opening hours（開放時間）：小徑和花圃的位置是配置，不是營業時間；the event budget（活動預算）：擺牌前要了解空間，沒提到預算；the exact elevation（精確海拔高度）：想看入口和花圃的相對位置，不是要海拔數字。"
+    },
+    "other": [
+      [
+        "the opening hours",
+        "開放時間"
+      ],
+      [
+        "the event budget",
+        "活動預算"
+      ],
+      [
+        "the exact elevation",
+        "精確海拔高度"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "this-is-as-far-as-we-go-20261221-2200",
+    "senseId": "this is as far as we go:state-the-limit-of-current-travel",
+    "meaning": {
+      "sentence": "At the landing, Mira tells the group they will stop there and nobody will take the upper stairs today. ‘___,’ she says.",
+      "translation": "到樓梯平台時，米拉說大家今天就停在這裡，不上上面那段樓梯。「我們就走到這裡。」",
+      "reason": "we’ve only just begun（我們才剛開始）：隊伍到平台就要停止，不是才起步；let’s keep going straight（我們繼續直走吧）：米拉說不上後面那段樓梯；let’s split up and go farther（我們分頭往更遠處走吧）：所有人都在平台停，不是分頭繼續走。"
+    },
+    "cloze": {
+      "sentence": "The trail marshal pointed to the washed-out bridge. “Turn around here. ___.”",
+      "translation": "步道引導員指著被沖毀的橋說：「在這裡折返。我們只能走到這裡。」",
+      "reason": "we’ve only just begun（我們才剛開始）：引導員已叫大家折返，不是宣布剛出發；let’s keep going straight（我們繼續直走吧）：橋被沖毀，不能繼續向前；let’s split up and go farther（我們分頭往更遠處走吧）：引導員要大家都折返，沒有讓任何一組繼續走。"
+    },
+    "other": [
+      [
+        "we’ve only just begun",
+        "我們才剛開始"
+      ],
+      [
+        "let’s keep going straight",
+        "我們繼續直走吧"
+      ],
+      [
+        "let’s split up and go farther",
+        "我們分頭往更遠處走吧"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "i-think-we-missed-the-turn-20261221-2200",
+    "senseId": "i think we missed the turn:note-an-intended-turn-was-passed",
+    "meaning": {
+      "sentence": "The shortcut should branch off before the tennis courts. We've already gone past the courts. ‘___,’ Gina said.",
+      "translation": "捷徑應該在網球場前面岔出去，我們卻已經過了球場。吉娜說：「我們好像走過頭了。」",
+      "reason": "I think we're still approaching it（我想我們還沒走到那裡）：球場已在後方，該轉彎的地方早就經過了；I think we took the right exit（我想我們走對出口了）：應轉彎的地方已錯過，沒有走到正確岔路；I think we’ve arrived（我想我們到了）：他們仍在找捷徑，還沒到目的地。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ I said. ‘The next sign says the library is behind us, and we were supposed to turn there.’",
+      "translation": "我說：「我們好像錯過轉彎的地方了。前面的牌子說圖書館在後面，我們本來該在那裡轉。」",
+      "reason": "I think we're still approaching it（我想我們還沒走到那裡）：圖書館在後面，不是還在前面；I think we took the right exit（我想我們走對出口了）：當時應在圖書館轉彎，現在它已在後方；I think we’ve arrived（我想我們到了）：他們經過轉彎處，沒有到目的地。"
+    },
+    "other": [
+      [
+        "I think we're still approaching it",
+        "我想我們還沒走到那裡"
+      ],
+      [
+        "I think we took the right exit",
+        "我想我們走對出口了"
+      ],
+      [
+        "I think we’ve arrived",
+        "我想我們到了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "a-setback-from-the-sidewalk-20261221-2200",
+    "senseId": "a setback from the sidewalk:distance-between-a-building-and-sidewalk",
+    "meaning": {
+      "sentence": "The front wall sits six feet behind the public footpath rather than right beside it. The drawing labels that distance ___.",
+      "translation": "正面外牆退到公共人行道後方六英尺，並未緊貼人行道。圖面把這段距離標為建築物與人行道之間的退縮距離。",
+      "reason": "the height of the building（建築物高度）：六英尺是牆面離人行道的水平距離，不是高度；the width of the sidewalk（人行道寬度）：測量的是牆與步道之間，不是步道本身的寬；a curb ramp（路緣斜坡）：描述的是退後的空間，不是上下人行道的斜坡。"
+    },
+    "cloze": {
+      "sentence": "The sketch marks ___ as the gap between the front of the proposed library and the pedestrian paving outside it.",
+      "translation": "草圖把預計興建的圖書館正面與外面人行道之間的空間，標為建築物與人行道的退縮距離。",
+      "reason": "the height of the building（建築物高度）：圖面標的是建築正面往後退多少，不是樓有多高；the width of the sidewalk（人行道寬度）：空間位於圖書館和人行道之間，不是路面寬度；a curb ramp（路緣斜坡）：草圖說的是正面前方空出的距離，沒有標示斜坡。"
+    },
+    "other": [
+      [
+        "the height of the building",
+        "建築物高度"
+      ],
+      [
+        "the width of the sidewalk",
+        "人行道寬度"
+      ],
+      [
+        "a curb ramp",
+        "路緣斜坡"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "down-a-ways-20261221-2200",
+    "senseId": "down a ways:some-distance-further-along",
+    "meaning": {
+      "sentence": "The mailbox is farther along this road, beyond the next curve. ‘It’s ___ on your left,’ the neighbor says.",
+      "translation": "信箱還要沿這條路往前走一段，過了下一個彎才會看到。鄰居說：「再往前走一段，左手邊就是。」",
+      "reason": "right beside us（就在我們旁邊）：還要過下一個彎，並不在旁邊；back at the entrance（在後面入口處）：要沿道路繼續往前，不是回入口；up one floor（往上一層）：信箱在同一條路的前面，不是樓上。"
+    },
+    "cloze": {
+      "sentence": "‘The water fountain is ___,’ says Jo. ‘Keep following this corridor past the science rooms.’",
+      "translation": "喬說：「飲水機還要往前走一段。沿著走廊繼續走，經過自然教室就到了。」",
+      "reason": "right beside us（就在我們旁邊）：還要走過自然教室，不是在眼前；back at the entrance（在後面入口處）：喬叫人向前走，不是回入口；up one floor（往上一層）：沿同一條走廊往前即可，不用上樓。"
+    },
+    "other": [
+      [
+        "right beside us",
+        "就在我們旁邊"
+      ],
+      [
+        "back at the entrance",
+        "在後面入口處"
+      ],
+      [
+        "up one floor",
+        "往上一層"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "a-frontage-road-20261221-2200",
+    "senseId": "a frontage road:local-road-running-parallel-to-major-road",
+    "meaning": {
+      "sentence": "The garden center uses the local lane running alongside the expressway to reach its driveway. The map marks it as ___.",
+      "translation": "園藝中心的車道接在一條與快速道路平行的地區道路上。地圖標示那是一條平行側道。",
+      "reason": "an express lane（快速車道）：這是快速道路旁的地區道路，不是主線上的快車道；a pedestrian footbridge（行人天橋）：車道接的是可行車的路，不是行人天橋；an underground passage（地下通道）：地圖顯示是沿著快速道路旁，不是走地下。"
+    },
+    "cloze": {
+      "sentence": "The bus reaches the shops by using ___ beside the highway, staying off the highway itself.",
+      "translation": "公車走高速公路旁的平行側道到達商店，不開上高速公路。",
+      "reason": "an express lane（快速車道）：公車不開上高速公路，因此走的不是裡面的快速車道；a pedestrian footbridge（行人天橋）：公車走的是路邊平行道路，不是行人走的橋；an underground passage（地下通道）：道路在高速公路旁，題目沒說公車駛入地下。"
+    },
+    "other": [
+      [
+        "an express lane",
+        "快速車道"
+      ],
+      [
+        "a pedestrian footbridge",
+        "行人天橋"
+      ],
+      [
+        "an underground passage",
+        "地下通道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "a-pedestrian-bottleneck-20261221-2200",
+    "senseId": "a pedestrian bottleneck:constriction-delaying-foot-traffic",
+    "meaning": {
+      "sentence": "All the sidewalks converge at a narrow doorway. People can only squeeze through one at a time, creating ___.",
+      "translation": "所有步道匯到一扇窄門，人一次只能擠過一個，形成行人通行瓶頸。",
+      "reason": "an open plaza（開闊的廣場）：窄門一次只能過一人，不是開闊廣場；a vehicle detour（車輛改道）：被拖慢的是走路的人，沒有車輛改道；an empty walkway（空無一人的步道）：那裡有人一個一個通過，並非沒人。"
+    },
+    "cloze": {
+      "sentence": "An exhibit left only a slim gap between two walls. Visitors slowed to a crawl there because it created ___.",
+      "translation": "展示品讓兩面牆之間只剩一條窄縫，參觀者走到那裡就慢了下來，因為那裡形成行人通行瓶頸。",
+      "reason": "an open plaza（開闊的廣場）：兩面牆間只剩窄縫，沒形成開闊空間；a vehicle detour（車輛改道）：訪客步行變慢，不是在談汽車路線；an empty walkway（空無一人的步道）：有訪客在狹窄處慢慢走，不是空的。"
+    },
+    "other": [
+      [
+        "an open plaza",
+        "開闊的廣場"
+      ],
+      [
+        "a vehicle detour",
+        "車輛改道"
+      ],
+      [
+        "an empty walkway",
+        "空無一人的步道"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  },
+  {
+    "id": "at-the-mercy-of-20261221-2200",
+    "senseId": "at the mercy of:dependent-on-uncontrollable-circumstances",
+    "meaning": {
+      "sentence": "With no warm room available indoors, the picnic plans were ___ the weather; we'd have to cancel if it poured.",
+      "translation": "沒有室內替代場地，野餐能不能辦只能看天氣；如果下大雨，就得取消。",
+      "reason": "in charge of（掌管）：人沒辦法掌控天氣，反而得受天氣影響；unaffected by（不受……影響）：下大雨就得取消，明顯會受影響；better than（比……更好）：題目說能不能辦取決於天氣，不在比較好壞。"
+    },
+    "cloze": {
+      "sentence": "The last ferry had been cancelled, so we were ___ the bus timetable for getting home that night.",
+      "translation": "最後一班渡輪取消了，所以那天晚上能不能回家全得看公車時刻表。",
+      "reason": "in charge of（掌管）：公車時刻不是乘客決定的；unaffected by（不受……影響）：渡輪取消後，回家時間得配合公車；better than（比……更好）：題目是說回家受公車時刻限制，不在比較優劣。"
+    },
+    "other": [
+      [
+        "in charge of",
+        "掌管"
+      ],
+      [
+        "unaffected by",
+        "不受……影響"
+      ],
+      [
+        "better than",
+        "比……更好"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "856af22aefd43072434f8df9ad5db56021c5145a"
+    }
+  }
+]
