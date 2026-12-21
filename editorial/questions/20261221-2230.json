@@ -1,0 +1,610 @@
+[
+  {
+    "id": "is-this-still-a-good-time-20261221-2230",
+    "senseId": "is this still a good time:check-whether-current-moment-still-suits",
+    "meaning": {
+      "sentence": "Uma and I had a video call on the calendar, but her previous meeting had just ended. Before we began, I checked: ‘___?’",
+      "translation": "我跟烏瑪有約視訊，但她上一場會議才剛結束。開始前我先確認：「現在還方便嗎？」",
+      "reason": "did we meet yesterday（我們昨天有見面嗎）：要確認現在方不方便，不是在回想昨天；do you know my name（你知道我的名字嗎）：兩人早已約好，問題不是身分；should we send an invoice（我們該寄請款單嗎）：要確認視訊現在方不方便，不是請款。"
+    },
+    "cloze": {
+      "sentence": "‘___ to go over the poster?’ I asked Leo. ‘We agreed on two, but I can come back if you’re busy now.’",
+      "translation": "我問里歐：「現在還方便一起看海報嗎？本來約兩點，但你現在要是忙，我可以晚點再來。」",
+      "reason": "did we meet yesterday（我們昨天有見面嗎）：兩人已約兩點，正在確認此刻是否有空，不是昨天見沒見面；do you know my name（你知道我的名字嗎）：想知道里歐現在能不能談海報，不是問對方認不認得他；should we send an invoice（我們該寄請款單嗎）：問題是能否現在一起看海報，沒提到請款。"
+    },
+    "other": [
+      [
+        "did we meet yesterday",
+        "我們昨天有見面嗎"
+      ],
+      [
+        "do you know my name",
+        "你知道我的名字嗎"
+      ],
+      [
+        "should we send an invoice",
+        "我們該寄請款單嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "ill-be-a-few-minutes-late-20261221-2230",
+    "senseId": "i'll be a few minutes late:give-advance-notice-of-a-short-delay",
+    "meaning": {
+      "sentence": "My tram is one stop away, but our meeting starts in two minutes. I send a quick warning: ‘___.’",
+      "translation": "電車還有一站才到，但會議兩分鐘後就開始了。我趕緊傳訊息說：「我會晚幾分鐘到。」",
+      "reason": "I’m already there（我已經到了）：電車還沒到站，人也還沒抵達；I’ll be there early（我會提早到）：會議快開始，他還沒到，預計會晚一點；I won’t be coming（我不會去了）：他是通知晚到，並未取消出席。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ Jo texted before rehearsal. ‘I should arrive at 6:04, not 6:00.’",
+      "translation": "排練前喬傳訊息說：「我會晚幾分鐘到，大概六點零四分，不是六點整。」",
+      "reason": "I’m already there（我已經到了）：喬說六點零四分才會到，現在人還沒到；I’ll be there early（我會提早到）：六點零四分比六點晚，不是提早；I won’t be coming（我不會去了）：喬給的是晚四分鐘的抵達時間，不是不去。"
+    },
+    "other": [
+      [
+        "I’m already there",
+        "我已經到了"
+      ],
+      [
+        "I’ll be there early",
+        "我會提早到"
+      ],
+      [
+        "I won’t be coming",
+        "我不會去了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "how-late-are-you-open-20261221-2230",
+    "senseId": "how late are you open:ask-when-a-place-closes",
+    "meaning": {
+      "sentence": "I can’t collect the parcel until evening, so I phone the collection point and ask, ‘___?’",
+      "translation": "我晚上才能去拿包裹，所以打電話問取件處：「你們開到幾點？」",
+      "reason": "where do I collect it（我要去哪裡領）：說話的人知道要找哪個取件處，想問關門時間；when do you open（你們幾點開門）：晚上能不能領要看幾點關，不是幾點開；how many people are waiting（有多少人在等）：要安排行程的是關門時間，不是排隊人數。"
+    },
+    "cloze": {
+      "sentence": "‘___ on Saturdays?’ Bea asked the library clerk. ‘I’m trying to get there before you close.’",
+      "translation": "碧雅問圖書館員：「星期六開到幾點？我想趕在你們關門前過去。」",
+      "reason": "where do I collect it（我要去哪裡領）：碧雅要在圖書館關門前到，不是在找領取地點；when do you open（你們幾點開門）：碧雅問的是最後可以去到幾點，不是何時開門；how many people are waiting（有多少人在等）：想知道星期六關門時間，不是在看現場隊伍長度。"
+    },
+    "other": [
+      [
+        "where do I collect it",
+        "我要去哪裡領"
+      ],
+      [
+        "when do you open",
+        "你們幾點開門"
+      ],
+      [
+        "how many people are waiting",
+        "有多少人在等"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "im-here-for-my-appointment-20261221-2230",
+    "senseId": "i'm here for my appointment:tell-reception-you-have-arrived-for-a-booked-time",
+    "meaning": {
+      "sentence": "At the studio desk, I give my name and say I’ve arrived for the fitting I booked last week. ‘___.’",
+      "translation": "我到工作室櫃檯報上名字，告訴對方我上週就約好了來試穿：「你好，我有預約。」",
+      "reason": "I’d like to cancel my booking（我想取消預約）：人已到櫃檯赴約，並沒要求取消；I don’t have an appointment（我沒有預約）：試穿上週就訂好了；I’m here to drop off a package（我是來放包裹的）：這趟是為了試穿，不是送包裹。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ Pat told the volunteer at the counseling center. ‘My session is at 2:30 with Kim.’",
+      "translation": "派特跟諮詢中心的志工說：「我有預約，現在到了。我跟金姆約兩點半。」",
+      "reason": "I’d like to cancel my booking（我想取消預約）：派特到場赴約，並不是來取消；I don’t have an appointment（我沒有預約）：兩點半已經約好，不是沒有預約；I’m here to drop off a package（我是來放包裹的）：派特來參加約好的諮詢，不是送東西。"
+    },
+    "other": [
+      [
+        "I’d like to cancel my booking",
+        "我想取消預約"
+      ],
+      [
+        "I don’t have an appointment",
+        "我沒有預約"
+      ],
+      [
+        "I’m here to drop off a package",
+        "我是來放包裹的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "could-we-do-it-over-the-phone-20261221-2230",
+    "senseId": "could we do it over the phone:ask-to-switch-to-a-phone-call",
+    "meaning": {
+      "sentence": "The committee wanted an in-person interview, but I’ll be out of town. I ask if they could conduct it by voice call instead: ‘___?’",
+      "translation": "委員會原本想當面面談，但我那時不在城裡。我就問：「可以改用電話談嗎？」",
+      "reason": "could we meet in person（我們可以當面見嗎）：他想用通話取代見面；could you mail me a letter（可以寄信給我嗎）：要改用語音通話，不是等信件；could we cancel it altogether（我們可以乾脆取消嗎）：仍然想面談，只是改用電話。"
+    },
+    "cloze": {
+      "sentence": "‘I’m free during lunch, but I can’t get to your office,’ I said. ‘___, without meeting in person?’",
+      "translation": "我說：「我午餐時間有空，但沒辦法到你辦公室。可以改用電話談，不必見面嗎？」",
+      "reason": "could we meet in person（我們可以當面見嗎）：說話的人明說沒辦法到辦公室，不是在約見面；could you mail me a letter（可以寄信給我嗎）：午餐時間可直接通話，不是請對方寄信；could we cancel it altogether（我們可以乾脆取消嗎）：他有空談，只想更換方式，不是取消。"
+    },
+    "other": [
+      [
+        "could we meet in person",
+        "我們可以當面見嗎"
+      ],
+      [
+        "could you mail me a letter",
+        "可以寄信給我嗎"
+      ],
+      [
+        "could we cancel it altogether",
+        "我們可以乾脆取消嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "lets-leave-it-for-now-20261221-2230",
+    "senseId": "let's leave it for now:suggest-setting-something-aside-temporarily",
+    "meaning": {
+      "sentence": "We’ve spent twenty minutes on the heading without agreeing. Dana suggests setting that issue aside until tomorrow: ‘___.’",
+      "translation": "我們花了二十分鐘討論標題，還沒有共識。黛娜提議明天再處理：「這件事先放著吧。」",
+      "reason": "let’s decide right now（我們現在就決定吧）：黛娜提議明天處理，不是現在決定；let’s never mention it again（我們以後都別再提了）：只是暫時擱著，明天還要處理；let’s keep arguing about it（我們繼續爭下去吧）：已談了二十分鐘沒共識，要先暫停。"
+    },
+    "cloze": {
+      "sentence": "‘We can revisit the seating question after the rehearsal,’ said Mel. ‘___.’",
+      "translation": "梅爾說：「座位的事可以排練後再談。現在先放著吧。」",
+      "reason": "let’s decide right now（我們現在就決定吧）：座位要等排練後再討論，現在不決定；let’s never mention it again（我們以後都別再提了）：排練後會再談，不是永遠不提；let’s keep arguing about it（我們繼續爭下去吧）：梅爾希望先開始排練，不要現在繼續爭。"
+    },
+    "other": [
+      [
+        "let’s decide right now",
+        "我們現在就決定吧"
+      ],
+      [
+        "let’s never mention it again",
+        "我們以後都別再提了"
+      ],
+      [
+        "let’s keep arguing about it",
+        "我們繼續爭下去吧"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "can-you-transfer-me-to-20261221-2230",
+    "senseId": "can you transfer me to:ask-to-be-connected-to-someone-else-by-phone",
+    "meaning": {
+      "sentence": "The main switchboard answered, but I need to speak live with the person in records. ‘___ the records desk, please?’",
+      "translation": "總機接了，但我想直接跟檔案室的人通話。「可以幫我轉接檔案室嗎？」",
+      "reason": "can you leave a message for（你可以幫我留言給……嗎？）：說話者要立刻和檔案室的人通話，不是請總機轉達留言；can you send a copy to（你可以寄一份副本給……嗎？）：他沒有要寄文件；can you give me directions to（你可以告訴我怎麼去……嗎？）：他要總機轉接電話，不是在問路。"
+    },
+    "cloze": {
+      "sentence": "‘___ someone who can check the delivery list?’ I asked the operator. ‘I’m happy to stay on the line.’",
+      "translation": "我問接線人員：「可以幫我轉接查得到配送名單的人嗎？我可以在線上等。」",
+      "reason": "can you leave a message for（你可以幫我留言給……嗎？）：說話者表示願意在線上等，目的是接通能查名單的人，不是留言後掛電話；can you send a copy to（你可以寄一份副本給……嗎？）：他要找人查清單，不是把副本寄給別人；can you give me directions to（你可以告訴我怎麼去……嗎？）：他需要透過電話聯絡對方，不是找對方的位置。"
+    },
+    "other": [
+      [
+        "can you leave a message for",
+        "你可以幫我留言給……嗎？"
+      ],
+      [
+        "can you send a copy to",
+        "你可以寄一份副本給……嗎？"
+      ],
+      [
+        "can you give me directions to",
+        "你可以告訴我怎麼去……嗎？"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "book-up-20261221-2230",
+    "senseId": "book up:have-all-available-slots-taken-quickly",
+    "meaning": {
+      "sentence": "There are only eight places in each guided kayak session. Once reservations open, they usually ___ in an hour or two.",
+      "translation": "每場有導覽的獨木舟活動只有八個名額。預約一開放，通常一兩個小時就被訂滿。",
+      "reason": "stay empty（一直沒有人預約）：很快就會把八個名額都訂完，不是沒人訂；start early（提早開始）：說的是預約很快占滿，沒有說活動提早開場；be cancelled（被取消）：活動的名額會被訂完，不是活動取消。"
+    },
+    "cloze": {
+      "sentence": "‘The holiday lessons will ___ soon,’ warned Liv. ‘After that, nobody can reserve a spot.’",
+      "translation": "莉芙提醒：「假期的課程很快就會被訂滿，到時就沒辦法訂到位子了。」",
+      "reason": "stay empty（一直沒有人預約）：到時不能再訂，是因為全滿，不是都沒有人；start early（提早開始）：講的是名額被訂光，不是開課時間變早；be cancelled（被取消）：不能再訂是名額已滿，並非課程取消。"
+    },
+    "other": [
+      [
+        "stay empty",
+        "一直沒有人預約"
+      ],
+      [
+        "start early",
+        "提早開始"
+      ],
+      [
+        "be cancelled",
+        "被取消"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "run-behind-20261221-2230",
+    "senseId": "run behind:say-current-work-is-later-than-planned",
+    "meaning": {
+      "sentence": "The costume fitting for group one took forty minutes instead of twenty. The staff may ___ for the rest of the afternoon.",
+      "translation": "第一組試穿花了四十分鐘，不是原定的二十分鐘。接下來整個下午的進度可能都會落後。",
+      "reason": "finish ahead of schedule（提前完成）：第一組超時，後面被往後推，不是提早；stay right on schedule（完全照進度進行）：試穿多了二十分鐘，並沒有完全照表走；take the whole day off（休息一整天）：工作仍在進行，只是落後。"
+    },
+    "cloze": {
+      "sentence": "‘We’re likely to ___ today,’ said the photographer. ‘The first two portraits are taking longer than the schedule allows.’",
+      "translation": "攝影師說：「我們今天大概會落後進度。前兩張人像拍得比原定時間久。」",
+      "reason": "finish ahead of schedule（提前完成）：拍攝已經用掉更多時間，不是提前完成；stay right on schedule（完全照進度進行）：前兩張已經超時，不是完全準時；take the whole day off（休息一整天）：攝影師正在拍攝，不是整天休息。"
+    },
+    "other": [
+      [
+        "finish ahead of schedule",
+        "提前完成"
+      ],
+      [
+        "stay right on schedule",
+        "完全照進度進行"
+      ],
+      [
+        "take the whole day off",
+        "休息一整天"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "i-can-make-that-work-20261221-2230",
+    "senseId": "i can make that work:agree-that-a-proposed-option-is-manageable",
+    "meaning": {
+      "sentence": "A classmate offers to meet at seven, just after I finish work. It isn’t my first choice, but I can adjust my dinner plans. ‘___,’ I say.",
+      "translation": "同學提議七點碰面，剛好在我下班後。不是我最想要的時間，但我可以調整晚餐安排。我說：「這樣我可以配合。」",
+      "reason": "that’s impossible for me（我絕對沒辦法配合）：他可以調整晚餐，不是完全不行；I’ve already left（我已經離開了）：在談未來的碰面安排，不是在報告已離開；I can’t decide yet（我還不能決定）：說話的人已知道怎麼調整，並答應可以配合。"
+    },
+    "cloze": {
+      "sentence": "‘Would a shorter rehearsal be okay?’ the director asked. ‘___ if we start with the hardest scene,’ Jo replied.",
+      "translation": "導演問：「排練時間短一點可以嗎？」喬回答：「如果先練最難的那一幕，我可以配合。」",
+      "reason": "that’s impossible for me（我絕對沒辦法配合）：先排最難的一幕就可行，不是絕對不行；I’ve already left（我已經離開了）：喬回答能不能縮短排練，不是在說人已經走了；I can’t decide yet（我還不能決定）：喬提出可行的條件，不是完全拿不定主意。"
+    },
+    "other": [
+      [
+        "that’s impossible for me",
+        "我絕對沒辦法配合"
+      ],
+      [
+        "I’ve already left",
+        "我已經離開了"
+      ],
+      [
+        "I can’t decide yet",
+        "我還不能決定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "wide-open-20261221-2230",
+    "senseId": "wide open:have-many-appointment-times-free",
+    "meaning": {
+      "sentence": "Monday is fully booked, but almost every time is free on Tuesday. My calendar is ___ that day.",
+      "translation": "星期一排滿了，但星期二幾乎每個時段都有空。那天的行程表很空。",
+      "reason": "fully booked（全部訂滿）：星期二幾乎所有時段都有空；limited to one slot（只剩一個時段）：星期二不是只有一個空檔；already past（已經過了）：星期二是有空可選的日期，不是已經過了。"
+    },
+    "cloze": {
+      "sentence": "‘Pick any time between nine and five,’ the coach said. ‘My schedule is ___ on Friday.’",
+      "translation": "教練說：「九點到五點隨你選，我星期五的行程表幾乎是空的。」",
+      "reason": "fully booked（全部訂滿）：教練讓人九點到五點隨便選，沒有排滿；limited to one slot（只剩一個時段）：九點到五點可選，不限一個時段；already past（已經過了）：對方是要人挑星期五的時段，並沒有說時間已過。"
+    },
+    "other": [
+      [
+        "fully booked",
+        "全部訂滿"
+      ],
+      [
+        "limited to one slot",
+        "只剩一個時段"
+      ],
+      [
+        "already past",
+        "已經過了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "a-tentative-yes-20261221-2230",
+    "senseId": "a tentative yes:a-positive-answer-that-is-not-yet-firm",
+    "meaning": {
+      "sentence": "Nora wants to help but won’t know for sure until she hears from her supervisor. For now, she’s giving us ___.",
+      "translation": "諾拉想幫忙，但要等主管回覆才能確定。目前她是初步答應，還沒定案。",
+      "reason": "a firm commitment（確定承諾）：她要等主管回覆，還沒做出確定承諾；an outright refusal（直接拒絕）：她是想幫忙，沒有直接拒絕；a request for directions（詢問怎麼走）：她要等工作上的確認，不是在問路。"
+    },
+    "cloze": {
+      "sentence": "‘I expect I can join, but don’t count me as confirmed just yet,’ Ben wrote. That sounded like ___.",
+      "translation": "班寫道：「我應該可以參加，但先不要把我算成確定出席。」聽起來是初步答應，尚未定案。",
+      "reason": "a firm commitment（確定承諾）：班特別說不要列成確定出席；an outright refusal（直接拒絕）：班說應該可以參加，並沒有明確拒絕；a request for directions（詢問怎麼走）：班在說能不能參加，沒有問路線。"
+    },
+    "other": [
+      [
+        "a firm commitment",
+        "確定承諾"
+      ],
+      [
+        "an outright refusal",
+        "直接拒絕"
+      ],
+      [
+        "a request for directions",
+        "詢問怎麼走"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "shuffle-things-around-20261221-2230",
+    "senseId": "shuffle things around:rearrange-existing-plans-to-make-room",
+    "meaning": {
+      "sentence": "Tonight was already planned, but shifting dinner earlier and a call later will give me time to help. I need to ___.",
+      "translation": "今晚本來已經有安排，但提前吃飯、晚一點打電話，就能空出時間幫忙。我得把行程重新排一下。",
+      "reason": "leave everything as it is（所有安排都維持不變）：晚餐和電話時間都會改，不是維持原狀；clear the whole day（把整天都空下來）：只是改前後順序，沒有取消所有安排；add a new appointment without moving anything（不挪任何行程就新增預約）：要先挪晚餐和電話，才有空間插進去。"
+    },
+    "cloze": {
+      "sentence": "‘I can fit your lesson in at four if I ___,’ the tutor said. ‘I’ll move one meeting to the morning.’",
+      "translation": "家教老師說：「如果我把行程重新排一下，四點就可以幫你上課。我會把一場會議移到上午。」",
+      "reason": "leave everything as it is（所有安排都維持不變）：有一場會議要挪到上午，所以行程有變；clear the whole day（把整天都空下來）：只挪一場會議，沒要把整天清空；add a new appointment without moving anything（不挪任何行程就新增預約）：要移動原先的會議，才能排進四點的課。"
+    },
+    "other": [
+      [
+        "leave everything as it is",
+        "所有安排都維持不變"
+      ],
+      [
+        "clear the whole day",
+        "把整天都空下來"
+      ],
+      [
+        "add a new appointment without moving anything",
+        "不挪任何行程就新增預約"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "an-outside-chance-20261221-2230",
+    "senseId": "an outside chance:a-small-but-real-possibility",
+    "meaning": {
+      "sentence": "All the lockers are taken, but one person sometimes leaves early. There’s ___ one will free up before lunch.",
+      "translation": "置物櫃全有人用，但偶爾有一個人會提早離開。午餐前有一點點機會空出一格。",
+      "reason": "a guarantee（保證）：只有碰巧有人早走才會空出，不是保證；no possibility（完全沒有可能）：有人有時會早走，所以不是毫無機會；an even chance（一半一半的機會）：偶爾才發生，並沒有表示機率大約一半。"
+    },
+    "cloze": {
+      "sentence": "‘There’s ___ we’ll find another volunteer by five,’ said Jen. ‘Don’t count on it, but it’s worth asking.’",
+      "translation": "珍說：「五點前有一點點機會再找到一位志工。別指望一定找得到，不過值得問問。」",
+      "reason": "a guarantee（保證）：珍說別指望，表示沒有保證；no possibility（完全沒有可能）：珍認為值得問問，並非完全不可能；an even chance（一半一半的機會）：珍只說有小機會，沒有說機率五五開。"
+    },
+    "other": [
+      [
+        "a guarantee",
+        "保證"
+      ],
+      [
+        "no possibility",
+        "完全沒有可能"
+      ],
+      [
+        "an even chance",
+        "一半一半的機會"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "a-prior-commitment-20261221-2230",
+    "senseId": "a prior commitment:an-obligation-already-agreed-to-before-this-invitation",
+    "meaning": {
+      "sentence": "I can’t host the open house on Friday. I have ___: I promised weeks ago to help at a recital.",
+      "translation": "我週五沒辦法主持開放日。我之前就答應了別的事：幾週前就說好要去演奏會幫忙。",
+      "reason": "a new invitation（新的邀請）：演奏會幫忙幾週前已答應，不是剛收到的邀請；an unexpected delay（意外的延誤）：是原本就答應的事，不是某事臨時延誤；a free evening（晚上有空）：星期五早已要去演奏會，並非有空。"
+    },
+    "cloze": {
+      "sentence": "‘Thanks for asking me to take that shift, but I have ___ that evening,’ Lee said. ‘I agreed last month to help my neighbors move.’",
+      "translation": "李說：「謝謝你問我要不要接那一班，不過我那天晚上早就有別的約了。我上個月答應幫鄰居搬家。」",
+      "reason": "a new invitation（新的邀請）：上個月就答應幫忙，不是剛開口邀約；an unexpected delay（意外的延誤）：不能接班是因為原先承諾，不是那天忽然被耽擱；a free evening（晚上有空）：那天晚上要幫鄰居搬家，不能接新班。"
+    },
+    "other": [
+      [
+        "a new invitation",
+        "新的邀請"
+      ],
+      [
+        "an unexpected delay",
+        "意外的延誤"
+      ],
+      [
+        "a free evening",
+        "晚上有空"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "spring-something-on-someone-20261221-2230",
+    "senseId": "spring something on someone:surprise-someone-with-an-unexpected-request-or-announcement",
+    "meaning": {
+      "sentence": "I prefer to give my teammates notice before adding work. It’s unfair to ___, especially when they have no time to prepare.",
+      "translation": "我想在增加工作前先通知隊友。突然把事情丟給別人不公平，尤其在他們來不及準備時。",
+      "reason": "warn everyone in advance（事先提醒大家）：想避免的是沒有預警的臨時要求，不是事先提醒；ask for their input early（提早徵求他們的意見）：隊友來不及準備，問題不是太早問意見；stick to the original plan（照原計畫進行）：在談臨時加入新工作，不是維持原計畫。"
+    },
+    "cloze": {
+      "sentence": "Our handbook says not to ___ just before a public event. Explain any last-minute changes early so nobody is caught unprepared.",
+      "translation": "我們的手冊提醒，不要在公開活動要開始前才突然丟給別人新的要求或消息。有臨時變動，要早點說，免得大家措手不及。",
+      "reason": "warn everyone in advance（事先提醒大家）：題目要大家早點說，不是禁止事先提醒；ask for their input early（提早徵求他們的意見）：早點徵詢意見不會讓人毫無準備；stick to the original plan（照原計畫進行）：題目說的是臨時改變卻沒先通知，不是照原定計畫做。"
+    },
+    "other": [
+      [
+        "warn everyone in advance",
+        "事先提醒大家"
+      ],
+      [
+        "ask for their input early",
+        "提早徵求他們的意見"
+      ],
+      [
+        "stick to the original plan",
+        "照原計畫進行"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "on-alternate-weeks-20261221-2230",
+    "senseId": "on alternate weeks:every-other-week",
+    "meaning": {
+      "sentence": "The reading group meets this week and two weeks from now, but not next week. It meets ___.",
+      "translation": "讀書會這週和兩週後都會聚會，但下週沒有。它是每隔一週辦一次。",
+      "reason": "every week（每週一次）：下週不聚會，所以不是週週見；only once a month（每月僅一次）：兩週後又會聚會，並非一個月才一次；twice in the same week（同一週兩次）：兩次之間隔了一個沒有活動的禮拜。"
+    },
+    "cloze": {
+      "sentence": "‘Practice takes place ___,’ Kim said. ‘We meet on the fourth, skip the eleventh, and come back on the eighteenth.’",
+      "translation": "金姆說：「我們隔週練習。四號見，十一號休息，十八號再來。」",
+      "reason": "every week（每週一次）：十一號沒有練習，並不是每週一次；only once a month（每月僅一次）：四號和十八號都練習，同一個月有兩次；twice in the same week（同一週兩次）：四號和十八號不是同一個禮拜。"
+    },
+    "other": [
+      [
+        "every week",
+        "每週一次"
+      ],
+      [
+        "only once a month",
+        "每月僅一次"
+      ],
+      [
+        "twice in the same week",
+        "同一週兩次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "preempt-20261221-2230",
+    "senseId": "preempt:take-over-a-usual-slot-for-something-of-higher-priority",
+    "meaning": {
+      "sentence": "The station may ___ its regular music show tonight to air a live city briefing in the same slot.",
+      "translation": "電台今晚可能會用市府記者會的現場直播取代同一時段原本的音樂節目。",
+      "reason": "extend（延長）：現場簡報會占用時段，音樂節目並沒有延長；record（錄下）：電台會在同時段另播簡報，不是把音樂節目錄下來；confirm（確認）：本來的節目會被換掉，並非確認照常播。"
+    },
+    "cloze": {
+      "sentence": "‘We won’t use the room at three after all,’ the club leader said. ‘The urgent staff session will ___ our usual meeting time.’",
+      "translation": "社團負責人說：「我們三點不能用那間房了。臨時的緊急員工會議會優先占用我們平常開會的時段。」",
+      "reason": "extend（延長）：員工會議會取代原時段，不是讓社團開久一點；record（錄下）：情況是時段改給員工會議，不是把社團會議錄下來；confirm（確認）：社團已不能用原時段，不是確認照原時間開會。"
+    },
+    "other": [
+      [
+        "extend",
+        "延長"
+      ],
+      [
+        "record",
+        "錄下"
+      ],
+      [
+        "confirm",
+        "確認"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  },
+  {
+    "id": "bottleneck-20261221-2230",
+    "senseId": "bottleneck:a-processing-step-that-limits-throughput",
+    "meaning": {
+      "sentence": "The team can pack forty kits in an hour, but the single label printer can handle only ten. The printer is the ___.",
+      "translation": "團隊一小時可以裝四十份材料包，但唯一的標籤印表機只能印十份的量。印標籤是拖慢整體速度的瓶頸。",
+      "reason": "backup supply（備用物資）：標籤機是限制產量的那一步，不是物資備用；fastest step（最快的步驟）：標籤機比包裝速度慢，是限制速度的一環；starting point（起點）：題目比較各流程產能，不是在問從哪裡開始。"
+    },
+    "cloze": {
+      "sentence": "‘The final upload is the ___,’ Kai said. ‘We have twelve finished files waiting because only one can be sent at a time.’",
+      "translation": "凱說：「最後上傳才是瓶頸。一次只能傳一個檔，現在已經有十二個做好的檔案在等。」",
+      "reason": "backup supply（備用物資）：談的是哪些步驟在拖慢整體，沒有用到備品；fastest step（最快的步驟）：上傳檔案積壓，是最拖慢進度的地方，不是最快；starting point（起點）：凱在找卡住的環節，不是在問製作從哪一步開始。"
+    },
+    "other": [
+      [
+        "backup supply",
+        "備用物資"
+      ],
+      [
+        "fastest step",
+        "最快的步驟"
+      ],
+      [
+        "starting point",
+        "起點"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "beae299347efad885806d1ba4afd19fce917d104"
+    }
+  }
+]
