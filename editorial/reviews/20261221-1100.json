@@ -1,0 +1,141 @@
+{
+  "base": "e514bf2363ad47fe791d38d6b1504a0f0b29aee4",
+  "freezeSlot": "2026-12-21T11:00:00Z",
+  "freeze": "2026-12-21T11:00:00Z",
+  "counts": [
+    {
+      "batch": "20261221-0900",
+      "entryCommit": "38f8a62aef4f30a7f9dfed9eee3db351fd78505d",
+      "questionCommit": "ee46cb84a5a27f5e3c2ba2f5e545a84a3cca1dc2",
+      "entrySHA256": "5df0e7d2f7531683ef9837c4a66df3d91b5daf3f4970e5700c6d1a070327e413",
+      "questionSHA256": "015898b400e9d1fee3290d516d8879190c56dff65aabc1cc0a05463f61f453f7",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1100-0900.json",
+        "editorial/questions/qa-approved-20261221-1100-0900.json"
+      ]
+    },
+    {
+      "batch": "20261221-0930",
+      "entryCommit": "da69754bedb98456e13eb0488e4b2257c05b34ad",
+      "questionCommit": "c091745fbab6e8ab8c6b0c613a86ab31e55be06d",
+      "entrySHA256": "e21919056c5750e2ed75396a72f1c8b1a9acb4392a630ba2b3fd51c86d662b23",
+      "questionSHA256": "da09d119138370c813033de98e3f1636ca2593af7352608f74e6ee1b211ead65",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1100-0930.json",
+        "editorial/questions/qa-approved-20261221-1100-0930.json"
+      ]
+    },
+    {
+      "batch": "20261221-1000",
+      "entryCommit": "a2184ec8363a966ef3477950ef8740034f8484e7",
+      "questionCommit": "9232362321d6f0a813c20ba9f2f74edf130a3a91",
+      "entrySHA256": "f104952d11799ec4dac386bb98414406de90fa55e5b240bf2a24c8e1c8ae6bcc",
+      "questionSHA256": "d03ab793e6d643bd6d935a4bff81dc6f69ea868a2c66243df5be8c4e42697b11",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1100-1000.json",
+        "editorial/questions/qa-approved-20261221-1100-1000.json"
+      ]
+    },
+    {
+      "batch": "20261221-1030",
+      "entryCommit": "eac9eb9cf945271e4c3758ee5d9fff275efc6c5f",
+      "questionCommit": "e88336c92d385feeb977209dea60fa19d0eae302",
+      "entrySHA256": "a35e694e7122d38e528c59463ebe55bca6fb794460d9c8a0972f8641624d1cb1",
+      "questionSHA256": "f074fae1859c66b4071afd0beab3f1578135a373a6a476405190b029c30a6f61",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1100-1030.json",
+        "editorial/questions/qa-approved-20261221-1100-1030.json"
+      ]
+    }
+  ],
+  "oldModes": 54004,
+  "newModes": 54032,
+  "approved": 14,
+  "held": 0,
+  "decisions": [
+    {
+      "senseId": "what are the odds:surprise-at-an-unlikely-coincidence",
+      "status": "approved_amended",
+      "reason": "兩人未商量卻碰上同款禮物、相鄰座位；巧合語用，不是字面算機率或追究。"
+    },
+    {
+      "senseId": "half the battle:a-key-step-toward-success",
+      "status": "approved_amended",
+      "reason": "拿到許可或學會平衡都是關鍵但尚未完成全部，不聲稱精確一半。"
+    },
+    {
+      "senseId": "per annum:measured-over-one-year",
+      "status": "approved_amended",
+      "reason": "按年表示總額，不代表按年付款；24000=12×2000，9600=2×4800。"
+    },
+    {
+      "senseId": "better than nothing:accept-an-imperfect-option",
+      "status": "approved_amended",
+      "reason": "簡圖和唯一充電器有部分用處但不完備，不是浪費或最佳。"
+    },
+    {
+      "senseId": "the least you can do:minimum-expected-courtesy-or-effort",
+      "status": "approved_amended",
+      "reason": "當面說明或道謝只達最低應做的禮貌，不表示其餘不必做。"
+    },
+    {
+      "senseId": "not for nothing:with-good-reason",
+      "status": "approved_amended",
+      "reason": "兩個稱呼或信任均有具體根據，非碰巧、遺憾或仍有謎團。"
+    },
+    {
+      "senseId": "every little bit helps:small-contributions-still-matter",
+      "status": "approved_amended",
+      "reason": "有限的小貢獻能減少剩餘工作，無須做完才有效。"
+    },
+    {
+      "senseId": "up to no good:suspected-mischief-or-dishonesty",
+      "status": "approved_amended",
+      "reason": "以可疑行為推斷搞鬼，不宣稱路人一定違法；惡作劇與較正式的可疑場景不同。"
+    },
+    {
+      "senseId": "have a nice ring to it:sound-appealing-as-a-name-or-phrase",
+      "status": "approved_amended",
+      "reason": "口頭形式聽來順口有吸引力，不是講清行業或只在紙上好看。"
+    },
+    {
+      "senseId": "one for the books:an-experience-worth-remembering",
+      "status": "approved_amended",
+      "reason": "一次特別愉快、一次狼狽，都能難忘，不把詞義限為成功。"
+    },
+    {
+      "senseId": "there's a first time for everything:encourage-a-first-attempt",
+      "status": "approved_amended",
+      "reason": "從沒做過卻獲得嘗試機會；一題對別人打氣、一題鼓勵自己。"
+    },
+    {
+      "senseId": "third time's the charm:hope-third-attempt-succeeds",
+      "status": "approved_amended",
+      "reason": "改成練習發球，免讓連續二失誤與下次嘗試被理解成同一分仍可合法發第三次。"
+    },
+    {
+      "senseId": "beggars can't be choosers:accept-help-when-options-are-limited",
+      "status": "approved_amended",
+      "reason": "在沒預算或沒其他回家方式時接受不完美的幫助。"
+    },
+    {
+      "senseId": "better the devil you know:prefer-known-risk-to-unknown-risk",
+      "status": "approved_amended",
+      "reason": "明知熟悉選項有缺點仍選它，避免陌生選項的不確定。"
+    }
+  ],
+  "rawRefs": 1267,
+  "rawDigest": "5b5049cdd7606c465e41aa909154891d27946e7114b3bae1af89f6a619ce8060"
+}
