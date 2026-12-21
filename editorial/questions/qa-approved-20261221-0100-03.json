@@ -1,0 +1,194 @@
+[
+  {
+    "id": "sausage-sizzle-20261221-0000",
+    "senseId": "sausage sizzle:sausage-cookout-fundraiser",
+    "meaning": {
+      "sentence": "At the Australian club’s open day, volunteers grilled sausages at a stand and sold them in slices of bread to raise money for new equipment. The event was a ___.",
+      "translation": "澳洲一個社團辦開放日，志工把現烤香腸夾在麵包片裡賣，替新設備募款。這是烤香腸活動。",
+      "reason": "bake sale（烘焙點心義賣）：攤位現烤的是香腸，不是賣糕點；raffle（抽獎活動）：大家買的是吃的，沒有抽獎券；free tasting（免費試吃）：活動有現場烤賣食物，不只是試吃。"
+    },
+    "cloze": {
+      "sentence": "The surf club advertised a ___ on the lawn: visitors could buy sausages hot off the barbecue, with the money going to the club.",
+      "translation": "衝浪社公告要在草地上辦烤香腸活動。來的人可以買剛烤好的香腸，收入用來支持社團。",
+      "reason": "bake sale（烘焙點心義賣）：題目賣的是現烤香腸，不是烘焙點心；raffle（抽獎活動）：訪客花錢買香腸，不是買抽獎券；free tasting（免費試吃）：訪客可以買香腸，題目不是試吃會。"
+    },
+    "other": [
+      [
+        "bake sale",
+        "烘焙點心義賣"
+      ],
+      [
+        "raffle",
+        "抽獎活動"
+      ],
+      [
+        "free tasting",
+        "免費試吃"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  },
+  {
+    "id": "gold-coin-donation-20261221-0000",
+    "senseId": "gold coin donation:small-australian-coin-donation",
+    "meaning": {
+      "sentence": "A charity market in Perth asked visitors to drop either a one-dollar or a two-dollar Australian coin into the collection tin as a contribution. The sign called this a ___.",
+      "translation": "伯斯的慈善市集請訪客在募款箱裡捐一枚澳幣一元或兩元硬幣。這就是牌子上寫的「捐一枚金色硬幣」。",
+      "reason": "card payment（刷卡付款）：牌子指定的是硬幣，不是刷卡付費；refundable deposit（可退還的押金）：這是投入募款箱的捐款，不是日後會退的押金；monthly fee（每月費用）：題目只請人捐一枚指定幣值的硬幣，不是交每個月的費用。"
+    },
+    "cloze": {
+      "sentence": "At the Sydney photo exhibit, Ben saw ‘___’ on the sign by the collection tin and took out an Australian two-dollar coin for the contribution.",
+      "translation": "在雪梨的攝影展，班恩看見募款箱旁寫著「捐一枚金色澳幣硬幣」，就拿出一枚澳幣兩元硬幣來捐。",
+      "reason": "card payment（刷卡付款）：班恩拿出的是硬幣，不是用卡片繳費；refundable deposit（可退還的押金）：捐款不是為了借用東西，不會當成押金退還；monthly fee（每月費用）：班恩是在這次展覽捐一枚硬幣，不是繳每個月的費用。"
+    },
+    "other": [
+      [
+        "card payment",
+        "刷卡付款"
+      ],
+      [
+        "refundable deposit",
+        "可退還的押金"
+      ],
+      [
+        "monthly fee",
+        "每月費用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  },
+  {
+    "id": "tuck-shop-20261221-0000",
+    "senseId": "tuck shop:school-snack-shop",
+    "meaning": {
+      "sentence": "At morning break, students queued at a little counter on school grounds to buy a juice or a snack; it had no dining room. It was the ___.",
+      "translation": "上午下課時，學生到校內一個小櫃檯排隊買果汁或點心，那裡沒有用餐區。那是學校小賣部。",
+      "reason": "dining hall（餐廳）：題目是買點心的小櫃檯，不是坐下來用餐的地方；school office（學校行政辦公室）：學生去買吃的喝的，不是處理校務；school library（學校圖書館）：櫃檯賣的是果汁和點心，不是借書。"
+    },
+    "cloze": {
+      "sentence": "The school’s ___ opened its little sales window during recess, and I bought a packet of crackers to take back outside.",
+      "translation": "下課時，學校小賣部的小窗口開了，我買了一包餅乾帶到外面吃。",
+      "reason": "dining hall（餐廳）：我在小窗口買完就到室外，不是在有座位的餐廳裡用餐；school office（學校行政辦公室）：窗口賣的是餅乾，不是在辦學校行政業務；school library（學校圖書館）：我買的是點心，不是在圖書館借書。"
+    },
+    "other": [
+      [
+        "dining hall",
+        "餐廳"
+      ],
+      [
+        "school office",
+        "學校行政辦公室"
+      ],
+      [
+        "school library",
+        "學校圖書館"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  },
+  {
+    "id": "pupil-free-day-20261221-0000",
+    "senseId": "pupil-free day:school-day-with-no-pupils",
+    "meaning": {
+      "sentence": "Friday is normally a school day. The office will be open and some staff will be working, but no students are to attend. The newsletter calls it a ___.",
+      "translation": "星期五平常要上課。那天辦公室會開，也有教職員上班，但學生不用到校。校訊把這天稱為學生不用到校的日子。",
+      "reason": "shortened school day（縮短上課日）：公告說學生不用來，不是只提早放學；full school closure（全校關閉）：辦公室仍然開著，不是全校關閉；class trip（班級校外參觀）：沒有學生到校，並不是安排學生外出參觀。"
+    },
+    "cloze": {
+      "sentence": "The school calendar marks Tuesday as a ___. The office will stay open and teachers will be planning lessons, but students are not to attend school that day.",
+      "translation": "行事曆把星期二標為「學生不用到校」。那天辦公室照常開，老師會備課，但學生不用到校。",
+      "reason": "shortened school day（縮短上課日）：學生一整天不用來，不是縮短到校上課的時間；full school closure（全校關閉）：那天辦公室照常開，也有老師備課，不是全校關閉；class trip（班級校外參觀）：公告只說學生不用到校，沒有安排校外參觀。"
+    },
+    "other": [
+      [
+        "shortened school day",
+        "縮短上課日"
+      ],
+      [
+        "full school closure",
+        "全校關閉"
+      ],
+      [
+        "class trip",
+        "班級校外參觀"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  },
+  {
+    "id": "mufti-day-20261221-0000",
+    "senseId": "mufti day:school-free-dress-day",
+    "meaning": {
+      "sentence": "The school notice says lessons will run as usual, but students may come in ordinary clothes rather than the school uniform. The notice announces ___.",
+      "translation": "學校通知說當天課照常上，但不用穿制服，可以穿便服。這是便服日的通知。",
+      "reason": "school photo day（學校拍照日）：課照常上，通知沒有說那天要拍照；school holiday（學校放假日）：學生照常到校，不是放假；sports day（運動會）：通知准許穿一般便服，不是要求穿運動服比賽。"
+    },
+    "cloze": {
+      "sentence": "For ___, Rory picked out his usual weekend jumper. His teacher said classes would run as usual, but students could wear ordinary clothes instead of uniforms.",
+      "translation": "便服日那天，羅里挑了平常週末穿的毛衣。老師說課照常上，但大家可以穿便服，不用穿制服。",
+      "reason": "school photo day（學校拍照日）：老師說的是不用穿制服，不是為了拍照；school holiday（學校放假日）：羅里還是要去學校，不是放假；sports day（運動會）：他穿的是平日便服，通知沒說那天要參加運動活動。"
+    },
+    "other": [
+      [
+        "school photo day",
+        "學校拍照日"
+      ],
+      [
+        "school holiday",
+        "學校放假日"
+      ],
+      [
+        "sports day",
+        "運動會"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  },
+  {
+    "id": "home-reader-20261221-0000",
+    "senseId": "home reader:school-book-taken-home-for-practice",
+    "meaning": {
+      "sentence": "The teacher handed every child a short book to practise reading at home and return after the weekend. Each child received a ___.",
+      "translation": "老師發給每個孩子一本短讀本，讓他們帶回家練習閱讀，過完週末再帶回學校。",
+      "reason": "homework worksheet（回家作業單）：老師要他們念書，不是寫字或做題；assignment diary（作業紀錄本）：題目這本有文章可讀，不是用來記作業的本子；letter to parents（給家長的通知信）：這是交給孩子練習閱讀的書，不是拿來通知家長的資訊單。"
+    },
+    "cloze": {
+      "sentence": "After practising the story aloud at home, Nina brought her ___ back to class. The teacher asked which page still gave her trouble.",
+      "translation": "妮娜在家把故事唸出來練習，再把讀本帶回教室。老師問她哪一頁還不太會唸。",
+      "reason": "homework worksheet（回家作業單）：孩子在練習把故事念出來，並不是填寫作業單；assignment diary（作業紀錄本）：題目問哪頁內容讀起來有困難，不是在查作業紀錄；letter to parents（給家長的通知信）：老師逐頁跟孩子談故事，不是在確認家長有沒有收到通知。"
+    },
+    "other": [
+      [
+        "homework worksheet",
+        "回家作業單"
+      ],
+      [
+        "assignment diary",
+        "作業紀錄本"
+      ],
+      [
+        "letter to parents",
+        "給家長的通知信"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7"
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "open-off-20261220-2330",
+    "senseId": "open off:directly-accessed-from-interior-space",
+    "meaning": {
+      "sentence": "The lobby and its practice studios are all on one floor. The only entrances to the studios are in the lobby, so the studios ___ the lobby.",
+      "translation": "大廳跟練習室都在同一層樓。所有練習室的入口都在大廳，從大廳就能直接走進去。",
+      "reason": "look out over（俯瞰）：題目說的是從哪裡進得去，不是從室內看得到什麼；are directly above（正好在上方）：大廳和練習室都在同一層樓，沒有上下之分；have no access from（不能從……進入）：題目說所有練習室都可以直接從大廳進入。"
+    },
+    "cloze": {
+      "sentence": "At the hotel, the two family suites ___ the upstairs landing. Both suites are on that level, with one door each beside the top of the stairs and no hallway in between.",
+      "translation": "旅館的兩間家庭套房一上樓就能直接進去。兩間都在同一層，門就在樓梯頂端的平台旁，不用再走一段走廊。",
+      "reason": "look out over（俯瞰）：指南說在哪裡可以進到套房，不是介紹房裡往外看的景色；are directly above（正好在上方）：兩間套房的門開在平台旁，不是位在平台正上方；have no access from（不能從……進入）：從平台就能進門，中間不用走過另一段走廊。"
+    },
+    "other": [
+      [
+        "look out over",
+        "俯瞰"
+      ],
+      [
+        "are directly above",
+        "正好在上方"
+      ],
+      [
+        "have no access from",
+        "不能從……進入"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9bc1c7015a2abf6bcc0fba7f6ba4962f9154d987"
+    }
+  },
+  {
+    "id": "dual-aspect-20261220-2330",
+    "senseId": "dual aspect:windows-facing-two-directions",
+    "meaning": {
+      "sentence": "In the flat, the living-room windows open on the building's north wall and the kitchen windows open on its west wall. The estate agent calls the layout ___.",
+      "translation": "這間公寓的客廳窗戶在北側，廚房窗戶在西側。房仲說它有兩個不同朝向的採光面。",
+      "reason": "single aspect（單面朝向採光）：窗戶分別朝北和朝西，不是全部朝同一方向；windowless（沒有窗戶）：題目明說客廳和廚房都有窗戶；open plan（開放式格局）：房仲特別說明窗戶的朝向，沒有說室內少了隔間。"
+    },
+    "cloze": {
+      "sentence": "The housing brochure lists the corner studio as ___: it has a group of windows on the east exterior wall and another group on the south exterior wall, and both groups can be opened.",
+      "translation": "住宅型錄說，這間轉角套房有兩面採光：東面、南面各有一組窗，兩組窗都能打開。",
+      "reason": "single aspect（單面朝向採光）：東面、南面各有一組窗，不是都朝同一方向；windowless（沒有窗戶）：套房有兩組可打開的窗；open plan（開放式格局）：這裡比較的是兩組窗的朝向，沒有說室內是否有隔間。"
+    },
+    "other": [
+      [
+        "single aspect",
+        "單面朝向採光"
+      ],
+      [
+        "windowless",
+        "沒有窗戶"
+      ],
+      [
+        "open plan",
+        "開放式格局"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9bc1c7015a2abf6bcc0fba7f6ba4962f9154d987"
+    }
+  }
+]

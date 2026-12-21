@@ -1,0 +1,221 @@
+{
+  "base": "5b05d09069874a94cca173fdd85eeaec5177293b",
+  "freeze": "2026-12-21T01:00:00Z",
+  "counts": [
+    {
+      "batch": "20261220-2300",
+      "entryCommit": "3192d8c80d442571c2808990947a469aef817e55",
+      "questionCommit": "3037adc0d0253d47f5bde04325fa27cf613aa3ad",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0100-01.json",
+        "editorial/questions/qa-approved-20261221-0100-01.json"
+      ]
+    },
+    {
+      "batch": "20261220-2330",
+      "entryCommit": "9bc1c7015a2abf6bcc0fba7f6ba4962f9154d987",
+      "questionCommit": "47021b6af2e39f295722fba242793b9c3e8ff75d",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0100-02.json",
+        "editorial/questions/qa-approved-20261221-0100-02.json"
+      ]
+    },
+    {
+      "batch": "20261221-0000",
+      "entryCommit": "173d62f63cd14b5cdd7664e71179dcbf974e2ec7",
+      "questionCommit": "b8239a6aa4d89bf25bcb06e12a80b42893550c69",
+      "intake": 6,
+      "accepted": 6,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0100-03.json",
+        "editorial/questions/qa-approved-20261221-0100-03.json"
+      ]
+    },
+    {
+      "batch": "20261221-0030",
+      "entryCommit": "f707a81ef1df6ca6ab96bfa8a07aed87e382d641",
+      "questionCommit": "376ad05eddb48c4eac0110117b6f7b9a760bcf3c",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0100-04.json",
+        "editorial/questions/qa-approved-20261221-0100-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "sighting stick:visual-measurement-stick",
+      "batch": "20261220-2300",
+      "questionId": "sighting-stick-20261220-2300",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "繪畫課常見的目測工具。既有直針題只有「blunt measuring stick」干擾項，沒有教寫生比例與角度；原畫具干擾項可由作答情境一一排除。改長例句消除在畫紙上比長度的歧義，練習譯文改成自然繁中。"
+    },
+    {
+      "senseId": "open off:directly-accessed-from-interior-space",
+      "batch": "20261220-2330",
+      "questionId": "open-off-20261220-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "既有 lead into 用入口或通道當主詞，指向將進入的空間；open off 用將進入的房間當主詞，指回入口所在的位置，不能直接互換。讓題幹明寫同樓層，以及門可從平台或大廳直達，排除上方／俯瞰等不相關描述。"
+    },
+    {
+      "senseId": "dual aspect:windows-facing-two-directions",
+      "batch": "20261220-2330",
+      "questionId": "dual-aspect-20261220-2330",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式住宅描述，兩個不同朝向的外牆都開窗；同面兩扇窗或轉角櫃題不算。補出東／南外牆與可開窗，不把採光方向當作證明有無隔間。"
+    },
+    {
+      "senseId": "sausage sizzle:sausage-cookout-fundraiser",
+      "batch": "20261221-0000",
+      "questionId": "sausage-sizzle-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "現烤並供應香腸的活動，題目有為設備或社團募款，不是糕點義賣、抽獎或免費試吃；募款是常見用途而非必要條件。"
+    },
+    {
+      "senseId": "gold coin donation:small-australian-coin-donation",
+      "batch": "20261221-0000",
+      "questionId": "gold-coin-donation-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "澳幣一、二元硬幣是常見語境；題中是捐款，不是刷卡付款、押金或月費。"
+    },
+    {
+      "senseId": "tuck shop:school-snack-shop",
+      "batch": "20261221-0000",
+      "questionId": "tuck-shop-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "販售點心的小窗口而非本題所說的大餐廳；分寫與連寫屬同一用法，也不限定所有小賣部都沒有座位。"
+    },
+    {
+      "senseId": "pupil-free day:school-day-with-no-pupils",
+      "batch": "20261221-0000",
+      "questionId": "pupil-free-day-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "學生不用到校，不等於整個校園關閉；填空明示辦公室開著、教師備課，排除縮短上課和校外參觀。"
+    },
+    {
+      "senseId": "mufti day:school-free-dress-day",
+      "batch": "20261221-0000",
+      "questionId": "mufti-day-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "明示正常上課、免穿制服，區別拍照日、假日和運動會；不是說特殊活動絕不可能同日舉辦。"
+    },
+    {
+      "senseId": "home reader:school-book-taken-home-for-practice",
+      "batch": "20261221-0000",
+      "questionId": "home-reader-20261221-0000",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "學校給孩子帶回家練讀並帶回的讀本；不是作業單、作業紀錄本或給家長的信。"
+    },
+    {
+      "senseId": "take the chill off:make-something-a-little-less-cold",
+      "batch": "20261221-0030",
+      "questionId": "take-the-chill-off-20261221-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留原義與選項，將兩題改成較自然且不同的語境；拿杯子時只希望沒那麼冰，英文和繁中都不把它說成加熱或乾燥。 舊 take the edge off 題是減輕風寒造成的不適；新例句及兩題都限於實際讓物品或空間略為回溫，並排除外套減輕冷感的例句。"
+    },
+    {
+      "senseId": "just off the boil:very-hot-not-boiling-now",
+      "batch": "20261221-0030",
+      "questionId": "just-off-the-boil-20261221-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "改成高湯與試茶兩個不同場景，明示已煮滾、現在停止翻滾且仍很熱；不是即將煮開、持續翻滾或已到室溫。"
+    },
+    {
+      "senseId": "steam dry:dry-as-steam-escapes",
+      "batch": "20261221-0030",
+      "questionId": "steam-dry-20261221-0030",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "清楚標出先瀝水，再靠食材餘溫蒸散表面水分，和再次煮、紙巾吸水、沖冷水區分；中文用自然的料理說法。"
+    }
+  ],
+  "upstreamDeferred": [
+    {
+      "batch": "20261221-0000",
+      "senseId": "my shout:my-turn-to-pay",
+      "decision": "producer hold",
+      "reason": "Old it's my treat / on me already teaches who pays. Regional expression legitimate but this batch adds no distinct objective; its standalone first exercises held."
+    }
+  ],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-21T01:00:14Z",
+    "strictCutoffUtc": "2026-12-21T01:00:00Z",
+    "refs": 1227,
+    "orderedRefSha256": "a0b3cfbed23d22fa7367c40887aed9e075891e383e70e449cfc6d6e732dd0a12",
+    "priorApprovedPacks": 804,
+    "pinnedBanks": 6
+  },
+  "intake": 12,
+  "accepted": 12,
+  "hold": 0,
+  "amended": 12,
+  "tiers": {
+    "advanced": 5,
+    "intermediate": 7
+  },
+  "lexicalCrossChecks": [
+    {
+      "scope": "Q2300 Dec20",
+      "references": [
+        "https://pressbooks.palomar.edu/art102/chapter/observation/"
+      ],
+      "use": "Confirm common English use in drawing only; all text original."
+    },
+    {
+      "scope": "Q2330 Dec20",
+      "references": [
+        "https://www.accs.edu/wp-content/uploads/2025/02/ACCS-Instructions-to-Architects-REV-2025Feb10.pdf#page=85",
+        "https://www.london.gov.uk/sites/default/files/2023-06/Housing%20design%20standards%20LPG.pdf#page=39"
+      ],
+      "use": "Verify access construction vs aspect only; no wording or diagrams copied."
+    },
+    {
+      "scope": "Q0000 Dec21",
+      "references": [
+        "https://www.bunnings.com.au/about-us/in-our-community",
+        "https://events.ozharvest.org/create-your-own/raise-funds-with-friends",
+        "https://ramint.gov.au/collect/national-coin-collection/circulating-coins/one-dollar",
+        "https://www.ramint.gov.au/collect/national-coin-collection/circulating-coins/two-dollars",
+        "https://kurwongbahss.eq.edu.au/facilities/tuckshop",
+        "https://www.stjohnskwr.catholic.edu.au/wp-content/uploads/2025/07/Pupil-Free-Day-Policy.pdf#page=1",
+        "https://www.parkescs.nsw.edu.au/our-school/uniforms/",
+        "https://www.tarneitriseps.vic.edu.au/uploaded_files/media/newsletter_07.02.19.pdf#page=6"
+      ],
+      "use": "First-party regional attestations only; wording, translations and questions remain original."
+    },
+    {
+      "scope": "Q0030 Dec21",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/take-the-chill-off",
+        "https://www.fortnumandmason.com/stories/the-perfect-cup-of-tea",
+        "https://www.bbcgoodfood.com/videos/techniques/how-make-ultimate-mashed-potato-video"
+      ],
+      "use": "Attest mild warming, the hot liquid usage, and culinary surface drying after draining only. Entries, bilingual examples, questions and feedback are all original; these links are usage references, not imported data."
+    }
+  ],
+  "totals": {
+    "senses": 26715,
+    "heads": 23592,
+    "questions": 53918
+  }
+}
