@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gutter-shadow-20261221-0330",
+    "senseId": "gutter shadow:dark-band-in-book-scan",
+    "meaning": {
+      "sentence": "A librarian scanned a bound diary. The original paper was evenly colored and showed no writing from the reverse side, but the digital image had a dull black strip exactly where the pages curved into the binding. She marked it as ___.",
+      "translation": "圖書館員掃描一本裝訂好的日記。原本的紙張顏色均勻，也看不見背面的字，掃描影像卻在書頁彎進裝訂處的位置多了一條不反光的黑帶。她註記為書頁中縫的陰影。",
+      "reason": "ink showing through（背面的墨字透出）：原紙顏色均勻，黑帶也沒有背面文字的輪廓，而是順著書頁彎進裝訂處的位置出現；scanner glare（掃描反光）：反光會讓局部看起來更亮，這裡出現的是暗帶；a crease mark（摺痕）：原紙上沒有這道痕跡，黑帶只出現在掃描影像。"
+    },
+    "cloze": {
+      "sentence": "When Luis digitized the hymnal, the notes nearest the spine were lost in ___. The dark band disappeared when he set the book on a cradle that supported its curved pages and lit the binding area more evenly.",
+      "translation": "路易斯把詩歌集數位化時，最靠近書脊的音符被中縫的陰影蓋住了。他把書放到能托住彎曲書頁的支架上，並讓裝訂處的光線更均勻，那道暗帶就消失了。",
+      "reason": "ink showing through（背面的墨字透出）：沒有背面字樣透出，暗帶是調整裝訂處的光線後才消失的；scanner glare（掃描反光）：遮住音符的是暗帶，不是亮白的光斑；a crease mark（摺痕）：托住書頁並改善照明就讓暗帶消失，並沒有處理紙張本身的摺痕。"
+    },
+    "other": [
+      [
+        "ink showing through",
+        "背面的墨字透出"
+      ],
+      [
+        "scanner glare",
+        "掃描反光"
+      ],
+      [
+        "a crease mark",
+        "摺痕"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f99f2f5772914521664c671671fa86173d9c64d9"
+    }
+  },
+  {
+    "id": "tipped-in-plate-20261221-0330",
+    "senseId": "tipped-in plate:separately-attached-book-illustration",
+    "meaning": {
+      "sentence": "The print of the bridge was made on a separate sheet and pasted into the railroad history book along its left edge only. In the catalog, the print is listed as a ___.",
+      "translation": "那張鐵路橋的版畫印在另一張紙上，只沿左側黏進鐵路史書裡。館藏目錄把它登記為貼入式圖版。",
+      "reason": "loose insert（未固定的夾頁）：版畫的左側已經黏在書裡，不是鬆鬆地夾在書頁間；directly printed illustration（直接印在書頁上的插圖）：橋的版畫印在另一張紙上，並非直接印在原本的書頁上；sewn-in illustration（縫入式插圖）：圖版是沿一側黏貼的，不是用線縫進去的。"
+    },
+    "cloze": {
+      "sentence": "In the limited edition of the cookbook, the publisher added a ___ of the chef's original kitchen. You can still see the narrow line of adhesive that holds the separately printed photograph to the page.",
+      "translation": "這本食譜書的限量版多了一張貼入式圖版，拍的是主廚原本的廚房。仔細看，還能看到那張另印的照片沿著一道窄窄的膠痕黏在書頁上。",
+      "reason": "loose insert（未固定的夾頁）：膠痕顯示照片有固定在書頁上，不是直接夾在裡面；directly printed illustration（直接印在書頁上的插圖）：照片是另外印好再黏上去的，不是和原頁一起印的；sewn-in illustration（縫入式插圖）：照片是用黏膠固定的，題目並沒有描述縫線。"
+    },
+    "other": [
+      [
+        "loose insert",
+        "未固定的夾頁"
+      ],
+      [
+        "directly printed illustration",
+        "直接印在書頁上的插圖"
+      ],
+      [
+        "sewn-in illustration",
+        "縫入式插圖"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "f99f2f5772914521664c671671fa86173d9c64d9"
+    }
+  }
+]
