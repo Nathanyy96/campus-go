@@ -7,13 +7,39 @@ import {collectionCatalog} from './collection-catalog.js';
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {server} from './server.mjs';
 // Historical regression fixtures retain their certified QA0500 boundaries.
+const qa0900Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-0900.json',import.meta.url)));
+const qa0900Ids=new Set(qa0900Manifest.decisions.filter(row=>row.status!=='held').map(row=>row.senseId));
+const wordsBeforeQA0900=currentWords.filter(row=>!qa0900Ids.has(senseKey(row)));
+const beforeQA0900Count=wordsBeforeQA0900.reduce((n,row)=>n+2*contexts(row).length,0);
+test('QA0900 adds only the audited modes while historical fixtures retain their boundary',async ()=>{
+  assert.equal(beforeQA0900Count,53980);
+  assert.equal(currentQuestionCount,54004);
+  assert.equal(qa0900Ids.size,12);
+  for (const batch of qa0900Manifest.counts) {
+    const pairs=JSON.parse(await readFile(new URL('./'+batch.files[1],import.meta.url)));
+    assert.equal(pairs.length,batch.accepted);
+    for (const pair of pairs) {
+      const record=currentWords.find(row=>senseKey(row)===pair.senseId);
+      assert.ok(record,pair.id);
+      assert.equal(contexts(record).length,1);
+      for (const mode of ['meaning','cloze']) {
+        const options=choicesFor(record,mode,record);
+        assert.equal(new Set(options.map(item=>item[mode==='meaning'?1:0])).size,4);
+        assert.deepEqual(options.slice(1),pair.other);
+        assert.ok(pair.other.every(([en,zh])=>pair[mode].reason.includes(en+'（'+zh+'）：')));
+      }
+    }
+  }
+});
+
+// Historical regression fixtures retain their certified QA0500 boundaries.
 const qa0700Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-0700.json',import.meta.url)));
 const qa0700Ids=new Set(qa0700Manifest.decisions.filter(row=>row.status!=='held').map(row=>row.senseId));
-const words=currentWords.filter(row=>!qa0700Ids.has(senseKey(row)));
+const words=wordsBeforeQA0900.filter(row=>!qa0700Ids.has(senseKey(row)));
 const questionCount=words.reduce((n,row)=>n+2*contexts(row).length,0);
 test('QA0700 adds only the audited modes while historical fixtures retain their boundary',async ()=>{
   assert.equal(questionCount,53962);
-  assert.equal(currentQuestionCount,53980);
+  assert.equal(beforeQA0900Count,53980);
   assert.equal(qa0700Ids.size,9);
   for (const batch of qa0700Manifest.counts) {
     const pairs=JSON.parse(await readFile(new URL('./'+batch.files[1],import.meta.url)));

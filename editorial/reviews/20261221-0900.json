@@ -1,0 +1,123 @@
+{
+  "base": "58579811f9b226206c31e1f59409fcb61d9e35c3",
+  "freezeSlot": "2026-12-21T09:00:00Z",
+  "counts": [
+    {
+      "batch": "20261221-0700",
+      "entryCommit": "ce12cd18b11c1223e29f6ed63a454c7122e48a02",
+      "questionCommit": "583be4ccd43a073559aabe3917f045b2d6e5ffb7",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0900-0700.json",
+        "editorial/questions/qa-approved-20261221-0900-0700.json"
+      ]
+    },
+    {
+      "batch": "20261221-0730",
+      "entryCommit": "c17d774d81bfa6b423b12f61be879207854f4895",
+      "questionCommit": "28cad3a0f9eaa13319f3742209c534bc813ebeff",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0900-0730.json",
+        "editorial/questions/qa-approved-20261221-0900-0730.json"
+      ]
+    },
+    {
+      "batch": "20261221-0800",
+      "entryCommit": "a7ed7c17fd5b4dfeee9f9799347ec34d273f1772",
+      "questionCommit": "c63612eaee4dfb083e4bd2f44828633d065af888",
+      "intake": 4,
+      "accepted": 4,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0900-0800.json",
+        "editorial/questions/qa-approved-20261221-0900-0800.json"
+      ]
+    },
+    {
+      "batch": "20261221-0830",
+      "entryCommit": "a42c2c0dcd4dac73bdd52312b543aa064972d29d",
+      "questionCommit": "dec8f9b4ba04607a4e81c98da155734ae6ebf5fe",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0900-0830.json",
+        "editorial/questions/qa-approved-20261221-0900-0830.json"
+      ]
+    }
+  ],
+  "oldModes": 53980,
+  "newModes": 54004,
+  "approved": 12,
+  "held": 0,
+  "decisions": [
+    {
+      "senseId": "of all people:least-expected-person",
+      "status": "approved_amended",
+      "reason": "出乎意料的是這個人，不是他代表誰或沒人注意。"
+    },
+    {
+      "senseId": "cry me a river:sarcastically-dismiss-a-complaint",
+      "status": "approved_amended",
+      "reason": "以眼神及分遙控器呈現不願同情，而非幫忙或請人道歉。"
+    },
+    {
+      "senseId": "that's the idea:confirm-the-other-person-understands",
+      "status": "approved_amended",
+      "reason": "確認對方做法正確，不是保留或任對方自行決定。"
+    },
+    {
+      "senseId": "speak of the devil:person-just-mentioned-turns-up",
+      "status": "approved_unchanged",
+      "reason": "剛談到的人當場出現，非一般換話題或自我介紹。"
+    },
+    {
+      "senseId": "no skin off my nose:outcome-does-not-affect-me",
+      "status": "approved_amended",
+      "reason": "兩個選項都不影響說話者，非好處、負擔或解除焦慮。"
+    },
+    {
+      "senseId": "anything but:emphatic-not-at-all",
+      "status": "approved_unchanged",
+      "reason": "舒適與簡單各在情境中被強烈否定，與程度加強詞不同。"
+    },
+    {
+      "senseId": "don't give me that:reject-an-excuse-or-claim",
+      "status": "approved_amended",
+      "reason": "使用矛盾證據駁回藉口，並非相信或道歉。"
+    },
+    {
+      "senseId": "above my pay grade:beyond-my-authority-to-decide",
+      "status": "approved_amended",
+      "reason": "權限屬於更高職位，與費用本身或顧客選擇無關。"
+    },
+    {
+      "senseId": "give someone the time of day:acknowledge-or-pay-attention-to-someone",
+      "status": "approved_unchanged",
+      "reason": "否定句表示連基本的交談都不願意，非拒絕特殊服務。"
+    },
+    {
+      "senseId": "you heard me:emphatically-confirm-what-was-said",
+      "status": "approved_unchanged",
+      "reason": "重申自己原意，不是沒聽見、口誤或重開話題。"
+    },
+    {
+      "senseId": "have one's moments:show-occasional-good-points",
+      "status": "approved_amended",
+      "reason": "偶爾有好表現而非一路進步或一直成功，保留泛指用法。"
+    },
+    {
+      "senseId": "twist someone's arm:pressure-someone-into-agreeing",
+      "status": "approved_amended",
+      "reason": "施壓到對方答應，不是還錢、給空間或預警。"
+    }
+  ],
+  "freeze": "2026-12-21T09:01:35Z",
+  "rawRefs": 1259,
+  "rawDigest": "3154c2dba11a3257fe552bf1ba7c37e4fa6fbd7961225c5cfe9dd85f41f52dad"
+}
