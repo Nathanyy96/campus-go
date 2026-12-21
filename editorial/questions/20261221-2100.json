@@ -1,0 +1,482 @@
+[
+  {
+    "id": "am-i-in-the-right-line-20261221-2100",
+    "senseId": "am i in the right line:check-queue",
+    "meaning": {
+      "sentence": "Two queues split near the entrance. One is for returns and the other is for pickups. Before waiting any longer, I ask the attendant, ‘___ for pickups?’",
+      "translation": "入口分成兩隊，一隊退貨、一隊取貨。我不想排錯，就先問服務人員：「取貨是排這一隊嗎？」",
+      "reason": "is the desk closed（櫃檯關了嗎）：要確認取貨該排哪一隊，不是問有沒有營業；do I need exact change（我需要準備剛好的零錢嗎）：重點是取貨隊伍，不是付款方式；may I leave now（我現在可以離開嗎）：說話的人想繼續排正確的隊，不是離開。"
+    },
+    "cloze": {
+      "sentence": "At the pool, Jo has joined a queue but can’t see whether it leads to the members’ desk. ‘___?’ Jo asks the person ahead.",
+      "translation": "喬在游泳池排了隊，但看不出這隊是不是通往會員櫃檯，就問前面的人：「我排對隊伍了嗎？」",
+      "reason": "is the desk closed（櫃檯關了嗎）：喬想確認自己排對隊，沒有問櫃檯是否關了；do I need exact change（我需要準備剛好的零錢嗎）：喬在確認隊伍，沒有提到要付錢；may I leave now（我現在可以離開嗎）：喬想留在正確的隊伍，不是在請求離開。"
+    },
+    "other": [
+      [
+        "is the desk closed",
+        "櫃檯關了嗎"
+      ],
+      [
+        "do I need exact change",
+        "我需要準備剛好的零錢嗎"
+      ],
+      [
+        "may I leave now",
+        "我現在可以離開嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "where-do-i-sign-20261221-2100",
+    "senseId": "where do i sign:ask-where-to-sign",
+    "meaning": {
+      "sentence": "The volunteer has filled out the rest of the form but can’t find the space for a signature. She asks, ‘___?’",
+      "translation": "志工已經填完其他欄位，但找不到簽名的位置，就問：「我要在哪裡簽名？」",
+      "reason": "who filled this in（這是誰填的）：表格是她自己填的，現在要找簽名欄；can you read this to me（你可以念給我聽嗎）：她缺的是簽名位置，不是有人幫她念；how much is the fee（費用是多少）：表格只剩簽名，沒有提到付款。"
+    },
+    "cloze": {
+      "sentence": "‘I agree to the terms,’ Sam said, turning over the sheet. ‘___?’",
+      "translation": "山姆把文件翻過來說：「我同意這些條款。要在哪裡簽名？」",
+      "reason": "who filled this in（這是誰填的）：山姆要簽名，不是在問誰填資料；can you read this to me（你可以念給我聽嗎）：他已表示同意條款，問的不是能不能念給他聽；how much is the fee（費用是多少）：他在文件上找該簽的位置，沒有問費用。"
+    },
+    "other": [
+      [
+        "who filled this in",
+        "這是誰填的"
+      ],
+      [
+        "can you read this to me",
+        "你可以念給我聽嗎"
+      ],
+      [
+        "how much is the fee",
+        "費用是多少"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "just-these-today-20261221-2100",
+    "senseId": "just these today:checkout-only-selected-items",
+    "meaning": {
+      "sentence": "At the plant shop, Emi puts down two pots and declines the matching trays. ‘___,’ she tells the cashier.",
+      "translation": "艾咪在花店把兩個花盆放到櫃檯上，不加買搭配的托盤。她跟店員說：「今天就這些。」",
+      "reason": "add the matching ones（把搭配的也加進去）：艾咪拒絕加購托盤；I’m returning everything（我要把東西全部退掉）：她正在結帳，不是在退貨；I’ll pay for all three（三件我都要付錢）：她只把兩個花盆拿去結帳。"
+    },
+    "cloze": {
+      "sentence": "The clerk reaches for the third notebook. I slide it back onto the shelf and point to the two I’m buying. ‘___, thanks.’",
+      "translation": "店員伸手要拿第三本筆記本。我把它放回架上，指著要買的另兩本說：「今天就這些，謝謝。」",
+      "reason": "add the matching ones（把搭配的也加進去）：第三本已放回架上，沒有加購；I’m returning everything（我要把東西全部退掉）：有兩本是要買的，不是全部退掉；I’ll pay for all three（三件我都要付錢）：說話的人只買兩本，第三本不買。"
+    },
+    "other": [
+      [
+        "add the matching ones",
+        "把搭配的也加進去"
+      ],
+      [
+        "I’m returning everything",
+        "我要把東西全部退掉"
+      ],
+      [
+        "I’ll pay for all three",
+        "三件我都要付錢"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "whos-last-in-line-20261221-2100",
+    "senseId": "who's last in line:ask-who-is-last-in-queue",
+    "meaning": {
+      "sentence": "People waiting for the coat check are scattered along the wall. Naomi needs to find the person she should stand behind. She asks, ‘___?’",
+      "translation": "等寄放外套的人沿牆散站著。直美想知道該排在哪個人後面，就問：「誰是最後一位？」",
+      "reason": "who’s working here（誰在這裡工作）：她想找最後一位等候者，不是找工作人員；who goes first（誰排第一個）：她要接在隊尾，不是找下一個受理的人；who already left（誰已經離開）：她要找到還在等的最後一位。"
+    },
+    "cloze": {
+      "sentence": "A few people are waiting for the public copier, but there’s no clear end to the queue. Theo needs to know whom to stand behind, so he asks, ‘___?’",
+      "translation": "有幾個人在等公用影印機，但看不出隊伍的尾端在哪裡。西奧想知道應該排在誰後面，就問：「誰是最後一位？」",
+      "reason": "who’s working here（誰在這裡工作）：西奧在找要排在誰後面，不是要找管理影印機的人；who goes first（誰排第一個）：他想排在最後一位後面，並非找最前面的人；who already left（誰已經離開）：要找的是仍在等影印的人，不是離開的人。"
+    },
+    "other": [
+      [
+        "who’s working here",
+        "誰在這裡工作"
+      ],
+      [
+        "who goes first",
+        "誰排第一個"
+      ],
+      [
+        "who already left",
+        "誰已經離開"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "be-seen-in-order-of-arrival-20261221-2100",
+    "senseId": "be seen in order of arrival:receive-service-in-arrival-order",
+    "meaning": {
+      "sentence": "At today’s advising session, people who checked in first will meet an adviser first. Visitors will ___.",
+      "translation": "今天的諮詢活動先報到的人先見到諮詢員。來訪者會依抵達順序受理。",
+      "reason": "be called alphabetically（依姓名字母順序叫號）：先報到先見，沒有按姓名排列；be seen by appointment only（僅依預約受理）：順序看報到先後，沒有指定預約時段；be selected at random（隨機抽選）：看到諮詢員的順序有報到時間作依據。"
+    },
+    "cloze": {
+      "sentence": "‘No appointments today,’ the sign at the licensing desk says. ‘Everyone here will ___, using the check-in times on the list.’",
+      "translation": "辦證櫃檯的牌子寫著：「今天不採預約。依名單上的抵達時間順序受理。」",
+      "reason": "be called alphabetically（依姓名字母順序叫號）：名單用的是抵達時間，不是姓氏拼法；be seen by appointment only（僅依預約受理）：告示明說今天不採預約；be selected at random（隨機抽選）：抵達時間決定順序，不是隨機挑選。"
+    },
+    "other": [
+      [
+        "be called alphabetically",
+        "依姓名字母順序叫號"
+      ],
+      [
+        "be seen by appointment only",
+        "僅依預約受理"
+      ],
+      [
+        "be selected at random",
+        "隨機抽選"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "hold-up-the-line-20261221-2100",
+    "senseId": "hold up the line:delay-the-queue",
+    "meaning": {
+      "sentence": "The clerk paused to search for a missing price tag, so nobody behind Kai could be served. The delay began to ___.",
+      "translation": "店員停下來找弄丟的價標，凱後面的人都暫時沒辦法結帳，整隊都被耽擱了。",
+      "reason": "speed up service（加快服務）：店員停下來找價標，其他人等得更久；change the order of the line（更改排隊順序）：大家仍照原順序等，只是暫時不能往前；open a new line（開一條新隊伍）：找價標使原隊暫停，沒有新增隊伍。"
+    },
+    "cloze": {
+      "sentence": "‘Let’s fill out this long form at that side table,’ Mia said. ‘Doing it right here would ___ while everyone waits behind us.’",
+      "translation": "米雅說：「這張表很長，我們去旁邊那張桌子填吧。在這裡填會耽擱後面整隊的人。」",
+      "reason": "speed up service（加快服務）：在服務點慢慢填表會耽誤其他人，不會加快速度；change the order of the line（更改排隊順序）：米雅想避免拖慢進度，沒打算交換任何人的位置；open a new line（開一條新隊伍）：去旁邊填表不是另開一隊讓人受理。"
+    },
+    "other": [
+      [
+        "speed up service",
+        "加快服務"
+      ],
+      [
+        "change the order of the line",
+        "更改排隊順序"
+      ],
+      [
+        "open a new line",
+        "開一條新隊伍"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "marshal-the-crowd-20261221-2100",
+    "senseId": "marshal the crowd:coordinate-crowd-movement",
+    "meaning": {
+      "sentence": "As the street fair ended, stewards used signs to guide people toward two different exits. Their job was to ___.",
+      "translation": "街頭市集結束時，工作人員用指示牌引導大家往兩個出口走。他們的工作是疏導人群。",
+      "reason": "count the empty seats（清點空位）：工作人員在引導人走向出口，不是在數空座；announce the winners（宣布得獎者）：現場在散場，工作是指引出口；block every exit（封住所有出口）：工作人員要人從兩個出口離開，不是封住出口。"
+    },
+    "cloze": {
+      "sentence": "‘Two groups are arriving at once. We’ll need to ___ so each group follows the signs to its own room.’",
+      "translation": "「兩組人同時到了，我們得引導人群，讓各組照指示牌走到自己的房間。」",
+      "reason": "count the empty seats（清點空位）：需要帶人去對的房間，不是在清點座位；announce the winners（宣布得獎者）：兩組剛抵達，還沒談到比賽結果；block every exit（封住所有出口）：工作是讓兩組各自走到指定地點，不是封住通路。"
+    },
+    "other": [
+      [
+        "count the empty seats",
+        "清點空位"
+      ],
+      [
+        "announce the winners",
+        "宣布得獎者"
+      ],
+      [
+        "block every exit",
+        "封住所有出口"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "balk-at-the-wait-20261221-2100",
+    "senseId": "balk at the wait:back-out-at-the-prospect-of-waiting",
+    "meaning": {
+      "sentence": "After hearing that the wait was two hours, some guests started to ___: they decided it wasn’t worth joining the line and walked away.",
+      "translation": "聽到要等兩小時，有些客人嫌等得太久而打退堂鼓，決定不排隊，直接離開。",
+      "reason": "welcome the delay（樂見延誤）：她嫌等候太久，不是覺得多等更好；wait without complaint（毫無怨言地等下去）：她沒加入隊伍，無意繼續等；demand to go first（要求第一個受理）：她直接離開，沒有要求插隊。"
+    },
+    "cloze": {
+      "sentence": "‘We expected a quick stop,’ Amir said. ‘If it takes all afternoon, I might ___ and come back tomorrow.’",
+      "translation": "阿米爾說：「本來以為一下就好。如果要等一整個下午，我可能會覺得太久而放棄，明天再來。」",
+      "reason": "welcome the delay（樂見延誤）：阿米爾希望快一點，不是樂見等一下午；wait without complaint（毫無怨言地等下去）：他可能改明天來，不打算一直等；demand to go first（要求第一個受理）：他說可能明天回來，沒有要求優先。"
+    },
+    "other": [
+      [
+        "welcome the delay",
+        "樂見延誤"
+      ],
+      [
+        "wait without complaint",
+        "毫無怨言地等下去"
+      ],
+      [
+        "demand to go first",
+        "要求第一個受理"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "queue-around-the-block-20261221-2100",
+    "senseId": "queue around the block:form-a-queue-past-the-corner",
+    "meaning": {
+      "sentence": "Visitors waiting for the new exhibit filled the sidewalk and kept going past the building’s corner. They had started to ___.",
+      "translation": "等看新展覽的訪客站滿人行道，隊伍一路排過建築物轉角。他們已經排到街廓轉角外。",
+      "reason": "form a small group at the door（只在門口聚成一小群）：隊伍超過了轉角，不只在門口；wait inside the building（到室內等候）：人都排在人行道上，不是在館內；clear the whole sidewalk（把整條人行道清空）：排隊人群占滿人行道，沒有清空。"
+    },
+    "cloze": {
+      "sentence": "There was no room left outside the front of the cinema. People had to ___, with the end of the line on the next street.",
+      "translation": "劇院前面已經站不下，大家只好沿著街廓繞過轉角排隊，隊尾已經在下一條街。",
+      "reason": "form a small group at the door（只在門口聚成一小群）：隊尾在下一條街，不是一小群人堵在門口；wait inside the building（到室內等候）：隊伍沿街排到轉角外，不是在室內；clear the whole sidewalk（把整條人行道清空）：等候隊伍延伸到下一條街，不是在清空人行道。"
+    },
+    "other": [
+      [
+        "form a small group at the door",
+        "只在門口聚成一小群"
+      ],
+      [
+        "wait inside the building",
+        "到室內等候"
+      ],
+      [
+        "clear the whole sidewalk",
+        "把整條人行道清空"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "with-a-wave-of-the-hand-20261221-2100",
+    "senseId": "with a wave of the hand:signal-with-hand-gesture",
+    "meaning": {
+      "sentence": "The volunteer didn’t speak. She swept one hand toward the empty lane to direct us there. She guided us ___.",
+      "translation": "志工沒說話，只是揮手指向空的通道，示意我們走那邊。她是用手勢引導我們。",
+      "reason": "by calling our names（用叫名字的方式）：志工完全沒有出聲；with a printed sign（用印好的告示）：志工揮手，沒有舉任何告示；by blowing a whistle（用吹哨的方式）：她只是揮手，沒有吹哨。"
+    },
+    "cloze": {
+      "sentence": "Without calling out, the coach signaled us forward ___, sweeping her hand toward the court.",
+      "translation": "教練沒有出聲，只朝球場揮了一下手，示意我們往前走。",
+      "reason": "by calling our names（用叫名字的方式）：教練沒有叫人，只做了手勢；with a printed sign（用印好的告示）：球場方向是靠手勢指示，不是靠印刷告示；by blowing a whistle（用吹哨的方式）：提示是揮手，不是哨聲。"
+    },
+    "other": [
+      [
+        "by calling our names",
+        "用叫名字的方式"
+      ],
+      [
+        "with a printed sign",
+        "用印好的告示"
+      ],
+      [
+        "by blowing a whistle",
+        "用吹哨的方式"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "open-another-register-20261221-2100",
+    "senseId": "open another register:start-another-cashier-station",
+    "meaning": {
+      "sentence": "Shoppers have been waiting at the only staffed checkout. The manager asks someone to activate the unused checkout beside it. She wants to ___.",
+      "translation": "顧客都在唯一有店員的結帳台前等。店長請人啟用旁邊沒開的機台。她要再開一個結帳櫃檯。",
+      "reason": "close the shop for the day（今天打烊）：店長要增加結帳服務，不是打烊；send the cashier home（讓收銀員下班）：店長需要有人啟用另一台機器，不是減少人手；move the line outside（把隊伍移到外面）：她要用旁邊的機台接待，不是把人移出店外。"
+    },
+    "cloze": {
+      "sentence": "Rae notices several idle checkout stations. ‘Customers with baskets can move to station three,’ the supervisor says. ‘We're going to ___ right now and start serving people there.’",
+      "translation": "芮看到有幾個收銀櫃檯還沒開。主管說：「拿購物籃的客人可以到三號櫃檯。我們現在加開一個櫃檯，馬上開始結帳。」",
+      "reason": "close the shop for the day（今天打烊）：顧客還可移到三號繼續結帳，不是要離開；send the cashier home（讓收銀員下班）：要有人處理三號結帳，不是在安排人員下班；move the line outside（把隊伍移到外面）：顧客被引導到三號櫃檯，不是店外。"
+    },
+    "other": [
+      [
+        "close the shop for the day",
+        "今天打烊"
+      ],
+      [
+        "send the cashier home",
+        "讓收銀員下班"
+      ],
+      [
+        "move the line outside",
+        "把隊伍移到外面"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "which-counter-do-i-go-to-20261221-2100",
+    "senseId": "which counter do i go to:ask-for-the-right-service-counter",
+    "meaning": {
+      "sentence": "The front desk has separate counters for permits, keys, and returns. I need a permit but the signs don’t say where to go, so I ask, ‘___?’",
+      "translation": "服務處分成辦許可證、領鑰匙和歸還物品的櫃檯。我要辦許可證，牌子卻沒說要去哪一櫃，所以我問：「我要去哪個櫃檯？」",
+      "reason": "when does this place close（這裡幾點關門）：要問辦許可證的地點，不是關門時間；may I take a seat here（我可以坐這裡嗎）：說話的人需要找到受理的櫃檯，不是在找座位；which form is shorter（哪張表比較短）：問題是去哪個服務窗口，不是哪張表比較短。"
+    },
+    "cloze": {
+      "sentence": "‘I’m here to collect a library card, not return books,’ Lena told the greeter. ‘___?’",
+      "translation": "莉娜跟接待人員說：「我來領借書證，不是還書。要去哪個櫃檯？」",
+      "reason": "when does this place close（這裡幾點關門）：莉娜在找領借書證的櫃檯，沒問營業時間；may I take a seat here（我可以坐這裡嗎）：她要去領卡，不是要找地方坐；which form is shorter（哪張表比較短）：莉娜問的是去哪裡領卡，沒有兩張表要比較。"
+    },
+    "other": [
+      [
+        "when does this place close",
+        "這裡幾點關門"
+      ],
+      [
+        "may I take a seat here",
+        "我可以坐這裡嗎"
+      ],
+      [
+        "which form is shorter",
+        "哪張表比較短"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "step-up-to-the-counter-20261221-2100",
+    "senseId": "step up to the counter:approach-the-service-counter",
+    "meaning": {
+      "sentence": "The clerk is free and calls to the next person still standing behind the floor marker: ‘Please ___.’",
+      "translation": "櫃檯人員空出來後，向還站在地面標線後方的下一位喊：「請上前到櫃檯。」",
+      "reason": "stay behind the marker（留在標線後方）：店員已在招呼下一位往前，不是要他繼續等；step outside（走到外面）：下一位要往櫃檯走，不是出去；go to the back of the line（到隊伍尾端）：這個人已經排到下一位，不用重排。"
+    },
+    "cloze": {
+      "sentence": "‘I’m ready to help you now,’ said the attendant behind the desk. ‘You can ___ with your receipt.’",
+      "translation": "櫃檯人員說：「我現在可以為您服務了。可以拿著收據上前到櫃檯。」",
+      "reason": "stay behind the marker（留在標線後方）：櫃檯人員已準備好受理，不是要他留在標線後；step outside（走到外面）：收據要拿到服務人員面前，走到外面沒辦法交；go to the back of the line（到隊伍尾端）：店員現在就要服務他，不是叫他到隊尾。"
+    },
+    "other": [
+      [
+        "stay behind the marker",
+        "留在標線後方"
+      ],
+      [
+        "step outside",
+        "走到外面"
+      ],
+      [
+        "go to the back of the line",
+        "到隊伍尾端"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "unclaimed-property-20261221-2100",
+    "senseId": "unclaimed property:items-or-assets-not-collected",
+    "meaning": {
+      "sentence": "The closet contains hats that visitors left months ago and nobody ever came back for. The museum labels them ___.",
+      "translation": "櫃子裡放著幾個月前遊客忘了帶走的帽子，一直沒人回來領。博物館把它們標為無人認領物品。",
+      "reason": "reserved supplies（已預留的用品）：帽子是乘客忘記、沒回來領的，不是館方預留的用品；incoming deliveries（剛送到的貨物）：物品已經放了幾個月，並非新送到的貨品；claimed belongings（已認領的物品）：沒有人回來認領那些帽子。"
+    },
+    "cloze": {
+      "sentence": "The gym’s list of ___ includes an umbrella no one identified or took home after it was left by the showers.",
+      "translation": "健身房的無人認領物品清單上有一把留在淋浴間旁的雨傘，沒有人說是自己的，也沒人拿回去。",
+      "reason": "reserved supplies（已預留的用品）：雨傘是別人遺忘的，不是健身房預留的用品；incoming deliveries（剛送到的貨物）：雨傘是忘在淋浴間旁，不是物流送到現場；claimed belongings（已認領的物品）：沒有人說雨傘是自己的或來取走。"
+    },
+    "other": [
+      [
+        "reserved supplies",
+        "已預留的用品"
+      ],
+      [
+        "incoming deliveries",
+        "剛送到的貨物"
+      ],
+      [
+        "claimed belongings",
+        "已認領的物品"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  },
+  {
+    "id": "a-ripple-of-impatience-20261221-2100",
+    "senseId": "a ripple of impatience:spreading-impatience-in-a-group",
+    "meaning": {
+      "sentence": "One person sighed at the slow check-in. Soon people all along the queue were checking their phones and muttering too. The delay caused ___.",
+      "translation": "一個人因為報到太慢嘆了口氣，沒多久整隊的人也開始看手機、低聲抱怨。延誤讓不耐煩在人群中傳開。",
+      "reason": "a burst of applause（一陣掌聲）：排隊的人是在嘆氣和抱怨，沒有鼓掌；a sense of relief（一股如釋重負的感覺）：進度仍慢，大家愈來愈不耐煩，並未鬆一口氣；a moment of quiet（片刻安靜）：低聲抱怨從一個人擴散到整隊，不再安靜。"
+    },
+    "cloze": {
+      "sentence": "At first only the front row complained about the slow slideshow. Then the fidgeting and sighs spread toward the back, sending ___ through the audience.",
+      "translation": "一開始只有前排抱怨投影片放得慢，後排後來也開始坐不住、嘆氣。不耐煩的情緒在觀眾之間逐漸傳開。",
+      "reason": "a burst of applause（一陣掌聲）：觀眾是坐立不安、嘆氣，不是在拍手；a sense of relief（一股如釋重負的感覺）：抱怨往後排傳開，沒有出現事情終於解決的放鬆感；a moment of quiet（片刻安靜）：嘆氣和抱怨傳開，並不是靜了下來。"
+    },
+    "other": [
+      [
+        "a burst of applause",
+        "一陣掌聲"
+      ],
+      [
+        "a sense of relief",
+        "一股如釋重負的感覺"
+      ],
+      [
+        "a moment of quiet",
+        "片刻安靜"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "a255f57e451bbed61efca4dd1315fd0f031d7186"
+    }
+  }
+]
