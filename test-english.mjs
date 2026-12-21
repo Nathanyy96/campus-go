@@ -6,14 +6,43 @@ import {readFile} from 'node:fs/promises';
 import {collectionCatalog} from './collection-catalog.js';
 import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {server} from './server.mjs';
+const qa1300Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1300.json',import.meta.url)));
+const qa1300Ids=new Set(qa1300Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
+const wordsBeforeQA1300=currentWords.filter(row=>!qa1300Ids.has(senseKey(row)));
+const beforeQA1300Count=wordsBeforeQA1300.reduce((n,row)=>n+2*contexts(row).length,0);
+test('QA1300 的 32 義與 64 題只新增、不變更既有邊界',async ()=>{
+  assert.equal(beforeQA1300Count,54032); assert.equal(currentQuestionCount,54096);
+  assert.equal(qa1300Ids.size,32);
+  const b=new Map(currentWords.map(w=>[senseKey(w),w]));
+  const ids=new Set();
+  for(const batch of qa1300Manifest.counts){
+    const e=JSON.parse(await readFile(new URL('./'+batch.files[0],import.meta.url)));
+    const q=JSON.parse(await readFile(new URL('./'+batch.files[1],import.meta.url)));
+    assert.equal(e.length,batch.accepted);assert.equal(q.length,batch.accepted);
+    const entries=new Map(e.map(v=>[v.id,v]));
+    for(const pair of q){
+      const w=b.get(pair.senseId); assert.ok(w); assert(!ids.has(senseKey(w)));ids.add(senseKey(w));
+      assert.equal(contexts(w).length,1);assert.deepEqual(w.studyExamples,entries.get(pair.senseId).studyExamples);
+      assert.equal(w.studyExamples.length,2);
+      for(const mode of ['meaning','cloze']){
+        assert.deepEqual(w.quiz[mode],pair[mode]);
+        const options=choicesFor(w,mode,w);
+        assert.deepEqual(options,[[w.word,w.zh],...pair.other]);
+        assert(pair.other.every(([en,zh])=>pair[mode].reason.includes(en+'（'+zh+'）：')));
+      }
+    }
+  }
+  assert.deepEqual(ids,qa1300Ids);
+});
+
 // Historical regression fixtures retain their certified QA0500 boundaries.
 const qa1100Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1100.json',import.meta.url)));
 const qa1100Ids=new Set(qa1100Manifest.decisions.filter(row=>row.status!=='held').map(row=>row.senseId));
-const wordsBeforeQA1100=currentWords.filter(row=>!qa1100Ids.has(senseKey(row)));
+const wordsBeforeQA1100=wordsBeforeQA1300.filter(row=>!qa1100Ids.has(senseKey(row)));
 const beforeQA1100Count=wordsBeforeQA1100.reduce((n,row)=>n+2*contexts(row).length,0);
 test('QA1100 adds only the audited modes while historical fixtures retain their boundary',async ()=>{
   assert.equal(beforeQA1100Count,54004);
-  assert.equal(currentQuestionCount,54032);
+  assert.equal(beforeQA1300Count,54032);
   assert.equal(qa1100Ids.size,14);
   for (const batch of qa1100Manifest.counts) {
     const pairs=JSON.parse(await readFile(new URL('./'+batch.files[1],import.meta.url)));
@@ -427,13 +456,13 @@ const qaDec15EleventhIds=new Set(qaDec15Eleventh.decisions.filter(d=>d.status===
 
 
 const script=html.split('<script type="module">')[1].split('</script>')[0].replace(/^import .*;$/gm,'');
-function run(extra, prior=null, scopedMath=Math){
+function run(extra, prior=null, scopedMath=Math, scopedWords=words, scopedCount=questionCount){
   const nodes={app:{innerHTML:''},nav:{innerHTML:''}},handlers={};
   const doc={querySelector:s=>nodes[s.slice(1)],addEventListener:(k,v)=>handlers[k]=v};
   let saved=prior;
   const storage={getItem:()=>saved,setItem:(_k,v)=>{saved=v;}};
   return new Function('words','senseKey','contexts','questionCount','choicesFor','collectionCatalog','restoreReview','recordReview','dueWords','document','localStorage','handlers','saved','Math',script+'\n'+extra)
-    (words,senseKey,contexts,questionCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
+    (scopedWords,senseKey,contexts,scopedCount,choicesFor,collectionCatalog,restoreReview,recordReview,dueWords,doc,storage,handlers,()=>saved,scopedMath);
 }
 test('nine levels and four distinct options',()=>assert.equal(run(`return words.length===${21260+qaDec14Accepted+qaDec14SecondAccepted+qaDec14ThirdNew+qaDec14FourthNew+qaDec14FifthNew+qaDec14SixthNew+qaDec14SeventhNew+qaDec14EighthNew+qaDec14NinthNew+qaDec14TenthNew+qaDec14EleventhNew+qaDec14TwelfthNew+qaDec15FirstNew+qaDec15SecondNew+qaDec15ThirdNew+qaDec15FourthNew+qaDec15FifthNew+qaDec15SixthNew+qaDec15SeventhNew+qaDec15EighthNew+qaDec15NinthNew+qaDec15TenthNew+qaDec15EleventhNew+review2300Ids.size+review0100Ids.size+review0300Ids.size+review0500Ids.size+review0700Ids.size+review0900Ids.size+review1100Ids.size+review1300Ids.size+review1500Ids.size+review1700Ids.size+review1900Ids.size+review2100Ids.size+reviewDec16LateIds.size+reviewDec17FirstIds.size+reviewDec17SecondIds.size+reviewDec17ThirdIds.size+reviewDec17FourthIds.size+reviewDec17FifthIds.size+reviewDec17SixthIds.size+reviewDec17SeventhIds.size+reviewDec17EighthIds.size+reviewDec17NinthIds.size+reviewDec17TenthIds.size+reviewDec17EleventhIds.size+reviewDec17TwelfthIds.size+reviewDec18FirstIds.size+reviewDec18SecondIds.size+reviewDec18ThirdIds.size+reviewDec18FourthIds.size+reviewDec18FifthIds.size+reviewDec18SixthIds.size+reviewDec18SeventhIds.size+reviewDec18EighthIds.size+reviewDec18NinthIds.size+reviewDec18TenthIds.size+reviewDec18EleventhIds.size+reviewDec18TwelfthIds.size+reviewDec19FirstIds.size+reviewDec19SecondIds.size+reviewDec19ThirdIds.size+reviewDec19FourthIds.size+reviewDec19FifthIds.size+reviewDec19SixthIds.size+reviewDec19SeventhIds.size+reviewDec19EighthIds.size+reviewDec19NinthIds.size+reviewDec19TenthIds.size+reviewDec19EleventhIds.size+reviewDec19TwelfthIds.size+reviewDec20FirstIds.size+reviewDec20SecondIds.size+reviewDec20ThirdIds.size+reviewDec20FourthIds.size+reviewDec20FifthIds.size+reviewDec20SixthIds.size+reviewDec20SeventhIds.size+reviewDec20EighthIds.size+reviewDec20NinthIds.size+reviewDec20TenthIds.size+reviewDec20EleventhIds.size+reviewDec20TwelfthIds.size+reviewDec21FirstIds.size+reviewDec21SecondIds.size+reviewDec21ThirdIds.size}&&groups.size===${reviewDec21Third.totals.heads}&&levels.every((l,i)=>words.filter(w=>w.level===i+1&&!w.kind).length===[25,25,25,10,730,728,729,730,727][i])&&words.every(w=>new Set([w.word,...w.other.map(o=>o[0])]).size===4&&new Set([w.zh,...w.other.map(o=>o[1])]).size===4);`),true));
 test('all six pages render',()=>assert.equal(run('return tabs.every(([p])=>{go(p);return app.innerHTML.includes("<section");});'),true));
@@ -4770,4 +4799,28 @@ test('2026-12-21 05:00 逐義核對題目、例句、選項與暫留項目', asy
  assert.equal(seen.size,r.accepted);
  for(const v of r.decisions)assert.equal(seen.has(v.senseId),v.status==='accept',v.senseId);
  for(const v of r.upstreamDeferred)assert(!seen.has(v.senseId));
+});
+
+
+test('QA1300 實際判分涵蓋近四輪全部選項',()=>{
+  const ids=new Set([...qa0700Ids,...qa0900Ids,...qa1100Ids,...qa1300Ids]);
+  const recent=currentWords.filter(w=>ids.has(senseKey(w)));
+  assert.equal(recent.length,67);
+  const graded=run(`
+    let graded=0;
+    for (const w of words) for (const mode of ['meaning','cloze']) {
+      const c=contexts(w)[0],opts=choicesFor(w,mode,c);
+      for(let i=0;i<opts.length;i++){
+        state=initial();page='practice';type=mode;answered=false;
+        q={w,t:mode,e:0,opts,chosen:null};render();
+        if((app.innerHTML.match(/data-answer=/g)||[]).length!==4) throw Error('missing options '+w.word);
+        handlers.click({target:{closest:()=>({dataset:{answer:String(i)}})}});
+        if(state.attempts!==1 || state.correct!==Number(i===0) || state.wrong.includes(senseKey(w))!==(i!==0))throw Error('grade '+w.word+' '+mode);
+        if(!app.innerHTML.includes(esc((c.quiz?.[mode]??c).reason)))throw Error('feedback '+w.word+' '+mode);
+        graded++;
+      }
+    }
+    return graded;
+  `,null,Math,recent,134);
+  assert.equal(graded,536);
 });

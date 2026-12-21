@@ -1,0 +1,537 @@
+{
+  "base": "090c981846b4eae36edef25bb011703e36f07bab",
+  "freezeSlot": "2026-12-21T13:00:00Z",
+  "freeze": "2026-12-21T13:00:00Z",
+  "counts": [
+    {
+      "slot": "1100",
+      "questionsSnapshot": {
+        "sha": "76deaefc6123a331142326e1cbce38fd447a365d",
+        "path": "editorial/questions/20261221-1100.json",
+        "blob": "849ffa5fc64c538856531c179ee8a7649de5719e",
+        "fileSha256": "072be7a10dcd0c61f5a240b9a0da7d4ec0138cebd8dc23bf064c485dce4f0416"
+      },
+      "accepted": 10,
+      "held": 0,
+      "batch": "20261221-1100",
+      "intake": 10,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1300-from-1100.json",
+        "editorial/questions/qa-approved-20261221-1300-from-1100.json"
+      ],
+      "artifacts": [
+        {
+          "path": "editorial/entries/qa-approved-20261221-1300-from-1100.json",
+          "sha256": "8a696c4425c35956719b0e5876244d9361d2721abccde37d816efaa295aafbcb",
+          "bytes": 10057
+        },
+        {
+          "path": "editorial/questions/qa-approved-20261221-1300-from-1100.json",
+          "sha256": "036d350f0a998f85c521cec634b2c5d082078f1084d262d3079e7693b214486a",
+          "bytes": 20584
+        }
+      ]
+    },
+    {
+      "slot": "1130",
+      "questionsSnapshot": {
+        "sha": "abc2a38509bd77aa8a4c62363206280e130c3a1d",
+        "path": "editorial/questions/20261221-1130.json",
+        "blob": "e85f2f39e115c441637cad8fd5f713014b47e325",
+        "fileSha256": "e6c10783f16f9f4d9f3fa11579ad4a1026389256b9e2082b0b1fb248e2502785"
+      },
+      "accepted": 7,
+      "held": 0,
+      "batch": "20261221-1130",
+      "intake": 7,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1300-from-1130.json",
+        "editorial/questions/qa-approved-20261221-1300-from-1130.json"
+      ],
+      "artifacts": [
+        {
+          "path": "editorial/entries/qa-approved-20261221-1300-from-1130.json",
+          "sha256": "c225e76d849e7db063ba6310cc3dcb96f42cfd98cfcaf78b4009368f789d4e8a",
+          "bytes": 7123
+        },
+        {
+          "path": "editorial/questions/qa-approved-20261221-1300-from-1130.json",
+          "sha256": "b3ecf81e86c3d1e8187001a13b43a2e691044d980b4db222ce7d0eea2baeae52",
+          "bytes": 14157
+        }
+      ]
+    },
+    {
+      "slot": "1200",
+      "questionsSnapshot": {
+        "sha": "3b87b9c54cb7d273ea6d64379a1f6db88ad12c3f",
+        "path": "editorial/questions/20261221-1200.json",
+        "blob": "5c2077b68c9ad0d02b66fca854881d11ad3b0a8a",
+        "fileSha256": "b81a94f2a6d2d32f2d0ba0a4f5e76e0fd0179738d7088299516b63ebfa066f56"
+      },
+      "accepted": 8,
+      "held": 0,
+      "batch": "20261221-1200",
+      "intake": 8,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1300-from-1200.json",
+        "editorial/questions/qa-approved-20261221-1300-from-1200.json"
+      ],
+      "artifacts": [
+        {
+          "path": "editorial/entries/qa-approved-20261221-1300-from-1200.json",
+          "sha256": "f09ec1c4eee7eebaf69707e071aeabfac2320c994a0202f9708ff4459fadc1e9",
+          "bytes": 8155
+        },
+        {
+          "path": "editorial/questions/qa-approved-20261221-1300-from-1200.json",
+          "sha256": "2b0fd3d11ab50dbab45be3a4c454e0bf2560fcb06c6c54167c34abddff2ca234",
+          "bytes": 15657
+        }
+      ]
+    },
+    {
+      "slot": "1230",
+      "questionsSnapshot": {
+        "sha": "65f6963e15021c0ea70af31337a25b519756b827",
+        "path": "editorial/questions/20261221-1230.json",
+        "blob": "a673095b12cbf5fe6ee0a7c72cd08f56d0d70ba5",
+        "fileSha256": "87c9d1251a00eebe23180a25ff673f173473e6fb68b08320a6d334e1268c57e6"
+      },
+      "accepted": 7,
+      "held": 0,
+      "batch": "20261221-1230",
+      "intake": 7,
+      "files": [
+        "editorial/entries/qa-approved-20261221-1300-from-1230.json",
+        "editorial/questions/qa-approved-20261221-1300-from-1230.json"
+      ],
+      "artifacts": [
+        {
+          "path": "editorial/entries/qa-approved-20261221-1300-from-1230.json",
+          "sha256": "21e8f7c1313cf86f7edb59bce14190e3fd8d8114d1a146b69239946125047b8d",
+          "bytes": 6856
+        },
+        {
+          "path": "editorial/questions/qa-approved-20261221-1300-from-1230.json",
+          "sha256": "3f7f88d4f2f4ab27f9b6beac0372d386b778316886607d967e8249117a4a364b",
+          "bytes": 13710
+        }
+      ]
+    }
+  ],
+  "intake": 32,
+  "accepted": 32,
+  "hold": 0,
+  "newSenses": 32,
+  "questionModesAdded": 64,
+  "totals": {
+    "senses": 26804,
+    "heads": 23681,
+    "questions": 54096
+  },
+  "decisions": [
+    {
+      "senseId": "how do you figure:ask-for-reasoning-behind-a-claim",
+      "status": "approved_amended",
+      "reason": "問架子承重或營業預測的推論依據，不問聲量、決定時間或改意。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "how-do-you-figure-20261221-1100"
+    },
+    {
+      "senseId": "that's what friends are for:reassure-someone-that-help-is-natural-between-friends",
+      "status": "approved_amended",
+      "reason": "回應朋友的謝意／過意不去，不是要還錢、職責或安慰被批評。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "thats-what-friends-are-for-20261221-1100"
+    },
+    {
+      "senseId": "if you must know:reluctantly-answer-a-question",
+      "status": "approved_amended",
+      "reason": "已遭追問才勉強回答，非預先告知或提供日後參考。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "if-you-must-know-20261221-1100"
+    },
+    {
+      "senseId": "that's one way to put it:respond-to-an-odd-or-understated-description",
+      "status": "approved_amended",
+      "reason": "對委婉措辭的輕微吐槽，而不是完全認可或排除重點。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "thats-one-way-to-put-it-20261221-1100"
+    },
+    {
+      "senseId": "would you look at that:express-surprise-at-a-discovery",
+      "status": "approved_amended",
+      "reason": "親眼出現的意外結果，不是查證、早知道或希望落空。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "would-you-look-at-that-20261221-1100"
+    },
+    {
+      "senseId": "have a foot in both camps:have-ties-to-both-opposing-groups",
+      "status": "approved_amended",
+      "reason": "對立兩邊都具身分，並不代表有權代所有人發言。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "have-a-foot-in-both-camps-20261221-1100"
+    },
+    {
+      "senseId": "you got me there:admit-you-cannot-answer-an-objection",
+      "status": "approved_amended",
+      "reason": "承認答不上意外反例，既非堅持原說也非換題逃避。",
+      "entrySnapshot": {
+        "sha": "b7e7e19efb1b9e8f40ca7eb8490ae5916eadb7a3",
+        "path": "editorial/entries/20261221-1044.json",
+        "blob": "c560b2967194b66e42c71db4333b19d04eab8b76",
+        "fileSha256": "715f8a4bd6e7d5a5e96bba07d510834ee87ad9d8b9b98d2c6aafd592ddffa516"
+      },
+      "questionPairId": "you-got-me-there-20261221-1100"
+    },
+    {
+      "senseId": "ironing symbol:laundry-and-clothing-care",
+      "status": "approved_amended",
+      "reason": "熨斗輪廓和叉號辨識熨燙，非清洗、漂白、尺寸；不新增操作規則。",
+      "entrySnapshot": {
+        "sha": "0019329097230876fe9139f5cb1a2a58df1b0bd9",
+        "path": "editorial/entries/20261217-1544.json",
+        "blob": "8854ac8be41ff68cf93f6bd6fd84b3d8905b0751",
+        "fileSha256": "6e9d25780018162ab85b0ed01ca8dc17f924af5abbb6116c31bf225a850fb2d8"
+      },
+      "questionPairId": "ironing-symbol-20261221-1100"
+    },
+    {
+      "senseId": "knock into shape:improve-something-rough-until-it-is-usable-or-organized",
+      "status": "approved_amended",
+      "reason": "將粗糙的實際內容整理到可用，不是原封留存、丟掉、直接核准。",
+      "entrySnapshot": {
+        "sha": "1b48968b8fd2f342370ad06c6ef61558be7825f7",
+        "path": "editorial/entries/20261215-0914.json",
+        "blob": "d449d46bf222935ce9994ef4b57811b0be5cef2f",
+        "fileSha256": "fd50bd881c9dfed4555de781a58f835c3599216ebc3faa748b60acaf1c51c874"
+      },
+      "questionPairId": "knock-into-shape-20261221-1100"
+    },
+    {
+      "senseId": "patch job:temporary-repair-not-a-lasting-fix",
+      "status": "approved_amended",
+      "reason": "修補暫時頂著用，不是整件換新、長久修復或事前檢查。",
+      "entrySnapshot": {
+        "sha": "3ba90ea8fa3de305760d93c6863e930d3a66b4ba",
+        "path": "editorial/entries/20261216-0544.json",
+        "blob": "dede39d4b3caf7daafd1e171bf74666ae4673925",
+        "fileSha256": "a78fd28bc2818e6be8c3cf2990b56a676f979b0986dcac6a34c1a0996159e82e"
+      },
+      "questionPairId": "patch-job-20261221-1100"
+    },
+    {
+      "senseId": "could go either way:either-outcome-is-still-possible",
+      "status": "approved_amended",
+      "reason": "冠軍未決及住處選項均各有可能，非平手、無關或已定。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "could-go-either-way-20261221-1130"
+    },
+    {
+      "senseId": "use your best judgment:make-a-careful-decision-without-fixed-instructions",
+      "status": "approved_amended",
+      "reason": "請憑現有資訊審慎選擇，並非照搬、照手冊或隨機。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "use-your-best-judgment-20261221-1130"
+    },
+    {
+      "senseId": "go over your head:bypass-someone-and-approach-their-superior",
+      "status": "approved_amended",
+      "reason": "越過現任承辦找到其上級，而非向同事問意見或放棄。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "go-over-your-head-20261221-1130"
+    },
+    {
+      "senseId": "not a moment too soon:remark-that-relief-came-almost-too-late",
+      "status": "approved_amended",
+      "reason": "援手差點來不及、最後仍有效；不是早到或正常排程。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "not-a-moment-too-soon-20261221-1130"
+    },
+    {
+      "senseId": "leave money on the table:miss-an-available-financial-gain",
+      "status": "approved_amended",
+      "reason": "指本有機會收到卻錯失的實際款項，既可為收入也可為請領。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "leave-money-on-the-table-20261221-1130"
+    },
+    {
+      "senseId": "put it on ice:pause-a-plan-until-conditions-change",
+      "status": "approved_amended",
+      "reason": "保留計畫但先暫停，等條件明朗再處理，非取消。",
+      "entrySnapshot": {
+        "sha": "8ab4230f3b5ab5c0f583899c063a0cef83e79373",
+        "path": "editorial/entries/20261221-1114.json",
+        "blob": "7c0c27e07b2325542cc755827ab4c79d3f8b377a",
+        "fileSha256": "c428363d7a02d56c40ea0bb37b987531722b254912721e1a76dda4f6256b5ea7"
+      },
+      "questionPairId": "put-it-on-ice-20261221-1130"
+    },
+    {
+      "senseId": "cat got your tongue:pets-and-animal-expressions",
+      "status": "approved_amended",
+      "reason": "意外的安靜帶出打趣反問，不是音量、忘詞或引用。",
+      "entrySnapshot": {
+        "sha": "42ca13a62f8c67b8c1294f7302085eba71c66d16",
+        "path": "editorial/entries/20261217-1744.json",
+        "blob": "972973cb7565c3e1bebba40137a670869f3c3fa5",
+        "fileSha256": "a197f61d85ab98f435fcfaa3afc216b724eed421c69b9468a7bdf9a30a812ab4"
+      },
+      "questionPairId": "cat-got-your-tongue-20261221-1130"
+    },
+    {
+      "senseId": "this is my stop:tell-someone-you-get-off-at-this-stop",
+      "status": "approved_amended",
+      "reason": "公車與火車兩例都在說自己這站要下車，不是一起轉車，也沒有坐過站。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "this-is-my-stop-20261221-1200"
+    },
+    {
+      "senseId": "you go first:invite-someone-to-take-the-first-turn",
+      "status": "approved_amended",
+      "reason": "輪流講故事或擲骰子時請對方先來；兩人並非一起做，也沒有跳過對方。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "you-go-first-20261221-1200"
+    },
+    {
+      "senseId": "all dressed up and nowhere to go:prepared-for-an-outing-that-is-not-happening",
+      "status": "approved_amended",
+      "reason": "已打扮但活動臨時取消；不是穿錯衣服，也不是隨時還能出門赴約。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "all-dressed-up-and-nowhere-to-go-20261221-1200"
+    },
+    {
+      "senseId": "spare me the details:ask-not-to-hear-unwanted-details",
+      "status": "approved_amended",
+      "reason": "只問錢包與比賽結果，請對方省略不想聽的經過；不要求補充背景。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "spare-me-the-details-20261221-1200"
+    },
+    {
+      "senseId": "all bets are off:prior-expectations-no-longer-apply",
+      "status": "approved_amended",
+      "reason": "入口或估工前提改變，不能再按原本的預期判斷，並非保證結果或取消計畫。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "all-bets-are-off-20261221-1200"
+    },
+    {
+      "senseId": "call an audible:switch-plans-on-the-spot",
+      "status": "approved_amended",
+      "reason": "原安排臨時行不通，當場改做法，維持活動繼續；不是延期或取消。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "call-an-audible-20261221-1200"
+    },
+    {
+      "senseId": "have the best of both worlds:enjoy-benefits-of-two-options-at-once",
+      "status": "approved_amended",
+      "reason": "借書與居家場景中，同時得到原本以為需取捨的兩種好處。較短形式只曾用於舊錯項，原題選項不改。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "have-the-best-of-both-worlds-20261221-1200"
+    },
+    {
+      "senseId": "safe in the knowledge:reassured-by-something-you-know",
+      "status": "approved_amended",
+      "reason": "名額已確定或檔案已確認可播放，當事人因此安心，而不是仍然擔心或盼望。",
+      "entrySnapshot": {
+        "sha": "c9789469a8611d7b93e340cb14ca14eb01260769",
+        "path": "editorial/entries/20261221-1144.json",
+        "blob": "4fff7bdb5fd8ac6e54458c8d18e167fa055ab2ac",
+        "fileSha256": "06ed339f9cd9d378fc558863efd8ef406038b90049a407bd94b134cfe83ae594"
+      },
+      "questionPairId": "safe-in-the-knowledge-20261221-1200"
+    },
+    {
+      "senseId": "what now:ask-what-to-do-after-a-setback",
+      "status": "approved_amended",
+      "reason": "已知刷卡機、場地出了什麼問題，問接下來怎麼辦；不是再追問原因。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "what-now-20261221-1230"
+    },
+    {
+      "senseId": "it won't take long:reassure-someone-about-a-short-wait",
+      "status": "approved_amended",
+      "reason": "一顆螺絲與兩分鐘加熱都指很快做完、請稍候，不表示已完成或要等到明天。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "it-won-t-take-long-20261221-1230"
+    },
+    {
+      "senseId": "neat as a pin:very-tidy-and-organized",
+      "status": "approved_amended",
+      "reason": "獎牌、標籤和備品有條理；兩題都明寫剛清潔、架上裝滿，避免「灰塵多」或「幾乎是空的」也能成立。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "neat-as-a-pin-20261221-1230"
+    },
+    {
+      "senseId": "how hard can it be:assume-a-task-will-be-easy",
+      "status": "approved_amended",
+      "reason": "角色憑牆面小或材料少低估難度；反問語氣不是要請別人代做或索取說明。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "how-hard-can-it-be-20261221-1230"
+    },
+    {
+      "senseId": "put to rights:restore-a-space-to-proper-order",
+      "status": "approved_amended",
+      "reason": "用受詞在前的自然結構呈現「把空間整理回原狀」；不是重新布置，亦非沒動過。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "put-to-rights-20261221-1230"
+    },
+    {
+      "senseId": "hide nor hair:no-trace-of-someone-or-something",
+      "status": "approved_amended",
+      "reason": "兩題都用否定語境，表示找不到任何蹤影，不只在說缺一張照片或描述。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "hide-nor-hair-20261221-1230"
+    },
+    {
+      "senseId": "this is the life:express-enjoyment-of-a-relaxed-moment",
+      "status": "approved_amended",
+      "reason": "在河上或窗邊享受清閒，說「這才叫享受」，不是感嘆無奈或想趕快回去工作。",
+      "entrySnapshot": {
+        "sha": "ff77d8a1a17e72702cb96115b0fc395bfebfd9f6",
+        "path": "editorial/entries/20261221-1214.json",
+        "blob": "cc646218e316017c8944ce120a1b6f02c1b523a1",
+        "fileSha256": "b0dc1b6bf874fa08983d4f775076e2d6cd37a468be99b71bf7a37b3e6587f3e1"
+      },
+      "questionPairId": "this-is-the-life-20261221-1230"
+    }
+  ],
+  "coverage": {
+    "entryExamples": 64,
+    "contextualDistractorReasons": 192,
+    "rawOlderRefs": 1275,
+    "rawRefSha256": "b8596c21cbb7cccf8121b7f7492f0d1d798772620a1d75049aac87d001e304c7",
+    "approvedPhysicalFiles": 852,
+    "frozenBanks": 6,
+    "corpusExactFrames": 2133,
+    "archiveFinding": "go over your head 已有「太難而讓人聽不懂」的未配題草稿，這次補的是越級找上級，並未合併義項或改變既有選項。 連續八詞與原有內容的掃描是本專案檢查，不能當作全網比對。",
+    "priorModesPreservedExact": 54032
+  },
+  "scope": "正式站、main 與產品程式未變；只新增已複審詞條和題組，保留既有題號和進度。",
+  "verification": {
+    "desktopTouchGradesEach": 256,
+    "legacyV1": "匯出、匯入、重整與再次匯出均保留原資料。",
+    "runtimeSHA256": "ca953b8dbe3680cee8cd015331def4280d02ee55290f179c0fba8d92b9fbc679",
+    "orderedOldOptionsSHA256": "d4ea43d3dad9de0f62f2ddd5f8cae029a35988fd15720efeeec1c0899bfbca5a"
+  }
+}
