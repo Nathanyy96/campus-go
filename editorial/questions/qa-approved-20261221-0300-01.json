@@ -1,0 +1,258 @@
+[
+  {
+    "id": "work-in-with-someone-20261221-0100",
+    "senseId": "work in with someone:alternate-sets-on-shared-equipment",
+    "meaning": {
+      "sentence": "At the gym, Lena was happy to ___: she used the machine during Ben’s breaks, and Ben took it back during hers.",
+      "translation": "在健身房，莉娜很樂意跟班恩輪流用同一台器材：他休息時換她用，她休息時再換他。",
+      "reason": "train separately（分開練）：兩人交替用同一台器材；finish early（提早結束）：沒有說誰提早停止訓練；reserve a machine（預約器材）：當場輪流，沒有預約時段。"
+    },
+    "cloze": {
+      "sentence": "At the cable station, Eli asked whether he could ___ instead of waiting for the station to become free. He only needed it during the other person's breaks between sets.",
+      "translation": "伊萊問能不能跟別人輪流用滑輪訓練機，不用等到對方整套練完。他只需要在對方每組之間休息時用一下。",
+      "reason": "train separately（分開練）：伊萊要共用器材，不是分開練；finish early（提早結束）：不是談提早結束，而是談輪流做每組；reserve a machine（預約器材）：伊萊當場詢問能不能輪流，沒有要預約時段。"
+    },
+    "other": [
+      [
+        "train separately",
+        "分開練"
+      ],
+      [
+        "finish early",
+        "提早結束"
+      ],
+      [
+        "reserve a machine",
+        "預約器材"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "shoot-around-20261221-0100",
+    "senseId": "shoot around:practice-casual-basketball-shots",
+    "meaning": {
+      "sentence": "With no game planned, the neighbors went to the basketball court to ___, taking shots from wherever they liked.",
+      "translation": "沒有要打比賽，鄰居們到球場隨意投投籃，想在哪裡投就在哪裡投。",
+      "reason": "run laps（繞場跑步）：他們在投球，不是在跑圈；play a match（打一場比賽）：沒有安排比賽；practice passing（練習傳球）：重點是出手投籃，不是把球傳給別人。"
+    },
+    "cloze": {
+      "sentence": "We have the hoop to ourselves, so let’s ___: just take a few shots from different spots without keeping score or choosing teams.",
+      "translation": "現在只有我們在用這個籃框，就換幾個位置隨意投投籃吧，不用記分，也不用分隊。",
+      "reason": "run laps（繞場跑步）：使用籃框投球，不是跑圈；play a match（打一場比賽）：不分隊也不計分，是隨意投籃；practice passing（練習傳球）：這裡是用籃框投球，不是彼此傳球。"
+    },
+    "other": [
+      [
+        "run laps",
+        "繞場跑步"
+      ],
+      [
+        "play a match",
+        "打一場比賽"
+      ],
+      [
+        "practice passing",
+        "練習傳球"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "winner-stays-on-20261221-0100",
+    "senseId": "winner stays on:winner-plays-next-challenger",
+    "meaning": {
+      "sentence": "A sign beside the table tennis table read ‘___.’ After Ava won the game, the next person in line played her, while the player Ava had beaten stepped aside.",
+      "translation": "桌球桌旁的牌子寫著「贏家留下續打」。艾娃贏了一局後，由排隊的下一位跟她打，不是跟上一局的對手打。",
+      "reason": "both players rotate out（兩人都下場換人）：艾娃贏了以後留在原桌；loser plays next（輸家接著打）：排到的人打的是贏家艾娃；next two play each other（由下一組兩人交手）：下一位挑戰者對上上一局贏家，不是另一位排隊的人。"
+    },
+    "cloze": {
+      "sentence": "We’re playing ‘___’ tonight: I beat you, so I’ll stay on court while you make room for the next challenger.",
+      "translation": "我們今晚採「贏家留下續打」：我贏了，所以我留在場上，你把位置讓給下一位挑戰者。",
+      "reason": "both players rotate out（兩人都下場換人）：贏家明確留下，不是雙方都退場；loser plays next（輸家接著打）：輸的人要讓出位置，不是接著打；next two play each other（由下一組兩人交手）：下一位對上留場的贏家，不是由兩位新人交手。"
+    },
+    "other": [
+      [
+        "both players rotate out",
+        "兩人都下場換人"
+      ],
+      [
+        "loser plays next",
+        "輸家接著打"
+      ],
+      [
+        "next two play each other",
+        "由下一組兩人交手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "make-it-take-it-20261221-0100",
+    "senseId": "make it take it:scorer-keeps-possession",
+    "meaning": {
+      "sentence": "In this pickup game, ‘___’ meant that after Leo’s layup, his side still had the ball for the next possession.",
+      "translation": "這場臨時揪的籃球賽採「進球方繼續持球」：里歐上籃得分後，下一波還是他那隊進攻。",
+      "reason": "switch after a basket（進球後換邊持球）：里歐那隊進球後還是他們進攻；alternate every possession（每波球權輪流）：同一隊連續兩波進攻；replay the possession（重打這波進攻）：上籃算分，接著打的是新的一波。"
+    },
+    "cloze": {
+      "sentence": "‘___,’ Maya reminded us. ‘They just hit a jumper, so they get the ball again. We’re still on defense.’",
+      "translation": "瑪雅提醒我們：「進球方繼續持球。他們剛跳投得分，所以球還是他們的；我們繼續守。」",
+      "reason": "switch after a basket（進球後換邊持球）：投進的那隊沒有交出球權；alternate every possession（每波球權輪流）：對方這波還是進攻方，球權並未輪替；replay the possession（重打這波進攻）：跳投已經得分，不是取消重打。"
+    },
+    "other": [
+      [
+        "switch after a basket",
+        "進球後換邊持球"
+      ],
+      [
+        "alternate every possession",
+        "每波球權輪流"
+      ],
+      [
+        "replay the possession",
+        "重打這波進攻"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "call-a-let-20261221-0100",
+    "senseId": "call a let:signal-point-must-be-replayed",
+    "meaning": {
+      "sentence": "The tennis official chose to ___ when the overhead lights briefly went out halfway through a rally. Neither player got the point, and they played it again.",
+      "translation": "網球對打到一半，場上的燈突然熄了一下。裁判宣布這一分重打，兩人都沒有得分。",
+      "reason": "award the point（判一方得分）：這次沒有人得分；confirm the score（確認比分）：裁判決定這分要重打，不是只核對比分；end the match（結束比賽）：球員還要重新打這一分。"
+    },
+    "cloze": {
+      "sentence": "A loose towel blew onto the court in the middle of a rally. ‘I’ll ___,’ the official said. ‘Same score. Play that point again.’",
+      "translation": "對打到一半，有條毛巾被風吹進球場。裁判說：「這球重打。比分照舊，那一分再來一次。」",
+      "reason": "award the point（判一方得分）：裁判明說分數維持不變；confirm the score（確認比分）：裁判不只說明原比分，還要球員重打；end the match（結束比賽）：裁判叫球員再打這一分，並未結束比賽。"
+    },
+    "other": [
+      [
+        "award the point",
+        "判一方得分"
+      ],
+      [
+        "confirm the score",
+        "確認比分"
+      ],
+      [
+        "end the match",
+        "結束比賽"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "dead-rubber-20261221-0100",
+    "senseId": "dead rubber:match-cannot-change-overall-result",
+    "meaning": {
+      "sentence": "Even if the Bears lost the last match, they would still win the series. That made the last match a ___.",
+      "translation": "就算熊隊最後一場輸了，系列賽也還是他們贏，所以這一場是不影響總勝負的比賽。",
+      "reason": "decider（決勝賽）：熊隊已鎖定系列賽勝利，最後一場不決定總勝負；qualifier（資格賽）：談的是同一系列賽的總勝負，並非取得參賽資格；rematch（重賽／再次交手）：線索是最後一場不影響系列賽結果，不是重打之前那場。"
+    },
+    "cloze": {
+      "sentence": "‘It’s a ___,’ the reporter said. ‘The Reds lead the series four matches to one with just this match left. Today’s result can’t change who wins the series.’",
+      "translation": "記者說：「紅隊以四比一領先，只剩最後一場。這場無論誰贏，都不會改變整個系列賽的勝負。」",
+      "reason": "decider（決勝賽）：紅隊已確定贏得系列賽，這場不會決定系列賽勝負；qualifier（資格賽）：這場屬於已定勝負的系列賽，沒提到爭取資格；rematch（重賽／再次交手）：記者談的是總勝負已定，不是為了重打一場比賽。"
+    },
+    "other": [
+      [
+        "decider",
+        "決勝賽"
+      ],
+      [
+        "qualifier",
+        "資格賽"
+      ],
+      [
+        "rematch",
+        "重賽／再次交手"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "reps-in-reserve-20261221-0100",
+    "senseId": "reps in reserve:estimated-unperformed-repetitions",
+    "meaning": {
+      "sentence": "At the end of her set, Bea thought she could have done two more but hadn’t. She was estimating her ___.",
+      "translation": "碧亞做完一組動作，覺得自己原本還能再多做兩下。她在估計這組還能多做的次數。",
+      "reason": "completed repetitions（完成次數）：估的是還能多做的兩下，不是已做完幾下；rest intervals（休息間隔）：估的是次數，而不是休息多久；sets remaining（剩餘組數）：這裡的兩下指單次動作，不是兩組。"
+    },
+    "cloze": {
+      "sentence": "The training log asked for ___. Jay entered ‘one’ because he judged he could still have done one more repetition when he stopped.",
+      "translation": "訓練紀錄要填的是剩餘可做次數。傑填了「一次」，因為他估計自己停下來時還能多做一下。",
+      "reason": "completed repetitions（完成次數）：填的是停下後本來還能做的次數，不是已完成的次數；rest intervals（休息間隔）：一代表多做一次，不是休息時間；sets remaining（剩餘組數）：傑說的是多做一下，不是還有一整組。"
+    },
+    "other": [
+      [
+        "completed repetitions",
+        "完成次數"
+      ],
+      [
+        "rest intervals",
+        "休息間隔"
+      ],
+      [
+        "sets remaining",
+        "剩餘組數"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  },
+  {
+    "id": "leave-something-in-the-tank-20261221-0100",
+    "senseId": "leave something in the tank:keep-some-energy-in-reserve",
+    "meaning": {
+      "sentence": "There were no more rehearsals before the evening show, and Omar didn’t want to end this one exhausted. He meant to ___.",
+      "translation": "晚上演出前沒有其他排練了，歐瑪不想這場排完就筋疲力盡。他打算留點體力。",
+      "reason": "give it everything（用盡全力）：歐瑪想留些力氣給晚上的演出；skip the warm-up（跳過暖身）：他在談怎麼分配力氣，沒有提到省略暖身；stop right there（當場停下）：他想排完這場還有體力，不是當場停下。"
+    },
+    "cloze": {
+      "sentence": "For the closing song, I want to ___ during the earlier numbers. I don’t want to give everything I have in the first few minutes.",
+      "translation": "為了唱最後一首歌，我想在前面幾首先留點體力，不想一開場幾分鐘就把力氣用光。",
+      "reason": "give it everything（用盡全力）：說話的人明確不想在前幾分鐘用盡全力；skip the warm-up（跳過暖身）：前面幾首歌仍要演出，不是在談跳過暖身；stop right there（當場停下）：他要繼續唱到最後一首，沒打算現在停。"
+    },
+    "other": [
+      [
+        "give it everything",
+        "用盡全力"
+      ],
+      [
+        "skip the warm-up",
+        "跳過暖身"
+      ],
+      [
+        "stop right there",
+        "當場停下"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "92a826f101b60289d1a81430ddd87163c4efc7dd"
+    }
+  }
+]

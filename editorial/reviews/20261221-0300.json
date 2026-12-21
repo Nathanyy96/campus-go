@@ -1,0 +1,270 @@
+{
+  "base": "c7ca5a4acb7dd03bb3e3b8fa013ea78231e6c9d6",
+  "freeze": "2026-12-21T03:00:00Z",
+  "counts": [
+    {
+      "batch": "20261221-0100",
+      "entryCommit": "92a826f101b60289d1a81430ddd87163c4efc7dd",
+      "questionCommit": "f822fa9209bb3a5e37371d8a11adc443177c61a2",
+      "intake": 8,
+      "accepted": 8,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0300-01.json",
+        "editorial/questions/qa-approved-20261221-0300-01.json"
+      ]
+    },
+    {
+      "batch": "20261221-0130",
+      "entryCommit": "a90594d9c7e8fbd8190e9c830b009153451908e9",
+      "questionCommit": "c0e6190a96bcf52b962cd492df5ef73e1f19cfcb",
+      "intake": 7,
+      "accepted": 4,
+      "held": 3,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0300-02.json",
+        "editorial/questions/qa-approved-20261221-0300-02.json"
+      ]
+    },
+    {
+      "batch": "20261221-0200",
+      "entryCommit": "89b24b676e68381b3ab1ed826eb2b17dcb840c54",
+      "questionCommit": "5d2d9efd457fc13fbaadd454118844605bdb5983",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0300-03.json",
+        "editorial/questions/qa-approved-20261221-0300-03.json"
+      ]
+    },
+    {
+      "batch": "20261221-0230",
+      "entryCommit": "ea8f65d04430653f57dd535aafb53ed5ddb87b6d",
+      "questionCommit": "618aeb56a52ee5c294f62c3cfb52305b874ea224",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0300-04.json",
+        "editorial/questions/qa-approved-20261221-0300-04.json"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "work in with someone:alternate-sets-on-shared-equipment",
+      "batch": "20261221-0100",
+      "questionId": "work-in-with-someone-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "同台器材輪流做組，不是先預約或分開使用。"
+    },
+    {
+      "senseId": "shoot around:practice-casual-basketball-shots",
+      "batch": "20261221-0100",
+      "questionId": "shoot-around-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "加上從不同位置投球，排除不分隊、不記分也可能進行的傳球練習。"
+    },
+    {
+      "senseId": "winner stays on:winner-plays-next-challenger",
+      "batch": "20261221-0100",
+      "questionId": "winner-stays-on-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "上一局贏家留場對下一位，非得一分後保留球權；去除原題未建立的決賽情況。"
+    },
+    {
+      "senseId": "make it take it:scorer-keeps-possession",
+      "batch": "20261221-0100",
+      "questionId": "make-it-take-it-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "非正式籃球單次得分後保留球權，非整局留場或取消得分。"
+    },
+    {
+      "senseId": "call a let:signal-point-must-be-replayed",
+      "batch": "20261221-0100",
+      "questionId": "call-a-let-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對打中斷後該分重打，非服務發球擦網情境，核對 ITF Rules of Tennis 原則，不借用文字。"
+    },
+    {
+      "senseId": "dead rubber:match-cannot-change-overall-result",
+      "batch": "20261221-0100",
+      "questionId": "dead-rubber-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "單場結果不改變已確定的系列賽勝負，非決勝、資格或重賽。"
+    },
+    {
+      "senseId": "reps in reserve:estimated-unperformed-repetitions",
+      "batch": "20261221-0100",
+      "questionId": "reps-in-reserve-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "每組結束時估計未做的額外次數，非整組數或時長；改成組末而非含混的最後一次舉起。"
+    },
+    {
+      "senseId": "leave something in the tank:keep-some-energy-in-reserve",
+      "batch": "20261221-0100",
+      "questionId": "leave-something-in-the-tank-20261221-0100",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "刻意保留體力，非立刻停止、跳過暖身或用盡力氣。"
+    },
+    {
+      "senseId": "don't let me keep you:politely-release-someone-to-leave",
+      "batch": "20261221-0130",
+      "questionId": "dont-let-me-keep-you-20261221-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "禮貌讓對方去忙或離開；不等於挽留、同行或追加請託。和 let you get back to it 比較時，查舊題是否已明確教相同結束談話的功能，不僅共用情境。"
+    },
+    {
+      "senseId": "make a move:leave-after-being-somewhere",
+      "batch": "20261221-0130",
+      "questionId": "make-a-move-20261221-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "英式口語告辭，尤其是該起身走了；head out 雖然也可指離開，但要看舊詞是否已教告辭套語，不只比動作。"
+    },
+    {
+      "senseId": "who am i kidding:admit-my-claim-is-unrealistic",
+      "batch": "20261221-0130",
+      "questionId": "who-am-i-kidding-20261221-0130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "暫緩：詞義和例句可成立，但正式畫面直接顯示 canonical word 可能把 I 顯示為 i。等待官方顯示驗證，不改小寫 ID。"
+    },
+    {
+      "senseId": "what came over me:ask-about-unusual-impulse",
+      "batch": "20261221-0130",
+      "questionId": "what-came-over-me-20261221-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "事後對自己反常舉動感到不解；填空改成選餐廳，避免和自願先做的例句太近。"
+    },
+    {
+      "senseId": "it's not like you to:behavior-unusual-for-person",
+      "batch": "20261221-0130",
+      "questionId": "its-not-like-you-to-20261221-0130",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "對照平常不會做的事，並非說對方答應、建議去做，或指一向如此。"
+    },
+    {
+      "senseId": "much as i'd like to:polite-wish-contrasted-with-obstacle",
+      "batch": "20261221-0130",
+      "questionId": "much-as-id-like-to-20261221-0130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "暫緩：正式畫面直接顯示 canonical word 可能把 I'd 顯示為 i'd。另查舊 as much as I'd like to 是否已教同樣的讓步句型。"
+    },
+    {
+      "senseId": "not if i can help it:intend-to-prevent-occurrence",
+      "batch": "20261221-0130",
+      "questionId": "not-if-i-can-help-it-20261221-0130",
+      "status": "hold",
+      "editorial": "held",
+      "reason": "暫緩：正式畫面可能把 I 顯示為 i；此片語表明會盡力阻止，不保證結果。和 not on my watch 的語氣／監督責任有別，仍要比對實際舊教學。"
+    },
+    {
+      "senseId": "come unstitched:sewn-join-opens",
+      "batch": "20261221-0200",
+      "questionId": "come-unstitched-20261221-0200",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留字義、級別、原始題號及三個干擾選項。範例改為明確由人把重物放入口袋；試穿與布旗兩題明示縫線先鬆脫、布料完整，和布邊散線、布面撕裂、洗後縮水分開。既有 come apart at the seams 講計畫或組織瓦解；褲臀／腋下縫例提到接縫，但不教此動詞片語。"
+    },
+    {
+      "senseId": "go mealy:develop-grainy-dry-texture",
+      "batch": "20261221-0230",
+      "questionId": "go-mealy-20261221-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "凸顯果肉變乾、有粉感而非濕爛或變甜。午餐盒的桃子和水果盤擱了幾天的蘋果分開，不複述詞庫的梨子例句。"
+    },
+    {
+      "senseId": "have a bite to it:slightly-firm-when-chewed",
+      "batch": "20261221-0230",
+      "questionId": "have-a-bite-to-it-20261221-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "用可咀嚼的單數食物表達口感，與味道辛辣、酸澀或砂粒感分開。蓮藕例句不重複既有 al dente 的麵類語境，也不複述參考食譜。 短例句改為四季豆，不用麵條重複示範，讓與 al dente 的差別更清楚。"
+    },
+    {
+      "senseId": "turn to mush:become-soft-and-pulpy",
+      "batch": "20261221-0230",
+      "questionId": "turn-to-mush-20261221-0230",
+      "status": "accept",
+      "editorial": "amended",
+      "reason": "保留食物及濕紙兩個自然語境，限於失去形狀而成濕軟的一團，不等同稍微柔軟；調整繁中翻譯與語域。"
+    }
+  ],
+  "upstreamDeferred": [],
+  "dedupSnapshot": {
+    "captureUtc": "2026-12-21T03:01:35Z",
+    "strictCutoffUtc": "2026-12-21T03:00:00Z",
+    "refs": 1235,
+    "orderedRefSha256": "9adaadffd51f71a0b728d28d273e9416fc5aa326b562123ce26dd6f0163c554f",
+    "priorApprovedPacks": 812,
+    "pinnedBanks": 6
+  },
+  "intake": 19,
+  "accepted": 16,
+  "hold": 3,
+  "amended": 16,
+  "tiers": {
+    "intermediate": 10,
+    "advanced": 5,
+    "beginner": 1
+  },
+  "lexicalCrossChecks": [
+    {
+      "scope": "Q0100 Dec21",
+      "references": [
+        "https://employeewellness.appstate.edu/media/69/download?inline=#page=1",
+        "https://www.tabletennisengland.co.uk/loop/games-and-competitions/",
+        "https://ygametime.s3.amazonaws.com/wp-content/uploads/2024/03/3-v-3-Basketball-Mini-Madness-Rules.pdf#page=1",
+        "https://www.itftennis.com/media/15607/wta-2026-rulebook.pdf#page=537",
+        "https://pubmed.ncbi.nlm.nih.gov/27531969/"
+      ],
+      "use": "First-party sports, gym, and primary paper attest the meanings only. Answering content and bilingual examples are original."
+    },
+    {
+      "scope": "Q0130 Dec21",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/make-a-move",
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/let",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/help_1"
+      ],
+      "use": "Lexical register confirmation only, no definitions or text reused. Canonical lowercase and public pronoun display proof are tracked separately."
+    },
+    {
+      "scope": "Q0200 Dec21",
+      "references": [
+        "https://www.collinsdictionary.com/dictionary/english/to-come-unstitched",
+        "https://dictionary.cambridge.org/dictionary/english/fray"
+      ],
+      "use": "Attests expression and contrast only; everything in the teaching material is original."
+    },
+    {
+      "scope": "Q0230 Dec21",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/mealy",
+        "https://dictionary.cambridge.org/dictionary/english/mush",
+        "https://sprigandvine.in/barley-salad-rainbow-chard/"
+      ],
+      "use": "Attests the texture meanings only. No definition, recipe instruction or example copied; cloze with lotus root to avoid overlapping the reference context."
+    }
+  ],
+  "totals": {
+    "senses": 26731,
+    "heads": 23608,
+    "questions": 53950
+  }
+}
