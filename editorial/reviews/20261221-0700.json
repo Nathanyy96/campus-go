@@ -1,0 +1,107 @@
+{
+  "base": "078926a8c6a24e824050a3ead563d49e299e8c1e",
+  "freeze": "2026-12-21T07:00:36Z",
+  "counts": [
+    {
+      "batch": "20261221-0500",
+      "entryCommit": "4e88ad7add918043335643bfa73757a21342514d",
+      "questionCommit": "bde989fa5a39e69360c29a7b556760c2cba8b906",
+      "intake": 2,
+      "accepted": 2,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0700-0500.json",
+        "editorial/questions/qa-approved-20261221-0700-0500.json"
+      ]
+    },
+    {
+      "batch": "20261221-0530",
+      "entryCommit": "8ab6ea1750ba68378e7ddf639dd464c6995cf5b9",
+      "questionCommit": "3e7c4c62ab0929aae15abdf6547e86203c8d536e",
+      "intake": 1,
+      "accepted": 1,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0700-0530.json",
+        "editorial/questions/qa-approved-20261221-0700-0530.json"
+      ]
+    },
+    {
+      "batch": "20261221-0600",
+      "entryCommit": "4f76578586e772ce4b0ab567300aa7257f9b673c",
+      "questionCommit": "26af25b6da4a5268138296d034a09d66ea0468f4",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0700-0600.json",
+        "editorial/questions/qa-approved-20261221-0700-0600.json"
+      ]
+    },
+    {
+      "batch": "20261221-0630",
+      "entryCommit": "c0c5979f30e1ad1216df53350069057bb58a2aeb",
+      "questionCommit": "618d59b046881d96de0371662794f2a686160ca0",
+      "intake": 3,
+      "accepted": 3,
+      "held": 0,
+      "files": [
+        "editorial/entries/qa-approved-20261221-0700-0630.json",
+        "editorial/questions/qa-approved-20261221-0700-0630.json"
+      ]
+    }
+  ],
+  "oldModes": 53962,
+  "newModes": 53980,
+  "approved": 9,
+  "held": 0,
+  "rawRefs": 1251,
+  "rawDigest": "3d594b6cab918349307fa219afa5ef9e3bb7c365e228127177b971bf611b41f1",
+  "decisions": [
+    {
+      "senseId": "potter around:do-small-things-unhurriedly",
+      "status": "approved_unchanged",
+      "reason": "悠閒做各種小事，區別趕工、靜坐或埋頭一件事。"
+    },
+    {
+      "senseId": "give something the once-over:look-something-over-quickly",
+      "status": "approved_amended",
+      "reason": "自然填入泛指 something，粗看外觀不同於修理、清潔或全面檢查。"
+    },
+    {
+      "senseId": "it's a small world:surprise-at-an-unexpected-connection",
+      "status": "approved_unchanged",
+      "reason": "巧遇舊識或發現共同認識的人，非等待已久或估計成功率。"
+    },
+    {
+      "senseId": "seeing is believing:seeing-directly-makes-a-claim-believable",
+      "status": "approved_amended",
+      "reason": "親眼看過才相信，非謹慎、練習或提早行動；修正台灣口語。"
+    },
+    {
+      "senseId": "no thanks to:success-without-credit-to-someone",
+      "status": "approved_unchanged",
+      "reason": "成果與無援助甚至勸退者無關，非對方協助、監督或要求。"
+    },
+    {
+      "senseId": "to that effect:with-that-meaning",
+      "status": "approved_unchanged",
+      "reason": "傳達大意或同一決議，非誤傳、玩笑或換題。"
+    },
+    {
+      "senseId": "there you have it:present-a-completed-result",
+      "status": "approved_unchanged",
+      "reason": "展示完成的成果，非剛開始、等待或要求帶走。"
+    },
+    {
+      "senseId": "that's a big if:condition-is-far-from-certain",
+      "status": "approved_amended",
+      "reason": "必要條件可能但未定，非不可能、已解決或無關；清理多餘空格。"
+    },
+    {
+      "senseId": "with bells on:enthusiastically-turn-up",
+      "status": "approved_amended",
+      "reason": "欣然答應出席；長例句不加原文沒有的表情或情緒。"
+    }
+  ]
+}
