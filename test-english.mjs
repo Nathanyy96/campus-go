@@ -14,7 +14,11 @@ const qa1700Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/2026
 const qa1700Ids=new Set(qa1700Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
 const qa1900Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1900.json',import.meta.url)));
 const qa1900Ids=new Set(qa1900Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
-const wordsBeforeQA1900=currentWords.filter(row=>!qa1900Ids.has(senseKey(row)));
+const qa2100Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-2100.json',import.meta.url)));
+const qa2100Ids=new Set(qa2100Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
+const wordsBeforeQA2100=currentWords.filter(row=>!qa2100Ids.has(senseKey(row)));
+const beforeQA2100Count=wordsBeforeQA2100.reduce((n,row)=>n+2*contexts(row).length,0);
+const wordsBeforeQA1900=wordsBeforeQA2100.filter(row=>!qa1900Ids.has(senseKey(row)));
 const beforeQA1900Count=wordsBeforeQA1900.reduce((n,row)=>n+2*contexts(row).length,0);
 const wordsBeforeQA1700=wordsBeforeQA1900.filter(row=>!qa1700Ids.has(senseKey(row)));
 const beforeQA1700Count=wordsBeforeQA1700.reduce((n,row)=>n+2*contexts(row).length,0);
@@ -4890,7 +4894,7 @@ test('QA1700 新增 40 義 80 題，保留舊題並隔離 lay out 音樂義',asy
 });
 
 test('QA1900 新增 23 義 46 題，保留既有內容並隔離四個重疊片語',async()=>{
-  assert.equal(currentQuestionCount,54320);
+  assert.equal(beforeQA2100Count,54320);
   assert.equal(beforeQA1900Count,54274);
   assert.equal(qa1900Ids.size,23);
   const all=new Map(currentWords.map(w=>[senseKey(w),w]));
@@ -4915,4 +4919,30 @@ test('QA1900 新增 23 義 46 題，保留既有內容並隔離四個重疊片�
   assert.deepEqual(seen,qa1900Ids);
   for(const id of qa1900Manifest.upstreamDeferred)assert(!all.has(id));
   assert(all.has('is this seat taken:ask-seat-availability'));
+});
+
+test('QA2100 保留 54,320 題，只新增個別審核通過的詞義與雙題型',()=>{
+  assert.equal(beforeQA2100Count,54320);
+  assert.equal(qa2100Manifest.decisions.length,50);
+  assert.equal(qa2100Ids.size,34);
+  assert.equal(currentQuestionCount,54388);
+  const lookup=new Map(currentWords.map(row=>[senseKey(row),row]));
+  for(const d of qa2100Manifest.decisions){
+    const row=lookup.get(d.senseId);
+    if(d.status==='hold'){assert.equal(row,undefined,d.senseId);continue;}
+    assert.ok(row,d.senseId);
+    assert.equal(row.studyExamples.length,2,d.senseId);
+    assert.equal(contexts(row).length,1,d.senseId);
+    for(const mode of ['meaning','cloze']){
+      const quiz=contexts(row)[0].quiz[mode];
+      const choices=choicesFor(row,mode,contexts(row)[0]);
+      assert.equal(choices.length,4,d.senseId);
+      assert.equal(new Set(choices.map(x=>x[mode==='meaning'?1:0])).size,4,d.senseId);
+      assert.equal(choices.filter(x=>x[0]===row.word).length,1,d.senseId);
+      assert.equal(quiz.sentence.split('___').length,2,d.senseId);
+      const wrong=choices.filter(x=>x[0]!==row.word);
+      assert.equal(wrong.length,3,d.senseId);
+      for(const [en,zh] of wrong) assert.equal(quiz.reason.split(en+'（'+zh+'）：').length,2,d.senseId);
+    }
+  }
 });

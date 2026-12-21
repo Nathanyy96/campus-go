@@ -1,0 +1,375 @@
+{
+  "base": "c47389302b19dae2043090906c5aa803a11c7ab4",
+  "freezeSlot": "2026-12-21T21:00:00Z",
+  "counts": [
+    {
+      "slot": "1900",
+      "questionsSnapshot": {
+        "sha": "ae4e2d285fd80490c9fb4a3389bdb18f73d7084d",
+        "blob": "015b7a22300e69b5a3265b124715782aadc0a61a",
+        "sha256": "80f27f95a7770ae5db0e1e28e8485edcacb511dafa1b1693bd9d21c064fa17bf"
+      },
+      "entriesSnapshot": {
+        "sha": "4a637b443c3801f6dbd70585f40520b317fc828c",
+        "blob": "062edf925fb07aaf137264cdf830706a16df8890",
+        "sha256": "969560b515c83ec97d53f19f972f0d134bfe8d80805d50ddf7cb93214e96d6cb"
+      },
+      "files": [
+        "editorial/entries/20261221-1844.json",
+        "editorial/questions/20261221-1900.json"
+      ],
+      "eligible": 11,
+      "accepted": 8
+    },
+    {
+      "slot": "1930",
+      "questionsSnapshot": {
+        "sha": "ec51ff00b4d687d7efb7e3119a8195a035f7f93e",
+        "blob": "8fb8ec1fc36818630129dcf289fe14e87db296f7",
+        "sha256": "e30b556bf1c75cf872faa1ae1c81b3cd2a83b597510bb8714c0dcea88c88cc8a"
+      },
+      "entriesSnapshot": {
+        "sha": "30720114af9ca9abd2e4fd18ec4e971cda935115",
+        "blob": "7193f2559d4b6dd0ff3d155271095c2f20a40461",
+        "sha256": "a42026f13e1a4cf5325a1eecefbbd3fba0f67fd01fdf2a20a4ba0c5f1df078d6"
+      },
+      "files": [
+        "editorial/entries/20261221-1914.json",
+        "editorial/questions/20261221-1930.json"
+      ],
+      "eligible": 11,
+      "accepted": 4
+    },
+    {
+      "slot": "2000",
+      "questionsSnapshot": {
+        "sha": "d548baa1115a96ab15a3d7377c51c1d5e793ad1d",
+        "blob": "a744725d65ff0a553e41e1da00a0b24e84e09888",
+        "sha256": "99e652b0471528fea7d21fb612c482c90cd6e90607ce6839f6315ca5fe0647fd"
+      },
+      "entriesSnapshot": {
+        "sha": "7ef2e6092c051cbd49302daffea1288c9a19fad8",
+        "blob": "e4c67807428bd4b459bd9bfd6b124e2573f11227",
+        "sha256": "71b7da7a7bd0a40e53fd272da78aa860f6e0bf4f2577da2745746a5917f420c2"
+      },
+      "files": [
+        "editorial/entries/20261221-1944.json",
+        "editorial/questions/20261221-2000.json"
+      ],
+      "eligible": 10,
+      "accepted": 8
+    },
+    {
+      "slot": "2030",
+      "questionsSnapshot": {
+        "sha": "64af52f984b8c14255a19600592134665dcb2156",
+        "blob": "b6416c171ce178488ccf96a030969560a723839a",
+        "sha256": "f16f45a92eccfdd0631df209447da5fab57cfe571cc1a3fd100520922c42e3cd"
+      },
+      "entriesSnapshot": {
+        "sha": "f7c3f9defd0fb765b19117f243b3c6c71f0b7514",
+        "blob": "b64af37049ff18e2af525e6268bb885922ea2ebb",
+        "sha256": "3fb8d3d4cc455a644fe26779f9b1f72f6254ea9840e6fda9eb34ba1a5b6ae231"
+      },
+      "files": [
+        "editorial/entries/20261221-2014.json",
+        "editorial/questions/20261221-2030.json"
+      ],
+      "eligible": 18,
+      "accepted": 14
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "all ages welcome:invite-attendees-of-any-age",
+      "status": "approved_amended",
+      "reason": "Explicitly welcome both child and older adult; no age-specific limits.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "go on in:encourage-someone-to-enter",
+      "status": "approved_amended",
+      "reason": "Invites entering through the present door now, not waiting or routing elsewhere.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "move one seat over:shift-to-the-next-seat",
+      "status": "hold",
+      "reason": "Productive move NUMBER seats over construction. Use this as a collocation example rather than standalone lexical coverage."
+    },
+    {
+      "senseId": "come out for an encore:return-to-the-stage-for-an-extra-performance",
+      "status": "approved_amended",
+      "reason": "Both performers return after the programmed finale, not to begin or sign items.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "hold the curtain:delay-the-start-of-a-stage-show",
+      "status": "approved_amended",
+      "reason": "Theater timing term: delay start without cutting the program; physical curtain isn't required.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "i can hear you fine:reassure-someone-their-voice-is-audible",
+      "status": "approved_amended",
+      "reason": "Fine denotes sufficiently clear audibility, not level too low or dropout."
+    },
+    {
+      "senseId": "that's my cue:notice-it-is-time-to-act",
+      "status": "approved_amended",
+      "reason": "External cue signals the speaker's own next action, not waiting or another person's turn."
+    },
+    {
+      "senseId": "catch the tail end of:happen-to-see-only-the-last-part",
+      "status": "hold",
+      "reason": "Existing playable catch the end already teaches the same late-arrival construction. Tail end can enrich examples without a separate head."
+    },
+    {
+      "senseId": "win the crowd over:gain-an-audiences-support",
+      "status": "hold",
+      "reason": "Productive win + audience as object + over; no distinct meaning from ordinary win over. Hold as a redundant standalone phrase, especially if win over is already taught."
+    },
+    {
+      "senseId": "a smattering of applause:a-little-scattered-clapping",
+      "status": "approved_amended",
+      "reason": "Scattered claps are distinct from widespread applause, silence and sustained cheers."
+    },
+    {
+      "senseId": "let the moment breathe:allow-a-pause-so-a-moment-has-its-full-effect",
+      "status": "approved_amended",
+      "reason": "Deliberate pause for effect, not silence forever or repetition.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "one per household:one-per-household-everyday-coordination",
+      "status": "approved_amended",
+      "reason": "Distribution is per household, not head count or building; residents sharing a household need not be relatives."
+    },
+    {
+      "senseId": "we've got you down for:weve-got-you-down-for-everyday-coordination",
+      "status": "hold",
+      "reason": "Pronoun/tense instance of get/put someone down for a slot; retain as example, not separate head."
+    },
+    {
+      "senseId": "that gives me a window:that-gives-me-a-window-everyday-coordination",
+      "status": "hold",
+      "reason": "Productive give + person + a window; meaning resides in window = opportunity/time slot, without a distinct whole-phrase sense."
+    },
+    {
+      "senseId": "leave yourself an out:leave-yourself-an-out-everyday-coordination",
+      "status": "approved_amended",
+      "reason": "Retaining an exit option is neither making a binding promise nor withdrawing now.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "blanket approval:authorization-covering-a-whole-category",
+      "status": "approved_amended",
+      "reason": "Whole-category advance authorization versus individual approval, ban or hold."
+    },
+    {
+      "senseId": "lay out the pages in spreads:lay-out-the-pages-in-spreads-craft-production",
+      "status": "hold",
+      "reason": "Two independent meanings, lay out in the typography sense and spread as facing pages. No distinct phrase-level sense; use under either head rather than as new coverage."
+    },
+    {
+      "senseId": "allow for a little play:allow-for-a-little-play-craft-production",
+      "status": "hold",
+      "reason": "Meaning resides in the mechanical noun play (small freedom of motion), not allow for a little; teach under grouped play if unrepresented, not this compositional wrapper."
+    },
+    {
+      "senseId": "slot into place:slot-into-place-craft-production",
+      "status": "hold",
+      "reason": "Mechanism already covered by physical slot and slide it into place; current examples do not teach a distinct sense."
+    },
+    {
+      "senseId": "leave the seam exposed:leave-the-seam-exposed-craft-production",
+      "status": "hold",
+      "reason": "Transparent leave + noun + exposed; no special seam sense or lexicalized construction."
+    },
+    {
+      "senseId": "fold back on itself:fold-back-on-itself-craft-production",
+      "status": "approved_amended",
+      "reason": "Fold back onto the same material, not separate, flat or rolled; compare exact prior reflexive and fold back senses."
+    },
+    {
+      "senseId": "leave enough overhang:leave-enough-overhang-craft-production",
+      "status": "hold",
+      "reason": "The teachable word is overhang, not the ordinary leave enough + noun. Use as an example under overhang."
+    },
+    {
+      "senseId": "come right up:come-right-upstairs-immediately",
+      "status": "approved_amended",
+      "reason": "Directional come toward speaker upstairs, not service readiness; includes immediate invitation and promise."
+    },
+    {
+      "senseId": "be in and out:come-and-go-repeatedly",
+      "status": "approved_amended",
+      "reason": "Repeated exits and returns rather than sustained absence/presence.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "keep odd hours:keep-an-unusual-schedule",
+      "status": "approved_amended",
+      "reason": "Unusual shifts rather than attention to clock; irregularity nonessential."
+    },
+    {
+      "senseId": "be back before dark:return-before-nightfall",
+      "status": "hold",
+      "reason": "Transparent return + before dark template; suitable as an example rather than a separate headword."
+    },
+    {
+      "senseId": "on one's own recognizance:release-on-a-personal-promise-without-posting-security",
+      "status": "hold",
+      "reason": "Hold for jurisdiction-specific terminology and for neutral glossary quote that does not invite overgeneralizing bail/security rules; no authoritative validation in this review."
+    },
+    {
+      "senseId": "close of play:british-end-of-the-working-day",
+      "status": "approved_unchanged",
+      "reason": "End of local working day, not week/start/lunch."
+    },
+    {
+      "senseId": "under one's own steam:without-using-outside-help",
+      "status": "approved_amended",
+      "reason": "Reach destination by own effort, not aid or expense. Avoid claiming a flat tire belongs to someone on foot.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "are you expecting someone:ask-if-a-visitor-is-expected",
+      "status": "approved_amended",
+      "reason": "Expected visitor, not imminent departure or search."
+    },
+    {
+      "senseId": "what brings you by:ask-the-purpose-of-an-informal-visit",
+      "status": "approved_amended",
+      "reason": "Asks reason for visit now, not departure, clock or dismissal."
+    },
+    {
+      "senseId": "keyed alike:multiple-locks-open-with-the-same-key",
+      "status": "approved_unchanged",
+      "reason": "Ordinary same key by matching locks, not distinct keys or a security bypass."
+    },
+    {
+      "senseId": "the other way up:reverse-top-and-bottom",
+      "status": "approved_amended",
+      "reason": "Upper and lower ends switch, not front/back or merely tilt.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "watch your fingers:warn-keep-fingers-clear",
+      "status": "approved_amended",
+      "reason": "Warn about fingers specifically, not head, footing or breath.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "get a good grip on:take-a-firm-physical-hold",
+      "status": "hold",
+      "reason": "Existing grip includes the literal sense ‘緊握；抓牢’. With a good grip is useful collocation, not a separate sense to count."
+    },
+    {
+      "senseId": "leave room to maneuver:leave-space-to-turn-or-reposition",
+      "status": "approved_amended",
+      "reason": "Physical room for turning/moving, not abstract wiggle room here; materials mentioned consistently.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "stand something on end:place-long-object-upright-on-its-end",
+      "status": "approved_unchanged",
+      "reason": "Object supported upright on one end, not simply facing sideways or hanging."
+    },
+    {
+      "senseId": "a quarter turn:rotation-of-ninety-degrees",
+      "status": "approved_unchanged",
+      "reason": "90-degree rotation as illustrated vs 45°, 180°, and 360°."
+    },
+    {
+      "senseId": "sight along:look-along-a-straight-line-to-check-alignment",
+      "status": "approved_unchanged",
+      "reason": "Along an edge, not across, measuring or marking."
+    },
+    {
+      "senseId": "snug up against:closely-against-without-a-gap",
+      "status": "hold",
+      "reason": "Existing fit snugly and snug fit cover the supplied no-gap contexts. Save against as a pattern under snug rather than a duplicate illustration."
+    },
+    {
+      "senseId": "bind in the track:get-stuck-in-sliding-track",
+      "status": "hold",
+      "reason": "Mechanical bind is the teachable sense (moving parts catch/jam); the track complement is ordinary and does not justify a separate head."
+    },
+    {
+      "senseId": "break the edge:take-off-a-small-amount-to-dull-a-sharp-edge",
+      "status": "approved_unchanged",
+      "reason": "Remove slight sharp edge without changing overall flat face."
+    },
+    {
+      "senseId": "back out a screw:turn-a-screw-outwards-to-loosen-or-remove",
+      "status": "hold",
+      "reason": "Mechanical back out is distinct from withdrawal, but it belongs under the existing headword back out as a new sense with compatibility tests, not a new head for every object."
+    },
+    {
+      "senseId": "toe in:angle-fronts-inward",
+      "status": "approved_amended",
+      "reason": "Front faces toe inward rather than tilt upward, face outward or remain parallel.",
+      "rootLanguageEdit": true
+    },
+    {
+      "senseId": "rack out of square:distort-sideways-away-from-square",
+      "status": "approved_amended",
+      "reason": "Shear distortion from square without whole-frame tip or break; diagnose by stated angular change, not diagonal inequality alone."
+    },
+    {
+      "senseId": "edge clearance:gap-available-next-to-the-edge",
+      "status": "approved_unchanged",
+      "reason": "Small component-to-frame gap, not thickness, whole opening or roughness."
+    },
+    {
+      "senseId": "line of action:imaginary-line-along-a-force-through-its-application-point",
+      "status": "approved_unchanged",
+      "reason": "Line through point and in force direction distinct from motion path and axis; lever arm is perpendicular distance to line in planar example."
+    },
+    {
+      "senseId": "bed in:settle-into-fit-with-use",
+      "status": "approved_unchanged",
+      "reason": "Parts settle with use, not wear out, be removed or loosen."
+    },
+    {
+      "senseId": "keep it level:hold-something-horizontal",
+      "status": "approved_amended",
+      "reason": "Maintain horizontal, not vertical, tilt or shaking."
+    },
+    {
+      "senseId": "wiggle room:margin-for-adjustment",
+      "status": "approved_amended",
+      "reason": "Margin for time or budget change, not specifically literal turning space; compare prior wiggle room and same abstract leave room to maneuver.",
+      "rootLanguageEdit": true
+    }
+  ],
+  "totals": {
+    "eligibleSenses": 50,
+    "acceptedSenses": 34,
+    "amendedSenses": 25,
+    "unchangedSenses": 9,
+    "heldSenses": 16,
+    "examples": 68,
+    "questions": 68,
+    "contextualWrongReasons": 204,
+    "bands": {
+      "beginner": 11,
+      "intermediate": 9,
+      "advanced": 14
+    },
+    "acceptedSourceRows": 0,
+    "oldModes": 54320,
+    "totalModes": 54388
+  },
+  "pending": {
+    "entriesSnapshot": {
+      "sha": "a255f57e451bbed61efca4dd1315fd0f031d7186",
+      "blob": "aa294fef0d420bea14def46fbb730e2973fd132d",
+      "sha256": "e5bfd9584171ecdfa33d19eb1796d592c7ddd7636a2327c7e953e4c023f2982a"
+    },
+    "senses": 17,
+    "reason": "No paired question candidate before strict freeze."
+  },
+  "reviewScope": "Every eligible sense and both modes; Taiwanese naturalness, uniqueness, context, stable IDs/choices and original provenance. No live change or claim of similarity exclusion across the entire Internet."
+}
