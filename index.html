@@ -115,7 +115,7 @@ const app=document.querySelector('#app'),nav=document.querySelector('#nav');
 const optionsLevels=(selection=level)=>['全部級別',...levels].map((l,i)=>'<option value="'+i+'" '+(selection===i?'selected':'')+'>'+l+'</option>').join('');
 const isExpression=w=>!!w.kind&&w.kind!=='word';
 const groupKey=text=>text.normalize('NFKC').replace(/[’‘]/g,"'").trim().replace(/\s+/g,' ').toLowerCase();
-const spellingVariants=new Map([['under way','underway'],['ad-lib','ad lib']]);
+const spellingVariants=new Map([['under way','underway'],['ad-lib','ad lib'],['check-up','checkup'],['inter-rater agreement','interrater agreement']]);
 const dictionaryKey=word=>{const key=groupKey(word);return spellingVariants.get(key)??key;};
 const dictGroups=new Map();
 for(const w of words){const k=dictionaryKey(w.word);if(!dictGroups.has(k))dictGroups.set(k,[]);dictGroups.get(k).push(w);}
