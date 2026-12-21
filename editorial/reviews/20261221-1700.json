@@ -1,0 +1,307 @@
+{
+  "base": "4ff029b334c099964f816e4d0e2805407ac2eac4",
+  "freezeSlot": "2026-12-21T17:00:00Z",
+  "counts": [
+    {
+      "slot": "1500",
+      "questionsSnapshot": {
+        "sha": "07bcd5de033111139c472206d72fbd69e89fc098",
+        "blob": "323fe718342f70b21d0fb3f3ad3bb9e8a256248c",
+        "sha256": "920e7d4e7a568063a5d807f81b5958d9783582e4dedb823799ae49af06432b00"
+      },
+      "entriesSnapshot": {
+        "sha": "6dcab1ab208d0dc92e82739f3335d4823acecbb4",
+        "blob": "f92120ff5b52173825cfc4315b173fe71c1ae399",
+        "sha256": "3e871066936bf47af68cf7cbdf5e9018fe94edad6fa839862802c3879b670758"
+      },
+      "files": [
+        "editorial/entries/20261221-1444.json",
+        "editorial/questions/20261221-1500.json"
+      ],
+      "eligible": 9,
+      "accepted": 9
+    },
+    {
+      "slot": "1530",
+      "questionsSnapshot": {
+        "sha": "18ce697e22447e13884eec864ce1d5a7f6d4b40b",
+        "blob": "ddc5b99ff31d5076fa7bb25279fb54f789506b5e",
+        "sha256": "bbf737b7fefdbd95326e6fc3075a3538d0eff17d8aedd4997e3a5c32e22452ed"
+      },
+      "entriesSnapshot": {
+        "sha": "4e43252b033e3515f389c5b530bcc6ad516ebfac",
+        "blob": "3c70ce96c55a75fcea7dd1a3d662b0e06e4fe22e",
+        "sha256": "379f0653d93d2023e2f9069793607c28b9336fe8cb7fee5719d3e89f931fc1d6"
+      },
+      "files": [
+        "editorial/entries/20261221-1514.json",
+        "editorial/questions/20261221-1530.json"
+      ],
+      "eligible": 10,
+      "accepted": 10
+    },
+    {
+      "slot": "1600",
+      "questionsSnapshot": {
+        "sha": "0b04f7f009c78e163a4fc008122129146bd09c69",
+        "blob": "8e3218b41850b66b2ebeec3b40717df6c730f33e",
+        "sha256": "49c14352485ac9e746b54bbb6664b30cc0e6be9cde9142557946671a0249927a"
+      },
+      "entriesSnapshot": {
+        "sha": "ec15d04a50788554ff9a78a9a236aa7901e7227a",
+        "blob": "1d854dff917070f54054bfbaa4e601bcd0992540",
+        "sha256": "d08a34a9fa27d214a059967ace14b16853b2c26efbd8483186aad03d425a23a5"
+      },
+      "files": [
+        "editorial/entries/20261221-1544.json",
+        "editorial/questions/20261221-1600.json"
+      ],
+      "eligible": 11,
+      "accepted": 11
+    },
+    {
+      "slot": "1630",
+      "questionsSnapshot": {
+        "sha": "f94d946169db8b30c68fd1c6aa99788228628a39",
+        "blob": "52ef7f516f1ce0d1cb66c119d7d13d8bee6d2d8f",
+        "sha256": "151b27d222299245349c0900654d04687959f072d5d244b5d7229354c4218cb7"
+      },
+      "entriesSnapshot": {
+        "sha": "13bc62fb473eeb091238eb81e59938f969760bad",
+        "blob": "f40c711e5e3417dd9ee7693f83f2e63c8ff33f84",
+        "sha256": "3223d708b7b8c0cad6ac65109e2ff1b10819d67b6c256972353d8699bffbd9c8"
+      },
+      "files": [
+        "editorial/entries/20261221-1614.json",
+        "editorial/questions/20261221-1630.json"
+      ],
+      "eligible": 10,
+      "accepted": 10
+    }
+  ],
+  "eligible": 40,
+  "accepted": 40,
+  "modes": 80,
+  "bilingualExamples": 80,
+  "wrongOptionReasons": 240,
+  "bands": [
+    14,
+    12,
+    14
+  ],
+  "upstreamDeferred": [
+    "lay out:stop-playing-temporarily-in-ensemble"
+  ],
+  "summary": {
+    "amended": 34,
+    "accept": 6
+  },
+  "decisions": [
+    {
+      "senseId": "pop the hood:open-a-car-hood",
+      "status": "amended",
+      "reason": "Direct access to the engine excludes opening a window or trunk and switching lights on."
+    },
+    {
+      "senseId": "hot to the touch:feels-hot-on-contact",
+      "status": "amended",
+      "reason": "Heat specifically detected on contact, not sharpness or residue."
+    },
+    {
+      "senseId": "it wouldn't hurt to:gentle-low-cost-suggestion",
+      "status": "accept",
+      "reason": "Optional low-cost suggestion in both contexts, not an obligation or prohibition."
+    },
+    {
+      "senseId": "spring a leak:start-to-leak-suddenly",
+      "status": "amended",
+      "reason": "Water enters a kayak versus escapes a hose, not loss of supply or retention of pressure."
+    },
+    {
+      "senseId": "no fault found:service-check-found-no-fault",
+      "status": "accept",
+      "reason": "Intermittent issue not found on current inspection; neither repairs nor no testing."
+    },
+    {
+      "senseId": "the door has dropped:door-leaf-settled-lower",
+      "status": "amended",
+      "reason": "Door remains attached; shifted lower, rather than missing latch or lock."
+    },
+    {
+      "senseId": "give up the ghost:machine-stop-working-for-good",
+      "status": "amended",
+      "reason": "Permanent failure, not maintenance, improvement or slowing."
+    },
+    {
+      "senseId": "dead on arrival:newly-delivered-device-nonfunctional",
+      "status": "amended",
+      "reason": "Nonfunctional on first unpacking/testing, not damage after installation or maintenance."
+    },
+    {
+      "senseId": "keep the job open:leave-repair-record-unclosed",
+      "status": "accept",
+      "reason": "Same ticket and follow-up distinguish open work from cancellation or new filing."
+    },
+    {
+      "senseId": "take it from:restart-rehearsal-at-specified-point",
+      "status": "amended",
+      "reason": "Cue is the restart point, not the end or a verbal walkthrough."
+    },
+    {
+      "senseId": "sing out:sing-clearly-with-audible-voice",
+      "status": "amended",
+      "reason": "Audible words distinguish it from yelling, humming and miming."
+    },
+    {
+      "senseId": "take it away:invite-someone-to-start-their-performance",
+      "status": "accept",
+      "reason": "Host hands off to someone who starts now, not delaying or concluding."
+    },
+    {
+      "senseId": "let it ring:allow-a-played-note-to-continue-sounding",
+      "status": "amended",
+      "reason": "Keep the same sound sustained; not repeated, sped up or cut off."
+    },
+    {
+      "senseId": "work up to tempo:gradually-reach-target-tempo",
+      "status": "amended",
+      "reason": "Gradual increase to target; neither full speed at start nor skipping."
+    },
+    {
+      "senseId": "sing a round:sing-the-same-tune-with-staggered-starts",
+      "status": "amended",
+      "reason": "Same melody and lyrics, staggered starts with overlap, not unison or solo turns."
+    },
+    {
+      "senseId": "second ending:repeat-ending-on-second-pass",
+      "status": "amended",
+      "reason": "Second passage ending upon a repeat, not opening bar or repeat mark itself."
+    },
+    {
+      "senseId": "feel it in two:treat-meter-as-two-main-pulses",
+      "status": "amended",
+      "reason": "Two larger pulses in each bar, unchanged written notes and tempo."
+    },
+    {
+      "senseId": "alternate picking:repeated-down-up-pick-strokes",
+      "status": "amended",
+      "reason": "Continuous down/up pick strokes, not fingerpicking, hammer-ons or downstrokes only."
+    },
+    {
+      "senseId": "choke a cymbal:stop-a-struck-cymbal-from-ringing",
+      "status": "amended",
+      "reason": "Cut sound immediately after a single crash; oppose ringing on, repeating or accenting."
+    },
+    {
+      "senseId": "i'll get the door:offer-to-answer-the-door",
+      "status": "amended",
+      "reason": "Answer ringing door, not lock/call/volume."
+    },
+    {
+      "senseId": "don't get up:reassure-someone-they-need-not-rise",
+      "status": "amended",
+      "reason": "Already seated and about to rise, not sit down for first time or follow."
+    },
+    {
+      "senseId": "don't mind the mess:apologize-lightly-for-an-untidy-place",
+      "status": "amended",
+      "reason": "Disregard untidiness; not a hazard or cleaning request."
+    },
+    {
+      "senseId": "wait till you see:build-anticipation-for-a-reveal",
+      "status": "amended",
+      "reason": "Tease an upcoming reveal; not prevent visibility or reminder."
+    },
+    {
+      "senseId": "there's the door:tell-someone-they-are-free-to-leave-dismissively",
+      "status": "amended",
+      "reason": "Dismissive invitation to leave, not furniture/door malfunction or welcoming."
+    },
+    {
+      "senseId": "for the road:food-or-drink-to-take-for-a-journey",
+      "status": "amended",
+      "reason": "For consumption during trip, not at destination or for other guests."
+    },
+    {
+      "senseId": "if these walls could talk:imagine-a-place-revealing-its-past",
+      "status": "amended",
+      "reason": "Imagined historical witnesses, not renovation, quiet, or timetable."
+    },
+    {
+      "senseId": "one good turn deserves another:reciprocate-a-kind-act",
+      "status": "amended",
+      "reason": "Repay kindness with another kindness, not equal debt/queue/practice."
+    },
+    {
+      "senseId": "you snooze you lose:miss-a-chance-by-waiting-too-long",
+      "status": "amended",
+      "reason": "Lost opportunity through delaying, not losing a previously held item."
+    },
+    {
+      "senseId": "come bearing gifts:arrive-with-presents-playfully",
+      "status": "amended",
+      "reason": "Arriving with gifts, not coming empty-handed or to take/borrow."
+    },
+    {
+      "senseId": "any port in a storm:accept-what-is-available-to-get-through-trouble",
+      "status": "amended",
+      "reason": "Settle for available stopgap in urgent situation, not demand ideal or merely accept past."
+    },
+    {
+      "senseId": "save me a spot:reserve-a-place-for-me-in-a-group-or-line",
+      "status": "amended",
+      "reason": "Save a position for speaker rather than oneself, tell location or pass program."
+    },
+    {
+      "senseId": "take the next one:use-the-next-available-service-or-item",
+      "status": "accept",
+      "reason": "Immediately following vehicle/installment rather than current or last; no stairs in vehicle scenario."
+    },
+    {
+      "senseId": "no tickets at the door:no-admission-tickets-sold-at-the-venue",
+      "status": "amended",
+      "reason": "No on-site sales, not free or ticketless necessarily; online method limited to stated examples."
+    },
+    {
+      "senseId": "keep the line moving:keep-a-queue-progressing-without-delays",
+      "status": "amended",
+      "reason": "Maintain flow, no resequencing, closing or stopping."
+    },
+    {
+      "senseId": "overflow parking:extra-parking-for-when-main-parking-is-full",
+      "status": "amended",
+      "reason": "Extra capacity when main lot insufficient; separate from staff overnight or dropoff."
+    },
+    {
+      "senseId": "doors at:announced-time-the-venue-opens-for-entry",
+      "status": "accept",
+      "reason": "Admission opens before scheduled show time, not last entry or closing."
+    },
+    {
+      "senseId": "a wall of people:people-crowded-together-like-a-barrier",
+      "status": "amended",
+      "reason": "Tightly packed humans impede sight or movement, not empty avenue or physical barrier of seats."
+    },
+    {
+      "senseId": "let's meet inside:suggest-meeting-once-both-are-inside",
+      "status": "amended",
+      "reason": "Meet at named interior landmark, not cancellation or outdoor or split plans."
+    },
+    {
+      "senseId": "build to a crescendo:grow-gradually-to-a-climax-of-volume-or-intensity",
+      "status": "amended",
+      "reason": "Build progressively to peak, not uniform level or fade; crescendo can refer to rise, peak in this construction."
+    },
+    {
+      "senseId": "packed to the rafters:crowded-with-almost-no-space-left",
+      "status": "amended",
+      "reason": "Fully occupied venue, not literal people on rafters; contrasts spare seating/empty/limited staff access."
+    },
+    {
+      "senseId": "lay out:stop-playing-temporarily-in-ensemble",
+      "status": "hold",
+      "reason": "未有可整合題組；若直接納入音樂義，舊義 explain-in-organized-way 的一個選項會被套成音樂義釋義。保留舊題及現有詞義。"
+    }
+  ],
+  "provenance": "Campus English original; both exact immutable producer snapshots verified for each pack."
+}

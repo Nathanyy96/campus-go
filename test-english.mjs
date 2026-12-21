@@ -10,7 +10,11 @@ const qa1300Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/2026
 const qa1300Ids=new Set(qa1300Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
 const qa1500Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1500.json',import.meta.url)));
 const qa1500Ids=new Set(qa1500Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
-const wordsBeforeQA1500=currentWords.filter(row=>!qa1500Ids.has(senseKey(row)));
+const qa1700Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1700.json',import.meta.url)));
+const qa1700Ids=new Set(qa1700Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
+const wordsBeforeQA1700=currentWords.filter(row=>!qa1700Ids.has(senseKey(row)));
+const beforeQA1700Count=wordsBeforeQA1700.reduce((n,row)=>n+2*contexts(row).length,0);
+const wordsBeforeQA1500=wordsBeforeQA1700.filter(row=>!qa1500Ids.has(senseKey(row)));
 const beforeQA1500Count=wordsBeforeQA1500.reduce((n,row)=>n+2*contexts(row).length,0);
 const wordsBeforeQA1300=wordsBeforeQA1500.filter(row=>!qa1300Ids.has(senseKey(row)));
 const beforeQA1300Count=wordsBeforeQA1300.reduce((n,row)=>n+2*contexts(row).length,0);
@@ -4829,7 +4833,7 @@ test('QA1500 實際判分涵蓋近五輪全部選項',()=>{
   assert.equal(graded,928);
 });
 test('QA1500 的 49 義與 98 題只新增、不變更既有邊界',async ()=>{
-  assert.equal(beforeQA1500Count,54096); assert.equal(currentQuestionCount,54194);
+  assert.equal(beforeQA1500Count,54096); assert.equal(beforeQA1700Count,54194);
   assert.equal(qa1500Ids.size,49);
   const b=new Map(currentWords.map(w=>[senseKey(w),w]));
   const ids=new Set();
@@ -4853,3 +4857,30 @@ test('QA1500 的 49 義與 98 題只新增、不變更既有邊界',async ()=>{
   assert.deepEqual(ids,qa1500Ids);
 });
 
+test('QA1700 新增 40 義 80 題，保留舊題並隔離 lay out 音樂義',async()=>{
+  assert.equal(beforeQA1700Count,54194);
+  assert.equal(currentQuestionCount,54274);
+  assert.equal(qa1700Ids.size,40);
+  const all=new Map(currentWords.map(w=>[senseKey(w),w]));
+  const seen=new Set();
+  for(const batch of qa1700Manifest.counts){
+    const [entries,questions]=await Promise.all(batch.files.map(async path=>JSON.parse(await readFile(new URL('./'+path,import.meta.url)))));
+    assert.equal(entries.length,batch.accepted);assert.equal(questions.length,batch.accepted);
+    const e=new Map(entries.map(w=>[w.id,w]));
+    for(const q of questions){
+      const w=all.get(q.senseId);
+      assert.ok(w);assert(!seen.has(q.senseId));seen.add(q.senseId);
+      assert.deepEqual(w.studyExamples,e.get(q.senseId).studyExamples);
+      assert.equal(w.studyExamples.length,2);
+      assert.equal(contexts(w).length,1);
+      for(const mode of ['meaning','cloze']){
+        assert.deepEqual(w.quiz[mode],q[mode]);
+        assert.deepEqual(choicesFor(w,mode,w),[[w.word,w.zh],...q.other]);
+        for(const [en,zh] of q.other)assert(q[mode].reason.includes(en+'（'+zh+'）：'));
+      }
+    }
+  }
+  assert.deepEqual(seen,qa1700Ids);
+  for(const id of qa1700Manifest.upstreamDeferred)assert(!all.has(id));
+  assert(all.has('lay out:explain-in-organized-way'));
+});
