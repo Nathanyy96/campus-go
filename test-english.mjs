@@ -8,10 +8,14 @@ import {restoreReview, recordReview, dueWords} from './study-schedule.js';
 import {server} from './server.mjs';
 const qa1300Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1300.json',import.meta.url)));
 const qa1300Ids=new Set(qa1300Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
-const wordsBeforeQA1300=currentWords.filter(row=>!qa1300Ids.has(senseKey(row)));
+const qa1500Manifest=JSON.parse(await readFile(new URL('./editorial/reviews/20261221-1500.json',import.meta.url)));
+const qa1500Ids=new Set(qa1500Manifest.decisions.filter(row=>row.status!=='hold').map(row=>row.senseId));
+const wordsBeforeQA1500=currentWords.filter(row=>!qa1500Ids.has(senseKey(row)));
+const beforeQA1500Count=wordsBeforeQA1500.reduce((n,row)=>n+2*contexts(row).length,0);
+const wordsBeforeQA1300=wordsBeforeQA1500.filter(row=>!qa1300Ids.has(senseKey(row)));
 const beforeQA1300Count=wordsBeforeQA1300.reduce((n,row)=>n+2*contexts(row).length,0);
 test('QA1300 的 32 義與 64 題只新增、不變更既有邊界',async ()=>{
-  assert.equal(beforeQA1300Count,54032); assert.equal(currentQuestionCount,54096);
+  assert.equal(beforeQA1300Count,54032); assert.equal(beforeQA1500Count,54096);
   assert.equal(qa1300Ids.size,32);
   const b=new Map(currentWords.map(w=>[senseKey(w),w]));
   const ids=new Set();
@@ -4802,10 +4806,10 @@ test('2026-12-21 05:00 逐義核對題目、例句、選項與暫留項目', asy
 });
 
 
-test('QA1300 實際判分涵蓋近四輪全部選項',()=>{
-  const ids=new Set([...qa0700Ids,...qa0900Ids,...qa1100Ids,...qa1300Ids]);
+test('QA1500 實際判分涵蓋近五輪全部選項',()=>{
+  const ids=new Set([...qa0700Ids,...qa0900Ids,...qa1100Ids,...qa1300Ids,...qa1500Ids]);
   const recent=currentWords.filter(w=>ids.has(senseKey(w)));
-  assert.equal(recent.length,67);
+  assert.equal(recent.length,116);
   const graded=run(`
     let graded=0;
     for (const w of words) for (const mode of ['meaning','cloze']) {
@@ -4821,6 +4825,31 @@ test('QA1300 實際判分涵蓋近四輪全部選項',()=>{
       }
     }
     return graded;
-  `,null,Math,recent,134);
-  assert.equal(graded,536);
+  `,null,Math,recent,232);
+  assert.equal(graded,928);
 });
+test('QA1500 的 49 義與 98 題只新增、不變更既有邊界',async ()=>{
+  assert.equal(beforeQA1500Count,54096); assert.equal(currentQuestionCount,54194);
+  assert.equal(qa1500Ids.size,49);
+  const b=new Map(currentWords.map(w=>[senseKey(w),w]));
+  const ids=new Set();
+  for(const batch of qa1500Manifest.counts){
+    const e=JSON.parse(await readFile(new URL('./'+batch.files[0],import.meta.url)));
+    const q=JSON.parse(await readFile(new URL('./'+batch.files[1],import.meta.url)));
+    assert.equal(e.length,batch.accepted);assert.equal(q.length,batch.accepted);
+    const entries=new Map(e.map(v=>[v.id,v]));
+    for(const pair of q){
+      const w=b.get(pair.senseId); assert.ok(w); assert(!ids.has(senseKey(w)));ids.add(senseKey(w));
+      assert.equal(contexts(w).length,1);assert.deepEqual(w.studyExamples,entries.get(pair.senseId).studyExamples);
+      assert.equal(w.studyExamples.length,2);
+      for(const mode of ['meaning','cloze']){
+        assert.deepEqual(w.quiz[mode],pair[mode]);
+        const options=choicesFor(w,mode,w);
+        assert.deepEqual(options,[[w.word,w.zh],...pair.other]);
+        assert(pair.other.every(([en,zh])=>pair[mode].reason.includes(en+'（'+zh+'）：')));
+      }
+    }
+  }
+  assert.deepEqual(ids,qa1500Ids);
+});
+
