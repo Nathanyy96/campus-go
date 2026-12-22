@@ -1,0 +1,642 @@
+[
+  {
+    "id": "can-this-be-fixed-20261222-0000",
+    "senseId": "can this be fixed:can-this-be-fixed-repair-decisions",
+    "meaning": {
+      "sentence": "The frame is split at a corner. I ask the repairer, ‘___, or is the frame beyond saving?’",
+      "translation": "畫框有一角裂了。我問維修人員：「這還能修嗎，還是畫框已經沒辦法修了？」",
+      "reason": "can this be borrowed（這可以借嗎）：在問裂開的畫框可否修好；has this been cleaned（這清理過了嗎）：裂角需要處理，不是在確認清潔；can I return this today（今天可以退掉嗎）：是在問修好而非退掉。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Mara asks, showing me a stool with a loose joint. ‘I'd rather not buy another.’",
+      "translation": "瑪拉拿給我看接合處鬆脫的凳子，問：「這還能修嗎？我不想再買一張。」",
+      "reason": "can this be borrowed（這可以借嗎）：她想知道能不能修好眼前這張凳子，不是在找凳子借；has this been cleaned（這清理過了嗎）：鬆脫是結構問題，不是清潔問題；can I return this today（今天可以退掉嗎）：瑪拉在考慮修好而不是再買，沒問退貨。"
+    },
+    "other": [
+      [
+        "can this be borrowed",
+        "這可以借嗎"
+      ],
+      [
+        "has this been cleaned",
+        "這清理過了嗎"
+      ],
+      [
+        "can I return this today",
+        "今天可以退掉嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "its-not-worth-fixing-20261222-0000",
+    "senseId": "it's not worth fixing:its-not-worth-fixing-repair-decisions",
+    "meaning": {
+      "sentence": "Fixing the old fan costs twice as much as buying a comparable used one. In my view, ___.",
+      "translation": "修舊風扇要花的錢，是買一台差不多的二手風扇的兩倍。我覺得不值得修了。",
+      "reason": "it’s already repaired（已經修好）：只談估價，尚未修理；it’s worth every penny（花得很值得）：買一台差不多的二手風扇比較便宜；it doesn’t need any repair（不需要修理）：有問題才詢價，重點是划不划算。"
+    },
+    "cloze": {
+      "sentence": "‘That quote is high, and the bag may only last a month afterward. ___,’ Lina said.",
+      "translation": "莉娜說：「估價那麼高，袋子修完可能只能再用一個月。不值得修。」",
+      "reason": "it’s already repaired（已經修好）：目前只有估價，尚未修好；it’s worth every penny（花得很值得）：費用高、能再用的時間短，不划算；it doesn’t need any repair（不需要修理）：袋子得修才可繼續用，不是根本不用修。"
+    },
+    "other": [
+      [
+        "it’s already repaired",
+        "已經修好"
+      ],
+      [
+        "it’s worth every penny",
+        "花得很值得"
+      ],
+      [
+        "it doesn’t need any repair",
+        "不需要修理"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "do-the-job-20261222-0000",
+    "senseId": "do the job:it-still-does-the-job-repair-decisions",
+    "meaning": {
+      "sentence": "The shelf is nothing fancy, but it will ___ for storing the two light boxes.",
+      "translation": "層架很普通，但放兩個輕箱子已經夠用了。",
+      "reason": "look impressive（看起來氣派）：重點是能放箱子，不是外觀；make things worse（使情況惡化）：層架能放輕箱子，沒造成問題；get in the way（礙事）：層架能提供收納，不是在擋路。"
+    },
+    "cloze": {
+      "sentence": "‘We need a soft pad, not a perfect match,’ Jo said. ‘A folded towel should ___.’",
+      "translation": "喬說：「需要的是軟墊，不用配得一模一樣。毛巾折一下就能派上用場。」",
+      "reason": "look impressive（看起來氣派）：只需當軟墊，不求好看；make things worse（使情況惡化）：毛巾有緩衝作用，沒使情況惡化；get in the way（礙事）：毛巾能當軟墊，不是妨礙用途。"
+    },
+    "other": [
+      [
+        "look impressive",
+        "看起來氣派"
+      ],
+      [
+        "make things worse",
+        "使情況惡化"
+      ],
+      [
+        "get in the way",
+        "礙事"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "keep-it-as-a-spare-20261222-0000",
+    "senseId": "keep it as a spare:keep-it-as-a-spare-repair-decisions",
+    "meaning": {
+      "sentence": "We’ll use the new umbrella every day and leave the old one in the closet in case it’s needed. We’ll ___.",
+      "translation": "新傘每天用，舊傘留在櫃子裡以防有需要。我們會把舊傘留著備用。",
+      "reason": "throw it away（把它丟掉）：舊傘留在櫃子裡，沒有丟；carry it everywhere（到哪都帶著它）：它留在家，並不隨身攜帶；use it as our only one（把它當唯一的一個用）：平常用新傘，並非只剩舊傘。"
+    },
+    "cloze": {
+      "sentence": "‘The blue pitcher is for regular use. The white one still works, so we can ___ at home.’",
+      "translation": "「平常用藍色水壺。白色的還能用，可以留在家備用。」",
+      "reason": "throw it away（把它丟掉）：白壺還留在家，沒有丟；carry it everywhere（到哪都帶著它）：特別說留在家，不是到處帶；use it as our only one（把它當唯一的一個用）：藍壺平時在用，白壺不是唯一的。"
+    },
+    "other": [
+      [
+        "throw it away",
+        "把它丟掉"
+      ],
+      [
+        "carry it everywhere",
+        "到哪都帶著它"
+      ],
+      [
+        "use it as our only one",
+        "把它當唯一的一個用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "a-drop-in-replacement-20261222-0000",
+    "senseId": "a drop-in replacement:a-dropin-replacement-repair-decisions",
+    "meaning": {
+      "sentence": "The new drawer divider fits all the old mounting points without an adapter. It’s ___.",
+      "translation": "新的抽屜隔板完全對得上原有固定點，不用轉接件。它是可直接換上的替代品。",
+      "reason": "a part that needs an adapter（需要轉接件的零件）：明說不用轉接件；a piece that needs trimming（要先裁切的零件）：尺寸已能對到固定處，不必裁切；a display sample（展示用樣品）：隔板能實際替換，不是展示品。"
+    },
+    "cloze": {
+      "sentence": "‘We need ___ for this broken tray,’ said Ren. ‘It must slide straight into the existing guides without modification.’",
+      "translation": "雷恩說：「這個壞托盤需要可直接換上的替代品，得直接滑進原有導槽，不必改裝。」",
+      "reason": "a part that needs an adapter（需要轉接件的零件）：必須直接放進原有導槽；a piece that needs trimming（要先裁切的零件）：明說不能另做改裝；a display sample（展示用樣品）：托盤要能替換裝上，不是只展示。"
+    },
+    "other": [
+      [
+        "a part that needs an adapter",
+        "需要轉接件的零件"
+      ],
+      [
+        "a piece that needs trimming",
+        "要先裁切的零件"
+      ],
+      [
+        "a display sample",
+        "展示用樣品"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "hard-to-come-by-20261222-0000",
+    "senseId": "hard to come by:parts-are-hard-to-come-by-repair-decisions",
+    "meaning": {
+      "sentence": "None of the fabric stores has that old blue cloth. It’s ___.",
+      "translation": "每家布行都沒有那款舊的藍布，實在不好找。",
+      "reason": "easy to buy locally（在附近很容易買到）：附近布行都沒有那款布；plentiful everywhere（到處都有很多）：目前找不到存貨，並不充足；on sale everywhere（到處都在特價）：缺貨與特價是不同問題。"
+    },
+    "cloze": {
+      "sentence": "‘Matching knobs are ___,’ Asha said. ‘I’ve asked five shops and none has one.’",
+      "translation": "阿莎說：「同款旋鈕很難找，我問過五家都沒有。」",
+      "reason": "easy to buy locally（在附近很容易買到）：問五家都沒有，不容易買到；plentiful everywhere（到處都有很多）：五家都沒有，並非到處都有；on sale everywhere（到處都在特價）：題目在說找不到，不是在比折扣。"
+    },
+    "other": [
+      [
+        "easy to buy locally",
+        "在附近很容易買到"
+      ],
+      [
+        "plentiful everywhere",
+        "到處都有很多"
+      ],
+      [
+        "on sale everywhere",
+        "到處都在特價"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "a-lasting-fix-20261222-0000",
+    "senseId": "a lasting fix:a-lasting-fix-repair-decisions",
+    "meaning": {
+      "sentence": "The leak has returned after two temporary repairs. This time the owner wants ___.",
+      "translation": "暫修兩次後，漏水又出現了。這次物主需要能長久解決問題的修法。",
+      "reason": "a short-term patch（短期應急修補）：前兩次暫修都失敗，這次不只應急；a decorative change（外觀裝飾）：要處理漏水，不只是改樣子；another inspection only（只再檢查一次）：目標是修好，不只是再檢查。"
+    },
+    "cloze": {
+      "sentence": "‘I want ___ for the loose drawer,’ Nina said. ‘Not something that holds it together just for today.’",
+      "translation": "妮娜說：「鬆掉的抽屜要長久修好，不是只要今天撐得住。」",
+      "reason": "a short-term patch（短期應急修補）：不接受只能撐今天的方案；a decorative change（外觀裝飾）：要修抽屜鬆脫，不是在改外觀；another inspection only（只再檢查一次）：她要長久解決，不只是再找問題。"
+    },
+    "other": [
+      [
+        "a short-term patch",
+        "短期應急修補"
+      ],
+      [
+        "a decorative change",
+        "外觀裝飾"
+      ],
+      [
+        "another inspection only",
+        "只再檢查一次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "get-a-written-estimate-20261222-0000",
+    "senseId": "get a written estimate:get-a-written-estimate-repair-decisions",
+    "meaning": {
+      "sentence": "Before I agree to the work, I need to ___ from the shop, with the proposed price in writing.",
+      "translation": "答應修之前，我得先請店家給我書面估價，把預估費用寫清楚。",
+      "reason": "pay the final bill（付最後帳單）：尚未決定是否修，談的是估價；accept a verbal price only（只接受口頭報價）：要把預估費用寫下來，不是只口頭說；write a shopping list（寫購物清單）：需要修理人員估價，不是列採買用品。"
+    },
+    "cloze": {
+      "sentence": "‘First, ___ showing the expected labor and parts charges,’ Jo said. ‘Then decide if it’s worth fixing.’",
+      "translation": "喬說：「先請店家給一份書面估價，列出預估工資和零件費，再決定值不值得修。」",
+      "reason": "pay the final bill（付最後帳單）：修理還沒決定，沒有最後帳單可付；accept a verbal price only（只接受口頭報價）：費用需要列出來，而非只口頭說；write a shopping list（寫購物清單）：要工錢與零件的估價，不是自己寫購物清單。"
+    },
+    "other": [
+      [
+        "pay the final bill",
+        "付最後帳單"
+      ],
+      [
+        "accept a verbal price only",
+        "只接受口頭報價"
+      ],
+      [
+        "write a shopping list",
+        "寫購物清單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "retire-it-from-daily-use-20261222-0000",
+    "senseId": "retire it from daily use:retire-it-from-daily-use-repair-decisions",
+    "meaning": {
+      "sentence": "The hand-painted bowl is too delicate for everyday meals. I’ll ___ but still use it for special dinners.",
+      "translation": "手繪碗不適合餐餐用。我平常就不用了，但特別聚餐還是會拿出來。",
+      "reason": "discard it for good（永久丟掉）：特別聚餐還會拿出來用；use it every day（每天都用它）：不再餐餐用；give it away immediately（馬上送人）：說話者自己還會用到。"
+    },
+    "cloze": {
+      "sentence": "‘Let’s ___,’ Kim said about the old clock. ‘We can keep it for our yearly display instead.’",
+      "translation": "金姆說：「舊鐘平常就別再用了吧。我們可以留著做每年一次的展示。」",
+      "reason": "discard it for good（永久丟掉）：每年展示還要用，不會丟；use it every day（每天都用它）：只打算在每年的展示中使用；give it away immediately（馬上送人）：鐘要留給自己的展示，不是送人。"
+    },
+    "other": [
+      [
+        "discard it for good",
+        "永久丟掉"
+      ],
+      [
+        "use it every day",
+        "每天都用它"
+      ],
+      [
+        "give it away immediately",
+        "馬上送人"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "put-back-into-service-20261222-0000",
+    "senseId": "put back into service:put-it-back-into-service-repair-decisions",
+    "meaning": {
+      "sentence": "The cart was unavailable while staff checked it, but now it can be ___ at the loan desk.",
+      "translation": "推車接受檢查時暫停外借，現在可以送回借用處恢復使用。",
+      "reason": "taken out of use（撤下停用）：檢查後可再次外借，不是停用；kept in storage indefinitely（無限期留在庫房）：推車現在要回借用處，不再收著；set aside for disposal（留待丟棄）：檢查後要再用，不是等著丟。"
+    },
+    "cloze": {
+      "sentence": "‘The easels were in storage during the closure,’ Eli said. ‘They’ll be ___ for Friday’s class.’",
+      "translation": "伊萊說：「停課期間畫架都收著。星期五的課會恢復使用。」",
+      "reason": "taken out of use（撤下停用）：原本收著，週五會再拿出來用；kept in storage indefinitely（無限期留在庫房）：星期五就要用，不會一直存放；set aside for disposal（留待丟棄）：畫架要給下一堂課用，沒要丟。"
+    },
+    "other": [
+      [
+        "taken out of use",
+        "撤下停用"
+      ],
+      [
+        "kept in storage indefinitely",
+        "無限期留在庫房"
+      ],
+      [
+        "set aside for disposal",
+        "留待丟棄"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "built-to-be-repaired-20261222-0000",
+    "senseId": "built to be repaired:built-to-be-repaired-repair-decisions",
+    "meaning": {
+      "sentence": "The shelf has replaceable panels, so a worn panel doesn’t mean discarding the whole thing. It was ___.",
+      "translation": "層架的板子可更換，不用一塊磨損就整組丟掉。這是設計時就考量維修的層架。",
+      "reason": "made for one use（只供使用一次）：板子可以換，表示可以繼續用；designed to be thrown away intact（設計成整件丟掉）：可以換板，不用整件丟掉；sealed so parts can’t be replaced（封死而無法換零件）：這一款的板子可更換。"
+    },
+    "cloze": {
+      "sentence": "‘We need chairs ___,’ said the manager. ‘If a seat wears out, staff should be able to replace just the seat.’",
+      "translation": "經理說：「我們需要的是設計上可以維修的椅子。椅面磨了，可以只換椅面。」",
+      "reason": "made for one use（只供使用一次）：換椅面的設計表示可繼續用，不是一次性；designed to be thrown away intact（設計成整件丟掉）：要的正是不用整張椅子丟掉；sealed so parts can’t be replaced（封死而無法換零件）：明說必須換得了椅面。"
+    },
+    "other": [
+      [
+        "made for one use",
+        "只供使用一次"
+      ],
+      [
+        "designed to be thrown away intact",
+        "設計成整件丟掉"
+      ],
+      [
+        "sealed so parts can’t be replaced",
+        "封死而無法換零件"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "i-can-lend-you-mine-20261222-0000",
+    "senseId": "i can lend you mine:i-can-lend-you-mine-repair-decisions",
+    "meaning": {
+      "sentence": "Emi needs a ruler for one afternoon. I have one and can collect it afterward. I say, ‘___.’",
+      "translation": "艾咪想用一個下午的尺。我有一把，晚點再拿回來，就說：「我的可以借你。」",
+      "reason": "I’m giving mine away permanently（我的要永久送走）：之後會拿回來，只是借用；I need to borrow yours（我得借你的）：需要尺的是艾咪，不是說話者；I can’t spare mine（我的也沒辦法借出）：說話者手上有尺，可以先借。"
+    },
+    "cloze": {
+      "sentence": "‘Yours is still being repaired,’ I told Ren. ‘___ until yours comes back.’",
+      "translation": "我跟雷恩說：「你的還在修。等拿回來之前，我的可以借你。」",
+      "reason": "I’m giving mine away permanently（我的要永久送走）：只借到對方拿回自己的物品，不是送人；I need to borrow yours（我得借你的）：雷恩的在修，說話者要借自己的給他；I can’t spare mine（我的也沒辦法借出）：說話者主動提出暫借，非拒絕。"
+    },
+    "other": [
+      [
+        "I’m giving mine away permanently",
+        "我的要永久送走"
+      ],
+      [
+        "I need to borrow yours",
+        "我得借你的"
+      ],
+      [
+        "I can’t spare mine",
+        "我的也沒辦法借出"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "tide-someone-over-20261222-0000",
+    "senseId": "tide someone over:something-to-tide-us-over-repair-decisions",
+    "meaning": {
+      "sentence": "The center’s large-print calendars are delayed. A temporary set of printed date sheets can ___ until the new calendars are available.",
+      "translation": "中心的大字版月曆還沒到，可以先給需要的人一套印好的日期表，讓他們暫時用著，等新月曆到再換。",
+      "reason": "solve everything permanently（永久解決所有問題）：日期表只是月曆到貨前先用，不是永遠替代。；delay the next delivery（延後下一次配送）：印日期表是為了先補上空檔，不會延後原本的送貨。；cancel the replacement order（取消替代品訂單）：中心仍在等大字版月曆，沒有取消。"
+    },
+    "cloze": {
+      "sentence": "‘If their folding table hasn’t arrived, a borrowed stand could ___ for a day or two,’ the coordinator said.",
+      "translation": "負責人說：「如果他們的摺疊桌還沒到，可以先借個架子，讓他們頂著用一兩天。」",
+      "reason": "solve everything permanently（永久解決所有問題）：先借架子只為撐過這一兩天，不是永久解決。；delay the next delivery（延後下一次配送）：借個架子與摺疊桌的送貨日期無關。；cancel the replacement order（取消替代品訂單）：還是要等桌子到，沒說要取消訂單。"
+    },
+    "other": [
+      [
+        "solve everything permanently",
+        "永久解決所有問題"
+      ],
+      [
+        "delay the next delivery",
+        "延後下一次配送"
+      ],
+      [
+        "cancel the replacement order",
+        "取消替代品訂單"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "can-you-still-get-parts-for-it-20261222-0000",
+    "senseId": "can you still get parts for it:ask-whether-replacement-parts-are-still-available",
+    "meaning": {
+      "sentence": "Before deciding whether I can repair the old cart, I ask the shop about acquiring a replacement wheel: ‘___?’",
+      "translation": "決定舊推車修不修之前，我先問店家還能不能找到替換輪子：「現在還買得到它的零件嗎？」",
+      "reason": "when was it first sold（它最早何時上市）：問的是現在有無可買的輪子，不是在追年代；can I exchange the whole thing（整個可以換貨嗎）：想換的是輪子，不是整部推車；how do I clean it（要怎麼清潔）：問題是輪子能否取得，不是清潔。"
+    },
+    "cloze": {
+      "sentence": "I pointed to the lamp and asked the clerk, ‘___? I’d keep it if I could get a knob that fits.’",
+      "translation": "我指著檯燈問店員：「現在還買得到它的零件嗎？如果有合用的旋鈕，我就想把燈留下來。」",
+      "reason": "when was it first sold（它最早何時上市）：想知道旋鈕能否取得，不是在查上市日期；can I exchange the whole thing（整個可以換貨嗎）：先找旋鈕，不是在辦整盞燈換貨；how do I clean it（要怎麼清潔）：缺的是旋鈕，不在談清潔方法。"
+    },
+    "other": [
+      [
+        "when was it first sold",
+        "它最早何時上市"
+      ],
+      [
+        "can I exchange the whole thing",
+        "整個可以換貨嗎"
+      ],
+      [
+        "how do I clean it",
+        "要怎麼清潔"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "has-it-been-discontinued-20261222-0000",
+    "senseId": "has it been discontinued:ask-whether-something-is-no-longer-produced-or-offered",
+    "meaning": {
+      "sentence": "The shop is out of this pen refill, and I want to know whether the manufacturer still makes it. ‘___?’",
+      "translation": "店裡這款筆芯缺貨了，我想知道原廠還有沒有做，就問：「它停產了嗎？」",
+      "reason": "is this on sale（這個有特價嗎）：詢問的是生產有沒有停止，不是折扣；is it arriving today（今天會送到嗎）：關心的是還做不做，不是今天是否到貨；does it come in a larger box（有用比較大的盒子裝嗎）：缺貨不代表停產，問題與包裝大小無關。"
+    },
+    "cloze": {
+      "sentence": "Alex wasn’t asking about delivery times. He wanted to know if the old filter was still being made. ‘___?’",
+      "translation": "艾力克斯不是問什麼時候到貨。他想知道舊款濾片還有沒有在生產，就問：「它停產了嗎？」",
+      "reason": "is this on sale（這個有特價嗎）：想知道廠商還有沒有生產，不是在問價格；is it arriving today（今天會送到嗎）：說話的人不是查到貨日，而是在問是否還在生產；does it come in a larger box（有用比較大的盒子裝嗎）：問的是還會不會供貨，不是在比較包裝。"
+    },
+    "other": [
+      [
+        "is this on sale",
+        "這個有特價嗎"
+      ],
+      [
+        "is it arriving today",
+        "今天會送到嗎"
+      ],
+      [
+        "does it come in a larger box",
+        "有用比較大的盒子裝嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "does-it-come-with-a-spare-20261222-0000",
+    "senseId": "does it come with a spare:ask-whether-an-extra-replacement-is-included",
+    "meaning": {
+      "sentence": "The case has one key in the box. I want to know whether the same package includes a backup key. ‘___?’",
+      "translation": "盒子裡有一把鑰匙。我想知道同一套裡有沒有第二把備用，就問：「有附備用的嗎？」",
+      "reason": "can I order a second one tomorrow（明天可以另訂一個嗎）：問的是這次買的盒裡是否已附，不是明天加買；is the main part missing（主要零件不見了嗎）：原本的鑰匙還在，想再確認有沒有備用；does it need a new box（它需要新的盒子嗎）：盒子本身沒問題，重點是有沒有第二把鑰匙。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Mel asked. ‘I’d like an extra cap already in the kit in case the first gets lost.’",
+      "translation": "梅爾問：「有附備用的嗎？我希望套件裡本來就附第二個蓋子，以免第一個不見。」",
+      "reason": "can I order a second one tomorrow（明天可以另訂一個嗎）：她要套件裡原本就有附，不是另外訂；is the main part missing（主要零件不見了嗎）：第一個只是將來可能遺失，不是目前不見；does it need a new box（它需要新的盒子嗎）：要備用的是蓋子，不是包裝盒。"
+    },
+    "other": [
+      [
+        "can I order a second one tomorrow",
+        "明天可以另訂一個嗎"
+      ],
+      [
+        "is the main part missing",
+        "主要零件不見了嗎"
+      ],
+      [
+        "does it need a new box",
+        "它需要新的盒子嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "serviceable-20261222-0000",
+    "senseId": "serviceable:usable-and-in-good-enough-condition",
+    "meaning": {
+      "sentence": "The cabinets are scratched and no longer look new, but they still close properly and hold everything we store in them. They’re ___.",
+      "translation": "櫃子有刮痕，不再像新的，但關得好，也裝得下原來的東西，還堪用。",
+      "reason": "useless（完全不能用）：櫃門關得好，仍可裝東西；brand-new（全新的）：刮痕已很明顯，並非全新；purely decorative（純裝飾用的）：櫃子仍實際拿來收納。"
+    },
+    "cloze": {
+      "sentence": "‘The lid is faded,’ said Nia, ‘but the bin’s still ___ for storing old magazines.’",
+      "translation": "妮雅說：「蓋子褪色了，不過這個箱子還堪用，拿來放舊雜誌沒問題。」",
+      "reason": "useless（完全不能用）：褪色不影響收納功能；brand-new（全新的）：外蓋已褪色，不是新的；purely decorative（純裝飾用的）：箱子還用來裝雜誌，不只是裝飾。"
+    },
+    "other": [
+      [
+        "useless",
+        "完全不能用"
+      ],
+      [
+        "brand-new",
+        "全新的"
+      ],
+      [
+        "purely decorative",
+        "純裝飾用的"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "not-user-serviceable-20261222-0000",
+    "senseId": "not user-serviceable:not-intended-to-be-maintained-internally-by-the-owner",
+    "meaning": {
+      "sentence": "Only the repair desk may open this sealed module. The manual labels it ___.",
+      "translation": "只有維修人員可以打開這個封閉模組。說明書標示「不供使用者自行拆修」。",
+      "reason": "designed for home repair（設計給人在家自己修）：只有維修人員能開啟，不是給使用者自己修；impossible for anyone to repair（任何人都不能修）：維修人員可處理，不代表完全沒辦法修；already repaired（已經修好）：標示是告知誰能修，沒有說目前修好了。"
+    },
+    "cloze": {
+      "sentence": "‘The mechanism is ___,’ the store explained. ‘Customers should bring it here instead of opening it at home.’",
+      "translation": "店家說：「這個機構不供使用者自行拆修。請送回店裡處理，不要自己在家拆。」",
+      "reason": "designed for home repair（設計給人在家自己修）：店家明說不要在家拆；impossible for anyone to repair（任何人都不能修）：店家說要送過來，不是宣布無法維修；already repaired（已經修好）：說的是送店維修的方式，不是已完成。"
+    },
+    "other": [
+      [
+        "designed for home repair",
+        "設計給人在家自己修"
+      ],
+      [
+        "impossible for anyone to repair",
+        "任何人都不能修"
+      ],
+      [
+        "already repaired",
+        "已經修好"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "nurse-it-along-20261222-0000",
+    "senseId": "nurse it along:keep-something-going-with-extra-attention-for-now",
+    "meaning": {
+      "sentence": "The old player keeps freezing, but a new one won’t arrive until lunch. We’ll ___ just long enough to finish the morning slideshow.",
+      "translation": "舊播放器動不動就卡住，但新的要中午才到。我們先小心用著，勉強把上午的投影片播完。",
+      "reason": "restore it permanently（永久修復它）：只打算撐到上午的投影片播完；retire it immediately（立刻讓它退役）：上午還打算勉強繼續用；run it at top speed（讓它全速運轉）：播放器老是卡住，要設法讓它撐完，不是把播放速度調到最快。"
+    },
+    "cloze": {
+      "sentence": "‘The label printer keeps pausing,’ Ren said. ‘We’ll try to ___ through this last batch instead of relying on it next week.’",
+      "translation": "雷恩說：「標籤機一直停住。我們先小心讓它撐過最後一批，下週就別靠它了。」",
+      "reason": "restore it permanently（永久修復它）：只要撐過這一批，不打算長久修好；retire it immediately（立刻讓它退役）：還要設法印完最後一批，不是馬上停用；run it at top speed（讓它全速運轉）：機器常停住，目標是維持運轉，不是加速。"
+    },
+    "other": [
+      [
+        "restore it permanently",
+        "永久修復它"
+      ],
+      [
+        "retire it immediately",
+        "立刻讓它退役"
+      ],
+      [
+        "run it at top speed",
+        "讓它全速運轉"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  },
+  {
+    "id": "the-repair-didnt-hold-20261222-0000",
+    "senseId": "the repair didn't hold:say-the-fix-failed-after-initially-working",
+    "meaning": {
+      "sentence": "The shop repaired the loose drawer yesterday, but it came off the runner again today. Clearly, ___.",
+      "translation": "店家昨天修了鬆掉的抽屜，今天它又從滑軌脫開了。修完根本沒撐多久。",
+      "reason": "the repair has not started（修理還沒開始）：店家昨天已修過一次；the problem is gone for good（問題永久解決了）：抽屜今天又脫軌，問題復發；there was no problem to begin with（原本就沒有問題）：抽屜原來鬆動，後來又脫軌。"
+    },
+    "cloze": {
+      "sentence": "‘The clip stayed on for one use,’ said Kim. ‘Then it came loose again. ___.’",
+      "translation": "金姆說：「夾子只用了一次就又鬆了，根本沒修牢。」",
+      "reason": "the repair has not started（修理還沒開始）：夾子修過後用了一次，不是從沒開始；the problem is gone for good（問題永久解決了）：只用一次就鬆了，不是永久解決；there was no problem to begin with（原本就沒有問題）：夾子又鬆了，確實有問題。"
+    },
+    "other": [
+      [
+        "the repair has not started",
+        "修理還沒開始"
+      ],
+      [
+        "the problem is gone for good",
+        "問題永久解決了"
+      ],
+      [
+        "there was no problem to begin with",
+        "原本就沒有問題"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "d34d038f3b6df4bc894f754946ece31ce70551a9"
+    }
+  }
+]
