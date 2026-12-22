@@ -1,0 +1,258 @@
+[
+  {
+    "id": "print-one-per-person-20261222-0100",
+    "senseId": "print one per person:print-one-per-person-forms-and-printing",
+    "meaning": {
+      "sentence": "The class has nine students and each needs a separate score sheet. There is no need for extras. Please ___.",
+      "translation": "課堂有九位學生，每個人都需要一張計分表，不用多印。請每人印一份。",
+      "reason": "print one for the whole group（全組只印一張）：九個人各需一張，不是全組共用；print two apiece（每人印兩份）：每個人只需自己的那一張，沒有備份；send it by email only（只用電子郵件寄送）：每位學生需一張紙本計分表。"
+    },
+    "cloze": {
+      "sentence": "\"We don’t need a single shared copy or a stack of extras,\" said Cam. \"For the permission slips, just ___.\"",
+      "translation": "卡姆說：「不用只印一張共用，也不用多印一疊。家長同意書每人印一份就好。」",
+      "reason": "print one for the whole group（全組只印一張）：同意書是每人一張，不是全組一張；print two apiece（每人印兩份）：說了不用多印，不用讓每人拿兩張；send it by email only（只用電子郵件寄送）：指示明確要求列印，並非只寄電子檔。"
+    },
+    "other": [
+      [
+        "print one for the whole group",
+        "全組只印一張"
+      ],
+      [
+        "print two apiece",
+        "每人印兩份"
+      ],
+      [
+        "send it by email only",
+        "只用電子郵件寄送"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "set-in-type-20261222-0100",
+    "senseId": "set in type:set-in-type-forms-and-printing",
+    "meaning": {
+      "sentence": "The text has been edited, but it hasn’t been placed into the columns and chosen lettering for publication. It still needs to be ___.",
+      "translation": "文字已編輯，但還沒依選定的字體放進出版用的欄位，還需要排版。",
+      "reason": "printed on paper（已印在紙上）：待處理的是把文字排成版面，不是直接印紙本；translated into English（譯成英文）：缺的是欄位和字體的安排，不是翻譯；bound into a volume（裝訂成冊）：內文版面還沒做好，不是在裝訂。"
+    },
+    "cloze": {
+      "sentence": "The editor said the recipes had been ___: the fonts, spacing, and columns were now in place, although the press hadn’t started.",
+      "translation": "編輯說食譜已經排版，字體、間距和欄位都好了，只是印刷機還沒開始印。",
+      "reason": "printed on paper（已印在紙上）：印刷機尚未開始，還沒印到紙上；translated into English（譯成英文）：字體、間距和欄位是排版，不是語言轉換；bound into a volume（裝訂成冊）：內容還沒印出來，不可能已經裝訂成冊。"
+    },
+    "other": [
+      [
+        "printed on paper",
+        "已印在紙上"
+      ],
+      [
+        "translated into English",
+        "譯成英文"
+      ],
+      [
+        "bound into a volume",
+        "裝訂成冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "break-across-pages-20261222-0100",
+    "senseId": "break across pages:break-across-pages-forms-and-printing",
+    "meaning": {
+      "sentence": "The address list is long enough that some rows appear at the bottom of one sheet and the rest continue on the next. The list will ___.",
+      "translation": "地址清單很長，有些列在一張紙的下方，其餘接到下一張。這份清單會跨頁。",
+      "reason": "fit entirely on one page（完整放在同一頁）：清單有一部分接到下一頁，沒有完整放在同一頁；vanish from the document（從文件中消失）：每一列都還在，只是分到兩頁；appear twice（重複出現兩次）：同一份清單拆成兩段，不是印兩遍。"
+    },
+    "cloze": {
+      "sentence": "\"Don't let this paragraph ___,\" said Tia. \"Move it down so the whole paragraph appears on the next page.\"",
+      "translation": "蒂雅說：「不要讓這段跨頁。把整段往下移，讓它完整出現在下一頁。」",
+      "reason": "fit entirely on one page（完整放在同一頁）：蒂雅正想整段放在下一頁，不是在阻止它完整落在一頁；vanish from the document（從文件中消失）：蒂雅是挪到下頁，不是怕內容被刪掉；appear twice（重複出現兩次）：要解決的是被頁尾分開，不是段落重複。"
+    },
+    "other": [
+      [
+        "fit entirely on one page",
+        "完整放在同一頁"
+      ],
+      [
+        "vanish from the document",
+        "從文件中消失"
+      ],
+      [
+        "appear twice",
+        "重複出現兩次"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "gang-run-printing-20261222-0100",
+    "senseId": "gang-run printing:gang-run-printing-forms-and-printing",
+    "meaning": {
+      "sentence": "Three organizations’ invitations are laid out side by side on a large sheet, printed together, then cut apart. The shop uses ___.",
+      "translation": "三個團體的邀請卡並排放在同一張大紙上，一起印好再裁開。店家採合版印刷。",
+      "reason": "separate print runs（分開批次印刷）：三個不同案子同張紙一起印，並非分批；double-sided printing（雙面印刷）：線索是不同案子拼同一面，不是紙翻面再印；hand lettering（手寫字樣）：邀請卡是拼版印好再裁，不是一張張手寫。"
+    },
+    "cloze": {
+      "sentence": "\"With ___,\" said the printer, \"we can put two customers’ bookmarks and another customer’s cards on the same press sheet.\"",
+      "translation": "印刷人員說：「採用合版印刷，我們可以把兩個客戶的書籤和另一位客戶的卡片拼到同一張印刷紙上。」",
+      "reason": "separate print runs（分開批次印刷）：書籤和卡片在同一張紙一起印，不是各印一批；double-sided printing（雙面印刷）：描述的是同一張紙拼不同印件，不是用紙的兩面；hand lettering（手寫字樣）：書籤和卡片要上同張印刷紙，不是手寫。"
+    },
+    "other": [
+      [
+        "separate print runs",
+        "分開批次印刷"
+      ],
+      [
+        "double-sided printing",
+        "雙面印刷"
+      ],
+      [
+        "hand lettering",
+        "手寫字樣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "in-register-20261222-0100",
+    "senseId": "in register:print-color-alignment",
+    "meaning": {
+      "sentence": "On the trial sheet, the blue and orange layers meet exactly where the design calls for them to meet. They’re ___.",
+      "translation": "試印紙上的藍色和橘色正好在設計指定的位置接合，套印很準。",
+      "reason": "misaligned（沒有對準）：兩色接在設計指定位置，沒有錯位；intentionally offset（刻意錯開）：對齊是設計要求，兩色未刻意偏移；blended into one color（混成一個顏色）：兩色是準確接合，不是混成一色。"
+    },
+    "cloze": {
+      "sentence": "\"The dark outline finally sits exactly around the pale shape,\" said Jo. \"The two inks are ___.\"",
+      "translation": "喬說：「深色外框終於準確套在淺色圖形外面。兩色已準確套印。」",
+      "reason": "misaligned（沒有對準）：外框正好套住圖形，沒有偏掉；intentionally offset（刻意錯開）：外框完全在指定位置，沒有刻意偏開；blended into one color（混成一個顏色）：深色外框和淺色圖形仍是兩色，未混成同色。"
+    },
+    "other": [
+      [
+        "misaligned",
+        "沒有對準"
+      ],
+      [
+        "intentionally offset",
+        "刻意錯開"
+      ],
+      [
+        "blended into one color",
+        "混成一個顏色"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "leave-a-blank-line-20261222-0100",
+    "senseId": "leave a blank line:leave-a-blank-line-forms-and-printing",
+    "meaning": {
+      "sentence": "Write the address above the message, but keep one whole ruled line empty between them. Please ___.",
+      "translation": "地址寫在留言上方，不過兩者之間保留一整行不寫。請空一行。",
+      "reason": "leave a single space（留一格空格）：要留的是一整行，不是一個字元的位置；underline the last line（在最後一行畫底線）：畫底線不會在兩段中間空出整行；start a new page（另起一頁）：兩段可同頁，只需空一行。"
+    },
+    "cloze": {
+      "sentence": "\"Before the closing greeting, ___,\" Ana said. \"I want one full row of writing space to stay empty.\"",
+      "translation": "安娜說：「結尾問候語前請空一行，讓本來可寫字的整行留白。」",
+      "reason": "leave a single space（留一格空格）：安娜說要一整行，不只一格；underline the last line（在最後一行畫底線）：要保留空白，不是在現有文字下畫線；start a new page（另起一頁）：結尾前留一行即可，不是整頁留開。"
+    },
+    "other": [
+      [
+        "leave a single space",
+        "留一格空格"
+      ],
+      [
+        "underline the last line",
+        "在最後一行畫底線"
+      ],
+      [
+        "start a new page",
+        "另起一頁"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "sign-and-date-20261222-0100",
+    "senseId": "sign and date:sign-and-date-forms-and-printing",
+    "meaning": {
+      "sentence": "The organizer needs both your signature and the day you approved the borrowing record. Please ___ the record.",
+      "translation": "負責人需要你的簽名和你同意這筆借用的日期。請在紀錄上簽名並寫上日期。",
+      "reason": "sign without dating（簽名但不填日期）：紀錄還需要知道批准日期；write the date only（只寫日期）：日期之外還要有簽名；initial every line（每行只簽姓名縮寫）：不是逐行留縮寫，需要簽名與日期。"
+    },
+    "cloze": {
+      "sentence": "\"You can initial the small changes,\" said Kai, \"but you must ___ the final sheet with your full signature and today’s date.\"",
+      "translation": "凱說：「小改動可簽姓名縮寫，但最後一張必須寫全名簽名並填今天的日期。」",
+      "reason": "sign without dating（簽名但不填日期）：最後一張明確要填今天日期；write the date only（只寫日期）：最後一張仍要全名簽名；initial every line（每行只簽姓名縮寫）：縮寫只用在小改動，最後一張得簽名並附日期。"
+    },
+    "other": [
+      [
+        "sign without dating",
+        "簽名但不填日期"
+      ],
+      [
+        "write the date only",
+        "只寫日期"
+      ],
+      [
+        "initial every line",
+        "每行只簽姓名縮寫"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  },
+  {
+    "id": "make-a-clean-copy-20261222-0100",
+    "senseId": "make a clean copy:make-a-clean-copy-forms-and-printing",
+    "meaning": {
+      "sentence": "The handwritten notice is covered in crossings-out, but the wording is final. Let’s ___ using only the agreed wording.",
+      "translation": "手寫公告上到處都是劃掉的字，不過文字已定案。我們重新整理一份乾淨的版本，只留確認過的文字。",
+      "reason": "photocopy the marked-up draft（直接影印有修改痕跡的草稿）：直接影印會保留劃掉的文字，不是乾淨版；leave the sheet blank（讓紙保持空白）：公告的定稿文字仍要放上去；rewrite it with new decisions（重新改出一套新決定）：文字已定案，只要整理呈現。"
+    },
+    "cloze": {
+      "sentence": "\"Before I send the corrected schedule, I’ll ___ so the recipients won’t have to sort through the notes in the margins.\"",
+      "translation": "「寄出改好的時程表前，我會先整理一份乾淨的版本，收件人就不用看我們在邊緣寫的字和改稿痕跡。」",
+      "reason": "photocopy the marked-up draft（直接影印有修改痕跡的草稿）：影印舊稿會留下邊註和更改痕跡；leave the sheet blank（讓紙保持空白）：收件人需要看完整時程，不能空白；rewrite it with new decisions（重新改出一套新決定）：既有時程已改好，不是在替它做新決定。"
+    },
+    "other": [
+      [
+        "photocopy the marked-up draft",
+        "直接影印有修改痕跡的草稿"
+      ],
+      [
+        "leave the sheet blank",
+        "讓紙保持空白"
+      ],
+      [
+        "rewrite it with new decisions",
+        "重新改出一套新決定"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "ec4160701f4a91fc9a0e825dc1cfca4ecb5b6155"
+    }
+  }
+]
