@@ -1,0 +1,386 @@
+[
+  {
+    "id": "we-can-share-the-ride-20261222-0030",
+    "senseId": "we can share the ride:we-can-share-the-ride-shared-errands",
+    "meaning": {
+      "sentence": "We need to be at the school at seven. \"___,\" said Leo, pointing to the empty seat in his car.",
+      "translation": "我們七點得去學校。里歐指著車上的空位說：「我們可以一起搭車。」",
+      "reason": "we can take separate cars（我們可以各自開車）：里歐指著自己車上的空位，是提議一起搭車，不是各開一台；we can cancel the trip（我們可以取消這趟行程）：七點到學校的計畫沒有取消；we can walk the whole way（我們可以一路走去）：里歐指的是車位，不是提議走路。"
+    },
+    "cloze": {
+      "sentence": "The station is too far to walk. \"___,\" Ava suggested. \"One taxi has room for both of us.\"",
+      "translation": "車站遠到走不了。艾娃說：「我們可以一起搭車。一台計程車坐得下兩個人。」",
+      "reason": "we can take separate cars（我們可以各自開車）：艾娃說一台計程車就坐得下兩人，不必分開搭車；we can cancel the trip（我們可以取消這趟行程）：仍要去車站，只是一起搭；we can walk the whole way（我們可以一路走去）：車站太遠，不走路。"
+    },
+    "other": [
+      [
+        "we can take separate cars",
+        "我們可以各自開車"
+      ],
+      [
+        "we can cancel the trip",
+        "我們可以取消這趟行程"
+      ],
+      [
+        "we can walk the whole way",
+        "我們可以一路走去"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "drive-separately-20261222-0030",
+    "senseId": "drive separately:drive-separately-shared-errands",
+    "meaning": {
+      "sentence": "Because we need to take our own cars home after the event, we’ll ___.",
+      "translation": "活動後我們各自都需要開自己的車回家，所以會各自開車去。",
+      "reason": "share one car（共搭一輛車）：兩人結束後各需要自己的車；walk together（一起走路）：明說要使用自己的車；ride the same bus（搭同一班公車）：需要各自用車，不搭同一班公車。"
+    },
+    "cloze": {
+      "sentence": "Kim and I each need our own car as soon as class ends. Kim said, \"Let’s ___ and meet at school.\"",
+      "translation": "我和金姆一下課都需要用自己的車。金姆說：「我們各自開車，在學校碰面吧。」",
+      "reason": "share one car（共搭一輛車）：一下課兩人都要用自己的車，不能只開一台去學校；walk together（一起走路）：走路到學校就沒辦法一下課立刻各自用車；ride the same bus（搭同一班公車）：如果搭公車上學，下課時車不會在學校。"
+    },
+    "other": [
+      [
+        "share one car",
+        "共搭一輛車"
+      ],
+      [
+        "walk together",
+        "一起走路"
+      ],
+      [
+        "ride the same bus",
+        "搭同一班公車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "swap-turns-20261222-0030",
+    "senseId": "swap turns:swap-turns-shared-errands",
+    "meaning": {
+      "sentence": "You signed up for the late cleanup and I have the early one. If you need to leave early, we can ___.",
+      "translation": "你登記晚班收拾，我登記早班。如果你要早走，我們可以互換。",
+      "reason": "leave both shifts uncovered（兩個班都不排人）：早晚班都需要有人收拾，只是對調負責的人；work the same shift together（一起上同一班）：早晚班要互換，不是同時上班；keep our assignments as they are（維持原本的分工）：對方想提早走，所以需要把兩人的班別對調。"
+    },
+    "cloze": {
+      "sentence": "At the animal shelter, Bea asked, \"Could we ___? I can feed the rabbits on your Monday shift if you can take my Tuesday shift.\"",
+      "translation": "碧雅在動物收容所問：「我們可以換班嗎？星期一我可以替你去餵兔子，如果你能代我上星期二的班。」",
+      "reason": "leave both shifts uncovered（兩個班都不排人）：星期一和星期二仍要有人餵兔子，只是互相換班；work the same shift together（一起上同一班）：兩人是分做不同天，不是一起做；keep our assignments as they are（維持原本的分工）：碧雅要接星期一、對方接星期二，跟原排班相反。"
+    },
+    "other": [
+      [
+        "leave both shifts uncovered",
+        "兩個班都不排人"
+      ],
+      [
+        "work the same shift together",
+        "一起上同一班"
+      ],
+      [
+        "keep our assignments as they are",
+        "維持原本的分工"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "do-you-mind-driving-20261222-0030",
+    "senseId": "do you mind driving:politely-ask-another-person-to-drive",
+    "meaning": {
+      "sentence": "My car is available, but I'm too tired to be the driver. I ask my brother, \"___?\"",
+      "translation": "車子可以開，但我太累了，就問哥哥：「可以請你開車嗎？」",
+      "reason": "do you need directions（你需要路線嗎）：是在拜託對方接手開車，不是在問路；do you want to park here（你想停這裡嗎）：還要由另一人開車，不是在選停車地點；do you mind waiting here（你介意在這裡等嗎）：要別人代開，不是要留在原地。"
+    },
+    "cloze": {
+      "sentence": "\"___ this part of the trip?\" I asked Ben. \"I’ll sit on the passenger side and read the map.\"",
+      "translation": "我問班：「這段路可以請你開嗎？我會坐副駕看地圖。」",
+      "reason": "do you need directions（你需要路線嗎）：說話的人要看地圖，請班做的是開車；do you want to park here（你想停這裡嗎）：這一段仍要行駛，不是要停車；do you mind waiting here（你介意在這裡等嗎）：要繼續旅程，不是等在原地。"
+    },
+    "other": [
+      [
+        "do you need directions",
+        "你需要路線嗎"
+      ],
+      [
+        "do you want to park here",
+        "你想停這裡嗎"
+      ],
+      [
+        "do you mind waiting here",
+        "你介意在這裡等嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "can-you-grab-one-for-me-20261222-0030",
+    "senseId": "can you grab one for me:ask-someone-to-pick-up-an-extra-item",
+    "meaning": {
+      "sentence": "You’re taking a bottle from the water table for yourself. I’d like a bottle, too. \"___?\"",
+      "translation": "你在飲水桌幫自己拿了一瓶水。我也想喝，就問：「可以順手幫我拿一瓶嗎？」",
+      "reason": "can you take all of them（可以全拿走嗎）：只要多拿一瓶，不需全拿；can you put mine back（可以把我的放回去嗎）：目前還沒有那瓶水，要先拿；can you keep it all for yourself（可以全部留給你自己嗎）：希望對方替自己拿一瓶，而非自己全留。"
+    },
+    "cloze": {
+      "sentence": "\"If the desk has spare name tags, ___?\" Bea texted. \"I forgot to get mine.\"",
+      "translation": "碧雅傳訊息說：「如果櫃檯還有多的名牌，可以順便幫我拿一張嗎？我忘了拿。」",
+      "reason": "can you take all of them（可以全拿走嗎）：她只需要一張名牌；can you put mine back（可以把我的放回去嗎）：她忘了拿，不是要還回去；can you keep it all for yourself（可以全部留給你自己嗎）：碧雅在請對方替她拿，並非留給對方自己。"
+    },
+    "other": [
+      [
+        "can you take all of them",
+        "可以全拿走嗎"
+      ],
+      [
+        "can you put mine back",
+        "可以把我的放回去嗎"
+      ],
+      [
+        "can you keep it all for yourself",
+        "可以全部留給你自己嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "hitch-a-ride-20261222-0030",
+    "senseId": "hitch a ride:get-a-lift-in-someone-elses-vehicle",
+    "meaning": {
+      "sentence": "My car is at the mechanic's. Tara is driving to the beach anyway and has a spare seat, so I can ___.",
+      "translation": "我的車正在修。塔拉本來就要開去海邊，車上也有空位，所以我可以搭她的便車。",
+      "reason": "drive myself（自己開車）：自己的車在修，他會搭塔拉的車；hire a taxi（叫計程車）：已有塔拉的空位，沒另外叫車；ride a bicycle alone（自己騎腳踏車）：搭的是塔拉的車，不是單獨騎車。"
+    },
+    "cloze": {
+      "sentence": "\"I got here without a car,\" Shawn said. \"I managed to ___ with Rob, who was coming to the hall anyway.\"",
+      "translation": "肖恩說：「我沒開車；羅伯本來就要來禮堂，我搭了他的便車。」",
+      "reason": "drive myself（自己開車）：肖恩明說沒開自己的車；hire a taxi（叫計程車）：羅伯本來就過來，沒有另外叫計程車；ride a bicycle alone（自己騎腳踏車）：他是跟羅伯同車到的。"
+    },
+    "other": [
+      [
+        "drive myself",
+        "自己開車"
+      ],
+      [
+        "hire a taxi",
+        "叫計程車"
+      ],
+      [
+        "ride a bicycle alone",
+        "自己騎腳踏車"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "stop-off-20261222-0030",
+    "senseId": "stop off:make-a-short-stop-en-route",
+    "meaning": {
+      "sentence": "On our drive to the coast, the old lighthouse is a good place to ___. We’ll park for a quick look around, then continue to the beach.",
+      "translation": "開去海邊的路上，舊燈塔適合稍作停留。我們會停車四處看看，再繼續往海灘開。",
+      "reason": "spend the whole afternoon（待一整個下午）：他們只打算稍作停留，接著還要去海灘；drive past without stopping（直接開過去，不停車）：明說要停車四處看看；end the trip（結束這趟行程）：燈塔不是終點，看完還要繼續開。"
+    },
+    "cloze": {
+      "sentence": "At the fish market, we’ll ___. We’ll be there just long enough to collect my order before driving home.",
+      "translation": "我們會在魚市場稍作停留，拿了我訂的東西就開車回家。",
+      "reason": "spend the whole afternoon（待一整個下午）：只需停一下取貨，不會待一下午；drive past without stopping（直接開過去，不停車）：不停車就沒辦法取貨；end the trip（結束這趟行程）：魚市場是回家途中的一站，還沒到終點。"
+    },
+    "other": [
+      [
+        "spend the whole afternoon",
+        "待一整個下午"
+      ],
+      [
+        "drive past without stopping",
+        "直接開過去，不停車"
+      ],
+      [
+        "end the trip",
+        "結束這趟行程"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "take-the-wheel-20261222-0030",
+    "senseId": "take the wheel:take-over-as-the-driver",
+    "meaning": {
+      "sentence": "Dana and Amir are the only two in the car. At the rest stop, Amir offered to ___ so Dana would not have to drive the next stretch.",
+      "translation": "車上只有黛娜和阿米爾兩人。到了休息站，阿米爾提議接手開車，下一段路就不用黛娜開。",
+      "reason": "read the map（看地圖）：阿米爾要換黛娜去坐副駕，自己開車；hold the keys without driving（只拿鑰匙不開車）：他要接手駕駛，不能只拿鑰匙；sit in the back（坐後座）：阿米爾替黛娜開，不是去後座。"
+    },
+    "cloze": {
+      "sentence": "\"I can ___ now,\" Theo said, holding out his hand for the car keys. \"Finish your lunch in the passenger seat.\"",
+      "translation": "西奧伸手要車鑰匙說：「現在換我開吧，你坐副駕把午飯吃完。」",
+      "reason": "read the map（看地圖）：西奧要鑰匙是為了開車，不只讀圖；hold the keys without driving（只拿鑰匙不開車）：他叫對方坐副駕，意即自己開；sit in the back（坐後座）：伸手要鑰匙是接手開，不是坐到後座。"
+    },
+    "other": [
+      [
+        "read the map",
+        "看地圖"
+      ],
+      [
+        "hold the keys without driving",
+        "只拿鑰匙不開車"
+      ],
+      [
+        "sit in the back",
+        "坐後座"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "go-our-separate-ways-20261222-0030",
+    "senseId": "go our separate ways:leave-togetherness-for-separate-destinations",
+    "meaning": {
+      "sentence": "We walked together to the plaza, where my friend headed to the museum and I turned toward the river. It was time to ___.",
+      "translation": "我們一起走到廣場，朋友接著去博物館，我轉向河邊。接下來要各走各的。",
+      "reason": "continue together（繼續一起走）：兩人去不同目的地，沒有同走；wait in the same place（在同一處等）：兩人都離開廣場，不待在原地；follow one another（一前一後走）：各往不同地方，不是跟在一起。"
+    },
+    "cloze": {
+      "sentence": "\"We’ll share a ride to the terminal, then ___,\" Ana said. \"Your train goes east and mine goes west.\"",
+      "translation": "安娜說：「我們一起搭到轉運站，然後各走各的。你的火車往東，我的往西。」",
+      "reason": "continue together（繼續一起走）：列車往相反方向，無法繼續同路；wait in the same place（在同一處等）：要搭不同列車，不會一起等；follow one another（一前一後走）：兩班列車不同方向，沒有一前一後。"
+    },
+    "other": [
+      [
+        "continue together",
+        "繼續一起走"
+      ],
+      [
+        "wait in the same place",
+        "在同一處等"
+      ],
+      [
+        "follow one another",
+        "一前一後走"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "dovetail-with-20261222-0030",
+    "senseId": "dovetail with:fit-together-with-another-arrangement",
+    "meaning": {
+      "sentence": "The final scene of the school play leads straight into the choir’s opening song. The two performances are designed so that the end of the play can ___ the start of the concert.",
+      "translation": "校園劇的最後一幕緊接著就是合唱團的開場曲。兩段演出這樣安排，是為了讓戲劇的結尾和音樂會的開場順利銜接。",
+      "reason": "clash with（和……衝突）：兩段演出特地安排成順利接續，不是時間撞在一起；end well before（遠早於……結束）：最後一幕直接接開場曲，中間沒有長時間空檔；take the place of（取代……）：戲劇和音樂會都會演出，沒有哪一段被取消。"
+    },
+    "cloze": {
+      "sentence": "\"I can collect the parcel during lunch,\" Mira said. \"The collection hours ___ my lunch break.\"",
+      "translation": "米拉說：「我可以午休去拿包裹。取件時間正好配合我的午休。」",
+      "reason": "clash with（和……衝突）：米拉午休時可以領包裹，時間沒有衝突；end well before（遠早於……結束）：午休時還能取件，不是開始午休前就結束；take the place of（取代……）：取件時間剛好和午休配合，並沒有取消或取代午休。"
+    },
+    "other": [
+      [
+        "clash with",
+        "和……衝突"
+      ],
+      [
+        "end well before",
+        "遠早於……結束"
+      ],
+      [
+        "take the place of",
+        "取代……"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "reconvene-20261222-0030",
+    "senseId": "reconvene:come-back-together-after-a-break",
+    "meaning": {
+      "sentence": "We’ll split up to inspect the rooms, then ___ in the hallway to compare our lists.",
+      "translation": "我們先分頭檢查房間，再到走廊重新集合，核對各自的清單。",
+      "reason": "disperse（解散）：分頭後要再集合，不是再次散開；take separate routes home（各自回家）：還要核對清單，並非就此回家；stay where you are（留在原地）：得回到走廊，不是停在各自房間。"
+    },
+    "cloze": {
+      "sentence": "The chair called a ten-minute break and asked the committee to ___ at eleven to finish the vote.",
+      "translation": "主席宣布休息十分鐘，請委員會十一點重新開會，把表決完成。",
+      "reason": "disperse（解散）：十一點要復會完成表決，不是解散；take separate routes home（各自回家）：還要回來完成表決，不能各自回家；stay where you are（留在原地）：主席休會後要求大家回來開會，不是留在散開後所在的位置。"
+    },
+    "other": [
+      [
+        "disperse",
+        "解散"
+      ],
+      [
+        "take separate routes home",
+        "各自回家"
+      ],
+      [
+        "stay where you are",
+        "留在原地"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  },
+  {
+    "id": "a-nonstarter-20261222-0030",
+    "senseId": "a nonstarter:idea-ruled-out-before-it-can-get-going",
+    "meaning": {
+      "sentence": "Taking the bus sounded convenient until we learned there’s no service that early. The plan is ___.",
+      "translation": "搭公車本來聽起來方便，但那麼早根本沒車，這個計畫行不通。",
+      "reason": "a reliable backup（可靠的備案）：沒有早班車，不可能當備案；a workable compromise（可行的折衷）：無班次可搭，並不可行；a confirmed arrangement（已定案的安排）：沒有班車，不能確定照這個做。"
+    },
+    "cloze": {
+      "sentence": "\"The van can’t fit through that gate,\" said Rob. \"Moving the boxes by van is ___.\"",
+      "translation": "羅伯說：「廂型車過不了那扇門。用廂型車搬箱子這個方案行不通。」",
+      "reason": "a reliable backup（可靠的備案）：車過不了門，不能當可靠備案；a workable compromise（可行的折衷）：車進不去，方案不可行；a confirmed arrangement（已定案的安排）：方案有根本限制，不是已定案。"
+    },
+    "other": [
+      [
+        "a reliable backup",
+        "可靠的備案"
+      ],
+      [
+        "a workable compromise",
+        "可行的折衷"
+      ],
+      [
+        "a confirmed arrangement",
+        "已定案的安排"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "9f516019a111fbaf52a0f8189408cbbfb2860907"
+    }
+  }
+]
