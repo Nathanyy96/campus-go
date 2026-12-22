@@ -1,0 +1,432 @@
+{
+  "base": "f1a9a1fcdfca911a118b6a1403c2312afc0a7305",
+  "freezeSlot": "2026-12-22T01:00:00Z",
+  "counts": [
+    {
+      "slot": "20261221-2300",
+      "entriesSnapshot": {
+        "sha": "c06b811d20c232cb2be1b799d6a0abf6cfdf505d",
+        "blob": "36cd3149b72a8371015c33075a1a05885a4c4b4e",
+        "sha256": "ac8315dd16ee74d499fb2af6fe7f240d4cf1520c411b356bb0f9336b118bb10b"
+      },
+      "questionsSnapshot": {
+        "sha": "5c69ca63865dcdd58f13e96c830a8fd56f922d70",
+        "blob": "9f37e5eaaf1a94f49d1ab32b24fce10c78b14b26",
+        "sha256": "8d18fb03fcea0c4d07ff310e08d339e02be3737ec93c1a33ef74c58d20d69b87"
+      },
+      "eligible": 21,
+      "accepted": 14
+    },
+    {
+      "slot": "20261221-2330",
+      "entriesSnapshot": {
+        "sha": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041",
+        "blob": "d47de508ac191b4ba7ad41fb594a913ae3a10bd6",
+        "sha256": "411ea515a5c196d1d55db977f378d75dc15313acb34bff37f365dfdd6e6d3d69"
+      },
+      "questionsSnapshot": {
+        "sha": "7056aebe023c56bc5e78747ba4cef5b6db3f388d",
+        "blob": "4d2ea670c6bda31bb24909126b9612cc0708a51d",
+        "sha256": "8ea89a261160478ab4f63c3cf1f8a53b1fcd86c96d6f0a60b44862ee000658ad"
+      },
+      "eligible": 19,
+      "accepted": 17
+    },
+    {
+      "slot": "20261222-0000",
+      "entriesSnapshot": {
+        "sha": "d34d038f3b6df4bc894f754946ece31ce70551a9",
+        "blob": "f926bb64d2dddc430664d53cc1c5a4d69f6b5561",
+        "sha256": "7af59d88674bba40b318b4a5ed61236d91f44960acc0ddfff11f75edd93746fc"
+      },
+      "questionsSnapshot": {
+        "sha": "dde5ff8cb12af0226ab336760c92f0931403200e",
+        "blob": "01d088937271567d44b93cd6859d242bc1ec01f3",
+        "sha256": "6915c8c5ffac3d1ea99659cda31a334d97002851222b9ca35f5e405080dcf35c"
+      },
+      "eligible": 20,
+      "accepted": 18
+    },
+    {
+      "slot": "20261222-0030",
+      "entriesSnapshot": {
+        "sha": "9f516019a111fbaf52a0f8189408cbbfb2860907",
+        "blob": "909d4645a4395d567b412257025a49644b3b20d0",
+        "sha256": "c214460de8f41bb8c194b1040f4ae7a45a6899e7457a61bfee5714872e29f226"
+      },
+      "questionsSnapshot": {
+        "sha": "fcbe37f1a6fb04f4937e5f651bd1ca5df9ca9086",
+        "blob": "6bd7ded472274f632b9eac0df07e463a726b8216",
+        "sha256": "f22f4ee93d22a6bda0ae2e5ba979548d193b5b9aeba17e96a1dd82ed131dedf6"
+      },
+      "eligible": 12,
+      "accepted": 10
+    }
+  ],
+  "decisions": [
+    {
+      "senseId": "shall we get a picture together:suggest-taking-a-photo-together",
+      "status": "approved_amended",
+      "reason": "Shared photo, not camera turns or old photos."
+    },
+    {
+      "senseId": "could you get all of us in:ask-to-include-everyone-in-the-photo",
+      "status": "approved_unchanged",
+      "reason": "Whole group including edge figures."
+    },
+    {
+      "senseId": "can we take another one:ask-to-take-another-photo",
+      "status": "approved_unchanged",
+      "reason": "Request a replacement/additional image before opportunity ends."
+    },
+    {
+      "senseId": "show me how it turned out:ask-to-see-the-result-of-a-photo-or-project",
+      "status": "approved_amended",
+      "reason": "Ask to inspect the result, not redo."
+    },
+    {
+      "senseId": "i'd rather not be in the photo:politely-decline-being-photographed",
+      "status": "hold",
+      "reason": "Preview renderer inserts the lowercase first-person headword into both quiz contexts; hold stable ID for display-only QA."
+    },
+    {
+      "senseId": "how do you want us to stand:ask-for-group-positioning-instructions",
+      "status": "approved_unchanged",
+      "reason": "Group positioning, not attire or equipment."
+    },
+    {
+      "senseId": "we're blocking the view:notice-the-group-is-in-other-peoples-way",
+      "status": "hold",
+      "reason": "Ordinary block the view in progressive with a pronoun; hold as a productive wrapper."
+    },
+    {
+      "senseId": "tilt your chin down:ask-someone-to-angle-their-head-slightly-down",
+      "status": "hold",
+      "reason": "Ordinary tilt + body part + direction, hold unless existing coverage lacks the core tilt sense."
+    },
+    {
+      "senseId": "crop someone out:remove-a-person-by-trimming-the-edge-of-an-image",
+      "status": "hold",
+      "reason": "The old active crop meaning already teaches crop out plus a removable person or object; this is a compositional object-specific wrapper."
+    },
+    {
+      "senseId": "would you mind taking it down:ask-politely-for-an-existing-post-to-be-removed",
+      "status": "hold",
+      "reason": "Meaning recoverable from polite-request frame plus take down, recommend hold as wrapper."
+    },
+    {
+      "senseId": "get the shot:successfully-capture-the-picture-you-were-trying-to-take",
+      "status": "approved_unchanged",
+      "reason": "Obtain the intended moment, neither merely possess a camera nor delete."
+    },
+    {
+      "senseId": "get someone's good side:take-a-picture-from-a-persons-preferred-flattering-side",
+      "status": "approved_unchanged",
+      "reason": "Useful preferred-profile construction but pronoun and person vary naturally."
+    },
+    {
+      "senseId": "get caught mid-blink:be-photographed-during-a-blink",
+      "status": "approved_amended",
+      "reason": "Accidentally photographed while blinking; repair grammar of unchanged alternatives."
+    },
+    {
+      "senseId": "keep it off social media:ask-others-not-to-post-the-content-online",
+      "status": "approved_amended",
+      "reason": "Private retention vs public posting, unrelated distractor explanations repaired."
+    },
+    {
+      "senseId": "photobomb:unexpectedly-enter-someone-elses-photo-often-as-a-joke",
+      "status": "hold",
+      "reason": "Single head without exact approved selection locator; hold."
+    },
+    {
+      "senseId": "an unguarded moment:a-moment-when-someone-lets-their-guard-down",
+      "status": "approved_amended",
+      "reason": "Unposed, unguarded natural reaction; correct rationale not infer sister told her."
+    },
+    {
+      "senseId": "recreate the shot:stage-or-take-a-new-photo-that-matches-an-existing-image",
+      "status": "approved_unchanged",
+      "reason": "Matches a prior image with a new exposure, not restoring or scanning."
+    },
+    {
+      "senseId": "in silhouette:a-photo-or-view-showing-the-subject-mostly-as-a-dark-outline",
+      "status": "approved_unchanged",
+      "reason": "Dark outline in backlighting, not missing from frame."
+    },
+    {
+      "senseId": "a tight crop:an-image-trimmed-close-around-the-subject",
+      "status": "approved_amended",
+      "reason": "Tightly trimmed composition; keep separate only if existing crop doesn't already teach this usage."
+    },
+    {
+      "senseId": "washed-out:a-sky-that-appears-too-pale-with-little-detail-or-color",
+      "status": "hold",
+      "reason": "Single head without exact approved selection locator; hold."
+    },
+    {
+      "senseId": "straight out of the camera:shown-as-captured-without-later-editing",
+      "status": "approved_unchanged",
+      "reason": "As captured, not necessarily raw, and absent later edits."
+    },
+    {
+      "senseId": "the hold has expired:the-hold-has-expired-library-lending",
+      "status": "approved_amended",
+      "reason": "Reserved item no longer held after pickup cutoff."
+    },
+    {
+      "senseId": "renewal blocked:renewal-blocked-library-lending",
+      "status": "approved_unchanged",
+      "reason": "Unable to extend active borrowing, not a returned item."
+    },
+    {
+      "senseId": "returns only:returns-only-library-lending",
+      "status": "approved_unchanged",
+      "reason": "Return outlet, not new lending or repair."
+    },
+    {
+      "senseId": "request a scan:request-a-scan-library-lending",
+      "status": "approved_unchanged",
+      "reason": "Single-page digital reproduction, not original or translation."
+    },
+    {
+      "senseId": "read-along edition:readalong-edition-library-lending",
+      "status": "approved_amended",
+      "reason": "Print plus narration, not a text-only or wordless volume."
+    },
+    {
+      "senseId": "what was it called again:recall-a-title-or-name-already-mentioned",
+      "status": "approved_unchanged",
+      "reason": "Asks forgotten title, not timing or price."
+    },
+    {
+      "senseId": "what are you reading:ask-what-someone-is-currently-reading",
+      "status": "approved_unchanged",
+      "reason": "Asks title or material currently being read, not location or lending."
+    },
+    {
+      "senseId": "how far are you into it:ask-how-much-of-an-activity-has-been-completed",
+      "status": "approved_unchanged",
+      "reason": "Asks reading progress, not which title or abandoning."
+    },
+    {
+      "senseId": "give it a read:suggest-reading-something-to-see-what-it-is-like",
+      "status": "approved_unchanged",
+      "reason": "Casual request to read an item, not reread title aloud."
+    },
+    {
+      "senseId": "a quick read:something-that-takes-little-time-to-read",
+      "status": "approved_unchanged",
+      "reason": "Short reading time, not necessarily easy vocabulary."
+    },
+    {
+      "senseId": "a pocket edition:small-edition-designed-to-be-carried-easily",
+      "status": "approved_unchanged",
+      "reason": "Small-size version, not revised or audio."
+    },
+    {
+      "senseId": "a short-story collection:book-bringing-together-several-short-stories",
+      "status": "approved_amended",
+      "reason": "Independent short fiction pieces, no continuous plot."
+    },
+    {
+      "senseId": "a stand-alone novel:novel-readable-without-the-rest-of-a-series",
+      "status": "approved_unchanged",
+      "reason": "Readable independently, not assuming prior installments."
+    },
+    {
+      "senseId": "a companion volume:separate-book-intended-to-accompany-another-work",
+      "status": "approved_amended",
+      "reason": "Separate book supplements rather than replaces or duplicates."
+    },
+    {
+      "senseId": "parallel-text edition:edition-placing-a-source-text-and-translation-in-parallel",
+      "status": "approved_amended",
+      "reason": "Source text and translation shown together, regardless of font or audio layers."
+    },
+    {
+      "senseId": "a first printing:first-production-run-of-a-particular-edition",
+      "status": "approved_amended",
+      "reason": "Earliest print run of a particular edition, including a revised one."
+    },
+    {
+      "senseId": "a cross-reference:pointer-directing-the-reader-to-a-related-part",
+      "status": "approved_unchanged",
+      "reason": "Reference to another part, not correction or synopsis."
+    },
+    {
+      "senseId": "unabridged:not-shortened-from-the-complete-original",
+      "status": "hold",
+      "reason": "Single head without exact approved selection locator; hold."
+    },
+    {
+      "senseId": "flyleaf:blank-leaf-near-the-front-or-back-of-a-book",
+      "status": "hold",
+      "reason": "Single head without exact approved selection locator; hold."
+    },
+    {
+      "senseId": "can this be fixed:can-this-be-fixed-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Repair feasibility, not borrowing, cleaning or returning."
+    },
+    {
+      "senseId": "it's not worth fixing:its-not-worth-fixing-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Work may be possible but low value; not already done, not unnecessary, not a good bargain."
+    },
+    {
+      "senseId": "do the job:it-still-does-the-job-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Sufficient to serve purpose, not especially fancy, obstructive or counterproductive."
+    },
+    {
+      "senseId": "keep it as a spare:keep-it-as-a-spare-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Keep a working extra in reserve; not discard, carry constantly, or sole daily use."
+    },
+    {
+      "senseId": "a drop-in replacement:a-dropin-replacement-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Can install as-is on existing points without adapter, trim or display-only use."
+    },
+    {
+      "senseId": "hard to come by:parts-are-hard-to-come-by-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Scarce/hard to obtain, not easy, everywhere or commonly on sale."
+    },
+    {
+      "senseId": "a lasting fix:a-lasting-fix-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Durable repair rather than one-day patch, appearance change or inspection alone."
+    },
+    {
+      "senseId": "get a written estimate:get-a-written-estimate-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Written provisional figure before approval, not final bill, oral-only price or shopping list."
+    },
+    {
+      "senseId": "retire it from daily use:retire-it-from-daily-use-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Withdraw from everyday use, but keep for special use rather than discard or give away."
+    },
+    {
+      "senseId": "put back into service:put-it-back-into-service-repair-decisions",
+      "status": "approved_unchanged",
+      "reason": "Return to operation after hiatus, not withdrawal, indefinite storage or disposal."
+    },
+    {
+      "senseId": "built to be repaired:built-to-be-repaired-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Repairability by design, as opposed to single use, sealed parts or disposal-only design."
+    },
+    {
+      "senseId": "i can lend you mine:i-can-lend-you-mine-repair-decisions",
+      "status": "hold",
+      "reason": "Preview renderer inserts lowercase i in sentence and cloze choice; hold stable ID for display-only QA."
+    },
+    {
+      "senseId": "tide someone over:something-to-tide-us-over-repair-decisions",
+      "status": "approved_amended",
+      "reason": "Short-term support until regular item arrives, not permanent remedy, delay, or cancellation. Explicit label frames generic someone."
+    },
+    {
+      "senseId": "can you still get parts for it:ask-whether-replacement-parts-are-still-available",
+      "status": "approved_unchanged",
+      "reason": "Ask whether parts remain available, not first-sale date, exchange of whole item or cleaning."
+    },
+    {
+      "senseId": "has it been discontinued:ask-whether-something-is-no-longer-produced-or-offered",
+      "status": "approved_unchanged",
+      "reason": "Ask whether production stopped, not discount, shipping today, or package dimensions."
+    },
+    {
+      "senseId": "does it come with a spare:ask-whether-an-extra-replacement-is-included",
+      "status": "approved_unchanged",
+      "reason": "Spare is included in the same package, not extra purchase, missing main item or altered box."
+    },
+    {
+      "senseId": "serviceable:usable-and-in-good-enough-condition",
+      "status": "hold",
+      "reason": "Standalone headword requires an exact approved source row; draft only supplies original-selection label."
+    },
+    {
+      "senseId": "not user-serviceable:not-intended-to-be-maintained-internally-by-the-owner",
+      "status": "approved_amended",
+      "reason": "Not intended for consumer DIY; still may have service option, not necessarily irreparable or already repaired."
+    },
+    {
+      "senseId": "nurse it along:keep-something-going-with-extra-attention-for-now",
+      "status": "approved_unchanged",
+      "reason": "Keep unreliable item operating until replacement or task end, not repair permanently, discard now or accelerate."
+    },
+    {
+      "senseId": "the repair didn't hold:say-the-fix-failed-after-initially-working",
+      "status": "approved_amended",
+      "reason": "Repair failed after initial use, not a repair not yet done, nonexistent problem or lasting cure."
+    },
+    {
+      "senseId": "we can share the ride:we-can-share-the-ride-shared-errands",
+      "status": "approved_unchanged",
+      "reason": "Share trip in one vehicle, not split vehicles, walk or cancel."
+    },
+    {
+      "senseId": "drive separately:drive-separately-shared-errands",
+      "status": "approved_unchanged",
+      "reason": "Each drives their own car so each has vehicle afterward."
+    },
+    {
+      "senseId": "swap turns:swap-turns-shared-errands",
+      "status": "hold",
+      "reason": "Both stems use an exchange of assigned shifts; this duplicates the archived swap shifts context. Needs turn-taking that is not a shift or one grouped entry."
+    },
+    {
+      "senseId": "do you mind driving:politely-ask-another-person-to-drive",
+      "status": "approved_amended",
+      "reason": "Polite request that listener drive, contrasted with navigation, parking or waiting."
+    },
+    {
+      "senseId": "can you grab one for me:ask-someone-to-pick-up-an-extra-item",
+      "status": "approved_unchanged",
+      "reason": "Ask listener to get one for speaker, not take all, keep, or return an existing one."
+    },
+    {
+      "senseId": "hitch a ride:get-a-lift-in-someone-elses-vehicle",
+      "status": "approved_amended",
+      "reason": "Ride with another already travelling, not hire taxi, drive or cycle alone."
+    },
+    {
+      "senseId": "stop off:make-a-short-stop-en-route",
+      "status": "approved_amended",
+      "reason": "Brief stop en route, not final destination or passing through without stopping."
+    },
+    {
+      "senseId": "take the wheel:take-over-as-the-driver",
+      "status": "approved_unchanged",
+      "reason": "Take over driving rather than navigation, holding keys only or back seat."
+    },
+    {
+      "senseId": "go our separate ways:leave-togetherness-for-separate-destinations",
+      "status": "approved_unchanged",
+      "reason": "Split paths after shared leg, not breakup necessarily; alternatives remain together or stationary."
+    },
+    {
+      "senseId": "dovetail with:fit-together-with-another-arrangement",
+      "status": "approved_amended",
+      "reason": "Coordinate or join up neatly, not replace, conflict or end earlier with gap."
+    },
+    {
+      "senseId": "reconvene:come-back-together-after-a-break",
+      "status": "hold",
+      "reason": "Standalone headword requires an exact approved source row; draft only supplies original-selection label."
+    },
+    {
+      "senseId": "a nonstarter:idea-ruled-out-before-it-can-get-going",
+      "status": "approved_unchanged",
+      "reason": "Proposal unworkable from outset, not confirmation or merely inferior but usable fallback."
+    }
+  ],
+  "previousModes": 54502,
+  "acceptedSenses": 59,
+  "candidateModes": 54620,
+  "sourcePolicy": "Only original expressions; withheld unclear headword provenance and duplicated usages."
+}

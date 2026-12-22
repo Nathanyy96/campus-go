@@ -1,0 +1,546 @@
+[
+  {
+    "id": "the-hold-has-expired-20261221-2330",
+    "senseId": "the hold has expired:the-hold-has-expired-library-lending",
+    "meaning": {
+      "sentence": "My reserved copy was kept until Thursday. It’s Friday, and the library has released it to someone else. The message says ‘___.’",
+      "translation": "預約的書只保留到星期四。現在星期五，圖書館已把書留給別人。訊息寫著「預約的保留期限已過」。",
+      "reason": "the book is ready for you（這本書已備妥供你領取）：星期四期限過後，書已留給別人；the reservation was extended（預約保留延長了）：書已轉給別人，不是延長原本的保留；the request was just submitted（剛送出預約申請）：原本早已成功保留，現在是保留失效。"
+    },
+    "cloze": {
+      "sentence": "‘I never picked up the score during the three-day window,’ Zoe said. ‘Now the account says ___.’",
+      "translation": "柔伊說：「三天的取件期限內我都沒去領樂譜。現在借閱帳號顯示，這筆預約的保留期限已過。」",
+      "reason": "the book is ready for you（這本書已備妥供你領取）：她錯過取件期限，這次不再保留給她；the reservation was extended（預約保留延長了）：三天期限過了，沒延長；the request was just submitted（剛送出預約申請）：已給過三天取件，不是剛提出申請。"
+    },
+    "other": [
+      [
+        "the book is ready for you",
+        "這本書已備妥供你領取"
+      ],
+      [
+        "the reservation was extended",
+        "預約保留延長了"
+      ],
+      [
+        "the request was just submitted",
+        "剛送出預約申請"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "renewal-blocked-20261221-2330",
+    "senseId": "renewal blocked:renewal-blocked-library-lending",
+    "meaning": {
+      "sentence": "The cookbook is still due Monday. Eli tries to extend the loan online, but the system refuses. The status is ‘___.’",
+      "translation": "這本食譜書還是星期一要還。伊萊想上網續借，但系統不讓他續借，狀態顯示「無法續借」。",
+      "reason": "loan extended（借期已延長）：到期日仍是星期一，沒有延長；return recorded（已登記歸還）：伊萊還借著這本書，只是在嘗試續借；account newly opened（帳號已新開立）：顯示的是現有借閱能否延長，不是開帳號。"
+    },
+    "cloze": {
+      "sentence": "I’m still reading the novel, so I ask at the desk if I can keep it for another week. The librarian scans it and points to the loan screen: ‘___.’ There’s no change to the due date.",
+      "translation": "我還沒看完這本小說，便到櫃檯問能不能多借一週。館員掃了書上的條碼，指著借閱畫面說：「無法續借。」到期日沒有更動。",
+      "reason": "loan extended（借期已延長）：掃了條碼後到期日仍沒變，續借沒成功；return recorded（已登記歸還）：小說還有原來的到期日，並未登記歸還；account newly opened（帳號已新開立）：館員在處理已借出的小說，沒有開新帳號。"
+    },
+    "other": [
+      [
+        "loan extended",
+        "借期已延長"
+      ],
+      [
+        "return recorded",
+        "已登記歸還"
+      ],
+      [
+        "account newly opened",
+        "帳號已新開立"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "returns-only-20261221-2330",
+    "senseId": "returns only:returns-only-library-lending",
+    "meaning": {
+      "sentence": "The slot takes books back but cannot issue a new loan. The label reads ‘___.’",
+      "translation": "投入口可還書，但不能辦新借閱。標籤寫著「僅供歸還」。",
+      "reason": "new loans only（只辦新借閱）：投入口不能借書，只供還書；staff supplies（館員用品）：這個投入口用來還書，不是存館員用品；closed for repair（維修暫停使用）：投入口仍能收還回來的書。"
+    },
+    "cloze": {
+      "sentence": "‘Leave the borrowed magazines in the bin marked ___,’ Jo said. ‘Use the desk for anything you want to check out.’",
+      "translation": "喬說：「借來的雜誌放進標示『僅供歸還』的箱子。如果要借東西，就去櫃檯。」",
+      "reason": "new loans only（只辦新借閱）：新借閱要到櫃檯，箱子只收還回來的東西；staff supplies（館員用品）：箱子用來放歸還的雜誌，不是收納館員用品；closed for repair（維修暫停使用）：喬請人把雜誌放進去，箱子沒有停用。"
+    },
+    "other": [
+      [
+        "new loans only",
+        "只辦新借閱"
+      ],
+      [
+        "staff supplies",
+        "館員用品"
+      ],
+      [
+        "closed for repair",
+        "維修暫停使用"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "request-a-scan-20261221-2330",
+    "senseId": "request a scan:request-a-scan-library-lending",
+    "meaning": {
+      "sentence": "I need a digital image of just the page with the timetable, not the physical book. I’ll ask the archive if I can ___.",
+      "translation": "我只需要有時刻表那頁的數位影像，不需要實體書。我會問檔案館能不能申請掃描檔。",
+      "reason": "borrow the original（借用正本）：需要的是單頁的數位影像，不是整本實體書；reserve a study desk（預約閱覽座位）：要的是掃描影像，不是在找座位；ask for a translation（請人翻譯）：需要的是時刻表的影像，不是換成另一種語言。"
+    },
+    "cloze": {
+      "sentence": "The original program can’t leave the reading room. ‘Can I ___ so I can view the final page on my laptop?’ I asked.",
+      "translation": "節目單的正本不能帶出閱覽室。我問：「可以申請最後一頁的掃描檔，在筆電上看嗎？」",
+      "reason": "borrow the original（借用正本）：正本不能帶走，想在筆電看的是數位影像；reserve a study desk（預約閱覽座位）：沒有要訂個位置，想拿到能在筆電看的檔案；ask for a translation（請人翻譯）：最後一頁要以掃描檔呈現，而不是翻譯。"
+    },
+    "other": [
+      [
+        "borrow the original",
+        "借用正本"
+      ],
+      [
+        "reserve a study desk",
+        "預約閱覽座位"
+      ],
+      [
+        "ask for a translation",
+        "請人翻譯"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "read-along-edition-20261221-2330",
+    "senseId": "read-along edition:readalong-edition-library-lending",
+    "meaning": {
+      "sentence": "The story is printed in just one language and comes with a recording that reads its sentences aloud while children follow the words. It’s a ___.",
+      "translation": "故事只印一種語言，但附有朗讀音檔，孩子能看著文字跟讀。這個版本可以一邊聽一邊讀。",
+      "reason": "parallel-text edition（雙語對照版）：是文字配朗讀，不是兩種文字並排；wordless picture book（無字圖畫書）：孩子要對照紙本句子，所以不是只有圖沒有字；text-only edition（純文字版）：有朗讀音檔，不是只有紙上文字。"
+    },
+    "cloze": {
+      "sentence": "“Get the ___ for the poem,” Tia said. “The words are all in English. I want to follow each line on the page while I listen to the matching recording.”",
+      "translation": "蒂雅說：「拿那本可以邊聽邊讀的詩集。全書都是英文，我想聽錄音的同時，沿著書上一行一行讀。」",
+      "reason": "parallel-text edition（雙語對照版）：全書只有英文，重點是錄音和文字可以同步跟讀；wordless picture book（無字圖畫書）：她要一行一行看詩句，不是只看圖；text-only edition（純文字版）：純文字沒有可同步聆聽的錄音。"
+    },
+    "other": [
+      [
+        "parallel-text edition",
+        "雙語對照版"
+      ],
+      [
+        "wordless picture book",
+        "無字圖畫書"
+      ],
+      [
+        "text-only edition",
+        "純文字版"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "what-was-it-called-again-20261221-2330",
+    "senseId": "what was it called again:recall-a-title-or-name-already-mentioned",
+    "meaning": {
+      "sentence": "Your description of the documentary sounds familiar, but its name slipped my mind. ‘___?’",
+      "translation": "你說的紀錄片聽起來很熟，但我一時想不起片名，就問：「它叫什麼來著？」",
+      "reason": "when did it come out（它是什麼時候推出的）：想不起片名，不是想查紀錄片哪時上映或推出。；who owns it now（現在是誰的）：問題是紀錄片叫什麼，不是誰持有；how much does it cost（它要多少錢）：只想想起片名，不是問售價。"
+    },
+    "cloze": {
+      "sentence": "‘You recommended a board game last night,’ Jen said. ‘___? I’ve forgotten the title.’",
+      "translation": "珍說：「你昨晚推薦了一個桌遊。它叫什麼來著？我忘了名字。」",
+      "reason": "when did it come out（它是什麼時候推出的）：珍問的是桌遊的名字，不是它哪時發售。；who owns it now（現在是誰的）：她記不得桌遊名稱，沒在查誰有那一盒；how much does it cost（它要多少錢）：忘的是名稱，未提買桌遊或價錢。"
+    },
+    "other": [
+      [
+        "when did it come out",
+        "它是什麼時候推出的"
+      ],
+      [
+        "who owns it now",
+        "現在是誰的"
+      ],
+      [
+        "how much does it cost",
+        "它要多少錢"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "what-are-you-reading-20261221-2330",
+    "senseId": "what are you reading:ask-what-someone-is-currently-reading",
+    "meaning": {
+      "sentence": "A passenger notices a student with a book open and asks which title she has picked up. ‘___?’",
+      "translation": "乘客看見一位學生翻著書，想知道她正在看哪本，就問：「你在看什麼書？」",
+      "reason": "where are you sitting（你坐在哪裡）：乘客看見學生正在看書，問的是書名或內容；how long have you been waiting（你等了多久）：問題是手上在讀的書，不是等待時間；who did you lend it to（你把它借給誰了）：書還在學生手上，她正在翻。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Dad asked when he saw me looking through a paperback at breakfast. ‘The cover looks interesting.’",
+      "translation": "爸爸看我早餐時翻著一本平裝書，就問：「你在看什麼書？封面看起來很有趣。」",
+      "reason": "where are you sitting（你坐在哪裡）：爸爸看得到我在哪裡，想知道我在看哪本；how long have you been waiting（你等了多久）：看到封面才想問書的內容，不是問我等了多久；who did you lend it to（你把它借給誰了）：平裝書還在我手上，不是在問拿給誰了。"
+    },
+    "other": [
+      [
+        "where are you sitting",
+        "你坐在哪裡"
+      ],
+      [
+        "how long have you been waiting",
+        "你等了多久"
+      ],
+      [
+        "who did you lend it to",
+        "你把它借給誰了"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "how-far-are-you-into-it-20261221-2330",
+    "senseId": "how far are you into it:ask-how-much-of-an-activity-has-been-completed",
+    "meaning": {
+      "sentence": "I know which biography Kim chose; now I’m asking whether she’s at chapter two or nearly finished. ‘___?’",
+      "translation": "我知道金姆選了哪本傳記，現在想問她才讀到第二章，還是快讀完了：「你讀到哪裡了？」",
+      "reason": "where did you buy it（你在哪裡買的）：要問章節進度，不是在問買書地點；what is it called（它叫什麼名字）：已知道是哪本傳記，重點是讀到哪；have you put it away for good（你已經把它收起來不再看了嗎）：問的是已有多少進度，不是有沒有決定永遠不看。"
+    },
+    "cloze": {
+      "sentence": "‘___?’ Sam asked about the assigned reading. ‘Are you past page sixty yet?’",
+      "translation": "山姆問指定讀物的進度：「你讀到哪裡了？讀過第六十頁了嗎？」",
+      "reason": "where did you buy it（你在哪裡買的）：他問看過第六十頁沒，不是問在哪裡買的；what is it called（它叫什麼名字）：指定讀物是哪本已經知道，想問的是讀到第幾頁；have you put it away for good（你已經把它收起來不再看了嗎）：問有沒有超過第六十頁，不是在問是否不讀了。"
+    },
+    "other": [
+      [
+        "where did you buy it",
+        "你在哪裡買的"
+      ],
+      [
+        "what is it called",
+        "它叫什麼名字"
+      ],
+      [
+        "have you put it away for good",
+        "你已經把它收起來不再看了嗎"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "give-it-a-read-20261221-2330",
+    "senseId": "give it a read:suggest-reading-something-to-see-what-it-is-like",
+    "meaning": {
+      "sentence": "I emailed a short essay, and I’d like you to read it once before we discuss it. Could you ___?",
+      "translation": "我寄了一篇短文，想請你在討論前先讀一遍。可以先讀讀看嗎？",
+      "reason": "set it aside unread（先放著不讀）：希望對方討論前先讀，不是擱著不看；rewrite it from scratch（把它從頭重寫）：只請人先讀，並沒有要重寫短文；read the title aloud（把標題大聲念出來）：要讀整篇短文一遍，不是只念標題。"
+    },
+    "cloze": {
+      "sentence": "‘Here’s my draft,’ Mo said. ‘___ tonight and tell me tomorrow if the ending makes sense.’",
+      "translation": "莫說：「這是我的草稿，今晚先讀讀看，明天告訴我結尾合不合理。」",
+      "reason": "set it aside unread（先放著不讀）：明天要講結尾，今晚得先讀；rewrite it from scratch（把它從頭重寫）：莫只請人看看結尾，不是叫人重新寫一篇；read the title aloud（把標題大聲念出來）：念標題不足以判斷結尾是否合理。"
+    },
+    "other": [
+      [
+        "set it aside unread",
+        "先放著不讀"
+      ],
+      [
+        "rewrite it from scratch",
+        "把它從頭重寫"
+      ],
+      [
+        "read the title aloud",
+        "把標題大聲念出來"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-quick-read-20261221-2330",
+    "senseId": "a quick read:something-that-takes-little-time-to-read",
+    "meaning": {
+      "sentence": "The symbols in this guide take practice, but the whole thing fits on two pages and takes five minutes to finish. It’s ___.",
+      "translation": "這份指南的符號要花一點時間熟悉，不過全文只有兩頁，五分鐘就讀完了。它不會花你太多時間。",
+      "reason": "a lengthy study（一篇很長的研究）：只有兩頁，五分鐘就讀完，不是長篇；an easy introduction for beginners（適合新手的簡單入門）：符號需要練習，不表示好懂；線索是讀完用時短；an audio recording（一段錄音）：這是看得見頁數的書面指南，不是錄音。"
+    },
+    "cloze": {
+      "sentence": "‘The note uses some advanced terms,’ said Li. ‘Still, it’s ___: just a page and a half.’",
+      "translation": "李說：「這篇說明用了一些比較專業的詞，但只有一頁半，很快就讀得完。」",
+      "reason": "a lengthy study（一篇很長的研究）：一頁半很短，不是篇幅很長的研究；an easy introduction for beginners（適合新手的簡單入門）：有專業詞，重點是篇幅短，不是內容簡單；an audio recording（一段錄音）：提到讀完一頁半，不是在聽錄音。"
+    },
+    "other": [
+      [
+        "a lengthy study",
+        "一篇很長的研究"
+      ],
+      [
+        "an easy introduction for beginners",
+        "適合新手的簡單入門"
+      ],
+      [
+        "an audio recording",
+        "一段錄音"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-pocket-edition-20261221-2330",
+    "senseId": "a pocket edition:small-edition-designed-to-be-carried-easily",
+    "meaning": {
+      "sentence": "The bird guide’s text hasn’t changed, and the publisher has issued it in a small printed format that slips into a coat pocket. This format is called ___.",
+      "translation": "鳥類指南的內容沒改，出版社把它印成可以放進外套口袋的小開本。這種版本叫袖珍版。",
+      "reason": "a desk-sized edition（適合放桌上的大開本）：這一版是為了便攜，不是大本桌用；an audio edition（有聲版）：線索是書本尺寸小，可塞進口袋，不是音檔；a revised edition（修訂版）：題目明說內容沒有修改，只是改了開本。"
+    },
+    "cloze": {
+      "sentence": "‘Bring ___ of the field guide,’ the teacher said. ‘The tall copy takes up most of your bag, but these two printed sizes have identical text.’",
+      "translation": "老師說：「戶外課帶野外圖鑑的袖珍版。大本的會占掉包包大半空間，但這兩種開本的內容完全一樣。」",
+      "reason": "a desk-sized edition（適合放桌上的大開本）：大本的太占包包空間，老師要的是好攜帶的小本；an audio edition（有聲版）：老師在比較兩個印刷尺寸，不是在要求有聲書；a revised edition（修訂版）：兩種開本的文字一樣，不是改過內容的版本。"
+    },
+    "other": [
+      [
+        "a desk-sized edition",
+        "適合放桌上的大開本"
+      ],
+      [
+        "an audio edition",
+        "有聲版"
+      ],
+      [
+        "a revised edition",
+        "修訂版"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-short-story-collection-20261221-2330",
+    "senseId": "a short-story collection:book-bringing-together-several-short-stories",
+    "meaning": {
+      "sentence": "The book contains twelve separate works of short fiction, not one continuing plot. It’s ___.",
+      "translation": "這本書有十二篇各自獨立的短篇小說，不是同一條故事線的長篇。它是短篇小說集。",
+      "reason": "a single long novel（一本長篇小說）：有十二篇獨立作品，不是同一本長篇的章節；a collection of poems（一本詩集）：題目說是短篇小說，不是詩；an instruction manual（一本操作手冊）：這本書收的是虛構故事，並不是操作說明。"
+    },
+    "cloze": {
+      "sentence": "‘I chose ___ for the trip,’ Al said. ‘That way I can finish a complete fictional story whenever I have ten minutes.’",
+      "translation": "艾爾說：「旅行時我選短篇小說集。這樣只要有十分鐘，就能讀完一個完整的短篇小說。」",
+      "reason": "a single long novel（一本長篇小說）：他想分次讀完各個短故事，不是連續讀一個長故事；a collection of poems（一本詩集）：他要讀一篇篇短篇故事，不是在選詩集；an instruction manual（一本操作手冊）：想利用十分鐘讀一整篇故事，不是查操作步驟。"
+    },
+    "other": [
+      [
+        "a single long novel",
+        "一本長篇小說"
+      ],
+      [
+        "a collection of poems",
+        "一本詩集"
+      ],
+      [
+        "an instruction manual",
+        "一本操作手冊"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-stand-alone-novel-20261221-2330",
+    "senseId": "a stand-alone novel:novel-readable-without-the-rest-of-a-series",
+    "meaning": {
+      "sentence": "It is this author’s only book set in the town. No earlier or later installment is needed, and the whole story is told in this book. It’s ___.",
+      "translation": "這是作者唯一一本以這座小鎮為背景的書。整個故事就在這本裡講完，不用另外讀前作或後續作品。它是一本可以獨立閱讀的小說。",
+      "reason": "a sequel（續集）：這本書沒有前作，也不是接著前一集的情節；a collection of unrelated poems（不相干的詩作選集）：題目談的是有完整情節的長篇故事，不是詩；a cliffhanger ending（懸而未決的結尾）：開頭到結尾都交代完整，沒有說結尾吊胃口。"
+    },
+    "cloze": {
+      "sentence": "‘This author writes a series, but this story isn’t part of it,’ Paz said. ‘I wanted ___ I could read without starting at book one.’",
+      "translation": "帕茲說：「這位作者也寫系列小說，但這個故事不在那個系列裡。我想看一本獨立的小說，不用從第一集開始追。」",
+      "reason": "a sequel（續集）：題目明說這本不屬於那個系列，不是系列的續集；a collection of unrelated poems（不相干的詩作選集）：帕茲選的是能自己成立的小說，不是詩集；a cliffhanger ending（懸而未決的結尾）：談的是整本書是否獨立，不是只描述小說的結尾。"
+    },
+    "other": [
+      [
+        "a sequel",
+        "續集"
+      ],
+      [
+        "a collection of unrelated poems",
+        "不相干的詩作選集"
+      ],
+      [
+        "a cliffhanger ending",
+        "懸而未決的結尾"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-companion-volume-20261221-2330",
+    "senseId": "a companion volume:separate-book-intended-to-accompany-another-work",
+    "meaning": {
+      "sentence": "The main book explains the expedition. A separate book goes with it and reproduces maps too large for the main book. It is ___.",
+      "translation": "主書介紹那場考察，另一本搭配閱讀的圖冊，則收錄主書版面放不下的大幅地圖。",
+      "reason": "a replacement for the main book（主書的替代品）：地圖冊是搭配主書，沒有取代介紹考察的內容；a duplicate copy（另一本相同的複本）：另一本收錄主書放不下的地圖，內容並不相同；an unrelated publication（沒有關係的出版品）：地圖補充同一趟考察，和主書有關。"
+    },
+    "cloze": {
+      "sentence": "‘Use the main guide for the instructions,’ the teacher said. ‘The photo atlas is ___ with extra images that go with each unit.’",
+      "translation": "老師說：「步驟看主手冊。那本圖冊是配套書冊，每一單元都有補充照片。」",
+      "reason": "a replacement for the main book（主書的替代品）：操作說明還是要看主手冊，圖冊無法取代它；a duplicate copy（另一本相同的複本）：圖冊有額外照片，不是手冊的相同複本；an unrelated publication（沒有關係的出版品）：額外照片對應手冊各單元，不是無關出版品。"
+    },
+    "other": [
+      [
+        "a replacement for the main book",
+        "主書的替代品"
+      ],
+      [
+        "a duplicate copy",
+        "另一本相同的複本"
+      ],
+      [
+        "an unrelated publication",
+        "沒有關係的出版品"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "parallel-text-edition-20261221-2330",
+    "senseId": "parallel-text edition:edition-placing-a-source-text-and-translation-in-parallel",
+    "meaning": {
+      "sentence": "The original Spanish is on one page and the English translation faces it. The publisher calls this a ___.",
+      "translation": "一頁是西班牙文原文，對頁是英文翻譯。出版社稱這是雙語對照版。",
+      "reason": "audio-only edition（純有聲版）：這裡說的是可以看到兩種語言的相對頁面，不是只有錄音；single-language edition（單語版）：書上同時有西班牙文原文及英文翻譯；translation-only edition（只有譯文的版本）：原文也印在其中一頁，沒有被拿掉。"
+    },
+    "cloze": {
+      "sentence": "‘Use a ___,’ the tutor said. ‘You can check the French sentence beside its translation without opening a second book.’",
+      "translation": "家教老師說：「用雙語對照版吧。不用另外翻一本書，就能對照旁邊的法文句子和譯文。」",
+      "reason": "audio-only edition（純有聲版）：老師要學生在書上並排核對兩種文字，只有聲音做不到；single-language edition（單語版）：法文旁邊就印有另一種語言的翻譯；translation-only edition（只有譯文的版本）：還必須看得到原本的法文句子。"
+    },
+    "other": [
+      [
+        "audio-only edition",
+        "純有聲版"
+      ],
+      [
+        "single-language edition",
+        "單語版"
+      ],
+      [
+        "translation-only edition",
+        "只有譯文的版本"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-first-printing-20261221-2330",
+    "senseId": "a first printing:first-production-run-of-a-particular-edition",
+    "meaning": {
+      "sentence": "A bookseller has a retail copy from the earliest batch the publisher manufactured. Later orders produced more copies of exactly the same edition. This copy came from ___.",
+      "translation": "書商手上這本零售書是出版社最早印的那一批。後來出版社又加印同一版，所以這本屬於首刷。",
+      "reason": "a later reprint（後來加印的一刷）：這本來自首次印的那批，早於後續加印；an unpublished manuscript（未出版的手稿）：出版社已把這批印成書，不是未出版手稿；an advance proof（正式印刷前的校樣）：這本來自正式印製、供讀者購買的首批，不是事先拿來校對印刷的校樣。"
+    },
+    "cloze": {
+      "sentence": "‘This is the revised edition,’ said Ren, ‘but the publisher’s records show it comes from ___ of that edition, before the shop ever ordered a reprint.’",
+      "translation": "雷恩說：「這是修訂版，但出版社的紀錄顯示這本在修訂版首刷時就賣出了，那時書店還沒訂過加印的書。」",
+      "reason": "a later reprint（後來加印的一刷）：出版社紀錄顯示這本來自修訂版首批，還沒加印；an unpublished manuscript（未出版的手稿）：這是修訂版印出來的一本，不是還沒出版的手稿；an advance proof（正式印刷前的校樣）：出版紀錄指的是修訂版正式出書的第一批，而不是進印刷廠前的校樣。"
+    },
+    "other": [
+      [
+        "a later reprint",
+        "後來加印的一刷"
+      ],
+      [
+        "an unpublished manuscript",
+        "未出版的手稿"
+      ],
+      [
+        "an advance proof",
+        "正式印刷前的校樣"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  },
+  {
+    "id": "a-cross-reference-20261221-2330",
+    "senseId": "a cross-reference:pointer-directing-the-reader-to-a-related-part",
+    "meaning": {
+      "sentence": "After the name of the tool, the glossary says ‘See page 19’ for a diagram. That pointer to another place in the same book is ___.",
+      "translation": "工具名稱後面，詞彙表寫著「圖解見第 19 頁」。這種指向書中另一處資料的提示就是交叉參照。",
+      "reason": "a heading（標題）：這句是在請讀者翻到另一頁，不只是這一頁的標題；an error correction（勘誤）：說的是圖解在哪一頁，不是在指出錯誤；a chapter summary（章節摘要）：只提示去看圖的位置，沒把章節大意寫出來。"
+    },
+    "cloze": {
+      "sentence": "‘You won’t find the full explanation here,’ Bea said. ‘There’s ___ to the section on lighting later in the handbook.’",
+      "translation": "碧雅說：「這裡沒有完整說明，有一則交叉參照，指到手冊後面的照明章節。」",
+      "reason": "a heading（標題）：它指出後面哪一節可看，不是本頁章名；an error correction（勘誤）：照明說明放在另一處，並非這裡有文字要訂正；a chapter summary（章節摘要）：是引導去另一節看完整說明，不是把那節摘要出來。"
+    },
+    "other": [
+      [
+        "a heading",
+        "標題"
+      ],
+      [
+        "an error correction",
+        "勘誤"
+      ],
+      [
+        "a chapter summary",
+        "章節摘要"
+      ]
+    ],
+    "provenance": {
+      "questions": "Campus English original",
+      "entrySnapshot": "600b6575620ba5a4f9c4d286b9c4e476b7cb3041"
+    }
+  }
+]
